@@ -1,0 +1,23 @@
+# Research workflow
+
+Read `docs/research-guide.md` and the latest records under `research/` before working.
+
+- Treat `verify-freiman-constant` as read-only. Keep its pinned submodule unchanged unless a source update is deliberately reviewed and recorded.
+- Minor changes, such as additions of forbidden words, verified interval records and regenerated figures, may be committed to this repository's `main`.
+- Put new methods, changes to the meaning or soundness of the verifier, and other substantial experiments in issues or draft pull requests for the owner to review. Do not merge them automatically.
+- Keep experimental patches or explicit derived copies in this repository. Do not push submodule modifications to the upstream repository.
+- Record parameters, source commits, commands, completion status and the next unresolved question under `research/`. Avoid duplicating previous searches.
+- A nonempty bounded search or a successful finite-table check is not an interval proof. Check exact closure, root coverage, all noncentral-position bounds, and applicability of the infinite argument before recording a new inclusion.
+- Do not interpret unsuccessful searches as mathematical nonexistence. Keep candidates out of the interval figure.
+- Do not initiate paid computation, large-scale computation or automatic deployment.
+- Keep the public-facing README to its introductory sentence and figure. Put provenance, verification qualifications and operating instructions in the dedicated files.
+
+Before committing a registry or figure update, run:
+
+```sh
+python3 scripts/check_upstream.py
+python3 -m unittest discover -s tests -v
+python3 scripts/render_intervals.py --check
+```
+
+The root dot manages recurring runs; this repository does not schedule paid or unbounded GitHub Actions jobs.

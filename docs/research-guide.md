@@ -1,0 +1,61 @@
+# Research guide and provenance
+
+## Initial interval record
+
+The initial record is **[4.51104888, 4.52] ⊂ M**, with forbidden words **{31313, 13131}**. It lies at the **right-hand end** of the target interval [4.1, 4.52].
+
+The date **2026-10-15** is the date of the upstream result record, not a fresh verification date. Upstream also proves inclusion in `L ∩ M`. The full proof was not rerun during this repository's bootstrap, so the figure labels this record **upstream-reported (amber)**. Uncolored regions are unclassified, not excluded from `M`.
+
+- [Original result record, 2026-10-15](https://github.com/K-Yamada-2002/verify-freiman-constant/blob/32bb8505435c58c2380c668ad67da9a1c97312eb/Berstein/README.md)
+- [Pinned analytic proof](https://github.com/K-Yamada-2002/verify-freiman-constant/blob/3d149dc34f94e67fee0bd2a9a51642a9ba8fd537/Markov_interior/old/PROOF.md)
+- [Bootstrap verification scope](../research/bootstrap.md)
+- [Machine-readable interval registry](../data/intervals.json)
+
+## Reuse the existing resources unchanged
+
+The `upstream/` Git submodule pins [`verify-freiman-constant`](https://github.com/K-Yamada-2002/verify-freiman-constant) to commit `3d149dc34f94e67fee0bd2a9a51642a9ba8fd537`. It retains all original files, including binary certificates. It does not automatically track upstream changes or modify the thesis repository.
+
+```sh
+git clone --recurse-submodules https://github.com/K-Yamada-2002/Berstein.git
+cd Berstein
+# If cloned without --recurse-submodules:
+git submodule update --init upstream
+python3 scripts/check_upstream.py
+```
+
+The former upstream `Berstein/` directory is now **`Markov_interior/old/`**.
+
+| Resource | Location | Role |
+|---|---|---|
+| Complete interval verifier and fixed certificates | `upstream/Markov_interior/old/` | Baseline proof and search resources |
+| New V2 generator | `upstream/Markov_interior/prepare.py` | Not yet connected to a complete verifier at the pinned revision |
+| Freiman verification and search | `upstream/Freiman/` | Successor covers, exact arithmetic and independent audits |
+| Analytic arguments | `upstream/Markov_interior/old/PROOF.md`, `upstream/doc/` | Infinite continued fractions, noncentral bounds and related obligations |
+| Existing Lean development | `upstream/Lean/` | Original interval formalization, not the extended interval |
+
+Some upstream README commands still use old paths. Use these paths from this repository's root:
+
+```sh
+mkdir -p work
+# Complete verification; requires SageMath and a C++17 compiler.
+sage -python -B upstream/Markov_interior/old/verify.py --independent --output work/baseline.json
+# Freiman uses the Python standard library and C++17; Sage is not required.
+python3 -B -S upstream/Freiman/verify.py --independent --output work/freiman.json
+```
+
+A successful `--tables-only` run or a nonempty deletion-search output is insufficient to establish interval inclusion. Root coverage, bounds at every noncentral position, and the infinite-process argument are also required. For a new forbidden-word set, separately check whether the existing analytic argument still applies.
+
+## Update the figure
+
+1. Add exact endpoints (decimal or rational strings), forbidden words, date and pinned evidence references to `data/intervals.json`.
+2. Use `status: "verified"` only after full verification. Record `report_path`, `command`, `date` and `code_commit` in the `verification` object. Keep unproved candidates under `research/`, not in the figure.
+3. Run `python3 scripts/render_intervals.py` to regenerate the SVG. Do not paint intervals into the image manually.
+4. Run `python3 -m unittest discover -s tests -v` and `python3 scripts/render_intervals.py --check`.
+
+The renderer uses only the Python standard library. Output is deterministic, and overlapping intervals are counted only once in the displayed union length. Preserve the source and reason when revising or retracting an existing record. Registry validation checks metadata shape; it is not itself a mathematical proof verifier.
+
+## Changes and recurring research
+
+Follow [AGENTS.md](../AGENTS.md) for the scope of direct commits, draft PRs and research logging. The root dot manages recurring runs. This repository includes no automatically billed or unbounded GitHub Actions workflow.
+
+Upstream is MIT-licensed; [LICENSE](../LICENSE) retains the original text.
