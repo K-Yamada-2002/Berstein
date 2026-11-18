@@ -1,0 +1,3 @@
+[submodule "upstream"]
+	path = upstream
+	url = https://github.com/K-Yamada-2002/verify-freiman-constant.git

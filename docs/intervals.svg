@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="386" viewBox="0 0 1200 386" role="img" aria-labelledby="title desc">
+<title id="title">Berstein interval atlas: Markov spectrum</title>
+<desc id="desc">The target is [4.1,4.52]. Colored segments are recorded interval inclusions; uncolored regions are not classified. Amber means upstream-reported, green means locally verified.</desc>
+<rect width="1200" height="386" fill="#f8fafc"/>
+<g font-family="sans-serif" fill="#17263b">
+<text x="60" y="50" font-size="30">Berstein conjecture · recorded intervals in M</text>
+<text x="60" y="84" font-size="18">Target [4.1, 4.52] · uncolored = unclassified, not excluded from M</text>
+<line x1="80" y1="150" x2="1120" y2="150" stroke="#9aa8b7" stroke-width="8"/>
+<line x1="80.000" y1="140" x2="80.000" y2="164" stroke="#56687c"/>
+<text x="63.000" y="190" font-size="16">4.1</text>
+<line x1="327.619" y1="140" x2="327.619" y2="164" stroke="#56687c"/>
+<text x="310.619" y="190" font-size="16">4.2</text>
+<line x1="575.238" y1="140" x2="575.238" y2="164" stroke="#56687c"/>
+<text x="558.238" y="190" font-size="16">4.3</text>
+<line x1="822.857" y1="140" x2="822.857" y2="164" stroke="#56687c"/>
+<text x="805.857" y="190" font-size="16">4.4</text>
+<line x1="1070.476" y1="140" x2="1070.476" y2="164" stroke="#56687c"/>
+<text x="1053.476" y="190" font-size="16">4.5</text>
+<line x1="1120.000" y1="140" x2="1120.000" y2="164" stroke="#56687c"/>
+<text x="1103.000" y="190" font-size="16">4.52</text>
+<line x1="1097.835322" y1="150" x2="1120.000000" y2="150" stroke="#b7791f" stroke-width="12"><title>lower-31313-13131-20261015</title></line>
+<text x="60" y="231" font-size="17">Recorded union: 2.1312% of target length (overlaps counted once)</text>
+<text x="60" y="282" font-size="19" fill="#b7791f">2026-10-15 (source-record) · forbidden {31313, 13131}</text>
+<text x="60" y="309" font-size="19">[4.51104888, 4.52] ⊂ M · upstream-reported</text>
+<text x="60" y="333" font-size="14">Source 32bb8505435c · lower-31313-13131-20261015</text>
+<text x="60" y="361" font-size="16">Amber: upstream proof record, not rerun here. Green: full verification record attached.</text>
+</g></svg>

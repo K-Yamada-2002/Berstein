@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "target": ["4.1", "4.52"],
+  "intervals": [
+    {
+      "id": "lower-31313-13131-20261015",
+      "lower": "4.51104888",
+      "upper": "4.52",
+      "date": "2026-10-15",
+      "date_kind": "source-record",
+      "forbidden_words": ["31313", "13131"],
+      "status": "upstream-reported",
+      "source_url": "https://github.com/K-Yamada-2002/verify-freiman-constant/blob/32bb8505435c58c2380c668ad67da9a1c97312eb/Berstein/README.md",
+      "source_commit": "32bb8505435c58c2380c668ad67da9a1c97312eb",
+      "proof_path": "upstream/Markov_interior/old/PROOF.md",
+      "notes": "Rational inward interval in M (upstream also proves L). Source-record date, not a fresh verification date. Full verification has not been rerun by this repository bootstrap."
+    }
+  ]
+}

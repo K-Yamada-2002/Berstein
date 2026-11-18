@@ -1,0 +1,55 @@
+import copy
+from fractions import Fraction
+import importlib.util
+import json
+from pathlib import Path
+import unittest
+import xml.etree.ElementTree as ET
+ROOT = Path(__file__).resolve().parents[1]
+spec = importlib.util.spec_from_file_location('render', ROOT/'scripts/render_intervals.py')
+m = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(m)
+
+class IntervalsTest(unittest.TestCase):
+    def setUp(self):
+        self.data = json.loads((ROOT/'data/intervals.json').read_text())
+    def test_baseline(self):
+        self.assertEqual(m.validate(self.data), (Fraction('4.1'), Fraction('4.52')))
+    def test_svg_xml(self):
+        ET.fromstring(m.render(self.data))
+    def test_determinism(self):
+        self.assertEqual(m.render(self.data), m.render(copy.deepcopy(self.data)))
+    def test_empty(self):
+        self.data['intervals']=[]
+        self.assertIn('No established', m.render(self.data))
+    def test_overlap_union(self):
+        rows=[{'lower':'4.1','upper':'4.3'}, {'lower':'4.2','upper':'4.4'}]
+        self.assertEqual(m.merged_length(rows),Fraction('0.3'))
+    def test_out_of_range(self):
+        self.data['intervals'][0]['upper']='4.53'
+        with self.assertRaises(ValueError): m.render(self.data)
+    def test_reversed(self):
+        self.data['intervals'][0]['lower']='4.521'
+        with self.assertRaises(ValueError): m.render(self.data)
+    def test_float_rejected(self):
+        self.data['intervals'][0]['lower']=4.511
+        with self.assertRaises(ValueError): m.render(self.data)
+    def test_candidate_rejected(self):
+        self.data['intervals'][0]['status']='candidate'
+        with self.assertRaises(ValueError): m.render(self.data)
+    def test_verified_evidence_required(self):
+        self.data['intervals'][0]['status']='verified'
+        with self.assertRaises(ValueError): m.render(self.data)
+    def test_duplicate(self):
+        self.data['intervals']*=2
+        with self.assertRaises(ValueError): m.render(self.data)
+    def test_escape(self):
+        self.data['intervals'][0]['id']='<unsafe&>'
+        self.assertIn('&lt;unsafe&amp;&gt;',m.render(self.data))
+    def test_exact_fraction(self):
+        self.assertEqual(m.number('451104888/100000000'),Fraction('4.51104888'))
+    def test_date(self):
+        self.data['intervals'][0]['date']='2026-02-30'
+        with self.assertRaises(ValueError): m.render(self.data)
+
+if __name__=='__main__': unittest.main()
