@@ -1,6 +1,9 @@
 {
   "schema_version": 1,
-  "target": ["4.1", "4.52"],
+  "target": [
+    "4.1",
+    "4.52"
+  ],
   "intervals": [
     {
       "id": "lower-31313-13131-20261015",
@@ -8,12 +11,38 @@
       "upper": "4.52",
       "date": "2026-10-15",
       "date_kind": "source-record",
-      "forbidden_words": ["31313", "13131"],
+      "forbidden_words": [
+        "31313",
+        "13131"
+      ],
       "status": "upstream-reported",
       "source_url": "https://github.com/K-Yamada-2002/verify-freiman-constant/blob/32bb8505435c58c2380c668ad67da9a1c97312eb/Berstein/README.md",
       "source_commit": "32bb8505435c58c2380c668ad67da9a1c97312eb",
       "proof_path": "upstream/Markov_interior/old/PROOF.md",
       "notes": "Rational inward interval in M (upstream also proves L). Source-record date, not a fresh verification date. Full verification has not been rerun by this repository bootstrap."
+    },
+    {
+      "id": "pairs4-31313-13131-31213-20261122",
+      "lower": "4.51050494",
+      "upper": "4.51125527",
+      "date": "2026-11-22",
+      "date_kind": "verification",
+      "forbidden_words": [
+        "31313",
+        "13131",
+        "31213"
+      ],
+      "status": "verified",
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/40bab33e2b4a411f503d9686af92c5a3354fbb1d/research/2026-11-22-length4/README.md",
+      "source_commit": "40bab33e2b4a411f503d9686af92c5a3354fbb1d",
+      "proof_path": "research/2026-11-22-length4/README.md",
+      "notes": "Full pinned independent coverage audit and exact rational concrete-root graft. Computer-assisted analytic proof in M, not a new Lean formalization.",
+      "verification": {
+        "report_path": "research/2026-11-22-length4/verification.json",
+        "command": "bash research/2026-11-22-length4/verify.sh",
+        "date": "2026-11-22",
+        "code_commit": "40bab33e2b4a411f503d9686af92c5a3354fbb1d"
+      }
     }
   ]
 }
