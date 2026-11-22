@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="644" viewBox="0 0 1200 644" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="730" viewBox="0 0 1200 730" role="img" aria-labelledby="title desc">
 <title id="title">Berstein interval atlas: Markov spectrum</title>
 <desc id="desc">The target is [4.1,4.52]. Colored segments are recorded interval inclusions; uncolored regions are not classified. Amber means upstream-reported, green means locally verified.</desc>
-<rect width="1200" height="644" fill="#f8fafc"/>
+<rect width="1200" height="730" fill="#f8fafc"/>
 <g font-family="sans-serif" fill="#17263b">
 <text x="60" y="50" font-size="30">Berstein conjecture · recorded intervals in M</text>
 <text x="60" y="84" font-size="18">Target [4.1, 4.52] · uncolored = unclassified, not excluded from M</text>
@@ -19,6 +19,7 @@
 <line x1="1120.000" y1="140" x2="1120.000" y2="164" stroke="#56687c"/>
 <text x="1103.000" y="190" font-size="16">4.52</text>
 <line x1="1088.326602" y1="150" x2="1096.486813" y2="150" stroke="#12836b" stroke-width="12"><title>pairs4-reuse-lower-20261122</title></line>
+<line x1="1096.486813" y1="150" x2="1096.486987" y2="150" stroke="#12836b" stroke-width="12"><title>pairs4-twofour-bridge-20261122</title></line>
 <line x1="1096.486987" y1="150" x2="1098.346383" y2="150" stroke="#12836b" stroke-width="12"><title>pairs4-reuse-upper-20261122</title></line>
 <line x1="1096.488423" y1="150" x2="1098.346383" y2="150" stroke="#12836b" stroke-width="12"><title>pairs4-31313-13131-31213-20261122</title></line>
 <line x1="1097.835322" y1="150" x2="1120.000000" y2="150" stroke="#b7791f" stroke-width="12"><title>lower-31313-13131-20261015</title></line>
@@ -27,13 +28,16 @@
 <text x="60" y="309" font-size="19">[4.50720882, 4.51050429] ⊂ M · verified</text>
 <text x="60" y="333" font-size="14">Source c55c881f2ee3 · pairs4-reuse-lower-20261122</text>
 <text x="60" y="368" font-size="19" fill="#12836b">2026-11-22 (verification) · forbidden {31313, 13131, 31213}</text>
-<text x="60" y="395" font-size="19">[4.51050436, 4.51125527] ⊂ M · verified</text>
-<text x="60" y="419" font-size="14">Source c55c881f2ee3 · pairs4-reuse-upper-20261122</text>
+<text x="60" y="395" font-size="19">[4.51050429, 4.51050436] ⊂ M · verified</text>
+<text x="60" y="419" font-size="14">Source 743f8b366add · pairs4-twofour-bridge-20261122</text>
 <text x="60" y="454" font-size="19" fill="#12836b">2026-11-22 (verification) · forbidden {31313, 13131, 31213}</text>
-<text x="60" y="481" font-size="19">[4.51050494, 4.51125527] ⊂ M · verified</text>
-<text x="60" y="505" font-size="14">Source 40bab33e2b4a · pairs4-31313-13131-31213-20261122</text>
-<text x="60" y="540" font-size="19" fill="#b7791f">2026-10-15 (source-record) · forbidden {31313, 13131}</text>
-<text x="60" y="567" font-size="19">[4.51104888, 4.52] ⊂ M · upstream-reported</text>
-<text x="60" y="591" font-size="14">Source 32bb8505435c · lower-31313-13131-20261015</text>
-<text x="60" y="619" font-size="16">Amber: upstream proof record, not rerun here. Green: full verification record attached.</text>
+<text x="60" y="481" font-size="19">[4.51050436, 4.51125527] ⊂ M · verified</text>
+<text x="60" y="505" font-size="14">Source c55c881f2ee3 · pairs4-reuse-upper-20261122</text>
+<text x="60" y="540" font-size="19" fill="#12836b">2026-11-22 (verification) · forbidden {31313, 13131, 31213}</text>
+<text x="60" y="567" font-size="19">[4.51050494, 4.51125527] ⊂ M · verified</text>
+<text x="60" y="591" font-size="14">Source 40bab33e2b4a · pairs4-31313-13131-31213-20261122</text>
+<text x="60" y="626" font-size="19" fill="#b7791f">2026-10-15 (source-record) · forbidden {31313, 13131}</text>
+<text x="60" y="653" font-size="19">[4.51104888, 4.52] ⊂ M · upstream-reported</text>
+<text x="60" y="677" font-size="14">Source 32bb8505435c · lower-31313-13131-20261015</text>
+<text x="60" y="705" font-size="16">Amber: upstream proof record, not rerun here. Green: full verification record attached.</text>
 </g></svg>
