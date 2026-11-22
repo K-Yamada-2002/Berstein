@@ -3,6 +3,8 @@ import hashlib,json,sys
 from fractions import Fraction as Q
 from pathlib import Path
 from functools import lru_cache
+if not __debug__:
+    raise RuntimeError('Verification requires Python assertions; do not use -O')
 meta_path,mask_path,chain_path = map(Path,sys.argv[1:])
 meta=json.loads(meta_path.read_text())
 mask=mask_path.read_bytes()
@@ -49,7 +51,9 @@ def bracket(u,v,k):
     left=params(ROOT+u);right=params('43121'+v)
     theta=Q(k,32)
     return tuple(4+(1-theta)*(left[1][j]+right[1][j])+theta*(left[2][j]+right[2][j]) for j in (0,1))
-for component in document['components']:
+components=document['components']
+assert isinstance(components,list) and components, 'Empty double-four components'
+for component in components:
     L,H=(Q(int(component[k]),100000000) for k in ('l','h'))
     assert Q(451050420,100000000)<=L<H<=Q(451050445,100000000)
     cert=component['chain']
@@ -74,4 +78,12 @@ for component in document['components']:
         coverage_lower,coverage_upper=bb
         signature=(u,v,hi)
     assert coverage_lower >= H
-print(json.dumps({'passed':True,'left':ROOT,'intervals':[(c['l'],c['h'],len(c['chain'])) for c in document['components']]}))
+intervals=[(c['l'],c['h'],len(c['chain'])) for c in components]
+merged=[]
+for lo,hi in sorted((int(lo),int(hi)) for lo,hi,_ in intervals):
+    if merged and lo<=merged[-1][1]:
+        merged[-1][1]=max(merged[-1][1],hi)
+    else:
+        merged.append([lo,hi])
+assert merged==[[451050429,451050436]], f'Unexpected double-four union: {merged}'
+print(json.dumps({'passed':True,'left':ROOT,'intervals':intervals}))
