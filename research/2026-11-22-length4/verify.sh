@@ -15,6 +15,7 @@ python3 -B -S "$old/audit.py" "$work/geometry.dat" "$work/geometry.meta.json"
 python3 -B -S "$here/audit_keys.py" "$work/geometry.meta.json"
 node "$here/root.cjs" "$work/geometry.dat" "$work/geometry.meta.json" "$work/adopted.bin"
 node "$here/noncentral.cjs"
+python3 -B -S "$here/graft.py" "$work/geometry.meta.json" "$work/adopted.bin" "$here/graft-chain.json"
 "${CXX:-c++}" -O3 -std=c++17 "$old/audit.cpp" -o "$work/independent_kernel"
 pids=()
 for begin in 0 225 450 675; do
