@@ -1,0 +1,109 @@
+{
+  "date": "2026-11-22",
+  "claim": {
+    "spectrum": "M",
+    "verified_interval": [
+      "4.51050494",
+      "4.51125527"
+    ],
+    "previous_connected_interval": [
+      "4.51104888",
+      "4.52"
+    ],
+    "joined_interval": [
+      "4.51050494",
+      "4.52"
+    ]
+  },
+  "forbidden_words": [
+    "31313",
+    "13131",
+    "31213"
+  ],
+  "source_commit": "3d149dc34f94e67fee0bd2a9a51642a9ba8fd537",
+  "geometry_sha256": "e04ef560bc3146c423ab55188ce318bf8167b3840eda1526fe8a8c6dcfa0006c",
+  "boolean_mask_sha256": "d941b01198df9309b40c824ad67a9736825576cae3387e680b3769aa7243a644",
+  "mask_slots": 8092800,
+  "adopted_rows": 5851660,
+  "input_semantics": {
+    "verified_transitions": 7978,
+    "endpoint_aliases": 5608,
+    "derivative_constant_groups": 121
+  },
+  "shards": [
+    {
+      "passed": true,
+      "geometry_range": [
+        0,
+        225
+      ],
+      "adopted_rows": 1505743,
+      "adopted_cells": 63209,
+      "child_vertices": 29053763,
+      "endpoint_tests": 442312489,
+      "pair_tests": 90415643,
+      "certified_unions": 12751561,
+      "failed_cells": 0
+    },
+    {
+      "passed": true,
+      "geometry_range": [
+        225,
+        450
+      ],
+      "adopted_rows": 1476928,
+      "adopted_cells": 63162,
+      "child_vertices": 28953769,
+      "endpoint_tests": 468330300,
+      "pair_tests": 107163348,
+      "certified_unions": 12843532,
+      "failed_cells": 0
+    },
+    {
+      "passed": true,
+      "geometry_range": [
+        450,
+        675
+      ],
+      "adopted_rows": 1446815,
+      "adopted_cells": 63204,
+      "child_vertices": 27737955,
+      "endpoint_tests": 439547173,
+      "pair_tests": 97181088,
+      "certified_unions": 12666841,
+      "failed_cells": 0
+    },
+    {
+      "passed": true,
+      "geometry_range": [
+        675,
+        900
+      ],
+      "adopted_rows": 1422174,
+      "adopted_cells": 63096,
+      "child_vertices": 22387061,
+      "endpoint_tests": 320573562,
+      "pair_tests": 53802572,
+      "certified_unions": 10635076,
+      "failed_cells": 0
+    }
+  ],
+  "type5_verified_band": [
+    "4.51076864",
+    "4.51120708"
+  ],
+  "graft_rows": 16,
+  "uniform_noncentral_upper": "4.507214278692",
+  "runtime_s": {
+    "primary_discovery": 1267.37,
+    "lower_discovery": 578.65,
+    "length4_discovery": 1205.65,
+    "independent_full_wall": 190.46
+  },
+  "toolchain": {
+    "node": "24.22.3",
+    "python": "3.12.14",
+    "g++": "14.2.0"
+  },
+  "formalization": "Not a new Lean theorem."
+}

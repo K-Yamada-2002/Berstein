@@ -7,6 +7,7 @@ Read `docs/research-guide.md` and the latest records under `research/` before wo
 - Put new methods, changes to the meaning or soundness of the verifier, and other substantial experiments in issues or draft pull requests for the owner to review. Do not merge them automatically.
 - Keep experimental patches or explicit derived copies in this repository. Do not push submodule modifications to the upstream repository.
 - Record parameters, source commits, commands, completion status and the next unresolved question under `research/`. Avoid duplicating previous searches.
+- Maintain `docs/method-changes.md` as the cumulative record of verified techniques that differ from the pinned original proof. Record what changed, why it mattered, scope, and a proof or implementation link.
 - A nonempty bounded search or a successful finite-table check is not an interval proof. Check exact closure, root coverage, all noncentral-position bounds, and applicability of the infinite argument before recording a new inclusion.
 - Do not interpret unsuccessful searches as mathematical nonexistence. Keep candidates out of the interval figure.
 - Do not initiate paid computation, large-scale computation or automatic deployment.

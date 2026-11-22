@@ -1,0 +1,28 @@
+{
+  "status": "verified",
+  "date": "2026-11-22",
+  "upstream_pin": "3d149dc34f94e67fee0bd2a9a51642a9ba8fd537",
+  "graft_code_commit": "743f8b366addc74eea8df4e136f5a36391aca837",
+  "command": "bash research/2026-11-22-twofour/verify.sh",
+  "scope": "No new dense run; reuse the previously independently verified closed family.",
+  "mask_sha256": "d941b01198df9309b40c824ad67a9736825576cae3387e680b3769aa7243a644",
+  "geometry_sha256": "e04ef560bc3146c423ab55188ce318bf8167b3840eda1526fe8a8c6dcfa0006c",
+  "bridge": [
+    "4.51050429",
+    "4.51050436"
+  ],
+  "other_positions_upper": "4.507214278692",
+  "second_four_strictly_dominated": true,
+  "far_contexts": 6162,
+  "near_prefixes": 15765,
+  "adopted_row": {
+    "geometry": 306,
+    "signed_bin": -24,
+    "type": 22,
+    "byte": 2755286
+  },
+  "union_with_predecessors": [
+    "4.50720882",
+    "4.52"
+  ]
+}
