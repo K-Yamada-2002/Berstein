@@ -43,6 +43,52 @@
         "date": "2026-11-22",
         "code_commit": "40bab33e2b4a411f503d9686af92c5a3354fbb1d"
       }
+    },
+    {
+      "id": "pairs4-reuse-lower-20261122",
+      "lower": "4.50720882",
+      "upper": "4.51050429",
+      "date": "2026-11-22",
+      "date_kind": "verification",
+      "forbidden_words": [
+        "31313",
+        "13131",
+        "31213"
+      ],
+      "status": "verified",
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/c55c881f2ee31f49feb118b1de8927be153987ca/research/2026-11-22-reuse/README.md",
+      "source_commit": "c55c881f2ee31f49feb118b1de8927be153987ca",
+      "proof_path": "research/2026-11-22-reuse/README.md",
+      "notes": "Exact concrete graft on the unchanged independently audited family. An uncovered span between components is not a Markov gap.",
+      "verification": {
+        "report_path": "research/2026-11-22-reuse/verification.json",
+        "command": "bash research/2026-11-22-reuse/verify.sh",
+        "date": "2026-11-22",
+        "code_commit": "c55c881f2ee31f49feb118b1de8927be153987ca"
+      }
+    },
+    {
+      "id": "pairs4-reuse-upper-20261122",
+      "lower": "4.51050436",
+      "upper": "4.51125527",
+      "date": "2026-11-22",
+      "date_kind": "verification",
+      "forbidden_words": [
+        "31313",
+        "13131",
+        "31213"
+      ],
+      "status": "verified",
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/c55c881f2ee31f49feb118b1de8927be153987ca/research/2026-11-22-reuse/README.md",
+      "source_commit": "c55c881f2ee31f49feb118b1de8927be153987ca",
+      "proof_path": "research/2026-11-22-reuse/README.md",
+      "notes": "Exact concrete graft on the unchanged independently audited family. An uncovered span between components is not a Markov gap.",
+      "verification": {
+        "report_path": "research/2026-11-22-reuse/verification.json",
+        "command": "bash research/2026-11-22-reuse/verify.sh",
+        "date": "2026-11-22",
+        "code_commit": "c55c881f2ee31f49feb118b1de8927be153987ca"
+      }
     }
   ]
 }
