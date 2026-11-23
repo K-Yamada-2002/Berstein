@@ -71,6 +71,36 @@ node audit-maximal-exclusion.cjs
 node audit-maximal-membership.cjs
 ```
 
+## Exact endpoints of the five numerical leads
+
+[Erazo–Matheus–Moreira, §1.2](https://arxiv.org/html/2611.27731v1#S1.SS2) provided the five numerical locations. For each, the two rows below are the **exact endpoints of the same maximal gap in the full Lagrange and Markov spectra**. The arms use `prefix / period` read outward at a marked 3, as above. The heights shown are truncated decimals. “Other max” is an offset from the marked 3 in the bi-infinite word, positive to the right.
+
+| End | Approximate height | Left arm | Right arm | Periodic seam | Other max |
+| --- | --- | --- | --- | --- | --- |
+| 3.9453 left | 3.94529455478949628986244225… | `11212 / 21` | `2121 / 111333` | `31` | none |
+| 3.9453 right | 3.94530789355712028246814906… | `1121211 / 23` | `21211 / 331113` | `2` | none |
+| 3.95155 left | 3.95154841984004526719976044… | `112232 / 111333` | `212123112232 / 111333` | empty | 6 |
+| 3.95155 right | 3.95155075743307496190275181… | `1122321231121 / 111333` | `2121231132112 / 23` | empty | none |
+| 3.963358 left | 3.96335649326311069024336690… | `11211212 / 23` | `2111 / 111333` | empty | none |
+| 3.963358 right | 3.96336143131775081148907727… | `1121121211321 / 111333` | `2111111 / 331113` | `3` | none |
+| 3.9703953 left | 3.97038827074705113234585042… | `1231 / 12` | `31112113211321112311231121 / 111333` | `3` | none |
+| 3.9703953 right | 3.97040439029278393240875097… | `12311231121 / 111333` | `31112 / 23` | empty | none |
+| 4.0601 left | 4.06009362498727521670139009… | `13322 / 213331` | `322 / 213331` | empty | -2 |
+| 4.0601 right | 4.06011737687370893210829082… | `1332311111323112311132211132 / 213331` | `322331332311111323112311132211132 / 213331` | empty | 5 |
+
+**Exclusions.** The five original closed intervals in the table above serve as the bridges. They exhaust at depths 21, 18, 21, 21 and 19. The same attained-height reduction and signed first-deviation argument apply: the ten comparison slices force prefixes at depth 14, except the last at depth 20. The main replay checks 398 possible first deviations (two require enumerating at most two more digits on the deviating arm). Once the checked context is fully periodic, the period and parity make the list finite.
+
+**Two peaks at the 4.0601 right endpoint.** The forced central block is `3 3223 3`; write $u,v$ for the outward fractional tails outside the block. For $F(t)=(17t+56)/(58t+191)$, the heights at the two marked 3s are $3+u+F(v)$ and $3+v+F(u)$. The map $F$ is decreasing with derivative greater than −1 on [0,1]. Thus their maximum is at least $3+w+F(w)$ for $w=\max(u,v)$, and $w+F(w)$ is increasing. The signed deviations give $u,v\ge u_0$ in the comparison slice, where $u_0$ is the fractional value of the left arm in the last row. The displayed symmetric word has $u=v=u_0$, attains the bound, and no other center exceeds it. This minimizes the joint height without assuming a hypothetical witness is symmetric.
+
+**Attainment.** Use the indicated separators and append $70+6k$ period digits for periods of length 2 or 6, preserving the seam phases. The initial 70 digits leave at least 12 wholly periodic centers for every phase of each radius-29 window. All other 3-windows lie at a fixed junction. The checker bounds 578 distinct nonmaximizing 3-windows strictly below the endpoint. In the three tied cases, the infinite witness is reflection-symmetric about the midpoint of the two maxima, checked over both finite cores and one full common period beyond them. In the periodic approximants the heights at each marked maximum converge to the same endpoint; all other heights are bounded strictly below it. The periodic maxima then converge to the endpoint, proving membership in both spectra. Together with the exclusion bridges, this gives maximality. The already proved 4.080495 gap from the preprint and our three gaps near 4.0806 are separate.
+
+Reproduce:
+```sh
+node literature-maximal.cjs
+node audit-literature-exclusion.cjs
+node audit-literature-membership.cjs
+```
+
 ## Reproduction
 
 From this directory, run:
