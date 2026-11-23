@@ -42,7 +42,9 @@ and the annulus checker identify α by exact equality of their infinite
 continued-fraction words (a cyclic rotation of the period after extending
 each prefix), not by matching decimals.
 This is an upper-end research record outside the registry's [4.1, 4.52]
-target; it does not change the registry or its figure.
+target. The target registry and its overview figure remain unchanged. The
+[separate right-side figure](../../docs/right-end.svg) shows the proved interval
+and both gaps on three linear scales; gray means not classified here.
 
 ## Proof structure
 

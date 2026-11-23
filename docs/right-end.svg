@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="420" viewBox="0 0 940 420" role="img" aria-labelledby="title desc">
+<title id="title">The verified right endpoint and two neighboring gaps</title>
+<desc id="desc">Three separate linear scales. Green denotes proved inclusion in both spectra, red denotes open maximal gaps in both, and gray is not classified here.</desc>
+<rect width="940" height="420" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#233344">
+<text x="48" y="32" font-size="24" text-anchor="start" font-weight="bold">Right of 4.52: verified component and nearby gaps</text>
+<rect x="48" y="48" width="16" height="12" fill="#12836b"/>
+<text x="71" y="59" font-size="14" text-anchor="start">Proved in L ∩ M</text>
+<rect x="261" y="48" width="16" height="12" fill="#a33a3a"/>
+<text x="284" y="59" font-size="14" text-anchor="start">Open gap in both</text>
+<rect x="475" y="48" width="16" height="12" fill="#e3e7eb"/>
+<text x="498" y="59" font-size="14" text-anchor="start">Not classified here</text>
+<text x="48" y="90" font-size="16" text-anchor="start" font-weight="bold">1. Attachment from 4.52</text>
+<rect x="48" y="106" width="844" height="22" fill="#e3e7eb"/>
+<rect x="48.0" y="106" width="779.45" height="22" fill="#12836b"/>
+<rect x="827.457" y="106" width="0.097" height="22" fill="#a33a3a"/>
+<line x1="48.0" y1="128" x2="48.0" y2="133" stroke="#233344"/>
+<text x="48.0" y="149" font-size="12" text-anchor="middle">4.52</text>
+<line x1="244.279" y1="128" x2="244.279" y2="133" stroke="#233344"/>
+<text x="244.279" y="149" font-size="12" text-anchor="middle">4.5202</text>
+<line x1="440.558" y1="128" x2="440.558" y2="133" stroke="#233344"/>
+<text x="440.558" y="149" font-size="12" text-anchor="middle">4.5204</text>
+<line x1="636.837" y1="128" x2="636.837" y2="133" stroke="#233344"/>
+<text x="636.837" y="149" font-size="12" text-anchor="middle">4.5206</text>
+<line x1="833.116" y1="128" x2="833.116" y2="133" stroke="#233344"/>
+<text x="833.116" y="149" font-size="12" text-anchor="middle">4.5208</text>
+<line x1="827.45" y1="106" x2="827.45" y2="128" stroke="#233344"/>
+<text x="827.45" y="104" font-size="15" text-anchor="middle" font-weight="bold">α</text>
+<text x="48" y="178" font-size="16" text-anchor="start" font-weight="bold">2. Zoom near α (horizontal unit: 10⁻⁹ above 4.52079422)</text>
+<rect x="48" y="194" width="844" height="22" fill="#e3e7eb"/>
+<rect x="48.0" y="194" width="41.44" height="22" fill="#12836b"/>
+<rect x="89.44" y="194" width="0.552" height="22" fill="#a33a3a"/>
+<rect x="140.131" y="194" width="694.577" height="22" fill="#a33a3a"/>
+<line x1="48.0" y1="216" x2="48.0" y2="221" stroke="#233344"/>
+<text x="48.0" y="237" font-size="12" text-anchor="middle">0</text>
+<line x1="188.667" y1="216" x2="188.667" y2="221" stroke="#233344"/>
+<text x="188.667" y="237" font-size="12" text-anchor="middle">20</text>
+<line x1="329.333" y1="216" x2="329.333" y2="221" stroke="#233344"/>
+<text x="329.333" y="237" font-size="12" text-anchor="middle">40</text>
+<line x1="470.0" y1="216" x2="470.0" y2="221" stroke="#233344"/>
+<text x="470.0" y="237" font-size="12" text-anchor="middle">60</text>
+<line x1="610.667" y1="216" x2="610.667" y2="221" stroke="#233344"/>
+<text x="610.667" y="237" font-size="12" text-anchor="middle">80</text>
+<line x1="751.333" y1="216" x2="751.333" y2="221" stroke="#233344"/>
+<text x="751.333" y="237" font-size="12" text-anchor="middle">100</text>
+<line x1="892.0" y1="216" x2="892.0" y2="221" stroke="#233344"/>
+<text x="892.0" y="237" font-size="12" text-anchor="middle">120</text>
+<line x1="89.44" y1="194" x2="89.44" y2="216" stroke="#233344"/>
+<text x="89.44" y="192" font-size="15" text-anchor="middle" font-weight="bold">α</text>
+<line x1="140.131" y1="194" x2="140.131" y2="216" stroke="#233344"/>
+<text x="140.131" y="192" font-size="15" text-anchor="middle" font-weight="bold">γ</text>
+<line x1="834.708" y1="194" x2="834.708" y2="216" stroke="#233344"/>
+<text x="834.708" y="192" font-size="15" text-anchor="middle" font-weight="bold">δ</text>
+<text x="487.419" y="210" font-size="13" fill="white" text-anchor="middle">Gap 2</text>
+<text x="48" y="266" font-size="16" text-anchor="start" font-weight="bold">3. Zoom on Gap 1 (horizontal unit: 10⁻¹¹ above 4.52079422588)</text>
+<rect x="48" y="282" width="844" height="22" fill="#e3e7eb"/>
+<rect x="48.0" y="282" width="92.083" height="22" fill="#12836b"/>
+<rect x="140.083" y="282" width="601.925" height="22" fill="#a33a3a"/>
+<line x1="48.0" y1="304" x2="48.0" y2="309" stroke="#233344"/>
+<text x="48.0" y="325" font-size="12" text-anchor="middle">0</text>
+<line x1="201.455" y1="304" x2="201.455" y2="309" stroke="#233344"/>
+<text x="201.455" y="325" font-size="12" text-anchor="middle">2</text>
+<line x1="354.909" y1="304" x2="354.909" y2="309" stroke="#233344"/>
+<text x="354.909" y="325" font-size="12" text-anchor="middle">4</text>
+<line x1="508.364" y1="304" x2="508.364" y2="309" stroke="#233344"/>
+<text x="508.364" y="325" font-size="12" text-anchor="middle">6</text>
+<line x1="661.818" y1="304" x2="661.818" y2="309" stroke="#233344"/>
+<text x="661.818" y="325" font-size="12" text-anchor="middle">8</text>
+<line x1="815.273" y1="304" x2="815.273" y2="309" stroke="#233344"/>
+<text x="815.273" y="325" font-size="12" text-anchor="middle">10</text>
+<line x1="140.083" y1="282" x2="140.083" y2="304" stroke="#233344"/>
+<text x="140.083" y="280" font-size="15" text-anchor="middle" font-weight="bold">α</text>
+<line x1="742.008" y1="282" x2="742.008" y2="304" stroke="#233344"/>
+<text x="742.008" y="280" font-size="15" text-anchor="middle" font-weight="bold">β</text>
+<text x="441.046" y="298" font-size="13" fill="white" text-anchor="middle">Gap 1</text>
+<text x="48" y="349" font-size="13" text-anchor="start">α ≈ 4.520794225892001378  ·  β ≈ 4.520794225970451307</text>
+<text x="48" y="370" font-size="13" text-anchor="start">γ ≈ 4.520794233099151214  ·  δ ≈ 4.520794331854238756</text>
+<text x="48" y="399" font-size="13" text-anchor="start">The gaps are (α, β) and (γ, δ); all labeled endpoints belong to both spectra. Each panel has its own linear scale.</text>
+</g>
+</svg>

@@ -1,0 +1,12 @@
+{
+  "base_commit": "684ff320c97b936ec65e2e8f514d4ca5618c2225",
+  "source": "research/2026-11-23-right-of-452/README.md",
+  "interval": ["4.52", "alpha"],
+  "gaps": [["alpha", "beta"], ["gamma", "delta"]],
+  "endpoints": {
+    "alpha": {"center": 3, "tails": [["1212133213121313111", "313121313111"], ["1312123313121313111", "313121313111"]], "checker": "earlier-maximal-gap.mjs"},
+    "beta": {"center": 3, "tails": [["1212133213134443113", "131213131113"], ["1312123313123131213", "131113131213"]], "checker": "earlier-maximal-gap.mjs"},
+    "gamma": {"center": 3, "tails": [["121213321313121213131211", "131312131311"], ["1312123313121313111", "313121313111"]], "checker": "maximal-gap.mjs"},
+    "delta": {"center": 3, "tails": [["1212133331312131311", "131312131311"], ["1312123331312131311", "131312131311"]], "checker": "maximal-gap.mjs"}
+  }
+}
