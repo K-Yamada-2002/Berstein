@@ -112,6 +112,31 @@
         "date": "2026-11-22",
         "code_commit": "743f8b366addc74eea8df4e136f5a36391aca837"
       }
+    },
+    {
+      "id": "selective-seven-20261123",
+      "lower": "4.50527928",
+      "upper": "4.50963520",
+      "date": "2026-11-23",
+      "date_kind": "verification",
+      "forbidden_words": [
+        "31313",
+        "13131",
+        "31213",
+        "1212131",
+        "1312121"
+      ],
+      "status": "verified",
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/435e18fcdb8cc7cb55bd187ef22806529ad50be1/research/2026-11-23-selective-seven/README.md",
+      "source_commit": "435e18fcdb8cc7cb55bd187ef22806529ad50be1",
+      "proof_path": "research/2026-11-23-selective-seven/README.md",
+      "notes": "Fixed radius-25 noncentral proof and independently audited 11,828,080-row selective-seven closed family. The verified interval overlaps the earlier connected interval.",
+      "verification": {
+        "report_path": "research/2026-11-23-selective-seven/verification.json",
+        "command": "bash research/2026-11-23-selective-seven/verify.sh",
+        "date": "2026-11-23",
+        "code_commit": "435e18fcdb8cc7cb55bd187ef22806529ad50be1"
+      }
     }
   ]
 }
