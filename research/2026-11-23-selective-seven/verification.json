@@ -1,0 +1,294 @@
+{
+  "verified": true,
+  "geometries": 1936,
+  "missing_geometry_ranges": [],
+  "adopted_rows": 11828080,
+  "failed_cells": 0,
+  "independent_shards": [
+    {
+      "geometry_range": [
+        0,
+        330
+      ],
+      "requested_range": [
+        0,
+        484
+      ],
+      "adopted_rows": 1989559,
+      "failed_cells": 0,
+      "final_record": null,
+      "last_progress": {
+        "geometry_finished": 329,
+        "rows": 1989559,
+        "vertices": 38976649,
+        "pair_tests": 174682356,
+        "failures": 0,
+        "seconds": 545.594
+      },
+      "source_log": "shard-0.log",
+      "source_log_sha256": "eec3f028f302aa1a4591cc922da735f9747396632b0a89652cd7d1c9505ebffc"
+    },
+    {
+      "geometry_range": [
+        330,
+        484
+      ],
+      "requested_range": [
+        330,
+        484
+      ],
+      "adopted_rows": 960873,
+      "failed_cells": 0,
+      "final_record": {
+        "passed": true,
+        "geometry_range": [
+          330,
+          484
+        ],
+        "adopted_rows": 960873,
+        "adopted_cells": 43102,
+        "child_vertices": 18853076,
+        "endpoint_tests": 312361543,
+        "pair_tests": 73781010,
+        "certified_unions": 8010389,
+        "failed_cells": 0
+      },
+      "last_progress": {
+        "geometry_finished": 483,
+        "rows": 960873,
+        "vertices": 18853076,
+        "pair_tests": 73781010,
+        "failures": 0,
+        "seconds": 160.62
+      },
+      "source_log": "resume-330.log",
+      "source_log_sha256": "b1d91c8b239a9e716ed7a09b776279406b410e8869155cbd07dc0df969103d24"
+    },
+    {
+      "geometry_range": [
+        484,
+        968
+      ],
+      "requested_range": [
+        484,
+        968
+      ],
+      "adopted_rows": 2805179,
+      "failed_cells": 0,
+      "final_record": {
+        "passed": true,
+        "geometry_range": [
+          484,
+          968
+        ],
+        "adopted_rows": 2805179,
+        "adopted_cells": 135595,
+        "child_vertices": 53075886,
+        "endpoint_tests": 913658207,
+        "pair_tests": 232157301,
+        "certified_unions": 23536830,
+        "failed_cells": 0
+      },
+      "last_progress": {
+        "geometry_finished": 967,
+        "rows": 2805179,
+        "vertices": 53075886,
+        "pair_tests": 232157301,
+        "failures": 0,
+        "seconds": 497.847
+      },
+      "source_log": "shard-1.log",
+      "source_log_sha256": "36eb4abdd94530ba38222625ef26767bf87b9cd802e076292abc961b0cb6385e"
+    },
+    {
+      "geometry_range": [
+        968,
+        1298
+      ],
+      "requested_range": [
+        968,
+        1452
+      ],
+      "adopted_rows": 2060372,
+      "failed_cells": 0,
+      "final_record": null,
+      "last_progress": {
+        "geometry_finished": 1297,
+        "rows": 2060372,
+        "vertices": 40168809,
+        "pair_tests": 166161011,
+        "failures": 0,
+        "seconds": 548.369
+      },
+      "source_log": "shard-2.log",
+      "source_log_sha256": "2cbc9435266c4c0d81f6683c05606171a9ec24a08cde22436dda52c37f74cc32"
+    },
+    {
+      "geometry_range": [
+        1298,
+        1452
+      ],
+      "requested_range": [
+        1298,
+        1452
+      ],
+      "adopted_rows": 943272,
+      "failed_cells": 0,
+      "final_record": {
+        "passed": true,
+        "geometry_range": [
+          1298,
+          1452
+        ],
+        "adopted_rows": 943272,
+        "adopted_cells": 43267,
+        "child_vertices": 17114186,
+        "endpoint_tests": 266610133,
+        "pair_tests": 56737558,
+        "certified_unions": 7754085,
+        "failed_cells": 0
+      },
+      "last_progress": {
+        "geometry_finished": 1451,
+        "rows": 943272,
+        "vertices": 17114186,
+        "pair_tests": 56737558,
+        "failures": 0,
+        "seconds": 133.537
+      },
+      "source_log": "resume-1298.log",
+      "source_log_sha256": "696103ab3fd48a5bd2c20b5616c9dac6bdc2590ac7b8652e8b07a046c9f68aa3"
+    },
+    {
+      "geometry_range": [
+        1452,
+        1892
+      ],
+      "requested_range": [
+        1452,
+        1936
+      ],
+      "adopted_rows": 2785352,
+      "failed_cells": 0,
+      "final_record": null,
+      "last_progress": {
+        "geometry_finished": 1891,
+        "rows": 2785352,
+        "vertices": 57123348,
+        "pair_tests": 256720860,
+        "failures": 0,
+        "seconds": 563.112
+      },
+      "source_log": "shard-3.log",
+      "source_log_sha256": "a1b9fd7c4775a10350ae4e81838621dbce38aaf787eea269205cbf541d6ec5e4"
+    },
+    {
+      "geometry_range": [
+        1892,
+        1936
+      ],
+      "requested_range": [
+        1892,
+        1936
+      ],
+      "adopted_rows": 283473,
+      "failed_cells": 0,
+      "final_record": {
+        "passed": true,
+        "geometry_range": [
+          1892,
+          1936
+        ],
+        "adopted_rows": 283473,
+        "adopted_cells": 12341,
+        "child_vertices": 5797442,
+        "endpoint_tests": 95633965,
+        "pair_tests": 21856358,
+        "certified_unions": 2545085,
+        "failed_cells": 0
+      },
+      "last_progress": {
+        "geometry_finished": 1935,
+        "rows": 283473,
+        "vertices": 5797442,
+        "pair_tests": 21856358,
+        "failures": 0,
+        "seconds": 46.0591
+      },
+      "source_log": "resume-1892.log",
+      "source_log_sha256": "ac9d7e95dffe7ed75b147554946887a4712d131544c1536cf52893c3fcdf1372"
+    }
+  ],
+  "interval": [
+    "4.50527928",
+    "4.50963520"
+  ],
+  "upstream_commit": "3d149dc34f94e67fee0bd2a9a51642a9ba8fd537",
+  "dat_sha256": "94c82399b9ac687f9c05264cee5f43214bdb4b0fa9c4261887ae9328b70c8830",
+  "metadata_sha256": "08f1f2f0c71dbdeaad9034ea2e8880143050a07d8f08f2df51c497985b37249d",
+  "mask_sha256": "ff6532b136a793792a42e6768289ab3161f752b413f698a44606c286582b59cd",
+  "mask_slots": 17408512,
+  "closure_round": 38,
+  "input_semantics": {
+    "passed": true,
+    "transitions": 12354,
+    "endpoint_alias_checks": 8868,
+    "constant_groups": 116,
+    "language": "31313,13131,31213,1212131,1312121",
+    "radicand": 16770,
+    "key_mode": "full-proper-prefix",
+    "state_keys": 44,
+    "legal_histories": 9467,
+    "root_geometry": 990,
+    "root_bin": -26,
+    "root": 278304
+  },
+  "noncentral_upper": "4.505279273840648",
+  "root": {
+    "used_types": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "exact_joined_band_knots": [
+      [
+        1,
+        31
+      ]
+    ],
+    "conditional_inward_intervals": [
+      [
+        "4.50527928",
+        "4.50963520"
+      ]
+    ],
+    "mask_sha256": "ff6532b136a793792a42e6768289ab3161f752b413f698a44606c286582b59cd",
+    "requires_separate_closure_audit": true
+  }
+}
