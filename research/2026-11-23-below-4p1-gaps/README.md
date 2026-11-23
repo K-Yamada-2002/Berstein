@@ -113,3 +113,7 @@ python3 -B -S audit.py
 The first replay uses exact integer cross products and direct backward continued fractions, without identifying reversals. The independent Python replay uses transfer matrices, outward rounding on a 10⁻¹⁸ grid, and checks one representative of each reversal pair. Both check all nine exclusions and all three separating brackets. Neither relies on floating point, search heuristics, generated masks, or the interval-cover verifier.
 
 Base repository commit: `510379bcd6bc85128e530875a399e4c0db44acaf`. No change to the upstream source, conjecture registry, or overview figure.
+
+## Exterior local dimension
+
+[All 18 endpoints of the nine lower gaps have exterior local spectral dimension 1](local-dimension.md), including the separate 4.080495 gap of Erazo–Matheus–Moreira. This is not a statement about boundary dimension or interior.
