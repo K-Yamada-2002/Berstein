@@ -23,14 +23,9 @@ The positive right attachment, finite grafts and annuli use ternary roots and ta
 ## Replay
 
 From the repository root:
-```
-base=research/2026-11-22-length4
-new=research/2026-11-25-ternary-bridge
-work=$(mktemp -d)
-python3 -B -S "$base/unpack.py" "$base/adopted.bits.xz.b64" "$work/adopted.bin"
-node "$new/bridge.mjs" "$work/adopted.bin"
-node research/2026-11-22-reuse/verify-noncentral.cjs 1212
-rm -r "$work"
+
+```sh
+bash research/2026-11-25-ternary-bridge/verify.sh
 ```
 
-The bridge replay hashes the full 8,092,800-byte immutable mask and verifies the 19 actual row addresses and the new all-scale inequalities. Independent replay matched the 5,851,660 adopted bytes and the pinned off-center bound. For a fresh dense closure replay run the unchanged length-four verifier separately; this bridge checker does not redo closure or constitute a Lean proof.
+The replay regenerates the pinned DAT and metadata, hashes the full 8,092,800-byte mask, reruns the original noncentral bound, and verifies all 19 row addresses and all-scale inequalities. The component commands passed in a separate run; the combined wrapper was syntax-checked. Wrong-address and wrong-bin controls were rejected. For a fresh dense closure replay run the unchanged length-four verifier separately; this bridge checker does not redo closure or constitute a Lean proof.
