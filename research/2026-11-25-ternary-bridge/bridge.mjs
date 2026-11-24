@@ -1,6 +1,8 @@
 import { readFileSync } from "node:fs";
 import { createHash } from "node:crypto";
-const data = readFileSync(process.argv[2]);
+if(process.argv.length!==4)throw Error("usage: node bridge.mjs MASK METADATA");
+const data = readFileSync(process.argv[2]==="-" ? 0 : process.argv[2]);
+const meta=JSON.parse(readFileSync(process.argv[3],"utf8"));
 if (data.length !== 8092800 ||
     createHash("sha256").update(data).digest("hex") !== "d941b01198df9309b40c824ad67a9736825576cae3387e680b3769aa7243a644") {
   throw Error("Unexpected unpacked certificate");
@@ -24,8 +26,18 @@ const eigen=M(A(C(11),M(C(3),sqrt)),C(1,2)),rho=I(M(eigen,eigen));
 const bans=["31313","13131","31213"],ps=[...new Set(bans.flatMap(w=>Array.from({length:w.length},(_,i)=>w.slice(0,i))))].sort((a,b)=>b.length-a.length);
 const legal=w=>!bans.some(b=>w.includes(b));const suffix=w=>ps.find(s=>w.endsWith(s));
 const key=w=>suffix(w).length+":"+w.length%2+":"+w.slice(-2);
+if (bans.some(w=>w.startsWith("2")||w.endsWith("2")||w.includes("22")||w.includes("33"))) throw Error("separator or insertion hypothesis");
 let words=[""];const ks=new Set;for(let j=1;j<=5;j++){words=words.flatMap(w=>[..."123"].map(c=>w+c)).filter(legal);if(j>=2)for(const w of words)ks.add(key(w));}
 const km=new Map([...ks].sort().map((s,i)=>[s,i]));
+if(km.size!==30||meta.language!==bans.join(",")||meta.base!=="51/50"||meta.low!==-140||meta.high!==140||meta.grid!==32||JSON.stringify([...km.keys()])!==JSON.stringify(meta.keys.map(([a,b,w])=>a+":"+b+":"+w.join("")))) throw Error("geometry metadata");
+for(let j=0;j<32;j++){
+ const actual=meta.bands[j];
+ if(!actual||actual.length!==2)throw Error("band missing");
+ for(let i=0;i<2;i++){
+  const expected=j===0?Q(i):Q(j+(i?1:-1),32n);
+  if(cmp(Q(...actual[i].split("/")),expected)!==0n)throw Error("band "+j);
+ }
+}
 const mat=w=>[...w].reduce(([a,b,c,d],digit)=>[b,a+BigInt(digit)*b,d,c+BigInt(digit)*d],[1n,0n,0n,1n]);
 function point([a,b,c,d],x){return mul(add(mul(Q(a),x),Q(b)),inv(add(mul(Q(c),x),Q(d))));}
 function apply(m,x){const a=point(m,x[0]),b=point(m,x[1]);return [lo(a,b),hi(a,b)];}
@@ -44,6 +56,7 @@ function params(w){
  return out;
 }
 function prep([l,r,g,b,t,off]){
+ if(!l.startsWith("1212")||!r.startsWith("1311")||t<0||t>31||b< -140||b>140)throw Error("root or row range");
  const left=params(l),right=params(r);
  if(g!==30*km.get(key(l))+km.get(key(r))||off!==(g*281+b+140)*32+t||data[off]!==1)throw Error("bit "+l);
  return {l,r,left,right,b,kn:[t===0?0:t-1,t===0?32:t+1]};
@@ -61,7 +74,7 @@ function certbins(rows){
  let tight=Infinity;
  for(const row of rows)for(const T of [C(0),C(1)]){
   const v=D(den(row.left[0],T),den(row.right[0],T)), sq=M(v,v);
-  if(cmp(sq[0],power(row.b))<0n||cmp(sq[1],power(row.b+1))>0n)throw Error("bin "+row.l);
+  if(cmp(sq[0],power(row.b))<=0n||cmp(sq[1],power(row.b+1))>=0n)throw Error("bin "+row.l);
   tight=Math.min(tight,num(add(sq[0],neg(power(row.b)))),num(add(power(row.b+1),neg(sq[1]))));
  }
  return tight;
@@ -90,5 +103,5 @@ const center=A(C(3),A(apply(mat("1212"),p),apply(mat("1311"),p)));
 const l0=A(center,value(L[0],0,C(1))),r0=A(center,value(R.at(-1),1,C(1)));
 if(cmp(l0[1],Q(451050429n,100000000n))>=0n||cmp(r0[0],Q(451050436n,100000000n))<=0n)throw Error("outer endpoints");
 const decimal=([a,b],digits=30n)=>{const scale=10n**digits,v=a*scale/b;const x=String(v).padStart(Number(digits)+1,"0");return x.slice(0,-Number(digits))+"."+x.slice(-Number(digits));};
-console.log({ center:center.map(v=>decimal(v)), rho:rho.map(v=>decimal(v)),
-  l0:l0.map(v=>decimal(v)), r0:r0.map(v=>decimal(v)), lowest, binSlack, splits });
+console.log(JSON.stringify({ passed:true, rows:L.length+R.length, center:center.map(v=>decimal(v)), rho:rho.map(v=>decimal(v)),
+  l0:l0.map(v=>decimal(v)), r0:r0.map(v=>decimal(v)), lowest, binSlack, splits },null,2));
