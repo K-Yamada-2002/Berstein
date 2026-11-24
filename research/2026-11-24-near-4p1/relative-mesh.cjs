@@ -87,7 +87,7 @@ function value(w,side){
  return cache.get(key);
 }
 
-function certifyBand(rows,sign){
+function certifyBand(rows,sign,limit=10109n){
  const byLower=(x,y)=>x[0]<y[0]?-1:x[0]>y[0]?1:0;
  const rowBounds=[];
  for(const [w,z] of rows){
@@ -114,7 +114,7 @@ function certifyBand(rows,sign){
  const worst=ceil(near*distortionHigh[1],distortionLow[0]);
  assert(worst*250n<253n*S,"old relative gap bound");
  const boundPositive=ceil(near*fineRatio,S),bound=bound0>boundPositive?bound0:boundPositive;
- assert(bound*10000n<10109n*S,"relative gap bound 1.09 percent");
+ assert(bound*10000n<limit*S,"relative gap bound");
 
  const first=points[0],last=points.at(-1);
  assert(last[0]*distortionLow[0]>S*rat(1n,10000000n)[1],"outer reach");
@@ -367,5 +367,18 @@ mKqSpmKipKrKmyqSpXKpSpWKqKlVKmKmSpKkqfKmsqVKlSpcqWKlSpbKtSqlKvKqKsqlKqKqSqYqlSqi
 K5KlitSpVK1ypYrUqXKlUq1KmSrivyq8r8qrKyorkqlytSqitcqlK9KvK9KtSmSlVKaSlWKaKVVKbylVcpbKWSlkpZKUpSlyllKX
 KWKVUpVspVKVSlVKVUpXKVlKVilZKWKVUpZ8pVeinymlyn3ymtXKZSm8p8plspoppA
 `,1375);
-const answer={bulk:certifyBulk(),bands:[certifyBand(minus,-1),certifyBand(plus,1)]};
-console.log(JSON.stringify(answer,null,2));
+
+function checkBoth(rows,limit) {
+ assert(Array.isArray(rows)&&rows.length===2&&rows.every(xs=>Array.isArray(xs)&&xs.length>1),
+   "invalid paired seed data");
+ return {bulk:certifyBulk(),bands:[certifyBand(rows[0],-1,limit),certifyBand(rows[1],1,limit)]};
+}
+if(require.main===module){
+ const fs=require("node:fs"),zlib=require("node:zlib");
+ if(process.argv.length===2) console.log(JSON.stringify(checkBoth([minus,plus],10109n),null,2));
+ else if(process.argv.length===3 && process.argv[2]==="--refined"){
+  const loaded=JSON.parse(zlib.gunzipSync(fs.readFileSync(__dirname+"/relative-mesh-refined.json.gz")));
+  console.log(JSON.stringify(checkBoth(loaded,10032n),null,2));
+ } else throw Error("usage: node relative-mesh.cjs [--refined]");
+}
+module.exports={P,Q,U,V,leftGuard,rightGuard,legal,certifyBand,minus,plus};
