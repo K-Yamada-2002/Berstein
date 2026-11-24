@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-24",
+  "interval": [
+    "sqrt(20)",
+    "4.50929088"
+  ],
+  "analytic_scope": "all-position bounds and periodic approximation, sqrt20 exact boundary",
+  "closure_round": 44,
+  "discovery_resume_wall_s": 949.134,
+  "verification_wall_s": 118,
+  "geometry_shards": [
+    {
+      "passed": true,
+      "geometry_range": [
+        0,
+        81
+      ],
+      "adopted_rows": 524593,
+      "adopted_cells": 22761,
+      "child_vertices": 9714575,
+      "endpoint_tests": 139875129,
+      "pair_tests": 25236140,
+      "certified_unions": 4206565,
+      "failed_cells": 0
+    },
+    {
+      "passed": true,
+      "geometry_range": [
+        81,
+        162
+      ],
+      "adopted_rows": 527186,
+      "adopted_cells": 22761,
+      "child_vertices": 10806634,
+      "endpoint_tests": 168994819,
+      "pair_tests": 35953413,
+      "certified_unions": 4448915,
+      "failed_cells": 0
+    },
+    {
+      "passed": true,
+      "geometry_range": [
+        162,
+        243
+      ],
+      "adopted_rows": 539768,
+      "adopted_cells": 22761,
+      "child_vertices": 11351305,
+      "endpoint_tests": 177587497,
+      "pair_tests": 39537496,
+      "certified_unions": 4560586,
+      "failed_cells": 0
+    },
+    {
+      "passed": true,
+      "geometry_range": [
+        243,
+        324
+      ],
+      "adopted_rows": 540105,
+      "adopted_cells": 22761,
+      "child_vertices": 11544161,
+      "endpoint_tests": 206999651,
+      "pair_tests": 54106762,
+      "certified_unions": 4656649,
+      "failed_cells": 0
+    }
+  ]
+}
