@@ -137,6 +137,27 @@
         "date": "2026-11-23",
         "code_commit": "435e18fcdb8cc7cb55bd187ef22806529ad50be1"
       }
+    },
+    {
+      "id": "short313-sqrt20-20261124",
+      "lower": "4.47213595499959",
+      "upper": "4.50929088",
+      "date": "2026-11-24",
+      "date_kind": "verification",
+      "forbidden_words": [
+        "313"
+      ],
+      "status": "verified",
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/2f4ba0f8ad33b3463cd51121d727cbe4fdb68f7c/research/2026-11-24-short313-sqrt20/README.md",
+      "source_commit": "2f4ba0f8ad33b3463cd51121d727cbe4fdb68f7c",
+      "proof_path": "research/2026-11-24-short313-sqrt20/README.md",
+      "notes": "The exact verified lower endpoint is sqrt(20), not the true component endpoint. This registry stores the inward rational 4.47213595499959, as the rendering schema accepts exact rational or decimal strings only. A central 313 may occur across the fixed marked root; the tail ban and defect-aware cap apply separately.",
+      "verification": {
+        "report_path": "research/2026-11-24-short313-sqrt20/verification.json",
+        "command": "bash research/2026-11-24-short313-sqrt20/verify.sh",
+        "date": "2026-11-24",
+        "code_commit": "2f4ba0f8ad33b3463cd51121d727cbe4fdb68f7c"
+      }
     }
   ]
 }
