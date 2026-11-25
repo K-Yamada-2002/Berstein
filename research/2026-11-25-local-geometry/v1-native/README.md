@@ -125,7 +125,7 @@ correlated. No fixed family has been obtained. Prioritize the only
 real donor g5572/+9 and local descendant support; do not spend
 another cold W8 or coarse W17 run without a changed invariant.
 
-The latest bounded-run counts and resumability limits are recorded separately.
+See [bounded runs and continuation](bounded-runs.md) for the final checkpoints and physical candidate bits.
 
 ## Replay
 
