@@ -118,3 +118,10 @@ locally balanced outward split, hull divisions supply only outer
 tests. Longer guarded moves need independent transfer and a fixed
 family. No registry, figure, pinned upstream or solver trust boundary
 was changed.
+
+## Follow-up checks
+
+- Chart W17 for the original A/B has 758 states and 592 live, vs W9's 449 and 335. A concrete eventually periodic exact 4.1 witness admitted by W17 and rejected by W9 checks with `python3 verify-w17-anchor.py`. Its conjunction uses the dominance and seam checks in `audit-guard.py`. Both charts for the alternate A′/B′ exclude the exact 4.1 hit (three states all removed), so use A′/B′ deliberately for a negative-side patch rather than a return at the exact height.
+- The 39 necessary words compiled by the complete exact-fiber proof are also necessary for arbitrary centered heights ≤4.10001: the smallest checked lower-height excess over 4.1 is 8344459/652091608110 > 10e-6. For reusing this input above 4.1, the auxiliary forbidden-word test itself persists, not the exact Möbius chart at a different height.
+- The midpoint-only numerical control `POINT=1 WORDS=9 ./tile 4 3 64 1.06 32 3.5 0 1` still has all three root tiles after round 18, unlike the robust-box approximation (empty round 16). This is not an optimistic *mathematical upper bound*: a midpoint representative can reround the parameters at every transition and need not trace any true path. It shows which abstraction changes the diagnostic, not a closed physical family.
+- A correlated-overlap experiment is available with CHAIN=1. After multiplying each normalized endpoint by 1+rho, two child intervals whose robust endpoint enclosures overlap at both rho endpoints overlap at every intermediate rho. The code forms connected chains and takes an interval common to the chain union. This retains some overlaps discarded by intersecting over rho independently for every arc. Calibrate against the certified 313 length-4 case before using it to steer additional 4.1 runs.
