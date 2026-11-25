@@ -131,3 +131,7 @@ At [4.1 ± 2e-10], the 39 necessary words and all specified competitor lower bou
 The point-only W9 graph subsequently died at r31 (702 s). The exact shared-ratio chain arithmetic is available in `sparse-audit-chain.py`; `--self-test` checks a two-arc overlap lost in the independent-corner version, and the deliberately nonclosed root remains rejected. This optional overlap test is not a closed certificate in either language.
 
 **End of the matched positive-control trial.** On `{313}`, K=2, 64 tiles, width-ratio pitch 1.04, total move length at most four, decorrelated depletion ended at r28 (223 s) and correlated chaining at r33 (525 s). This is a gain in the prototype's survival time, not recovery of the real V1 certificate. Stop these settings instead of repeating them. First bind a known-positive V1 row to width coordinates while preserving equal endpoints and the shape/ratio correlation. Then choose a narrow off-exact W17 target, not merely a chart at the single height.
+
+## 22 JST follow-up
+
+[Alias-preserving V1 diagnostics](v1-native/README.md): the positive control passed with all 2,131,652 old rows; narrower physical tests distinguish the W8 donor loss from W17 ratio-bin loss. The verified mathematical results are on their own PRs. This branch remains a draft.
