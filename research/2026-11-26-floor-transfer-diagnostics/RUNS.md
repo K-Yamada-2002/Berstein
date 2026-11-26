@@ -21,7 +21,7 @@ do not establish any statement of mathematical impossibility.
   per-row superset. Do not start another identical all-ones run.
 - Nominal lift of the old fixed 313 proof has 26 sides for seven
   and 34 for eleven; it preserves the old exact dyadic side
-  coordinate data. Seven eventually lost its useful chain.
+  coordinate data. Seven eventually lost its useful chain and ended empty.
   Eleven has the most useful frozen legacy starter for continuation.
 - The five-ban arbitrary derivative reference pilot was capped at
   850 s, completing r3 at 766.569 s with 8,615,065 rows. Actual
@@ -57,3 +57,38 @@ all ones, e.g.:
 
 Round numbers after resume are local. Separate simultaneous wall
 times are not added to obtain effort. No paid compute used.
+
+## Exact follow-up checks on the eleven candidates
+
+Both physical censuses provisionally connect 4.47197 to an
+already known part of the interval. The last checked legacy
+pair uses (1332,1221) at g276/k104/type29 and (1333,1221) at
+g752/k137/type22; they overlap strictly. For the newer
+geometry, a preliminary chain uses (13331,12211),
+(13322,12211), and (13321,12211). Raw independent rational
+caps ≤4.47197 are checked on all five listed fixed pairs.
+Read **pinned-checks.json** for the pinned auditor outputs, on
+identified intermediate and terminal masks. They exhibit actual
+candidate-table closure failures, not just search heuristics.
+Native g244 had no failing cell in its slice; other slices did.
+None independently verifies dependencies outside its slice.
+
+Seven ended empty in its native geometry at absolute r41
+and in its nominal lift at r27. This is a statement about
+these menus and candidate geometry, not about the language's
+true sumset. The 486-pair fork was not run to completion.
+The native eleven process was killed during an intermediate
+continuation (reason not established); the last atomic mask
+was resumed without regenerating its input. Later summaries
+must not treat the killed partial iteration as complete.
+
+To resume one of the two archived masks, extract it with the
+advertised SHA-256 of the *unpacked* bytes:
+
+    python3 pack.py unpack /path/to/eleven.mask.xz.b64 eleven.mask.bin <mask_sha256>
+    V1_WORKERS=4 timeout 1200 ./search-fast eleven.dat result --resume eleven.mask.bin --round-limit 40
+
+Use lift11 instead of eleven for the legacy dataset. Start
+with the existing mask and reserve independent full audit
+for a candidate that appears post-fixed, not a long cold
+restart of either seven run.
