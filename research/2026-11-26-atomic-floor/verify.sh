@@ -3,7 +3,7 @@ set -euo pipefail
 here=$(cd -- "$(dirname -- "$0")" && pwd)
 old=$(cd -- "$here/../.." && pwd)
 mode=${1:-}
-case "$mode" in "") source=audit.cpp;; --sweep) source=audit-sweep.cpp;; *) exit 2;; esac
+case "$mode" in "") source=audit-direct.cpp;; --plain) source=audit.cpp;; --sweep) source=audit-sweep.cpp;; *) exit 2;; esac
 python3 -B "$old/scripts/check_upstream.py"
 work=$(mktemp -d)
 trap 'rm -rf -- "$work"' EXIT
