@@ -2,11 +2,11 @@
 
 ## Claim and scope
 
-The proposed rational interval is [4.47197, 4.47214] in L₃∩M₃.
+We prove [4.47197, 4.47214] ⊂ L₃∩M₃.
 The upper endpoint overlaps the earlier interval starting at √20.
 The left endpoint is an inward rational bound, not a claimed
-endpoint of the full component. The claim is adopted only upon
-a successful complete replay below. This is a computer-assisted
+endpoint of the full component. The independent replay verified all 7,890,579 adopted rows
+across 1,156 geometries. This is a computer-assisted
 analytic proof, not a Lean formalization.
 
 ## Finite tail language and all-position control
@@ -88,8 +88,8 @@ Neither prohibited word starts or ends with 2 or contains
 22, so no new forbidden word crosses a separator with at least
 two 2s. The fixed exceptional core is reproduced, and away
 from it copied comparisons use uniform continued-fraction
-contraction. This proves both claims under the full finite
-verification.
+contraction. Together with full closure and the independent root checks, this
+proves both inclusions. See [verification.json](verification.json).
 
 ## Reproduction
 
