@@ -1,0 +1,423 @@
+{
+  "status": "verified",
+  "interval": [
+    "4.47197",
+    "4.47214"
+  ],
+  "spectra": [
+    "L_3",
+    "M_3"
+  ],
+  "applies_to_unrestricted_spectra": true,
+  "pinned_upstream": "3d149dc34f94e67fee0bd2a9a51642a9ba8fd537",
+  "input_sha256": "8beb661b678ad2d1a08be9a541a5127cf03b9541bd30665414c67d7ba04f2b80",
+  "mask_sha256": "a0e5ff07122e273c5a6b838f144e1d56556c581234e0296a3ecd277a959bb976",
+  "adopted_rows": 7890579,
+  "geometry_count": 1156,
+  "input_semantics": {
+    "transitions": 6466,
+    "aliases": 4556,
+    "concrete_chain_exact_shape": 7,
+    "states": 34,
+    "pairs": 12677,
+    "tags": 105,
+    "bindings": 2
+  },
+  "physical_root_check": {
+    "root_rows": 7,
+    "interval": [
+      "4.47197",
+      "4.47214"
+    ],
+    "joins": "exact rational",
+    "mask_bytes": 10394752,
+    "pinned_old_overlap": true
+  },
+  "all_position_guard": [
+    {
+      "root": [
+        "13331",
+        "12211"
+      ],
+      "radius": 16,
+      "cap_numerator": "4471970000000000",
+      "cap_denominator": 1000000000000000,
+      "nodes": 20426890,
+      "near_tests": 2754419
+    },
+    {
+      "root": [
+        "13322",
+        "12211"
+      ],
+      "radius": 16,
+      "cap_numerator": "4471970000000000",
+      "cap_denominator": 1000000000000000,
+      "nodes": 23561631,
+      "near_tests": 3257305
+    },
+    {
+      "root": [
+        "13321",
+        "12211"
+      ],
+      "radius": 16,
+      "cap_numerator": "4471970000000000",
+      "cap_denominator": 1000000000000000,
+      "nodes": 23561378,
+      "near_tests": 3257266
+    },
+    {
+      "root": [
+        "133211",
+        "12211"
+      ],
+      "radius": 16,
+      "cap_numerator": "4471970000000000",
+      "cap_denominator": 1000000000000000,
+      "nodes": 23561363,
+      "near_tests": 3257266
+    }
+  ],
+  "independent_coverage": [
+    {
+      "start": 0,
+      "end": 44,
+      "source": "audit-0.log",
+      "rows": 312023
+    },
+    {
+      "start": 44,
+      "end": 62,
+      "source": "fill-44.log",
+      "rows": 125387
+    },
+    {
+      "start": 62,
+      "end": 80,
+      "source": "fill-62.log",
+      "rows": 129328
+    },
+    {
+      "start": 80,
+      "end": 98,
+      "source": "fill-80.log",
+      "rows": 123054
+    },
+    {
+      "start": 98,
+      "end": 116,
+      "source": "fill-98.log",
+      "rows": 129220
+    },
+    {
+      "start": 116,
+      "end": 134,
+      "source": "fill-116.log",
+      "rows": 123469
+    },
+    {
+      "start": 134,
+      "end": 145,
+      "source": "fill-134.log",
+      "rows": 78122
+    },
+    {
+      "start": 145,
+      "end": 189,
+      "source": "audit-145.log",
+      "rows": 308566
+    },
+    {
+      "start": 189,
+      "end": 193,
+      "source": "fill-189.log",
+      "rows": 26662
+    },
+    {
+      "start": 193,
+      "end": 226,
+      "source": "efficient-193.log",
+      "rows": 230680
+    },
+    {
+      "start": 226,
+      "end": 244,
+      "source": "fill-226.log",
+      "rows": 122319
+    },
+    {
+      "start": 244,
+      "end": 262,
+      "source": "fill-244.log",
+      "rows": 125775
+    },
+    {
+      "start": 262,
+      "end": 280,
+      "source": "fill-262.log",
+      "rows": 125950
+    },
+    {
+      "start": 280,
+      "end": 289,
+      "source": "fill-280.log",
+      "rows": 64506
+    },
+    {
+      "start": 289,
+      "end": 290,
+      "source": "direct-289.log",
+      "rows": 7262
+    },
+    {
+      "start": 290,
+      "end": 334,
+      "source": "audit-290.log",
+      "rows": 304516
+    },
+    {
+      "start": 334,
+      "end": 352,
+      "source": "fill-334.log",
+      "rows": 128547
+    },
+    {
+      "start": 352,
+      "end": 370,
+      "source": "fill-352.log",
+      "rows": 124786
+    },
+    {
+      "start": 370,
+      "end": 386,
+      "source": "fill-370.log",
+      "rows": 115033
+    },
+    {
+      "start": 386,
+      "end": 419,
+      "source": "fast-386.log",
+      "rows": 227716
+    },
+    {
+      "start": 419,
+      "end": 435,
+      "source": "fill-419.log",
+      "rows": 107836
+    },
+    {
+      "start": 435,
+      "end": 479,
+      "source": "audit-435.log",
+      "rows": 302517
+    },
+    {
+      "start": 479,
+      "end": 497,
+      "source": "fill-479.log",
+      "rows": 124919
+    },
+    {
+      "start": 497,
+      "end": 515,
+      "source": "fill-497.log",
+      "rows": 123283
+    },
+    {
+      "start": 515,
+      "end": 533,
+      "source": "fill-515.log",
+      "rows": 125224
+    },
+    {
+      "start": 533,
+      "end": 551,
+      "source": "fill-533.log",
+      "rows": 125011
+    },
+    {
+      "start": 551,
+      "end": 569,
+      "source": "fill-551.log",
+      "rows": 125697
+    },
+    {
+      "start": 569,
+      "end": 578,
+      "source": "fill-569.log",
+      "rows": 63236
+    },
+    {
+      "start": 578,
+      "end": 580,
+      "source": "direct-578.log",
+      "rows": 14543
+    },
+    {
+      "start": 580,
+      "end": 624,
+      "source": "audit-580.log",
+      "rows": 309591
+    },
+    {
+      "start": 624,
+      "end": 642,
+      "source": "fill-624.log",
+      "rows": 123914
+    },
+    {
+      "start": 642,
+      "end": 660,
+      "source": "fill-642.log",
+      "rows": 127970
+    },
+    {
+      "start": 660,
+      "end": 678,
+      "source": "fill-660.log",
+      "rows": 121484
+    },
+    {
+      "start": 678,
+      "end": 696,
+      "source": "fill-678.log",
+      "rows": 118143
+    },
+    {
+      "start": 696,
+      "end": 714,
+      "source": "fill-696.log",
+      "rows": 113393
+    },
+    {
+      "start": 714,
+      "end": 725,
+      "source": "fill-714.log",
+      "rows": 72542
+    },
+    {
+      "start": 725,
+      "end": 791,
+      "source": "audit-725.log",
+      "rows": 407476
+    },
+    {
+      "start": 791,
+      "end": 827,
+      "source": "efficient-772.log",
+      "rows": 222444
+    },
+    {
+      "start": 827,
+      "end": 845,
+      "source": "fill-827.log",
+      "rows": 113483
+    },
+    {
+      "start": 845,
+      "end": 863,
+      "source": "fill-845.log",
+      "rows": 114900
+    },
+    {
+      "start": 863,
+      "end": 867,
+      "source": "fill-863.log",
+      "rows": 26080
+    },
+    {
+      "start": 867,
+      "end": 870,
+      "source": "direct-867.log",
+      "rows": 19094
+    },
+    {
+      "start": 870,
+      "end": 925,
+      "source": "audit-870.log",
+      "rows": 371049
+    },
+    {
+      "start": 925,
+      "end": 943,
+      "source": "fill-925.log",
+      "rows": 122326
+    },
+    {
+      "start": 943,
+      "end": 961,
+      "source": "fill-943.log",
+      "rows": 124832
+    },
+    {
+      "start": 961,
+      "end": 965,
+      "source": "fill-961.log",
+      "rows": 27896
+    },
+    {
+      "start": 965,
+      "end": 1009,
+      "source": "fast-965.log",
+      "rows": 300835
+    },
+    {
+      "start": 1009,
+      "end": 1015,
+      "source": "fill-1009.log",
+      "rows": 39125
+    },
+    {
+      "start": 1015,
+      "end": 1070,
+      "source": "audit-1015.log",
+      "rows": 379616
+    },
+    {
+      "start": 1070,
+      "end": 1088,
+      "source": "fill-1070.log",
+      "rows": 120808
+    },
+    {
+      "start": 1088,
+      "end": 1106,
+      "source": "fill-1088.log",
+      "rows": 125471
+    },
+    {
+      "start": 1106,
+      "end": 1124,
+      "source": "fill-1106.log",
+      "rows": 122017
+    },
+    {
+      "start": 1124,
+      "end": 1142,
+      "source": "fill-1124.log",
+      "rows": 127472
+    },
+    {
+      "start": 1142,
+      "end": 1156,
+      "source": "fill-1142.log",
+      "rows": 93431
+    }
+  ],
+  "proof_variants": {
+    "audit": "direct exact interval sweeps and pinned endpoint transport",
+    "fast": "elementary mask intersection and independently pinned endpoint transport",
+    "efficient": "elementary masks + geometric search order, exact every accepted edge and exhaustive fallback",
+    "direct": "as efficient, with independently precomputed outward endpoint ranges before transport",
+    "fill": "the direct independent program on remaining geometries"
+  },
+  "claim_boundary": "new interval, not determination of the connected-component left endpoint, not a Lean formalization",
+  "explicit_path_crosscheck": {
+    "passed": true,
+    "rows": 7890579,
+    "donor_arcs": 2295145,
+    "path_stream_sha256": "3e3af83f991ddb8979638d7e1502141eec61485734fd5e60360b87cc7d277b37",
+    "method": "Separately regenerated explicit chains; replay checked each donor's legal pair, absolute ratio span, child-band availability, endpoint overlaps and adopted type coverage."
+  }
+}

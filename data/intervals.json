@@ -158,6 +158,28 @@
         "date": "2026-11-24",
         "code_commit": "2f4ba0f8ad33b3463cd51121d727cbe4fdb68f7c"
       }
+    },
+    {
+      "id": "atomic-313-left-20261126",
+      "lower": "4.47197",
+      "upper": "4.47214",
+      "date": "2026-11-26",
+      "date_kind": "verification",
+      "forbidden_words": [
+        "313",
+        "12131213121"
+      ],
+      "status": "verified",
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/0939da0cf691adf27fc810a3fd65c5311c14f65c/research/2026-11-26-atomic-floor/README.md",
+      "source_commit": "0939da0cf691adf27fc810a3fd65c5311c14f65c",
+      "proof_path": "research/2026-11-26-atomic-floor/README.md",
+      "notes": "Elementary normalized bands and continuant-balanced successor pairs give a closed family in both ternary spectra. The rational upper endpoint overlaps the previous square-root-of-20 interval. No left-endpoint claim and no Lean formalization.",
+      "verification": {
+        "report_path": "research/2026-11-26-atomic-floor/verification.json",
+        "command": "bash research/2026-11-26-atomic-floor/verify.sh",
+        "date": "2026-11-26",
+        "code_commit": "0939da0cf691adf27fc810a3fd65c5311c14f65c"
+      }
     }
   ]
 }
