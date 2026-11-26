@@ -115,6 +115,8 @@ then implies that both unrestricted spectra coincide with
 their ternary versions through α, as sets of heights.
 This does not say that each witness in [h₄,α] is ternary.
 
+A [shorter separator-free splice](direct-splice.md) also attains the same height, with a separate exact replay on 52 radius-eight window classes.
+
 ## Replay
 
     python3 -B solve.py             # exact discovery; final JSON is the certificate
