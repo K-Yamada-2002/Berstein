@@ -2,7 +2,7 @@
 from roots import read,cfmat
 from fractions import Fraction as F
 from functools import cache
-import sys, bisect,itertools,json
+import sys, bisect,itertools,json,os
 from pathlib import Path
 name,mask,mode,deep=sys.argv[1:5];deep=int(deep)
 m,lo,hi,bands,cuts,rows=read(name);n=len(rows);B=hi-lo+1;nt=len(bands)
@@ -33,6 +33,8 @@ else:
  outerwords=[''.join(w) for w in itertools.product('123',repeat=4)]
  H=[(w,*cfw(w,J)) for w in outerwords if valid(w)]
  low,top,high=map(F,('4.46467619','4.468395306','4.4685') if mode=='five' else ('4.44537','4.468395306','4.4685') if mode=='seven' else ('4.4577','4.4582','4.45925') if mode=='seven-focus' else ('4.45827','4.4583','4.45832') if mode=='seven-narrow' else ('4.468395306','4.47197','4.472135955'))
+ if os.environ.get('BIND_EXACT_RANGE'):
+  low,high=map(F,os.environ['BIND_EXACT_RANGE'].split(','));top=high
  outer=[(u,v) for (u,a,b),(v,c,d) in itertools.product(H,H) if u<=v and 3+a+c<=high and 3+b+d>=low]
 upper_cuts=[b for a,b in cuts]
 cur=set()
