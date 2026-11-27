@@ -180,6 +180,28 @@
         "date": "2026-11-26",
         "code_commit": "0939da0cf691adf27fc810a3fd65c5311c14f65c"
       }
+    },
+    {
+      "id": "nine-palindrome-left-20261127",
+      "lower": "4.468395306",
+      "upper": "4.47197",
+      "date": "2026-11-27",
+      "date_kind": "verification",
+      "forbidden_words": [
+        "313",
+        "312131213"
+      ],
+      "status": "verified",
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/117dae19701e7fa07ed9adc69a8efc73d765a6bf/research/2026-11-27-nine-floor/README.md",
+      "source_commit": "117dae19701e7fa07ed9adc69a8efc73d765a6bf",
+      "proof_path": "research/2026-11-27-nine-floor/README.md",
+      "notes": "Independent exact verification of 6,545,435 adopted rows and 103 overlapping physical bands in both ternary spectra. Meets the #29 interval at the shared rational endpoint. No left-endpoint claim and no Lean formalization.",
+      "verification": {
+        "report_path": "research/2026-11-27-nine-floor/verification.json",
+        "command": "bash research/2026-11-27-nine-floor/verify.sh",
+        "date": "2026-11-27",
+        "code_commit": "117dae19701e7fa07ed9adc69a8efc73d765a6bf"
+      }
     }
   ]
 }
