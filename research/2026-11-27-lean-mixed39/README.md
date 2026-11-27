@@ -18,3 +18,7 @@ bash research/2026-11-27-lean-mixed39/verify.sh
 ```
 
 The script regenerates the graph and data in a temporary directory, byte-compares both checked Lean sources and invokes `lake env lean`. `LEAN_PROJECT_ROOT` and `LEAN_BIN_DIR` may point to an already prepared copy of the same pinned project and toolchain.
+
+## Optional: one actual successor path
+
+`bash research/2026-11-27-lean-mixed39/verify.sh --cell4` regenerates the pinned witness for geometry 0 / ratio bin −1 / elementary type 4 (physical root 1211/1211). The original upstream witness exporter is untrusted; Lean rechecks the five-node compact path's endpoint/overlap arithmetic and child ratio images and the selected atomic child-band unions using `GraphCertificate.checkPath` , `mappedBinsCheck`, and `FiniteCover.check` without changing upstream. `Berstein.Mixed39.Cell4.path_covers_of_deltas` applies the existing soundness theorems to get real successor coverage **conditional on the analytic delta and ratio enclosures**. Pass `--successor-cell` instead of `--cell4` to run the same arithmetic checks on all 27 adopted types of that cell, with the canonical list read from the pinned mask. Mask admission is checked against the pinned bytes during extraction rather than by these Lean theorems. No full mask or spectral membership theorem is claimed.
