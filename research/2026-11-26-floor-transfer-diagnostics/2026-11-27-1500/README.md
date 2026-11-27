@@ -68,3 +68,9 @@ actual all-position guards, not the donor table.
   this unverified midpoint heuristic simply because it is different.
 
 No public visibility, interval registry or upstream mutation in this draft.
+
+## Resolution and next scope (end of the 15 JST run)
+
+- [#37](https://github.com/K-Yamada-2002/Berstein/pull/37) certifies the five-digit interval [4.46467619,4.468395306]. Do not confuse the r22 diagnostic mask here with its independently verified closed mask. Do not rerun eight solely to reach the same lower height.
+- [#38](https://github.com/K-Yamada-2002/Berstein/pull/38) certifies [4.44537,4.46467619]. The final elementary-plus-balanced seven mask closed independently; the shallow holes were a root-graft issue. In `localize-grafts.py`, deepen the physical prefixes only inside remaining exact gaps, then recompute the guards. On the final adopted table that produced 44 grouped root runs and 37 exact raw guards. Here the archived seven mask is earlier and unclosed, not the adopted mask. Identical prefixes give a proven derivative ratio 1, not a rounded numerical ratio.
+- From the seven-band sharp background, two new reversal-closed candidates add either `31223,32213` (34 states, 14,288 moves) or `312131223,322131213` (50 states, 27,995 moves). They have the same exact maximizing tails and background bracket [4.443922776810744159,4.443922776810744160]; see `next-after-seven.mjs`. Both permit the independently guarded root `1211 / 1211` at 4.44392278. Its type run covers the next proposed attachment [4.44392278,4.44537] on an **all-ones unverified mask only**. The all-position guard and geometric availability are not successor closure. Shorter option first for cost, more permissive longer variant if needed.
