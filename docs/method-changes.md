@@ -221,3 +221,10 @@ Perron の局所値を「中央の数字＋左右の連分数の尾」で表す�
 ### 別の7桁の回文と、穴だけ深掘りする根の探索で 4.44537 まで延長
 
 - **尾を残したまま、浅い具体帯の穴だけを狙って追加。** 5桁の `31213` とは包含関係のない7桁の `1213121` に切り替え、`313` と併用。背景の真の最大値は約4.445369888。幅を支える閉族の467万行を固定して検証した上で、浅い根の8つの穴だけ、より長い合法な接頭語を追加。44本の帯を厳密につないだ。同じ接頭語同士では縮尺比が厳密に1で、丸め区間を使う必要はない。[証明と検算](../research/2026-11-27-seven-floor/README.md)。区間図を更新したが、左端確定やLean完全形式化は主張しない。
+
+## 2026-11-27: Three guarded roots and suffix-sensitive padding to 4.3775
+
+- **What changed:** Instead of a single symmetric root and the `313` background, use `{1313,3131,21312}` with outward roots `12/12`, `11/132`, and `11/133`. Lift fine dyadic bands by concrete legal prefixes and merge them only after exact physical endpoint and ratio checks. This uses the same elementary successor bands and continuant-balanced extensions; there is no new trusted closure kernel.
+- **Why it helps:** The symmetric model cannot reach the whole window `[4.3952,4.3959]`. An explicit guarded binary-tail product in the asymmetric `11/133` family lies strictly inside that window. This is a model obstruction, not a spectral gap. The three families together have 49 certified physical grafts from `4.3775` to the prior `4.44537` endpoint.
+- **Applicability:** The guard is an independent radius-eight exact ternary rational check, with no assumed `313` ban. The ban `21312` requires a 1 after an outward cut ending in `2131` before the separating run of at least five 2s. The other cut is reflected. This preserves the background language and allows a single Lagrange word via increasingly long marked blocks.
+- **Replay:** [Proof and trusted boundaries](../research/2026-11-27-mixed-floor/README.md); run `bash research/2026-11-27-mixed-floor/verify.sh`. Full independent audit covers 676 geometries and 4,644,327 adopted rows, with 5,558,342,299 exact endpoint comparisons. Discovery scheduling and cached witnesses do not enter the verification. The true component endpoint remains open.

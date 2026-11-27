@@ -246,6 +246,29 @@
         "date": "2026-11-27",
         "code_commit": "fc074f3a7ba687472445cb44c0584f53fdc63e15"
       }
+    },
+    {
+      "id": "three-root-left-20261127",
+      "lower": "4.3775",
+      "upper": "4.44537",
+      "date": "2026-11-27",
+      "date_kind": "verification",
+      "forbidden_words": [
+        "1313",
+        "3131",
+        "21312"
+      ],
+      "status": "verified",
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/e9d416ded075d013a3e8069d9f647c1d56580295/research/2026-11-27-mixed-floor/README.md",
+      "source_commit": "e9d416ded075d013a3e8069d9f647c1d56580295",
+      "proof_path": "research/2026-11-27-mixed-floor/README.md",
+      "notes": "Independent exact replay of 4,644,327 adopted rows in 676 geometries and 49 guarded physical grafts, yielding membership in both ternary spectra. The three roots include two asymmetric families. The left endpoint of the component is not identified.",
+      "verification": {
+        "report_path": "research/2026-11-27-mixed-floor/verification.json",
+        "command": "bash research/2026-11-27-mixed-floor/verify.sh",
+        "date": "2026-11-27",
+        "code_commit": "e9d416ded075d013a3e8069d9f647c1d56580295"
+      }
     }
   ]
 }
