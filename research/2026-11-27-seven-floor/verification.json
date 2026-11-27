@@ -1,0 +1,141 @@
+{
+  "status": "verified",
+  "interval": [
+    "4.44537",
+    "4.46467619"
+  ],
+  "spectra": [
+    "L_3",
+    "M_3"
+  ],
+  "forbidden": [
+    "313",
+    "1213121"
+  ],
+  "pinned_upstream": "3d149dc34f94e67fee0bd2a9a51642a9ba8fd537",
+  "input_sha256": "31aa0d48770d96f62f8f31056da05a07e4d4b2b04af28e5af7e6e7ecd2922a90",
+  "mask_sha256": "ed9ae6692951a6a04f3c2c55e0a396cfcd406575b1a47e60bd8702bb8c75ce91",
+  "adopted_rows": 4670534,
+  "geometry_count": 676,
+  "root_audit": {
+    "root_rows": 44,
+    "interval": [
+      "444537/100000",
+      "446467619/100000000"
+    ],
+    "exact": true,
+    "admissible_mask_bytes": 6078592,
+    "pinned_old_overlap": true
+  },
+  "guard_audit": {
+    "hybrid_all_rows": true,
+    "raw_external_check": true,
+    "distinct_roots": 37,
+    "raw_radius": 14
+  },
+  "semantic_audit": {
+    "transitions": 5656,
+    "aliases": 4096,
+    "concrete_chain_exact_shape": 44,
+    "states": 26,
+    "pairs": 13604,
+    "tags": 84,
+    "bindings": 2
+  },
+  "sharp_background": {
+    "tests": 58,
+    "lower": "4.445369888",
+    "upper": "4.445369889",
+    "periods": [
+      "12131223",
+      "12231213"
+    ],
+    "formula": "3 + (sqrt(270396)-336)/250 + (sqrt(270396)-354)/234"
+  },
+  "independent_shards": [
+    {
+      "passed": true,
+      "geometry_range": [
+        0,
+        113
+      ],
+      "adopted_rows": 806250,
+      "adopted_cells": 31753,
+      "child_vertices": 94320240,
+      "endpoint_tests": 966761940,
+      "pair_tests": 2893334,
+      "certified_unions": 6279584,
+      "failed_cells": 0
+    },
+    {
+      "passed": true,
+      "geometry_range": [
+        113,
+        226
+      ],
+      "adopted_rows": 795782,
+      "adopted_cells": 31753,
+      "child_vertices": 93152012,
+      "endpoint_tests": 955817741,
+      "pair_tests": 3197085,
+      "certified_unions": 6610901,
+      "failed_cells": 0
+    },
+    {
+      "passed": true,
+      "geometry_range": [
+        226,
+        339
+      ],
+      "adopted_rows": 784642,
+      "adopted_cells": 31753,
+      "child_vertices": 90506350,
+      "endpoint_tests": 929553545,
+      "pair_tests": 3461445,
+      "certified_unions": 7222985,
+      "failed_cells": 0
+    },
+    {
+      "passed": true,
+      "geometry_range": [
+        339,
+        452
+      ],
+      "adopted_rows": 728696,
+      "adopted_cells": 31753,
+      "child_vertices": 63683436,
+      "endpoint_tests": 657115042,
+      "pair_tests": 2815471,
+      "certified_unions": 6080216,
+      "failed_cells": 0
+    },
+    {
+      "passed": true,
+      "geometry_range": [
+        452,
+        565
+      ],
+      "adopted_rows": 780866,
+      "adopted_cells": 31753,
+      "child_vertices": 80478707,
+      "endpoint_tests": 826889452,
+      "pair_tests": 2845944,
+      "certified_unions": 6175936,
+      "failed_cells": 0
+    },
+    {
+      "passed": true,
+      "geometry_range": [
+        565,
+        676
+      ],
+      "adopted_rows": 774298,
+      "adopted_cells": 31191,
+      "child_vertices": 73140131,
+      "endpoint_tests": 751149800,
+      "pair_tests": 2510117,
+      "certified_unions": 5634364,
+      "failed_cells": 0
+    }
+  ]
+}

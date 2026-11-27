@@ -224,6 +224,28 @@
         "date": "2026-11-27",
         "code_commit": "301bcc4f7de26cf6006383f3b9373735c6e20cc4"
       }
+    },
+    {
+      "id": "seven-palindrome-left-20261127",
+      "lower": "4.44537",
+      "upper": "4.46467619",
+      "date": "2026-11-27",
+      "date_kind": "verification",
+      "forbidden_words": [
+        "313",
+        "1213121"
+      ],
+      "status": "verified",
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/fc074f3a7ba687472445cb44c0584f53fdc63e15/research/2026-11-27-seven-floor/README.md",
+      "source_commit": "fc074f3a7ba687472445cb44c0584f53fdc63e15",
+      "proof_path": "research/2026-11-27-seven-floor/README.md",
+      "notes": "Independent exact replay of 4,670,534 adopted rows and 44 guarded root runs. Meets the previous interval at the exact rational endpoint. Selective longer physical grafts close the apparent shallow holes. The true left endpoint is unknown; not a Lean formalization.",
+      "verification": {
+        "report_path": "research/2026-11-27-seven-floor/verification.json",
+        "command": "bash research/2026-11-27-seven-floor/verify.sh",
+        "date": "2026-11-27",
+        "code_commit": "fc074f3a7ba687472445cb44c0584f53fdc63e15"
+      }
     }
   ]
 }

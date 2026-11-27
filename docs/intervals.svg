@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1160" viewBox="0 0 1200 1160" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1246" viewBox="0 0 1200 1246" role="img" aria-labelledby="title desc">
 <title id="title">Berstein interval atlas: Markov spectrum</title>
 <desc id="desc">The target is [4.1,4.52]. Colored segments are recorded interval inclusions; uncolored regions are not classified. Amber means upstream-reported, green means locally verified.</desc>
-<rect width="1200" height="1160" fill="#f8fafc"/>
+<rect width="1200" height="1246" fill="#f8fafc"/>
 <g font-family="sans-serif" fill="#17263b">
 <text x="60" y="50" font-size="30">Berstein conjecture · recorded intervals in M</text>
 <text x="60" y="84" font-size="18">Target [4.1, 4.52] · uncolored = unclassified, not excluded from M</text>
@@ -18,6 +18,7 @@
 <text x="1053.476" y="190" font-size="16">4.5</text>
 <line x1="1120.000" y1="140" x2="1120.000" y2="164" stroke="#56687c"/>
 <text x="1103.000" y="190" font-size="16">4.52</text>
+<line x1="935.201905" y1="150" x2="983.007709" y2="150" stroke="#12836b" stroke-width="12"><title>seven-palindrome-left-20261127</title></line>
 <line x1="983.007709" y1="150" x2="992.216948" y2="150" stroke="#12836b" stroke-width="12"><title>five-palindrome-left-20261127</title></line>
 <line x1="992.216948" y1="150" x2="1001.068571" y2="150" stroke="#12836b" stroke-width="12"><title>nine-palindrome-left-20261127</title></line>
 <line x1="1001.068571" y1="150" x2="1001.489524" y2="150" stroke="#12836b" stroke-width="12"><title>atomic-313-left-20261126</title></line>
@@ -28,36 +29,39 @@
 <line x1="1096.486987" y1="150" x2="1098.346383" y2="150" stroke="#12836b" stroke-width="12"><title>pairs4-reuse-upper-20261122</title></line>
 <line x1="1096.488423" y1="150" x2="1098.346383" y2="150" stroke="#12836b" stroke-width="12"><title>pairs4-31313-13131-31213-20261122</title></line>
 <line x1="1097.835322" y1="150" x2="1120.000000" y2="150" stroke="#b7791f" stroke-width="12"><title>lower-31313-13131-20261015</title></line>
-<text x="60" y="231" font-size="17">Recorded union: 13.1723% of target length (overlaps counted once)</text>
-<text x="60" y="282" font-size="19" fill="#12836b">2026-11-27 (verification) · forbidden {313, 31213}</text>
-<text x="60" y="309" font-size="19">[4.46467619, 4.468395306] ⊂ M · verified</text>
-<text x="60" y="333" font-size="14">Source 301bcc4f7de2 · five-palindrome-left-20261127</text>
-<text x="60" y="368" font-size="19" fill="#12836b">2026-11-27 (verification) · forbidden {313, 312131213}</text>
-<text x="60" y="395" font-size="19">[4.468395306, 4.47197] ⊂ M · verified</text>
-<text x="60" y="419" font-size="14">Source 117dae19701e · nine-palindrome-left-20261127</text>
-<text x="60" y="454" font-size="19" fill="#12836b">2026-11-26 (verification) · forbidden {313, 12131213121}</text>
-<text x="60" y="481" font-size="19">[4.47197, 4.47214] ⊂ M · verified</text>
-<text x="60" y="505" font-size="14">Source 0939da0cf691 · atomic-313-left-20261126</text>
-<text x="60" y="540" font-size="19" fill="#12836b">2026-11-24 (verification) · forbidden {313}</text>
-<text x="60" y="567" font-size="19">[4.47213595499959, 4.50929088] ⊂ M · verified</text>
-<text x="60" y="591" font-size="14">Source 2f4ba0f8ad33 · short313-sqrt20-20261124</text>
-<text x="60" y="626" font-size="19" fill="#12836b">2026-11-23 (verification) · forbidden {31313, 13131, 31213, 1212131, 1312121}</text>
-<text x="60" y="653" font-size="19">[4.50527928, 4.50963520] ⊂ M · verified</text>
-<text x="60" y="677" font-size="14">Source 435e18fcdb8c · selective-seven-20261123</text>
-<text x="60" y="712" font-size="19" fill="#12836b">2026-11-22 (verification) · forbidden {31313, 13131, 31213}</text>
-<text x="60" y="739" font-size="19">[4.50720882, 4.51050429] ⊂ M · verified</text>
-<text x="60" y="763" font-size="14">Source c55c881f2ee3 · pairs4-reuse-lower-20261122</text>
+<text x="60" y="231" font-size="17">Recorded union: 17.7690% of target length (overlaps counted once)</text>
+<text x="60" y="282" font-size="19" fill="#12836b">2026-11-27 (verification) · forbidden {313, 1213121}</text>
+<text x="60" y="309" font-size="19">[4.44537, 4.46467619] ⊂ M · verified</text>
+<text x="60" y="333" font-size="14">Source fc074f3a7ba6 · seven-palindrome-left-20261127</text>
+<text x="60" y="368" font-size="19" fill="#12836b">2026-11-27 (verification) · forbidden {313, 31213}</text>
+<text x="60" y="395" font-size="19">[4.46467619, 4.468395306] ⊂ M · verified</text>
+<text x="60" y="419" font-size="14">Source 301bcc4f7de2 · five-palindrome-left-20261127</text>
+<text x="60" y="454" font-size="19" fill="#12836b">2026-11-27 (verification) · forbidden {313, 312131213}</text>
+<text x="60" y="481" font-size="19">[4.468395306, 4.47197] ⊂ M · verified</text>
+<text x="60" y="505" font-size="14">Source 117dae19701e · nine-palindrome-left-20261127</text>
+<text x="60" y="540" font-size="19" fill="#12836b">2026-11-26 (verification) · forbidden {313, 12131213121}</text>
+<text x="60" y="567" font-size="19">[4.47197, 4.47214] ⊂ M · verified</text>
+<text x="60" y="591" font-size="14">Source 0939da0cf691 · atomic-313-left-20261126</text>
+<text x="60" y="626" font-size="19" fill="#12836b">2026-11-24 (verification) · forbidden {313}</text>
+<text x="60" y="653" font-size="19">[4.47213595499959, 4.50929088] ⊂ M · verified</text>
+<text x="60" y="677" font-size="14">Source 2f4ba0f8ad33 · short313-sqrt20-20261124</text>
+<text x="60" y="712" font-size="19" fill="#12836b">2026-11-23 (verification) · forbidden {31313, 13131, 31213, 1212131, 1312121}</text>
+<text x="60" y="739" font-size="19">[4.50527928, 4.50963520] ⊂ M · verified</text>
+<text x="60" y="763" font-size="14">Source 435e18fcdb8c · selective-seven-20261123</text>
 <text x="60" y="798" font-size="19" fill="#12836b">2026-11-22 (verification) · forbidden {31313, 13131, 31213}</text>
-<text x="60" y="825" font-size="19">[4.51050429, 4.51050436] ⊂ M · verified</text>
-<text x="60" y="849" font-size="14">Source 743f8b366add · pairs4-twofour-bridge-20261122</text>
+<text x="60" y="825" font-size="19">[4.50720882, 4.51050429] ⊂ M · verified</text>
+<text x="60" y="849" font-size="14">Source c55c881f2ee3 · pairs4-reuse-lower-20261122</text>
 <text x="60" y="884" font-size="19" fill="#12836b">2026-11-22 (verification) · forbidden {31313, 13131, 31213}</text>
-<text x="60" y="911" font-size="19">[4.51050436, 4.51125527] ⊂ M · verified</text>
-<text x="60" y="935" font-size="14">Source c55c881f2ee3 · pairs4-reuse-upper-20261122</text>
+<text x="60" y="911" font-size="19">[4.51050429, 4.51050436] ⊂ M · verified</text>
+<text x="60" y="935" font-size="14">Source 743f8b366add · pairs4-twofour-bridge-20261122</text>
 <text x="60" y="970" font-size="19" fill="#12836b">2026-11-22 (verification) · forbidden {31313, 13131, 31213}</text>
-<text x="60" y="997" font-size="19">[4.51050494, 4.51125527] ⊂ M · verified</text>
-<text x="60" y="1021" font-size="14">Source 40bab33e2b4a · pairs4-31313-13131-31213-20261122</text>
-<text x="60" y="1056" font-size="19" fill="#b7791f">2026-10-15 (source-record) · forbidden {31313, 13131}</text>
-<text x="60" y="1083" font-size="19">[4.51104888, 4.52] ⊂ M · upstream-reported</text>
-<text x="60" y="1107" font-size="14">Source 32bb8505435c · lower-31313-13131-20261015</text>
-<text x="60" y="1135" font-size="16">Amber: upstream proof record, not rerun here. Green: full verification record attached.</text>
+<text x="60" y="997" font-size="19">[4.51050436, 4.51125527] ⊂ M · verified</text>
+<text x="60" y="1021" font-size="14">Source c55c881f2ee3 · pairs4-reuse-upper-20261122</text>
+<text x="60" y="1056" font-size="19" fill="#12836b">2026-11-22 (verification) · forbidden {31313, 13131, 31213}</text>
+<text x="60" y="1083" font-size="19">[4.51050494, 4.51125527] ⊂ M · verified</text>
+<text x="60" y="1107" font-size="14">Source 40bab33e2b4a · pairs4-31313-13131-31213-20261122</text>
+<text x="60" y="1142" font-size="19" fill="#b7791f">2026-10-15 (source-record) · forbidden {31313, 13131}</text>
+<text x="60" y="1169" font-size="19">[4.51104888, 4.52] ⊂ M · upstream-reported</text>
+<text x="60" y="1193" font-size="14">Source 32bb8505435c · lower-31313-13131-20261015</text>
+<text x="60" y="1221" font-size="16">Amber: upstream proof record, not rerun here. Green: full verification record attached.</text>
 </g></svg>
