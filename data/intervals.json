@@ -202,6 +202,28 @@
         "date": "2026-11-27",
         "code_commit": "117dae19701e7fa07ed9adc69a8efc73d765a6bf"
       }
+    },
+    {
+      "id": "five-palindrome-left-20261127",
+      "lower": "4.46467619",
+      "upper": "4.468395306",
+      "date": "2026-11-27",
+      "date_kind": "verification",
+      "forbidden_words": [
+        "313",
+        "31213"
+      ],
+      "status": "verified",
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/301bcc4f7de26cf6006383f3b9373735c6e20cc4/research/2026-11-27-five-floor/README.md",
+      "source_commit": "301bcc4f7de26cf6006383f3b9373735c6e20cc4",
+      "proof_path": "research/2026-11-27-five-floor/README.md",
+      "notes": "Independent exact verification of all 3,485,816 adopted rows and seven guarded root runs. Meets the previous interval at the rational shared endpoint. The exact component left endpoint is unknown; not a Lean formalization.",
+      "verification": {
+        "report_path": "research/2026-11-27-five-floor/verification.json",
+        "command": "bash research/2026-11-27-five-floor/verify.sh",
+        "date": "2026-11-27",
+        "code_commit": "301bcc4f7de26cf6006383f3b9373735c6e20cc4"
+      }
     }
   ]
 }
