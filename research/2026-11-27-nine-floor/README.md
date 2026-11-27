@@ -88,3 +88,6 @@ window audit. The full run re-enumerates transition semantics,
 checks exact root joins and all-position caps, and checks all
 900 geometries in six count-validated shards. The report, data
 hashes and rational chain are archived with the proof.
+
+A [shorter physical graft using eight contiguous runs](grouped/README.md)
+proves the same inclusion on this exact frozen mask.
