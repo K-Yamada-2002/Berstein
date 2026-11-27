@@ -1,0 +1,157 @@
+import Mixed39Chain
+
+/-! # Physical graft arithmetic for the 49 #39 bands
+The pinned graph's dyadic constants are extracted externally; Lean redoes
+each continuant, rational shape/ratio comparison, and interval endpoint test.
+This module does not check the frozen mask or prove graph semantics.
+-/
+
+namespace Berstein.Mixed39
+open Berstein.FiniteCover
+
+set_option maxRecDepth 8192
+set_option maxHeartbeats 8000000
+
+structure SideData where
+  suffix : List Nat
+  parity : Nat
+  lastTwo : List Nat
+  shape : Interval ℚ
+  anchorLower : Interval ℚ
+  anchorUpper : Interval ℚ
+  deriving Repr
+
+structure GraftBox where
+  left : SideData
+  right : SideData
+  ratio : Interval ℚ
+  deriving Repr
+
+def boxes : List GraftBox := [
+GENERATED_GRAFT_BOXES
+]
+
+private def continuant : List Nat → Nat × Nat × Nat × Nat
+  | [] => (1,0,0,1)
+  | d :: rest =>
+    let (a,b,c,e) := continuant rest
+    (c,e,a+d*c,b+d*e)
+
+def cfFold : List Nat → ℚ → ℚ
+  | [], x => x
+  | d :: rest, x => 1 / ((d : ℚ) + cfFold rest x)
+
+private def containsWord (w p : List Nat) : Bool :=
+  match w with
+  | [] => p.isEmpty
+  | hd :: tl => p.isPrefixOf (hd :: tl) || containsWord tl p
+
+private def suffixes (w : List Nat) : List (List Nat) :=
+  (List.range w.length).map (fun i => w.take i)
+
+def bans : List (List Nat) := [[1,3,1,3], [3,1,3,1], [2,1,3,1,2]]
+
+private def longestSuffix (w : List Nat) : List Nat :=
+  (bans.flatMap suffixes).foldl (fun best p =>
+    if best.length < p.length && p.reverse.isPrefixOf w.reverse then p else best) []
+
+def checkSide (w : List Nat) (s : SideData) : Bool :=
+  let (_,_,c,d) := continuant w
+  decide (
+    s.suffix = longestSuffix w ∧ s.parity = w.length % 2 ∧
+    s.lastTwo = w.drop (w.length - 2) ∧ 0 < d ∧
+    s.shape.lower ≤ (c : ℚ) / (d : ℚ) ∧ (c : ℚ) / (d : ℚ) ≤ s.shape.upper
+  ) && !(bans.any (containsWord w))
+
+private def ordered (a b : ℚ) : Interval ℚ := ⟨min a b, max a b⟩
+
+private def transported (w : List Nat) (I : Interval ℚ) : Interval ℚ :=
+  ordered (cfFold w I.lower) (cfFold w I.upper)
+
+private def denomSq (w : List Nat) (I : Interval ℚ) : Interval ℚ :=
+  let (_,_,c,d) := continuant w
+  let f := fun u : ℚ => ((d : ℚ) + (c : ℚ) * u)^2
+  ordered (f I.lower) (f I.upper)
+
+def ratioBounds (r : RootRow) (g : GraftBox) : Interval ℚ :=
+  if r.left = r.right then ⟨1, 1⟩ else
+  let a := denomSq r.left g.left.anchorLower
+  let b := denomSq r.right g.right.anchorLower
+  ⟨a.lower / b.upper, a.upper / b.lower⟩
+
+private def mix (u v θ : ℚ) : ℚ := (1 - θ) * u + θ * v
+
+def computedInterval (r : RootRow) (g : GraftBox) : Interval ℚ :=
+  let a := transported r.left g.left.anchorLower
+  let b := transported r.right g.right.anchorLower
+  let c := transported r.left g.left.anchorUpper
+  let d := transported r.right g.right.anchorUpper
+  ⟨mix (3 + a.upper + b.upper) (3 + c.upper + d.upper) (r.firstType / (32 : ℚ)),
+   mix (3 + a.lower + b.lower) (3 + c.lower + d.lower) ((r.lastType+1) / (32 : ℚ))⟩
+
+def graftCheck (r : RootRow) (g : GraftBox) : Bool :=
+  let ρ := ratioBounds r g
+  let I := computedInterval r g
+  checkSide r.left g.left && checkSide r.right g.right &&
+  decide (g.ratio.lower ≤ ρ.lower ∧ ρ.upper ≤ g.ratio.upper ∧
+    I.lower ≤ r.interval.lower ∧ r.interval.upper ≤ I.upper)
+
+def allGrafts : List RootRow → List GraftBox → Bool
+  | [], [] => true
+  | r::rs, g::gs => graftCheck r g && allGrafts rs gs
+  | _, _ => false
+
+theorem accepted_physical_arithmetic : allGrafts archivedRows boxes = true := by decide +kernel
+
+theorem allGrafts_exists (rs : List RootRow) (gs : List GraftBox)
+    (h : allGrafts rs gs = true) (r : RootRow) (hr : r ∈ rs) :
+    ∃ g ∈ gs, graftCheck r g = true := by
+  induction rs generalizing gs with
+  | nil => simp at hr
+  | cons hd tl ih =>
+    cases gs with
+    | nil => simp [allGrafts] at h
+    | cons gd gt =>
+      have hh : graftCheck hd gd = true ∧ allGrafts tl gt = true := by
+        simpa only [allGrafts, Bool.and_eq_true] using h
+      rcases List.mem_cons.mp hr with he | ht
+      · subst r; exact ⟨gd, by simp, hh.1⟩
+      · obtain ⟨g, hg, hc⟩ := ih gt hh.2 ht
+        exact ⟨g, List.mem_cons_of_mem gd hg, hc⟩
+
+/-- Every point of the target belongs to an archived band whose rational
+continuant/shape/ratio/graft check succeeds. No spectral membership is asserted. -/
+theorem covers_target_with_checked_grafts (x : ℝ)
+    (hx : x ∈ Set.Icc (floor : ℝ) (ceiling : ℝ)) :
+    ∃ r ∈ archivedRows, (∃ g ∈ boxes, graftCheck r g = true) ∧
+      x ∈ Set.Icc (r.interval.lower : ℝ) (r.interval.upper : ℝ) := by
+  obtain ⟨r, hr, _, hxi⟩ := covers_target x hx
+  exact ⟨r, hr, allGrafts_exists _ _ accepted_physical_arithmetic r hr, hxi⟩
+
+theorem graftCheck_bounds_sound (r : RootRow) (g : GraftBox) (h : graftCheck r g = true) :
+    g.ratio.lower ≤ (ratioBounds r g).lower ∧
+    (ratioBounds r g).upper ≤ g.ratio.upper ∧
+    (computedInterval r g).lower ≤ r.interval.lower ∧
+    r.interval.upper ≤ (computedInterval r g).upper := by
+  have h' := (Bool.and_eq_true_iff.mp h).2
+  exact of_decide_eq_true h'
+
+private theorem real_le_of_rat_le (a b : ℚ) (h : a ≤ b) : (a : ℝ) ≤ (b : ℝ) := by
+  exact_mod_cast h
+
+/-- The rationally recomputed physical intervals themselves cover the target
+over the reals. Their interpretation as attainable heights still requires
+successor closure and analytic soundness. -/
+theorem computed_grafts_cover_target (x : ℝ)
+    (hx : x ∈ Set.Icc (floor : ℝ) (ceiling : ℝ)) :
+    ∃ r ∈ archivedRows, ∃ g ∈ boxes, graftCheck r g = true ∧
+      x ∈ Set.Icc ((computedInterval r g).lower : ℝ) ((computedInterval r g).upper : ℝ) := by
+  obtain ⟨r, hr, ⟨g, hg, hcheck⟩, hxi⟩ := covers_target_with_checked_grafts x hx
+  obtain ⟨_, _, hlo, hhi⟩ := graftCheck_bounds_sound r g hcheck
+  exact ⟨r, hr, g, hg, hcheck,
+    (real_le_of_rat_le _ _ hlo).trans hxi.1, hxi.2.trans (real_le_of_rat_le _ _ hhi)⟩
+
+end Berstein.Mixed39
+
+#print axioms Berstein.Mixed39.accepted_physical_arithmetic
+#print axioms Berstein.Mixed39.computed_grafts_cover_target
