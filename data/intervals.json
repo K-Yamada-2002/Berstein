@@ -105,7 +105,7 @@
       "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/743f8b366addc74eea8df4e136f5a36391aca837/research/2026-11-22-twofour/README.md",
       "source_commit": "743f8b366addc74eea8df4e136f5a36391aca837",
       "proof_path": "research/2026-11-22-twofour/README.md",
-      "notes": "Double-four core and one exact band from the previously independently audited 1–3 tail family; connects the two earlier components. The listed forbidden words describe the tails, which extend a fixed two-four core.",
+      "notes": "Double-four core and one exact band from the previously independently audited 1\u20133 tail family; connects the two earlier components. The listed forbidden words describe the tails, which extend a fixed two-four core.",
       "verification": {
         "report_path": "research/2026-11-22-twofour/verification.json",
         "command": "bash research/2026-11-22-twofour/verify.sh",
@@ -268,6 +268,29 @@
         "command": "bash research/2026-11-27-mixed-floor/verify.sh",
         "date": "2026-11-27",
         "code_commit": "e9d416ded075d013a3e8069d9f647c1d56580295"
+      }
+    },
+    {
+      "id": "mixed-guard-grafts-20261128",
+      "lower": "4.37719584",
+      "upper": "4.3775",
+      "date": "2026-11-28",
+      "date_kind": "verification",
+      "forbidden_words": [
+        "1313",
+        "3131",
+        "21312"
+      ],
+      "status": "verified",
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/7a40ef4d16dc15bc65c1868e70040b36164b48fd/research/2026-11-28-mixed-guard-grafts/README.md",
+      "source_commit": "7a40ef4d16dc15bc65c1868e70040b36164b48fd",
+      "proof_path": "research/2026-11-28-mixed-guard-grafts/README.md",
+      "notes": "Three exact physical bands on the unchanged independently audited #39 closed family. Two exact noncentral guard implementations and the same suffix padding give both ternary spectra. Not the component's true endpoint.",
+      "verification": {
+        "report_path": "research/2026-11-28-mixed-guard-grafts/verification.json",
+        "command": "bash research/2026-11-28-mixed-guard-grafts/verify.sh",
+        "date": "2026-11-28",
+        "code_commit": "7a40ef4d16dc15bc65c1868e70040b36164b48fd"
       }
     }
   ]

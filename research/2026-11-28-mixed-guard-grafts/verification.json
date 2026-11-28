@@ -1,0 +1,95 @@
+{
+  "status": "verified",
+  "interval": [
+    "4.37719584",
+    "4.3775"
+  ],
+  "spectra": [
+    "L_3",
+    "M_3"
+  ],
+  "forbidden": [
+    "1313",
+    "3131",
+    "21312"
+  ],
+  "pinned_upstream": "3d149dc34f94e67fee0bd2a9a51642a9ba8fd537",
+  "reused_closed_family": {
+    "source_commit": "e9d416ded075d013a3e8069d9f647c1d56580295",
+    "report_path": "research/2026-11-27-mixed-floor/verification.json",
+    "report_sha256": "046ce265f2fc019dfaff46183fb7d927cd299d2f3249331eb86b2253b066af16",
+    "input_sha256": "30c9ab07fc65114f4291227fa6fa4351ff5aee9263e9c2df3d7fcf8fdc426bf2",
+    "mask_sha256": "0f86154d2aa6a1986dc32e637b53506e845aac1bcba2aecdafe90aefacd33d93",
+    "geometries": 676,
+    "adopted_rows": 4644327,
+    "prior_endpoint_tests": 5558342299,
+    "note": "Full independent closure inherited for the exact pinned input and mask; not rerun in default replay."
+  },
+  "root_audit": {
+    "root_rows": 3,
+    "interval": [
+      "13678737/3125000",
+      "1751/400"
+    ],
+    "exact": true,
+    "admissible_mask_bytes": 6078592,
+    "pinned_old_overlap": true
+  },
+  "semantic_audit": {
+    "transitions": 6462,
+    "aliases": 4668,
+    "concrete_chain_exact_shape": 3,
+    "states": 26,
+    "pairs": 17159,
+    "tags": 108,
+    "bindings": 2
+  },
+  "raw_guard": {
+    "radius": 14,
+    "noncentral_upper": "13678737/3125000",
+    "visits": {
+      "111133/133211": 6097014,
+      "111132/133213": 5630824,
+      "111132/13321": 6029596
+    }
+  },
+  "independent_guard": {
+    "radius": 14,
+    "cap": "13678737/3125000",
+    "far_nodes": 140,
+    "far_leaves": 85,
+    "near": [
+      {
+        "root": "111133/133211",
+        "competing_centers": 5748,
+        "near_upper_computed": "29284525611068369838107476890795534342914732350813/6690259273513369319970281280058354648634827643620",
+        "near_upper_display": 4.377188448735514,
+        "extremal_prefixes": [
+          "11131213311113133211",
+          ""
+        ]
+      },
+      {
+        "root": "111132/133213",
+        "competing_centers": 5220,
+        "near_upper_computed": "3021707470787423665085450617832342479402531722009/690329626671961969324821446033941920431831274460",
+        "near_upper_display": 4.37719511670808,
+        "extremal_prefixes": [
+          "12131113123313111132",
+          ""
+        ]
+      },
+      {
+        "root": "111132/13321",
+        "competing_centers": 11001,
+        "near_upper_computed": "3021707470787423665085450617832342479402531722009/690329626671961969324821446033941920431831274460",
+        "near_upper_display": 4.37719511670808,
+        "extremal_prefixes": [
+          "12131113123313111132",
+          ""
+        ]
+      }
+    ]
+  },
+  "transcript_sha256": "53d8876a74e1c22573865346aa0c50bc80a68aa873c20b6cbf225db4c975ef1d"
+}

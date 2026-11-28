@@ -228,3 +228,10 @@ Perron の局所値を「中央の数字＋左右の連分数の尾」で表す�
 - **Why it helps:** The symmetric model cannot reach the whole window `[4.3952,4.3959]`. An explicit guarded binary-tail product in the asymmetric `11/133` family lies strictly inside that window. This is a model obstruction, not a spectral gap. The three families together have 49 certified physical grafts from `4.3775` to the prior `4.44537` endpoint.
 - **Applicability:** The guard is an independent radius-eight exact ternary rational check, with no assumed `313` ban. The ban `21312` requires a 1 after an outward cut ending in `2131` before the separating run of at least five 2s. The other cut is reflected. This preserves the background language and allows a single Lagrange word via increasingly long marked blocks.
 - **Replay:** [Proof and trusted boundaries](../research/2026-11-27-mixed-floor/README.md); run `bash research/2026-11-27-mixed-floor/verify.sh`. Full independent audit covers 676 geometries and 4,644,327 adopted rows, with 5,558,342,299 exact endpoint comparisons. Discovery scheduling and cached witnesses do not enter the verification. The true component endpoint remains open.
+
+## 2026-11-28: 具体根を絞り、同じ閉族で 4.37719584 へ
+
+- **変更:** 短い3組の根すべての上界を下げる代わりに、必要な3組の長めの実接頭語だけを固定。既証の禁止語、採択マスク、後続関係と連結用の継ぎ目はそのまま。
+- **効いた理由:** 短い根で許される高い競合中心が、具体根を固定すると除ける。対称根の厳しい上界に引きずられず、非中心を 4.37719584 以下にできた。3帯の有理端点をつなぎ、4.3775 で既証区間に接続。
+- **検証と条件:** 元の 676 幾何・4,644,327 採択行の独立検算を入力とマスクの同一ハッシュで再利用。新しい3根の非中心上界は、生の有理数による半径14の分枝検査と、交代順序で許される極値尾を求める別実装で検算。具体形状・縮尺比・採択ビットと帯の重なりは別途検査。真の左端や Lean 完全形式化は主張しない。
+- **再現:** [証明・ハッシュ・再現コマンド](../research/2026-11-28-mixed-guard-grafts/README.md)。旧閉族の全再検算も行う場合は `verify.sh --full`。
