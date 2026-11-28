@@ -22,3 +22,50 @@ The script regenerates the graph and data in a temporary directory, byte-compare
 ## Optional: one actual successor path
 
 `bash research/2026-11-27-lean-mixed39/verify.sh --cell4` regenerates the pinned witness for geometry 0 / ratio bin −1 / elementary type 4 (physical root 1211/1211). The original upstream witness exporter is untrusted; Lean rechecks the five-node compact path's endpoint/overlap arithmetic and child ratio images and the selected atomic child-band unions using `GraphCertificate.checkPath` , `mappedBinsCheck`, and `FiniteCover.check` without changing upstream. `Berstein.Mixed39.Cell4.path_covers_of_deltas` applies the existing soundness theorems to get real successor coverage **conditional on the analytic delta and ratio enclosures**. Pass `--successor-cell` instead of `--cell4` to run the same arithmetic checks on all 27 adopted types of that cell, with the canonical list read from the pinned mask. Mask admission is checked against the pinned bytes during extraction rather than by these Lean theorems. No full mask or spectral membership theorem is claimed.
+
+## Semantic replay (November 28)
+
+```sh
+bash research/2026-11-27-lean-mixed39/verify-semantic.sh
+# Same proof bodies with a temporary smaller upstream import graph:
+bash research/2026-11-27-lean-mixed39/verify-semantic.sh --narrow-imports
+```
+
+The replay first checks the source, Mathlib and toolchain pins, regenerates
+the actual V1 DAT, independently decodes its 286 nonzero-tag side rows, and
+byte-compares the emitted Lean table. The Python decoding and the raw DAT
+identity are outside Lean. The emitted rows, finite rational boxes,
+and associated mathematical implications are checked by Lean's kernel.
+No `native_decide`, trusted executable, or new axioms are used in these
+theorems. The two corruption controls reject a wrong periodic anchor and a
+wrong derivative upper bound.
+
+- **Tagged successors:** `Mixed39TagActual` proves transport of the actual
+  infinite continued-fraction anchors and equality of the relative scales
+  for any two decoded rows with the same nonzero tag. The period-trace
+  argument shortens the three nonsyntactic classes; it needs no numerical
+  approximations. `Mixed39TagBounds` checks all 286 dyadic derivative boxes
+  and connects the verified factors to upstream `mappedBinsCheck_cover`
+  when the graph transition is bound to those fields. This is not the
+  untagged case or complete bitmap closure.
+- **From a realized arm pair to the spectra:** The guard proves every
+  noncentral height is at most 1751/400. The splice checks the 14,161 short
+  padding seams and proves that these checks imply legality of every
+  actual mark-free window. `Berstein.Mixed39.spectral_mem_of_realization`
+  derives membership in upstream `markovSpectrum` and constructs an actual
+  one-sided ternary stream with Perron limsup equal to the same point.
+  The equivalence of this one-sided formulation with the classical
+  Diophantine-approximation definition of L is not formalized here.
+- **Current boundary:** The real cover by five successors is proved
+  for one physical root and one elementary type, in
+  `Mixed39Cell4Actual`. The growth and compactness helpers do not assert
+  full chart realization. In
+  `Berstein.Mixed39.target_mem_of_realization`, the premise that
+  every point of [4.3775, 4.44537] has an eligible arm pair is still open in
+  Lean. The original C++ numerical results and interval registry are
+  unchanged.
+
+The narrow import mode only creates temporary files. It selects individual
+pinned Mathlib imports rather than importing all of Mathlib, and extracts
+unchanged declaration bodies for the two upstream bridges it uses.
+It does not patch the upstream checkout.
