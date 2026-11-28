@@ -1,0 +1,20 @@
+{
+  "41": {
+    "added_tested": 1826,
+    "added_survives": 700,
+    "incumbent_rescued": 288,
+    "base_removed": 671
+  },
+  "103": {
+    "added_tested": 1347,
+    "added_survives": 805,
+    "incumbent_rescued": 334,
+    "base_removed": 587
+  },
+  "193": {
+    "added_tested": 1465,
+    "added_survives": 646,
+    "incumbent_rescued": 191,
+    "base_removed": 465
+  }
+}

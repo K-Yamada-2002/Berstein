@@ -63,4 +63,4 @@ for(const [x,y,a,b,g,k,w,index,end=w] of rows){
 }
 assert(rows.length>0&&cmp(previous,lo)===0n);
 console.log(JSON.stringify({root_rows:rows.length,interval:[B.guard_floor,B.upper],exact:true,
- admissible_mask_bytes:A.length,pinned_old_overlap:true}));
+ admissible_mask_bytes:A.length,claimed_graft_join_exact:true}));
