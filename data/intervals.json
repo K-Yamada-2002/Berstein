@@ -315,6 +315,31 @@
         "date": "2026-11-28",
         "code_commit": "c2b89b8a09f014057f16c60c1a8d839a151e4c1b"
       }
+    },
+    {
+      "id": "surgical-exact-cap-20261128",
+      "lower": "4.37372570974",
+      "upper": "4.37719584",
+      "date": "2026-11-28",
+      "date_kind": "verification",
+      "status": "verified",
+      "forbidden_words": [
+        "1313",
+        "3131",
+        "21312",
+        "311131213",
+        "312131113"
+      ],
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/c8d405e7451c8605b46434428c399c6e85020cd7/research/2026-11-28-surgical-cap/README.md",
+      "source_commit": "c8d405e7451c8605b46434428c399c6e85020cd7",
+      "proof_path": "research/2026-11-28-surgical-cap/README.md",
+      "notes": "Inward decimal plot bound of the exact lower endpoint of this certificate, 4 sqrt(1302)/33. Independently replayed 16,725,724 adopted rows and 24 guarded grafts, yielding both ternary spectra. The component endpoint and full Lean formalization are not claimed.",
+      "verification": {
+        "report_path": "research/2026-11-28-surgical-cap/verification.json",
+        "command": "bash research/2026-11-28-surgical-cap/verify.sh",
+        "date": "2026-11-28",
+        "code_commit": "c8d405e7451c8605b46434428c399c6e85020cd7"
+      }
     }
   ]
 }
