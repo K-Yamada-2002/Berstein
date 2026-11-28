@@ -4,6 +4,10 @@ Finding intervals contained in $M \cap [4.1, 4.52]$.
 
 ![Recorded intervals in the Markov spectrum](docs/intervals.svg)
 
+The connected interval within the target is currently verified down to
+[4.37719584](research/2026-11-28-mixed-guard-grafts/README.md).
+This is a certified lower extent, not a claim about the component endpoint.
+
 ## Right of 4.52
 
 ![The verified interval from 4.52 to the exact endpoint α, then two open gaps shown on separate linear zoom levels. Gray regions are not classified by this figure.](docs/right-end.svg)
