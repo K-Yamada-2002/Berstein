@@ -31,6 +31,9 @@ src="$repo/research/2026-11-26-atomic-floor"
   python3 -B "$here/check_tag_trace.py"
   python3 -B "$here/emit_tag_rows.py"
   cmp Mixed39TagTable.lean "$here/Mixed39TagTable.lean"
+  archive="$repo/research/2026-11-27-mixed-floor/grouped-roots.json"
+  python3 -B "$here/emit_shape.py" candidate.dat candidate.json "$archive"
+  python3 -B "$here/emit_derivative.py" candidate.dat candidate.json "$archive" Mixed39ShapeTable.lean
 )
 if [[ "$mode" = --narrow-imports ]]; then
   # Only the three narrow import copies are generated in a temporary directory.
@@ -62,14 +65,17 @@ IMPORTS
   lean -DautoImplicit=false --root="$overlay" -o "$overlay/HallRay/Basic.olean" "$overlay/HallRay/Basic.lean"
   for mod in HallRay/ContinuedFraction/Basic HallRay/ContinuedFraction/Mobius HallRay/ContinuedFraction/PrefixGrowth \
      Berstein/CFInvariant Berstein/CylinderBound Berstein/Normalization Berstein/CFPrefixBounds \
-     Berstein/GraphNumericSound Berstein/Markov; do
+     Berstein/GraphNumericSound Berstein/Markov Berstein/FractionalLinear; do
     lean -DautoImplicit=false -o "$overlay/$mod.olean" "$mod.lean"
   done
   {
     echo 'import Berstein.Normalization'
+    echo 'import Berstein.SemanticCheck'
+    echo 'import Berstein.FractionalLinear'
     echo 'import HallRay.ContinuedFraction.PrefixGrowth'
     echo 'namespace Berstein.GraphMeaning'
     echo 'open HallRay.ContinuedFraction'
+    sed -n '/^theorem coeffs_map/,/^theorem derivativeDen_eval/{ /^theorem derivativeDen_eval/d; p; }' Berstein/SemanticTransport.lean
     sed -n '/^theorem scale_append_ratio/,/^\/-- Checked derivative/{ /^\/-- Checked derivative/d; p; }' Berstein/SemanticTransport.lean
     echo 'end Berstein.GraphMeaning'
   } > "$overlay/Berstein/SemanticTransport.lean"
@@ -93,6 +99,14 @@ for mod in Mixed39Cell4 Mixed39Cell4Actual Mixed39Guard Mixed39FiniteGuard Mixed
   Mixed39TagTrace Mixed39TagTable Mixed39TagActual Mixed39TagBounds; do
   cp "$here/$mod.lean" "$tmp/$mod.lean"
   lean -DautoImplicit=false --root="$tmp" -o "$tmp/$mod.olean" "$tmp/$mod.lean" | tee -a "$tmp/axioms.log"
+done
+cp "$here/Mixed39Shape.lean" "$here/Mixed39Untagged.lean" "$tmp/"
+for mod in Mixed39ShapeTable Mixed39Shape Mixed39Untagged Mixed39UntaggedAnchors; do
+  lean -DautoImplicit=false --root="$tmp" -o "$tmp/$mod.olean" "$tmp/$mod.lean" | tee -a "$tmp/axioms.log"
+done
+# Compile separate generated declarations to bound the size of each kernel decision.
+for file in "$tmp"/Mixed39UntaggedSide[0-9][0-9].lean; do
+  lean -DautoImplicit=false --root="$tmp" -o "${file%.lean}.olean" "$file" | tee -a "$tmp/axioms.log"
 done
 if grep -E 'sorryAx|Lean\.ofReduceBool' "$tmp/axioms.log"; then
   exit 1

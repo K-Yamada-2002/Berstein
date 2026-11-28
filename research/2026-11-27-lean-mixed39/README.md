@@ -7,7 +7,7 @@ This research branch starts a Lean track without changing the numerical interval
 
 All concrete acceptance theorems use kernel decision procedures, not `native_decide` or `lean --run` as a substitute for proof; the replay prints only standard `propext`, `Classical.choice`, and `Quot.sound` dependencies. No `sorry`. The generators only emit data/source, not assumed proof objects; input and regeneration are pinned and compared.
 
-**Not yet formalized here:** that each extracted box bounds the analytic continued-fraction extrema; actual mask admission of each root row and the full successor-cover table; sound infinite descent and the all-position/limsup arguments establishing membership in L and M. The independently verified C++ result is unaffected. The next step is to reuse the pinned upstream graph, fractional-linear and prefix-shrink definitions rather than port the search engine. Export explicit successor-cover witnesses and connect their checker to the actual analytic definitions; generalize the old instance-specific forbidden-word gates instead of duplicating the common library.
+The root arithmetic is only one part of the proof. See the semantic replay below for the derivative, shape and spectral implications, and what still separates those from the full interval theorem.
 
 ## Reproduce
 
@@ -46,8 +46,19 @@ wrong derivative upper bound.
   argument shortens the three nonsyntactic classes; it needs no numerical
   approximations. `Mixed39TagBounds` checks all 286 dyadic derivative boxes
   and connects the verified factors to upstream `mappedBinsCheck_cover`
-  when the graph transition is bound to those fields. This is not the
-  untagged case or complete bitmap closure.
+  when the graph transition is bound to those fields.
+- **Shape and untagged successors:** 49 physical graft pairs start in the
+  fine Q51 shape boxes, and 70 one-digit transitions preserve them along
+  every certified path via upstream `shape_transport`. The 12 distinct
+  periodic anchors are enclosed by 26-digit folds. All 6,176 untagged
+  derivative boxes in the unchanged Q48 DAT pass kernel checks against
+  those finer inputs. The proof reuses upstream `scale_append_ratio` and
+  `square_fractional_enclosure`; each generated state's `actual` theorem
+  gives a real relative-scale bound conditional on the current prefix
+  lying in its shape box. The extractor independently binds those inputs
+  to the pinned DAT and archive, and checks the known 47 failures of
+  coarse-input interval propagation. This is not an admission or
+  successor-cover check.
 - **From a realized arm pair to the spectra:** The guard proves every
   noncentral height is at most 1751/400. The splice checks the 14,161 short
   padding seams and proves that these checks imply legality of every
@@ -67,5 +78,5 @@ wrong derivative upper bound.
 
 The narrow import mode only creates temporary files. It selects individual
 pinned Mathlib imports rather than importing all of Mathlib, and extracts
-unchanged declaration bodies for the two upstream bridges it uses.
+unchanged declaration bodies for the required upstream bridges.
 It does not patch the upstream checkout.
