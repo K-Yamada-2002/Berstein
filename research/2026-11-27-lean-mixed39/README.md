@@ -59,6 +59,16 @@ wrong derivative upper bound.
   to the pinned DAT and archive, and checks the known 47 failures of
   coarse-input interval propagation. This is not an admission or
   successor-cover check.
+- **Attained raw endpoints:** `Berstein.Mixed39.Raw.both_attained` constructs two actual
+  legal ternary infinite streams for any consistent physical prefix.
+  Consistency holds at the 49 grafts and is invariant along the
+  70 digit moves. The 398 rational CF label bounds and 676 deduplicated
+  endpoint-transport and order records are kernel-checked. The external
+  extractor matches these to the 8,256 raw IDs and all 6,462 legal moves
+  from the pinned DAT. The Lean transport theorem is an identity of full
+  streams proved from an 18-digit test, not a numerical proximity claim.
+  Attainment suffices for the planned reuse of the older cylinder hull;
+  this does not assert that the chosen endpoints are global extrema.
 - **From a realized arm pair to the spectra:** The guard proves every
   noncentral height is at most 1751/400. The splice checks the 14,161 short
   padding seams and proves that these checks imply legality of every

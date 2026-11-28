@@ -34,6 +34,8 @@ src="$repo/research/2026-11-26-atomic-floor"
   archive="$repo/research/2026-11-27-mixed-floor/grouped-roots.json"
   python3 -B "$here/emit_shape.py" candidate.dat candidate.json "$archive"
   python3 -B "$here/emit_derivative.py" candidate.dat candidate.json "$archive" Mixed39ShapeTable.lean
+  python3 -B "$here/emit_attainability.py" candidate.json
+  python3 -B "$here/emit_raw.py" candidate.dat candidate.json
 )
 if [[ "$mode" = --narrow-imports ]]; then
   # Only the three narrow import copies are generated in a temporary directory.
@@ -106,6 +108,15 @@ for mod in Mixed39ShapeTable Mixed39Shape Mixed39Untagged Mixed39UntaggedAnchors
 done
 # Compile separate generated declarations to bound the size of each kernel decision.
 for file in "$tmp"/Mixed39UntaggedSide[0-9][0-9].lean; do
+  lean -DautoImplicit=false --root="$tmp" -o "${file%.lean}.olean" "$file" | tee -a "$tmp/axioms.log"
+done
+# Raw periods are attached to actual streams, not assumed to be global extrema.
+for mod in Mixed39RawCore Mixed39RawLegal Mixed39RawContexts Mixed39RawAttained Mixed39RawOrder Mixed39RawMove; do
+  if [[ -f "$here/$mod.lean" ]]; then cp "$here/$mod.lean" "$tmp/$mod.lean"; fi
+  lean -DautoImplicit=false --root="$tmp" -o "$tmp/$mod.olean" "$tmp/$mod.lean" | tee -a "$tmp/axioms.log"
+done
+# Small batches of deduplicated records keep kernel reduction bounded.
+for file in "$tmp"/Mixed39RawBounds[0-9][0-9].lean "$tmp"/Mixed39RawMoves[0-9][0-9].lean; do
   lean -DautoImplicit=false --root="$tmp" -o "${file%.lean}.olean" "$file" | tee -a "$tmp/axioms.log"
 done
 if grep -E 'sorryAx|Lean\.ofReduceBool' "$tmp/axioms.log"; then
