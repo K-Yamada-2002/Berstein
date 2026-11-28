@@ -90,3 +90,13 @@ The narrow import mode only creates temporary files. It selects individual
 pinned Mathlib imports rather than importing all of Mathlib, and extracts
 unchanged declaration bodies for the required upstream bridges.
 It does not patch the upstream checkout.
+
+## Grouped bitmap and successor replay (November 28)
+
+[Grouped replay and trust boundary](grouped/README.md) extends the same
+physical 1211/1211 cell to all 27 original adopted parent atoms. It
+reuses the actual endpoint proof above and verifies a physical
+successor step, actual destination ratio, and original admitted
+child atom. A separate executable four-geometry run checks the grouped
+and ungrouped finite witnesses against the same original bitmap.
+This still does not give full recursive closure or a spectral interval theorem.
