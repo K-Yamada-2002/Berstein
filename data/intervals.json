@@ -292,6 +292,29 @@
         "date": "2026-11-28",
         "code_commit": "7a40ef4d16dc15bc65c1868e70040b36164b48fd"
       }
+    },
+    {
+      "id": "mixed-exact-guard-20261128",
+      "lower": "4.37719583303",
+      "upper": "4.37719584",
+      "date": "2026-11-28",
+      "date_kind": "verification",
+      "forbidden_words": [
+        "1313",
+        "3131",
+        "21312"
+      ],
+      "status": "verified",
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/c2b89b8a09f014057f16c60c1a8d839a151e4c1b/research/2026-11-28-exact-mixed-cap/README.md",
+      "source_commit": "c2b89b8a09f014057f16c60c1a8d839a151e4c1b",
+      "proof_path": "research/2026-11-28-exact-mixed-cap/README.md",
+      "notes": "Inward rational plot bound for the exact inclusion from 6 sqrt(1495)/53. Exact all-position guard uses a reversed suffix automaton and checked interval invariants; same #39 graph and #41 grafts.",
+      "verification": {
+        "report_path": "research/2026-11-28-exact-mixed-cap/verification.json",
+        "command": "bash research/2026-11-28-exact-mixed-cap/verify.sh",
+        "date": "2026-11-28",
+        "code_commit": "c2b89b8a09f014057f16c60c1a8d839a151e4c1b"
+      }
     }
   ]
 }
