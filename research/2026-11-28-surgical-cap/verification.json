@@ -1,0 +1,179 @@
+{
+  "date": "2026-11-28",
+  "proof_kind": "independent exact integer and rational replay; no Lean claim",
+  "interval_exact": [
+    "4 sqrt(1302)/33",
+    "13678737/3125000"
+  ],
+  "arithmetic_chain": [
+    "43737257/10000000",
+    "13678737/3125000"
+  ],
+  "plotting_lower_inward": "4.37372570974",
+  "previous_guard_overlap": "6 sqrt(1495)/53 < 13678737/3125000",
+  "bans": [
+    "1313",
+    "3131",
+    "21312",
+    "311131213",
+    "312131113"
+  ],
+  "pinned_upstream": "3d149dc34f94e67fee0bd2a9a51642a9ba8fd537",
+  "checker_counterpart_commit": "47126ce6033681d321e2a4019d06c59572285d95",
+  "independent_checker_sha256": "3c359b7e40139b7619342fb29f836eba3d92cede9e00e1ab33454ce06602354f",
+  "compiler": "c++ (Debian 14.2.0-19) 14.2.0",
+  "input_graph_sha256": "08e5d17013fcb9b6ddf398952111551b08db2ea2cf2af212ab43471c7efd8f82",
+  "mask_sha256": "c186ca5a33c9b58b852fb73a748dd5c94a4e7efc35d4b76f7705951c24ae71e4",
+  "mask_bytes": 22480000,
+  "stored_mask_part_sha256": {
+    "adopted.bits.xz.b64.part-0": "81ada223cb9bc7e7d1d54bdfdca92f3bf3f05ba018ba8038f1856a5aab00fd6c",
+    "adopted.bits.xz.b64.part-1": "35f200bdc50da9ed67a6c9c50892fb7ebfd7c42aaa51a484e4cdf61052cfe063",
+    "adopted.bits.xz.b64.part-2": "59148656d42fec24e1b40635f049bd94552affbcd36a9fcca50c745d011b9d2a"
+  },
+  "sides": 50,
+  "geometries": 2500,
+  "extension_pairs": 30884,
+  "transitions": 16960,
+  "root_grafts": 24,
+  "live_contexts": 23,
+  "splice_pairs": 529,
+  "adopted_rows": 16725724,
+  "adopted_cells": 702379,
+  "endpoint_tests": 19263723920,
+  "guards_exact": "4 sqrt(1302)/33",
+  "independent_guard_rational": "4.37372570974",
+  "frozen_inputs_ok": true,
+  "regeneration_and_root_replay_sha256": "93fbb9e61dfc9b8d9cab9ba31e4868f3773e88b904ab2ce3309fc9b7604f5c22",
+  "locally_tested_negative_controls": {
+    "missing_proven_root_bit_rejected": true,
+    "false_background_upper_bound_rejected": true
+  },
+  "slices": [
+    {
+      "passed": true,
+      "geometry_range": [
+        0,
+        312
+      ],
+      "adopted_rows": 2137637,
+      "adopted_cells": 87672,
+      "child_vertices": 243159599,
+      "endpoint_tests": 2494442715,
+      "pair_tests": 8319839,
+      "certified_unions": 17570459,
+      "failed_cells": 0
+    },
+    {
+      "passed": true,
+      "geometry_range": [
+        312,
+        624
+      ],
+      "adopted_rows": 2157527,
+      "adopted_cells": 87672,
+      "child_vertices": 279143475,
+      "endpoint_tests": 2864403341,
+      "pair_tests": 11308792,
+      "certified_unions": 21606106,
+      "failed_cells": 0
+    },
+    {
+      "passed": true,
+      "geometry_range": [
+        624,
+        936
+      ],
+      "adopted_rows": 2095149,
+      "adopted_cells": 87668,
+      "child_vertices": 200269447,
+      "endpoint_tests": 2061739346,
+      "pair_tests": 8263103,
+      "certified_unions": 16627246,
+      "failed_cells": 0
+    },
+    {
+      "passed": true,
+      "geometry_range": [
+        936,
+        1248
+      ],
+      "adopted_rows": 2093944,
+      "adopted_cells": 87671,
+      "child_vertices": 266394987,
+      "endpoint_tests": 2736674080,
+      "pair_tests": 11525724,
+      "certified_unions": 22836308,
+      "failed_cells": 0
+    },
+    {
+      "passed": true,
+      "geometry_range": [
+        1248,
+        1560
+      ],
+      "adopted_rows": 2124705,
+      "adopted_cells": 87672,
+      "child_vertices": 247856257,
+      "endpoint_tests": 2539673172,
+      "pair_tests": 7248509,
+      "certified_unions": 17185500,
+      "failed_cells": 0
+    },
+    {
+      "passed": true,
+      "geometry_range": [
+        1560,
+        1872
+      ],
+      "adopted_rows": 2045385,
+      "adopted_cells": 87639,
+      "child_vertices": 230627095,
+      "endpoint_tests": 2367604300,
+      "pair_tests": 8269928,
+      "certified_unions": 18226345,
+      "failed_cells": 0
+    },
+    {
+      "passed": true,
+      "geometry_range": [
+        1872,
+        2184
+      ],
+      "adopted_rows": 2056844,
+      "adopted_cells": 87666,
+      "child_vertices": 203883220,
+      "endpoint_tests": 2097591329,
+      "pair_tests": 8315851,
+      "certified_unions": 17614419,
+      "failed_cells": 0
+    },
+    {
+      "passed": true,
+      "geometry_range": [
+        2184,
+        2496
+      ],
+      "adopted_rows": 1989470,
+      "adopted_cells": 87607,
+      "child_vertices": 202392065,
+      "endpoint_tests": 2081277767,
+      "pair_tests": 8075560,
+      "certified_unions": 17127952,
+      "failed_cells": 0
+    },
+    {
+      "passed": true,
+      "geometry_range": [
+        2496,
+        2500
+      ],
+      "adopted_rows": 25063,
+      "adopted_cells": 1112,
+      "child_vertices": 1967535,
+      "endpoint_tests": 20317870,
+      "pair_tests": 91388,
+      "certified_unions": 170512,
+      "failed_cells": 0
+    }
+  ]
+}
