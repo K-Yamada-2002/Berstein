@@ -340,6 +340,32 @@
         "date": "2026-11-28",
         "code_commit": "c8d405e7451c8605b46434428c399c6e85020cd7"
       }
+    },
+    {
+      "id": "palindrome-guarded-seam-20261129",
+      "lower": "4.37367679",
+      "upper": "4.37373",
+      "date": "2026-11-29",
+      "date_kind": "verification",
+      "status": "verified",
+      "forbidden_words": [
+        "1313",
+        "21312",
+        "311131213",
+        "312131113",
+        "3131",
+        "131212131"
+      ],
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/073f374c2b083b9abdc731520104376dfc7dcd7f/research/2026-11-29-evening-palindrome/README.md",
+      "source_commit": "073f374c2b083b9abdc731520104376dfc7dcd7f",
+      "proof_path": "research/2026-11-29-evening-palindrome/README.md",
+      "notes": "Exact rational extension in both ternary spectra. One guarded graft overlaps the previously certified lower extent. Independent full replay of a fixed 23,754,172-row family; not a true component endpoint or Lean formalization.",
+      "verification": {
+        "report_path": "research/2026-11-29-evening-palindrome/verification.json",
+        "command": "bash research/2026-11-29-evening-palindrome/verify.sh",
+        "date": "2026-11-29",
+        "code_commit": "073f374c2b083b9abdc731520104376dfc7dcd7f"
+      }
     }
   ]
 }
