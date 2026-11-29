@@ -1,0 +1,72 @@
+[
+  {
+    "forbidden": [
+      "1313",
+      "21312",
+      "311131213",
+      "312131113",
+      "3131"
+    ],
+    "contexts": 23,
+    "minimized_contexts": 22,
+    "sides": 50,
+    "merged_sides": 50,
+    "context_equivalences": [
+      [
+        "31113121",
+        "31213111"
+      ]
+    ]
+  },
+  {
+    "forbidden": [
+      "12131113",
+      "1313",
+      "21312",
+      "31113121",
+      "3131"
+    ],
+    "contexts": 22,
+    "minimized_contexts": 21,
+    "sides": 46,
+    "merged_sides": 46,
+    "context_equivalences": [
+      [
+        "3111312",
+        "313"
+      ]
+    ]
+  },
+  {
+    "forbidden": [
+      "131212131",
+      "1313",
+      "21312",
+      "311131213",
+      "312131113",
+      "3131"
+    ],
+    "contexts": 28,
+    "minimized_contexts": 27,
+    "sides": 60,
+    "merged_sides": 58,
+    "context_equivalences": [
+      [
+        "13121213",
+        "313"
+      ]
+    ]
+  },
+  {
+    "forbidden": [
+      "131",
+      "132",
+      "231"
+    ],
+    "contexts": 5,
+    "minimized_contexts": 5,
+    "sides": 18,
+    "merged_sides": 18,
+    "context_equivalences": []
+  }
+]

@@ -1,0 +1,91 @@
+[
+  {
+    "pass_count": 2,
+    "old_projected": 1591403,
+    "coarse": null,
+    "fine": 3058569,
+    "fine_accepted_in_both_halves": 1523185
+  },
+  {
+    "pass_count": 3,
+    "old_projected": 1477423,
+    "coarse": null,
+    "fine": 2802462,
+    "fine_accepted_in_both_halves": 1391860
+  },
+  {
+    "pass_count": 4,
+    "old_projected": 1310674,
+    "coarse": 1183926,
+    "fine": 2443902,
+    "old_vs_fold": {
+      "common": 1183897,
+      "left_only": 126777,
+      "right_only": 29
+    },
+    "fine_accepted_in_both_halves": 1206972,
+    "fold_vs_both_fine": {
+      "common": 1183926,
+      "left_only": 0,
+      "right_only": 23046
+    }
+  },
+  {
+    "pass_count": 5,
+    "old_projected": 1092065,
+    "coarse": 929934,
+    "fine": 1994044,
+    "old_vs_fold": {
+      "common": 929914,
+      "left_only": 162151,
+      "right_only": 20
+    },
+    "fine_accepted_in_both_halves": 975324,
+    "fold_vs_both_fine": {
+      "common": 929934,
+      "left_only": 0,
+      "right_only": 45390
+    }
+  },
+  {
+    "pass_count": 6,
+    "old_projected": 799336,
+    "coarse": 588498,
+    "fine": 1385928,
+    "old_vs_fold": {
+      "common": 588492,
+      "left_only": 210844,
+      "right_only": 6
+    },
+    "fine_accepted_in_both_halves": 663308,
+    "fold_vs_both_fine": {
+      "common": 588496,
+      "left_only": 2,
+      "right_only": 74812
+    }
+  },
+  {
+    "pass_count": 7,
+    "old_projected": null,
+    "coarse": 218347,
+    "fine": 679610,
+    "fine_accepted_in_both_halves": 308940,
+    "fold_vs_both_fine": {
+      "common": 218347,
+      "left_only": 0,
+      "right_only": 90593
+    }
+  },
+  {
+    "pass_count": 8,
+    "old_projected": null,
+    "coarse": 18273,
+    "fine": null
+  },
+  {
+    "pass_count": 10,
+    "old_projected": null,
+    "coarse": 0,
+    "fine": null
+  }
+]

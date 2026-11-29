@@ -1,0 +1,1 @@
+{"cells": 51, "pass_cells": 49, "failed": [[78, 110, "uncovered adopted row(s): geometry=78 bin=110 types=7, vertices=4726\n"], [1302, -21, "uncovered adopted row(s): geometry=1302 bin=-21 types=28, vertices=3342\n"]]}

@@ -1,0 +1,43 @@
+{
+  "first_added": 8,
+  "greedy_restored": [
+    [
+      2364202,
+      131,
+      -21,
+      10
+    ],
+    [
+      2364203,
+      131,
+      -21,
+      11
+    ],
+    [
+      2364234,
+      131,
+      -20,
+      10
+    ],
+    [
+      2364235,
+      131,
+      -20,
+      11
+    ]
+  ],
+  "successors": [
+    [
+      131,
+      -21,
+      false,
+      "uncovered adopted row(s): geometry=131 bin=-21 types=10,11, vertices=2427\n"
+    ],
+    [
+      131,
+      -20,
+      false,
+      "uncovered adopted row(s): geometry=131 bin=-20 types=10,11, vertices=2427\n"
+    ]
+  ]
+}
