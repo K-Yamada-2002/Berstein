@@ -1,0 +1,3 @@
+depth=8 {"arms": [5477, 5245], "covered_until": 4.373730002566178, "target": [4.37367679, 4.37373], "covered": true, "chain": 1830, "width_max": 1.1177018311724964e-07}
+depth=9 {"arms": [16066, 15389], "covered_until": 4.373730004589507, "target": [4.37367679, 4.37373], "covered": true, "chain": 5421, "width_max": 4.290191352123888e-08}
+depth=10 

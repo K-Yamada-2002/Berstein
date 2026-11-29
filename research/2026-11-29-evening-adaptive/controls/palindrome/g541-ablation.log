@@ -1,0 +1,20 @@
+candidate.dat terminal.bin g541-probe.bin
+uncovered adopted row(s): geometry=541 bin=-94 types=25, vertices=4081
+uncovered adopted row(s): geometry=541 bin=98 types=24, vertices=4173
+{"geometry_finished":541,"rows":2,"vertices":8254,"pair_tests":13190215,"failures":2,"seconds":4.23382}
+{"passed":false,"geometry_range":[541,542],"adopted_rows":2,"adopted_cells":2,"child_vertices":8254,"endpoint_tests":21109308,"pair_tests":13190215,"certified_unions":8213,"failed_cells":2}
+fine.dat fine.seed.bin fine.parents.bin
+uncovered adopted row(s): geometry=541 bin=-188 types=25, vertices=4041
+uncovered adopted row(s): geometry=541 bin=-187 types=25, vertices=4057
+uncovered adopted row(s): geometry=541 bin=196 types=24, vertices=4142
+{"geometry_finished":541,"rows":4,"vertices":16372,"pair_tests":18887732,"failures":3,"seconds":5.27863}
+{"passed":false,"geometry_range":[541,542],"adopted_rows":4,"adopted_cells":4,"child_vertices":16372,"endpoint_tests":30190961,"pair_tests":18887732,"certified_unions":15892,"failed_cells":3}
+g541-pointshape.dat terminal.bin g541-probe.bin
+uncovered adopted row(s): geometry=541 bin=-94 types=25, vertices=4081
+{"geometry_finished":541,"rows":2,"vertices":8254,"pair_tests":6314634,"failures":1,"seconds":1.98262}
+{"passed":false,"geometry_range":[541,542],"adopted_rows":2,"adopted_cells":2,"child_vertices":8254,"endpoint_tests":9990321,"pair_tests":6314634,"certified_unions":4483,"failed_cells":1}
+g541-widemenu.dat terminal.bin g541-probe.bin
+uncovered adopted row(s): geometry=541 bin=-94 types=25, vertices=16990
+uncovered adopted row(s): geometry=541 bin=98 types=24, vertices=17112
+{"geometry_finished":541,"rows":2,"vertices":34102,"pair_tests":214605863,"failures":2,"seconds":63.4374}
+{"passed":false,"geometry_range":[541,542],"adopted_rows":2,"adopted_cells":2,"child_vertices":34102,"endpoint_tests":343237770,"pair_tests":214605863,"certified_unions":34042,"failed_cells":2}

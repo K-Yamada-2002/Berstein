@@ -1,0 +1,9 @@
+15c26e19c27a87f1db4b022133a607f1fa0c72f2d8efbf14fca312deb64e8c7b  b64-six.snapshot.bin
+{"pieces": 1020, "components": 1, "largest": [[4.128222908932552, 4.128222908945686]]}
+goal 4.128222908932552 4.128222908945686 reached 4.128222908945686 links 1 geometries [190]
+guards {'22112212123321/12231122221121'}
+22112212123321/12231122221121 0 {"radius": 20, "rational_cap": "206411/50000", "background_nodes": 11, "roots": [{"root": "22112212123321/12231122221121", "nodes": 16, "tested": 7}]}
+
+{"root_rows":1,"interval":["516027863616569/125000000000000","2064111454472843/500000000000000"],"exact":true,"admissible_mask_bytes":5826816,"claimed_graft_join_exact":true}
+{"geometry_finished":190,"rows":23,"vertices":3920,"pair_tests":0,"failures":0,"seconds":0.0330252}
+{"passed":true,"geometry_range":[190,191],"adopted_rows":23,"adopted_cells":1,"child_vertices":3920,"endpoint_tests":47798,"pair_tests":0,"certified_unions":8,"failed_cells":0}

@@ -1,0 +1,4 @@
+{"arms": [74, 71], "covered_until": 4.373730195747829, "target": [4.37367679, 4.37373], "covered": true, "chain": 21, "width_max": 5.250562144321073e-06}
+{"arms": [217, 208], "covered_until": 4.373730195747829, "target": [4.37367679, 4.37373], "covered": true, "chain": 66, "width_max": 2.0108075329183977e-06}
+{"arms": [636, 610], "covered_until": 4.373730137280823, "target": [4.37367679, 4.37373], "covered": true, "chain": 201, "width_max": 7.660794172669443e-07}
+{"arms": [1867, 1788], "covered_until": 4.373730012817794, "target": [4.37367679, 4.37373], "covered": true, "chain": 608, "width_max": 2.94027480672461e-07}

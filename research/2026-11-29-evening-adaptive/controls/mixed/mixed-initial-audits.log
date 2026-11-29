@@ -1,0 +1,6 @@
+goal 4.128222908932552 4.128222908945686 reached 4.128222908945686 links 1 geometries [536]
+{"root_rows":1,"interval":["516027863616569/125000000000000","2064111454472843/500000000000000"],"exact":true,"admissible_mask_bytes":11653632,"claimed_graft_join_exact":true}
+{"guard": "206411/50000", "background_nodes": [7, 11], "roots": [{"root": "221122322/122311123", "noncenter_probes": 8}]}
+goal 4.09999 4.10001 reached 4.10001 links 1 geometries [209]
+{"root_rows":1,"interval":["409999/100000","410001/100000"],"exact":true,"admissible_mask_bytes":11653632,"claimed_graft_join_exact":true}
+{"guard": "409999/100000", "background_nodes": [16, 16], "roots": [{"root": "212211211/1212221", "noncenter_probes": 6}]}

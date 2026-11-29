@@ -1,0 +1,143 @@
+{
+  "coarse": {
+    "size": 2913408,
+    "final_count": 699124,
+    "final_sha256": "01543644e09f1ef46f698dc69b39550babdf2a5b98d85625e0cfc36ad18dbb50",
+    "parts": [
+      {
+        "name": "coarse-00",
+        "length": 45000,
+        "sha256": "b989f78b358683c806b1ed63dcd1532f495d91781e12a7ed4120128abd47c154"
+      },
+      {
+        "name": "coarse-01",
+        "length": 45000,
+        "sha256": "ddbe89c38ee877a71bf2ddaf77be4abc76124dfa17209389a20da63570c3effe"
+      },
+      {
+        "name": "coarse-02",
+        "length": 38314,
+        "sha256": "d0239940f28d155005374475d5e128978ef55c1cfad3edab7b8ac50d94c4a20c"
+      }
+    ],
+    "input": "alternate/universal"
+  },
+  "ratio2": {
+    "size": 5826816,
+    "final_count": 3281179,
+    "final_sha256": "7b14ef385e608306d334d10b07b88296e8cf18b7017f7e621deac8b63bcce7bd",
+    "parts": [
+      {
+        "name": "ratio2-00",
+        "length": 45000,
+        "sha256": "9607f7fc5b0cb72ad66e8cfc6f7d8a95ae93fb8e9a465e4c4b1a94c6e5761c6d"
+      },
+      {
+        "name": "ratio2-01",
+        "length": 45000,
+        "sha256": "c86855e6b5b1560e0d9eb9f5a80515e86daa4818c623573440f4aa24711d7d29"
+      },
+      {
+        "name": "ratio2-02",
+        "length": 42060,
+        "sha256": "19a4d8c33aaf4ace10ad2d1b92f2d2fcc0358c0b24a4f59fe2d1570e4e7efe39"
+      }
+    ],
+    "input": "alternate/fine-run"
+  },
+  "band2": {
+    "size": 5826816,
+    "final_count": 3809544,
+    "final_sha256": "87964abbf6ec120eedaa148f1c7de40b81575850faa5329bf5d401e871324ee5",
+    "parts": [
+      {
+        "name": "band2-00",
+        "length": 45000,
+        "sha256": "66bf3a9c22b1b2dd884aac2eee2b6a202923a07638d747eda22a60630ba79484"
+      },
+      {
+        "name": "band2-01",
+        "length": 45000,
+        "sha256": "22c888c524cae57449f228110a04686b20e2f87912c640f556a6e2e16853cc20"
+      },
+      {
+        "name": "band2-02",
+        "length": 45000,
+        "sha256": "efd2ad6ae2877df1b59d0f56e73268e96f1137385a110733bbb85bce682c9fa1"
+      },
+      {
+        "name": "band2-03",
+        "length": 22352,
+        "sha256": "0ec8bf700d02fbdc515c9c69e9243629088984c7c31584884490fd96f3e9006a"
+      }
+    ],
+    "input": "alternate/b64-run"
+  },
+  "relax": {
+    "size": 5179392,
+    "final_count": 2989514,
+    "final_sha256": "64493c92a44910b619d8c2cf7581ade2948c44cac378ed5ec40795605a9c6e35",
+    "parts": [
+      {
+        "name": "relax-00",
+        "length": 45000,
+        "sha256": "9d0fbc4381a11b0d858fc03ec78fc25e3a2bf16304d64bb6086d0b9b84dd7830"
+      },
+      {
+        "name": "relax-01",
+        "length": 45000,
+        "sha256": "ae8c272dde9687799795bb696a936be67bc91614cc75892202324d3a2d056f87"
+      },
+      {
+        "name": "relax-02",
+        "length": 28589,
+        "sha256": "3ceba895ee715910fb53effd1af7bf68a36d9b57e88eb0e55e31af647d80afc9"
+      }
+    ],
+    "input": "relax/universal"
+  },
+  "mixed": {
+    "size": 11653632,
+    "final_count": 1356615,
+    "final_sha256": "31ac89d8b363e6b953e86fcdb93cbf59b8235c2e92a0acf6dadd18f2e5831917",
+    "parts": [
+      {
+        "name": "mixed-00",
+        "length": 45000,
+        "sha256": "a0e71f978fe6ca38217a6dec02ea9cdfa0821667ceb3c31971308f83df73bbed"
+      },
+      {
+        "name": "mixed-01",
+        "length": 45000,
+        "sha256": "d006436a7c65f4026611d123a8f9f1b41bb1fa72b41567773d4e433c8d5e575f"
+      },
+      {
+        "name": "mixed-02",
+        "length": 5918,
+        "sha256": "75a1dc9c427ce2e1cb315b0b0add593e3abfdad55c27b34fe25e9971a54331a1"
+      }
+    ],
+    "input": "mixed/universal"
+  },
+  "pal20": {
+    "size": 32371200,
+    "base_sha256": "cb8e3d09a1e9f15846bdeb91828bbb443483b7df535aab0f8dd4b214a2525a03",
+    "final_sha256": "0171b3fbbed75a185a10d1eb39352a9853a9f344f791b3c84ecaf1f75b505950",
+    "base_count": 23809866,
+    "final_count": 23754194,
+    "deleted": 55672,
+    "parts": [
+      {
+        "name": "pal20-00",
+        "length": 45000,
+        "sha256": "2e3af9ee5228cc38a854e9af23814161ea8ba967b1f7bbf15b4d11596c95aab1"
+      },
+      {
+        "name": "pal20-01",
+        "length": 32042,
+        "sha256": "5665e004fdd923628aa374ad77901ef497de780db60d83d04c3a5b3f2f207811"
+      }
+    ],
+    "input": "palindrome/continued"
+  }
+}

@@ -1,0 +1,10 @@
+7b14ef385e608306d334d10b07b88296e8cf18b7017f7e621deac8b63bcce7bd  fine7.snapshot.bin
+{"pieces": 833, "components": 1, "largest": [[4.128222908932552, 4.128222908945686]]}
+goal 4.128222908932552 4.128222908945686 reached 4.128222908945686 links 1 geometries [190]
+guards {'22112212123321/12231122221121'}
+22112212123321/12231122221121 0 {"radius": 20, "rational_cap": "206411/50000", "background_nodes": 11, "roots": [{"root": "22112212123321/12231122221121", "nodes": 16, "tested": 7}]}
+
+{"root_rows":1,"interval":["516027863616569/125000000000000","2064111454472843/500000000000000"],"exact":true,"admissible_mask_bytes":5826816,"claimed_graft_join_exact":true}
+uncovered adopted row(s): geometry=190 bin=165 types=24,25,28, vertices=3176
+{"geometry_finished":190,"rows":11,"vertices":3176,"pair_tests":4163583,"failures":1,"seconds":2.05842}
+{"passed":false,"geometry_range":[190,191],"adopted_rows":11,"adopted_cells":1,"child_vertices":3176,"endpoint_tests":6305703,"pair_tests":4163583,"certified_unions":3083,"failed_cells":1}
