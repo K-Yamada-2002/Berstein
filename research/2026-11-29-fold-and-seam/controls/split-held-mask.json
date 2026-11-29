@@ -1,0 +1,50 @@
+[
+  {
+    "bin": 16,
+    "passed": false,
+    "geometry_range": [
+      139,
+      140
+    ],
+    "adopted_rows": 3,
+    "adopted_cells": 1,
+    "child_vertices": 2756,
+    "endpoint_tests": 4278979,
+    "pair_tests": 2635117,
+    "certified_unions": 2667,
+    "failed_cells": 1,
+    "stderr": "uncovered adopted row(s): geometry=139 bin=16 types=6,7,20, vertices=2756\n"
+  },
+  {
+    "bin": 32,
+    "passed": false,
+    "geometry_range": [
+      139,
+      140
+    ],
+    "adopted_rows": 3,
+    "adopted_cells": 1,
+    "child_vertices": 2743,
+    "endpoint_tests": 2735530,
+    "pair_tests": 1653969,
+    "certified_unions": 2663,
+    "failed_cells": 1,
+    "stderr": "uncovered adopted row(s): geometry=139 bin=32 types=6,7, vertices=2743\n"
+  },
+  {
+    "bin": 33,
+    "passed": false,
+    "geometry_range": [
+      139,
+      140
+    ],
+    "adopted_rows": 3,
+    "adopted_cells": 1,
+    "child_vertices": 2732,
+    "endpoint_tests": 2693252,
+    "pair_tests": 1628326,
+    "certified_unions": 2655,
+    "failed_cells": 1,
+    "stderr": "uncovered adopted row(s): geometry=139 bin=33 types=6,7, vertices=2732\n"
+  }
+]

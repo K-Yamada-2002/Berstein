@@ -1,0 +1,65 @@
+--- relative-cached.cpp
++++ relative-phase.cpp
+@@ -59,7 +59,7 @@
+  for(int i=0;i<n;i++)assert(coeff[i]==0);
+  return result;
+ }
+-struct Rect{int u,w,child,lo,hi;};
++struct Rect{int u,w,child;array<int,2> lo,hi;};
+ int main(int argc,char**argv){
+  if(argc!=3&&argc!=4&&argc!=5&&argc!=7){cerr<<"input.dat output.json [verify-existing.alive.bin | --round-limit N]\n";return 2;}
+  bool verification_only=argc==4;
+@@ -93,29 +93,32 @@
+  }
+  assert(in);
+  vector<vector<Rect>> rects(S*S);
+- vector<I> rel(2*B+1);
++ array<array<vector<I>,2>,2> rel;
+  ifstream ranges(string(argv[1])+".ratio-grid");
+  int span;
+  ranges>>span; if(span!=B) return 2;
+- for(auto &v:rel)ranges>>v.l>>v.h;
++ for(auto &phase:rel)for(auto &type:phase){type.resize(2*B+1);for(auto &v:type)ranges>>v.l>>v.h;}
+  if(!ranges) return 2;
+  auto started=chrono::steady_clock::now();
+  for(int a=0;a<S;a++)for(int b=0;b<S;b++){
+   int g=a*S+b;
+   for(auto pair:pairs){int u=pair[0],w=pair[1];const auto&x=ext[a][u];const auto&y=ext[b][w];
+    if(x.child<0||y.child<0||(pair[2]&&(!x.spine||!y.spine)))continue;
+-   int lo,hi;
+-   if(x.constant&&x.constant==y.constant){lo=hi=0;}
+-   else{
+-    if(W(y.scale.l)*D<W(rel.front().h)*x.scale.h ||
+-       W(y.scale.h)*D>W(rel.back().l)*x.scale.l)continue;
++   array<int,2> lo{},hi{};
++   bool ok=false;
++   for(int ph=0;ph<2;ph++){
++    lo[ph]=1; hi[ph]=0;
++    if(x.constant&&x.constant==y.constant){lo[ph]=hi[ph]=0;ok=true;continue;}
++    auto& a=rel[ph][0];auto& b=rel[ph][1];
++    if(W(y.scale.l)*D<W(a.front().h)*x.scale.h || W(y.scale.h)*D>W(b.back().l)*x.scale.l)continue;
+     I c=divi(y.scale,x.scale);
+-    auto i=upper_bound(rel.begin(),rel.end(),c.l,[](Z v,I r){return v<r.h;});
+-    auto j=lower_bound(rel.begin(),rel.end(),c.h,[](I r,Z v){return r.l<v;});
+-    if(i==rel.begin()||j==rel.end())continue;
+-    lo=int(i-rel.begin())-B-1;hi=int(j-rel.begin())-B;
++    auto i=upper_bound(a.begin(),a.end(),c.l,[](Z v,I r){return v<r.h;});
++    auto j=lower_bound(b.begin(),b.end(),c.h,[](I r,Z v){return r.l<v;});
++    if(i==a.begin()||j==b.end())continue;
++    lo[ph]=int(i-a.begin())-B-1;hi[ph]=int(j-b.begin())-B-1;
++    ok|=lo[ph]<=hi[ph];
+    }
+-   rects[g].push_back({u,w,x.child*S+y.child,lo,hi});
++   if(ok)rects[g].push_back({u,w,x.child*S+y.child,lo,hi});
+   }
+  }
+  cerr<<"prepared relative geometry windows"<<endl;
+@@ -194,7 +197,7 @@
+     return point_cache[(size_t(side)*E+e)*knots.size()+j->second];
+    };
+    for(const auto&rect:rects[g]){
+-    int lo=k+rect.lo,hi=k+rect.hi;
++    int lo=k+rect.lo[k%2],hi=k+rect.hi[k%2];
+     if(lo<0||hi>=B||lo>hi)continue;
+     uint32_t m=coverage_bits(rect.child,lo,hi);
+     while(m){
