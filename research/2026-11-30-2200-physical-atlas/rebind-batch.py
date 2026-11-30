@@ -5,6 +5,7 @@ d=Path(__file__).resolve().parent
 seed,stem,cd,subset,cap=sys.argv[1:];cap=int(cap);cd=int(cd)
 seed=Path(seed).resolve()
 r0='11133/12132'
+floor=os.environ.get('GRAFT_FLOOR','4.37332')
 r1=r0+',11132/12133'
 tools=d.parent/'num_20261128_2200'/'src'
 a=d/'restore/research/2026-11-30-1500-two-root'
@@ -15,9 +16,9 @@ def rcheck(*p):
  if r.returncode:raise RuntimeError(r.stderr+r.stdout)
  return json.loads(r.stdout)
 def choose(seed,pref):
- l=rcheck(sys.executable,'-B',tools/'bind.py','candidate',seed,cd,'4.37332','4.37355',r0,pref+'-lo.json')
+ l=rcheck(sys.executable,'-B',tools/'bind.py','candidate',seed,cd,floor,'4.37355',r0,pref+'-lo.json')
  u=rcheck(sys.executable,'-B',tools/'bind.py','candidate',seed,cd,'4.37354','4.3736768',r1,pref+'-hi.json')
- f=rcheck(sys.executable,'-B',a/'bind-union.py',seed,'4.37332','4.3736768',pref,pref+'-lo.json',pref+'-hi.json')
+ f=rcheck(sys.executable,'-B',a/'bind-union.py',seed,floor,'4.3736768',pref,pref+'-lo.json',pref+'-hi.json')
  return l,u,f
 for m in range(cap):
  p=stem+'-'+str(m)

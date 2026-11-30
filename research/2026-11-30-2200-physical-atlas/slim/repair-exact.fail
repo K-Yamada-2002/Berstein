@@ -1,0 +1,11 @@
+uncovered adopted row(s): geometry=352 bin=-86 types=9,10, vertices=5620
+uncovered adopted row(s): geometry=381 bin=-36 types=30, vertices=5185
+uncovered adopted row(s): geometry=381 bin=-35 types=30, vertices=5145
+uncovered adopted row(s): geometry=338 bin=-134 types=30, vertices=4658
+uncovered adopted row(s): geometry=338 bin=-133 types=30, vertices=4656
+uncovered adopted row(s): geometry=169 bin=95 types=22, vertices=3977
+uncovered adopted row(s): geometry=169 bin=96 types=22, vertices=3999
+uncovered adopted row(s): geometry=255 bin=-58 types=24, vertices=4472
+uncovered adopted row(s): geometry=256 bin=-104 types=12, vertices=2286
+uncovered adopted row(s): geometry=351 bin=-60 types=15, vertices=5825
+root-eliminated 3349999

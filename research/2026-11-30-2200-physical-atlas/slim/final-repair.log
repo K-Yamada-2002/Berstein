@@ -1,0 +1,2 @@
+{"stage": 0, "bind": {"full": true, "pieces": 4, "right": "683387/156250", "left": "218660791/50000000", "approx": 4.37321582, "seeded": 64}, "left_components": 1, "right_components": 1, "seed": "b7a0a95c094fe327b97ce25ce34b75bc12890035e085c2163bf27bc056b0012c"}
+{"stage": 0, "rc": 124, "log": [], "fail": ["uncovered adopted row(s): geometry=300 bin=-123 types=5, vertices=4949"]}

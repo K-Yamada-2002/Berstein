@@ -1,0 +1,10 @@
+{
+  "name": "cropped17-terminal",
+  "byte_count": 8582400,
+  "adopted": 5777294,
+  "mask_sha256": "664183b3bbba1ef79833805c462ec8676aa5e287f8a72679ea777f893ac804d7",
+  "graph_sha256": "c2101f9c80f1651c80e48ea2f63890e25086879192b1b41ee2755e6dea8d5863",
+  "parts": 13,
+  "status": "provisional_not_closed",
+  "info": "17 warm folded passes in the cropped chart; stopped at pass boundary while still losing 97,576 rows"
+}

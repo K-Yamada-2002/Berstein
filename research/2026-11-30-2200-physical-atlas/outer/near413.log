@@ -1,0 +1,12 @@
+{"depth":1,"nodes":2,"outer_holes":0,"largest":[],"dyadic_denominator":4503599627370496}
+{"depth":2,"nodes":2,"outer_holes":0,"largest":[],"dyadic_denominator":4503599627370496}
+{"depth":3,"nodes":6,"outer_holes":0,"largest":[],"dyadic_denominator":4503599627370496}
+{"depth":4,"nodes":12,"outer_holes":0,"largest":[],"dyadic_denominator":4503599627370496}
+{"depth":5,"nodes":38,"outer_holes":0,"largest":[],"dyadic_denominator":4503599627370496}
+{"depth":6,"nodes":162,"outer_holes":0,"largest":[],"dyadic_denominator":4503599627370496}
+{"depth":7,"nodes":1174,"outer_holes":0,"largest":[],"dyadic_denominator":4503599627370496}
+{"depth":8,"nodes":8694,"outer_holes":0,"largest":[],"dyadic_denominator":4503599627370496}
+{"depth":9,"nodes":65066,"outer_holes":0,"largest":[],"dyadic_denominator":4503599627370496}
+{"depth":10,"nodes":502900,"outer_holes":0,"largest":[],"dyadic_denominator":4503599627370496}
+{"stop":"cap_before_level_completed","depth":11}
+{"depth":10,"nodes":502900,"outer_holes":0,"largest":[],"dyadic_denominator":4503599627370496}
