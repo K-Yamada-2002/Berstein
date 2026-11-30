@@ -15,3 +15,7 @@ This is a certified lower extent, not a claim about the component endpoint.
 The two gaps are maximal in both the Lagrange and Markov spectra. See the
 [exact endpoints and proofs](research/2026-11-23-right-of-452/README.md).
 Regenerate the figure with `python3 scripts/render_right_end.py`.
+
+## Below 4.1
+
+[Exact endpoints of a maximal gap just above 4.0805](research/2026-11-30-gap-4080500/README.md), outside Berstein’s target interval.

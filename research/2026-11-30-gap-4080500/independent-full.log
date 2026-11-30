@@ -1,0 +1,3 @@
+{"depth":23,"nodes":0,"outer_holes":1,"largest":[[4704496225238291959,4704496256983827270]],"dyadic_denominator":1152921504606846976}
+{"side":"left","necessaryBans":133,"retainedRoots":18,"checked":18,"winners":2,"validSeamPhases":[[0,1,3,4,5],[0,2,3]]}
+{"side":"right","necessaryBans":133,"retainedRoots":24,"checked":24,"winners":2,"validSeamPhases":[[0,1,2,3,4],[0,1,3]]}
