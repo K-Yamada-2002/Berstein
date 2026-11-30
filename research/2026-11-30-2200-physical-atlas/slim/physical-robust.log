@@ -1,0 +1,23 @@
+{"root": ["111332", "121321"], "g": 252, "k": 46, "t": 0, "shape": ["36/83", "34/49"], "ratio": [2.514633288623455, 2.5146332886234726]}
+target: (Fraction(218669, 50000), Fraction(874709, 200000))
+{"inner": {"full": true, "start": "218669/50000", "stop": "874709/200000", "approx_stop": 4.373545, "target_end": "874709/200000", "pieces": 3, "seed_size": 76}, "outer": {"full": true, "start": "218669/50000", "stop": "874709/200000", "approx_stop": 4.373545, "target_end": "874709/200000", "pieces": 3, "seed_size": 76}, "inner_pieces_total": 3743, "outer_pieces_total": 3743}
+{"steps":3,"roots":["111332","121321"],"scope":["218669/50000","874709/200000"],"proved_exact_conditional_on_child_atoms":true,"requires_closed_children":true}
+{"root": ["111321", "121331"], "g": 382, "k": -61, "t": 5, "shape": ["25/36", "49/64"], "ratio": [0.30036303803000847, 0.300363038030011]}
+target: (Fraction(874709, 200000), Fraction(683387, 156250))
+{"inner": {"full": true, "start": "874709/200000", "stop": "683387/156250", "approx_stop": 4.3736768, "target_end": "683387/156250", "pieces": 3, "seed_size": 86}, "outer": {"full": true, "start": "874709/200000", "stop": "683387/156250", "approx_stop": 4.3736768, "target_end": "683387/156250", "pieces": 3, "seed_size": 86}, "inner_pieces_total": 1923, "outer_pieces_total": 1923}
+{"steps":3,"roots":["111321","121331"],"scope":["874709/200000","683387/156250"],"proved_exact_conditional_on_child_atoms":true,"requires_closed_children":true}
+{"root": ["111332", "121321"], "g": 252, "k": 46, "t": 0, "shape": ["36/83", "34/49"], "ratio": [2.514633288623455, 2.5146332886234726]}
+target: (Fraction(218669, 50000), Fraction(874709, 200000))
+{"inner": {"full": true, "start": "218669/50000", "stop": "874709/200000", "approx_stop": 4.373545, "target_end": "874709/200000", "pieces": 5, "seed_size": 131}, "outer": {"full": true, "start": "218669/50000", "stop": "874709/200000", "approx_stop": 4.373545, "target_end": "874709/200000", "pieces": 5, "seed_size": 131}, "inner_pieces_total": 3743, "outer_pieces_total": 3743}
+{"steps":5,"roots":["111332","121321"],"scope":["218669/50000","874709/200000"],"proved_exact_conditional_on_child_atoms":true,"requires_closed_children":true}
+{"root": ["111321", "121331"], "g": 382, "k": -61, "t": 5, "shape": ["25/36", "49/64"], "ratio": [0.30036303803000847, 0.300363038030011]}
+target: (Fraction(874709, 200000), Fraction(683387, 156250))
+{"inner": {"full": true, "start": "874709/200000", "stop": "683387/156250", "approx_stop": 4.3736768, "target_end": "683387/156250", "pieces": 3, "seed_size": 86}, "outer": {"full": true, "start": "874709/200000", "stop": "683387/156250", "approx_stop": 4.3736768, "target_end": "683387/156250", "pieces": 3, "seed_size": 86}, "inner_pieces_total": 1923, "outer_pieces_total": 1923}
+{"steps":3,"roots":["111321","121331"],"scope":["874709/200000","683387/156250"],"proved_exact_conditional_on_child_atoms":true,"requires_closed_children":true}
+{"root": ["111332", "121321"], "g": 252, "k": 46, "t": 0, "shape": ["36/83", "34/49"], "ratio": [2.514633288623455, 2.5146332886234726]}
+target: (Fraction(218669, 50000), Fraction(874709, 200000))
+{"inner": {"full": false, "start": "218669/50000", "stop": "36418394090736443148670781500393341014616225269/8326974427680395208985383774731000000000000000", "approx_stop": 4.37354460579043, "target_end": "874709/200000", "pieces": 6, "seed_size": 147}, "outer": {"full": false, "start": "218669/50000", "stop": "728367881814731030096701616261929/166539488553608361573639729712500", "approx_stop": 4.373544605790431, "target_end": "874709/200000", "pieces": 6, "seed_size": 147}, "inner_pieces_total": 3780, "outer_pieces_total": 3780}
+{"root": ["111321", "121331"], "g": 382, "k": -61, "t": 5, "shape": ["25/36", "49/64"], "ratio": [0.30036303803000847, 0.300363038030011]}
+target: (Fraction(874709, 200000), Fraction(683387, 156250))
+{"inner": {"full": true, "start": "874709/200000", "stop": "683387/156250", "approx_stop": 4.3736768, "target_end": "683387/156250", "pieces": 3, "seed_size": 84}, "outer": {"full": true, "start": "874709/200000", "stop": "683387/156250", "approx_stop": 4.3736768, "target_end": "683387/156250", "pieces": 3, "seed_size": 84}, "inner_pieces_total": 1855, "outer_pieces_total": 1855}
+{"steps":3,"roots":["111321","121331"],"scope":["874709/200000","683387/156250"],"proved_exact_conditional_on_child_atoms":true,"requires_closed_children":true}
