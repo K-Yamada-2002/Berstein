@@ -1,0 +1,10 @@
+{
+  "name": "exchange-control",
+  "byte_count": 8064000,
+  "adopted": 7007000,
+  "mask_sha256": "a7bad7d1c5d214c6d444abcc928c4e9491ebe914a0e082e867f5118d4dbac434",
+  "graph_sha256": "c914795fa80d6f0785e3deeb48c42ac785ca59e5ba634cafb2f65938f679995c",
+  "parts": 3,
+  "info": "start for only 12 representative pairs",
+  "status": "provisional_not_closed"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "mixed-wide-focused",
+  "byte_count": 12484608,
+  "adopted": 2028004,
+  "mask_sha256": "e8e8f4e0f96e943dfb2eb04c0b5c7f7c6463334a3c9f36bcbb767b9757b9f7d9",
+  "graph_sha256": "cbb75b45126c63c1b078495141891e84f097401056b6a32437e35a0586a9670b",
+  "parts": 3,
+  "info": "after exact immediate repair",
+  "status": "provisional_not_closed"
+}

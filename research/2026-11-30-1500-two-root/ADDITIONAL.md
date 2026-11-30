@@ -1,0 +1,15 @@
+# Additional verified diagnostics, not interval closures
+
+## Arm-exchange sampling
+
+For a single grammar, swapping arms fixes normalized height and takes the ratio to its reciprocal. Grid bin k thus reflects to -k-1 on a domain with both reflected bounds. The representative-orientation search copies its result to the partner; this is a discovery accelerator only. A closed family still needs the independent exact replay in both orientations. On one 12-geometry-pair sample the ordinary and folded search left byte-identical rows (7,004,934; lost 2,066). Recorded calculation times while other jobs were running were 150.17 and 77.39 seconds, not a general speed guarantee.
+
+## Legal mode changes
+
+The two modes 255328 and 259392 choose actual periodic anchors under different strict sides, but admissibility of the final sequence requires only their common relaxed ambient language. Divisibility of the capped derivative ratio is not assumed; exact outward endpoints and derivative scaling are rebound on each transition. Any change requires a nonempty extension and an exact ambient join. The independent replay checks 1,056 transitions including 56 switches, two-digit stored suffixes, parity, exact Möbius images and all periodic endpoints. The relaxed grammar's exact radius-three cap is 1879/462; the original collar roots are binary in both nearest three slots. Padding in the ambient grammar uses 222, with prefix 11 in state 23, prefix 1 in state 31, and empty elsewhere; all 64 ordered pairs passed.
+
+The original and switched controls share the same seed, shape boxes, atoms and move list dimensions. In the small exact control the only failure out of 566 selected rows in fixed mode is g217/k-160/t26; switching recovers it. One single transition suffices: right mode 259392, tail suffix 22 and odd parity, append digit 2 and choose mode 255328 at suffix 22 and even parity. When a one-round discovery pass was compared using the same cloned seed globally, fixed 7,302,280 and switched 7,356,260 survive. There are 53,980 switched-only and zero fixed-only discovery rows. A deterministic sample of 96 switch-only rows in 96 distinct geometries has 96 independently rechecked exact one-step rescues. This is not evidence of recursive closure unless the needed child statuses themselves persist; both earlier non-switching mixed-width charts expired.
+
+## Replay
+
+`bash replay-core.sh` from a checkout that includes the pinned #44 sources. It rebuilds input charts in a new working directory, verifies the exact ratio-boundary and switch witnesses, and reconstructs the archived masks by SHA-256. The script was run successfully in a fresh temporary fixture against the same source. For a smaller follow-up grid the exact ratio probe also passes on bins [-140,+148] and the reciprocal-symmetric [-149,+148]; this is a local obstruction diagnostic, not a certificate. Several exact demand runs reached imposed limits without closure. The global and focused search masks archive work in progress only.

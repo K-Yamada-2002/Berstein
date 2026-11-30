@@ -1,0 +1,10 @@
+{
+  "name": "six-bound",
+  "byte_count": 15861888,
+  "adopted": 12787842,
+  "mask_sha256": "917c133cb11ce67145eb0031fcf8e8c1ecd8d50d7127389c79c152942c45bf05",
+  "graph_sha256": "ac1b4bfe5533922410e5c209bed1bc4b686efd556e85cbbc15dccf5e836525d2",
+  "parts": 10,
+  "info": "matched root binding snapshot recorded before stopping",
+  "status": "provisional_not_closed"
+}

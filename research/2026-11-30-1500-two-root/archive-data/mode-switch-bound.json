@@ -1,0 +1,10 @@
+{
+  "name": "mode-switch-bound",
+  "byte_count": 12484608,
+  "adopted": 5795603,
+  "mask_sha256": "e1a5459ae438f3a6e8face3f2fc7da0bd95a3bae82bd2ff9fcf395d086fb24fd",
+  "graph_sha256": "8787203fea36ddc358e7536728a52102cfdb8d2763aa327c6282b3ca0f3a7053",
+  "parts": 13,
+  "info": "matched root binding snapshot recorded before stopping",
+  "status": "provisional_not_closed"
+}
