@@ -1,0 +1,10 @@
+{
+  "name": "four-wide-fold-terminal",
+  "byte_count": 10944000,
+  "adopted": 7974648,
+  "mask_sha256": "c8b40df37f73bb8caab8fcf6f5ceb1f46c05e7ca2cf45f4a907e257f2d51540c",
+  "graph_sha256": "3fa4b93cf3d6e8de020995ba812d9fdade0f8b1b59eb5e631071d603c2c80b4d",
+  "parts": 6,
+  "info": "stopped at a round boundary not verified",
+  "status": "provisional_not_closed"
+}
