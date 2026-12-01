@@ -1,0 +1,18 @@
+{
+  "name": "bridge-r6-controls",
+  "parts": 4,
+  "bytes": 3889152,
+  "adopted": 3091324,
+  "source": "archive/numerical/masks/bridge-r6-controls.raw",
+  "known_mask_sha256": null,
+  "graph_sha256": "b56ca8a5348749f600eaa25aac733d07e3c3ca9c9a30ca842f5cf6e4ebcc4801",
+  "mask_sha256": "d2f2a4d2764036912c0c5865e4a1b9ab663a57d29905dc896f7e60c83a136c2b",
+  "relative_bins": [
+    -105,
+    105
+  ],
+  "states": 24,
+  "atoms": 32,
+  "encoding": "lzma/packs-little/xor-optional",
+  "status": "provisional_not_closed"
+}

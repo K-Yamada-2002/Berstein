@@ -1,0 +1,5 @@
+uncovered adopted row(s): geometry=155 bin=42 types=3, vertices=1527
+uncovered adopted row(s): geometry=155 bin=43 types=3, vertices=1540
+uncovered adopted row(s): geometry=155 bin=44 types=3, vertices=1549
+uncovered adopted row(s): geometry=11 bin=-25 types=17,18, vertices=1788
+root-eliminated 76849 76850

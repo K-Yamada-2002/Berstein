@@ -1,0 +1,18 @@
+{
+  "name": "bridge-recent",
+  "parts": 9,
+  "bytes": 3889152,
+  "adopted": 2613444,
+  "source": "archive/numerical/masks/bridge-recent.raw",
+  "known_mask_sha256": null,
+  "graph_sha256": "b56ca8a5348749f600eaa25aac733d07e3c3ca9c9a30ca842f5cf6e4ebcc4801",
+  "mask_sha256": "808fdc54edc3c34315b5aca9ff97d24f5a203d2106bdf3935e3586305bf77c32",
+  "relative_bins": [
+    -105,
+    105
+  ],
+  "states": 24,
+  "atoms": 32,
+  "encoding": "lzma/packs-little/xor-optional",
+  "status": "provisional_not_closed"
+}
