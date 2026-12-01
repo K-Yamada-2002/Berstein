@@ -1,0 +1,4 @@
+{"cells":1000,"atoms":14853,"failed":2160,"reopened":968,"witnesses":11725,"queued_cells":2517,"seconds":108.921}
+{"cells":2000,"atoms":31093,"failed":4743,"reopened":2632,"witnesses":23718,"queued_cells":5045,"seconds":221.392}
+{"cells":2000,"atoms":31093,"failed":4743,"reopened":2632,"witnesses":23718,"queued_cells":5045,"seconds":221.392}
+{"reachable":42831,"unset":30202}
