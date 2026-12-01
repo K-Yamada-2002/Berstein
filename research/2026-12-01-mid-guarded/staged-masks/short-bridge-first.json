@@ -1,0 +1,18 @@
+{
+  "name": "short-bridge-first",
+  "parts": 1,
+  "bytes": 3889152,
+  "adopted": 3691561,
+  "source": "short-bridge/cold.json.alive.bin",
+  "known_mask_sha256": null,
+  "graph_sha256": "b56ca8a5348749f600eaa25aac733d07e3c3ca9c9a30ca842f5cf6e4ebcc4801",
+  "mask_sha256": "773db4d4af297e0ab63d2d748c7fa5bac6f3f3592911d28154591dd0b2fe0b8f",
+  "relative_bins": [
+    -105,
+    105
+  ],
+  "states": 24,
+  "atoms": 32,
+  "encoding": "lzma/packs-little/xor-optional",
+  "status": "provisional_not_closed"
+}

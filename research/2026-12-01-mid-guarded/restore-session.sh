@@ -25,6 +25,7 @@ B44=1313,21312,311131213,312131113,3131,131212131
 case "$chart" in
  mid13-two) gen candidate "$B13" 4 105 32 ;;
  mid2-terminal) gen candidate "$B2" 4 105 32 ;;
+ short-bridge-first) gen candidate 1312,1313,2131,3131 4 105 32 ;;
  mid2-64-terminal) gen candidate "$B2" 4 105 64 ;;
  ambient-terminal) gen uncut 131,31323,32313 4 105 32; crop uncut candidate -105 104 ;;
  upper-terminal|upper-bound-checked)
