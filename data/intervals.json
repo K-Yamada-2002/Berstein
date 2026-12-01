@@ -105,7 +105,7 @@
       "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/743f8b366addc74eea8df4e136f5a36391aca837/research/2026-11-22-twofour/README.md",
       "source_commit": "743f8b366addc74eea8df4e136f5a36391aca837",
       "proof_path": "research/2026-11-22-twofour/README.md",
-      "notes": "Double-four core and one exact band from the previously independently audited 1\u20133 tail family; connects the two earlier components. The listed forbidden words describe the tails, which extend a fixed two-four core.",
+      "notes": "Double-four core and one exact band from the previously independently audited 1–3 tail family; connects the two earlier components. The listed forbidden words describe the tails, which extend a fixed two-four core.",
       "verification": {
         "report_path": "research/2026-11-22-twofour/verification.json",
         "command": "bash research/2026-11-22-twofour/verify.sh",
@@ -365,6 +365,32 @@
         "command": "bash research/2026-11-29-evening-palindrome/verify.sh",
         "date": "2026-11-29",
         "code_commit": "073f374c2b083b9abdc731520104376dfc7dcd7f"
+      }
+    },
+    {
+      "id": "exact-rival-floor-20261201",
+      "lower": "4.373676788060",
+      "upper": "4.37367680",
+      "date": "2026-12-01",
+      "date_kind": "verification",
+      "forbidden_words": [
+        "1313",
+        "21312",
+        "311131213",
+        "312131113",
+        "3131",
+        "131212131"
+      ],
+      "status": "verified",
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/08da465e801d3a4ebe5ff62aedde70fa17b2e234/research/2026-12-01-exact-rival-floor/README.md",
+      "source_commit": "08da465e801d3a4ebe5ff62aedde70fa17b2e234",
+      "proof_path": "research/2026-12-01-exact-rival-floor/README.md",
+      "notes": "Inward rational registry sliver; same #44 fixed proof reaches the exact quadratic rival cap proved in both ternary spectra. No claim on the true component endpoint.",
+      "verification": {
+        "report_path": "research/2026-12-01-exact-rival-floor/verification.json",
+        "command": "bash research/2026-12-01-exact-rival-floor/verify.sh",
+        "date": "2026-12-01",
+        "code_commit": "08da465e801d3a4ebe5ff62aedde70fa17b2e234"
       }
     }
   ]
