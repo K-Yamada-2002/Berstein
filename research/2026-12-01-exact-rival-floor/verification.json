@@ -1,0 +1,42 @@
+{
+  "verified": true,
+  "spectra": [
+    "L_3",
+    "M_3"
+  ],
+  "date": "2026-12-01",
+  "exact_endpoint": {
+    "rational": "3605320/814203",
+    "sqrt10": "-13996/814203"
+  },
+  "physical_inward": [
+    "4.37367678805",
+    "4.37373"
+  ],
+  "rational_guard_control": "4.373676788060",
+  "prior_floor": "4.37367679",
+  "old_closure": {
+    "mode": "reuse immutable existing independent replay",
+    "source_commit": "77c1b1c93f2b108e6c8313b3725375c72d24fec3",
+    "sha256": {
+      "candidate.dat": "1a459cbde6d2024db89516701a149f84f1a98c68e85ccebe5c90f98e0b3b8562",
+      "adopted.bin": "fa8261bc0b8f3a305010db584f4acea02e12716bbc811fd9fb264985a837a63f"
+    },
+    "adopted_rows": 23754172,
+    "geometries": 3600,
+    "failed_cells": 0,
+    "record": "research/2026-11-29-evening-palindrome/verification.json"
+  },
+  "comparisons": {
+    "bulk": 2,
+    "near_mark_by_direction": [
+      3,
+      4
+    ]
+  },
+  "seam_ordered_pairs": 784,
+  "code_commit": "08da465e801d3a4ebe5ff62aedde70fa17b2e234",
+  "replay": "bash research/2026-12-01-exact-rival-floor/verify.sh",
+  "replay_with_prior_exact_closure": "bash research/2026-12-01-exact-rival-floor/verify.sh --reuse-verified-closure",
+  "scope": "Fixed #44 guard only; not the true spectral component endpoint and not a Lean theorem."
+}
