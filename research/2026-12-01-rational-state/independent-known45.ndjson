@@ -1,0 +1,4 @@
+{"status": "classical-exclusion", "interval": ["43086/10559", "43086/10559"], "kept_bans": 99, "visits": 233, "hull_rejects": 101, "maxdepth": 20, "seconds": 0.015383420000034675}
+{"status": "classical-exclusion", "interval": ["43085999989441/10559000000000", "43086000010559/10559000000000"], "kept_bans": 97, "visits": 247, "hull_rejects": 111, "maxdepth": 23, "seconds": 0.023581290999572957}
+{"status": "classical-exclusion", "interval": ["21542999989441/5279500000000", "21543000010559/5279500000000"], "kept_bans": 97, "visits": 257, "hull_rejects": 117, "maxdepth": 25, "seconds": 0.02797801699989577}
+{"status": "classical-exclusion", "interval": ["430859999989441/105590000000000", "430860000010559/105590000000000"], "kept_bans": 99, "visits": 233, "hull_rejects": 101, "maxdepth": 20, "seconds": 0.0235977469997124}

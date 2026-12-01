@@ -40,7 +40,8 @@ def main(height,bans,root,cap=700000,protect_core=False):
     _,_,_,l=cf(roots[0]);_,_,_,r=cf(roots[1])
     assert max(l,r)<=4*min(l,r)
     assert all(Q(*lo)<=1/(x+Q(*hi))<=1/(x+Q(*lo))<=Q(*hi)for x in (1,2,3))
-    K=max(map(len,bans))-1
+    K=max(map(len,bans),default=1)-1
+    def suffix(w): return w[-K:] if K else ''
     t=(0,v,v,-u)
     for i,w in enumerate(roots):
         for a in map(int,w):t=act(t,i,a)
@@ -59,10 +60,10 @@ def main(height,bans,root,cap=700000,protect_core=False):
     if init_heads and not core_safe(*init_heads):
         return dict(status='excluded-at-core',height=height,states=0)
     if init_heads and min(map(len,init_heads))==K:init_heads=None
-    init=(t,*[w[-K:] for w in roots],init_heads)
+    init=(t,*[suffix(w) for w in roots],init_heads)
     @cache
     def options(w):
-        return [(a,(w+a)[-K:])for a in '123' if not any((w+a)[-n:] in forbidden for n,forbidden in bylen.items())]
+        return [(a,suffix(w+a))for a in '123' if not any((w+a)[-n:] in forbidden for n,forbidden in bylen.items())]
     def outgoing(state):
         t,x,y,heads=state
         opts=[(0,a,z)for a,z in options(x)]+[(1,a,z)for a,z in options(y)]
