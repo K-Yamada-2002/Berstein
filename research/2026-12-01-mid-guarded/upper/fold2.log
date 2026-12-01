@@ -1,0 +1,7 @@
+prepared relative geometry windows
+{"round":0,"alive":5525652,"removed":140984,"root_types":[0,1,1,0,0,0,0,1,1,1,1,0,0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,0,0,0],"cached_cells":0,"seconds":450.28}
+{"round":1,"alive":5340416,"removed":185236,"root_types":[0,1,1,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,0,0,0],"cached_cells":1018,"seconds":865.702}
+{"round":2,"alive":5098724,"removed":241692,"root_types":[0,1,1,0,0,0,0,1,1,1,0,0,0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,1,0,0,0,0],"cached_cells":443,"seconds":1320.81}
+real 1326.82
+user 2839.26
+sys 1.34

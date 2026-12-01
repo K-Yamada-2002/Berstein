@@ -31,6 +31,10 @@ case "$chart" in
    gen uncut 1313,21312,3131,31113 5 190 32; crop uncut wide -190 189; crop wide candidate -149 148
    : "${R:?path to Nov30, 22 JST archive where previous cropped17 seed is stored}"
    python3 -B "$R/restore-mask.py" "$R/staged-masks" cropped17-terminal base-known.bin
+   if [[ "$chart" == upper-terminal ]]; then
+     python3 -B "$a/src/pack-delta-mask.py" unpack "$a/staged-masks" upper-bound-checked previous-fold.bin base-known.bin
+     mv previous-fold.bin base-known.bin
+   fi
    ;;
  sharp-first|sharp-terminal)
    : "${BOOK44:?original independently audited #44 raw adopted mask}"

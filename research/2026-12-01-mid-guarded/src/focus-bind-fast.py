@@ -42,6 +42,8 @@ chain=[];c,k0,i=query(k,k+1)
 while k:
  k,r=prev[k];chain.append(r)
 chain.reverse()
+for row in chain:
+ row[0]=str(max(lo,F(row[0])));row[1]=str(min(hi,F(row[1])))
 P=Path(M).read_bytes();done=bytearray(len(P))
 for r in chain:
  for i in range(r[7],r[7]+r[8]-r[6]+1):
