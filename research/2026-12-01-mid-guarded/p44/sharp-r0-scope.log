@@ -1,0 +1,9 @@
+{"cells":1000,"atoms":8281,"failed":1,"reopened":1,"witnesses":8279,"queued_cells":6543,"seconds":30.3735}
+{"cells":2000,"atoms":16780,"failed":2,"reopened":2,"witnesses":16776,"queued_cells":12240,"seconds":58.7851}
+{"cells":3000,"atoms":26428,"failed":2,"reopened":2,"witnesses":26424,"queued_cells":17415,"seconds":90.1371}
+{"cells":4000,"atoms":37107,"failed":23,"reopened":16,"witnesses":37068,"queued_cells":21911,"seconds":129.585}
+{"cells":5000,"atoms":46685,"failed":34,"reopened":19,"witnesses":46632,"queued_cells":26105,"seconds":151.653}
+{"cells":6000,"atoms":56390,"failed":38,"reopened":21,"witnesses":56331,"queued_cells":30099,"seconds":166.363}
+{"cells":7000,"atoms":67451,"failed":48,"reopened":27,"witnesses":67376,"queued_cells":34234,"seconds":183.775}
+{"cells":7500,"atoms":72308,"failed":60,"reopened":30,"witnesses":72218,"queued_cells":35931,"seconds":192.392}
+{"reachable":376907,"unset":304783}

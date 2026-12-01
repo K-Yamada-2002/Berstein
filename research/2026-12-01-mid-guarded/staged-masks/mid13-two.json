@@ -1,0 +1,18 @@
+{
+  "name": "mid13-two",
+  "parts": 5,
+  "bytes": 19688832,
+  "adopted": 17042604,
+  "source": "mid13/run.json.alive.bin",
+  "known_mask_sha256": null,
+  "graph_sha256": "2bcfd14cc0752f94e105b3ee8180993b1de2cb3ec9c4615640d669eb5d68e34c",
+  "mask_sha256": "bdbc15848919cd2788c444dc141af0ee3daddc580a10c53dde451b34220920c8",
+  "relative_bins": [
+    -105,
+    105
+  ],
+  "states": 54,
+  "atoms": 32,
+  "encoding": "lzma/packs-little/xor-optional",
+  "status": "provisional_not_closed"
+}
