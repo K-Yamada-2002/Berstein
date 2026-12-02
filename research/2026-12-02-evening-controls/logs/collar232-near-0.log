@@ -1,0 +1,29 @@
+uncovered adopted row(s): geometry=108 bin=-87 types=30, vertices=1275
+uncovered adopted row(s): geometry=108 bin=-86 types=30, vertices=1317
+uncovered adopted row(s): geometry=0 bin=-19 types=22, vertices=2811
+uncovered adopted row(s): geometry=0 bin=-18 types=22, vertices=2775
+uncovered adopted row(s): geometry=0 bin=-17 types=22, vertices=2699
+uncovered adopted row(s): geometry=9 bin=50 types=29, vertices=1923
+uncovered adopted row(s): geometry=9 bin=51 types=29, vertices=1898
+uncovered adopted row(s): geometry=9 bin=-85 types=20,21, vertices=1973
+uncovered adopted row(s): geometry=9 bin=-84 types=20,22, vertices=1971
+uncovered adopted row(s): geometry=9 bin=-83 types=20,22,23, vertices=1985
+uncovered adopted row(s): geometry=116 bin=-117 types=0,1, vertices=1095
+uncovered adopted row(s): geometry=116 bin=-116 types=0,1, vertices=1111
+uncovered adopted row(s): geometry=116 bin=-115 types=0, vertices=1117
+uncovered adopted row(s): geometry=108 bin=-89 types=4, vertices=1199
+uncovered adopted row(s): geometry=108 bin=46 types=20, vertices=2197
+uncovered adopted row(s): geometry=108 bin=47 types=18,20, vertices=2155
+uncovered adopted row(s): geometry=9 bin=-82 types=20,22,23, vertices=1961
+uncovered adopted row(s): geometry=116 bin=-114 types=0, vertices=1120
+uncovered adopted row(s): geometry=108 bin=48 types=18,20,21, vertices=2136
+uncovered adopted row(s): geometry=117 bin=-19 types=13, vertices=1960
+uncovered adopted row(s): geometry=117 bin=-18 types=13, vertices=1943
+uncovered adopted row(s): geometry=117 bin=-17 types=13, vertices=1914
+uncovered adopted row(s): geometry=9 bin=-81 types=22,23, vertices=1967
+uncovered adopted row(s): geometry=9 bin=-85 types=26, vertices=1971
+uncovered adopted row(s): geometry=9 bin=-84 types=26, vertices=1970
+uncovered adopted row(s): geometry=9 bin=-83 types=26, vertices=1986
+uncovered adopted row(s): geometry=117 bin=-18 types=11,12,30, vertices=1946
+{"cells":41,"atoms":95,"failed":41,"reopened":19,"witnesses":26,"queued_cells":15,"seconds":25.8901}
+root-eliminated 905598
