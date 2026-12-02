@@ -1,0 +1,18 @@
+{
+  "name": "middle3-visible",
+  "parts": 3,
+  "bytes": 7809152,
+  "adopted": 6249231,
+  "source": "middle3/stopped-visible.bin",
+  "known_mask_sha256": null,
+  "graph_sha256": "ea2d5595ddeed07a48e4e9110822710f97032f6775cb305215eb2bb34369be5c",
+  "mask_sha256": "fe799061fb0bfc7146867271bb08dad5492703bc2f4327bfceca09a2f3e0b153",
+  "relative_bins": [
+    -180,
+    180
+  ],
+  "states": 26,
+  "atoms": 32,
+  "encoding": "lzma/packs-little/xor-optional",
+  "status": "provisional_not_closed"
+}
