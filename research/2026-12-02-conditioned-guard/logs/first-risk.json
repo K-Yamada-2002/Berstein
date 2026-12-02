@@ -1,0 +1,57 @@
+{
+  "target": "87473535761/20000000000",
+  "radius": 15,
+  "checks": [
+    {
+      "j": 16,
+      "candidates": 0,
+      "upper_display": 0.0,
+      "earliest_witness": null
+    },
+    {
+      "j": 17,
+      "candidates": 0,
+      "upper_display": 0.0,
+      "earliest_witness": null
+    },
+    {
+      "j": 18,
+      "candidates": 0,
+      "upper_display": 0.0,
+      "earliest_witness": null
+    },
+    {
+      "j": 19,
+      "candidates": 0,
+      "upper_display": 0.0,
+      "earliest_witness": null
+    },
+    {
+      "j": 20,
+      "candidates": 0,
+      "upper_display": 0.0,
+      "earliest_witness": null
+    },
+    {
+      "j": 21,
+      "candidates": 0,
+      "upper_display": 0.0,
+      "earliest_witness": null
+    },
+    {
+      "j": 22,
+      "candidates": 4,
+      "upper_display": 4.373676788050565,
+      "earliest_witness": {
+        "side": "111321",
+        "j": 22,
+        "block": "1113212313231323121213111312121323132",
+        "other": "121331",
+        "max_lower": "20362744387172905420307348965751692339941332068727/4655749698470286100953920712721339724020237142043",
+        "max_upper": "289953961470645240412644238632002968873742163905077/66295242086209011803728315105569536039713187286736",
+        "forward_continuation": "3132313231323132313231323132313231323132313231",
+        "other_continuation": "1312131112131113121213231323132313231323132313"
+      }
+    }
+  ]
+}

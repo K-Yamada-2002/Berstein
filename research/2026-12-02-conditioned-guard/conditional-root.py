@@ -3,6 +3,7 @@ import argparse,json,sys
 from pathlib import Path
 from fractions import Fraction as F
 from functools import cache
+from bisect import bisect_right
 from collections import Counter
 from itertools import product
 
@@ -16,6 +17,7 @@ P.add_argument("--require-window",default="")
 P.add_argument("--extra-bans",default="")
 P.add_argument("--log")
 P.add_argument("--exact-hulls",action="store_true")
+P.add_argument("--min-atoms",action="store_true")
 o=P.parse_args()
 assert o.lo<=o.hi
 A,B=o.root.split("/")
@@ -32,6 +34,7 @@ dy=lambda s:tuple(F(int(x),D) for x in s.split())
 bands=list(map(dy,raw[1:1+T]))
 i=1+T+pc
 grid=list(map(dy,raw[i:i+span+1])); i+=span+1
+upper_knots=[x[1]for x in grid]
 G=[]
 for a in range(n):
  _,rl,rh,anch,m=map(int,raw[i+1].split())
@@ -41,7 +44,10 @@ for a in range(n):
  G.append((F(rl,D),F(rh,D),tails[row[-2]],tails[row[-1]]))
  i+=e
 assert i==len(raw)
-bans=tuple(meta["forbidden"])+tuple(s for s in o.extra_bans.split(",") if s)
+bans=tuple(dict.fromkeys(tuple(meta["forbidden"])+tuple(meta.get("additional_bans",[]))+tuple(s for s in o.extra_bans.split(",") if s)))
+prohibited_stops=set(meta.get("unallowed_terminal_contexts",[]))
+monitor_prefixes={w[:i]for w in meta.get("additional_bans",[])for i in range(len(w))}|{""}
+def viable_stop(a): return max((s for s in monitor_prefixes if a.endswith(s)),key=len) not in prohibited_stops
 initial=A[::-1]+"3"+B
 allowed={(v,i-len(A)) for v in bans for i in range(len(initial)-len(v)+1) if initial.startswith(v,i)}
 def legal(a,b):
@@ -113,7 +119,8 @@ def ixbox(a,b):
  if x is None or y is None:return []
  i,L,R,P=x;j,S,T,Q=y
  low,high=(F(1),F(1)) if a==b else (P[0]/Q[1],P[1]/Q[0])
- k=min(range(span),key=lambda k:0 if grid[k][1]<=low<=grid[k+1][0] else min(abs(grid[k][1]-low),abs(grid[k+1][0]-low)))
+ k=min(span-1,bisect_right(upper_knots,low)-1)
+ if k<0:return []
  if not grid[k][1]<=low<=high<=grid[k+1][0]:return []
  g=i*n+j
  I=(g*span+k)*len(bands)
@@ -122,7 +129,12 @@ def ixbox(a,b):
  for f,h in runs(mask[I:I+len(bands)]):
   l=mix(L[1]+S[1],R[1]+T[1],bands[f][0])+3
   u=mix(L[0]+S[0],R[0]+T[0],bands[h][1])+3
-  if max(l,o.lo)<=min(u,o.hi):z.append((max(l,o.lo),min(u,o.hi),g,k+lo,f,h))
+  a0,b0=max(l,o.lo),min(u,o.hi)
+  if a0<=b0:
+   if o.min_atoms:
+    while f<h and mix(L[1]+S[1],R[1]+T[1],bands[f+1][0])+3<=a0:f+=1
+    while f<h and mix(L[0]+S[0],R[0]+T[0],bands[h-1][1])+3>=b0:h-=1
+   z.append((a0,b0,g,k+lo,f,h))
  return z
 def covers(ls):
  ls=sorted(ls);out=[]
@@ -139,7 +151,7 @@ while stack:
  if not v:continue
  d=max(len(a),len(b))
  C["slab@"+str(d)]+=1
- if not o.require_window or o.require_window in a[::-1]+"3"+b:
+ if viable_stop(a) and viable_stop(b) and (not o.require_window or o.require_window in a[::-1]+"3"+b):
   bands_here=ixbox(a,b)
   if bands_here:
    if o.exact_hulls:

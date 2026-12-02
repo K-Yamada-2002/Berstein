@@ -36,7 +36,7 @@ while pending:
    if nxt not in seen:seen.add(nxt);pending.append(nxt)
 def labels(j):
  a,s=part[j]
- t=S[P[a]]
+ t=S[P[a]]-set(N.get("unallowed_terminal_contexts",[]))
  assert s is None or s in t
  return t if s is None else {s}
 cnt=0; redirects=0; fine=0

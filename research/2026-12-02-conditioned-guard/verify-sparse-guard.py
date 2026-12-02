@@ -8,6 +8,7 @@ P=argparse.ArgumentParser(description=__doc__)
 P.add_argument('threshold',type=Q);P.add_argument('radius',type=int)
 P.add_argument('root');P.add_argument('extra')
 P.add_argument("--near-only",action="store_true")
+P.add_argument("--bulk-extrema",action="store_true")
 o=P.parse_args()
 J=(Q(1,4),Q(4,5));A="123"; T=o.threshold;N=o.radius
 B0=tuple("1313,21312,311131213,312131113,3131,131212131".split(','))
@@ -25,6 +26,21 @@ def box(w):
 def wider(p,q):
  a,b=box(p);c,d=box(q)
  return b-a>=d-c
+PREF={w[:i] for w in B for i in range(len(w))}
+@cache
+def suffix(v):return max((w for w in PREF if v.endswith(w)),key=len)
+@cache
+def legal_upper(v):
+ # Alternating digit choice gives upper tail by strict cylinder order.
+ # All retained suffixes can be extended with a single binary choice
+ # to the all-2 loop, verified again in the pad stage below.
+ u=suffix(v)
+ for i in range(53):
+  order=A if (len(v)%2==0)else A[::-1]
+  d=next(d for d in order if good(u+d))
+  v+=d;u=suffix(u+d)
+ return box(v)[1]
+assert box('3')[1]<box('2')[0]<box('2')[1]<box('1')[0]
 # Bulk: retain the original 6 legality, not the new restrictions, up to depth N.
 # Then require each unresolved centered window contains one of the new banned words.
 todo=[('','')];v=0;hit=[]
@@ -32,6 +48,7 @@ if o.near_only:todo=[]
 while todo:
  p,q=todo.pop();v+=1
  if 3+box(p)[1]+box(q)[1]<=T:continue
+ if o.bulk_extrema and (not good(p[::-1]+"3"+q) or 3+legal_upper(p)+legal_upper(q)<=T):continue
  if len(p)==len(q)==N:
   w=p[::-1]+"3"+q
   assert not good(w,E),(p,q)
@@ -76,6 +93,7 @@ while True:
  t={s for s in states if any(good(s+d)and state(s+d) in states for d in A)}
  if t==states:break
  states=t
+assert states=={s for s in S if good(s)}
 sep="2"*max(map(len,B))
 def pad(s):
  todo=deque([(s,'')]); seen={s}
