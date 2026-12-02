@@ -1,7 +1,7 @@
 #include <map>
 #include <set>
 #define main unused_scope
-#include "../research/2026-12-02-conditioned-guard/restartable-deps.cpp"
+#include "../2026-12-02-conditioned-guard/restartable-deps.cpp"
 #undef main
 int main(int argc,char**argv){
  try{

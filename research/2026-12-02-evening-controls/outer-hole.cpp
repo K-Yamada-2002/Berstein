@@ -1,5 +1,5 @@
 #define main unused_scope
-#include "../research/2026-12-02-conditioned-guard/restartable-deps.cpp"
+#include "../2026-12-02-conditioned-guard/restartable-deps.cpp"
 #undef main
 // Diagnostic only: exact necessary envelope at one dyadic ratio, giving each
 // move the UNION of admitted atoms in every possible destination bin.
