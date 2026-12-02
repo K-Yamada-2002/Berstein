@@ -24,17 +24,17 @@ case "$name" in
    python3 -B "$tools/pack-delta-mask.py" unpack "$here/masks" "$name" validated.bin resume.bin
    graph=candidate.dat
    ;;
- middle3-visible|middle13-visible|middle3-terminal)
+ middle3-visible|middle13-visible|middle3-terminal|middle13-terminal)
    cd "$w"
    width=180; b=131,31323,32313
-   if [[ "$name" = middle13-visible ]]; then
+   if [[ "$name" = middle13-* ]]; then
       width=105; b=131,32312,21323,31322,22313,31323,32313,313211,112313,313212,212313,33132,23133
    fi
    python3 -B "$PRE/generate-selective.py" base "$b" --memory 2 --depth 4 --spine 10 --width "$width" --pitch 51/50 --shape-steps 10 --grid 32
    python3 -B "$PRE/bands-atomic.py" base atom
    python3 -B "$PRE/add-balanced.py" atom candidate 3/2
-   if [[ "$name" = middle3-terminal ]]; then
-     python3 -B "$tools/pack-delta-mask.py" unpack "$here/masks" middle3-visible visible-base.bin
+   if [[ "$name" = *-terminal ]]; then
+     python3 -B "$tools/pack-delta-mask.py" unpack "$here/masks" "${name%-terminal}-visible" visible-base.bin
      python3 -B "$tools/pack-delta-mask.py" unpack "$here/masks" "$name" validated.bin visible-base.bin
    else
      python3 -B "$tools/pack-delta-mask.py" unpack "$here/masks" "$name" validated.bin
