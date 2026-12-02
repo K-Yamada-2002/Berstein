@@ -1,0 +1,228 @@
+{
+  "sharp_final_scope": {
+    "latest": {
+      "cells": 9000,
+      "atoms": 114536,
+      "failed": 6,
+      "reopened": 10,
+      "witnesses": 114520,
+      "queued_cells": 19174,
+      "seconds": 519.289
+    },
+    "reachable": {
+      "reachable": 321214,
+      "unset": 206721
+    },
+    "closed": false
+  },
+  "sharp_single_atom": {
+    "latest": {
+      "cells": 11000,
+      "atoms": 137395,
+      "failed": 29,
+      "reopened": 39,
+      "witnesses": 137327,
+      "queued_cells": 20958,
+      "seconds": 439.185
+    },
+    "reachable": {
+      "reachable": 361585,
+      "unset": 224432
+    },
+    "closed": false
+  },
+  "sharp_resumed": {
+    "latest": {
+      "cells": 15000,
+      "atoms": 191990,
+      "failed": 29,
+      "reopened": 31,
+      "witnesses": 191930,
+      "queued_cells": 28028,
+      "seconds": 206.611
+    },
+    "reachable": {
+      "reachable": 496293,
+      "unset": 304392
+    },
+    "closed": false
+  },
+  "sharp_postfix_resume": {
+    "latest": {
+      "cells": 16000,
+      "atoms": 205280,
+      "failed": 29,
+      "reopened": 31,
+      "witnesses": 205220,
+      "queued_cells": 29345,
+      "seconds": 14.8334
+    },
+    "reachable": {
+      "reachable": 522698,
+      "unset": 317507
+    },
+    "closed": false
+  },
+  "middle3_scope0": {
+    "latest": {
+      "cells": 3500,
+      "atoms": 50139,
+      "failed": 3974,
+      "reopened": 3474,
+      "witnesses": 42691,
+      "queued_cells": 4463,
+      "seconds": 860.537
+    },
+    "reachable": {
+      "reachable": 70345,
+      "unset": 40042
+    },
+    "closed": false
+  },
+  "middle3_scope1": {
+    "latest": {
+      "cells": 1000,
+      "atoms": 13937,
+      "failed": 1008,
+      "reopened": 860,
+      "witnesses": 12069,
+      "queued_cells": 1374,
+      "seconds": 335.071
+    },
+    "closed": false
+  },
+  "middle13_scope4": {
+    "latest": {
+      "cells": 2800,
+      "atoms": 47076,
+      "failed": 1691,
+      "reopened": 1341,
+      "witnesses": 44044,
+      "queued_cells": 4401,
+      "seconds": 959.483
+    },
+    "reachable": {
+      "reachable": 82848,
+      "unset": 50838
+    },
+    "closed": false
+  },
+  "w25_escape": {
+    "latest": {
+      "cells": 4000,
+      "atoms": 51750,
+      "failed": 42,
+      "reopened": 57,
+      "witnesses": 51651,
+      "queued_cells": 10581,
+      "seconds": 1351.79
+    },
+    "closed": false
+  },
+  "w25_escape64": {
+    "latest": {
+      "cells": 1000,
+      "atoms": 22588,
+      "failed": 1,
+      "reopened": 1,
+      "witnesses": 22586,
+      "queued_cells": 2914,
+      "seconds": 270.464
+    },
+    "closed": false
+  },
+  "w25_wide": {
+    "latest": {
+      "cells": 7000,
+      "atoms": 106341,
+      "failed": 18352,
+      "reopened": 7793,
+      "witnesses": 80196,
+      "queued_cells": 17719,
+      "seconds": 2099.13
+    },
+    "reachable": {
+      "reachable": 144617,
+      "unset": 101846
+    },
+    "closed": false
+  },
+  "delta_audit": {
+    "slice-0.log": {
+      "observed_failed_cells": 342,
+      "passed_summary": {
+        "passed": false,
+        "geometry_range": [
+          0,
+          300
+        ],
+        "adopted_rows": 668733,
+        "adopted_cells": 28100,
+        "child_vertices": 89929235,
+        "endpoint_tests": 2277482168,
+        "pair_tests": 895081652,
+        "certified_unions": 7536603,
+        "failed_cells": 342
+      }
+    },
+    "slice-1200.log": {
+      "observed_failed_cells": 1166,
+      "passed_summary": null
+    },
+    "slice-1500.log": {
+      "observed_failed_cells": 319,
+      "passed_summary": {
+        "passed": false,
+        "geometry_range": [
+          1500,
+          1800
+        ],
+        "adopted_rows": 655119,
+        "adopted_cells": 28097,
+        "child_vertices": 69810575,
+        "endpoint_tests": 1788110054,
+        "pair_tests": 710766067,
+        "certified_unions": 6436191,
+        "failed_cells": 319
+      }
+    },
+    "slice-1800.log": {
+      "observed_failed_cells": 370,
+      "passed_summary": null
+    },
+    "slice-2100.log": {
+      "observed_failed_cells": 183,
+      "passed_summary": null
+    },
+    "slice-2400.log": {
+      "observed_failed_cells": 382,
+      "passed_summary": null
+    },
+    "slice-300.log": {
+      "observed_failed_cells": 374,
+      "passed_summary": {
+        "passed": false,
+        "geometry_range": [
+          300,
+          600
+        ],
+        "adopted_rows": 665867,
+        "adopted_cells": 28100,
+        "child_vertices": 90088241,
+        "endpoint_tests": 2368334396,
+        "pair_tests": 940886144,
+        "certified_unions": 9212184,
+        "failed_cells": 374
+      }
+    },
+    "slice-600.log": {
+      "observed_failed_cells": 882,
+      "passed_summary": null
+    },
+    "slice-900.log": {
+      "observed_failed_cells": 1391,
+      "passed_summary": null
+    }
+  },
+  "read_utc": "2026-12-02 06:59:10.696760+00:00"
+}

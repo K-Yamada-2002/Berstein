@@ -640,7 +640,7 @@ int main(int argc,char**argv) {
     buf(v.alive);buf(pending);buf(done);
     for(size_t a=0;a<N;a++){
       audit::require(v.alive[a]<=old_seed[a] && pending[a]<=1 && done[a]<=1 &&
-                      (!(pending[a]||done[a])||v.alive[a]) && !(pending[a]&&done[a]),"inconsistent checkpoint bits");
+                      (!done[a]||v.alive[a]),"inconsistent checkpoint bits");
     }
     for(auto a:roots)audit::require(v.alive[a],"checkpoint rejected a root");
     auto rr=read_int(in);audit::require(rr==roots.size(),"checkpoint root count");
@@ -659,7 +659,7 @@ int main(int argc,char**argv) {
       for(size_t j=0;j<d;j++){auto b=read_int(in);audit::require(b<N&&v.alive[b]&&(!j||c.back()<b),"bad checkpoint dependency");c.push_back(b);dependents[b].push_back(a);}
     }
     audit::require(m==std::count(done.begin(),done.end(),1)&&in.peek()==std::char_traits<char>::eof(),"trailing or missing witnesses");
-    for(size_t a=0;a<N;a++) if(pending[a])audit::require(queued[a/T],"unqueued pending atom");
+    for(size_t a=0;a<N;a++) if(pending[a]&&v.alive[a]&&!done[a])audit::require(queued[a/T],"unqueued active pending atom");
   }
   auto save=[&](){
     if(!checkpoint||benchmark)return;

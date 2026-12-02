@@ -24,7 +24,7 @@ case "$name" in
    python3 -B "$tools/pack-delta-mask.py" unpack "$here/masks" "$name" validated.bin resume.bin
    graph=candidate.dat
    ;;
- middle3-visible|middle13-visible)
+ middle3-visible|middle13-visible|middle3-terminal)
    cd "$w"
    width=180; b=131,31323,32313
    if [[ "$name" = middle13-visible ]]; then
@@ -33,7 +33,12 @@ case "$name" in
    python3 -B "$PRE/generate-selective.py" base "$b" --memory 2 --depth 4 --spine 10 --width "$width" --pitch 51/50 --shape-steps 10 --grid 32
    python3 -B "$PRE/bands-atomic.py" base atom
    python3 -B "$PRE/add-balanced.py" atom candidate 3/2
-   python3 -B "$tools/pack-delta-mask.py" unpack "$here/masks" "$name" validated.bin
+   if [[ "$name" = middle3-terminal ]]; then
+     python3 -B "$tools/pack-delta-mask.py" unpack "$here/masks" middle3-visible visible-base.bin
+     python3 -B "$tools/pack-delta-mask.py" unpack "$here/masks" "$name" validated.bin visible-base.bin
+   else
+     python3 -B "$tools/pack-delta-mask.py" unpack "$here/masks" "$name" validated.bin
+   fi
    graph=candidate.dat
    ;;
  *) exit 2 ;;
