@@ -419,6 +419,33 @@
         "date": "2026-12-03",
         "code_commit": "175ff5af4de14f9656d7ddb706e6d89e8d731c3d"
       }
+    },
+    {
+      "id": "r7-alternate-root-20261203",
+      "lower": "4.373476835167",
+      "upper": "4.37363719",
+      "date": "2026-12-03",
+      "date_kind": "verification",
+      "status": "verified",
+      "forbidden_words": [
+        "1313",
+        "21312",
+        "311131213",
+        "312131113",
+        "3131",
+        "131212131",
+        "3121213"
+      ],
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/f63e768b9ae941082d788eb0074e3ad5bc302f04/research/2026-12-03-r7-closed/README.md",
+      "source_commit": "f63e768b9ae941082d788eb0074e3ad5bc302f04",
+      "proof_path": "research/2026-12-03-r7-closed/README.md",
+      "notes": "Exact rational extension in both ternary spectra from an alternate marked root; 2,428,141 independently checked rows. Overlaps the verified W13 reach. Not the true component endpoint or Lean formalization.",
+      "verification": {
+        "report_path": "research/2026-12-03-r7-closed/verification.json",
+        "command": "bash research/2026-12-03-r7-closed/verify.sh",
+        "date": "2026-12-03",
+        "code_commit": "f63e768b9ae941082d788eb0074e3ad5bc302f04"
+      }
     }
   ]
 }
