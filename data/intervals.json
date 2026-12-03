@@ -392,6 +392,33 @@
         "date": "2026-12-01",
         "code_commit": "08da465e801d3a4ebe5ff62aedde70fa17b2e234"
       }
+    },
+    {
+      "id": "w13-split-fixed-family-20261203",
+      "lower": "4.373637185009",
+      "upper": "4.373676789",
+      "date": "2026-12-03",
+      "date_kind": "verification",
+      "status": "verified",
+      "forbidden_words": [
+        "1313",
+        "21312",
+        "311131213",
+        "312131113",
+        "3131",
+        "131212131",
+        "2121311131212"
+      ],
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/175ff5af4de14f9656d7ddb706e6d89e8d731c3d/research/2026-12-03-w13-closed/README.md",
+      "source_commit": "175ff5af4de14f9656d7ddb706e6d89e8d731c3d",
+      "proof_path": "research/2026-12-03-w13-closed/README.md",
+      "notes": "Exact rational extension in both ternary spectra; strictly overlaps the previous quadratic reach. Fixed 6,787,597-row independent closure audit, five exact physical entry bands, and separate all-position and padding checks. Not the true component endpoint or a Lean theorem.",
+      "verification": {
+        "report_path": "research/2026-12-03-w13-closed/verification.json",
+        "command": "bash research/2026-12-03-w13-closed/verify.sh",
+        "date": "2026-12-03",
+        "code_commit": "175ff5af4de14f9656d7ddb706e6d89e8d731c3d"
+      }
     }
   ]
 }
