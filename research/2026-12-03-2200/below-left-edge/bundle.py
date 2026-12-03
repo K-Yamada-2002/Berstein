@@ -5,7 +5,7 @@ from zipfile import ZipFile,ZIP_STORED
 import json,subprocess,sys,tempfile
 base=Path(sys.argv[1]).resolve();output=Path(sys.argv[2]).resolve();state=Path(sys.argv[3]).resolve()
 n=sys.argv[4];kind=sys.argv[5];scope=Path(sys.argv[6]);mask=Path(sys.argv[7]);root=Path(sys.argv[8])
-assert all(x.is_file()for x in (state,scope,mask,root)) and output.suffix=='.zip' and not output.exists()
+assert scope.is_dir() and all(x.is_file()for x in (state,scope/'candidate.dat',scope/'candidate.json',mask,root)) and output.suffix=='.zip' and not output.exists()
 def digest(p):
  h=sha256()
  with p.open('rb')as f:

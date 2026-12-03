@@ -85,6 +85,7 @@ int main(int argc,char** argv){
       adopted.push_back(a);sw.push_back(fromB);done[a]=1;
     }else{pending[a]=1;auto c=a/T;if(!queued[c]){queued[c]=1;queue.push_back(c);}}
   }
+  if(std::string(argv[4])!="-"){
   std::ofstream out(std::string(argv[4])+".tmp",std::ios::binary);
   auto put=[&](u64 x){out.write(reinterpret_cast<const char*>(&x),8);};
   put(0x53434f5045303031ull);put(N);put(T);
@@ -100,6 +101,7 @@ int main(int argc,char** argv){
   }
   out.close();req(bool(out),"bad write");
   req(std::rename((std::string(argv[4])+".tmp").c_str(),argv[4])==0,"rename");
+  }
   std::cout<<"{\"new_reachable\":"<<visit.size()<<",\"cached_witnesses\":"<<adopted.size()
            <<",\"unsettled\":"<<visit.size()-adopted.size()<<",\"queued_cells\":"<<queue.size()
            <<",\"from_second\":"<<std::count(sw.begin(),sw.end(),1)<<",\"roots\":"<<roots.size()<<"}\n";
