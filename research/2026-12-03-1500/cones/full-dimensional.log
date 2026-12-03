@@ -1,0 +1,9 @@
+{"rank": 4, "perturbation": "1/256", "directions": [0, 1], "source_sign_witness": true, "full_rank_one_step_verified": true}
+{"depth": 1, "success": true, "visits": 2, "splits": 0, "leaves": 1, "capped": false}
+{"depth": 2, "success": true, "visits": 7, "splits": 3, "leaves": 1, "capped": false}
+{"depth": 3, "success": false, "visits": 595, "splits": 327, "leaves": 75, "capped": false}
+{"depth": 4, "success": false, "visits": 1989, "splits": 1108, "leaves": 247, "capped": false}
+{"depth": 5, "success": false, "visits": 4870, "splits": 3642, "leaves": 7, "capped": false}
+wall 215.044
+user 199.781
+sys 0.079
