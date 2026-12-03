@@ -1,0 +1,34 @@
+{
+  "baseline": {
+    "rc": "3",
+    "last_counts": {
+      "cells": 477000,
+      "atoms": 4806570,
+      "failed": 2491,
+      "reopened": 1912,
+      "witnesses": 4802047,
+      "queued_cells": 47882,
+      "seconds": 88.7842
+    },
+    "realized_scope_stats": {
+      "reachable": 5141400,
+      "unset": 341963
+    }
+  },
+  "guided": {
+    "rc": "3",
+    "last_counts": {
+      "cells": 477000,
+      "atoms": 4805384,
+      "failed": 2486,
+      "reopened": 1926,
+      "witnesses": 4800852,
+      "queued_cells": 40369,
+      "seconds": 72.4653
+    },
+    "realized_scope_stats": {
+      "reachable": 5073376,
+      "unset": 274760
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{"task": 0, "bounds": [4373637185009, 4373676789000], "depth": 22, "capped": false, "visits": 5461, "leaves": 3557, "gaps": 0, "denominator": 17592186044416, "largest": []}
+{"task": 1, "bounds": [4373637185009, 4373676789000], "depth": 24, "capped": false, "visits": 46475, "leaves": 30557, "gaps": 0, "denominator": 17592186044416, "largest": []}
+{"task": 2, "bounds": [4373637185009, 4373676789000], "depth": 26, "capped": false, "visits": 398742, "leaves": 262632, "gaps": 0, "denominator": 17592186044416, "largest": []}
+{"task": 3, "bounds": [4373637185009, 4373676789000], "depth": 28, "capped": true, "visits": 2900001}
+{"task": 4, "bounds": [4373637185009, 4373676789000], "depth": 30, "capped": true, "visits": 2900001}
+{"task": 10, "bounds": [4373676760000, 4373676795000], "depth": 34, "capped": false, "visits": 850820, "leaves": 559459, "gaps": 0, "denominator": 17592186044416, "largest": []}
+{"task": 11, "bounds": [4373637185009, 4373637210000], "depth": 34, "capped": false, "visits": 1093666, "leaves": 719707, "gaps": 0, "denominator": 17592186044416, "largest": []}
+{"trials": 427, "capped": 9, "confirmed_negative_subslits": 0}
+wall 14.874
+user 6.334
+sys 1.134

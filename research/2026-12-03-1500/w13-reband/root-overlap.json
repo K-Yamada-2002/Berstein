@@ -1,0 +1,10 @@
+{
+  "exact_left_reach": "4.373676788059345596699279523598070347815054852745573604",
+  "finite_entrance_only": [
+    "218683839401/50000000000",
+    "437367678807/100000000000"
+  ],
+  "strict_overlap_with_known_component": true,
+  "root_guard_floor": "4373637185009/1000000000000",
+  "no_new_spectral_interval": true
+}
