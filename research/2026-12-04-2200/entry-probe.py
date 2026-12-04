@@ -87,7 +87,11 @@ chain=[]; cur=h0
 while l0<cur:
  good=[z for z in entries if z[0]<cur<=z[1]]
  if not good:break
- l,h,*r=min(good)
+ if os.getenv('PREFER_BALANCE'):
+  full=[q for q in good if q[0]<=l0]
+  if full:good=full
+  l,h,*r=min(good,key=lambda q:(abs(q[5]),q[8]-q[6],q[0])if full else(q[0],abs(q[5]),q[8]-q[6]))
+ else:l,h,*r=min(good)
  # Force an actual requested physical floor on denominator grid if requested.
  x=max(l,l0); mid=(x+h)/2
  if x!=l0:

@@ -1,0 +1,2 @@
+{"geometry_finished":110,"rows":1,"vertices":1651,"pair_tests":869,"failures":0,"seconds":0.00909398}
+{"passed":true,"geometry_range":[110,111],"adopted_rows":1,"adopted_cells":1,"child_vertices":1651,"endpoint_tests":18812,"pair_tests":869,"certified_unions":1344,"failed_cells":0}

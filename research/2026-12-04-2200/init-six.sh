@@ -1,7 +1,7 @@
 #!/bin/bash
 set -euo pipefail
 d=$1;shift
-home=/tmp/bz0422
+home=${WORK_ROOT:-$PWD}
 R=$home/repo/research/2026-12-03-w13-closed/src
 mkdir -p "$d"
 python3 "$R/restrict-product.py" donor/full "$d/candidate" donor/base-pref.bin "$d/preference.bin" split "$@" >"$d/input.json"

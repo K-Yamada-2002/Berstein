@@ -1,0 +1,29 @@
+# Search-only scheduling and resource controls
+
+The fixed acceptance verifier remains independent of every technique listed here. Numerical candidate passes, even if they find a large set of individually witnessed rows, do not establish closure. Root atom elimination is a failure in this fixed chart/transition grammar; it is not an exclusion from the actual Cantor sum or either spectrum.
+
+## Donor transport and branch ablations
+
+Y5 is the previous R7 language with 21212 added. Its geometry is a compatible 66-to-62 suffix projection. The probe verifies the equality of every side shape, preamble, and retained transition payload; each old path is copied only when its constituent words remain permitted and its exact child atoms are still available. This is used in the adaptive phase only.
+
+In a paired 7,000-cell continuation from the same Y5 checkpoint, 15,192 of 19,688 offered paths transferred; 2,961 hit an illegal move and 1,535 hit a dead child. 2,242 cells were entirely covered by transported one-step paths. It was slower in this drive and produced more unsettled rows, not a proof-speed win. Using only the projected original mask or cutting the ratio range to ±48 likewise did not close the physical demands in their bounded passes.
+
+Alternative path weighting and sharing the projected moves between tiers also did not help on the same paired workload. The shared-move and precompiled-move variants produce identical states/masks to the baseline; the weighted variant deliberately changes witness selection. Absence of improvement on these experiments is not a complexity or impossibility claim.
+
+## Literal checks and checkpoint structure
+
+A profiling sample found large time in the dependency map and exact arithmetic. The simplest win was preserving the exact integer checks while using a literal C-string error message and allocating a runtime_error only on the cold branch. The original and optimized output checkpoint and partial availability mask are **byte-identical** across the same 7,000-cell Y5 continuation. User CPU was 97.325 vs 43.187 seconds on that pair; concurrent workloads varied, so elapsed times are not a general benchmark. All accepted closure audits still use the independently maintained fixed checker, not this adaptive compiler variant.
+
+A separate C6 control (1,500 cells from the same 60,092-cell checkpoint) compares a packed reverse-dependency base with mutable deltas, and a further file-backed copy-on-write parent index. All three state and mask results are byte-identical. The packed and copy-on-write samples used 6.31 and 6.19 seconds user CPU versus 8.95 seconds for the literal-check baseline. Reported maximum RSS is not reduced on this small case: 539,820, 589,540, and 841,104 KiB in the receipts, with the last including the mapped checkpoint. Do not claim lower memory generally. The mapped view still enables a run from the larger frozen X5 checkpoint after a baseline resume was killed. The on-disk checkpoint format is unchanged.
+
+A checkpoint remains bound to graph, demand, starting availability, preference mask and source code. The immutable CSR base is reconstructed solely from the recorded current one-step witnesses. Lost parent paths are invalidated and tested against current dependencies; the old mapped file is never modified. The exact fixed acceptance checker must still pass any eventual closed mask.
+
+## Two mid-4.2459 entries for the same physical window
+
+Both M5 choices bind the rational window [4.24588,4.246]. Under the fixed grammar, the deeper right prefix 11123 chooses geometry 122 / bin -104 / atom 2 and loses that root at 5,098 cells. The shorter, better-balanced right prefix 1112 chooses geometry 110 / bin +30 / atom 1 and loses the root at 43,741 cells. The marked first prefixes still pass their all-position guard.
+
+For each failure snapshot, the unmodified independent fixed verifier accepts the single parent row with the original permissive availability, but rejects it after search pruning. A separate Python Fraction implementation reproduces an actual open segment in the **normalized** midpoint request even after enclosing all eligible child bands. The dominant missing intervals are about 0.04586–0.04666 and 0.04578–0.04653 respectively. They are not spectral gaps or a claim about arbitrary fractional bands outside the chart grammar. The initial and final masks, physical-entry checks, checkpoint fingerprints, and exact arithmetic receipts should not be conflated.
+
+The first two roots actually give the same physical missing interval on their frozen available masks, about (4.245879933832533, 4.245885564391128), even when their physical shapes and the narrower ratio image are substituted. For the second root, putting in one additional dyadic cut near physical height 4.245888 removes the formal midpoint hole in the smaller requested atom. One of 27 exact corner/center samples of the original geometry still has an outer hole. With that more targeted atom and the **concrete** prefix shape and ratio enclosure, the independent one-row check passes using the same frozen child availability. Keeping the graph's original child-bin mappings in that last check is conservative. This motivates checking the first physical-entry transition at its actual parameters before demanding uniform support for the whole parent atom. It still does not give a closed child table.
+
+A later C6 checkpoint pair (starting at 160,032) tested sparse rank indexes and 24-bit reverse parent indices instead of dense offsets. The 1,500-cell exact outputs are again byte-identical. User CPU in this pair was 14.08 vs 6.96 seconds and reported RSS was 824,332 vs 810,412 KiB, including the file-backed map. The effect on larger concurrent workloads is tested separately, not extrapolated from these timings.

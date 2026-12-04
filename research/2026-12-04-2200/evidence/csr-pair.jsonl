@@ -1,0 +1,2 @@
+{"mode": "literal", "exit": 3, "start": 60092, "end_target": 61592, "elapsed": 22.43106743699991, "user": 8.946889, "system": 1.146996, "maxrss_kib": 539820}
+{"mode": "csr", "exit": 3, "start": 60092, "end_target": 61592, "elapsed": 8.376945025000168, "user": 6.307974, "system": 0.719059, "maxrss_kib": 589540}
