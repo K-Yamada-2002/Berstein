@@ -1,0 +1,25 @@
+        if(std::getenv("SWEEP_PRIORITY")!=nullptr){
+            std::vector<int> order(sample.size()),active;
+            std::iota(order.begin(),order.end(),0);
+            std::sort(order.begin(),order.end(),[&](int i,int j){
+                return std::tie(sample[i].first,i)<std::tie(sample[j].first,j);
+            });
+            std::vector<std::vector<int>> approx(sample.size());
+            for(int i:order){
+                active.erase(std::remove_if(active.begin(),active.end(),[&](int j){
+                    return sample[i].first>sample[j].second+1e-12L;
+                }),active.end());
+                for(int j:active)if(!(sample[j].first>sample[i].second+1e-12L))
+                    approx[std::max(i,j)].push_back(std::min(i,j));
+                active.push_back(i);
+            }
+            // Restore the nested loop's exact same visit order, so the
+            // scheduling heuristic cannot change prior witness choices.
+            for(int i=0;i<(int)vertices.size();++i){
+                auto& a=approx[i];std::sort(a.begin(),a.end());
+                for(int j:a){
+                    overlap(i,j);
+                    if(!need)return success();
+                }
+            }
+        } else {
