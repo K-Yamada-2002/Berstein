@@ -1,0 +1,44 @@
+        // Optional search diagnostic: exact outer projection at a formal
+        // midpoint. A certified uniform successor cover would cover every
+        // point in the inward parent interval at this parameter choice.
+        // Report early only if every still-unsolved atom has a proven hole.
+        if(std::getenv("MIDPOINT_PREFILTER")!=nullptr){
+            const auto rho=ratio.lower+(ratio.upper-ratio.lower)/2;
+            const auto i=geometry/data.states,j=geometry%data.states;
+            auto at_fixed=[&](int left_extension,int right_extension,Integer knot) {
+                auto t=std::lower_bound(knots.begin(),knots.end(),knot)-knots.begin();
+                auto a=midpoint_bound[(std::size_t(i)*data.extensions+left_extension)*knots.size()+t];
+                auto b=midpoint_bound[(std::size_t(j)*data.extensions+right_extension)*knots.size()+t];
+                return std::pair<Wide,Wide>{Wide(a.lower)*unit+Wide(rho)*b.lower,
+                    Wide(a.upper)*unit+Wide(rho)*b.upper};
+            };
+            using Interval=std::pair<Wide,Wide>;
+            std::vector<Interval> x;
+            x.reserve(vertices.size());
+            for(const auto& v:vertices)
+                x.emplace_back(at_fixed(v.left_extension,v.right_extension,v.lower).first,
+                               at_fixed(v.left_extension,v.right_extension,v.upper).second);
+            std::sort(x.begin(),x.end());
+            std::vector<Interval> union_x;
+            for(auto p:x) {
+                if(union_x.empty() || union_x.back().second<p.first) union_x.push_back(p);
+                else union_x.back().second=std::max(union_x.back().second,p.second);
+            }
+            auto impossible=[&](int t) {
+                const auto l=at_fixed(0,0,knots[band_knots[t].first]).second;
+                const auto r=at_fixed(0,0,knots[band_knots[t].second]).first;
+                if(l>=r)return false;
+                auto it=std::lower_bound(union_x.begin(),union_x.end(),l,
+                     [](const Interval& z,Wide v){return z.second<v;});
+                return it==union_x.end()||it->first>l||it->second<r;
+            };
+            if(std::all_of(adopted.begin(),adopted.end(),[&](int t){return solved[t]||impossible(t);})){
+                errors<<"midpoint necessary obstruction geometry="<<geometry<<" bin="<<k+data.first<<" types=";
+                for(int t:adopted)if(!solved[t]){
+                    failed_atoms.push_back(t);errors<<t<<',';
+                    if(failed_type<0)failed_type=t;
+                }
+                errors<<" vertices="<<vertices.size()<<'\n';
+                success(true);return false;
+            }
+        }
