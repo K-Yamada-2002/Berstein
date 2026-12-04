@@ -77,6 +77,8 @@ while todo:
     if not m[idx]:continue
     h=i
     while h<t-1 and h<i+maximum-1 and m[idx+h+1-i]:h+=1
+    if os.getenv('MIN_DEMAND'):
+     while h>i and mix(z,q,bands[h-1][1])>=h0:h-=1
     lower=mix(u,p,bands[i][0]);upper=mix(z,q,bands[h][1])
     if mix(z,q,bands[i][1])>=h0 and lower<h0: single.append((lower,a,b,g,k,i))
     if lower<upper and lower<h0 and upper>l0:entries.append((lower,upper,a,b,g,k,i,idx,h))
@@ -90,7 +92,9 @@ while l0<cur:
  if os.getenv('PREFER_BALANCE'):
   full=[q for q in good if q[0]<=l0]
   if full:good=full
-  l,h,*r=min(good,key=lambda q:(abs(q[5]),q[8]-q[6],q[0])if full else(q[0],abs(q[5]),q[8]-q[6]))
+  if full and os.getenv('MIN_DEMAND'):
+   l,h,*r=min(good,key=lambda q:(q[8]-q[6],abs(q[5]),q[0]))
+  else:l,h,*r=min(good,key=lambda q:(abs(q[5]),q[8]-q[6],q[0])if full else(q[0],abs(q[5]),q[8]-q[6]))
  else:l,h,*r=min(good)
  # Force an actual requested physical floor on denominator grid if requested.
  x=max(l,l0); mid=(x+h)/2

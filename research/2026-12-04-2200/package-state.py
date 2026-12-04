@@ -17,7 +17,7 @@ with tempfile.TemporaryDirectory(dir=target.parent)as directory:
  tmp=Path(directory);r={}
  for n,p in items.items():
   z=tmp/(n+'.zst')
-  subprocess.run(['zstd','-q','-8','-T2','-o',str(z),str(p)],check=True)
+  subprocess.run(['zstd','-q','-8','-T2','-o',str(z),str(p.resolve())],check=True)
   r[n]={'raw_bytes':p.stat().st_size,'raw_sha256':H(p),'zst_bytes':z.stat().st_size,'zst_sha256':H(z)}
  info={'case':case,'kind':'search-only-checkpoint','strategy':tag,'utc':datetime.now(timezone.utc).isoformat(),'visits':visits,'members':r}
  with zipfile.ZipFile(target,'w',compression=zipfile.ZIP_STORED)as f:
