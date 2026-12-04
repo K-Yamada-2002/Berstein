@@ -47,14 +47,12 @@ language. The source of the bitmap plays no role in this argument.
 
 ## All-position bound and Lagrange realization
 
-The independent rational guard uses radius 15. It checks both arms
-near the marked position with the fixed root, without assuming that a
-ban crossing that position is avoided. Farther away a radius-15
-window lies within a single legal arm. In the bulk check the possible
-outward tails of any surviving finite prefix are bounded by its
-alternating-order, legal extremal continuation: the next digit
-cylinders are strictly ordered, and the extremal recursion checks
-legality and keeps the final tail in the invariant rational interval.
+The [finite rational guard](../2026-12-04-finite-guard/README.md)
+uses radius 20. For centers at distance at most 20, it checks the fixed
+root and applies bans only on each side of the mark. At greater distance
+the finite window is fully inside one legal arm, but the unknown remainder
+of its continued fraction is unrestricted. A separate directed-integer
+replay checks the same bounds without using the rational search.
 The checks give a bound of **4.373637185009** for every noncentral
 height. Positions carrying 1 or 2 are bounded directly. The
 realized marked height is therefore the two-sided Markov maximum.

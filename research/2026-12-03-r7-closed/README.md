@@ -18,9 +18,13 @@ exact physical entry places the entire interval in consecutive
 adopted atoms. The continued-fraction cylinders converge along
 successor paths since at least one side grows at each step and the
 anchor derivative ratio stays bounded away from zero and infinity.
-The independent noncentral guard uses exact rational bounds and
-radius 16, with the same fixed prefixes. It gives the uniform upper
-bound **4.373476835167** on every other position. Thirteen is not a
+The [finite noncentral guard](../2026-12-04-finite-guard/README.md)
+uses radius 20, with the same fixed prefixes. At every position
+other than the mark it gives the uniform upper bound
+**4.373476835167**. Beyond the inspected finite window the tail is
+enclosed with no avoidance assumption, including when it can later
+cross the mark. A separate directed-integer replay checks that bound.
+Thirteen is not a
 padding requirement in this altered language: the new audit uses
 nine consecutive 2s and independently checks all 841 ordered pairs
 of endpoint suffixes with the appropriate pads.
