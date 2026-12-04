@@ -17,6 +17,138 @@
     "claimed_graft_join_exact": true
   },
   "guard": {
+    "algorithm": "finite windows with unrestricted tail remainder",
+    "threshold": "4373476835167/1000000000000",
+    "radius": 20,
+    "root": [
+      "11133",
+      "12132"
+    ],
+    "bulk_nodes": 202,
+    "near_positions": 40,
+    "near_nodes": 2163,
+    "padding_pairs": 841,
+    "separator_twos": 9,
+    "independent_bulk_nodes": 208,
+    "independent_near_nodes": 2247,
+    "primary_report": "research/2026-12-04-finite-guard/R7-primary.json",
+    "independent_report": "research/2026-12-04-finite-guard/R7-independent.json"
+  },
+  "shards": [
+    {
+      "passed": true,
+      "geometry_range": [
+        0,
+        480
+      ],
+      "adopted_rows": 429004,
+      "adopted_cells": 41454,
+      "child_vertices": 44294946,
+      "endpoint_tests": 460567949,
+      "pair_tests": 5194312,
+      "certified_unions": 6940509,
+      "failed_cells": 0
+    },
+    {
+      "passed": true,
+      "geometry_range": [
+        480,
+        961
+      ],
+      "adopted_rows": 222732,
+      "adopted_cells": 24178,
+      "child_vertices": 27030033,
+      "endpoint_tests": 281677638,
+      "pair_tests": 3511742,
+      "certified_unions": 4696891,
+      "failed_cells": 0
+    },
+    {
+      "passed": true,
+      "geometry_range": [
+        961,
+        1441
+      ],
+      "adopted_rows": 505365,
+      "adopted_cells": 47939,
+      "child_vertices": 55270245,
+      "endpoint_tests": 572241534,
+      "pair_tests": 5395600,
+      "certified_unions": 7560924,
+      "failed_cells": 0
+    },
+    {
+      "passed": true,
+      "geometry_range": [
+        1441,
+        1922
+      ],
+      "adopted_rows": 339805,
+      "adopted_cells": 31156,
+      "child_vertices": 28696207,
+      "endpoint_tests": 298049558,
+      "pair_tests": 2783302,
+      "certified_unions": 4095953,
+      "failed_cells": 0
+    },
+    {
+      "passed": true,
+      "geometry_range": [
+        1922,
+        2402
+      ],
+      "adopted_rows": 410202,
+      "adopted_cells": 40246,
+      "child_vertices": 46561980,
+      "endpoint_tests": 483084958,
+      "pair_tests": 5047177,
+      "certified_unions": 6976142,
+      "failed_cells": 0
+    },
+    {
+      "passed": true,
+      "geometry_range": [
+        2402,
+        2883
+      ],
+      "adopted_rows": 204218,
+      "adopted_cells": 22956,
+      "child_vertices": 24201472,
+      "endpoint_tests": 252889010,
+      "pair_tests": 3447112,
+      "certified_unions": 4676167,
+      "failed_cells": 0
+    },
+    {
+      "passed": true,
+      "geometry_range": [
+        2883,
+        3363
+      ],
+      "adopted_rows": 224210,
+      "adopted_cells": 24813,
+      "child_vertices": 27623868,
+      "endpoint_tests": 288758649,
+      "pair_tests": 3889680,
+      "certified_unions": 5196049,
+      "failed_cells": 0
+    },
+    {
+      "passed": true,
+      "geometry_range": [
+        3363,
+        3844
+      ],
+      "adopted_rows": 92605,
+      "adopted_cells": 10319,
+      "child_vertices": 8434784,
+      "endpoint_tests": 88174433,
+      "pair_tests": 1072983,
+      "certified_unions": 1566902,
+      "failed_cells": 0
+    }
+  ],
+  "legacy_guard_receipt": {
     "threshold": "4373476835167/1000000000000",
     "radius": 16,
     "root": [
@@ -261,119 +393,5 @@
         "3121311": ""
       }
     }
-  },
-  "shards": [
-    {
-      "passed": true,
-      "geometry_range": [
-        0,
-        480
-      ],
-      "adopted_rows": 429004,
-      "adopted_cells": 41454,
-      "child_vertices": 44294946,
-      "endpoint_tests": 460567949,
-      "pair_tests": 5194312,
-      "certified_unions": 6940509,
-      "failed_cells": 0
-    },
-    {
-      "passed": true,
-      "geometry_range": [
-        480,
-        961
-      ],
-      "adopted_rows": 222732,
-      "adopted_cells": 24178,
-      "child_vertices": 27030033,
-      "endpoint_tests": 281677638,
-      "pair_tests": 3511742,
-      "certified_unions": 4696891,
-      "failed_cells": 0
-    },
-    {
-      "passed": true,
-      "geometry_range": [
-        961,
-        1441
-      ],
-      "adopted_rows": 505365,
-      "adopted_cells": 47939,
-      "child_vertices": 55270245,
-      "endpoint_tests": 572241534,
-      "pair_tests": 5395600,
-      "certified_unions": 7560924,
-      "failed_cells": 0
-    },
-    {
-      "passed": true,
-      "geometry_range": [
-        1441,
-        1922
-      ],
-      "adopted_rows": 339805,
-      "adopted_cells": 31156,
-      "child_vertices": 28696207,
-      "endpoint_tests": 298049558,
-      "pair_tests": 2783302,
-      "certified_unions": 4095953,
-      "failed_cells": 0
-    },
-    {
-      "passed": true,
-      "geometry_range": [
-        1922,
-        2402
-      ],
-      "adopted_rows": 410202,
-      "adopted_cells": 40246,
-      "child_vertices": 46561980,
-      "endpoint_tests": 483084958,
-      "pair_tests": 5047177,
-      "certified_unions": 6976142,
-      "failed_cells": 0
-    },
-    {
-      "passed": true,
-      "geometry_range": [
-        2402,
-        2883
-      ],
-      "adopted_rows": 204218,
-      "adopted_cells": 22956,
-      "child_vertices": 24201472,
-      "endpoint_tests": 252889010,
-      "pair_tests": 3447112,
-      "certified_unions": 4676167,
-      "failed_cells": 0
-    },
-    {
-      "passed": true,
-      "geometry_range": [
-        2883,
-        3363
-      ],
-      "adopted_rows": 224210,
-      "adopted_cells": 24813,
-      "child_vertices": 27623868,
-      "endpoint_tests": 288758649,
-      "pair_tests": 3889680,
-      "certified_unions": 5196049,
-      "failed_cells": 0
-    },
-    {
-      "passed": true,
-      "geometry_range": [
-        3363,
-        3844
-      ],
-      "adopted_rows": 92605,
-      "adopted_cells": 10319,
-      "child_vertices": 8434784,
-      "endpoint_tests": 88174433,
-      "pair_tests": 1072983,
-      "certified_unions": 1566902,
-      "failed_cells": 0
-    }
-  ]
+  }
 }

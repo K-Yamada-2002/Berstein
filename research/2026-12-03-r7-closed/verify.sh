@@ -37,8 +37,10 @@ cat "$here"/bitmap/adopted.bits.xz.b64.part-* > adopted.b64
 python3 -B "$previous/pack.py" unpack adopted.b64 adopted.bin 83cc1146dab7d0804b6614a05f18d0bc4724a1bcc2d18ab54df69960f1753b7b
 node "$src/audit-split-physical.mjs" candidate.dat candidate.json adopted.bin "$here/entry.json" \
   4373476835167/1000000000000 437363719/100000000 11133/12132 | tee entry-summary.json
-python3 -B "$src/verify-sparse-guard.py" 4373476835167/1000000000000 16 11133/12132 \
-  3121213 --bulk-extrema | tee guard-summary.json
+guard="$here/../2026-12-04-finite-guard"
+guard_bans="1313,21312,311131213,312131113,3131,131212131,3121213"
+python3 -B "$guard/finite-guard.py" 4373476835167/1000000000000 20 11133/12132 "$guard_bans" | tee guard-summary.json
+node "$guard/check-directed.mjs" 4373476835167/1000000000000 20 11133/12132 "$guard_bans" | tee guard-independent.json
 python3 -B - <<'PY'
 from fractions import Fraction as F
 from pathlib import Path
@@ -47,7 +49,13 @@ b=Path('adopted.bin').read_bytes()
 assert len(b)==62*62*281*32 and b.count(1)==2428141 and set(b)=={0,1}
 G=load(open('guard-summary.json'))
 assert G['padding']['pairs']==841 and G['padding']['separator']==9
-assert len(G['near'])==32 and all(F(t)<=F(G['threshold']) for _,_,_,t in G['near'])
+D=load(open('guard-independent.json'))
+assert G['passed'] and D['passed'] and G['radius']==D['radius']==20
+assert G['root']==D['root']==['11133', '12132'] and F(G['threshold'])==F(D['threshold'])==F('4373476835167/1000000000000')
+assert G['bans']==D['bans']==['1313', '21312', '311131213', '312131113', '3131', '131212131', '3121213']
+assert not G['bulk']['unresolved'] and len(G['near'])==len(D['near'])==40
+assert {r['position'] for r in G['near']}=={r['position'] for r in D['near']}==set(range(-20,21))-{0}
+assert all(r['passed'] for r in G['near'])
 assert F('4.373476835167')<F('4.373637185009')<F('4.37363719')
 print('Exact strict overlap with the verified W13 certificate checked.')
 PY

@@ -37,8 +37,10 @@ cat "$here"/bitmap/adopted.bits.xz.b64.part-* > adopted.b64
 python3 -B "$previous/pack.py" unpack adopted.b64 adopted.bin 6c36231f7f01e474cd3e3d5e3af2b0416ce18b7b97365d8c1fbcd76a3e1edcf9
 node "$src/audit-split-physical.mjs" candidate.dat candidate.json adopted.bin "$here/entry.json" \
   4373637185009/1000000000000 4373676789/1000000000 111321/121331 | tee entry-summary.json
-python3 -B "$src/verify-sparse-guard.py" 4373637185009/1000000000000 15 111321/121331 \
-  2121311131212 --bulk-extrema | tee guard-summary.json
+guard="$here/../2026-12-04-finite-guard"
+guard_bans="1313,21312,311131213,312131113,3131,131212131,2121311131212"
+python3 -B "$guard/finite-guard.py" 4373637185009/1000000000000 20 111321/121331 "$guard_bans" | tee guard-summary.json
+node "$guard/check-directed.mjs" 4373637185009/1000000000000 20 111321/121331 "$guard_bans" | tee guard-independent.json
 python3 -B - <<'PY'
 from fractions import Fraction as F
 from pathlib import Path
@@ -47,7 +49,13 @@ b=Path('adopted.bin').read_bytes()
 assert len(b)==80*80*281*32 and b.count(1)==6_787_597 and set(b)=={0,1}
 G=load(open('guard-summary.json'))
 assert G['padding']['pairs']==1444 and G['padding']['separator']==13
-assert len(G['near'])==30 and all(F(t)<=F(G['threshold']) for _,_,_,t in G['near'])
+D=load(open('guard-independent.json'))
+assert G['passed'] and D['passed'] and G['radius']==D['radius']==20
+assert G['root']==D['root']==['111321', '121331'] and F(G['threshold'])==F(D['threshold'])==F('4373637185009/1000000000000')
+assert G['bans']==D['bans']==['1313', '21312', '311131213', '312131113', '3131', '131212131', '2121311131212']
+assert not G['bulk']['unresolved'] and len(G['near'])==len(D['near'])==40
+assert {r['position'] for r in G['near']}=={r['position'] for r in D['near']}==set(range(-20,21))-{0}
+assert all(r['passed'] for r in G['near'])
 # d(r) = (3605320 - 814203*r)/13996; compare with positive sqrt(10) by squaring.
 def d(r): return (3605320-814203*r)/13996
 assert 0<d(F('4.373676789')) and d(F('4.373676789'))**2<10<d(F('4.373637185009'))**2

@@ -49,13 +49,22 @@
     "claimed_graft_join_exact": true
   },
   "guard": {
-    "all_noncentral_cap": "4373637185009/1000000000000",
-    "radius": 15,
-    "near_positions_checked": 30,
-    "bulk_search_nodes": 74,
+    "algorithm": "finite windows with unrestricted tail remainder",
+    "threshold": "4373637185009/1000000000000",
+    "radius": 20,
+    "root": [
+      "111321",
+      "121331"
+    ],
+    "bulk_nodes": 182,
+    "near_positions": 40,
+    "near_nodes": 2045,
     "padding_pairs": 1444,
     "separator_twos": 13,
-    "independent_suffix_extrema_upper": "67562699042445486738127197863603203684137107426607671720585689047978278467132/15447714610173390716032042254372458999157485078654979454560532526339035915085"
+    "independent_bulk_nodes": 931,
+    "independent_near_nodes": 2679,
+    "primary_report": "research/2026-12-04-finite-guard/W13-primary.json",
+    "independent_report": "research/2026-12-04-finite-guard/W13-independent.json"
   },
   "closure": {
     "started_utc": "2026-12-03T13:20:12Z",
@@ -181,5 +190,14 @@
   "negative_controls": {
     "missing_required_entry_atom": "rejected: 365347",
     "parent_with_only_unrelated_child_atom": "rejected: geometry pair 40, one parent and no usable child"
+  },
+  "legacy_guard_receipt": {
+    "all_noncentral_cap": "4373637185009/1000000000000",
+    "radius": 15,
+    "near_positions_checked": 30,
+    "bulk_search_nodes": 74,
+    "padding_pairs": 1444,
+    "separator_twos": 13,
+    "independent_suffix_extrema_upper": "67562699042445486738127197863603203684137107426607671720585689047978278467132/15447714610173390716032042254372458999157485078654979454560532526339035915085"
   }
 }
