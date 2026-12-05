@@ -80,7 +80,7 @@ and ratio-bin logic. It changes only the interpretation of a checked row:
    still fail the Lean checks.
 
 `AtlasIO` regenerates the exact semantic input, checks the full atlas
-and binds the physical entrance to the released raw endpoint boxes,
+and independently checks every ratio cache. It binds the physical entrance to the released raw endpoint boxes,
 geometry, bin and bitmap. It rejects a changed transition word, a
 wrong common tag and a cleared entrance bit. The split frame and
 quadratic invariants are supplied by accepted Boolean operations, not
@@ -109,7 +109,10 @@ The compiler uses a smaller import overlay with the same pinned upstream
 declaration bodies; this does not change any upstream files.
 
 The proof no longer relies on an unformalized claim that passing the
-numerical table produces real continued fractions. The full release
-statement still needs the receipts for all geometries of the same
-frozen graph. Nothing in the replay certifies all other pieces of the
-4.52 component.
+numerical table produces real continued fractions. The semantic atlas,
+physical entrance, all ratio caches, and all 3,844 geometries
+(2,428,141 adopted rows) of the same frozen R7 graph were accepted by
+executing the Lean checker. See `verification.json` for hashes, independent
+row accounting and proof/execution boundaries. The full W13 successor
+table and the other pieces of the 4.52 component are not covered by the
+R7 replay.

@@ -80,6 +80,9 @@ def main (args : List String) : IO UInt32 := do
     let alive ← IO.FS.readBinFile args[2]!
     if alive.size != I.states*I.states*I.bins*I.types then throw (IO.userError "bad bitmap size")
     let ts ← IO.monoMsNow
+    unless (List.range I.states).all (fun i => Berstein.SparseGraph.checkRatios (Berstein.TernaryGraphLift.side I i)) do
+      throw (IO.userError "failed ratio-cache validation")
+    IO.println s!"checked all {I.states} ratio caches from the graph input"
     if !checkAtlas I D w13 then
       for i in [:D.labels.size] do
         if !checkLabel D i then throw (IO.userError s!"label {i} rejected")

@@ -20,8 +20,19 @@ for p in sorted(logs.glob('sweep-*.pass'),key=lambda p:int(p.stem.split('-')[-1]
     n=int(p.stem.split('-')[-1])
     compiler=logs/f'sweep-{n}.lean'
     exporter=logs/f'sweep-{n}.export'
-    r=json.loads(exporter.read_text().splitlines()[-1])
+    # A duplicate export can be in progress while the previous receipt is
+    # still on disk. Only account for a completed exporter followed by a
+    # newer full Lean replay followed by its completion marker.
+    if not (exporter.is_file() and compiler.is_file() and exporter.stat().st_mtime_ns <= compiler.stat().st_mtime_ns <= p.stat().st_mtime_ns):
+        continue
+    report_lines=exporter.read_text().splitlines()
+    if not report_lines:
+        continue
+    r=json.loads(report_lines[-1])
+    if "passed" not in r:
+        continue
     assert r['passed'] and r['failed_cells']==0
+
     left,right=r['geometry_range']
     assert left==n and left<right<=gcount
     re_run=re.compile(r'accepted through (\d+): (\d+) cells, (\d+) adopted rows, elapsed_ms=(\d+)(?:; grouped=(true|false))?')
