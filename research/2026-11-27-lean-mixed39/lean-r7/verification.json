@@ -1,0 +1,70 @@
+{
+  "status": "partial compiled replay; soundness theorem complete for R7",
+  "date": "2026-12-05",
+  "released_main": "7b76e815972c9a1eca45f0bbe38c8147dcb451f1",
+  "pinned_upstream": "3d149dc34f94e67fee0bd2a9a51642a9ba8fd537",
+  "lean": "4.32.1 f054605aea4b840552cca2e725580bffd1e1b704",
+  "mathlib": "520045ab14e26149ee970e2e617ca04b09bde5d6",
+  "sha256": {
+    "candidate.dat": "90c3277d97cdf043a5e19eb5ce07f8355cda4671456d3de26d5737abfcd35e6e",
+    "candidate.json": "022f540fda32a51b310d6f461bbfd5830493c1da7ceb9cafd5ff4a5f41f0bdf9",
+    "adopted.bin": "83cc1146dab7d0804b6614a05f18d0bc4724a1bcc2d18ab54df69960f1753b7b",
+    "atlas.dat": "7bfc9aa78d8379b08e7e8e8d4152e30ca6b6399baf891eaca4306e374963fba5",
+    "geometry_2067.bin": "ee137bb00d2b67b6835558f86f0c1bc8c18c650232f810a06323e457822dbf58"
+  },
+  "kernel": {
+    "r7_guard_cases": 41,
+    "exactPoint": "3 + [0;11133(2)\u221e] + [0;12132(2)\u221e]",
+    "r7_first_step": {
+      "geometry": 2067,
+      "relative_bin_index": 137,
+      "types": [
+        2,
+        27
+      ],
+      "covers_all_26": true
+    },
+    "strongest_interval_statement": "Berstein.R7Assemble.r7_interval_of_mixed_checks assumes the Boolean acceptance of all input components; no other analytic assumptions",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "compiled_execution": {
+    "atlas_and_entry": true,
+    "periodic_label_count": 604,
+    "state_count": 62,
+    "extension_count": 511,
+    "active_single_side_moves": 21604,
+    "root_controls_rejected": [
+      "changed transition word",
+      "changed common derivative tag",
+      "cleared entry bit",
+      "cleared child admission bit"
+    ],
+    "strictly_completed_geometry_shards": [
+      {
+        "range": [
+          2067,
+          2068
+        ],
+        "adopted_rows": 1461,
+        "cells": 101,
+        "mode": "both original and grouped accepted"
+      },
+      {
+        "range": [
+          256,
+          320
+        ],
+        "adopted_rows": 36787,
+        "cells": 3593,
+        "mode": "ungrouped"
+      }
+    ],
+    "full_graph_geometry_count": 3844,
+    "full_graph_adopted_rows": 2428141,
+    "full_graph_replay_completed": false
+  }
+}
