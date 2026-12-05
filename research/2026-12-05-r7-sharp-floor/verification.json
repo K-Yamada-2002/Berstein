@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-05",
+  "result": {
+    "sharp_uniform_guard": {
+      "coefficient": "14/739",
+      "radicand": 53295
+    },
+    "interval_exact_upper": "4.37363719",
+    "registry_rational_lower": "4.373476835166522",
+    "previous_certified_lower": "4.373476835167",
+    "scope": "ternary Markov and Lagrange spectra; not the endpoint of the 4.52 component"
+  },
+  "immutable_graph": {
+    "release_source": "7b76e815972c9a1eca45f0bbe38c8147dcb451f1",
+    "upstream": "3d149dc34f94e67fee0bd2a9a51642a9ba8fd537",
+    "adopted_rows": 2428141,
+    "candidate_sha256": "90c3277d97cdf043a5e19eb5ce07f8355cda4671456d3de26d5737abfcd35e6e",
+    "adopted_sha256": "83cc1146dab7d0804b6614a05f18d0bc4724a1bcc2d18ab54df69960f1753b7b",
+    "previous_full_replay": "research/2026-12-03-r7-closed/verify.sh"
+  },
+  "local_replay": {
+    "exact_input_semantics": true,
+    "guard_python_near_cases": 40,
+    "directed_integer_near_cases": 40,
+    "exceptional_periodic_leaves": 2,
+    "physical_entry_geometry": 2067,
+    "ratio_bin": -3,
+    "atom": 15,
+    "physical_entry_independent": true,
+    "padding_pairs": 841,
+    "scope": "verify.sh --local-only reuses the immutable underlying graph; no Lean theorem is asserted for this extension"
+  },
+  "reproduce": "bash research/2026-12-05-r7-sharp-floor/verify.sh",
+  "fresh_independent_fixed_replay": {
+    "verifier": "unchanged stock C++ verifier; separate four-shard run",
+    "geometries": 3844,
+    "adopted_rows": 2428141,
+    "failed_cells": 0,
+    "shards": [
+      {
+        "passed": true,
+        "geometry_range": [
+          0,
+          961
+        ],
+        "adopted_rows": 651736,
+        "adopted_cells": 65632,
+        "child_vertices": 71324979,
+        "endpoint_tests": 742245587,
+        "pair_tests": 8706054,
+        "certified_unions": 11637400,
+        "failed_cells": 0
+      },
+      {
+        "passed": true,
+        "geometry_range": [
+          961,
+          1922
+        ],
+        "adopted_rows": 845170,
+        "adopted_cells": 79095,
+        "child_vertices": 83966452,
+        "endpoint_tests": 870291092,
+        "pair_tests": 8178902,
+        "certified_unions": 11656877,
+        "failed_cells": 0
+      },
+      {
+        "passed": true,
+        "geometry_range": [
+          1922,
+          2883
+        ],
+        "adopted_rows": 614420,
+        "adopted_cells": 63202,
+        "child_vertices": 70763452,
+        "endpoint_tests": 735973968,
+        "pair_tests": 8494289,
+        "certified_unions": 11652309,
+        "failed_cells": 0
+      },
+      {
+        "passed": true,
+        "geometry_range": [
+          2883,
+          3844
+        ],
+        "adopted_rows": 316815,
+        "adopted_cells": 35132,
+        "child_vertices": 36058652,
+        "endpoint_tests": 376933082,
+        "pair_tests": 4962663,
+        "certified_unions": 6762951,
+        "failed_cells": 0
+      }
+    ],
+    "transcripts_sha256": {
+      "shard-0": "d28bf242b0090c875f95de990e84ec3e11ef8e2c236f0e6a11637b8803a47187",
+      "shard-1": "22d707dcd23e381fd4e5d6c8af6eeadb52f4e7cfa1f39a6ec195c6c5308aa190",
+      "shard-2": "b14e5bd975ae92cdbd12cbc376796a43abd2e3e2e4f58c2239d92f81a0ae2cfb",
+      "shard-3": "f05e4211026a8ffd34f293d85657a1c088509bfd53538793a9e178eaf7321592"
+    }
+  },
+  "negative_controls": {
+    "removed_periodic_exception": "rejected at named radius leaf",
+    "cleared_adopted_entry_bit": "rejected by actual physical entry checker"
+  }
+}

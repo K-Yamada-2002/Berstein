@@ -38,9 +38,9 @@
 <line x1="1096.488423" y1="150" x2="1098.346383" y2="150" stroke="#12836b" stroke-width="12"><title>pairs4-31313-13131-31213-20261122</title></line>
 <line x1="1097.835322" y1="150" x2="1120.000000" y2="150" stroke="#b7791f" stroke-width="12"><title>lower-31313-13131-20261015</title></line>
 <text x="60" y="231" font-size="17">Recorded union: 34.8865% of target length (overlaps counted once)</text>
-<text x="60" y="282" font-size="19" fill="#12836b">2026-12-03 (verification) · forbidden {1313, 21312, 311131213, 312131113, 3131, 131212131, 3121213}</text>
-<text x="60" y="309" font-size="19">[4.373476835167, 4.37363719] ⊂ M · verified</text>
-<text x="60" y="333" font-size="14">Source f63e768b9ae9 · r7-alternate-root-20261203</text>
+<text x="60" y="282" font-size="19" fill="#12836b">2026-12-05 (verification) · forbidden {1313, 21312, 311131213, 312131113, 3131, 131212131, 3121213}</text>
+<text x="60" y="309" font-size="19">[4.373476835166522, 4.37363719] ⊂ M · verified</text>
+<text x="60" y="333" font-size="14">Source 9c484db82402 · r7-alternate-root-20261203</text>
 <text x="60" y="368" font-size="19" fill="#12836b">2026-12-03 (verification) · forbidden {1313, 21312, 311131213, 312131113, 3131, 131212131, 2121311131212}</text>
 <text x="60" y="395" font-size="19">[4.373637185009, 4.373676789] ⊂ M · verified</text>
 <text x="60" y="419" font-size="14">Source 175ff5af4de1 · w13-split-fixed-family-20261203</text>
