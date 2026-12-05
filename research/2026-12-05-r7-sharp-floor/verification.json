@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-05",
+  "result": {
+    "sharp_uniform_guard": {
+      "coefficient": "14/739",
+      "radicand": 53295
+    },
+    "interval_exact_upper": "4.37363719",
+    "registry_rational_lower": "4.373476835166522",
+    "previous_certified_lower": "4.373476835167",
+    "scope": "ternary Markov and Lagrange spectra; not the endpoint of the 4.52 component"
+  },
+  "immutable_graph": {
+    "release_source": "7b76e815972c9a1eca45f0bbe38c8147dcb451f1",
+    "upstream": "3d149dc34f94e67fee0bd2a9a51642a9ba8fd537",
+    "adopted_rows": 2428141,
+    "candidate_sha256": "90c3277d97cdf043a5e19eb5ce07f8355cda4671456d3de26d5737abfcd35e6e",
+    "adopted_sha256": "83cc1146dab7d0804b6614a05f18d0bc4724a1bcc2d18ab54df69960f1753b7b",
+    "previous_full_replay": "research/2026-12-03-r7-closed/verify.sh"
+  },
+  "local_replay": {
+    "exact_input_semantics": true,
+    "guard_python_near_cases": 40,
+    "directed_integer_near_cases": 40,
+    "exceptional_periodic_leaves": 2,
+    "physical_entry_geometry": 2067,
+    "ratio_bin": -3,
+    "atom": 15,
+    "physical_entry_independent": true,
+    "padding_pairs": 841,
+    "scope": "verify.sh --local-only reuses the immutable underlying graph; no Lean theorem is asserted for this extension"
+  },
+  "reproduce": "bash research/2026-12-05-r7-sharp-floor/verify.sh"
+}

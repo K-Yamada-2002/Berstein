@@ -1,0 +1,59 @@
+{
+  "periodic_graft": "312121213111",
+  "realizing_periodic_phases": [
+    0,
+    8
+  ],
+  "finite_cut": "8746953670333/2000000000000",
+  "max_near": 20,
+  "all_near_pass": true,
+  "bulk_cases": 202,
+  "live_suffixes": 29,
+  "exceptional_leaves": [
+    {
+      "forced": [
+        "12121213111312121213",
+        "11131212121311131212"
+      ],
+      "greedy": [
+        [
+          "12121213111312121213",
+          "111312121213"
+        ],
+        [
+          "11131212121311131212",
+          "121311131212"
+        ]
+      ],
+      "ratio": "14/739",
+      "radicand": 53295,
+      "absent_in_each": [
+        "33",
+        "23121"
+      ]
+    },
+    {
+      "forced": [
+        "11131212121311131212",
+        "12121213111312121213"
+      ],
+      "greedy": [
+        [
+          "11131212121311131212",
+          "121311131212"
+        ],
+        [
+          "12121213111312121213",
+          "111312121213"
+        ]
+      ],
+      "ratio": "14/739",
+      "radicand": 53295,
+      "absent_in_each": [
+        "33",
+        "23121"
+      ]
+    }
+  ],
+  "conclusion": "all unmarked local values < sharp algebraic bulk cap; supremum by distant periodic grafts"
+}
