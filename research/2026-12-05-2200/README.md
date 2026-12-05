@@ -1,8 +1,9 @@
 # Dec 5, evening: a height-conditioned guard and two controlled short-language tests
 
-**Exploratory private draft.** The verified left reach of the component
-containing 4.52 is still 4.373476835167. Nothing here is a new verified
-interval, a gap in the full spectrum, or a Lean theorem. The finite
+**Exploratory private draft.** The subsequent R7 exact-floor result was
+released separately in [PR #50](https://github.com/K-Yamada-2002/Berstein/pull/50).
+Nothing else here is a new verified interval, a gap in the full spectrum,
+or a Lean theorem. The finite
 outer exclusions, finite samples of actual spectral points and proposed
 inner successor tables are logically different.
 
