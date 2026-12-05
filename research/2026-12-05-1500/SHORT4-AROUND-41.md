@@ -9,7 +9,8 @@ measures neither physical thickness nor interval coverage.
 ## A short all-position argument
 
 In the ternary language all continued-fraction tails lie in [1/4,4/5];
-applying one additional digit gives the sharper universal upper bound 19/24.
+one application improves the lower bound to 5/19, so the next application
+improves the upper bound to 19/24.
 The fixed outward roots are 12122 / 2122 around a marked 3, so every other 3
 is at least distance 3 from it. A local test involving at most two digits
 on either side of such a rival never runs across the mark. Positions with
