@@ -422,9 +422,9 @@
     },
     {
       "id": "r7-alternate-root-20261203",
-      "lower": "4.373476835167",
+      "lower": "4.373476835166522",
       "upper": "4.37363719",
-      "date": "2026-12-03",
+      "date": "2026-12-05",
       "date_kind": "verification",
       "status": "verified",
       "forbidden_words": [
@@ -436,15 +436,19 @@
         "131212131",
         "3121213"
       ],
-      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/f63e768b9ae941082d788eb0074e3ad5bc302f04/research/2026-12-03-r7-closed/README.md",
-      "source_commit": "f63e768b9ae941082d788eb0074e3ad5bc302f04",
-      "proof_path": "research/2026-12-03-r7-closed/README.md",
-      "notes": "Exact rational extension in both ternary spectra from an alternate marked root; 2,428,141 independently checked rows. Overlaps the verified W13 reach. Not the true component endpoint or Lean formalization.",
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/9c484db824028845f0c5c074dc01a5b1b68e1f10/research/2026-12-05-r7-sharp-floor/README.md",
+      "source_commit": "9c484db824028845f0c5c074dc01a5b1b68e1f10",
+      "proof_path": "research/2026-12-05-r7-sharp-floor/README.md",
+      "notes": "The exact left edge of this R7 inclusion is 14 sqrt(53295)/739; the figure rounds it upward. Same 2,428,141-row fixed certificate, with a sharpened uniform guard. The actual 4.52 component endpoint is not claimed.",
       "verification": {
-        "report_path": "research/2026-12-03-r7-closed/verification.json",
-        "command": "bash research/2026-12-03-r7-closed/verify.sh",
-        "date": "2026-12-03",
-        "code_commit": "f63e768b9ae941082d788eb0074e3ad5bc302f04"
+        "report_path": "research/2026-12-05-r7-sharp-floor/verification.json",
+        "command": "bash research/2026-12-05-r7-sharp-floor/verify.sh",
+        "date": "2026-12-05",
+        "code_commit": "9c484db824028845f0c5c074dc01a5b1b68e1f10"
+      },
+      "exact_lower": {
+        "coefficient": "14/739",
+        "radicand": 53295
       }
     }
   ]
