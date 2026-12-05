@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-05",
+  "source_main": "7b76e815972c9a1eca45f0bbe38c8147dcb451f1",
+  "interval": [
+    "4.373637185009",
+    "4.373676789"
+  ],
+  "artifact_sha256": {
+    "candidate.dat": "1167c35b12823060c4d7a7e9612911ec5a8f25ed372f113c13226bc3d5a9c709",
+    "candidate.json": "c49a1f943dbf81c95605b42bd88b6512d485c4d779b47324e3df2c17058f3160",
+    "adopted.bin": "6c36231f7f01e474cd3e3d5e3af2b0416ce18b7b97365d8c1fbcd76a3e1edcf9",
+    "atlas.dat": "a7af07d4b7d71a91f3aa1741c4ea0245fec0476a595754dc0e0dfbba730907bc"
+  },
+  "kernel_theorems": [
+    "Berstein.GuardCases.w13_guard_receipts",
+    "Berstein.W13Point.point_verified",
+    "Berstein.W13Receipt.sound",
+    "Berstein.TernaryMarkovReceipt.w13_sound",
+    "Berstein.ReleasedOverlap.overlap_sound"
+  ],
+  "compiled_execution": {
+    "whole_semantic_atlas": true,
+    "physical_roots": 5,
+    "periodic_labels": 604,
+    "states": 80,
+    "active_single_side_moves": 28860,
+    "actual_root_pilot": [
+      {
+        "geometry": 40,
+        "adopted_atoms": 15
+      },
+      {
+        "geometry": 2882,
+        "adopted_atoms": 29
+      },
+      {
+        "geometry": 3306,
+        "adopted_atoms": 25
+      },
+      {
+        "geometry": 3388,
+        "adopted_atoms": 28
+      },
+      {
+        "geometry": 2896,
+        "adopted_atoms": 23
+      }
+    ],
+    "missing_child_rejection_cases": 5,
+    "full_successor_rows": 6787597,
+    "full_successor_replay": false
+  }
+}

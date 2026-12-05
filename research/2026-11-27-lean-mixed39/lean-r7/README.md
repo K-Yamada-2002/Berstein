@@ -11,11 +11,17 @@ connected component containing 4.52, or revise the main atlas.
   cases from the original guard strings: the bulk and every nonzero
   position within radius 20. Local arithmetic and parsing are checked in
   the kernel, with no new axioms. Far tails are not assumed to avoid a
-  word across the mark. The released W13 guard has analogous checked
-  semantic lemmas, but its large-kernel receipt is a separate task.
+  word across the mark. The W13 companion now has its own
+  kernel-derived receipts, documented in [W13.md](W13.md).
+- `R7CrossingWitness` constructs a concrete arm-wise legal rooted stream
+  with a noncentral 3 at position −18. Its inward tail exceeds the old
+  bound; the corrected guard still bounds its local value. This is a
+  counterexample to the old bound, not to the claimed interval.
 - `Berstein.R7Point.point_verified` proves actual membership of the point from
   the two outward words `11133(2)∞` and `12132(2)∞`. It is about
   4.373596350143389 and already lies in the known R7 interval.
+  `R7PointExact.exact_radical` identifies it as
+  `(148667 + 294√2)/34087` (positive square root).
   This is an unconditional single-point theorem, not an interval theorem.
 - `R7Entry.one_step_of_release` checks the entire physical entrance and
   all 26 consecutively accepted root atoms (geometry 2067, exponent −3).
@@ -25,8 +31,8 @@ connected component containing 4.52, or revise the main atlas.
   as extracted slices of the fixed file are checked by the reproducible
   extractor, and their arithmetic by the kernel. Removing a child,
   clearing a child bit, or corrupting its ratio or prefix is rejected.
-- `R7Assemble.r7_interval_of_checks` and
-  `R7Assemble.r7_interval_of_mixed_checks` prove that acceptance of the
+- `Berstein.R7Receipt.sound` is the single-Boolean interface. Its underlying theorem
+  `R7Assemble.r7_interval_of_mixed_checks` proves that acceptance of the
   actual atlas, physical entry, ratio caches and **every** successor
   geometry implies the R7 inclusion. There are no additional analytic
   premises: legal arbitrarily long prefixes and an exact target imply
@@ -34,6 +40,8 @@ connected component containing 4.52, or revise the main atlas.
   give the Markov and one-sided ternary Perron conclusions. The
   formalization does not identify Perron's one-sided formulation with
   the classical Diophantine-approximation definition in Lean.
+  `TernaryMarkovReceipt.r7_sound` also records explicitly that the
+  actual Markov witness uses only digits 1, 2, 3.
 - The larger table is **accepted by execution, where reported**, not
   reduced as a whole in the kernel. The formal implication above is
   kernel-checked. Do not infer a new acceptance receipt from the old
@@ -92,7 +100,8 @@ bash research/2026-11-27-lean-mixed39/lean-r7/verify-r7-lean.sh
 ```
 
 The optional two arguments select a half-open geometry range; use
-disjoint shards to cover `[0,3844)`. The default runs the root geometry
+disjoint shards to cover `[0,3844)`, or set `R7_JOBS=1…8` to split the requested range.
+The default runs the root geometry
 2067. Run ungrouped comparisons with `R7_UNGROUPED=1` if useful.
 `LEAN_PROJECT_ROOT` may select an already prepared copy of the pinned
 Lean submodule, and `R7_WORKDIR` preserves generated inputs and proofs.

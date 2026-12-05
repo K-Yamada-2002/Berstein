@@ -21,11 +21,21 @@ def ratio(w,x):
     return (d+c*x)**2
 def interp(a,b,x):return (1-x)*a+x*b
 def source(path):
-    verify={
-      'candidate.dat':'90c3277d97cdf043a5e19eb5ce07f8355cda4671456d3de26d5737abfcd35e6e',
-      'candidate.json':'022f540fda32a51b310d6f461bbfd5830493c1da7ceb9cafd5ff4a5f41f0bdf9',
-      'adopted.bin':'83cc1146dab7d0804b6614a05f18d0bc4724a1bcc2d18ab54df69960f1753b7b',
+    pinned={
+      '90c3277d97cdf043a5e19eb5ce07f8355cda4671456d3de26d5737abfcd35e6e':(
+          62,
+          '022f540fda32a51b310d6f461bbfd5830493c1da7ceb9cafd5ff4a5f41f0bdf9',
+          '83cc1146dab7d0804b6614a05f18d0bc4724a1bcc2d18ab54df69960f1753b7b',
+      ),
+      '1167c35b12823060c4d7a7e9612911ec5a8f25ed372f113c13226bc3d5a9c709':(
+          80,
+          'c49a1f943dbf81c95605b42bd88b6512d485c4d779b47324e3df2c17058f3160',
+          '6c36231f7f01e474cd3e3d5e3af2b0416ce18b7b97365d8c1fbcd76a3e1edcf9',
+      ),
     }
+    observed=sha256((path/'candidate.dat').read_bytes()).hexdigest()
+    expected_n,json_hash,mask_hash=pinned[observed]
+    verify={'candidate.json':json_hash,'adopted.bin':mask_hash}
     for f,h in verify.items(): assert sha256((path/f).read_bytes()).hexdigest()==h
     S=json.loads((path/'candidate.json').read_text())
     B=(path/'adopted.bin').read_bytes()
@@ -51,7 +61,7 @@ def source(path):
             assert ext or (dst==s and first==anchor)
             row.append((dst,spine,tag,derivative,first,last))
         sides.append((parity,shape,tails,row))
-    assert next(tokens,None) is None and n==62 and len(B)==n*n*(hi-lo+1)*T
+    assert next(tokens,None) is None and n==expected_n and len(B)==n*n*(hi-lo+1)*T
     ext=S['ext']
     @lru_cache(None)
     def arm(w,s):

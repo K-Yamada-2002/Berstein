@@ -77,15 +77,31 @@ for f in HallRay/ContinuedFraction/{Basic,Mobius} Berstein/{CylinderBound,Normal
   "$lean" -DautoImplicit=false --root="$ov" -o "$ov/$f.olean" "$ov/$f.lean"
 done
 cd "$tmp/src"
-for f in UnrestrictedTail FiniteGuardTree GuardPad20 GuardSplice20 GuardSpliceRealization20     PrefixPathGrowth PrefixPath PrefixSpectra DirectChart R7EntryData R7Entry     R7GuardKernel0 R7GuardKernel1 R7GuardKernel2 R7GuardKernel3 R7GuardKernel4 R7GuardKernel     SuffixTransport R7Point TernaryGraphLift TernaryGraphStep SparseGraph SparseGraphLift     SparseReplayInput Mixed39GroupCore SparseGrouped R7SparseReplay PeriodicLabels ActualShape TagPolynomial SemanticAtlas     AtlasProof AtlasTransport R7Assemble AtlasIO; do
+for f in UnrestrictedTail FiniteGuardTree GuardPad20 GuardSplice20 GuardSpliceRealization20     PrefixPathGrowth PrefixPath PrefixSpectra DirectChart R7EntryData R7Entry     R7GuardKernel0 R7GuardKernel1 R7GuardKernel2 R7GuardKernel3 R7GuardKernel4 R7GuardKernel     SuffixTransport R7Point TernaryGraphLift TernaryGraphStep SparseGraph SparseGraphLift     SparseReplayInput Mixed39GroupCore SparseGrouped R7SparseReplay PeriodicLabels ActualShape TagPolynomial SemanticAtlas     AtlasProof AtlasTransport R7Assemble R7Receipt R7PointExact R7CrossingWitness AtlasIO; do
   "$lean" -DautoImplicit=false -o "$f.olean" "$f.lean"
 done
 d="$tmp/data"
 "$lean" --run AtlasIO.lean "$d/candidate.dat" "$d/atlas.dat" "$d/adopted.bin"
 echo '8829d56c1272eb032cc5f82c5c4f4cfa2c13ea5b1f94607bdc0149d0defb98e4  '"$up/scripts/export_graph.cpp" | sha256sum -c -
 "${CXX:-c++}" -std=c++17 -O3 "$up/scripts/export_graph.cpp" -o "$tmp/export_graph"
-"$tmp/export_graph" "$d/candidate.dat" "$d/adopted.bin" "$tmp/tape" "$g0" "$g1"
-"$lean" --run R7SparseReplay.lean "$d/candidate.dat" "$d/adopted.bin" "$tmp/tape" "$g0" "$g1"
+jobs=${R7_JOBS:-1}
+[[ "$jobs" =~ ^[1-8]$ ]] || { echo 'R7_JOBS must be in 1..8'; exit 2; }
+mkdir -p "$tmp/log"
+pids=()
+for ((j=0; j<jobs; j++)); do
+  begin=$((g0+(g1-g0)*j/jobs))
+  end=$((g0+(g1-g0)*(j+1)/jobs))
+  ((begin<end)) || continue
+  (
+    "$tmp/export_graph" "$d/candidate.dat" "$d/adopted.bin" "$tmp/tape" "$begin" "$end"
+    "$lean" --run R7SparseReplay.lean "$d/candidate.dat" "$d/adopted.bin" "$tmp/tape" "$begin" "$end"
+  ) > "$tmp/log/r7-$begin-$end.log" 2>&1 &
+  pids+=("$!")
+done
+status=0
+for pid in "${pids[@]}"; do wait "$pid" || status=1; done
+for log in "$tmp"/log/r7-*.log; do tail -1 "$log"; done
+((status==0)) || exit 1
 if ((g0<=2067&&2067<g1)); then
   "$lean" --run R7SparseReplay.lean "$d/candidate.dat" "$d/adopted.bin" "$tmp/tape" 2067 2068 137
 fi
