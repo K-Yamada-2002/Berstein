@@ -1,0 +1,1 @@
+{"radius": 9, "rational_cap": "4199/1000", "background_nodes": 39, "roots": [{"root": "133121/2333", "nodes": 73, "tested": 32}, {"root": "133123/2332", "nodes": 73, "tested": 34}, {"root": "133113/2331", "nodes": 73, "tested": 30}, {"root": "133112/2331", "nodes": 73, "tested": 31}, {"root": "133111/2331", "nodes": 73, "tested": 30}]}

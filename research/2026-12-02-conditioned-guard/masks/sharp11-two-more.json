@@ -1,0 +1,18 @@
+{
+  "name": "sharp11-two-more",
+  "parts": 6,
+  "bytes": 32371200,
+  "adopted": 23136528,
+  "source": "sharp/sharp11-rounds.json.alive.bin",
+  "known_mask_sha256": "4dad92687ff8454e439b48bb03bc5278d9c8f7b1432a596557b250d1f575ac71",
+  "graph_sha256": "a6830d14e4d6cdba26e3c95eae7ecbf6964aede3be58d7e25129451fa909e2ee",
+  "mask_sha256": "23893d01278a2cec15ee5bbc9ee388369178d9d7c491d5df818eabeb93c5d709",
+  "relative_bins": [
+    -140,
+    140
+  ],
+  "states": 60,
+  "atoms": 32,
+  "encoding": "lzma/packs-little/xor-optional",
+  "status": "provisional_not_closed"
+}

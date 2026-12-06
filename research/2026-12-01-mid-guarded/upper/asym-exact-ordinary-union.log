@@ -1,0 +1,7 @@
+uncovered adopted row(s): geometry=324 bin=41 types=13, vertices=6088
+uncovered adopted row(s): geometry=419 bin=-10 types=26, vertices=4539
+uncovered adopted row(s): geometry=593 bin=-123 types=6, vertices=6654
+uncovered adopted row(s): geometry=709 bin=122 types=6, vertices=6654
+uncovered adopted row(s): geometry=730 bin=-42 types=13, vertices=6088
+uncovered adopted row(s): geometry=883 bin=9 types=26, vertices=4539
+{"passed":false,"geometry_range":[0,900],"adopted_rows":12,"adopted_cells":12,"child_vertices":70306,"endpoint_tests":116865894,"pair_tests":77279820,"certified_unions":58619,"failed_cells":6}

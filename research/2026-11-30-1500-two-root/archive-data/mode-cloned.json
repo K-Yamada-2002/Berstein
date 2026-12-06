@@ -1,0 +1,10 @@
+{
+  "name": "mode-cloned",
+  "byte_count": 12484608,
+  "adopted": 8112016,
+  "mask_sha256": "318af3a3601c9d54017c226dd7f0e63f4abcef8c40fa0f27e82b78cc3ef3c195",
+  "graph_sha256": "8787203fea36ddc358e7536728a52102cfdb8d2763aa327c6282b3ca0f3a7053",
+  "parts": 9,
+  "info": "heuristic shared seed for 566 parent atoms",
+  "status": "provisional_not_closed"
+}

@@ -1,0 +1,7 @@
+{"root": ["11132", "121331"], "g": 872, "k": -86, "t": 1, "shape": ["11/25", "49/64"], "ratio": [0.1847261830889205, 0.18472618308892175]}
+target: (Fraction(218677, 50000), Fraction(683387, 156250))
+{"inner": {"full": true, "start": "218677/50000", "stop": "683387/156250", "approx_stop": 4.3736768, "target_end": "683387/156250", "pieces": 1, "seed_size": 31}, "outer": {"full": true, "start": "218677/50000", "stop": "683387/156250", "approx_stop": 4.3736768, "target_end": "683387/156250", "pieces": 1, "seed_size": 31}, "inner_pieces_total": 621, "outer_pieces_total": 621}
+{"root": ["11133", "12132"], "g": 1261, "k": -3, "t": 1, "shape": ["11/36", "15/34"], "ratio": [0.9465418095858866, 0.9465418095858905]}
+target: (Fraction(109333, 25000), Fraction(218677, 50000))
+{"inner": {"full": true, "start": "109333/25000", "stop": "218677/50000", "approx_stop": 4.37354, "target_end": "218677/50000", "pieces": 1, "seed_size": 30}, "outer": {"full": true, "start": "109333/25000", "stop": "218677/50000", "approx_stop": 4.37354, "target_end": "218677/50000", "pieces": 1, "seed_size": 30}, "inner_pieces_total": 1109, "outer_pieces_total": 1109}
+{"steps":1,"roots":["11133","12132"],"scope":["109333/25000","218677/50000"],"proved_exact_conditional_on_child_atoms":true,"requires_closed_children":true}

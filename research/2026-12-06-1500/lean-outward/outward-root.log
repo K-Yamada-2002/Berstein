@@ -1,0 +1,3 @@
+preflight: 82 states, 511 extensions, 281 ratio bins, 60462208 bitmap bytes
+rejected mutation: child geometry=3390, bin=112, type=2
+accepted through 3389: 1 cells, 26 adopted rows, elapsed_ms=69; grouped=true

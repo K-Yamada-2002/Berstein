@@ -1,0 +1,456 @@
+{
+  "time": "2026-12-03T06:58:21+00:00",
+  "note": "Counts are cumulative solver events; reopened cells can repeat. Concurrent CPU and wall times are not additive.",
+  "main_unchanged_pinned": "c6f7a08f8f304affacc219cda27c7fd6fd7fed61",
+  "accepted_new_interval": false,
+  "runs": {
+    "original-broad-up-to-400k": {
+      "start": "2026-12-03T06:28:11Z",
+      "end": "2026-12-03T06:40:06Z",
+      "rc": "3",
+      "last_counts": {
+        "cells": 400000,
+        "atoms": 4193363,
+        "failed": 26,
+        "reopened": 21,
+        "witnesses": 4193316,
+        "queued_cells": 128220,
+        "seconds": 694.728
+      },
+      "reach": {
+        "reachable": 5264116,
+        "unset": 1070865
+      },
+      "root_losses": 0,
+      "last_root_status": null,
+      "timings": [
+        "real_seconds 714.615",
+        "user_seconds 2094.058",
+        "sys_seconds 7.094"
+      ],
+      "status": "capped; some dependency atoms not verified"
+    },
+    "original-broad-interrupted-continuation": {
+      "start": "2026-12-03T06:40:25Z",
+      "end": "2026-12-03T06:48:31Z",
+      "rc": "137",
+      "last_counts": {
+        "cells": 493000,
+        "atoms": 5049371,
+        "failed": 139,
+        "reopened": 127,
+        "witnesses": 5049104,
+        "queued_cells": 125116,
+        "seconds": 470.404
+      },
+      "reach": null,
+      "root_losses": 0,
+      "last_root_status": null,
+      "timings": [
+        "real_seconds 486.390",
+        "user_seconds 1141.056",
+        "sys_seconds 6.169"
+      ],
+      "status": "interrupted; last printed counters need not be durable"
+    },
+    "original-broad-resumed": {
+      "start": "2026-12-03T06:49:28Z",
+      "end": "2026-12-03T06:54:43Z",
+      "rc": "3",
+      "last_counts": {
+        "cells": 580000,
+        "atoms": 5807432,
+        "failed": 546,
+        "reopened": 398,
+        "witnesses": 5806462,
+        "queued_cells": 116709,
+        "seconds": 287.401
+      },
+      "reach": {
+        "reachable": 6698234,
+        "unset": 892649
+      },
+      "root_losses": 0,
+      "last_root_status": null,
+      "timings": [
+        "real_seconds 315.033",
+        "user_seconds 1055.810",
+        "sys_seconds 9.385"
+      ],
+      "status": "capped; some dependency atoms not verified"
+    },
+    "original-reflected-340k": {
+      "start": "2026-12-03T06:24:30Z",
+      "last_counts": {
+        "cells": 340000,
+        "atoms": 3631290,
+        "failed": 59,
+        "reopened": 53,
+        "witnesses": 3631172,
+        "queued_cells": 73414,
+        "seconds": 831.702
+      },
+      "reach": {
+        "reachable": 4232788,
+        "unset": 601850
+      },
+      "root_losses": 0,
+      "last_root_status": null,
+      "timings": [
+        "real_seconds 846.279",
+        "user_seconds 2028.133",
+        "sys_seconds 5.744"
+      ],
+      "status": "capped; some dependency atoms not verified"
+    },
+    "original-reflected-continuation": {
+      "start": "2026-12-03T06:38:37Z",
+      "rc": "3",
+      "last_counts": {
+        "cells": 460000,
+        "atoms": 4670356,
+        "failed": 1810,
+        "reopened": 1386,
+        "witnesses": 4667074,
+        "queued_cells": 51660,
+        "seconds": 699.929
+      },
+      "reach": {
+        "reachable": 5041716,
+        "unset": 376664
+      },
+      "root_losses": 0,
+      "last_root_status": null,
+      "timings": [
+        "real_seconds 720.898",
+        "user_seconds 1512.009",
+        "sys_seconds 6.877"
+      ],
+      "status": "capped; some dependency atoms not verified"
+    },
+    "hybrid-reflected-fine-partition": {
+      "start": "2026-12-03T06:39:45Z",
+      "end": "2026-12-03T06:49:28Z",
+      "rc": "3",
+      "last_counts": {
+        "cells": 270000,
+        "atoms": 3425195,
+        "failed": 9,
+        "reopened": 8,
+        "witnesses": 3425174,
+        "queued_cells": 79253,
+        "seconds": 565.285
+      },
+      "reach": {
+        "reachable": 4191188,
+        "unset": 766106
+      },
+      "root_losses": 0,
+      "last_root_status": null,
+      "timings": [
+        "wall 582.607",
+        "user 1067.080",
+        "sys 4.286"
+      ],
+      "status": "capped; some dependency atoms not verified"
+    },
+    "hybrid-reflected-fine-resumed": {
+      "start": "2026-12-03T06:50:39Z",
+      "end": "2026-12-03T06:55:04Z",
+      "rc": "3",
+      "last_counts": {
+        "cells": 330000,
+        "atoms": 4065652,
+        "failed": 62,
+        "reopened": 66,
+        "witnesses": 4065517,
+        "queued_cells": 74654,
+        "seconds": 244.882
+      },
+      "reach": {
+        "reachable": 4755425,
+        "unset": 690210
+      },
+      "root_losses": 0,
+      "last_root_status": null,
+      "timings": [
+        "wall 264.956",
+        "user 703.001",
+        "sys 6.532"
+      ],
+      "status": "capped; some dependency atoms not verified"
+    },
+    "direct-seven-word-overlap": {
+      "start": "2026-12-03T06:33:47Z",
+      "end": "2026-12-03T06:45:51Z",
+      "rc": "3",
+      "last_counts": {
+        "cells": 70000,
+        "atoms": 851324,
+        "failed": 10180,
+        "reopened": 9593,
+        "witnesses": 831375,
+        "queued_cells": 67948,
+        "seconds": 719.847
+      },
+      "reach": {
+        "reachable": 1507054,
+        "unset": 691592
+      },
+      "root_losses": 0,
+      "last_root_status": "live roots 8 of 8",
+      "timings": [
+        "wall 724.646",
+        "user 1125.449",
+        "sys 4.309"
+      ],
+      "status": "capped; some dependency atoms not verified"
+    },
+    "direct-seven-word-floor": {
+      "start": "2026-12-03T06:33:47Z",
+      "end": "2026-12-03T06:44:28Z",
+      "rc": "3",
+      "last_counts": {
+        "cells": 32000,
+        "atoms": 397208,
+        "failed": 4936,
+        "reopened": 4757,
+        "witnesses": 387416,
+        "queued_cells": 43145,
+        "seconds": 637.546
+      },
+      "reach": {
+        "reachable": 850610,
+        "unset": 470284
+      },
+      "root_losses": 0,
+      "last_root_status": "live roots 5 of 5",
+      "timings": [
+        "wall 641.258",
+        "user 552.096",
+        "sys 2.170"
+      ],
+      "status": "capped; some dependency atoms not verified"
+    },
+    "plain-short-single": {
+      "start": "2026-12-03T06:09:47Z",
+      "end": "2026-12-03T06:15:19Z",
+      "rc": "3",
+      "last_counts": {
+        "cells": 36000,
+        "atoms": 524943,
+        "failed": 41076,
+        "reopened": 50653,
+        "witnesses": 433187,
+        "queued_cells": 20553,
+        "seconds": 329.702
+      },
+      "reach": {
+        "reachable": 561196,
+        "unset": 180736
+      },
+      "root_losses": 0,
+      "last_root_status": "live roots 12 of 12",
+      "timings": [
+        "wall 331.868",
+        "user 243.363",
+        "sys 0.875"
+      ],
+      "status": "capped; some dependency atoms not verified"
+    },
+    "plain-short-four": {
+      "start": "2026-12-03T06:09:47Z",
+      "end": "2026-12-03T06:17:33Z",
+      "rc": "3",
+      "last_counts": {
+        "cells": 42000,
+        "atoms": 622499,
+        "failed": 43966,
+        "reopened": 50584,
+        "witnesses": 527926,
+        "queued_cells": 24048,
+        "seconds": 463.445
+      },
+      "reach": {
+        "reachable": 712204,
+        "unset": 234788
+      },
+      "root_losses": 0,
+      "last_root_status": "live roots 12 of 12",
+      "timings": [
+        "wall 466.042",
+        "user 276.062",
+        "sys 0.826"
+      ],
+      "status": "capped; some dependency atoms not verified"
+    },
+    "plain-short-three": {
+      "start": "2026-12-03T06:02:47Z",
+      "end": "2026-12-03T06:09:18Z",
+      "rc": "3",
+      "last_counts": {
+        "cells": 12000,
+        "atoms": 189642,
+        "failed": 11950,
+        "reopened": 12319,
+        "witnesses": 165355,
+        "queued_cells": 10446,
+        "seconds": 389.956
+      },
+      "reach": {
+        "reachable": 275118,
+        "unset": 133169
+      },
+      "root_losses": 3,
+      "last_root_status": "live roots 9 of 12",
+      "timings": [
+        "wall 390.811",
+        "user 342.241",
+        "sys 0.390"
+      ],
+      "status": "capped; some dependency atoms not verified"
+    },
+    "short-4.12-derivative-collar": {
+      "start": "2026-12-03T06:09:47Z",
+      "end": "2026-12-03T06:23:41Z",
+      "rc": "1",
+      "last_counts": {
+        "cells": 108163,
+        "atoms": 1157287,
+        "failed": 331942,
+        "reopened": 436924,
+        "witnesses": 386258,
+        "queued_cells": 30500,
+        "seconds": 832.045
+      },
+      "reach": null,
+      "root_losses": 9,
+      "last_root_status": null,
+      "timings": [
+        "wall 833.425",
+        "user 699.525",
+        "sys 1.250"
+      ],
+      "status": "at least one required root eliminated; not a spectral exclusion"
+    },
+    "short-4.12-width-symmetry": {
+      "start": "2026-12-03T06:17:44Z",
+      "end": "2026-12-03T06:19:14Z",
+      "rc": "1",
+      "last_counts": {
+        "cells": 12554,
+        "atoms": 176532,
+        "failed": 37099,
+        "reopened": 41934,
+        "witnesses": 97119,
+        "queued_cells": 5439,
+        "seconds": 90.3643
+      },
+      "reach": null,
+      "root_losses": 1,
+      "last_root_status": null,
+      "timings": [
+        "wall 90.646",
+        "user 81.945",
+        "sys 0.059"
+      ],
+      "status": "at least one required root eliminated; not a spectral exclusion"
+    },
+    "baseline-known-mask-preference": {
+      "rc": "3",
+      "last_counts": {
+        "cells": 6000,
+        "atoms": 69462,
+        "failed": 0,
+        "reopened": 0,
+        "witnesses": 69462,
+        "queued_cells": 12861,
+        "seconds": 99.8094
+      },
+      "reach": {
+        "reachable": 203661,
+        "unset": 134199
+      },
+      "root_losses": 0,
+      "last_root_status": null,
+      "timings": [
+        "wall 102.030",
+        "user 86.642",
+        "sys 0.564"
+      ],
+      "status": "capped; some dependency atoms not verified"
+    },
+    "preferred-known-mask-first": {
+      "rc": "3",
+      "last_counts": {
+        "cells": 6000,
+        "atoms": 69683,
+        "failed": 0,
+        "reopened": 0,
+        "witnesses": 69683,
+        "queued_cells": 12840,
+        "seconds": 44.5883
+      },
+      "reach": {
+        "reachable": 203239,
+        "unset": 133556
+      },
+      "root_losses": 0,
+      "last_root_status": null,
+      "timings": [
+        "wall 46.956",
+        "user 46.343",
+        "sys 0.519"
+      ],
+      "status": "capped; some dependency atoms not verified"
+    },
+    "strict-400k-subfamily": {
+      "rc": "3",
+      "last_counts": {
+        "cells": 18000,
+        "atoms": 212756,
+        "failed": 290,
+        "reopened": 251,
+        "witnesses": 212209,
+        "queued_cells": 33362,
+        "seconds": 151.192
+      },
+      "reach": {
+        "reachable": 547543,
+        "unset": 337197
+      },
+      "root_losses": 0,
+      "last_root_status": null,
+      "timings": [
+        "wall 153.436",
+        "user 127.480",
+        "sys 2.133"
+      ],
+      "status": "capped; some dependency atoms not verified"
+    },
+    "frontier-400k-subfamily": {
+      "rc": "3",
+      "last_counts": {
+        "cells": 18000,
+        "atoms": 212609,
+        "failed": 49,
+        "reopened": 45,
+        "witnesses": 212515,
+        "queued_cells": 31703,
+        "seconds": 129.84
+      },
+      "reach": {
+        "reachable": 541137,
+        "unset": 328691
+      },
+      "root_losses": 0,
+      "last_root_status": null,
+      "timings": [
+        "wall 132.441",
+        "user 124.894",
+        "sys 2.466"
+      ],
+      "status": "capped; some dependency atoms not verified"
+    }
+  }
+}

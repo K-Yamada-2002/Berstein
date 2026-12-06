@@ -1,0 +1,1 @@
+{"replayed_rows": 190, "multi_vertex_paths": 158, "max_vertices": 10, "deleted_internal_overlap_rejected": {"geometry": 0, "bin": -110, "type": 11, "original_vertices": 3}, "missing_destination_bin_rejected": {"geometry": 0, "bin": -110, "type": 11}, "no_recursive_closure_asserted": true}

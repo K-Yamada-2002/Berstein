@@ -1,0 +1,526 @@
+{
+  "start_utc": "2026-12-05T12:57:34+00:00",
+  "captured_utc": "2026-12-05T13:53:25+00:00",
+  "wall_elapsed_seconds": 3351.7,
+  "scope": [
+    {
+      "case": "a3scope",
+      "design": "131; all suffixes remember 3 digits",
+      "status": "visit cap; unresolved",
+      "scope_stats": {
+        "cells": 310000,
+        "atoms": 2761073,
+        "failed": 283905,
+        "reopened": 569280,
+        "witnesses": 1904314,
+        "queued_cells": 124925,
+        "seconds": 521.007
+      },
+      "reach": {
+        "reachable": 2268397,
+        "unset": 507879
+      },
+      "alternatives": null,
+      "terminated_at_root": null,
+      "process_time": {
+        "real": "8m46.850s",
+        "user": "15m8.103s",
+        "sys": "0m3.489s"
+      },
+      "earlier_chosen_core": {
+        "visits": 310000,
+        "arcs": 24102377,
+        "chosen": 1904314,
+        "directly_unset": 799027,
+        "closed": 0,
+        "roots_closed": 0,
+        "roots": 1
+      }
+    },
+    {
+      "case": "ambient131scope",
+      "design": "131 with inherited R7-base anchors",
+      "status": "visit cap; unresolved",
+      "scope_stats": {
+        "cells": 330000,
+        "atoms": 2157349,
+        "failed": 419537,
+        "reopened": 454657,
+        "witnesses": 1273758,
+        "queued_cells": 83494,
+        "seconds": 1693.95
+      },
+      "reach": {
+        "reachable": 1385560,
+        "unset": 229601
+      },
+      "alternatives": null,
+      "terminated_at_root": null,
+      "process_time": {
+        "real": "28m24.696s",
+        "user": "26m28.109s",
+        "sys": "0m3.760s"
+      },
+      "earlier_chosen_core": {
+        "visits": 115005,
+        "arcs": 14448036,
+        "chosen": 896880,
+        "directly_unset": 195586,
+        "closed": 0,
+        "roots_closed": 0,
+        "roots": 1
+      }
+    },
+    {
+      "case": "adaptive131scope",
+      "design": "131; 33 states; refine 11,21,13",
+      "status": "visit cap; unresolved",
+      "scope_stats": {
+        "cells": 155000,
+        "atoms": 1345078,
+        "failed": 150035,
+        "reopened": 264060,
+        "witnesses": 929033,
+        "queued_cells": 56193,
+        "seconds": 1155.38
+      },
+      "reach": {
+        "reachable": 1069723,
+        "unset": 220965
+      },
+      "alternatives": null,
+      "terminated_at_root": null,
+      "process_time": {
+        "real": "19m22.423s",
+        "user": "10m39.892s",
+        "sys": "0m1.784s"
+      },
+      "earlier_chosen_core": {
+        "visits": 60035,
+        "arcs": 6940328,
+        "chosen": 556155,
+        "directly_unset": 228071,
+        "closed": 0,
+        "roots_closed": 0,
+        "roots": 1
+      }
+    },
+    {
+      "case": "neutral131scope",
+      "design": "131; 33 states; refine 22,23,33",
+      "status": "visit cap; unresolved",
+      "scope_stats": {
+        "cells": 155000,
+        "atoms": 1202727,
+        "failed": 127846,
+        "reopened": 291837,
+        "witnesses": 780947,
+        "queued_cells": 53862,
+        "seconds": 1538.27
+      },
+      "reach": {
+        "reachable": 907095,
+        "unset": 177652
+      },
+      "alternatives": null,
+      "terminated_at_root": null,
+      "process_time": {
+        "real": "25m41.837s",
+        "user": "14m22.539s",
+        "sys": "0m2.303s"
+      },
+      "earlier_chosen_core": {
+        "visits": 60081,
+        "arcs": 6601901,
+        "chosen": 479727,
+        "directly_unset": 217726,
+        "closed": 0,
+        "roots_closed": 0,
+        "roots": 1
+      }
+    },
+    {
+      "case": "d6slicescope",
+      "design": "131; 18 states; depth-6 menu after necessary pass",
+      "status": "no terminal receipt yet",
+      "scope_stats": {
+        "cells": 94000,
+        "atoms": 883041,
+        "failed": 180903,
+        "reopened": 364710,
+        "witnesses": 325175,
+        "queued_cells": 69187,
+        "seconds": 2516.64
+      },
+      "reach": null,
+      "alternatives": null,
+      "terminated_at_root": null,
+      "process_time": {},
+      "earlier_chosen_core": null
+    },
+    {
+      "case": "o6reflectedscope",
+      "design": "O6 reflected actual root",
+      "status": "SIGKILL, no terminal proof claim",
+      "scope_stats": {
+        "cells": 435000,
+        "atoms": 2661073,
+        "failed": 189014,
+        "reopened": 171857,
+        "witnesses": 2296056,
+        "queued_cells": 44092,
+        "seconds": 1244.45
+      },
+      "reach": null,
+      "alternatives": null,
+      "terminated_at_root": null,
+      "process_time": {
+        "real": "20m46.828s",
+        "user": "24m14.104s",
+        "sys": "0m4.080s"
+      },
+      "earlier_chosen_core": {
+        "visits": 300093,
+        "arcs": 38005295,
+        "chosen": 1933653,
+        "directly_unset": 68904,
+        "closed": 0,
+        "roots_closed": 0,
+        "roots": 2
+      }
+    },
+    {
+      "case": "o6reflected-resumed",
+      "design": "O6 reflected; sparse restore from 300,093",
+      "status": "SIGKILL, no terminal proof claim",
+      "scope_stats": {
+        "cells": 364000,
+        "atoms": 2362727,
+        "failed": 133514,
+        "reopened": 117015,
+        "witnesses": 2109149,
+        "queued_cells": 36049,
+        "seconds": 317.282
+      },
+      "reach": null,
+      "alternatives": null,
+      "terminated_at_root": null,
+      "process_time": {
+        "real": "5m24.447s",
+        "user": "4m38.810s",
+        "sys": "0m1.101s"
+      },
+      "earlier_chosen_core": null
+    },
+    {
+      "case": "o6r7scope",
+      "design": "O6 intersect R7, projected donor availability only",
+      "status": "SIGKILL, no terminal proof claim",
+      "scope_stats": {
+        "cells": 355000,
+        "atoms": 2198733,
+        "failed": 140451,
+        "reopened": 401882,
+        "witnesses": 1651864,
+        "queued_cells": 121506,
+        "seconds": 1495.55
+      },
+      "reach": null,
+      "alternatives": null,
+      "terminated_at_root": null,
+      "process_time": {
+        "real": "24m59.255s",
+        "user": "23m55.363s",
+        "sys": "0m4.785s"
+      },
+      "earlier_chosen_core": {
+        "visits": 300085,
+        "arcs": 31499036,
+        "chosen": 1701584,
+        "directly_unset": 545148,
+        "closed": 0,
+        "roots_closed": 0,
+        "roots": 1
+      }
+    },
+    {
+      "case": "o6holescope",
+      "design": "O6 guarded bypass of old two-root gap",
+      "status": "SIGKILL, no terminal proof claim",
+      "scope_stats": {
+        "cells": 284000,
+        "atoms": 2023679,
+        "failed": 78893,
+        "reopened": 65183,
+        "witnesses": 1877473,
+        "queued_cells": 30661,
+        "seconds": 871.185
+      },
+      "reach": null,
+      "alternatives": null,
+      "terminated_at_root": null,
+      "process_time": {
+        "real": "14m36.221s",
+        "user": "13m39.591s",
+        "sys": "0m2.698s"
+      },
+      "earlier_chosen_core": {
+        "visits": 200054,
+        "arcs": 29803199,
+        "chosen": 1568947,
+        "directly_unset": 68954,
+        "closed": 0,
+        "roots_closed": 0,
+        "roots": 1
+      }
+    },
+    {
+      "case": "o6narrowcondscope",
+      "design": "O6 new conditional root; one initial atom",
+      "status": "visit cap; unresolved",
+      "scope_stats": {
+        "cells": 260000,
+        "atoms": 1935464,
+        "failed": 62666,
+        "reopened": 52103,
+        "witnesses": 1818938,
+        "queued_cells": 32950,
+        "seconds": 1520.8
+      },
+      "reach": {
+        "reachable": 1916185,
+        "unset": 119812
+      },
+      "alternatives": null,
+      "terminated_at_root": null,
+      "process_time": {
+        "real": "25m29.675s",
+        "user": "12m25.556s",
+        "sys": "0m4.474s"
+      },
+      "earlier_chosen_core": {
+        "visits": 85082,
+        "arcs": 13667264,
+        "chosen": 864045,
+        "directly_unset": 108166,
+        "closed": 0,
+        "roots_closed": 0,
+        "roots": 1
+      }
+    },
+    {
+      "case": "o6orscope",
+      "design": "O6; 12 whole-band singleton alternatives",
+      "status": "visit cap; unresolved",
+      "scope_stats": {
+        "cells": 275000,
+        "atoms": 1972692,
+        "failed": 72084,
+        "reopened": 59904,
+        "witnesses": 1838895,
+        "queued_cells": 31324,
+        "seconds": 1353.93
+      },
+      "reach": {
+        "reachable": 1920929,
+        "unset": 109204
+      },
+      "alternatives": {
+        "possible_roots": 12,
+        "still_alive": 12,
+        "bad_recorded_rows": 1838895,
+        "selected_root": null
+      },
+      "terminated_at_root": null,
+      "process_time": {
+        "real": "22m55.205s",
+        "user": "13m30.195s",
+        "sys": "0m4.552s"
+      },
+      "earlier_chosen_core": null
+    },
+    {
+      "case": "o6floorscope",
+      "design": "O6 guarded alternate root near 4.3719",
+      "status": "visit cap; unresolved",
+      "scope_stats": {
+        "cells": 102000,
+        "atoms": 986431,
+        "failed": 2550,
+        "reopened": 1843,
+        "witnesses": 981931,
+        "queued_cells": 50984,
+        "seconds": 121.708
+      },
+      "reach": {
+        "reachable": 1288329,
+        "unset": 307093
+      },
+      "alternatives": null,
+      "terminated_at_root": null,
+      "process_time": {
+        "real": "2m6.414s",
+        "user": "3m57.992s",
+        "sys": "0m2.708s"
+      },
+      "earlier_chosen_core": null
+    },
+    {
+      "case": "o6priorityscope",
+      "design": "O6 OR checkpoint prioritized around one short-frontier root",
+      "status": "visit cap; unresolved",
+      "scope_stats": {
+        "cells": 345000,
+        "atoms": 2265308,
+        "failed": 118313,
+        "reopened": 105982,
+        "witnesses": 2038268,
+        "queued_cells": 33388,
+        "seconds": 130.259
+      },
+      "reach": {
+        "reachable": 2077555,
+        "unset": 107357
+      },
+      "alternatives": null,
+      "terminated_at_root": null,
+      "process_time": {
+        "real": "2m15.579s",
+        "user": "4m18.341s",
+        "sys": "0m2.668s"
+      },
+      "earlier_chosen_core": null
+    }
+  ],
+  "midpoint": [
+    {
+      "chart": "a1",
+      "log": "midpoint.log",
+      "last_round": {
+        "round": 12,
+        "cells": 17960,
+        "checked": 17960,
+        "lost": 23107,
+        "total_lost": 238000,
+        "lost_roots": 0,
+        "remaining": 337488,
+        "seconds": 6.86905
+      },
+      "round_count": 12
+    },
+    {
+      "chart": "a1",
+      "log": "multi.log",
+      "last_round": {
+        "round": 12,
+        "cells": 17870,
+        "checked": 17870,
+        "lost": 44763,
+        "total_lost": 302224,
+        "lost_roots": 0,
+        "remaining": 273264,
+        "seconds": 40.6993
+      },
+      "round_count": 12
+    },
+    {
+      "chart": "a1",
+      "log": "sufficient.log",
+      "last_round": {
+        "round": 1,
+        "cells": 17897,
+        "checked": 17897,
+        "lost": 72881,
+        "total_lost": 72881,
+        "lost_roots": 1,
+        "remaining": 264607,
+        "seconds": 367.043
+      },
+      "round_count": 1
+    },
+    {
+      "chart": "a1focused",
+      "log": "midpoint.log",
+      "last_round": {
+        "round": 12,
+        "cells": 18126,
+        "checked": 18126,
+        "lost": 45360,
+        "total_lost": 304724,
+        "lost_roots": 0,
+        "remaining": 278956,
+        "seconds": 78.3529
+      },
+      "round_count": 12
+    },
+    {
+      "chart": "a3",
+      "log": "midpoint.log",
+      "last_round": {
+        "round": 12,
+        "cells": 759733,
+        "checked": 759733,
+        "lost": 672855,
+        "total_lost": 8932025,
+        "lost_roots": 0,
+        "remaining": 15382343,
+        "seconds": 250.234
+      },
+      "round_count": 12
+    },
+    {
+      "chart": "d6trim",
+      "log": "midpoint.log",
+      "last_round": {
+        "round": 12,
+        "cells": 91034,
+        "checked": 91034,
+        "lost": 65165,
+        "total_lost": 1038755,
+        "lost_roots": 0,
+        "remaining": 1874653,
+        "seconds": 63.5854
+      },
+      "round_count": 12
+    },
+    {
+      "chart": "a1hot",
+      "log": "screen.log",
+      "last_round": {
+        "round": 12,
+        "cells": 47244,
+        "checked": 47244,
+        "lost": 99660,
+        "total_lost": 726724,
+        "lost_roots": 0,
+        "remaining": 792924,
+        "seconds": 86.9282
+      },
+      "round_count": 12
+    },
+    {
+      "chart": "a1control",
+      "log": "screen.log",
+      "last_round": {
+        "round": 12,
+        "cells": 47316,
+        "checked": 47316,
+        "lost": 103306,
+        "total_lost": 800709,
+        "lost_roots": 0,
+        "remaining": 718939,
+        "seconds": 80.116
+      },
+      "round_count": 12
+    }
+  ],
+  "new_verified_result": {
+    "pr": 50,
+    "merge": "d539087e99609de8e59c6b583b6276e113c675b7",
+    "exact_lower": "14 sqrt(53295)/739",
+    "rounded_registry": "4.373476835166522",
+    "independent_stock_geometries": 3844,
+    "independent_stock_rows": 2428141
+  },
+  "limits": "Wall time is not sum of CPU times. Scope logs cover bounded searches only. No other interval or global gap found."
+}

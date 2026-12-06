@@ -1,0 +1,1 @@
+{"states": [42, 30], "children_hist": {"1": 18, "2": 12}, "strict_shapes": 24, "mask_popcounts": [14737596, 7501140], "lifted_coarse": 14731827, "fine_only": 5769, "coarse_only": 0, "note": "Nonstationary masks at pinned completed passes, no closure or monotonicity claim."}

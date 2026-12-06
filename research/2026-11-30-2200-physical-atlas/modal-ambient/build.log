@@ -1,0 +1,4 @@
+{"states": 48, "appends": 1696, "switched": 56, "move_pairs": 2609, "width": 190}
+{"states": 48, "appends": 1816, "switched": 176, "move_pairs": 2609, "width": 190}
+{"states": 48, "switches": 56, "ordinary": 1640, "links": [[0, 1], [1, 0]], "ambient_radius3_cap": "1879/462", "spectral_interval": false}
+{"states": 48, "switches": 176, "ordinary": 1640, "links": [[0, 1], [0, 2], [1, 0], [1, 2], [2, 0], [2, 1]], "ambient_radius3_cap": "1879/462", "spectral_interval": false}

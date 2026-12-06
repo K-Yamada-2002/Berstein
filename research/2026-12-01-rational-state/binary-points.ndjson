@@ -1,0 +1,9 @@
+{"status": "exact-positive", "height": "4.36", "language": ["3"], "prefixes": ["11", "1"], "periods": ["12212112", "21221211"], "states": 17, "cycle": 16, "seconds": 0.0004086580001967377}
+{"status": "exact-positive", "height": "4.361", "language": ["3"], "prefixes": ["11", "1"], "periods": ["122212122212212122212112", "212221212212221212221211"], "states": 109, "cycle": 48, "seconds": 0.0016599240002506122}
+{"status": "excluded-relative-to-root", "height": "4.359", "states": 173, "seconds": 0.0073410859999967215}
+{"status": "exact-positive", "height": "4.35", "language": ["3"], "prefixes": ["11111111", "121212"], "periods": ["1211222211212", "2222112121211"], "states": 66, "cycle": 26, "seconds": 0.019476061999739613}
+{"status": "exact-positive", "height": "4.34", "language": ["3"], "prefixes": ["11", "1"], "periods": ["1211222112", "2221121211"], "states": 526, "cycle": 20, "seconds": 0.014026729999841336}
+{"status": "exact-positive", "height": "4.32", "language": ["3"], "prefixes": ["11112", "1222"], "periods": ["11111221", "11112211"], "states": 70, "cycle": 16, "seconds": 0.0012373829999887676}
+{"status": "exact-positive", "height": "4.31", "language": ["3"], "prefixes": ["112211111111122111111", "1211112211111221212"], "periods": ["121111121121122121112", "121221121121111121211"], "states": 231, "cycle": 42, "seconds": 0.018597061000036774}
+{"status": "excluded-relative-to-root", "height": "4.198", "states": 1300, "seconds": 0.04132481700025892}
+{"status": "excluded-at-root", "height": "4.1", "states": 0}

@@ -1,0 +1,6 @@
+{"mode": "literal", "exit": 3, "start": 160032, "end_target": 161532, "elapsed": 16.347254534000058, "user": 14.075665, "system": 1.5929280000000001, "maxrss_kib": 824332}
+5eefb9ac4ce3cc3e280f3e95307e6369f716543c3dd18dbd85fa068d6f41d766  csr-control/literal/out.state
+beb5b739a4d2ac53c7591a550ea2e70bc3060705a5e4542bc7ec7161108b22cd  csr-control/literal/out.mask.partial
+{"mode": "sparse", "exit": 3, "start": 160032, "end_target": 161532, "elapsed": 7.624449644999913, "user": 6.9633579999999995, "system": 0.6511199999999999, "maxrss_kib": 810412}
+5eefb9ac4ce3cc3e280f3e95307e6369f716543c3dd18dbd85fa068d6f41d766  csr-control/sparse/out.state
+beb5b739a4d2ac53c7591a550ea2e70bc3060705a5e4542bc7ec7161108b22cd  csr-control/sparse/out.mask.partial

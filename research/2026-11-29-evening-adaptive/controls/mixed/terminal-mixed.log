@@ -1,0 +1,15 @@
+31ac89d8b363e6b953e86fcdb93cbf59b8235c2e92a0acf6dadd18f2e5831917  terminal-mixed.bin
+{"pieces": 24, "components": 1, "largest": [[4.128222908932552, 4.128222908945686]]}
+goal 4.128222908932552 4.128222908945686 reached 4.128222908945686 links 1 geometries [139]
+{"root_rows":1,"interval":["516027863616569/125000000000000","2064111454472843/500000000000000"],"exact":true,"admissible_mask_bytes":11653632,"claimed_graft_join_exact":true}
+{"guard": "206411/50000", "background_nodes": [7, 11], "roots": [{"root": "2211223221/1223111233", "noncenter_probes": 9}]}
+uncovered adopted row(s): geometry=139 bin=-13 types=29, vertices=3496
+{"geometry_finished":139,"rows":2,"vertices":3496,"pair_tests":5364171,"failures":1,"seconds":1.18294}
+{"passed":false,"geometry_range":[139,140],"adopted_rows":2,"adopted_cells":1,"child_vertices":3496,"endpoint_tests":7596192,"pair_tests":5364171,"certified_unions":3378,"failed_cells":1}
+{"pieces": 2048, "components": 1, "largest": [[4.09999, 4.10001]]}
+goal 4.09999 4.10001 reached 4.10001 links 1 geometries [101]
+{"root_rows":1,"interval":["409999/100000","410001/100000"],"exact":true,"admissible_mask_bytes":11653632,"claimed_graft_join_exact":true}
+{"guard": "409999/100000", "background_nodes": [16, 16], "roots": [{"root": "212211/1212221", "noncenter_probes": 6}]}
+uncovered adopted row(s): geometry=101 bin=-95 types=8,9, vertices=3118
+{"geometry_finished":101,"rows":5,"vertices":3118,"pair_tests":4640692,"failures":1,"seconds":1.06697}
+{"passed":false,"geometry_range":[101,102],"adopted_rows":5,"adopted_cells":1,"child_vertices":3118,"endpoint_tests":6907502,"pair_tests":4640692,"certified_unions":2840,"failed_cells":1}

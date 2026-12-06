@@ -1,0 +1,18 @@
+{
+  "name": "middle3-dec2-evening",
+  "parts": 6,
+  "bytes": 7809152,
+  "adopted": 5450307,
+  "source": "middle/middle-next.json.alive.bin",
+  "known_mask_sha256": "349ed93a5963284f407eca89dfb1e85287f83d8d82f0dbae0cf31fbca5df8255",
+  "graph_sha256": "ea2d5595ddeed07a48e4e9110822710f97032f6775cb305215eb2bb34369be5c",
+  "mask_sha256": "bc2b40768397ac27439363cd252de9187e55bdbbe63214f9f88cf1e4720418ff",
+  "relative_bins": [
+    -180,
+    180
+  ],
+  "states": 26,
+  "atoms": 32,
+  "encoding": "lzma/packs-little/xor-optional",
+  "status": "provisional_not_closed"
+}

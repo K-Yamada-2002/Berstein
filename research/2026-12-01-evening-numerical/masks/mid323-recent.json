@@ -1,0 +1,18 @@
+{
+  "name": "mid323-recent",
+  "parts": 5,
+  "bytes": 2187648,
+  "adopted": 158515,
+  "source": "archive/numerical/masks/mid323-recent.raw",
+  "known_mask_sha256": null,
+  "graph_sha256": "235bceb57205723712d9931aabebb877cbe142fa85ede9ce967f038cdd527277",
+  "mask_sha256": "61df05a25ac3d906177134b10695bdb2c0113791fa225abb777b6cf9953ab795",
+  "relative_bins": [
+    -105,
+    105
+  ],
+  "states": 18,
+  "atoms": 32,
+  "encoding": "lzma/packs-little/xor-optional",
+  "status": "provisional_not_closed"
+}

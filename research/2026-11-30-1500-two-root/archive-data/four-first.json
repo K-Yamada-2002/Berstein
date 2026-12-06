@@ -1,0 +1,10 @@
+{
+  "name": "four-first",
+  "byte_count": 8092800,
+  "adopted": 7501140,
+  "mask_sha256": "82ca4c3c2c589d51ffe71616413082053a0704e073abdd29b166eb07bce0a7c5",
+  "graph_sha256": "c4c3ee95666c293befc64315f45bdb62d8725855d5ec53416ef9aaa5a34c2a3c",
+  "parts": 2,
+  "info": "narrow first search pass",
+  "status": "provisional_not_closed"
+}

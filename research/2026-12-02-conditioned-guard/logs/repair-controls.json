@@ -1,0 +1,36 @@
+{
+  "escape_pairs_retained": 49,
+  "escapes_halves": {
+    "1": 117,
+    "0": 3
+  },
+  "strata": [
+    {
+      "bin_limits": [
+        -140,
+        -61
+      ],
+      "count": 40,
+      "extra_pairs_retained": 22,
+      "any_half_retained": 39
+    },
+    {
+      "bin_limits": [
+        -60,
+        60
+      ],
+      "count": 40,
+      "extra_pairs_retained": 15,
+      "any_half_retained": 38
+    },
+    {
+      "bin_limits": [
+        61,
+        140
+      ],
+      "count": 40,
+      "extra_pairs_retained": 12,
+      "any_half_retained": 40
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+[
+  {
+    "passes": false,
+    "edges": [],
+    "stats": {
+      "passed": false,
+      "geometry_range": [
+        217,
+        218
+      ],
+      "adopted_rows": 1,
+      "adopted_cells": 1,
+      "child_vertices": 791,
+      "endpoint_tests": 332741,
+      "pair_tests": 224236,
+      "certified_unions": 787,
+      "failed_cells": 1
+    }
+  },
+  {
+    "passes": false,
+    "edges": [
+      [
+        [
+          0,
+          "21",
+          0
+        ],
+        [
+          "1",
+          1
+        ],
+        [
+          1,
+          "11",
+          1
+        ]
+      ]
+    ],
+    "stats": {
+      "passed": false,
+      "geometry_range": [
+        217,
+        218
+      ],
+      "adopted_rows": 1,
+      "adopted_cells": 1,
+      "child_vertices": 799,
+      "endpoint_tests": 340667,
+      "pair_tests": 229006,
+      "certified_unions": 795,
+      "failed_cells": 1
+    }
+  },
+  {
+    "passes": false,
+    "edges": [
+      [
+        [
+          0,
+          "21",
+          0
+        ],
+        [
+          "2",
+          1
+        ],
+        [
+          1,
+          "12",
+          1
+        ]
+      ]
+    ],
+    "stats": {
+      "passed": false,
+      "geometry_range": [
+        217,
+        218
+      ],
+      "adopted_rows": 1,
+      "adopted_cells": 1,
+      "child_vertices": 808,
+      "endpoint_tests": 343081,
+      "pair_tests": 233448,
+      "certified_unions": 802,
+      "failed_cells": 1
+    }
+  },
+  {
+    "passes": false,
+    "edges": [
+      [
+        [
+          1,
+          "22",
+          1
+        ],
+        [
+          "1",
+          1
+        ],
+        [
+          0,
+          "21",
+          0
+        ]
+      ]
+    ],
+    "stats": {
+      "passed": false,
+      "geometry_range": [
+        217,
+        218
+      ],
+      "adopted_rows": 1,
+      "adopted_cells": 1,
+      "child_vertices": 861,
+      "endpoint_tests": 391881,
+      "pair_tests": 264802,
+      "certified_unions": 857,
+      "failed_cells": 1
+    }
+  },
+  {
+    "passes": true,
+    "edges": [
+      [
+        [
+          1,
+          "22",
+          1
+        ],
+        [
+          "2",
+          1
+        ],
+        [
+          0,
+          "22",
+          0
+        ]
+      ]
+    ],
+    "stats": {
+      "passed": true,
+      "geometry_range": [
+        217,
+        218
+      ],
+      "adopted_rows": 1,
+      "adopted_cells": 1,
+      "child_vertices": 868,
+      "endpoint_tests": 8879,
+      "pair_tests": 0,
+      "certified_unions": 6,
+      "failed_cells": 0
+    }
+  }
+]

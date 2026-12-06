@@ -1,0 +1,1166 @@
+{
+  "recorded_utc": "2026-12-05T06:57:33+00:00",
+  "started_utc": "Sat Dec  5 05:58:09 UTC 2026",
+  "certification": "search only; no adopted interval in these receipts",
+  "unchanged_certified_left": "4.373476835167",
+  "scopes": [
+    {
+      "name": "B6 direct, guarded checkpoint",
+      "scope": "final-summary-b6g",
+      "classification": "bounded-open",
+      "last": {
+        "cells": 180076,
+        "atoms": 1741610,
+        "failed": 152700,
+        "reopened": 194745,
+        "witnesses": 1393776,
+        "queued_cells": 52306,
+        "seconds": 4.4217e-05,
+        "reachable": 1578978,
+        "unset": 269849
+      },
+      "subprocess_timing": {
+        "real": "0m6.148s",
+        "user": "0m1.223s",
+        "sys": "0m1.406s"
+      },
+      "root_rejection": null
+    },
+    {
+      "name": "B6 direct, coordinate-matched preference checkpoint",
+      "scope": "final-summary-b6p",
+      "classification": "bounded-open",
+      "last": {
+        "cells": 120042,
+        "atoms": 1169374,
+        "failed": 86832,
+        "reopened": 140253,
+        "witnesses": 941430,
+        "queued_cells": 46997,
+        "seconds": 4.1793e-05,
+        "reachable": 1174888,
+        "unset": 271193
+      },
+      "subprocess_timing": {
+        "real": "0m5.727s",
+        "user": "0m1.072s",
+        "sys": "0m1.209s"
+      },
+      "root_rejection": null
+    },
+    {
+      "name": "B6 same-coordinate symmetric overlay",
+      "scope": "s6-overlay-scope",
+      "classification": "bounded-open",
+      "last": {
+        "cells": 120000,
+        "atoms": 1114448,
+        "failed": 5473,
+        "reopened": 3948,
+        "witnesses": 1104787,
+        "queued_cells": 54170,
+        "seconds": 253.325,
+        "reachable": 1412102,
+        "unset": 308780
+      },
+      "subprocess_timing": {
+        "real": "4m17.323s",
+        "user": "5m0.213s",
+        "sys": "0m2.480s"
+      },
+      "root_rejection": null
+    },
+    {
+      "name": "O6 narrow compact",
+      "scope": "o6-sparse",
+      "classification": "bounded-open",
+      "last": {
+        "cells": 650000,
+        "atoms": 3505987,
+        "failed": 377929,
+        "reopened": 353858,
+        "witnesses": 2766163,
+        "queued_cells": 62368,
+        "seconds": 956.453,
+        "reachable": 2639431,
+        "unset": 159478
+      },
+      "subprocess_timing": {
+        "real": "16m5.051s",
+        "user": "32m23.370s",
+        "sys": "0m14.574s"
+      },
+      "root_rejection": null
+    },
+    {
+      "name": "O6 first wide retarget",
+      "scope": "o6-wide",
+      "classification": "required-atom-removed",
+      "last": {
+        "cells": 343908,
+        "atoms": 2270928,
+        "failed": 121281,
+        "reopened": 103937,
+        "witnesses": 2042788,
+        "queued_cells": 34637,
+        "seconds": 168.644
+      },
+      "subprocess_timing": {
+        "real": "2m51.675s",
+        "user": "4m52.301s",
+        "sys": "0m2.554s"
+      },
+      "root_rejection": "root-eliminated 18609632 18609633"
+    },
+    {
+      "name": "O6 alternative wider retarget",
+      "scope": "o6-midwide",
+      "classification": "bounded-open",
+      "last": {
+        "cells": 690000,
+        "atoms": 3652557,
+        "failed": 414823,
+        "reopened": 390007,
+        "witnesses": 2839001,
+        "queued_cells": 65448,
+        "seconds": 802.875,
+        "reachable": 2680184,
+        "unset": 159880
+      },
+      "subprocess_timing": {
+        "real": "13m31.955s",
+        "user": "26m0.762s",
+        "sys": "0m10.021s"
+      },
+      "root_rejection": null
+    },
+    {
+      "name": "O6 pressure-selected ratio refinement",
+      "scope": "refined-cont",
+      "classification": "bounded-open",
+      "last": {
+        "cells": 570000,
+        "atoms": 3678842,
+        "failed": 269274,
+        "reopened": 281737,
+        "witnesses": 3122250,
+        "queued_cells": 72163,
+        "seconds": 1052.98,
+        "reachable": 3122326,
+        "unset": 201664
+      },
+      "subprocess_timing": {
+        "real": "17m55.360s",
+        "user": "26m23.333s",
+        "sys": "0m10.408s"
+      },
+      "root_rejection": null
+    },
+    {
+      "name": "O6 asymmetric language with fresh anchors",
+      "scope": "o6-direct-scope",
+      "classification": "bounded-open",
+      "last": {
+        "cells": 115000,
+        "atoms": 1142484,
+        "failed": 83122,
+        "reopened": 137780,
+        "witnesses": 920769,
+        "queued_cells": 46598,
+        "seconds": 398.935,
+        "reachable": 1167898,
+        "unset": 279753
+      },
+      "subprocess_timing": {
+        "real": "6m43.512s",
+        "user": "6m20.904s",
+        "sys": "0m2.955s"
+      },
+      "root_rejection": null
+    },
+    {
+      "name": "O5R7 extra chronological 12131",
+      "scope": "o5r7-cont",
+      "classification": "bounded-open",
+      "last": {
+        "cells": 360000,
+        "atoms": 2520809,
+        "failed": 193779,
+        "reopened": 155689,
+        "witnesses": 2166374,
+        "queued_cells": 51819,
+        "seconds": 859.564,
+        "reachable": 2307106,
+        "unset": 193908
+      },
+      "subprocess_timing": {
+        "real": "14m31.541s",
+        "user": "13m14.747s",
+        "sys": "0m6.103s"
+      },
+      "root_rejection": null
+    },
+    {
+      "name": "4.1 marked 3 with binary arms",
+      "scope": "binary41-list",
+      "classification": "required-atom-removed",
+      "last": {
+        "cells": 91779,
+        "atoms": 947360,
+        "failed": 381644,
+        "reopened": 490481,
+        "witnesses": 64421,
+        "queued_cells": 15369,
+        "seconds": 189.362
+      },
+      "subprocess_timing": {
+        "real": "3m9.456s",
+        "user": "4m48.188s",
+        "sys": "0m0.417s"
+      },
+      "root_rejection": "root-eliminated 301486"
+    },
+    {
+      "name": "4.1 simple four bans",
+      "scope": "short4-41-scope",
+      "classification": "superseded-by-exact-global-midpoint-obstruction",
+      "last": {
+        "cells": 248000,
+        "atoms": 2105591,
+        "failed": 391247,
+        "reopened": 583707,
+        "witnesses": 1128546,
+        "queued_cells": 77018,
+        "seconds": 1195.85
+      },
+      "subprocess_timing": {},
+      "root_rejection": null
+    },
+    {
+      "name": "4.1 more precise normalized bands",
+      "scope": "short4-refine-scope",
+      "classification": "bounded-open",
+      "last": {
+        "cells": 145000,
+        "atoms": 1754279,
+        "failed": 156389,
+        "reopened": 181158,
+        "witnesses": 1413828,
+        "queued_cells": 54706,
+        "seconds": 928.778,
+        "reachable": 1560448,
+        "unset": 241099
+      },
+      "subprocess_timing": {
+        "real": "15m33.223s",
+        "user": "18m45.571s",
+        "sys": "0m3.286s"
+      },
+      "root_rejection": null
+    },
+    {
+      "name": "4.1 asymmetric fresh direct charts",
+      "scope": "s41-direct-scope",
+      "classification": "bounded-open",
+      "last": {
+        "cells": 140000,
+        "atoms": 1177721,
+        "failed": 191750,
+        "reopened": 355475,
+        "witnesses": 627729,
+        "queued_cells": 52330,
+        "seconds": 660.711,
+        "reachable": 710395,
+        "unset": 189655
+      },
+      "subprocess_timing": {
+        "real": "11m2.646s",
+        "user": "11m27.103s",
+        "sys": "0m1.120s"
+      },
+      "root_rejection": null
+    },
+    {
+      "name": "4.24589 one ban 131",
+      "scope": "only131-425-scope",
+      "classification": "bounded-open",
+      "last": {
+        "cells": 190000,
+        "atoms": 1275065,
+        "failed": 192233,
+        "reopened": 370283,
+        "witnesses": 711505,
+        "queued_cells": 40786,
+        "seconds": 1276.19,
+        "reachable": 733149,
+        "unset": 102615
+      },
+      "subprocess_timing": {
+        "real": "21m18.094s",
+        "user": "24m12.891s",
+        "sys": "0m2.171s"
+      },
+      "root_rejection": null
+    },
+    {
+      "name": "4.24589 dead-root oriented projection control",
+      "scope": "mid425-scope",
+      "classification": "required-atom-removed",
+      "last": {
+        "cells": 21,
+        "atoms": 94,
+        "failed": 66,
+        "reopened": 21,
+        "witnesses": 7,
+        "queued_cells": 0,
+        "seconds": 0.0215236
+      },
+      "subprocess_timing": {
+        "real": "0m0.187s",
+        "user": "0m0.065s",
+        "sys": "0m0.016s"
+      },
+      "root_rejection": "root-eliminated 2828299 2828300"
+    },
+    {
+      "name": "4.2 two bans 131 and 313",
+      "scope": "base2-42-scope",
+      "classification": "bounded-open",
+      "last": {
+        "cells": 190000,
+        "atoms": 1349020,
+        "failed": 203527,
+        "reopened": 397054,
+        "witnesses": 747206,
+        "queued_cells": 46096,
+        "seconds": 1203.85,
+        "reachable": 776228,
+        "unset": 126460
+      },
+      "subprocess_timing": {
+        "real": "20m5.813s",
+        "user": "22m40.733s",
+        "sys": "0m2.280s"
+      },
+      "root_rejection": null
+    },
+    {
+      "name": "O6 charged witness path ablation",
+      "scope": "charged-scope",
+      "classification": "bounded-open",
+      "last": {
+        "cells": 224014,
+        "atoms": 1740729,
+        "failed": 39994,
+        "reopened": 33229,
+        "witnesses": 1666197,
+        "queued_cells": 36163,
+        "seconds": 40.1998,
+        "reachable": 1806149,
+        "unset": 151003
+      },
+      "subprocess_timing": {
+        "real": "1m2.569s",
+        "user": "0m54.958s",
+        "sys": "0m2.388s"
+      },
+      "root_rejection": null
+    },
+    {
+      "name": "O6 control for charged ranking",
+      "scope": "standard-scope",
+      "classification": "bounded-open",
+      "last": {
+        "cells": 224014,
+        "atoms": 1740403,
+        "failed": 39955,
+        "reopened": 33220,
+        "witnesses": 1665920,
+        "queued_cells": 35169,
+        "seconds": 42.8211,
+        "reachable": 1797945,
+        "unset": 143243
+      },
+      "subprocess_timing": {
+        "real": "1m5.991s",
+        "user": "0m54.051s",
+        "sys": "0m2.095s"
+      },
+      "root_rejection": null
+    },
+    {
+      "name": "O6 late ratio-range extension",
+      "scope": "widen-paired",
+      "classification": "bounded-open",
+      "last": {
+        "cells": 675000,
+        "atoms": 3597677,
+        "failed": 385329,
+        "reopened": 359439,
+        "witnesses": 2844760,
+        "queued_cells": 61538,
+        "seconds": 99.1806,
+        "reachable": 2769003,
+        "unset": 195750
+      },
+      "subprocess_timing": {
+        "real": "1m45.930s",
+        "user": "1m54.125s",
+        "sys": "0m2.192s"
+      },
+      "root_rejection": null
+    },
+    {
+      "name": "O6 original ratio range matched control",
+      "scope": "widen-control",
+      "classification": "bounded-open",
+      "last": {
+        "cells": 675000,
+        "atoms": 3598558,
+        "failed": 401167,
+        "reopened": 376141,
+        "witnesses": 2812813,
+        "queued_cells": 63991,
+        "seconds": 111.612,
+        "reachable": 2662266,
+        "unset": 158156
+      },
+      "subprocess_timing": {
+        "real": "1m58.490s",
+        "user": "2m8.255s",
+        "sys": "0m2.427s"
+      },
+      "root_rejection": null
+    },
+    {
+      "name": "O6 ratio-slab fallback after failed full cell",
+      "scope": "local-slab-scope",
+      "classification": "bounded-open",
+      "last": {
+        "cells": 675000,
+        "atoms": 3598567,
+        "failed": 401038,
+        "reopened": 375932,
+        "witnesses": 2813145,
+        "queued_cells": 64007,
+        "seconds": 122.253,
+        "reachable": 2663179,
+        "unset": 158302
+      },
+      "subprocess_timing": {
+        "real": "2m7.532s",
+        "user": "2m58.288s",
+        "sys": "0m1.336s"
+      },
+      "root_rejection": null
+    },
+    {
+      "name": "O6 reorder pending cells by fan-in",
+      "scope": "fanin-scope",
+      "classification": "bounded-open",
+      "last": {
+        "cells": 675000,
+        "atoms": 3659310,
+        "failed": 409652,
+        "reopened": 390134,
+        "witnesses": 2851455,
+        "queued_cells": 74608,
+        "seconds": 100.268,
+        "reachable": 2699304,
+        "unset": 158578
+      },
+      "subprocess_timing": {
+        "real": "1m48.832s",
+        "user": "2m21.351s",
+        "sys": "0m1.967s"
+      },
+      "root_rejection": null
+    }
+  ],
+  "rounds": {
+    "binary-midpoint-d4": [
+      {
+        "round": 1,
+        "cells": 17984,
+        "checked": 17984,
+        "lost": 65969,
+        "total_lost": 65969,
+        "lost_roots": 0,
+        "remaining": 509519,
+        "seconds": 0.879802
+      },
+      {
+        "round": 2,
+        "cells": 17984,
+        "checked": 17984,
+        "lost": 37851,
+        "total_lost": 103820,
+        "lost_roots": 0,
+        "remaining": 471668,
+        "seconds": 0.633402
+      },
+      {
+        "round": 3,
+        "cells": 17984,
+        "checked": 17984,
+        "lost": 32349,
+        "total_lost": 136169,
+        "lost_roots": 0,
+        "remaining": 439319,
+        "seconds": 0.942722
+      },
+      {
+        "round": 4,
+        "cells": 17984,
+        "checked": 17984,
+        "lost": 43724,
+        "total_lost": 179893,
+        "lost_roots": 0,
+        "remaining": 395595,
+        "seconds": 1.14512
+      },
+      {
+        "round": 5,
+        "cells": 17984,
+        "checked": 17984,
+        "lost": 62359,
+        "total_lost": 242252,
+        "lost_roots": 0,
+        "remaining": 333236,
+        "seconds": 1.86097
+      },
+      {
+        "round": 6,
+        "cells": 17984,
+        "checked": 17984,
+        "lost": 80909,
+        "total_lost": 323161,
+        "lost_roots": 0,
+        "remaining": 252327,
+        "seconds": 1.98833
+      },
+      {
+        "round": 7,
+        "cells": 17984,
+        "checked": 17984,
+        "lost": 100281,
+        "total_lost": 423442,
+        "lost_roots": 0,
+        "remaining": 152046,
+        "seconds": 2.39689
+      },
+      {
+        "round": 8,
+        "cells": 17455,
+        "checked": 17455,
+        "lost": 95543,
+        "total_lost": 518985,
+        "lost_roots": 0,
+        "remaining": 56503,
+        "seconds": 1.83861
+      },
+      {
+        "round": 9,
+        "cells": 15251,
+        "checked": 15251,
+        "lost": 50756,
+        "total_lost": 569741,
+        "lost_roots": 1,
+        "remaining": 5747,
+        "seconds": 0.90821
+      },
+      {
+        "round": 10,
+        "cells": 4622,
+        "checked": 4622,
+        "lost": 5718,
+        "total_lost": 575459,
+        "lost_roots": 1,
+        "remaining": 29,
+        "seconds": 0.117153
+      },
+      {
+        "round": 11,
+        "cells": 29,
+        "checked": 29,
+        "lost": 29,
+        "total_lost": 575488,
+        "lost_roots": 1,
+        "remaining": 0,
+        "seconds": 0.00131233
+      }
+    ],
+    "binary-midpoint-d6": [
+      {
+        "round": 1,
+        "cells": 17984,
+        "checked": 17984,
+        "lost": 65969,
+        "total_lost": 65969,
+        "lost_roots": 0,
+        "remaining": 509519,
+        "seconds": 1.382
+      },
+      {
+        "round": 2,
+        "cells": 17984,
+        "checked": 17984,
+        "lost": 37851,
+        "total_lost": 103820,
+        "lost_roots": 0,
+        "remaining": 471668,
+        "seconds": 1.09484
+      },
+      {
+        "round": 3,
+        "cells": 17984,
+        "checked": 17984,
+        "lost": 32349,
+        "total_lost": 136169,
+        "lost_roots": 0,
+        "remaining": 439319,
+        "seconds": 1.51667
+      },
+      {
+        "round": 4,
+        "cells": 17984,
+        "checked": 17984,
+        "lost": 43724,
+        "total_lost": 179893,
+        "lost_roots": 0,
+        "remaining": 395595,
+        "seconds": 1.85036
+      },
+      {
+        "round": 5,
+        "cells": 17984,
+        "checked": 17984,
+        "lost": 62357,
+        "total_lost": 242250,
+        "lost_roots": 0,
+        "remaining": 333238,
+        "seconds": 3.07723
+      },
+      {
+        "round": 6,
+        "cells": 17984,
+        "checked": 17984,
+        "lost": 80297,
+        "total_lost": 322547,
+        "lost_roots": 0,
+        "remaining": 252941,
+        "seconds": 4.20022
+      },
+      {
+        "round": 7,
+        "cells": 17984,
+        "checked": 17984,
+        "lost": 99273,
+        "total_lost": 421820,
+        "lost_roots": 0,
+        "remaining": 153668,
+        "seconds": 4.44608
+      },
+      {
+        "round": 8,
+        "cells": 17480,
+        "checked": 17480,
+        "lost": 94998,
+        "total_lost": 516818,
+        "lost_roots": 0,
+        "remaining": 58670,
+        "seconds": 4.09487
+      },
+      {
+        "round": 9,
+        "cells": 15360,
+        "checked": 15360,
+        "lost": 52334,
+        "total_lost": 569152,
+        "lost_roots": 1,
+        "remaining": 6336,
+        "seconds": 1.6676
+      },
+      {
+        "round": 10,
+        "cells": 4947,
+        "checked": 4947,
+        "lost": 6302,
+        "total_lost": 575454,
+        "lost_roots": 1,
+        "remaining": 34,
+        "seconds": 0.195573
+      },
+      {
+        "round": 11,
+        "cells": 34,
+        "checked": 34,
+        "lost": 34,
+        "total_lost": 575488,
+        "lost_roots": 1,
+        "remaining": 0,
+        "seconds": 0.00330672
+      }
+    ],
+    "binary-rounds-4": [
+      {
+        "round": 1,
+        "cells": 17984,
+        "lost": 66823,
+        "total_lost": 66823,
+        "lost_roots": 0,
+        "remaining": 508665,
+        "seconds": 2.11576
+      },
+      {
+        "round": 2,
+        "cells": 17984,
+        "lost": 39019,
+        "total_lost": 105842,
+        "lost_roots": 0,
+        "remaining": 469646,
+        "seconds": 3.26496
+      },
+      {
+        "round": 3,
+        "cells": 17984,
+        "lost": 34202,
+        "total_lost": 140044,
+        "lost_roots": 0,
+        "remaining": 435444,
+        "seconds": 4.03833
+      },
+      {
+        "round": 4,
+        "cells": 17984,
+        "lost": 46995,
+        "total_lost": 187039,
+        "lost_roots": 0,
+        "remaining": 388449,
+        "seconds": 8.10019
+      },
+      {
+        "round": 5,
+        "cells": 17984,
+        "lost": 67907,
+        "total_lost": 254946,
+        "lost_roots": 0,
+        "remaining": 320542,
+        "seconds": 13.7841
+      },
+      {
+        "round": 6,
+        "cells": 17984,
+        "lost": 91635,
+        "total_lost": 346581,
+        "lost_roots": 0,
+        "remaining": 228907,
+        "seconds": 22.1998
+      },
+      {
+        "round": 7,
+        "cells": 17980,
+        "lost": 110894,
+        "total_lost": 457475,
+        "lost_roots": 0,
+        "remaining": 118013,
+        "seconds": 26.148
+      },
+      {
+        "round": 8,
+        "cells": 17139,
+        "lost": 93358,
+        "total_lost": 550833,
+        "lost_roots": 1,
+        "remaining": 24655,
+        "seconds": 19.7185
+      },
+      {
+        "round": 9,
+        "cells": 11825,
+        "lost": 24011,
+        "total_lost": 574844,
+        "lost_roots": 1,
+        "remaining": 644,
+        "seconds": 2.66609
+      },
+      {
+        "round": 10,
+        "cells": 644,
+        "lost": 644,
+        "total_lost": 575488,
+        "lost_roots": 1,
+        "remaining": 0,
+        "seconds": 0.0223332
+      }
+    ],
+    "binary-rounds-6-trim": [
+      {
+        "round": 1,
+        "cells": 17984,
+        "lost": 66823,
+        "total_lost": 66823,
+        "lost_roots": 0,
+        "remaining": 508665,
+        "seconds": 5.12308
+      },
+      {
+        "round": 2,
+        "cells": 17984,
+        "lost": 39019,
+        "total_lost": 105842,
+        "lost_roots": 0,
+        "remaining": 469646,
+        "seconds": 5.91339
+      },
+      {
+        "round": 3,
+        "cells": 17984,
+        "lost": 34202,
+        "total_lost": 140044,
+        "lost_roots": 0,
+        "remaining": 435444,
+        "seconds": 9.3632
+      },
+      {
+        "round": 4,
+        "cells": 17984,
+        "lost": 46995,
+        "total_lost": 187039,
+        "lost_roots": 0,
+        "remaining": 388449,
+        "seconds": 15.9584
+      },
+      {
+        "round": 5,
+        "cells": 17984,
+        "lost": 67893,
+        "total_lost": 254932,
+        "lost_roots": 0,
+        "remaining": 320556,
+        "seconds": 27.2953
+      },
+      {
+        "round": 6,
+        "cells": 17984,
+        "lost": 90886,
+        "total_lost": 345818,
+        "lost_roots": 0,
+        "remaining": 229670,
+        "seconds": 41.6996
+      },
+      {
+        "round": 7,
+        "cells": 17980,
+        "lost": 110210,
+        "total_lost": 456028,
+        "lost_roots": 0,
+        "remaining": 119460,
+        "seconds": 49.3739
+      },
+      {
+        "round": 8,
+        "cells": 17146,
+        "lost": 93724,
+        "total_lost": 549752,
+        "lost_roots": 1,
+        "remaining": 25736,
+        "seconds": 43.2785
+      },
+      {
+        "round": 9,
+        "cells": 11999,
+        "lost": 25057,
+        "total_lost": 574809,
+        "lost_roots": 1,
+        "remaining": 679,
+        "seconds": 5.0581
+      },
+      {
+        "round": 10,
+        "cells": 679,
+        "lost": 679,
+        "total_lost": 575488,
+        "lost_roots": 1,
+        "remaining": 0,
+        "seconds": 0.0394412
+      }
+    ],
+    "short4-41-midpoint-rounds": [
+      {
+        "round": 1,
+        "cells": 136004,
+        "checked": 136004,
+        "lost": 402401,
+        "total_lost": 402401,
+        "lost_roots": 0,
+        "remaining": 3949727,
+        "seconds": 9.64707
+      },
+      {
+        "round": 2,
+        "cells": 136004,
+        "checked": 136004,
+        "lost": 202937,
+        "total_lost": 605338,
+        "lost_roots": 0,
+        "remaining": 3746790,
+        "seconds": 12.0786
+      },
+      {
+        "round": 3,
+        "cells": 136004,
+        "checked": 136004,
+        "lost": 181825,
+        "total_lost": 787163,
+        "lost_roots": 0,
+        "remaining": 3564965,
+        "seconds": 13.1148
+      },
+      {
+        "round": 4,
+        "cells": 136004,
+        "checked": 136004,
+        "lost": 177367,
+        "total_lost": 964530,
+        "lost_roots": 0,
+        "remaining": 3387598,
+        "seconds": 14.9399
+      },
+      {
+        "round": 5,
+        "cells": 135854,
+        "checked": 135854,
+        "lost": 189376,
+        "total_lost": 1153906,
+        "lost_roots": 0,
+        "remaining": 3198222,
+        "seconds": 20.2151
+      },
+      {
+        "round": 6,
+        "cells": 134664,
+        "checked": 134664,
+        "lost": 200376,
+        "total_lost": 1354282,
+        "lost_roots": 0,
+        "remaining": 2997846,
+        "seconds": 26.5034
+      },
+      {
+        "round": 7,
+        "cells": 133688,
+        "checked": 133688,
+        "lost": 223073,
+        "total_lost": 1577355,
+        "lost_roots": 0,
+        "remaining": 2774773,
+        "seconds": 35.8518
+      },
+      {
+        "round": 8,
+        "cells": 133489,
+        "checked": 133489,
+        "lost": 251636,
+        "total_lost": 1828991,
+        "lost_roots": 0,
+        "remaining": 2523137,
+        "seconds": 37.4725
+      },
+      {
+        "round": 9,
+        "cells": 133218,
+        "checked": 133218,
+        "lost": 295251,
+        "total_lost": 2124242,
+        "lost_roots": 0,
+        "remaining": 2227886,
+        "seconds": 43.053
+      },
+      {
+        "round": 10,
+        "cells": 132298,
+        "checked": 132298,
+        "lost": 348907,
+        "total_lost": 2473149,
+        "lost_roots": 0,
+        "remaining": 1878979,
+        "seconds": 44.0486
+      },
+      {
+        "round": 11,
+        "cells": 130432,
+        "checked": 130432,
+        "lost": 439997,
+        "total_lost": 2913146,
+        "lost_roots": 0,
+        "remaining": 1438982,
+        "seconds": 47.5415
+      },
+      {
+        "round": 12,
+        "cells": 127473,
+        "checked": 127473,
+        "lost": 547890,
+        "total_lost": 3461036,
+        "lost_roots": 0,
+        "remaining": 891092,
+        "seconds": 42.6688
+      }
+    ],
+    "short4-41-midpoint-continued": [
+      {
+        "round": 1,
+        "cells": 119826,
+        "checked": 119826,
+        "lost": 558326,
+        "total_lost": 558326,
+        "lost_roots": 0,
+        "remaining": 332766,
+        "seconds": 47.2248
+      },
+      {
+        "round": 2,
+        "cells": 93411,
+        "checked": 93411,
+        "lost": 278874,
+        "total_lost": 837200,
+        "lost_roots": 1,
+        "remaining": 53892,
+        "seconds": 12.8475
+      },
+      {
+        "round": 3,
+        "cells": 27401,
+        "checked": 27401,
+        "lost": 50418,
+        "total_lost": 887618,
+        "lost_roots": 1,
+        "remaining": 3474,
+        "seconds": 1.33174
+      },
+      {
+        "round": 4,
+        "cells": 2564,
+        "checked": 2564,
+        "lost": 3442,
+        "total_lost": 891060,
+        "lost_roots": 1,
+        "remaining": 32,
+        "seconds": 0.0949484
+      },
+      {
+        "round": 5,
+        "cells": 32,
+        "checked": 32,
+        "lost": 32,
+        "total_lost": 891092,
+        "lost_roots": 1,
+        "remaining": 0,
+        "seconds": 0.00384279
+      }
+    ],
+    "O6-lifted-donor-bounded-prune": [
+      {
+        "round": 1,
+        "cells": 232774,
+        "checked": 232774,
+        "lost": 34778,
+        "total_lost": 34778,
+        "lost_roots": 11,
+        "remaining": 2407041,
+        "seconds": 149.115
+      },
+      {
+        "round": 2,
+        "cells": 230841,
+        "checked": 220671,
+        "lost": 34625,
+        "total_lost": 69403,
+        "lost_roots": 11,
+        "remaining": 2372416,
+        "seconds": 130.127
+      },
+      {
+        "round": 3,
+        "cells": 229757,
+        "checked": 229484,
+        "lost": 23227,
+        "total_lost": 92630,
+        "lost_roots": 11,
+        "remaining": 2349189,
+        "seconds": 131.284
+      },
+      {
+        "round": 4,
+        "cells": 229359,
+        "checked": 229310,
+        "lost": 19322,
+        "total_lost": 111952,
+        "lost_roots": 11,
+        "remaining": 2329867,
+        "seconds": 148.712
+      },
+      {
+        "round": 5,
+        "cells": 229108,
+        "checked": 229091,
+        "lost": 19369,
+        "total_lost": 131321,
+        "lost_roots": 11,
+        "remaining": 2310498,
+        "seconds": 142.041
+      },
+      {
+        "round": 6,
+        "cells": 228843,
+        "checked": 228843,
+        "lost": 24479,
+        "total_lost": 155800,
+        "lost_roots": 11,
+        "remaining": 2286019,
+        "seconds": 145.148
+      },
+      {
+        "round": 7,
+        "cells": 228548,
+        "checked": 228548,
+        "lost": 39317,
+        "total_lost": 195117,
+        "lost_roots": 11,
+        "remaining": 2246702,
+        "seconds": 186.408
+      },
+      {
+        "round": 8,
+        "cells": 228039,
+        "checked": 228039,
+        "lost": 71420,
+        "total_lost": 266537,
+        "lost_roots": 12,
+        "remaining": 2175282,
+        "seconds": 276.357
+      },
+      {
+        "round": 9,
+        "cells": 227165,
+        "checked": 227165,
+        "lost": 138653,
+        "total_lost": 405190,
+        "lost_roots": 14,
+        "remaining": 2036629,
+        "seconds": 305.727
+      },
+      {
+        "round": 10,
+        "cells": 225125,
+        "checked": 225125,
+        "lost": 284820,
+        "total_lost": 690010,
+        "lost_roots": 17,
+        "remaining": 1751809,
+        "seconds": 299.122
+      }
+    ]
+  }
+}

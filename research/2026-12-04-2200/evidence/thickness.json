@@ -1,0 +1,86 @@
+[
+  {
+    "bans": [
+      "131"
+    ],
+    "states": 5,
+    "cases": 10,
+    "bad_count": 0,
+    "example_failure": [],
+    "maximum_steps_to_certified_extremal_cylinder": 4,
+    "upper": "589/1760"
+  },
+  {
+    "bans": [
+      "131",
+      "12121"
+    ],
+    "states": 8,
+    "cases": 16,
+    "bad_count": 0,
+    "example_failure": [],
+    "maximum_steps_to_certified_extremal_cylinder": 4,
+    "upper": "589/1760"
+  },
+  {
+    "bans": [
+      "131",
+      "21212"
+    ],
+    "states": 8,
+    "cases": 16,
+    "bad_count": 0,
+    "example_failure": [],
+    "maximum_steps_to_certified_extremal_cylinder": 6,
+    "upper": "589/1760"
+  },
+  {
+    "bans": [
+      "131",
+      "313"
+    ],
+    "states": 6,
+    "cases": 12,
+    "bad_count": 0,
+    "example_failure": [],
+    "maximum_steps_to_certified_extremal_cylinder": 6,
+    "upper": "589/1760"
+  },
+  {
+    "bans": [
+      "131",
+      "323"
+    ],
+    "states": 6,
+    "cases": 12,
+    "bad_count": 0,
+    "example_failure": [],
+    "maximum_steps_to_certified_extremal_cylinder": 4,
+    "upper": "589/1760"
+  },
+  {
+    "bans": [
+      "131",
+      "333"
+    ],
+    "states": 6,
+    "cases": 12,
+    "bad_count": 0,
+    "example_failure": [],
+    "maximum_steps_to_certified_extremal_cylinder": 4,
+    "upper": "589/1760"
+  },
+  {
+    "bans": [
+      "131",
+      "12121",
+      "21212"
+    ],
+    "states": 11,
+    "cases": 22,
+    "bad_count": 0,
+    "example_failure": [],
+    "maximum_steps_to_certified_extremal_cylinder": 6,
+    "upper": "589/1760"
+  }
+]

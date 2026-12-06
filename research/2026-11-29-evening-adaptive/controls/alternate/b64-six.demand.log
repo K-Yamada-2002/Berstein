@@ -1,0 +1,6 @@
+{"rep":0,"failed_row":3264907,"checked_cells":2,"discovered_rows":123,"g":181,"bin":13,"t":11,"parent":3431203}
+{"rep":1,"failed_row":355841,"checked_cells":2,"discovered_rows":130,"g":19,"bin":81,"t":1,"parent":3431203}
+{"rep":2,"failed_row":3264927,"checked_cells":6,"discovered_rows":195,"g":181,"bin":13,"t":31,"parent":3431203}
+{"rep":3,"failed_row":3264934,"checked_cells":6,"discovered_rows":266,"g":181,"bin":13,"t":38,"parent":3431203}
+{"rep":4,"failed_row":3431217,"checked_cells":1,"discovered_rows":23,"g":190,"bin":82,"t":49,"parent":0}
+{"root_eliminated":3431217}

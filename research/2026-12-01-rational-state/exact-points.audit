@@ -1,0 +1,11 @@
+{"height": "4.1", "exact": true, "prefix_lengths": [9, 9], "period_lengths": [34, 34], "primitive_bits": 20}
+{"height": "4.11", "exact": true, "prefix_lengths": [10, 9], "period_lengths": [22, 22], "primitive_bits": 20}
+{"height": "4.198", "exact": true, "prefix_lengths": [311, 296], "period_lengths": [388, 388], "primitive_bits": 761}
+{"height": "4.3736", "exact": true, "prefix_lengths": [812, 804], "period_lengths": [184, 182], "primitive_bits": 1685}
+{"height": "4.36", "exact": true, "prefix_lengths": [5, 4], "period_lengths": [8, 8], "primitive_bits": 7}
+{"height": "4.101", "exact": true, "prefix_lengths": [72, 79], "period_lengths": [468, 468], "primitive_bits": 371}
+{"height": "4.105", "exact": true, "prefix_lengths": [196, 203], "period_lengths": [196, 198], "primitive_bits": 552}
+{"height": "4.125", "exact": true, "prefix_lengths": [28, 26], "period_lengths": [8, 8], "primitive_bits": 44}
+{"height": "4.15", "exact": true, "prefix_lengths": [60, 61], "period_lengths": [10, 10], "primitive_bits": 103}
+{"height": "4.17", "exact": true, "prefix_lengths": [183, 192], "period_lengths": [36, 36], "primitive_bits": 368}
+{"height": "4.099", "exact": true, "prefix_lengths": [313, 317], "period_lengths": [9, 9], "primitive_bits": 585}

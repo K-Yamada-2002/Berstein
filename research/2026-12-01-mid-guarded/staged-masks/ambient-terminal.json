@@ -1,0 +1,18 @@
+{
+  "name": "ambient-terminal",
+  "parts": 12,
+  "bytes": 4542720,
+  "adopted": 2870410,
+  "source": "midambient/run.json.alive.bin",
+  "known_mask_sha256": null,
+  "graph_sha256": "2e7d78a7b0a935dd4722184e99e6ed6d79582ccd297d54072214b94dd109a3ac",
+  "mask_sha256": "5194c10aadf68becec95b1b4af9641aa443a402a24b0cbe0e7c844ae840ab017",
+  "relative_bins": [
+    -105,
+    104
+  ],
+  "states": 26,
+  "atoms": 32,
+  "encoding": "lzma/packs-little/xor-optional",
+  "status": "provisional_not_closed"
+}

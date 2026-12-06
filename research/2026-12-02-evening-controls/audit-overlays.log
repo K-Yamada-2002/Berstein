@@ -1,0 +1,5 @@
+{"mode": "static", "states": 60, "reachable": 84, "moves": 21512, "checked": 30600, "passed": true}
+{"mode": "split", "states": 76, "reachable": 84, "moves": 27222, "checked": 38760, "passed": true}
+{"mode": "static", "states": 60, "reachable": 88, "moves": 21546, "checked": 30600, "passed": true}
+{"mode": "static", "states": 60, "reachable": 100, "moves": 21528, "checked": 30600, "passed": true}
+{"mode": "static", "states": 60, "reachable": 106, "moves": 21384, "checked": 30600, "passed": true}

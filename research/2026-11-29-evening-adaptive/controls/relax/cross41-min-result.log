@@ -1,0 +1,7 @@
+goal 4.09999 4.10001 reached 4.10001 links 1 geometries [0]
+{'21221211/12122111'}
+guard 21221211/12122111 0 {"radius": 20, "rational_cap": "409999/100000", "background_nodes": 20, "roots": [{"root": "21221211/12122111", "nodes": 64, "tested": 20}]}
+
+{"root_rows":1,"interval":["409999/100000","410001/100000"],"exact":true,"admissible_mask_bytes":5179392,"claimed_graft_join_exact":true}
+{"geometry_finished":0,"rows":27,"vertices":2199,"pair_tests":0,"failures":0,"seconds":0.0145017}
+{"passed":true,"geometry_range":[0,1],"adopted_rows":27,"adopted_cells":1,"child_vertices":2199,"endpoint_tests":22571,"pair_tests":0,"certified_unions":1,"failed_cells":0}

@@ -1,0 +1,3 @@
+uncovered adopted row(s): geometry=100 bin=124 types=47,48,49,60,61, vertices=1532
+{"geometry_finished":100,"rows":32,"vertices":1532,"pair_tests":770405,"failures":1,"seconds":0.367332}
+{"passed":false,"geometry_range":[100,101],"adopted_rows":32,"adopted_cells":1,"child_vertices":1532,"endpoint_tests":1156469,"pair_tests":770405,"certified_unions":1527,"failed_cells":1}

@@ -1,0 +1,87 @@
+{"rep": 0, "failed_row": 1820963, "checked_cells": 17363, "discovered_rows": 529775, "g": 202, "bin": 3, "t": 3, "parent": 12610594}
+{"rep": 1, "failed_row": 6137155, "checked_cells": 21243, "discovered_rows": 630558, "g": 682, "bin": 4, "t": 3, "parent": 3948643}
+{"rep": 2, "failed_row": 6651298, "checked_cells": 21243, "discovered_rows": 630558, "g": 739, "bin": 54, "t": 2, "parent": 3948643}
+{"rep": 3, "failed_row": 3948642, "checked_cells": 6757, "discovered_rows": 240399, "g": 439, "bin": -104, "t": 2, "parent": 3979076}
+{"rep": 4, "failed_row": 3979076, "checked_cells": 6755, "discovered_rows": 240313, "g": 442, "bin": 4, "t": 4, "parent": 3952867}
+{"rep": 5, "failed_row": 3952898, "checked_cells": 21178, "discovered_rows": 628224, "g": 439, "bin": 29, "t": 2, "parent": 2331009}
+{"rep": 6, "failed_row": 4488933, "checked_cells": 21240, "discovered_rows": 630146, "g": 499, "bin": -80, "t": 5, "parent": 4519364}
+{"rep": 7, "failed_row": 12783997, "checked_cells": 23587, "discovered_rows": 680315, "g": 1421, "bin": 58, "t": 29, "parent": 9005142}
+{"rep": 8, "failed_row": 11136089, "checked_cells": 24610, "discovered_rows": 702696, "g": 1238, "bin": -16, "t": 25, "parent": 8974613}
+{"rep": 9, "failed_row": 8974603, "checked_cells": 8125, "discovered_rows": 280097, "g": 998, "bin": -122, "t": 11, "parent": 8968702}
+{"rep": 10, "failed_row": 8974571, "checked_cells": 23327, "discovered_rows": 674845, "g": 998, "bin": -123, "t": 11, "parent": 8968670}
+{"rep": 11, "failed_row": 15260862, "checked_cells": 24797, "discovered_rows": 706311, "g": 1697, "bin": -96, "t": 30, "parent": 15299062}
+{"rep": 12, "failed_row": 19082272, "checked_cells": 25327, "discovered_rows": 721232, "g": 2122, "bin": -101, "t": 0, "parent": 19041520}
+{"rep": 13, "failed_row": 25540416, "checked_cells": 25343, "discovered_rows": 721702, "g": 2840, "bin": -42, "t": 0, "parent": 25516834}
+{"rep": 14, "failed_row": 3984642, "checked_cells": 27474, "discovered_rows": 764975, "g": 443, "bin": -103, "t": 2, "parent": 3923931}
+{"rep": 15, "failed_row": 10889395, "checked_cells": 29098, "discovered_rows": 798248, "g": 1211, "bin": -138, "t": 19, "parent": 11189412}
+{"rep": 16, "failed_row": 13661344, "checked_cells": 30667, "discovered_rows": 835158, "g": 1519, "bin": -62, "t": 0, "parent": 13691813}
+{"rep": 17, "failed_row": 22941948, "checked_cells": 31018, "discovered_rows": 841952, "g": 2551, "bin": -36, "t": 28, "parent": 22400379}
+{"rep": 18, "failed_row": 22941980, "checked_cells": 31027, "discovered_rows": 842078, "g": 2551, "bin": -35, "t": 28, "parent": 22400444}
+{"rep": 19, "failed_row": 22942012, "checked_cells": 31044, "discovered_rows": 842316, "g": 2551, "bin": -34, "t": 28, "parent": 22400476}
+{"rep": 20, "failed_row": 22400478, "checked_cells": 10769, "discovered_rows": 356823, "g": 2491, "bin": -97, "t": 30, "parent": 22341803}
+{"rep": 21, "failed_row": 24443486, "checked_cells": 31044, "discovered_rows": 842314, "g": 2718, "bin": -40, "t": 30, "parent": 22400444}
+{"rep": 22, "failed_row": 22400446, "checked_cells": 10766, "discovered_rows": 356715, "g": 2491, "bin": -98, "t": 30, "parent": 22341771}
+{"rep": 23, "failed_row": 5401085, "checked_cells": 31691, "discovered_rows": 855057, "g": 600, "bin": 43, "t": 29, "parent": 4859473}
+{"rep": 24, "failed_row": 7021789, "checked_cells": 31695, "discovered_rows": 855222, "g": 780, "bin": 110, "t": 29, "parent": 4859473}
+{"rep": 25, "failed_row": 4859482, "checked_cells": 11063, "discovered_rows": 363805, "g": 540, "bin": -22, "t": 26, "parent": 3238689}
+{"rep": 26, "failed_row": 5062936, "checked_cells": 31872, "discovered_rows": 858844, "g": 563, "bin": -127, "t": 24, "parent": 5002155}
+{"rep": 27, "failed_row": 5543771, "checked_cells": 31875, "discovered_rows": 858961, "g": 616, "bin": 6, "t": 27, "parent": 5002155}
+{"rep": 28, "failed_row": 3445180, "checked_cells": 33334, "discovered_rows": 886382, "g": 383, "bin": -102, "t": 28, "parent": 3384386}
+{"rep": 29, "failed_row": 3384413, "checked_cells": 11828, "discovered_rows": 381719, "g": 376, "bin": -34, "t": 29, "parent": 3251631}
+{"rep": 30, "failed_row": 5005179, "checked_cells": 11856, "discovered_rows": 382746, "g": 556, "bin": 35, "t": 27, "parent": 3384418}
+{"rep": 31, "failed_row": 3445212, "checked_cells": 33343, "discovered_rows": 886716, "g": 383, "bin": -101, "t": 28, "parent": 3384451}
+{"rep": 32, "failed_row": 9235430, "checked_cells": 35129, "discovered_rows": 923687, "g": 1027, "bin": -120, "t": 6, "parent": 9211784}
+{"rep": 33, "failed_row": 5410670, "checked_cells": 38333, "discovered_rows": 987238, "g": 601, "bin": 62, "t": 14, "parent": 4869073}
+{"rep": 34, "failed_row": 5407708, "checked_cells": 38888, "discovered_rows": 997697, "g": 601, "bin": -31, "t": 28, "parent": 4866104}
+{"rep": 35, "failed_row": 4866105, "checked_cells": 14081, "discovered_rows": 445382, "g": 541, "bin": -96, "t": 25, "parent": 3238689}
+{"rep": 36, "failed_row": 5401053, "checked_cells": 14081, "discovered_rows": 445519, "g": 600, "bin": 42, "t": 29, "parent": 3238689}
+{"rep": 37, "failed_row": 3238717, "checked_cells": 4276, "discovered_rows": 159401, "g": 360, "bin": -91, "t": 29, "parent": 3248417}
+{"rep": 38, "failed_row": 4859450, "checked_cells": 14079, "discovered_rows": 445291, "g": 540, "bin": -23, "t": 26, "parent": 3238657}
+{"rep": 39, "failed_row": 3411037, "checked_cells": 41474, "discovered_rows": 1044959, "g": 379, "bin": -45, "t": 29, "parent": 3441453}
+{"rep": 40, "failed_row": 4861467, "checked_cells": 41904, "discovered_rows": 1054322, "g": 540, "bin": 40, "t": 27, "parent": 2708865}
+{"rep": 41, "failed_row": 10802432, "checked_cells": 43939, "discovered_rows": 1090057, "g": 1201, "bin": -45, "t": 0, "parent": 10795812}
+{"rep": 42, "failed_row": 10482112, "checked_cells": 44523, "discovered_rows": 1098930, "g": 1165, "bin": 61, "t": 0, "parent": 12070150}
+{"rep": 43, "failed_row": 2359913, "checked_cells": 48494, "discovered_rows": 1169635, "g": 262, "bin": -15, "t": 9, "parent": 1819394}
+{"rep": 44, "failed_row": 1819396, "checked_cells": 18414, "discovered_rows": 555915, "g": 202, "bin": -46, "t": 4, "parent": 1802193}
+{"rep": 45, "failed_row": 2342725, "checked_cells": 18430, "discovered_rows": 556512, "g": 260, "bin": 10, "t": 5, "parent": 1802225}
+{"rep": 46, "failed_row": 1802211, "checked_cells": 5817, "discovered_rows": 209125, "g": 200, "bin": -21, "t": 3, "parent": 1778629}
+{"rep": 47, "failed_row": 25964226, "checked_cells": 49013, "discovered_rows": 1180849, "g": 2887, "bin": -5, "t": 2, "parent": 16224130}
+{"rep": 48, "failed_row": 16224130, "checked_cells": 18622, "discovered_rows": 562388, "g": 1804, "bin": -60, "t": 2, "parent": 838402}
+{"rep": 49, "failed_row": 17304036, "checked_cells": 22842, "discovered_rows": 662606, "g": 1924, "bin": -33, "t": 4, "parent": 16763714}
+{"rep": 50, "failed_row": 18346848, "checked_cells": 49266, "discovered_rows": 1187099, "g": 2040, "bin": -41, "t": 0, "parent": 3141378}
+{"rep": 51, "failed_row": 3141376, "checked_cells": 18697, "discovered_rows": 565495, "g": 349, "bin": -41, "t": 0, "parent": 3116614}
+{"rep": 52, "failed_row": 21215907, "checked_cells": 49491, "discovered_rows": 1191397, "g": 2359, "bin": -22, "t": 3, "parent": 21246373}
+{"rep": 53, "failed_row": 21215939, "checked_cells": 49492, "discovered_rows": 1191485, "g": 2359, "bin": -21, "t": 3, "parent": 21246405}
+{"rep": 54, "failed_row": 8689789, "checked_cells": 55524, "discovered_rows": 1295728, "g": 966, "bin": -31, "t": 29, "parent": 594837}
+{"rep": 55, "failed_row": 594840, "checked_cells": 27452, "discovered_rows": 764854, "g": 66, "bin": -98, "t": 24, "parent": 4337298}
+{"rep": 56, "failed_row": 2905662, "checked_cells": 56245, "discovered_rows": 1306806, "g": 323, "bin": -102, "t": 30, "parent": 2909880}
+{"rep": 57, "failed_row": 3386461, "checked_cells": 56247, "discovered_rows": 1306923, "g": 376, "bin": 30, "t": 29, "parent": 2909880}
+{"rep": 58, "failed_row": 2844894, "checked_cells": 56244, "discovered_rows": 1306790, "g": 316, "bin": -34, "t": 30, "parent": 2909912}
+{"rep": 59, "failed_row": 2909914, "checked_cells": 22088, "discovered_rows": 647080, "g": 323, "bin": 31, "t": 26, "parent": 1228417}
+{"rep": 60, "failed_row": 14579200, "checked_cells": 56925, "discovered_rows": 1317846, "g": 1621, "bin": -41, "t": 0, "parent": 12958561}
+{"rep": 61, "failed_row": 4237861, "checked_cells": 57938, "discovered_rows": 1333525, "g": 471, "bin": -58, "t": 5, "parent": 2593153}
+{"rep": 62, "failed_row": 4755362, "checked_cells": 58136, "discovered_rows": 1338070, "g": 528, "bin": 97, "t": 2, "parent": 2593185}
+{"rep": 63, "failed_row": 11910345, "checked_cells": 58619, "discovered_rows": 1344984, "g": 1324, "bin": 14, "t": 9, "parent": 10290982}
+{"rep": 64, "failed_row": 10290981, "checked_cells": 23304, "discovered_rows": 674728, "g": 1144, "bin": -11, "t": 5, "parent": 10282994}
+{"rep": 65, "failed_row": 11906055, "checked_cells": 23302, "discovered_rows": 674696, "g": 1324, "bin": -120, "t": 7, "parent": 11898050}
+{"rep": 66, "failed_row": 11902308, "checked_cells": 23835, "discovered_rows": 686497, "g": 1323, "bin": 44, "t": 4, "parent": 10282994}
+{"rep": 67, "failed_row": 10282979, "checked_cells": 7813, "discovered_rows": 270821, "g": 1143, "bin": 20, "t": 3, "parent": 11898050}
+{"rep": 68, "failed_row": 10596537, "checked_cells": 59368, "discovered_rows": 1356684, "g": 1178, "bin": -17, "t": 25, "parent": 12211637}
+{"rep": 69, "failed_row": 12211628, "checked_cells": 23694, "discovered_rows": 683067, "g": 1358, "bin": -125, "t": 12, "parent": 12205747}
+{"rep": 70, "failed_row": 18349440, "checked_cells": 63757, "discovered_rows": 1422846, "g": 2040, "bin": 40, "t": 0, "parent": 17809154}
+{"rep": 71, "failed_row": 17809152, "checked_cells": 25915, "discovered_rows": 734234, "g": 1980, "bin": 16, "t": 0, "parent": 15109413}
+{"rep": 72, "failed_row": 3417949, "checked_cells": 64851, "discovered_rows": 1438661, "g": 380, "bin": -110, "t": 29, "parent": 3385386}
+{"rep": 73, "checked_cells": 5000, "discovered_rows": 182485}
+{"rep": 73, "checked_cells": 10000, "discovered_rows": 334650}
+{"rep": 73, "checked_cells": 15000, "discovered_rows": 469100}
+{"rep": 73, "checked_cells": 20000, "discovered_rows": 602326}
+{"rep": 73, "checked_cells": 25000, "discovered_rows": 711468}
+{"rep": 73, "checked_cells": 30000, "discovered_rows": 818481}
+{"rep": 73, "checked_cells": 35000, "discovered_rows": 920225}
+{"rep": 73, "checked_cells": 40000, "discovered_rows": 1018181}
+{"rep": 73, "checked_cells": 45000, "discovered_rows": 1109912}
+{"rep": 73, "checked_cells": 50000, "discovered_rows": 1201559}
+{"rep": 73, "checked_cells": 55000, "discovered_rows": 1287858}
+{"rep": 73, "checked_cells": 60000, "discovered_rows": 1366407}
+{"rep": 73, "checked_cells": 65000, "discovered_rows": 1440704}
+{"closed_relative_to_replay": false, "rep": 73, "checked_cells": 65000, "discovered_rows": 1440704, "todo_rows": 693185}

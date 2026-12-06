@@ -1,0 +1,11 @@
+{"rep":0,"checked_cells":250,"discovered_rows":11591}
+{"rep":0,"checked_cells":500,"discovered_rows":21532}
+{"rep":0,"checked_cells":750,"discovered_rows":31713}
+{"rep":0,"checked_cells":1000,"discovered_rows":41804}
+{"rep":0,"checked_cells":1250,"discovered_rows":50499}
+{"rep":0,"checked_cells":1500,"discovered_rows":58746}
+{"rep":0,"checked_cells":1750,"discovered_rows":70024}
+{"rep":0,"checked_cells":2000,"discovered_rows":79649}
+{"rep":0,"checked_cells":2250,"discovered_rows":88370}
+{"rep":0,"checked_cells":2500,"discovered_rows":98915}
+{"closed_relative_to_replay":false,"rep":0,"checked_cells":2500,"discovered_rows":98915,"todo_rows":70230}

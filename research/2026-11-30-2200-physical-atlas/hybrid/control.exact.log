@@ -1,0 +1,6 @@
+{"cells":1000,"atoms":12348,"failed":47,"reopened":74,"witnesses":12227,"queued_cells":2562,"seconds":96.0938}
+{"cells":2000,"atoms":25025,"failed":131,"reopened":189,"witnesses":24705,"queued_cells":5174,"seconds":212.538}
+{"cells":3000,"atoms":38360,"failed":178,"reopened":263,"witnesses":37919,"queued_cells":7511,"seconds":278.909}
+{"cells":4000,"atoms":51168,"failed":234,"reopened":359,"witnesses":50575,"queued_cells":9652,"seconds":359.531}
+{"cells":4000,"atoms":51168,"failed":234,"reopened":359,"witnesses":50575,"queued_cells":9652,"seconds":359.531}
+{"reachable":143127,"unset":95162}

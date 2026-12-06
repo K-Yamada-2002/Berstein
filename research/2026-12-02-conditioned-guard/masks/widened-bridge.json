@@ -1,0 +1,18 @@
+{
+  "name": "widened-bridge",
+  "parts": 3,
+  "bytes": 6653952,
+  "adopted": 3885084,
+  "source": "bridge/bridge-wide-rounds.json.alive.bin",
+  "known_mask_sha256": "fa74212bfdfa77ec212a1b830a833cea4c225c07de22b21e5b51342cbb3c9df9",
+  "graph_sha256": "f4189b1714c2c71954e1dfdc2aaee3db900fda34913a22399078869c48f4afed",
+  "mask_sha256": "d9822dad5f1d324a3e57fe8561c0f26ade5fc42798de1d02f3a51b5c82618df0",
+  "relative_bins": [
+    -180,
+    180
+  ],
+  "states": 24,
+  "atoms": 32,
+  "encoding": "lzma/packs-little/xor-optional",
+  "status": "provisional_not_closed"
+}

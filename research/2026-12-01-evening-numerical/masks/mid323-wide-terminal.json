@@ -1,0 +1,18 @@
+{
+  "name": "mid323-wide-terminal",
+  "parts": 5,
+  "bytes": 3742848,
+  "adopted": 2301304,
+  "source": "mid323/wide.json.search.alive.bin",
+  "known_mask_sha256": "470d69894f336f7d88ff02baa9230b5577a795cd09c88785d1aafca1c686e743",
+  "graph_sha256": "70065f9cccde5f2791f73517c0150225bfceaa133218a37fd767bc6b14422bf2",
+  "mask_sha256": "71c30fdba2ba1f3a7af31ba4f3975f77a7f6be0946ed00a72c0c6274544d5a16",
+  "relative_bins": [
+    -180,
+    180
+  ],
+  "states": 18,
+  "atoms": 32,
+  "encoding": "lzma/packs-little/xor-optional",
+  "status": "provisional_not_closed"
+}

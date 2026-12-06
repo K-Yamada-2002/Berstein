@@ -1,0 +1,5 @@
+{"states": 32, "appends": 1056, "switched": 56, "move_pairs": 3089, "width": 190}
+{"states": 32, "appends": 1648, "switched": 482, "move_pairs": 3089, "width": 190}
+{"old": 1056, "new": 592, "total": 1648, "possible_internal_switch": 1472, "common_live": ["11", "12", "13", "21", "22", "23", "31", "32"], "ambient_outgoing": 16, "proof_interval": false}
+316538de1dbc152c6ae370b8138aece4e3ee23781e98cf4eb4b95b692f948c37  fixed.dat
+f74babdae48c39bf8133444ca180df4a6e8d6d306349885f349f8c0246877529  fused.dat

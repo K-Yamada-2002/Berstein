@@ -1,0 +1,3 @@
+{"status":"binary_sum_exclusion_only","interval":["4120021/1000000","2060013/500000"],"nodes":133,"depth":10}
+{"status":"binary_sum_exclusion_only","interval":["2059999769/500000000","205999977/50000000"],"nodes":333,"depth":17}
+{"status":"binary_sum_exclusion_only","interval":["82401/20000","41201/10000"],"nodes":85,"depth":8}

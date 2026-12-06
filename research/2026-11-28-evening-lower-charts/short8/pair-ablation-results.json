@@ -1,0 +1,20 @@
+[
+  {
+    "geometry": 1984,
+    "base_failed": 50,
+    "expanded_failed": 50,
+    "real_rescues": []
+  },
+  {
+    "geometry": 319,
+    "base_failed": 10,
+    "expanded_failed": 10,
+    "real_rescues": []
+  },
+  {
+    "geometry": 1193,
+    "base_failed": 9,
+    "expanded_failed": 9,
+    "real_rescues": []
+  }
+]

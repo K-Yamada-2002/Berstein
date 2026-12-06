@@ -1,0 +1,499 @@
+{
+  "preparation_utc": "2026-11-28 12:51",
+  "first_measured_compute_utc": "2026-11-28 12:54:24",
+  "first_short8_pass_seconds": 420.763,
+  "core_research_resumed_utc": "2026-11-28 13:04",
+  "wall_capture_utc": "2026-11-28T14:20:10+00:00",
+  "notes": "Wall times are actual and overlapping; do not sum. A 13:01\u201313:04 recovery/tool-access interval was not counted as productive computation. Remote packaging is separate.",
+  "processes": {
+    "short8_cached": {
+      "process_times": [
+        "Sat Nov 28 13:06:20 UTC 2026"
+      ],
+      "closed_family_found": false,
+      "limit": true,
+      "rounds": [
+        {
+          "round": 0,
+          "alive": 14048912,
+          "removed": 158034,
+          "cached_cells": 0,
+          "seconds": 475.439
+        },
+        {
+          "round": 1,
+          "alive": 13933118,
+          "removed": 115794,
+          "cached_cells": 322675,
+          "seconds": 736.665
+        },
+        {
+          "round": 2,
+          "alive": 13850778,
+          "removed": 82340,
+          "cached_cells": 361546,
+          "seconds": 954.145
+        },
+        {
+          "round": 3,
+          "alive": 13802798,
+          "removed": 47980,
+          "cached_cells": 378132,
+          "seconds": 1158.63
+        },
+        {
+          "round": 4,
+          "alive": 13774405,
+          "removed": 28393,
+          "cached_cells": 410921,
+          "seconds": 1328.3
+        },
+        {
+          "round": 5,
+          "alive": 13755737,
+          "removed": 18668,
+          "cached_cells": 441379,
+          "seconds": 1471.33
+        },
+        {
+          "round": 6,
+          "alive": 13740372,
+          "removed": 15365,
+          "cached_cells": 437648,
+          "seconds": 1617.82
+        },
+        {
+          "round": 7,
+          "alive": 13725857,
+          "removed": 14515,
+          "cached_cells": 438267,
+          "seconds": 1759.78
+        },
+        {
+          "round": 8,
+          "alive": 13713269,
+          "removed": 12588,
+          "cached_cells": 440444,
+          "seconds": 1906.16
+        },
+        {
+          "round": 9,
+          "alive": 13702832,
+          "removed": 10437,
+          "cached_cells": 440831,
+          "seconds": 2064.28
+        },
+        {
+          "round": 10,
+          "alive": 13691302,
+          "removed": 11530,
+          "cached_cells": 434293,
+          "seconds": 2226.31
+        },
+        {
+          "round": 11,
+          "alive": 13680445,
+          "removed": 10857,
+          "cached_cells": 448380,
+          "seconds": 2377.96
+        },
+        {
+          "round": 12,
+          "alive": 13673281,
+          "removed": 7164,
+          "cached_cells": 472125,
+          "seconds": 2495.22
+        },
+        {
+          "round": 13,
+          "alive": 13666953,
+          "removed": 6328,
+          "cached_cells": 512973,
+          "seconds": 2587.84
+        },
+        {
+          "round": 14,
+          "alive": 13660113,
+          "removed": 6840,
+          "cached_cells": 515256,
+          "seconds": 2671.93
+        },
+        {
+          "round": 15,
+          "alive": 13654244,
+          "removed": 5869,
+          "cached_cells": 510768,
+          "seconds": 2753.83
+        },
+        {
+          "round": 16,
+          "alive": 13647236,
+          "removed": 7008,
+          "cached_cells": 513780,
+          "seconds": 2838.98
+        },
+        {
+          "round": 17,
+          "alive": 13637352,
+          "removed": 9884,
+          "cached_cells": 487266,
+          "seconds": 2957.35
+        },
+        {
+          "round": 18,
+          "alive": 13624982,
+          "removed": 12370,
+          "cached_cells": 476806,
+          "seconds": 3081.86
+        },
+        {
+          "round": 19,
+          "alive": 13610421,
+          "removed": 14561,
+          "cached_cells": 447445,
+          "seconds": 3243.28
+        },
+        {
+          "round": 20,
+          "alive": 13593961,
+          "removed": 16460,
+          "cached_cells": 410535,
+          "seconds": 3417.73
+        },
+        {
+          "round": 21,
+          "alive": 13576441,
+          "removed": 17520,
+          "cached_cells": 421270,
+          "seconds": 3572.92
+        },
+        {
+          "round": 22,
+          "alive": 13562203,
+          "removed": 14238,
+          "cached_cells": 410555,
+          "seconds": 3744.39
+        },
+        {
+          "round": 23,
+          "alive": 13551857,
+          "removed": 10346,
+          "cached_cells": 437244,
+          "seconds": 3897.31
+        },
+        {
+          "round": 24,
+          "alive": 13542627,
+          "removed": 9230,
+          "cached_cells": 481177,
+          "seconds": 4008.28
+        },
+        {
+          "round": 25,
+          "alive": 13533638,
+          "removed": 8989,
+          "cached_cells": 492001,
+          "seconds": 4103.07
+        },
+        {
+          "round": 26,
+          "alive": 13522973,
+          "removed": 10665,
+          "cached_cells": 422869,
+          "seconds": 4262.09
+        },
+        {
+          "round": 27,
+          "alive": 13510709,
+          "removed": 12264,
+          "cached_cells": 435554,
+          "seconds": 4409.8
+        }
+      ],
+      "archival_checkpoint": {
+        "file": "cached-pass.alive.bin",
+        "sha256": "7f6d43c3bd9261ffd0ceb6298636e0993b1e41f3f7dc41bb75d65b74b3ff055a"
+      }
+    },
+    "short5_matched": {
+      "process_times": [
+        "Sat Nov 28 13:09:49 UTC 2026"
+      ],
+      "closed_family_found": false,
+      "limit": true,
+      "rounds": [
+        {
+          "round": 0,
+          "alive": 6092314,
+          "removed": 88073,
+          "cached_cells": 0,
+          "seconds": 439.755
+        },
+        {
+          "round": 1,
+          "alive": 6044312,
+          "removed": 48002,
+          "cached_cells": 63365,
+          "seconds": 742.419
+        },
+        {
+          "round": 2,
+          "alive": 6004346,
+          "removed": 39966,
+          "cached_cells": 84560,
+          "seconds": 1017.37
+        },
+        {
+          "round": 3,
+          "alive": 5960053,
+          "removed": 44293,
+          "cached_cells": 78913,
+          "seconds": 1320.72
+        },
+        {
+          "round": 4,
+          "alive": 5916655,
+          "removed": 43398,
+          "cached_cells": 65819,
+          "seconds": 1687.75
+        },
+        {
+          "round": 5,
+          "alive": 5873048,
+          "removed": 43607,
+          "cached_cells": 63270,
+          "seconds": 2113.92
+        },
+        {
+          "round": 6,
+          "alive": 5826869,
+          "removed": 46179,
+          "cached_cells": 50830,
+          "seconds": 2579.47
+        }
+      ],
+      "archival_checkpoint": {
+        "file": "matched.alive.bin",
+        "sha256": "66573e265a862d5f7474aadd7a334d5ff4c0d4741be6f25f5c374fd20e9c6eb3"
+      }
+    },
+    "next_short5_frozen": {
+      "process_times": [
+        "Sat Nov 28 13:37:14 UTC 2026",
+        "Sat Nov 28 13:45:59 UTC 2026"
+      ],
+      "closed_family_found": false,
+      "limit": false,
+      "rounds": [
+        {
+          "round": 0,
+          "alive": 0,
+          "removed": 7944176,
+          "cached_cells": 0,
+          "seconds": 523.197
+        }
+      ],
+      "archival_checkpoint": {
+        "file": "freeze-pass.alive.bin",
+        "sha256": "b88148133ea0b10425dad97f6049f908791fa4eb01341a205854a1d7081cea05"
+      }
+    },
+    "no131": {
+      "process_times": [
+        "Sat Nov 28 13:43:52 UTC 2026",
+        "Sat Nov 28 14:13:08 UTC 2026"
+      ],
+      "closed_family_found": false,
+      "limit": true,
+      "rounds": [
+        {
+          "round": 0,
+          "alive": 5171962,
+          "removed": 258814,
+          "cached_cells": 0,
+          "seconds": 558.524
+        },
+        {
+          "round": 1,
+          "alive": 5009638,
+          "removed": 162324,
+          "cached_cells": 923,
+          "seconds": 1157.05
+        },
+        {
+          "round": 2,
+          "alive": 4830267,
+          "removed": 179371,
+          "cached_cells": 1577,
+          "seconds": 1754.77
+        }
+      ],
+      "archival_checkpoint": {
+        "file": "short-first.alive.bin",
+        "sha256": "b11cc76bb5343cdae38aac55164435e204ab224f7fb04ff2a955a0ddbb7b4c94"
+      }
+    },
+    "only131": {
+      "process_times": [
+        "Sat Nov 28 13:47:12 UTC 2026",
+        "Sat Nov 28 14:13:38 UTC 2026"
+      ],
+      "closed_family_found": false,
+      "limit": true,
+      "rounds": [
+        {
+          "round": 0,
+          "alive": 2184220,
+          "removed": 69805,
+          "cached_cells": 0,
+          "seconds": 284.796
+        },
+        {
+          "round": 1,
+          "alive": 2131037,
+          "removed": 53183,
+          "cached_cells": 260,
+          "seconds": 588.081
+        },
+        {
+          "round": 2,
+          "alive": 2064985,
+          "removed": 66052,
+          "cached_cells": 948,
+          "seconds": 906.754
+        },
+        {
+          "round": 3,
+          "alive": 1989926,
+          "removed": 75059,
+          "cached_cells": 325,
+          "seconds": 1210.91
+        },
+        {
+          "round": 4,
+          "alive": 1878596,
+          "removed": 111330,
+          "cached_cells": 194,
+          "seconds": 1585.37
+        }
+      ],
+      "archival_checkpoint": {
+        "file": "trial.alive.bin",
+        "sha256": "f80fb1e7845f9b933c5b1f5761fe5fe25147429af7095ed0e487832fe0015275"
+      }
+    },
+    "near41": {
+      "process_times": [
+        "Sat Nov 28 13:47:12 UTC 2026",
+        "Sat Nov 28 14:13:32 UTC 2026"
+      ],
+      "closed_family_found": false,
+      "limit": true,
+      "rounds": [
+        {
+          "round": 0,
+          "alive": 2064293,
+          "removed": 189732,
+          "cached_cells": 0,
+          "seconds": 158.316
+        },
+        {
+          "round": 1,
+          "alive": 1909249,
+          "removed": 155044,
+          "cached_cells": 100,
+          "seconds": 335.741
+        },
+        {
+          "round": 2,
+          "alive": 1758829,
+          "removed": 150420,
+          "cached_cells": 115,
+          "seconds": 552.232
+        },
+        {
+          "round": 3,
+          "alive": 1568633,
+          "removed": 190196,
+          "cached_cells": 39,
+          "seconds": 819.115
+        },
+        {
+          "round": 4,
+          "alive": 1325527,
+          "removed": 243106,
+          "cached_cells": 28,
+          "seconds": 1114.72
+        },
+        {
+          "round": 5,
+          "alive": 996388,
+          "removed": 329139,
+          "cached_cells": 0,
+          "seconds": 1579.39
+        }
+      ],
+      "archival_checkpoint": {
+        "file": "trial.alive.bin",
+        "sha256": "03fff8d6b7ca562ea257c8842cf86bc7a53dddf413eb3632006be3dbf57b19ef"
+      }
+    },
+    "near41_rebased": {
+      "process_times": [
+        "Sat Nov 28 13:55:52 UTC 2026",
+        "Sat Nov 28 14:00:57 UTC 2026"
+      ],
+      "closed_family_found": false,
+      "limit": true,
+      "rounds": [
+        {
+          "round": 0,
+          "alive": 2135130,
+          "removed": 302403,
+          "cached_cells": 0,
+          "seconds": 95.8711
+        },
+        {
+          "round": 1,
+          "alive": 1921390,
+          "removed": 213740,
+          "cached_cells": 18,
+          "seconds": 194.384
+        },
+        {
+          "round": 2,
+          "alive": 1696683,
+          "removed": 224707,
+          "cached_cells": 5,
+          "seconds": 304.466
+        }
+      ],
+      "archival_checkpoint": {
+        "file": "rebase-trial.alive.bin",
+        "sha256": "5ee51eece9004a92b687a379576c5dbc7713c4a4a95c95283dcd1a503e13d9bc"
+      }
+    },
+    "near41_frozen": {
+      "process_times": [
+        "Sat Nov 28 13:52:50 UTC 2026",
+        "5d1ef29a8d9d05afc8c8a7e17d69ab453b83bdfe811c9b39176a661a166f2cf3  alt-input.bin",
+        "Sat Nov 28 13:54:56 UTC 2026"
+      ],
+      "closed_family_found": false,
+      "limit": false,
+      "rounds": [
+        {
+          "round": 0,
+          "alive": 0,
+          "removed": 1909249,
+          "cached_cells": 0,
+          "seconds": 126.224
+        }
+      ],
+      "archival_checkpoint": {
+        "file": "many-pass.alive.bin",
+        "sha256": "8854b231f66f2aa5bb8697aa997787568691a716491eb35b5b65564254ee9961"
+      }
+    }
+  }
+}

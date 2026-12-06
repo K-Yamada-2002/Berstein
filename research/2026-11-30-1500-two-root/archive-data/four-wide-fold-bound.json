@@ -1,0 +1,10 @@
+{
+  "name": "four-wide-fold-bound",
+  "byte_count": 10944000,
+  "adopted": 8134334,
+  "mask_sha256": "70e2cdb76ec355cf248a113f06aad37c7ae9b03269593e22b6bf5e04dd9bf1cd",
+  "graph_sha256": "3fa4b93cf3d6e8de020995ba812d9fdade0f8b1b59eb5e631071d603c2c80b4d",
+  "parts": 6,
+  "info": "matched root binding snapshot recorded before stopping",
+  "status": "provisional_not_closed"
+}

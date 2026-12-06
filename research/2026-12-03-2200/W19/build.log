@@ -1,0 +1,2 @@
+{"mode": "split", "old_states": 60, "states": 92, "extra_bans": ["2312121311131212132"], "kept": 33268, "dropped": 462, "destination_suppressed": 0, "ambiguous": 32, "sizes": {"1": 28, "2": 32, "3": 0, "4": 0, "5": 0, "6": 0, "7": 0}}
+{"mode": "split", "states": 92, "reachable": 100, "moves": 33268, "checked": 46920, "passed": true}

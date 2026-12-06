@@ -1,0 +1,3 @@
+{"pass_no": 0, "records": 549, "cells": 276, "parent_atoms": 5770, "failed": 3, "sha": "4ce057bfe075df30bcd7d5448cd041c6b6a5123f103f5dd5d102fe484f7f9dfe", "geometry": "{\"records\": 549, \"components\": 1, \"gaps\": []}", "secs": 55.09589202300003}
+{"pass_no": 1, "records": 549, "cells": 276, "parent_atoms": 5767, "failed": 2, "sha": "d10c134681b24ef9eb02afb0841d74e406226d52b1f89ceb0457820d3a44c1cd", "geometry": "{\"records\": 549, \"components\": 1, \"gaps\": []}", "secs": 108.36832748400002}
+{"pass_no": 2, "records": 549, "cells": 276, "parent_atoms": 5765, "failed": 0, "sha": "ac095c932b8da037d48e8f39ff37ceb34260f47668cdd2701ad4f5c27107022d", "geometry": "{\"records\": 549, \"components\": 1, \"gaps\": []}", "secs": 192.11416061799991}

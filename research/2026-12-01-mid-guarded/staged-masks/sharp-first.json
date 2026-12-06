@@ -1,0 +1,18 @@
+{
+  "name": "sharp-first",
+  "parts": 5,
+  "bytes": 32371200,
+  "adopted": 23537285,
+  "source": "p44/sharp-r0-held.bin",
+  "known_mask_sha256": "fa8261bc0b8f3a305010db584f4acea02e12716bbc811fd9fb264985a837a63f",
+  "graph_sha256": "ef4bdc58b26bb243cd2be8f7483025f9bd2b1a323e7ab0aa814c6cb5b56d6a38",
+  "mask_sha256": "18bcaa73e4b64622bb55bd3388e737d967ac56b66032fe48cb68e77a8075e1a5",
+  "relative_bins": [
+    -140,
+    140
+  ],
+  "states": 60,
+  "atoms": 32,
+  "encoding": "lzma/packs-little/xor-optional",
+  "status": "provisional_not_closed"
+}

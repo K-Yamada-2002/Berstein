@@ -1,0 +1,18 @@
+{
+  "name": "bridge-terminal",
+  "parts": 10,
+  "bytes": 3889152,
+  "adopted": 2331881,
+  "source": "bridge/warm.json.alive.bin",
+  "known_mask_sha256": "808fdc54edc3c34315b5aca9ff97d24f5a203d2106bdf3935e3586305bf77c32",
+  "graph_sha256": "b56ca8a5348749f600eaa25aac733d07e3c3ca9c9a30ca842f5cf6e4ebcc4801",
+  "mask_sha256": "82ac8ff5477e236d2ea5f9fb9c67659f9756527ccb24a74c8f8ec5d0bd644aab",
+  "relative_bins": [
+    -105,
+    105
+  ],
+  "states": 24,
+  "atoms": 32,
+  "encoding": "lzma/packs-little/xor-optional",
+  "status": "provisional_not_closed"
+}

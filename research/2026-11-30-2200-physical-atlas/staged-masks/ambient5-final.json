@@ -1,0 +1,10 @@
+{
+  "name": "ambient5-final",
+  "byte_count": 28090368,
+  "adopted": 15176501,
+  "mask_sha256": "f3a511b772e8cb03855c38653613971252bb2a4dfdeddacf403dfb23d05e97b2",
+  "graph_sha256": "4dd35554e750463dc7b007516052c90f183340ff81bf8b360ba47395aaf1db2f",
+  "parts": 20,
+  "status": "provisional_not_closed",
+  "info": "Five matched warm passes after exact ambient-child trimming; not closed"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "mid323-controls",
+  "parts": 2,
+  "bytes": 2187648,
+  "adopted": 1860942,
+  "source": "archive/numerical/masks/mid323-controls.raw",
+  "known_mask_sha256": null,
+  "graph_sha256": "235bceb57205723712d9931aabebb877cbe142fa85ede9ce967f038cdd527277",
+  "mask_sha256": "eeff859e4d0d903e48aef7207783066d0d0b059ed3e2e1523933a1ccc5b49c21",
+  "relative_bins": [
+    -105,
+    105
+  ],
+  "states": 18,
+  "atoms": 32,
+  "encoding": "lzma/packs-little/xor-optional",
+  "status": "provisional_not_closed"
+}

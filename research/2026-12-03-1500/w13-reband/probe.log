@@ -1,0 +1,7 @@
+uncovered adopted row(s): geometry=2139 bin=-16 types=29,30,31, vertices=2544
+lost 22243800
+lost 22243801
+lost 22243802
+uncovered adopted row(s): geometry=2297 bin=-111 types=19, vertices=2257
+lost 23883001
+{"cells":2,"atoms":8,"failed":4,"reopened":0,"witnesses":0,"queued_cells":0,"seconds":0.835481}

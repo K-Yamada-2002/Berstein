@@ -1,0 +1,356 @@
+{
+  "source": "3d149dc34f94e67fee0bd2a9a51642a9ba8fd537",
+  "scope": "Individual geometry slices only; candidate families are not closed.",
+  "checks": [
+    {
+      "data": "eleven",
+      "mask_sha256": "8a6573c4192c16d254a53d41c1d2cc8ad1bd8105c928fa6e175ed0d73cb9617a",
+      "geometry": 74,
+      "transcript": [
+        "uncovered adopted row(s): geometry=74 bin=97 types=19, vertices=515",
+        "uncovered adopted row(s): geometry=74 bin=138 types=2,3, vertices=516",
+        {
+          "geometry_finished": 74,
+          "rows": 6656,
+          "vertices": 140008,
+          "pair_tests": 949960,
+          "failures": 2,
+          "seconds": 1.21037
+        },
+        {
+          "passed": false,
+          "geometry_range": [
+            74,
+            75
+          ],
+          "adopted_rows": 6656,
+          "adopted_cells": 281,
+          "child_vertices": 140008,
+          "endpoint_tests": 2935882,
+          "pair_tests": 949960,
+          "certified_unions": 56195,
+          "failed_cells": 2
+        }
+      ]
+    },
+    {
+      "data": "eleven",
+      "mask_sha256": "8a6573c4192c16d254a53d41c1d2cc8ad1bd8105c928fa6e175ed0d73cb9617a",
+      "geometry": 244,
+      "transcript": [
+        {
+          "geometry_finished": 244,
+          "rows": 6695,
+          "vertices": 141788,
+          "pair_tests": 1050760,
+          "failures": 0,
+          "seconds": 1.4705
+        },
+        {
+          "passed": true,
+          "geometry_range": [
+            244,
+            245
+          ],
+          "adopted_rows": 6695,
+          "adopted_cells": 281,
+          "child_vertices": 141788,
+          "endpoint_tests": 3134791,
+          "pair_tests": 1050760,
+          "certified_unions": 58573,
+          "failed_cells": 0
+        }
+      ]
+    },
+    {
+      "data": "eleven",
+      "mask_sha256": "8a6573c4192c16d254a53d41c1d2cc8ad1bd8105c928fa6e175ed0d73cb9617a",
+      "geometry": 1128,
+      "transcript": [
+        "uncovered adopted row(s): geometry=1128 bin=140 types=24, vertices=441",
+        {
+          "geometry_finished": 1128,
+          "rows": 6538,
+          "vertices": 104281,
+          "pair_tests": 331496,
+          "failures": 1,
+          "seconds": 0.712772
+        },
+        {
+          "passed": false,
+          "geometry_range": [
+            1128,
+            1129
+          ],
+          "adopted_rows": 6538,
+          "adopted_cells": 281,
+          "child_vertices": 104281,
+          "endpoint_tests": 1602516,
+          "pair_tests": 331496,
+          "certified_unions": 45710,
+          "failed_cells": 1
+        }
+      ]
+    },
+    {
+      "data": "lift11",
+      "mask_sha256": "e86f918d92ac5098d2627065da5813ef43b09499b7e6583c937c0c744aebecbe",
+      "geometry": 276,
+      "transcript": [
+        "uncovered adopted row(s): geometry=276 bin=-87 types=1, vertices=547",
+        "uncovered adopted row(s): geometry=276 bin=-86 types=1, vertices=542",
+        "uncovered adopted row(s): geometry=276 bin=-85 types=1, vertices=537",
+        "uncovered adopted row(s): geometry=276 bin=-84 types=1, vertices=530",
+        "uncovered adopted row(s): geometry=276 bin=-45 types=1, vertices=517",
+        "uncovered adopted row(s): geometry=276 bin=-44 types=1, vertices=513",
+        "uncovered adopted row(s): geometry=276 bin=-43 types=1, vertices=510",
+        "uncovered adopted row(s): geometry=276 bin=-37 types=1, vertices=532",
+        "uncovered adopted row(s): geometry=276 bin=-36 types=1, vertices=536",
+        "uncovered adopted row(s): geometry=276 bin=35 types=1, vertices=533",
+        "uncovered adopted row(s): geometry=276 bin=36 types=1, vertices=541",
+        "uncovered adopted row(s): geometry=276 bin=42 types=1, vertices=539",
+        "uncovered adopted row(s): geometry=276 bin=43 types=1, vertices=537",
+        "uncovered adopted row(s): geometry=276 bin=44 types=1, vertices=537",
+        "uncovered adopted row(s): geometry=276 bin=74 types=2, vertices=546",
+        "uncovered adopted row(s): geometry=276 bin=75 types=2, vertices=545",
+        "uncovered adopted row(s): geometry=276 bin=83 types=1, vertices=550",
+        "uncovered adopted row(s): geometry=276 bin=84 types=1, vertices=538",
+        "uncovered adopted row(s): geometry=276 bin=85 types=1, vertices=535",
+        "uncovered adopted row(s): geometry=276 bin=86 types=1, vertices=544",
+        "uncovered adopted row(s): geometry=276 bin=92 types=5,6, vertices=542",
+        {
+          "geometry_finished": 276,
+          "rows": 6722,
+          "vertices": 150307,
+          "pair_tests": 2248902,
+          "failures": 21,
+          "seconds": 2.08243
+        },
+        {
+          "passed": false,
+          "geometry_range": [
+            276,
+            277
+          ],
+          "adopted_rows": 6722,
+          "adopted_cells": 281,
+          "child_vertices": 150307,
+          "endpoint_tests": 4370635,
+          "pair_tests": 2248902,
+          "certified_unions": 68342,
+          "failed_cells": 21
+        }
+      ]
+    },
+    {
+      "data": "lift11",
+      "mask_sha256": "e86f918d92ac5098d2627065da5813ef43b09499b7e6583c937c0c744aebecbe",
+      "geometry": 752,
+      "transcript": [
+        "uncovered adopted row(s): geometry=752 bin=-87 types=1, vertices=510",
+        "uncovered adopted row(s): geometry=752 bin=-86 types=1, vertices=504",
+        "uncovered adopted row(s): geometry=752 bin=-85 types=1, vertices=502",
+        "uncovered adopted row(s): geometry=752 bin=-84 types=1, vertices=502",
+        "uncovered adopted row(s): geometry=752 bin=-45 types=1, vertices=464",
+        "uncovered adopted row(s): geometry=752 bin=-44 types=1, vertices=461",
+        "uncovered adopted row(s): geometry=752 bin=-43 types=1, vertices=460",
+        "uncovered adopted row(s): geometry=752 bin=-37 types=1, vertices=501",
+        "uncovered adopted row(s): geometry=752 bin=-36 types=1, vertices=487",
+        "uncovered adopted row(s): geometry=752 bin=35 types=1, vertices=501",
+        "uncovered adopted row(s): geometry=752 bin=36 types=1, vertices=510",
+        "uncovered adopted row(s): geometry=752 bin=42 types=1, vertices=488",
+        "uncovered adopted row(s): geometry=752 bin=43 types=1, vertices=496",
+        "uncovered adopted row(s): geometry=752 bin=44 types=1, vertices=506",
+        "uncovered adopted row(s): geometry=752 bin=65 types=14,15, vertices=512",
+        "uncovered adopted row(s): geometry=752 bin=66 types=14,15, vertices=504",
+        "uncovered adopted row(s): geometry=752 bin=67 types=14,15, vertices=503",
+        "uncovered adopted row(s): geometry=752 bin=83 types=1, vertices=522",
+        "uncovered adopted row(s): geometry=752 bin=84 types=1, vertices=513",
+        "uncovered adopted row(s): geometry=752 bin=85 types=1, vertices=509",
+        "uncovered adopted row(s): geometry=752 bin=86 types=1, vertices=514",
+        "uncovered adopted row(s): geometry=752 bin=94 types=5,6, vertices=527",
+        "uncovered adopted row(s): geometry=752 bin=95 types=5,6, vertices=527",
+        {
+          "geometry_finished": 752,
+          "rows": 6503,
+          "vertices": 140025,
+          "pair_tests": 2049944,
+          "failures": 23,
+          "seconds": 1.73638
+        },
+        {
+          "passed": false,
+          "geometry_range": [
+            752,
+            753
+          ],
+          "adopted_rows": 6503,
+          "adopted_cells": 281,
+          "child_vertices": 140025,
+          "endpoint_tests": 3967136,
+          "pair_tests": 2049944,
+          "certified_unions": 64283,
+          "failed_cells": 23
+        }
+      ]
+    },
+    {
+      "data": "lift11",
+      "mask_sha256": "dd135cfe8e759f730805d242002a93107435e7680e007e0a1e38053ceb216a5d",
+      "geometry": 276,
+      "transcript": [
+        "uncovered adopted row(s): geometry=276 bin=-134 types=12, vertices=565",
+        "uncovered adopted row(s): geometry=276 bin=-89 types=4,5, vertices=573",
+        "uncovered adopted row(s): geometry=276 bin=-62 types=14,15, vertices=537",
+        "uncovered adopted row(s): geometry=276 bin=72 types=15,16, vertices=558",
+        {
+          "geometry_finished": 276,
+          "rows": 6669,
+          "vertices": 151736,
+          "pair_tests": 1399617,
+          "failures": 4,
+          "seconds": 1.37226
+        },
+        {
+          "passed": false,
+          "geometry_range": [
+            276,
+            277
+          ],
+          "adopted_rows": 6669,
+          "adopted_cells": 281,
+          "child_vertices": 151736,
+          "endpoint_tests": 3486548,
+          "pair_tests": 1399617,
+          "certified_unions": 63071,
+          "failed_cells": 4
+        }
+      ]
+    },
+    {
+      "data": "lift11",
+      "mask_sha256": "dd135cfe8e759f730805d242002a93107435e7680e007e0a1e38053ceb216a5d",
+      "geometry": 752,
+      "transcript": [
+        "uncovered adopted row(s): geometry=752 bin=-89 types=4,5, vertices=518",
+        "uncovered adopted row(s): geometry=752 bin=18 types=27,28,29, vertices=481",
+        {
+          "geometry_finished": 752,
+          "rows": 6449,
+          "vertices": 141336,
+          "pair_tests": 867791,
+          "failures": 2,
+          "seconds": 1.07741
+        },
+        {
+          "passed": false,
+          "geometry_range": [
+            752,
+            753
+          ],
+          "adopted_rows": 6449,
+          "adopted_cells": 281,
+          "child_vertices": 141336,
+          "endpoint_tests": 2668407,
+          "pair_tests": 867791,
+          "certified_unions": 58760,
+          "failed_cells": 2
+        }
+      ]
+    },
+    {
+      "data": "eleven",
+      "mask_sha256": "03005c9ca7943a3f9c8464930cb609618537fdd1b3254e8dbf4d45ba5d4be00b",
+      "geometry": 74,
+      "transcript": [
+        {
+          "geometry_finished": 74,
+          "rows": 6633,
+          "vertices": 140950,
+          "pair_tests": 767240,
+          "failures": 0,
+          "seconds": 1.19619
+        },
+        {
+          "passed": true,
+          "geometry_range": [
+            74,
+            75
+          ],
+          "adopted_rows": 6633,
+          "adopted_cells": 281,
+          "child_vertices": 140950,
+          "endpoint_tests": 2690883,
+          "pair_tests": 767240,
+          "certified_unions": 55408,
+          "failed_cells": 0
+        }
+      ]
+    },
+    {
+      "data": "eleven",
+      "mask_sha256": "03005c9ca7943a3f9c8464930cb609618537fdd1b3254e8dbf4d45ba5d4be00b",
+      "geometry": 244,
+      "transcript": [
+        {
+          "geometry_finished": 244,
+          "rows": 6680,
+          "vertices": 142694,
+          "pair_tests": 1068655,
+          "failures": 0,
+          "seconds": 1.46482
+        },
+        {
+          "passed": true,
+          "geometry_range": [
+            244,
+            245
+          ],
+          "adopted_rows": 6680,
+          "adopted_cells": 281,
+          "child_vertices": 142694,
+          "endpoint_tests": 3168849,
+          "pair_tests": 1068655,
+          "certified_unions": 58606,
+          "failed_cells": 0
+        }
+      ]
+    },
+    {
+      "data": "eleven",
+      "mask_sha256": "03005c9ca7943a3f9c8464930cb609618537fdd1b3254e8dbf4d45ba5d4be00b",
+      "geometry": 1128,
+      "transcript": [
+        {
+          "geometry_finished": 1128,
+          "rows": 6520,
+          "vertices": 104979,
+          "pair_tests": 283480,
+          "failures": 0,
+          "seconds": 0.708835
+        },
+        {
+          "passed": true,
+          "geometry_range": [
+            1128,
+            1129
+          ],
+          "adopted_rows": 6520,
+          "adopted_cells": 281,
+          "child_vertices": 104979,
+          "endpoint_tests": 1554007,
+          "pair_tests": 283480,
+          "certified_unions": 45487,
+          "failed_cells": 0
+        }
+      ]
+    }
+  ],
+  "ground_guards": {
+    "guard-13321_12211.log": "{\n  rule: '313,12131213121',\n  root: [ '13321', '12211' ],\n  rawRadius: 16,\n  rationalBound: '4471970000000000',\n  nodes: 23561378,\n  tested: 3257266\n}\n",
+    "guard-13322_12211.log": "{\n  rule: '313,12131213121',\n  root: [ '13322', '12211' ],\n  rawRadius: 16,\n  rationalBound: '4471970000000000',\n  nodes: 23561631,\n  tested: 3257305\n}\n",
+    "guard-1332_1221.log": "{\n  rule: '313,12131213121',\n  root: [ '1332', '1221' ],\n  rawRadius: 16,\n  rationalBound: '4471970000000000',\n  nodes: 23561646,\n  tested: 3257305\n}\n",
+    "guard-13331_12211.log": "{\n  rule: '313,12131213121',\n  root: [ '13331', '12211' ],\n  rawRadius: 16,\n  rationalBound: '4471970000000000',\n  nodes: 20426890,\n  tested: 2754419\n}\n",
+    "guard-1333_1221.log": "{\n  rule: '313,12131213121',\n  root: [ '1333', '1221' ],\n  rawRadius: 16,\n  rationalBound: '4471970000000000',\n  nodes: 22478264,\n  tested: 3083506\n}\n"
+  }
+}

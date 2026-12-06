@@ -1,0 +1,413 @@
+{
+  "wake": "2026-12-04T06:00:00Z",
+  "start": "2026-12-04T06:05:40+00:00",
+  "recorded": "2026-12-04T07:29:56.273200+00:00",
+  "elapsed_seconds": 5056.3,
+  "cases": {
+    "x5": {
+      "logs": {
+        "search.log": {
+          "date_lines": [
+            "Fri Dec  4 07:02:04 UTC 2026",
+            "Fri Dec  4 07:29:46 UTC 2026"
+          ],
+          "latest_stats": {
+            "cells": 620000,
+            "atoms": 4161974,
+            "failed": 585356,
+            "reopened": 545168,
+            "witnesses": 3017834,
+            "queued_cells": 121100,
+            "seconds": 1629.71
+          },
+          "reachable": {
+            "reachable": 3303948,
+            "unset": 414365
+          },
+          "real": "27m42.032s",
+          "user": "56m18.446s",
+          "sys": "0m11.687s",
+          "exit_status": 3
+        },
+        "search-initial.log": {
+          "date_lines": [
+            "Fri Dec  4 06:07:34 UTC 2026"
+          ],
+          "latest_stats": {
+            "cells": 303000,
+            "atoms": 2502089,
+            "failed": 188597,
+            "reopened": 177593,
+            "witnesses": 2130277,
+            "queued_cells": 93349,
+            "seconds": 2239.58
+          }
+        },
+        "search-midpoint-only.log": {
+          "date_lines": [
+            "Fri Dec  4 06:45:06 UTC 2026"
+          ],
+          "latest_stats": {
+            "cells": 422000,
+            "atoms": 3185884,
+            "failed": 337343,
+            "reopened": 312897,
+            "witnesses": 2526674,
+            "queued_cells": 102808,
+            "seconds": 983.764
+          }
+        }
+      },
+      "checkpoint": {
+        "cells": 620000,
+        "atoms": 4161974,
+        "fails": 585356,
+        "reopened": 545168,
+        "cached": 3017834,
+        "queued": 121100,
+        "roots": [
+          16900366,
+          16900367
+        ],
+        "bytes": 628519504
+      },
+      "candidate_exists": false,
+      "independent_final": false
+    },
+    "y5": {
+      "logs": {
+        "search.log": {
+          "date_lines": [
+            "Fri Dec  4 07:02:13 UTC 2026",
+            "Fri Dec  4 07:22:47 UTC 2026"
+          ],
+          "latest_stats": {
+            "cells": 360000,
+            "atoms": 2759183,
+            "failed": 138894,
+            "reopened": 134394,
+            "witnesses": 2481238,
+            "queued_cells": 95601,
+            "seconds": 1210.84
+          },
+          "reachable": {
+            "reachable": 2868880,
+            "unset": 431081
+          },
+          "real": "20m34.283s",
+          "user": "25m39.472s",
+          "sys": "0m6.560s",
+          "exit_status": 3
+        },
+        "search-initial.log": {
+          "date_lines": [
+            "Fri Dec  4 06:07:34 UTC 2026",
+            "Fri Dec  4 06:40:55 UTC 2026"
+          ],
+          "latest_stats": {
+            "cells": 255000,
+            "atoms": 2140976,
+            "failed": 62409,
+            "reopened": 59534,
+            "witnesses": 2016783,
+            "queued_cells": 92115,
+            "seconds": 1996.19
+          },
+          "real": "33m21.155s",
+          "user": "58m35.984s",
+          "sys": "0m5.207s",
+          "exit_status": 137
+        }
+      },
+      "checkpoint": {
+        "cells": 360000,
+        "atoms": 2759183,
+        "fails": 138894,
+        "reopened": 134394,
+        "cached": 2481238,
+        "queued": 95601,
+        "roots": [
+          22169678,
+          22169679
+        ],
+        "bytes": 532935368
+      },
+      "candidate_exists": false,
+      "independent_final": false
+    },
+    "x5tight": {
+      "logs": {
+        "search.log": {
+          "date_lines": [
+            "Fri Dec  4 06:08:14 UTC 2026"
+          ],
+          "latest_stats": {
+            "cells": 73000,
+            "atoms": 778187,
+            "failed": 30020,
+            "reopened": 28519,
+            "witnesses": 718021,
+            "queued_cells": 82918,
+            "seconds": 639.813
+          }
+        }
+      },
+      "checkpoint": {
+        "cells": 60040,
+        "atoms": 653255,
+        "fails": 20698,
+        "reopened": 17695,
+        "cached": 613745,
+        "queued": 77917,
+        "roots": [
+          16900366,
+          16900367
+        ],
+        "bytes": 177518960
+      },
+      "candidate_exists": false,
+      "independent_final": false
+    },
+    "two-root": {
+      "logs": {
+        "search.log": {
+          "date_lines": [
+            "Fri Dec  4 06:14:02 UTC 2026",
+            "Fri Dec  4 07:27:36 UTC 2026"
+          ],
+          "latest_stats": {
+            "cells": 380000,
+            "atoms": 2725834,
+            "failed": 163433,
+            "reopened": 192299,
+            "witnesses": 2367145,
+            "queued_cells": 87623,
+            "seconds": 4403.87
+          },
+          "reachable": {
+            "reachable": 2656347,
+            "unset": 365352
+          },
+          "real": "73m33.684s",
+          "user": "130m35.759s",
+          "sys": "0m10.466s",
+          "exit_status": 3
+        }
+      },
+      "checkpoint": {
+        "cells": 380000,
+        "atoms": 2725834,
+        "fails": 163433,
+        "reopened": 192299,
+        "cached": 2367145,
+        "queued": 87623,
+        "roots": [
+          12278468,
+          12278469,
+          12278470,
+          12278471,
+          12278472,
+          12278473,
+          12278474,
+          12278475,
+          12278476,
+          12278477,
+          12278478,
+          12278479,
+          12367484,
+          12367485,
+          12367486
+        ],
+        "bytes": 476574152
+      },
+      "candidate_exists": false,
+      "independent_final": false
+    },
+    "drop9": {
+      "logs": {
+        "search.log": {
+          "date_lines": [
+            "Fri Dec  4 06:09:33 UTC 2026"
+          ],
+          "latest_stats": {
+            "cells": 125000,
+            "atoms": 1262242,
+            "failed": 26811,
+            "reopened": 23573,
+            "witnesses": 1210714,
+            "queued_cells": 73622,
+            "seconds": 909.156
+          }
+        }
+      },
+      "checkpoint": {
+        "cells": 120072,
+        "atoms": 1222087,
+        "fails": 24118,
+        "reopened": 21203,
+        "cached": 1175717,
+        "queued": 73856,
+        "roots": [
+          12260494,
+          12260495
+        ],
+        "bytes": 252379288
+      },
+      "candidate_exists": false,
+      "independent_final": false
+    },
+    "short-two": {
+      "logs": {
+        "search.log": {
+          "date_lines": [
+            "Fri Dec  4 06:25:17 UTC 2026",
+            "Fri Dec  4 07:29:20 UTC 2026"
+          ],
+          "latest_stats": {
+            "cells": 180000,
+            "atoms": 1578874,
+            "failed": 232180,
+            "reopened": 369178,
+            "witnesses": 976669,
+            "queued_cells": 58756,
+            "seconds": 3840.49
+          },
+          "reachable": {
+            "reachable": 1104442,
+            "unset": 219932
+          },
+          "real": "64m3.279s",
+          "user": "122m52.254s",
+          "sys": "0m4.023s",
+          "exit_status": 3
+        }
+      },
+      "checkpoint": {
+        "cells": 180000,
+        "atoms": 1578874,
+        "fails": 232180,
+        "reopened": 369178,
+        "cached": 976669,
+        "queued": 58756,
+        "roots": [
+          1443117,
+          1443118,
+          1443119
+        ],
+        "bytes": 131524040
+      },
+      "candidate_exists": false,
+      "independent_final": false
+    },
+    "mid422": {
+      "logs": {
+        "search.log": {
+          "date_lines": [
+            "Fri Dec  4 06:33:00 UTC 2026",
+            "Fri Dec  4 07:28:02 UTC 2026"
+          ],
+          "latest_stats": {
+            "cells": 145000,
+            "atoms": 1352718,
+            "failed": 185873,
+            "reopened": 277549,
+            "witnesses": 888741,
+            "queued_cells": 51483,
+            "seconds": 3299.14
+          },
+          "reachable": {
+            "reachable": 1032406,
+            "unset": 219963
+          },
+          "real": "55m2.158s",
+          "user": "82m58.024s",
+          "sys": "0m2.701s",
+          "exit_status": 3
+        }
+      },
+      "checkpoint": {
+        "cells": 145000,
+        "atoms": 1352718,
+        "fails": 185873,
+        "reopened": 277549,
+        "cached": 888741,
+        "queued": 51483,
+        "roots": [
+          1711658,
+          1711659,
+          1711660,
+          1711661
+        ],
+        "bytes": 122270536
+      },
+      "candidate_exists": false,
+      "independent_final": false
+    },
+    "mid412-positive": {
+      "logs": {
+        "search.log": {
+          "date_lines": [
+            "Fri Dec  4 06:17:51 UTC 2026"
+          ],
+          "latest_stats": {
+            "cells": 33000,
+            "atoms": 408167,
+            "failed": 75729,
+            "reopened": 81958,
+            "witnesses": 250181,
+            "queued_cells": 14848,
+            "seconds": 265.699
+          }
+        }
+      },
+      "checkpoint": {
+        "cells": 30060,
+        "atoms": 379902,
+        "fails": 68657,
+        "reopened": 73577,
+        "cached": 237423,
+        "queued": 14241,
+        "roots": [
+          841268,
+          841269
+        ],
+        "bytes": 24251728
+      },
+      "candidate_exists": false,
+      "independent_final": false
+    },
+    "mid412-two": {
+      "logs": {
+        "search.log": {
+          "date_lines": [
+            "Fri Dec  4 06:18:05 UTC 2026"
+          ],
+          "latest_stats": {
+            "cells": 30000,
+            "atoms": 414998,
+            "failed": 66078,
+            "reopened": 66194,
+            "witnesses": 282557,
+            "queued_cells": 16062,
+            "seconds": 245.394
+          }
+        }
+      },
+      "checkpoint": {
+        "cells": 30055,
+        "atoms": 415710,
+        "fails": 66176,
+        "reopened": 66304,
+        "cached": 283059,
+        "queued": 16184,
+        "roots": [
+          967156,
+          967157
+        ],
+        "bytes": 31152296
+      },
+      "candidate_exists": false,
+      "independent_final": false
+    }
+  }
+}

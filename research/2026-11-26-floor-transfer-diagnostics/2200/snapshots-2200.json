@@ -1,0 +1,47 @@
+{
+  "eleven-split-local-audit": {
+    "mask_sha256": "5f5d6b0c33faf2d119092099a3c3cf86da1eff02a0fb8cbce1152d1e987a5d26",
+    "input_sha256": "bf26220068f175e30aee6c794483716a91c2953485a651520d4fedf2da6754ec",
+    "data_bytes": 10394752,
+    "alive": 7191662,
+    "artifact": "eleven-split-local-audit.mask.xz.b64",
+    "text_bytes": 98204,
+    "note": "frozen first new ratio-halving pass; evidence for the local subbox checks only"
+  },
+  "eleven-atomic": {
+    "mask_sha256": "c9586df427cbca83f31c518ead6fbb2ef9d1a3dc6c86a35d053a1daa72bd5384",
+    "input_sha256": "eaa6648d7b20318737691f1a1c307c8aaa495a29592028350633f59e24666c87",
+    "data_bytes": 10394752,
+    "alive": 7736034,
+    "artifact": "eleven-atomic.mask.xz.b64",
+    "text_bytes": 165451,
+    "note": "atomic type branch from the union of archived first-round seed covers"
+  },
+  "eleven-balanced": {
+    "mask_sha256": "f6cf752a91e0bf480dad725677b5487d2cb7d164f1e220ad3d8d6bfa9db00285",
+    "input_sha256": "4db2f6708b0c8f5aeb388dad63e810c10f21c2008a7cebf3c437ed6c0dc0e27c",
+    "data_bytes": 10394752,
+    "alive": 7192786,
+    "artifact": "eleven-balanced.mask.xz.b64",
+    "text_bytes": 97994,
+    "note": "1,547 extra continuant-balanced pairs; archived eleven seed unchanged"
+  },
+  "thirteen-nominal": {
+    "mask_sha256": "ae817f535c2b395ad8c260c4fa0ac21e3213d7ac5c1ebab1e6ad5afd0270d359",
+    "input_sha256": "b175e9ed2c23e566ff5d6cbf71d68bc67b5fa50d21115b61298de64099138d54",
+    "data_bytes": 12984448,
+    "alive": 8557451,
+    "artifact": "thirteen-nominal.mask.xz.b64",
+    "text_bytes": 113722,
+    "note": "nominal grammar lift, with exact witness-skipping cache"
+  },
+  "seventeen-nominal": {
+    "mask_sha256": "a60a369538e56f8edc026f0932bfbe72d7e8ac475c8634cf72ae308039ea691f",
+    "input_sha256": "e1c98a2b7e62450b8feb0d47139d96e0b8b435daf29260032cef2ab9fb6981d7",
+    "data_bytes": 19027072,
+    "alive": 13772394,
+    "artifact": "seventeen-nominal.mask.xz.b64",
+    "text_bytes": 45439,
+    "note": "nominal grammar lift, independently checked grammar and raw guard"
+  }
+}

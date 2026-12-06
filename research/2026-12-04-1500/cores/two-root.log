@@ -1,0 +1,6 @@
+{"stage":"start","cells":60102,"checked_atoms":661739,"recorded_survivors":640945}
+{"sweep":1,"dropped":360589,"remaining":280356,"roots_remaining":13}
+{"sweep":2,"dropped":234991,"remaining":45365,"roots_remaining":7}
+{"sweep":3,"dropped":43728,"remaining":1637,"roots_remaining":6}
+{"sweep":4,"dropped":1632,"remaining":5,"roots_remaining":0}
+{"sweep":5,"dropped":5,"remaining":0,"roots_remaining":0}

@@ -1,0 +1,56 @@
+{
+  "targets": [
+    [
+      3,
+      -62,
+      10,
+      true
+    ],
+    [
+      48,
+      61,
+      10,
+      true
+    ]
+  ],
+  "checks": [
+    [
+      3,
+      -62,
+      {
+        "passed": true,
+        "geometry_range": [
+          3,
+          4
+        ],
+        "adopted_rows": 1,
+        "adopted_cells": 1,
+        "child_vertices": 4348,
+        "endpoint_tests": 49303,
+        "pair_tests": 2449,
+        "certified_unions": 2167,
+        "failed_cells": 0
+      },
+      ""
+    ],
+    [
+      48,
+      61,
+      {
+        "passed": true,
+        "geometry_range": [
+          48,
+          49
+        ],
+        "adopted_rows": 1,
+        "adopted_cells": 1,
+        "child_vertices": 4347,
+        "endpoint_tests": 53348,
+        "pair_tests": 4635,
+        "certified_unions": 3904,
+        "failed_cells": 0
+      },
+      ""
+    ]
+  ]
+}

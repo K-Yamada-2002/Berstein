@@ -1,0 +1,96 @@
+{
+  "chart-435126": {
+    "dat": "9b3cc0d5764f5c5fb7f6073c34c8fd6a7f71c40376c4ae92681042544de41552",
+    "header": "FREIMAN_DYADIC_GRAPH_V1 42 475 -140 140 32 30299 0",
+    "masks": [
+      {
+        "name": "seed.bin",
+        "sha256": "c7241e2473f642911dab76b174b361024975a17f22fc970737d46f37acab3e4f",
+        "rows": 11855255,
+        "size": 15861888
+      },
+      {
+        "name": "midday.alive.bin",
+        "sha256": "d9ea08d10893a91b4c4eba1200fb4b7eb5182079f6625d2e22f361ea57d5dd8d",
+        "rows": 8962334,
+        "size": 15861888
+      },
+      {
+        "name": "recenter-next.alive.bin",
+        "sha256": "81582d82391033415bf0da3d0e3d9a331c46e6b31faeadeb32f39701d92b2a8a",
+        "rows": 11258841,
+        "size": 15861888
+      }
+    ]
+  },
+  "chart-43508-selective8": {
+    "dat": "06f5c2d4f0965f18fe55508abc4c358d9179e530ef3bcd3302a263f3dc76c2f8",
+    "header": "FREIMAN_DYADIC_GRAPH_V1 65 619 -140 140 32 51305 0",
+    "masks": [
+      {
+        "name": "quotient-seed.bin",
+        "sha256": "b22116e6811ed3264ba293a87edb3e5674347f487d6744b355bbba20320974bf",
+        "rows": 28491847,
+        "size": 37991200
+      },
+      {
+        "name": "quotient-next.alive.bin",
+        "sha256": "8b698ea553e9cf5fc4650ee275f164fd9b312d953fc37f2b13f717854c8a9c8a",
+        "rows": 27465251,
+        "size": 37991200
+      }
+    ]
+  },
+  "chart-surgery4375": {
+    "dat": "08e5d17013fcb9b6ddf398952111551b08db2ea2cf2af212ab43471c7efd8f82",
+    "header": "FREIMAN_DYADIC_GRAPH_V1 50 478 -140 140 32 30884 0",
+    "masks": [
+      {
+        "name": "candidate-seed.bin",
+        "sha256": "cf3742bd67b028c2b91eb777439eafe0f88d19247884a3a8150a1f6e60ecdad7",
+        "rows": 17284423,
+        "size": 22480000
+      },
+      {
+        "name": "surgery.alive.bin",
+        "sha256": "2d7e5abcc6cabfc5b7bd12741f59d6458062521b7981c6d8a8b2c595912e0fc8",
+        "rows": 16733693,
+        "size": 22480000
+      }
+    ]
+  },
+  "chart-surgery31213": {
+    "dat": "fea9ce9bcd7cdd9abe58051f5aba35eacf07ee5fceb4509c4cdbf1bde2cb3194",
+    "header": "FREIMAN_DYADIC_GRAPH_V1 30 373 -140 140 32 19967 0",
+    "masks": [
+      {
+        "name": "candidate-seed.bin",
+        "sha256": "8a78b41d11a7b6aee2a9e58488b546a7ff6a9b56f89d624d23359b464f8135c3",
+        "rows": 6197959,
+        "size": 8092800
+      },
+      {
+        "name": "trial.alive.bin",
+        "sha256": "5bf5c174fca2cd6ed353571c9952dbfad6f508ca8c45c8d30c62db9489d38770",
+        "rows": 6118500,
+        "size": 8092800
+      },
+      {
+        "name": "rebased-seed.bin",
+        "sha256": "eeca7b04c15500bfeefbc15864be714456f5341665af5559de378886359a4fee",
+        "rows": 7365194,
+        "size": 8092800
+      }
+    ]
+  },
+  "short-4": {
+    "dat": "8fb3a107542e3b04931443aba4de9ce3524009190fce984c25603f83c7bbf52d",
+    "header": "FREIMAN_DYADIC_GRAPH_V1 23 301 -140 140 32 14783 0",
+    "masks": []
+  },
+  "chart-buffered-two-threes": {
+    "dat": "cf6443dc1304a1484ee3116c25874103b1d9073986966f51eae8cffdc7468369",
+    "header": "FREIMAN_DYADIC_GRAPH_V1 14 193 -140 140 32 10247 0",
+    "masks": []
+  }
+}

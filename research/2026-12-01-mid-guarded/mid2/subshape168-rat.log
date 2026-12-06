@@ -1,0 +1,17 @@
+{"left_cut":0,"right_cut":0,"pass":true}
+{"left_cut":0,"right_cut":1,"pass":false}
+{"left_cut":0,"right_cut":2,"pass":false}
+{"left_cut":0,"right_cut":3,"pass":false}
+{"left_cut":1,"right_cut":0,"pass":true}
+{"left_cut":1,"right_cut":1,"pass":true}
+{"left_cut":1,"right_cut":2,"pass":false}
+{"left_cut":1,"right_cut":3,"pass":false}
+{"left_cut":2,"right_cut":0,"pass":true}
+{"left_cut":2,"right_cut":1,"pass":true}
+{"left_cut":2,"right_cut":2,"pass":false}
+{"left_cut":2,"right_cut":3,"pass":false}
+{"left_cut":3,"right_cut":0,"pass":true}
+{"left_cut":3,"right_cut":1,"pass":true}
+{"left_cut":3,"right_cut":2,"pass":true}
+{"left_cut":3,"right_cut":3,"pass":false}
+{"coarse":false,"pass_count":8,"total_cuts":16,"tightened":5336,"eligible":5728,"deps":20,"seconds":21.0875}

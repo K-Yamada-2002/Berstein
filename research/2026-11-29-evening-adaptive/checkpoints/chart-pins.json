@@ -1,0 +1,8 @@
+{
+  "alternate/b64.dat": "5116531cf64ec7f25e09fcc7b1646c009466768a12a2b21bffc8be075349b633",
+  "alternate/candidate.dat": "35f03528c28a1ebfefa8768bdbe76c950c69fb057f27f85914bddb6463da1624",
+  "alternate/fine.dat": "a972e13ab08e576c322e65d12f210a1fbdfc0827a3e75653754e1ecf8db2b1b4",
+  "mixed/candidate.dat": "2f0aa402b9d793d2bad0277d4c16909dccb8d8e7b53b5e84af3dd9051478d9e5",
+  "palindrome/candidate.dat": "1a459cbde6d2024db89516701a149f84f1a98c68e85ccebe5c90f98e0b3b8562",
+  "relax/candidate.dat": "c790df8afe7742e50b0ed845b2fe9825a75e89bb81a7408e4bdda2039267b4e5"
+}

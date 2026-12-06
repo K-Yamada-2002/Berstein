@@ -1,0 +1,17 @@
+{
+  "seventeen-late": {
+    "file": "seventeen-late.mask.xz.b64",
+    "sha256": "548f1a3b2542db2a75d64bad7c87296ee305d25fc680f1e98f1d46c8f566f5cc",
+    "input_sha256": "e1c98a2b7e62450b8feb0d47139d96e0b8b435daf29260032cef2ab9fb6981d7"
+  },
+  "seventeen-obstacle": {
+    "file": "seventeen-obstacle.mask.xz.b64",
+    "sha256": "99ab6c9ecd1d9ddb87cd25e7902d1bef7972f452c7f2469cd7427c8859bfd8de",
+    "input_sha256": "e1c98a2b7e62450b8feb0d47139d96e0b8b435daf29260032cef2ab9fb6981d7"
+  },
+  "eleven-atomic-balanced": {
+    "file": "eleven-atomic-balanced.mask.xz.b64",
+    "sha256": "a0e5ff07122e273c5a6b838f144e1d56556c581234e0296a3ecd277a959bb976",
+    "input_sha256": "8beb661b678ad2d1a08be9a541a5127cf03b9541bd30665414c67d7ba04f2b80"
+  }
+}

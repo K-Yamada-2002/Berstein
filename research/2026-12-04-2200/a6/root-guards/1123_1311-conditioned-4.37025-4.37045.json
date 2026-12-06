@@ -1,0 +1,159 @@
+{
+  "root": [
+    "1123",
+    "1311"
+  ],
+  "window": [
+    "17481/4000",
+    "87409/20000"
+  ],
+  "issues": [],
+  "visits": 249,
+  "passed": true,
+  "rows": [
+    {
+      "arm": "1123",
+      "offset": 1,
+      "result": "covered",
+      "visits": 1,
+      "disjoint": 0,
+      "guarded": 0,
+      "peak": "0"
+    },
+    {
+      "arm": "1123",
+      "offset": 2,
+      "result": "covered",
+      "visits": 1,
+      "disjoint": 0,
+      "guarded": 0,
+      "peak": "0"
+    },
+    {
+      "arm": "1123",
+      "offset": 3,
+      "result": "covered",
+      "visits": 1,
+      "disjoint": 0,
+      "guarded": 0,
+      "peak": "0"
+    },
+    {
+      "arm": "1123",
+      "offset": 4,
+      "result": "covered",
+      "visits": 1,
+      "disjoint": 0,
+      "guarded": 1,
+      "peak": "5972/1425"
+    },
+    {
+      "arm": "1123",
+      "offset": 5,
+      "result": "covered",
+      "visits": 4,
+      "disjoint": 0,
+      "guarded": 1,
+      "peak": "12469/3045"
+    },
+    {
+      "arm": "1123",
+      "offset": 6,
+      "result": "covered",
+      "visits": 13,
+      "disjoint": 2,
+      "guarded": 2,
+      "peak": "234851/55445"
+    },
+    {
+      "arm": "1123",
+      "offset": 7,
+      "result": "covered",
+      "visits": 40,
+      "disjoint": 3,
+      "guarded": 10,
+      "peak": "152487/34940"
+    },
+    {
+      "arm": "1123",
+      "offset": 8,
+      "result": "covered",
+      "visits": 110,
+      "disjoint": 4,
+      "guarded": 28,
+      "peak": "800571/183370"
+    },
+    {
+      "arm": "1311",
+      "offset": 1,
+      "result": "covered",
+      "visits": 1,
+      "disjoint": 0,
+      "guarded": 0,
+      "peak": "0"
+    },
+    {
+      "arm": "1311",
+      "offset": 2,
+      "result": "covered",
+      "visits": 4,
+      "disjoint": 2,
+      "guarded": 1,
+      "peak": "15721/3615"
+    },
+    {
+      "arm": "1311",
+      "offset": 3,
+      "result": "covered",
+      "visits": 1,
+      "disjoint": 0,
+      "guarded": 0,
+      "peak": "0"
+    },
+    {
+      "arm": "1311",
+      "offset": 4,
+      "result": "covered",
+      "visits": 1,
+      "disjoint": 0,
+      "guarded": 0,
+      "peak": "0"
+    },
+    {
+      "arm": "1311",
+      "offset": 5,
+      "result": "covered",
+      "visits": 4,
+      "disjoint": 2,
+      "guarded": 1,
+      "peak": "62521/14345"
+    },
+    {
+      "arm": "1311",
+      "offset": 6,
+      "result": "covered",
+      "visits": 7,
+      "disjoint": 2,
+      "guarded": 1,
+      "peak": "299731/73445"
+    },
+    {
+      "arm": "1311",
+      "offset": 7,
+      "result": "covered",
+      "visits": 15,
+      "disjoint": 2,
+      "guarded": 2,
+      "peak": "493498/116435"
+    },
+    {
+      "arm": "1311",
+      "offset": 8,
+      "result": "covered",
+      "visits": 45,
+      "disjoint": 2,
+      "guarded": 11,
+      "peak": "730699/167530"
+    }
+  ]
+}

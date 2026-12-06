@@ -1,0 +1,70 @@
+--- relative-cached.cpp
++++ relative-expand.cpp
+@@ -68,6 +68,8 @@
+  if(argc==7){assert(string(argv[3])=="--resume"&&string(argv[5])=="--round-limit");round_limit=stoi(argv[6]);assert(round_limit>0);}
+  ifstream in(argv[1]);string magic;int S,E,L,H,T,P,root;
+  in>>magic>>S>>E>>L>>H>>T>>P>>root;if(!in||magic!="FREIMAN_DYADIC_GRAPH_V1")return 2;
++ const bool expand=getenv("V1_EXPAND")!=nullptr;
++ if(expand&&(verification_only||round_limit!=1))throw runtime_error("Expansion is restricted to a single discovery pass");
+  int B=H-L+1,N=S*S*B;vector<I> bands(T),powers(B+1),width(S);
+  for(auto&v:bands)in>>v.l>>v.h;
+  vector<array<int,3>> pairs(P);for(auto&p:pairs)in>>p[0]>>p[1]>>p[2];
+@@ -175,9 +177,9 @@
+   }
+   next=alive;int removed=0;vector<int> changed;
+   auto check_cell=[&](int cell,int& removed,vector<int>& changed){
+-   bool any=false;for(int t=0;t<T;t++)any|=alive[cell*T+t];if(!any)return;
++   bool any=false;for(int t=0;t<T;t++)any|=alive[cell*T+t];if(!any&&!expand)return;
+    auto &proof=proofs[cell];
+-   if(cell!=root&&!proof.empty()){
++   if(!expand&&cell!=root&&!proof.empty()){
+     bool ok=true;
+     for(const auto &a:proof)if((coverage_bits(a.child,a.lo,a.hi)&a.bits)!=a.bits){ok=false;break;}
+     if(ok){kept.fetch_add(1,memory_order_relaxed);return;}
+@@ -232,7 +234,7 @@
+    }
+    bool did=false;
+    vector<int> choices;
+-   for(int t=0;t<T;t++)if(alive[cell*T+t]){
++   for(int t=0;t<T;t++)if(expand||alive[cell*T+t]){
+     bool covered=false;
+     for(int j=0;j<(int)components.size();j++){auto &c=components[j];
+       if(c.left<=band_indices[t].first&&band_indices[t].second<=c.right){
+@@ -241,15 +243,16 @@
+         break;
+       }
+     }
+-    if(!covered){next[cell*T+t]=0;removed++;did=true;}
++    if(!expand&&!covered){next[cell*T+t]=0;removed++;did=true;}
++    if(expand&&covered&&!alive[cell*T+t]){next[cell*T+t]=1;removed--;did=true;}
+    }
+    if(did)changed.push_back(cell);
+    vector<vector<int>> adj;
+-   if(cell==root||!choices.empty()){
++   if(!expand&&(cell==root||!choices.empty())){
+     adj.resize(vertices.size());
+     for(auto e:edges){adj[e.first].push_back(e.second);adj[e.second].push_back(e.first);}
+    }
+-   if(cell!=root&&!choices.empty()){
++   if(!expand&&cell!=root&&!choices.empty()){
+     sort(choices.begin(),choices.end());choices.erase(unique(choices.begin(),choices.end()),choices.end());
+     vector<uint8_t> selected(vertices.size());
+     for(int j:choices){
+@@ -266,7 +269,7 @@
+     }
+     if(proof.size()>128)proof.clear();
+    }
+-   if(cell==root){
++   if(!expand&&cell==root){
+     root_certificate="null";
+     for(int t=0;t<T;t++)if(next[cell*T+t]){
+      vector<int> pred(vertices.size(),-2);queue<int> bfs;
+@@ -326,7 +329,7 @@
+   for(int t=0;t<T;t++)cout<<(t?",":"")<<(int)alive[root*T+t];
+   cout<<"],\"cached_cells\":"<<kept.load()<<",\"seconds\":"<<chrono::duration<double>(chrono::steady_clock::now()-started).count()<<"}"<<endl;
+   if(verification_only&&removed){cerr<<"The supplied family is not closed: "<<removed<<" states failed.\n";return 1;}
+-  if(!removed||!total){closure_reached=!sampled&&total>0&&!removed;break;}
++  if(!removed||!total){closure_reached=!expand&&!sampled&&total>0&&!removed;break;}
+   if((round_limit&&round>=round_limit)||(!verification_only&&ifstream(string(argv[2])+".stop"))){round_limit_reached=true;break;}
+   work.erase(remove_if(work.begin(),work.end(),[&](int cell){
+       for(int t=0;t<T;t++)if(alive[cell*T+t])return false;

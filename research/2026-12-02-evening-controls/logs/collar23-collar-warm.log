@@ -1,0 +1,7 @@
+prepared relative geometry windows
+{"round":0,"alive":1336085,"removed":175467,"root_types":[1,1,1,0,0,0,1,1,1,1,1,1,1,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1,1,1],"cached_cells":0,"common_knot_cells":24687,"seconds":11.279}
+{"round":1,"alive":1242729,"removed":93356,"root_types":[1,1,1,0,0,0,1,1,1,1,1,1,1,0,0,0,0,0,0,0,1,1,1,1,1,1,0,0,1,1,1,1],"cached_cells":3863,"common_knot_cells":13033,"seconds":32.8948}
+{"round":2,"alive":1132787,"removed":109942,"root_types":[1,1,1,0,0,0,1,1,1,1,1,1,1,0,0,0,0,0,0,0,1,1,1,1,1,1,0,0,1,1,1,1],"cached_cells":1070,"common_knot_cells":5008,"seconds":67.94}
+{"round":3,"alive":976866,"removed":155921,"root_types":[0,0,1,0,0,0,0,1,1,1,0,1,0,0,0,0,0,0,0,0,1,1,1,1,1,1,0,0,1,1,1,1],"cached_cells":7,"common_knot_cells":1853,"seconds":121.616}
+{"round":4,"alive":784243,"removed":192623,"root_types":[0,0,1,0,0,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0,1,1,1,1,0,0,0,0,1,1],"cached_cells":0,"common_knot_cells":385,"seconds":200.752}
+{"round":5,"alive":551490,"removed":232753,"root_types":[0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,1,0,0,0,0,1,0],"cached_cells":13,"common_knot_cells":319,"seconds":311.29}

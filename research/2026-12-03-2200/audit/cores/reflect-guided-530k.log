@@ -1,0 +1,13 @@
+{"stage":"start","cells":530000,"checked_atoms":5164117,"recorded_survivors":5137634}
+{"sweep":1,"dropped":28049,"remaining":5109585,"roots_remaining":1}
+{"sweep":2,"dropped":540530,"remaining":4569055,"roots_remaining":1}
+{"sweep":3,"dropped":1491707,"remaining":3077348,"roots_remaining":1}
+{"sweep":4,"dropped":2109374,"remaining":967974,"roots_remaining":0}
+{"sweep":5,"dropped":776788,"remaining":191186,"roots_remaining":0}
+{"sweep":6,"dropped":183477,"remaining":7709,"roots_remaining":0}
+{"sweep":7,"dropped":7486,"remaining":223,"roots_remaining":0}
+{"sweep":8,"dropped":223,"remaining":0,"roots_remaining":0}
+
+real	0m0.605s
+user	0m0.461s
+sys	0m0.075s

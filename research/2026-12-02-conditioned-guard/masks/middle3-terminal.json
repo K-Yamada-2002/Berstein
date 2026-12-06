@@ -1,0 +1,18 @@
+{
+  "name": "middle3-terminal",
+  "parts": 3,
+  "bytes": 7809152,
+  "adopted": 5992528,
+  "source": "middle3/mid3-rounds.json.alive.bin",
+  "known_mask_sha256": "fe799061fb0bfc7146867271bb08dad5492703bc2f4327bfceca09a2f3e0b153",
+  "graph_sha256": "ea2d5595ddeed07a48e4e9110822710f97032f6775cb305215eb2bb34369be5c",
+  "mask_sha256": "349ed93a5963284f407eca89dfb1e85287f83d8d82f0dbae0cf31fbca5df8255",
+  "relative_bins": [
+    -180,
+    180
+  ],
+  "states": 26,
+  "atoms": 32,
+  "encoding": "lzma/packs-little/xor-optional",
+  "status": "provisional_not_closed"
+}

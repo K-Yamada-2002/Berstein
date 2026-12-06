@@ -1,0 +1,8 @@
+{"rep":0,"failed_row":12896,"checked_cells":4,"discovered_rows":323,"g":1,"bin":-18,"t":0,"parent":6213}
+{"rep":1,"failed_row":65758,"checked_cells":2,"discovered_rows":180,"g":7,"bin":-53,"t":30,"parent":6213}
+{"rep":2,"failed_row":12897,"checked_cells":4,"discovered_rows":334,"g":1,"bin":-18,"t":1,"parent":6213}
+{"rep":3,"failed_row":12924,"checked_cells":7,"discovered_rows":528,"g":1,"bin":-18,"t":28,"parent":6213}
+{"rep":4,"failed_row":12926,"checked_cells":7,"discovered_rows":541,"g":1,"bin":-18,"t":30,"parent":6213}
+{"rep":5,"failed_row":224286,"checked_cells":14,"discovered_rows":872,"g":24,"bin":124,"t":30,"parent":6213}
+{"rep":6,"failed_row":6238,"checked_cells":1,"discovered_rows":27,"g":0,"bin":54,"t":30,"parent":0}
+{"root_eliminated":6238}
