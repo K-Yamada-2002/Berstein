@@ -1,0 +1,5 @@
+{"round":1,"cells":1304582,"checked":76332,"lost":57,"total_lost":57,"lost_roots":0,"remaining":12251431,"seconds":18.556}
+{"round":2,"cells":1304576,"checked":709,"lost":19,"total_lost":76,"lost_roots":0,"remaining":12251412,"seconds":0.363448}
+{"round":3,"cells":1304572,"checked":141,"lost":9,"total_lost":85,"lost_roots":0,"remaining":12251403,"seconds":0.27843}
+{"round":4,"cells":1304570,"checked":123,"lost":1,"total_lost":86,"lost_roots":0,"remaining":12251402,"seconds":0.274357}
+{"round":5,"cells":1304570,"checked":6,"lost":0,"total_lost":86,"lost_roots":0,"remaining":12251402,"seconds":0.265417}
