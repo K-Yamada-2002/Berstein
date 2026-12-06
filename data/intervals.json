@@ -478,6 +478,35 @@
         "date": "2026-12-06",
         "code_commit": "5904d6fdcc4ac5d89c12ee43243f7c4894a25230"
       }
+    },
+    {
+      "id": "r7-second-outward-20261206",
+      "lower": "4.373476617354999912608",
+      "upper": "4.37347684",
+      "date": "2026-12-06",
+      "date_kind": "verification",
+      "status": "verified",
+      "forbidden_words": [
+        "1313",
+        "21312",
+        "311131213",
+        "312131113",
+        "3131",
+        "131212131",
+        "3121213",
+        "13111312121213",
+        "31113121212131113121212"
+      ],
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/0adb5272a1a82f047ba829c7b86831c0016088e1/research/2026-12-06-r7-second-outward/README.md",
+      "source_commit": "0adb5272a1a82f047ba829c7b86831c0016088e1",
+      "proof_path": "research/2026-12-06-r7-second-outward/README.md",
+      "notes": "Both L_3 and M_3. Exact lower bound 64728629392541447267/29600418085663838287 - 2 sqrt(10)/21465132766978853 + 6 sqrt(252590)/1379, rounded upward here. Immutable 7,130,815-row table and independent exact stock replay. Not the true component endpoint.",
+      "verification": {
+        "report_path": "research/2026-12-06-r7-second-outward/verification.json",
+        "command": "bash research/2026-12-06-r7-second-outward/verify.sh",
+        "date": "2026-12-06",
+        "code_commit": "0adb5272a1a82f047ba829c7b86831c0016088e1"
+      }
     }
   ]
 }
