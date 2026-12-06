@@ -1,0 +1,16 @@
+{
+  "restricted_gaps_independently_checked": 15,
+  "ordered_sibling_hull_comparisons": 41047,
+  "uniform_ratio_bounds": [
+    {
+      "side": "left",
+      "phase": 2,
+      "bound": "314/1000"
+    },
+    {
+      "side": "right",
+      "phase": 3,
+      "bound": "631/1000"
+    }
+  ]
+}

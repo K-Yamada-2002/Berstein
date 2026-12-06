@@ -26,5 +26,6 @@ From this directory:
 ```sh
 python3 src/local-thickness.py gap-controls/proof-exact.json gap-controls/proof-exceptions-python.json > /tmp/restricted-gaps.json
 cmp /tmp/restricted-gaps.json gap-controls/gaps.json
+node src/independent-restricted-cuts.mjs gap-controls
 node src/independent-periodic-check.mjs /tmp/restricted-gaps.json gap-controls
 ```
