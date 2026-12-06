@@ -114,6 +114,6 @@ numerical table produces real continued fractions. The semantic atlas,
 physical entrance, all ratio caches, and all 3,844 geometries
 (2,428,141 adopted rows) of the same frozen R7 graph were accepted by
 executing the Lean checker. See `verification.json` for hashes, independent
-row accounting and proof/execution boundaries. The full W13 successor
-table and the other pieces of the 4.52 component are not covered by the
-R7 replay.
+row accounting and proof/execution boundaries. The neighboring [W13 replay](W13.md) separately accepts all 6,787,597
+rows of that certificate. These replays do not cover the remainder of
+the connected component containing 4.52.
