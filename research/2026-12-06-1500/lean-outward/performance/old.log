@@ -1,0 +1,5 @@
+{"geometry_finished":3,"rows":8059,"vertices":832027,"pair_tests":8261768,"failures":0,"seconds":9.58809}
+{"passed":true,"geometry_range":[0,4],"adopted_rows":8059,"adopted_cells":678,"child_vertices":832027,"endpoint_tests":20477258,"pair_tests":8261768,"certified_unions":75259,"failed_cells":0}
+real 14.12
+user 13.95
+sys 0.15
