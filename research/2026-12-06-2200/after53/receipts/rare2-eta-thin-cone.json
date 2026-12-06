@@ -1,0 +1,271 @@
+{
+  "target": [
+    "4373476617349/1000000000000",
+    "4373476617351/1000000000000"
+  ],
+  "scope": "finite sufficient greedy cone only",
+  "stats": [
+    {
+      "depth": 0,
+      "parents": 1,
+      "covered_children": 1,
+      "distinct_children": 1,
+      "leaf_holes": 0,
+      "candidate_bands": 9,
+      "unprocessed_after_budget": 0
+    },
+    {
+      "depth": 1,
+      "parents": 1,
+      "covered_children": 1,
+      "distinct_children": 1,
+      "leaf_holes": 0,
+      "candidate_bands": 6,
+      "unprocessed_after_budget": 0
+    },
+    {
+      "depth": 2,
+      "parents": 1,
+      "covered_children": 1,
+      "distinct_children": 1,
+      "leaf_holes": 0,
+      "candidate_bands": 6,
+      "unprocessed_after_budget": 0
+    },
+    {
+      "depth": 3,
+      "parents": 1,
+      "covered_children": 1,
+      "distinct_children": 1,
+      "leaf_holes": 0,
+      "candidate_bands": 5,
+      "unprocessed_after_budget": 0
+    },
+    {
+      "depth": 4,
+      "parents": 1,
+      "covered_children": 1,
+      "distinct_children": 1,
+      "leaf_holes": 0,
+      "candidate_bands": 7,
+      "unprocessed_after_budget": 0
+    },
+    {
+      "depth": 5,
+      "parents": 1,
+      "covered_children": 1,
+      "distinct_children": 1,
+      "leaf_holes": 0,
+      "candidate_bands": 8,
+      "unprocessed_after_budget": 0
+    },
+    {
+      "depth": 6,
+      "parents": 1,
+      "covered_children": 1,
+      "distinct_children": 1,
+      "leaf_holes": 0,
+      "candidate_bands": 11,
+      "unprocessed_after_budget": 0
+    },
+    {
+      "depth": 7,
+      "parents": 1,
+      "covered_children": 1,
+      "distinct_children": 1,
+      "leaf_holes": 0,
+      "candidate_bands": 7,
+      "unprocessed_after_budget": 0
+    },
+    {
+      "depth": 8,
+      "parents": 1,
+      "covered_children": 1,
+      "distinct_children": 1,
+      "leaf_holes": 0,
+      "candidate_bands": 8,
+      "unprocessed_after_budget": 0
+    },
+    {
+      "depth": 9,
+      "parents": 1,
+      "covered_children": 1,
+      "distinct_children": 1,
+      "leaf_holes": 0,
+      "candidate_bands": 7,
+      "unprocessed_after_budget": 0
+    },
+    {
+      "depth": 10,
+      "parents": 1,
+      "covered_children": 1,
+      "distinct_children": 1,
+      "leaf_holes": 0,
+      "candidate_bands": 6,
+      "unprocessed_after_budget": 0
+    },
+    {
+      "depth": 11,
+      "parents": 1,
+      "covered_children": 1,
+      "distinct_children": 1,
+      "leaf_holes": 0,
+      "candidate_bands": 5,
+      "unprocessed_after_budget": 0
+    },
+    {
+      "depth": 12,
+      "parents": 1,
+      "covered_children": 1,
+      "distinct_children": 1,
+      "leaf_holes": 0,
+      "candidate_bands": 7,
+      "unprocessed_after_budget": 0
+    },
+    {
+      "depth": 13,
+      "parents": 1,
+      "covered_children": 1,
+      "distinct_children": 1,
+      "leaf_holes": 0,
+      "candidate_bands": 3,
+      "unprocessed_after_budget": 0
+    },
+    {
+      "depth": 14,
+      "parents": 1,
+      "covered_children": 1,
+      "distinct_children": 1,
+      "leaf_holes": 0,
+      "candidate_bands": 12,
+      "unprocessed_after_budget": 0
+    },
+    {
+      "depth": 15,
+      "parents": 1,
+      "covered_children": 1,
+      "distinct_children": 1,
+      "leaf_holes": 0,
+      "candidate_bands": 7,
+      "unprocessed_after_budget": 0
+    },
+    {
+      "depth": 16,
+      "parents": 1,
+      "covered_children": 1,
+      "distinct_children": 1,
+      "leaf_holes": 0,
+      "candidate_bands": 10,
+      "unprocessed_after_budget": 0
+    },
+    {
+      "depth": 17,
+      "parents": 1,
+      "covered_children": 1,
+      "distinct_children": 1,
+      "leaf_holes": 0,
+      "candidate_bands": 11,
+      "unprocessed_after_budget": 0
+    },
+    {
+      "depth": 18,
+      "parents": 1,
+      "covered_children": 1,
+      "distinct_children": 1,
+      "leaf_holes": 0,
+      "candidate_bands": 6,
+      "unprocessed_after_budget": 0
+    },
+    {
+      "depth": 19,
+      "parents": 1,
+      "covered_children": 1,
+      "distinct_children": 1,
+      "leaf_holes": 0,
+      "candidate_bands": 9,
+      "unprocessed_after_budget": 0
+    },
+    {
+      "depth": 20,
+      "parents": 1,
+      "covered_children": 1,
+      "distinct_children": 1,
+      "leaf_holes": 0,
+      "candidate_bands": 22,
+      "unprocessed_after_budget": 0
+    },
+    {
+      "depth": 21,
+      "parents": 1,
+      "covered_children": 1,
+      "distinct_children": 1,
+      "leaf_holes": 0,
+      "candidate_bands": 8,
+      "unprocessed_after_budget": 0
+    },
+    {
+      "depth": 22,
+      "parents": 1,
+      "covered_children": 2,
+      "distinct_children": 2,
+      "leaf_holes": 0,
+      "candidate_bands": 28,
+      "unprocessed_after_budget": 0
+    },
+    {
+      "depth": 23,
+      "parents": 2,
+      "covered_children": 3,
+      "distinct_children": 3,
+      "leaf_holes": 0,
+      "candidate_bands": 283,
+      "unprocessed_after_budget": 0
+    },
+    {
+      "depth": 24,
+      "parents": 3,
+      "covered_children": 4,
+      "distinct_children": 4,
+      "leaf_holes": 0,
+      "candidate_bands": 383,
+      "unprocessed_after_budget": 0
+    },
+    {
+      "depth": 25,
+      "parents": 4,
+      "covered_children": 11,
+      "distinct_children": 11,
+      "leaf_holes": 0,
+      "candidate_bands": 1187,
+      "unprocessed_after_budget": 0
+    },
+    {
+      "depth": 26,
+      "parents": 11,
+      "covered_children": 36,
+      "distinct_children": 32,
+      "leaf_holes": 0,
+      "candidate_bands": 6027,
+      "unprocessed_after_budget": 0
+    },
+    {
+      "depth": 27,
+      "parents": 36,
+      "covered_children": 120,
+      "distinct_children": 107,
+      "leaf_holes": 0,
+      "candidate_bands": 19942,
+      "unprocessed_after_budget": 0
+    },
+    {
+      "depth": 28,
+      "parents": 120,
+      "covered_children": 411,
+      "distinct_children": 381,
+      "leaf_holes": 0,
+      "candidate_bands": 64353,
+      "unprocessed_after_budget": 211
+    }
+  ],
+  "holes": []
+}
