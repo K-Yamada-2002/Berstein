@@ -1,0 +1,2 @@
+85e742c8845fe975e6926b1915699e2ab67a1409bef473aaeb1360d1d36bcbad  cap-net.witnesses
+8ddae53fb267f0319be1dcab46825b0a90894c9d64c9ee315cbe29ab63d0d8c9  below-cap-grid.witnesses
