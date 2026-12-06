@@ -5,7 +5,7 @@ Finding intervals contained in $M \cap [4.1, 4.52]$.
 ![Recorded intervals in the Markov spectrum](docs/intervals.svg)
 
 The connected interval within the target is currently verified down to
-[4.3734767033560412905](research/2026-12-06-r7-outward-sharp/README.md) (rounded upward).
+[4.373476617354999912608](research/2026-12-06-r7-second-outward/README.md) (rounded upward).
 This is a certified lower extent, not a claim about the component endpoint.
 
 ## Right of 4.52
