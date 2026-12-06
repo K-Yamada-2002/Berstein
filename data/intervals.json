@@ -453,7 +453,7 @@
     },
     {
       "id": "r7-outward-20261206",
-      "lower": "4.37347670336",
+      "lower": "4.3734767033560412905",
       "upper": "4.37347684",
       "date": "2026-12-06",
       "date_kind": "verification",
@@ -468,15 +468,15 @@
         "3121213",
         "13111312121213"
       ],
-      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/c23ec5f78bab24b4b2100920f1c73a190707f2d9/research/2026-12-06-r7-outward/README.md",
-      "source_commit": "c23ec5f78bab24b4b2100920f1c73a190707f2d9",
-      "proof_path": "research/2026-12-06-r7-outward/README.md",
-      "notes": "Both L_3 and M_3. The additional word 13111312121213 is forbidden in outward coordinates separately on each arm. Fixed 4,167,714-row successor table and independent radius-25 guard; strict overlap with the earlier R7 interval. This is not the true left endpoint.",
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/5904d6fdcc4ac5d89c12ee43243f7c4894a25230/research/2026-12-06-r7-outward-sharp/README.md",
+      "source_commit": "5904d6fdcc4ac5d89c12ee43243f7c4894a25230",
+      "proof_path": "research/2026-12-06-r7-outward-sharp/README.md",
+      "notes": "Both L_3 and M_3. The exact lower edge of this construction is 1345911311/615483554 - sqrt(10)/446326 + 6 sqrt(252590)/1379. The figure rounds upward. Same #51 4,167,714-row fixed mask; sharper all-position guard, not the component endpoint.",
       "verification": {
-        "report_path": "research/2026-12-06-r7-outward/verification.json",
-        "command": "bash research/2026-12-06-r7-outward/verify.sh",
+        "report_path": "research/2026-12-06-r7-outward-sharp/verification.json",
+        "command": "bash research/2026-12-06-r7-outward-sharp/verify.sh",
         "date": "2026-12-06",
-        "code_commit": "c23ec5f78bab24b4b2100920f1c73a190707f2d9"
+        "code_commit": "5904d6fdcc4ac5d89c12ee43243f7c4894a25230"
       }
     }
   ]
