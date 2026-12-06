@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-06",
+  "base_main": "d539087e99609de8e59c6b583b6276e113c675b7",
+  "pinned_upstream": "3d149dc34f94e67fee0bd2a9a51642a9ba8fd537",
+  "passed": true,
+  "stock": {
+    "passed": true,
+    "sizes": [
+      6724,
+      4167714
+    ],
+    "input_sha256": "24667bb9c4ed12f6d984a036af2ccf5f506972107147f059c1054b2f4fc63173",
+    "mask_sha256": "81de7df8775a0d3237d37f63812ea8b5f520592538ab059ac253371d65b919f6",
+    "shards": [
+      {
+        "passed": true,
+        "geometry_range": [
+          0,
+          1681
+        ],
+        "adopted_rows": 1073784,
+        "adopted_cells": 108812,
+        "child_vertices": 116293128,
+        "endpoint_tests": 1211175040,
+        "pair_tests": 14806279,
+        "certified_unions": 19796896,
+        "failed_cells": 0
+      },
+      {
+        "passed": true,
+        "geometry_range": [
+          1681,
+          3362
+        ],
+        "adopted_rows": 1580548,
+        "adopted_cells": 150108,
+        "child_vertices": 153606909,
+        "endpoint_tests": 1592110728,
+        "pair_tests": 15542935,
+        "certified_unions": 21963323,
+        "failed_cells": 0
+      },
+      {
+        "passed": true,
+        "geometry_range": [
+          3362,
+          5043
+        ],
+        "adopted_rows": 992159,
+        "adopted_cells": 110379,
+        "child_vertices": 123424785,
+        "endpoint_tests": 1285649046,
+        "pair_tests": 16100947,
+        "certified_unions": 21920247,
+        "failed_cells": 0
+      },
+      {
+        "passed": true,
+        "geometry_range": [
+          5043,
+          6724
+        ],
+        "adopted_rows": 521223,
+        "adopted_cells": 60290,
+        "child_vertices": 60796894,
+        "endpoint_tests": 636112708,
+        "pair_tests": 8914705,
+        "certified_unions": 12074570,
+        "failed_cells": 0
+      }
+    ]
+  },
+  "exact_physical_entry": {
+    "root_rows": 1,
+    "interval": [
+      "6833557349/1562500000",
+      "109336921/25000000"
+    ],
+    "exact": true,
+    "admissible_mask_bytes": 60462208,
+    "claimed_graft_join_exact": true
+  },
+  "syntax_and_atlas": {
+    "mode": "split",
+    "states": 82,
+    "reachable": 90,
+    "moves": 28266,
+    "checked": 41820,
+    "passed": true
+  },
+  "padding": {
+    "contexts": 39,
+    "legal_finite_words": 657030,
+    "separator_length": 64,
+    "passed": true
+  },
+  "guard": {
+    "cap": "4.37347670336",
+    "radius": 25,
+    "near_cases": 50,
+    "exact_fraction_passed": true,
+    "independent_directed_integer_passed": true
+  },
+  "mutation_controls": [
+    "cleared physical entry bit rejected",
+    "reintroduced transition completing the new outward ban rejected"
+  ],
+  "stock_log_sha256": {
+    "stock-3.log": "e6693fae83871a26b5e4da37881f61a68fab4fc5ebe3e2a1bc37bda7ab311a19",
+    "stock-0.log": "e0d703d1a644e3817aee3d5679263670e127afd56c47d01d70935b57dad2a0be",
+    "stock-1.log": "18804f5d01267705175e3e010a49608997d65e50b01ab74eb7bf24b8985292af",
+    "stock-2.log": "880bc5eeadad60a6ac1d33b2f9f6a02e6a5fea3a9c3e55daf37631e22ed71713"
+  },
+  "local_rebuild": {
+    "from_zero_seed": true,
+    "matched_input_hash": true,
+    "matched_bitmap_hash": true
+  },
+  "proof_mode": "computer-assisted fixed mask; full interval not certified in Lean"
+}

@@ -450,6 +450,34 @@
         "coefficient": "14/739",
         "radicand": 53295
       }
+    },
+    {
+      "id": "r7-outward-20261206",
+      "lower": "4.37347670336",
+      "upper": "4.37347684",
+      "date": "2026-12-06",
+      "date_kind": "verification",
+      "status": "verified",
+      "forbidden_words": [
+        "1313",
+        "21312",
+        "311131213",
+        "312131113",
+        "3131",
+        "131212131",
+        "3121213",
+        "13111312121213"
+      ],
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/c23ec5f78bab24b4b2100920f1c73a190707f2d9/research/2026-12-06-r7-outward/README.md",
+      "source_commit": "c23ec5f78bab24b4b2100920f1c73a190707f2d9",
+      "proof_path": "research/2026-12-06-r7-outward/README.md",
+      "notes": "Both L_3 and M_3. The additional word 13111312121213 is forbidden in outward coordinates separately on each arm. Fixed 4,167,714-row successor table and independent radius-25 guard; strict overlap with the earlier R7 interval. This is not the true left endpoint.",
+      "verification": {
+        "report_path": "research/2026-12-06-r7-outward/verification.json",
+        "command": "bash research/2026-12-06-r7-outward/verify.sh",
+        "date": "2026-12-06",
+        "code_commit": "c23ec5f78bab24b4b2100920f1c73a190707f2d9"
+      }
     }
   ]
 }
