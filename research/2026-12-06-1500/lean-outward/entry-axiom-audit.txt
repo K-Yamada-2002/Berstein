@@ -1,0 +1,4 @@
+'Berstein.OutwardGuard.bracket_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.OutwardGuard.lower_sharp_inside_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.OutwardGuard.clear_bit_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.OutwardGuard.root_geometry_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
