@@ -1,0 +1,6 @@
+{
+  "erased_required_bit_rejected": true,
+  "mask_index": 94843023,
+  "exit": 1,
+  "assertion": "A[index+j-w]===1"
+}
