@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-06",
+  "passed": true,
+  "original_release": "079a9962d240ad07361784440db73a463a4a7501",
+  "original_stock_receipt": {
+    "passed": true,
+    "sizes": [
+      6724,
+      4167714
+    ],
+    "input_sha256": "24667bb9c4ed12f6d984a036af2ccf5f506972107147f059c1054b2f4fc63173",
+    "mask_sha256": "81de7df8775a0d3237d37f63812ea8b5f520592538ab059ac253371d65b919f6",
+    "shards": [
+      {
+        "passed": true,
+        "geometry_range": [
+          0,
+          1681
+        ],
+        "adopted_rows": 1073784,
+        "adopted_cells": 108812,
+        "child_vertices": 116293128,
+        "endpoint_tests": 1211175040,
+        "pair_tests": 14806279,
+        "certified_unions": 19796896,
+        "failed_cells": 0
+      },
+      {
+        "passed": true,
+        "geometry_range": [
+          1681,
+          3362
+        ],
+        "adopted_rows": 1580548,
+        "adopted_cells": 150108,
+        "child_vertices": 153606909,
+        "endpoint_tests": 1592110728,
+        "pair_tests": 15542935,
+        "certified_unions": 21963323,
+        "failed_cells": 0
+      },
+      {
+        "passed": true,
+        "geometry_range": [
+          3362,
+          5043
+        ],
+        "adopted_rows": 992159,
+        "adopted_cells": 110379,
+        "child_vertices": 123424785,
+        "endpoint_tests": 1285649046,
+        "pair_tests": 16100947,
+        "certified_unions": 21920247,
+        "failed_cells": 0
+      },
+      {
+        "passed": true,
+        "geometry_range": [
+          5043,
+          6724
+        ],
+        "adopted_rows": 521223,
+        "adopted_cells": 60290,
+        "child_vertices": 60796894,
+        "endpoint_tests": 636112708,
+        "pair_tests": 8914705,
+        "certified_unions": 12074570,
+        "failed_cells": 0
+      }
+    ]
+  },
+  "fresh_full_replay": false,
+  "reused_same_input_and_bitmap": true,
+  "sharp_guard": {
+    "rational_test": "4.3734767033560412904",
+    "expression": "1345911311/615483554-sqrt(10)/446326+6*sqrt(252590)/1379",
+    "decimal_bracket": [
+      "4.3734767033560412904",
+      "4.3734767033560412905"
+    ],
+    "radius": 18,
+    "exact_fraction_and_directed_integer": true,
+    "exceptions": 2,
+    "near_cases": 36,
+    "legal_periodic_grafts": 5
+  },
+  "physical_entry": {
+    "geometry": 3389,
+    "bin": -3,
+    "type": 15,
+    "rational_bracket": [
+      "4.3734767033560412904",
+      "4.37347684"
+    ]
+  },
+  "file_sha256": {
+    "entry.json": "c3b757735c299e113dd3c080c6f2dd0224cf37476a47be46cad60b45cd6ccaed",
+    "sharp25.json": "8b391d159d1c0245ad1b4f97c29d5ac9cfbfbdd6347e1f8a7c7b6b0f28956196",
+    "sharp-independent18.json": "596efe94bbd481370ce5d018e8ab48e10661e223d912297747550d4ed319a0a8",
+    "sharp-precise-result.json": "5ade59aaa4c4b3bef51e1c74cac07df5212ed9a787174c5245eb126cd7c68dbc"
+  }
+}
