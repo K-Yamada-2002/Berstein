@@ -1,4 +1,4 @@
-import OutwardReceipt
+import OutwardSharpBoth
 import SparseReplayInput
 
 namespace Berstein.OutwardAtlasIO
@@ -97,11 +97,18 @@ def main (args : List String) : IO UInt32 := do
       throw (IO.userError "invalid global atlas")
     unless Berstein.RootBridge.checkRoots I D alive Berstein.OutwardGuard.profile Berstein.OutwardRootData.span Berstein.OutwardRootData.roots do
       throw (IO.userError "outward physical entry rejected")
+    unless Berstein.RootBridge.checkRoots I D alive Berstein.OutwardGuard.profile
+        Berstein.OutwardGuard.sharpSpan Berstein.OutwardGuard.sharpRoots do
+      throw (IO.userError "sharpened physical entry rejected")
+    IO.println "sharpened #52 physical entry accepted down to the rational test floor"
     let pos := (3389 * I.bins + 137) * I.types + 15
     unless alive[pos]?.getD 0 == 1 do throw (IO.userError "expected physical atom did not match")
     if Berstein.RootBridge.checkRoots I D (alive.set! pos 0) Berstein.OutwardGuard.profile
       Berstein.OutwardRootData.span Berstein.OutwardRootData.roots then
       throw (IO.userError "cleared physical atom survived")
+    if Berstein.RootBridge.checkRoots I D (alive.set! pos 0) Berstein.OutwardGuard.profile
+        Berstein.OutwardGuard.sharpSpan Berstein.OutwardGuard.sharpRoots then
+      throw (IO.userError "cleared physical atom survived the #52 check")
     let D1 := {D with extendBy := D.extendBy.set! 1 [three,three,three]}
     if checkAtlas I D1 Berstein.OutwardGuard.profile then throw (IO.userError "mutated word survived")
     let D2 := {D with tags := D.tags.set! 25 (some (.rat 1))}

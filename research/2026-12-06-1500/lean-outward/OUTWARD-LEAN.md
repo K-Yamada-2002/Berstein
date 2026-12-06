@@ -2,8 +2,8 @@
 
 This follows the previous kernel pilot for PR #51, using precisely
 `13111312121213` outward on both arms (not in the same chronological
-direction). The rational interval is `[4.37347670336, 4.37347684]`.
-PR #52's sharper exact algebraic cap is **not** formalized here.
+direction). The original rational interval is `[4.37347670336, 4.37347684]`.
+See [SHARP.md](SHARP.md) for the subsequent #52 exact cap and interval theorem.
 
 - `OutwardSuccessor`, `OutwardRootData`, and `OutwardReceipt`
   connect the actual geometry 3389/bin -3/type 15 to the same analytic
@@ -28,9 +28,7 @@ PR #52's sharper exact algebraic cap is **not** formalized here.
   and the physical entrance used the hash-pinned #51 bitmap. The
   changed transition word, wrong common tag, and cleared physical atom
   all reject. The global graph has 6,724 geometries and 4,167,714 rows;
-  the actual root one-step check additionally accepted all 26 selected
-  rows of its bin and rejected a needed descendant bit deletion. The
-  full graph has **not** been replayed in Lean here. The release's
+  the full graph has **not** been replayed in Lean here. The release's
   independent C++ certificate still stands as before.
 
 ## Rebuild
