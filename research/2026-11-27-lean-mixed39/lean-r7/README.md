@@ -38,8 +38,9 @@ connected component containing 4.52, or revise the main atlas.
   premises: legal arbitrarily long prefixes and an exact target imply
   actual infinite words; the all-position guard and the splice then
   give the Markov and one-sided ternary Perron conclusions. The
-  formalization does not identify Perron's one-sided formulation with
-  the classical Diophantine-approximation definition in Lean.
+  soundness theorem is phrased with the one-sided Perron formulation.
+  [The classical Lagrange bridge](CLASSICAL.md) now connects it to the
+  Diophantine-approximation definition in Lean.
   `TernaryMarkovReceipt.r7_sound` also records explicitly that the
   actual Markov witness uses only digits 1, 2, 3.
 - The larger table is **accepted by execution, where reported**, not
