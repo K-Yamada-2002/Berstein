@@ -1,0 +1,13 @@
+{
+  "sides": 64,
+  "first_last": [
+    -140,
+    140
+  ],
+  "original_rows": 2555439,
+  "expanded_rows": 4447430,
+  "graph_sha256": "d018b3bef7098905ffb6c57d4707091f6a44446b7e5e7ee41587ce1e9a00a2f0",
+  "old_mask_sha256": "c0d1a54e3fec21243012bd535986c461fd04ceb0ea3797e0b5e56cd9e37ad62e",
+  "expanded_mask_sha256": "47a11ce5c117ec3b9143c0ecfec197a7cef175861c345c0a77230680cb0ad2f4",
+  "status": "untrusted seed"
+}

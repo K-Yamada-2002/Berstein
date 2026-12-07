@@ -1,0 +1,1 @@
+{"geometry_slice": "geometry % 71 == 2", "sample_geometries": 58, "original_seed": 34341, "expanded_seed": 61895, "original_single_step_loss": 106, "expanded_single_step_loss": 52, "original_rows_rescued": 80, "extra_rows_passing": 27528}
