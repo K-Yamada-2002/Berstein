@@ -46,7 +46,7 @@ direct checks. The separate auditor verifies all 44,164 labeled
 transitions and every OR/partition bit. This is a **measured reduction
 in the work required by an alternative independent replay**, not a
 claim that the latter rows have passed or that the candidate interval
-is verified through this route.
+was verified through this route at the time of the census (see below for the later complete replay).
 
 ## Reproduce on your input
 
@@ -67,3 +67,20 @@ mask as parents to the independent stock checker. Neither the
 reconstruction of the coordinate graph nor any all-position guard
 has been weakened. The exact original chart still supplies the
 physical entry and the Lagrange separator proof.
+
+## Completed B19 cross-check
+
+After the original, full proof landed in [#57](https://github.com/K-Yamada-2002/Berstein/pull/57),
+we also replayed its quotient route. All **1,985,075** direct quotient
+rows passed the same unmodified stock C++ verifier on the frozen
+quotient mask. The **4,612,793** other selected quotient rows inherit a
+validated source witness as above. The completed geometry prefixes
+were counted against the frozen affected mask in disjoint ranges;
+work in a geometry without a completed zero-failure receipt was not
+credited. The shape/edge congruence was independently checked before
+applying the partition.
+
+This reproduces the B19 result with **57.6% fewer direct parent rows**
+than the 4,677,241 direct rows in the unmodified original proof
+pipeline. It measures proof workload, not a controlled wall-time
+benchmark. The original #57 data and commands remain unchanged.

@@ -1,0 +1,132 @@
+{
+  "passed": true,
+  "direct_rows": 1985075,
+  "portable_rows": 4612793,
+  "source_rows": 10360706,
+  "scopes": [
+    {
+      "range": [
+        0,
+        3289
+      ],
+      "source_prefix": [
+        0,
+        3289
+      ],
+      "verified_rows": 698037,
+      "record": {
+        "passed": true,
+        "geometry_range": [
+          0,
+          3289
+        ],
+        "adopted_rows": 698037,
+        "adopted_cells": 69004,
+        "child_vertices": 75604714,
+        "endpoint_tests": 785660504,
+        "pair_tests": 8890965,
+        "certified_unions": 11945146,
+        "failed_cells": 0
+      },
+      "log": "0-3289.log"
+    },
+    {
+      "range": [
+        3289,
+        3553
+      ],
+      "source_prefix": [
+        3289,
+        3553
+      ],
+      "verified_rows": 103652,
+      "record": {
+        "geometry_finished": 3552,
+        "rows": 103652,
+        "vertices": 10370945,
+        "pair_tests": 1044894,
+        "failures": 0,
+        "seconds": 214.82
+      },
+      "log": "3289-5728.log"
+    },
+    {
+      "range": [
+        3553,
+        4733
+      ],
+      "source_prefix": [
+        3553,
+        4733
+      ],
+      "verified_rows": 357965,
+      "record": {
+        "passed": true,
+        "geometry_range": [
+          3553,
+          4733
+        ],
+        "adopted_rows": 357965,
+        "adopted_cells": 29609,
+        "child_vertices": 24942784,
+        "endpoint_tests": 259615985,
+        "pair_tests": 2663095,
+        "certified_unions": 4056951,
+        "failed_cells": 0
+      },
+      "log": "3553-4733.log"
+    },
+    {
+      "range": [
+        4733,
+        5728
+      ],
+      "source_prefix": [
+        4733,
+        5728
+      ],
+      "verified_rows": 250600,
+      "record": {
+        "passed": true,
+        "geometry_range": [
+          4733,
+          5728
+        ],
+        "adopted_rows": 250600,
+        "adopted_cells": 29460,
+        "child_vertices": 36718954,
+        "endpoint_tests": 381435450,
+        "pair_tests": 4544143,
+        "certified_unions": 6161363,
+        "failed_cells": 0
+      },
+      "log": "4733-5728.log"
+    },
+    {
+      "range": [
+        5728,
+        10000
+      ],
+      "source_prefix": [
+        5728,
+        10000
+      ],
+      "verified_rows": 574821,
+      "record": {
+        "passed": true,
+        "geometry_range": [
+          5728,
+          10000
+        ],
+        "adopted_rows": 574821,
+        "adopted_cells": 68929,
+        "child_vertices": 72341116,
+        "endpoint_tests": 757512100,
+        "pair_tests": 11321395,
+        "certified_unions": 15186499,
+        "failed_cells": 0
+      },
+      "log": "5728-10000.log"
+    }
+  ]
+}
