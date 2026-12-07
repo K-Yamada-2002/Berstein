@@ -33,5 +33,10 @@ cp "$root/scripts/export_graph.cpp" "$t/"
   "${CXX:-c++}" -std=c++17 -O3 export-perf/export_graph_prefilter.cpp -o "$m/export_graph_prefilter"
   cp "$here/emit-two-sided.py" export-perf/
   python3 -B export-perf/emit-two-sided.py
+  echo "a855d85c7d224691bd45c991786d70d01124e299cc7edf8cef06c1aaf660dcb0  export-perf/export_graph_two_sided.cpp" | sha256sum -c -
   "${CXX:-c++}" -std=c++17 -O3 export-perf/export_graph_two_sided.cpp -o "$m/export_graph_two_sided"
+  cp "$here/emit-packed-bins.py" export-perf/
+  python3 -B export-perf/emit-packed-bins.py
+  echo "0bd05bd5ab8033fb5c8bd6a250a1821ba7db54e48e8af15f9ac22b1e07386721  export-perf/export_graph_packed_bins.cpp" | sha256sum -c -
+  "${CXX:-c++}" -std=c++17 -O3 export-perf/export_graph_packed_bins.cpp -o "$m/export_graph_packed_bins"
 )

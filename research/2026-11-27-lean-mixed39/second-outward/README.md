@@ -31,9 +31,12 @@ does not formalize the whole interval containing 4.52.
   with the root bit cleared, a changed extension, or a bad tag fails.
   See [actual entrance log](actual-entrance.log).
 
-The table itself contains 7,130,815 adopted rows. Its frozen-mask
-progress is reported separately in [replay/verification.json](replay/verification.json).
-A partial replay is **not** acceptance of the interval. Even a whole
+All **7,130,815 adopted rows** of the immutable table passed the Lean
+checker over all 12,100 geometries. The [whole-table receipt](replay/verification.json)
+independently reconciles each disjoint range with the pinned bitmap.
+Together with the already accepted #52, R7 and W13 data, this
+verifies the range through 4.373676789 from the exact #53 bound.
+No newer left extension follows from this. Even a whole
 replay is a Lean execution, not kernel reduction of each row. See the
 [axiom list](axioms.txt) for the mathematical theorems. Main and the
 pinned upstream are unchanged.

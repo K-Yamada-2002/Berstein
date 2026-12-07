@@ -65,3 +65,11 @@ tapes on #39 [288,292) including a repeat request (28,501 rows), and
 on #53 [6306,6310) also including a repeat request (11,400 rows).
 The [automated proof](MemoReplay.lean) checks the same Boolean
 condition regardless of how the tape was generated.
+
+
+A separate packed-bin exporter pilot replaces count prefixes with exact
+per-type bitsets, using at most five 64-bit blocks for the 281-bin graphs.
+On #53 [6306,6310) its tapes were byte-identical. Peak exporter RSS
+was 737,884 → 539,740 KiB in that comparison, with elapsed 3.97 → 3.86 s.
+The packed variant is available after preparation but is not the
+default for successor replays; keep the Lean witness check unchanged.

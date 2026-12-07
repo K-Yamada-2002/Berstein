@@ -50,7 +50,7 @@ theorem seed_active (A : ByteArray) (s : SeedRow) (hs : s ∈ seedRows)
 end Berstein.TernaryAnnulus.Bands
 open Berstein.TernaryAnnulus.Bands Berstein.SparseReplayInput
 
-def main (args : List String) : IO UInt32 := do
+def bitMain (args : List String) : IO UInt32 := do
   if args.length != 2 then throw (IO.userError "usage: TernaryAnnulusBits GRAPH MASK")
   let words := (← IO.FS.readFile args[0]!).splitToList Char.isWhitespace
   let I ← match parseInput.run ⟨(words.filter (· != "")).toArray,0⟩ with

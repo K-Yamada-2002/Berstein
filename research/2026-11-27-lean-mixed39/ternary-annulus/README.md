@@ -42,7 +42,10 @@ acceptance is not full reduction of the table in the kernel.
   preserves that tail language after arbitrary insertions, and
   `keep_shape` proves the retained-ending denominator-ratio enclosure.
   The original 19 actual seed bitmap addresses passed a separate Lean
-  check and removing a required bit failed.
+  check and removing a required bit failed. A finite-cycle
+  checker also established that all 76 actual seed atlas labels
+  are equal to their chosen greedy streams (see [atlas label
+  replay](atlas-labels.log)).
 - `normalized_annulus` glues the realized bands at all scales to
   the common limiting height. The remaining obligation is to connect
   each normalized-band formula, tag, physical prefix and seed address

@@ -24,6 +24,19 @@ cd "$PROJECT"
 lean="$(lake env lean --print-prefix)/bin/lean"
 "$lean" --version | grep -F f054605aea4b840552cca2e725580bffd1e1b704
 export LEAN_PATH="$R7/src:$R7/overlay:$(env -u LEAN_PATH lake env printenv LEAN_PATH)"
+runner="$R7/src/R7SparseReplay.lean"
+exporter="$R7/export_graph"
+if [[ -n ${MEMO_BUILD_DIR:-} ]]; then
+  m=$(cd -- "$MEMO_BUILD_DIR" && pwd)
+  test -f "$m/MemoReplay.olean"
+  test -x "$m/export_graph_prefilter"
+  export LEAN_PATH="$m:$LEAN_PATH"
+  runner="$m/MemoReplayMain.lean"
+  exporter="$m/export_graph_prefilter"
+fi
+if [[ -n ${MEMO_BUILD_DIR:-} && -x "$m/export_graph_two_sided" ]]; then
+  exec python3 "$here/../../../replay-memo/replay-stream.py" "$P" "$S" "$jobs" "$lim" "$lean" "$m/MemoStream.lean" "$m/export_graph_two_sided" "$here/summarize.py" warm
+fi
 bounds=$(mktemp)
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"; rm -f "$bounds"' EXIT
@@ -32,14 +45,14 @@ run_shard() {
   local lo=$1 hi=$2 t p
   t=$(mktemp -d "$tmp/shard.XXXX")
   p="$S/logs/range-$lo-$hi"
-  "$R7/export_graph" "$P/candidate.dat" "$A" "$t" "$lo" "$hi" > "$p.export" 2>&1
-  "$lean" --run "$R7/src/R7SparseReplay.lean" "$P/candidate.dat" "$A" "$t" "$lo" "$hi" > "$p.lean" 2>&1
+  "$exporter" "$P/candidate.dat" "$A" "$t" "$lo" "$hi" > "$p.export" 2>&1
+  "$lean" --run "$runner" "$P/candidate.dat" "$A" "$t" "$lo" "$hi" > "$p.lean" 2>&1
   tail -n 1 "$p.lean" | grep -F "accepted through $((hi-1)):" | grep -F 'grouped=true' > "$p.pending"
   mv "$p.pending" "$p.pass"
   cat "$p.pass"
   rm -rf -- "$t"
 }
-export P S A R7 lean tmp
+export P S A R7 lean tmp runner exporter
 export -f run_shard
 xargs -r -n2 -P "$jobs" bash -euo pipefail -c 'run_shard "$1" "$2"' _ < "$bounds"
 python3 "$here/summarize.py" "$S/logs" "$A" > "$S/verification.new"
