@@ -55,7 +55,8 @@ come from its published beta chain. Form the semantic atlas using
 inputs are bound by `graph-sha256.txt`. The root data and guard
 trees are untrusted proposals checked independently by Lean.
 
-The actual atlas/entrances and mutation controls have a separate
-execution log. The complete geometry replay status is in
+The actual atlas, all 52 entrances and mutation controls passed in a
+separate execution. All **4,644,327 adopted rows** over all 676 geometries
+have now passed the independently accounted Lean replay. The receipt is
 [replay/verification.json](replay/verification.json); the
 whole-table checker is executed, not reduced entirely in the kernel.
