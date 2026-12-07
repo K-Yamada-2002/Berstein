@@ -597,6 +597,36 @@
         "date": "2026-12-07",
         "code_commit": "ae1e4fac2f6ce2e0a85e9b2aced95c4789cdf4f6"
       }
+    },
+    {
+      "id": "r7-prefix19-20261207",
+      "lower": "4.373473241263",
+      "upper": "4.37347684",
+      "date": "2026-12-07",
+      "date_kind": "verification",
+      "status": "verified",
+      "forbidden_words": [
+        "1313",
+        "3131",
+        "21312",
+        "311131213",
+        "312131113",
+        "131212131",
+        "3121213",
+        "13111312121213",
+        "31113121212131113121212",
+        "1312121213111312121"
+      ],
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/58e23d176bfb183f0f968a0e7bd7a76149699289/research/2026-12-07-r7-prefix19/README.md",
+      "source_commit": "58e23d176bfb183f0f968a0e7bd7a76149699289",
+      "proof_path": "research/2026-12-07-r7-prefix19/README.md",
+      "notes": "Both L_3 and M_3. Guarded rooted ternary construction; 5,683,465 unchanged selected rows transferred exactly and 4,677,241 passed direct independent stock verification. Not the true endpoint or a Lean claim.",
+      "verification": {
+        "report_path": "research/2026-12-07-r7-prefix19/verification.json",
+        "command": "bash research/2026-12-07-r7-prefix19/verify.sh",
+        "date": "2026-12-07",
+        "code_commit": "58e23d176bfb183f0f968a0e7bd7a76149699289"
+      }
     }
   ]
 }

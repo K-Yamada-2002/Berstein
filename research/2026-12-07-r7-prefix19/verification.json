@@ -1,0 +1,263 @@
+{
+  "passed": true,
+  "sizes": [
+    16900,
+    10360706
+  ],
+  "portable_rows": 5683465,
+  "direct_rows": 4677241,
+  "partition": {
+    "unchanged_parent_rows": 5683465,
+    "changed_parent_rows": 4677241,
+    "changed_parent_cells": 493626,
+    "verified_old_states": 134,
+    "new_states": 130,
+    "all_candidate_rows": 10360706,
+    "exact_partition": true
+  },
+  "stock": {
+    "passed": true,
+    "scopes": [
+      {
+        "geometry_range": [
+          0,
+          4225
+        ],
+        "source_prefix": [
+          0,
+          4225
+        ],
+        "adopted_rows": 852114,
+        "failed_cells": 0,
+        "passed": true,
+        "source": "stock/0-4225.log",
+        "stock_record": {
+          "passed": true,
+          "geometry_range": [
+            0,
+            4225
+          ],
+          "adopted_rows": 852114,
+          "adopted_cells": 90259,
+          "child_vertices": 95187271,
+          "endpoint_tests": 991525566,
+          "pair_tests": 12273311,
+          "certified_unions": 16308375,
+          "failed_cells": 0
+        }
+      },
+      {
+        "geometry_range": [
+          4225,
+          7437
+        ],
+        "source_prefix": [
+          4225,
+          7437
+        ],
+        "adopted_rows": 1557103,
+        "failed_cells": 0,
+        "passed": true,
+        "source": "stock/4225-8450.log",
+        "stock_record": {
+          "geometry_finished": 7436,
+          "rows": 1557103,
+          "vertices": 151198334,
+          "pair_tests": 16753656,
+          "failures": 0,
+          "seconds": 1121.5
+        }
+      },
+      {
+        "geometry_range": [
+          7437,
+          8450
+        ],
+        "source_prefix": [
+          7350,
+          8450
+        ],
+        "adopted_rows": 341408,
+        "failed_cells": 0,
+        "passed": true,
+        "source": "stock-resumed/7350-8450.log",
+        "stock_record": {
+          "passed": true,
+          "geometry_range": [
+            7350,
+            8450
+          ],
+          "adopted_rows": 357172,
+          "adopted_cells": 29593,
+          "child_vertices": 19414143,
+          "endpoint_tests": 201852871,
+          "pair_tests": 2032633,
+          "certified_unions": 3312649,
+          "failed_cells": 0
+        }
+      },
+      {
+        "geometry_range": [
+          8450,
+          9572
+        ],
+        "source_prefix": [
+          8450,
+          9572
+        ],
+        "adopted_rows": 390376,
+        "failed_cells": 0,
+        "passed": true,
+        "source": "stock/8450-12675.log",
+        "stock_record": {
+          "geometry_finished": 9571,
+          "rows": 390376,
+          "vertices": 55214176,
+          "pair_tests": 6799283,
+          "failures": 0,
+          "seconds": 219.544
+        }
+      },
+      {
+        "geometry_range": [
+          9572,
+          11222
+        ],
+        "source_prefix": [
+          9572,
+          11222
+        ],
+        "adopted_rows": 557721,
+        "failed_cells": 0,
+        "passed": true,
+        "source": "stock-resumed/9572-12675.log",
+        "stock_record": {
+          "geometry_finished": 11221,
+          "rows": 557721,
+          "vertices": 86495442,
+          "pair_tests": 11192663,
+          "failures": 0,
+          "seconds": 476.079
+        }
+      },
+      {
+        "geometry_range": [
+          11222,
+          11800
+        ],
+        "source_prefix": [
+          11222,
+          11800
+        ],
+        "adopted_rows": 242235,
+        "failed_cells": 0,
+        "passed": true,
+        "source": "stock-resumed/11222-11800.log",
+        "stock_record": {
+          "passed": true,
+          "geometry_range": [
+            11222,
+            11800
+          ],
+          "adopted_rows": 242235,
+          "adopted_cells": 23208,
+          "child_vertices": 23936522,
+          "endpoint_tests": 251191547,
+          "pair_tests": 4117767,
+          "certified_unions": 5367924,
+          "failed_cells": 0
+        }
+      },
+      {
+        "geometry_range": [
+          11800,
+          12675
+        ],
+        "source_prefix": [
+          11800,
+          12675
+        ],
+        "adopted_rows": 242852,
+        "failed_cells": 0,
+        "passed": true,
+        "source": "stock-resumed/11800-12675.log",
+        "stock_record": {
+          "passed": true,
+          "geometry_range": [
+            11800,
+            12675
+          ],
+          "adopted_rows": 242852,
+          "adopted_cells": 27700,
+          "child_vertices": 24870758,
+          "endpoint_tests": 261247518,
+          "pair_tests": 4561096,
+          "certified_unions": 5980501,
+          "failed_cells": 0
+        }
+      },
+      {
+        "geometry_range": [
+          12675,
+          12686
+        ],
+        "source_prefix": [
+          12675,
+          12686
+        ],
+        "adopted_rows": 7159,
+        "failed_cells": 0,
+        "passed": true,
+        "source": "stock-last-probe.log",
+        "stock_record": {
+          "passed": true,
+          "geometry_range": [
+            12675,
+            12686
+          ],
+          "adopted_rows": 7159,
+          "adopted_cells": 773,
+          "child_vertices": 724306,
+          "endpoint_tests": 7730314,
+          "pair_tests": 178016,
+          "certified_unions": 218556,
+          "failed_cells": 0
+        }
+      },
+      {
+        "geometry_range": [
+          12686,
+          16900
+        ],
+        "source_prefix": [
+          12686,
+          16900
+        ],
+        "adopted_rows": 486273,
+        "failed_cells": 0,
+        "passed": true,
+        "source": "stock-resumed/12686-16900.log",
+        "stock_record": {
+          "passed": true,
+          "geometry_range": [
+            12686,
+            16900
+          ],
+          "adopted_rows": 486273,
+          "adopted_cells": 64509,
+          "child_vertices": 64520604,
+          "endpoint_tests": 679241932,
+          "pair_tests": 11707691,
+          "certified_unions": 15172748,
+          "failed_cells": 0
+        }
+      }
+    ],
+    "method": "Unmodified stock checker. Each saved zero-failure completed-geometry prefix is matched against exact immutable row counts; disjoint ranges cover the entire graph."
+  },
+  "mask_sha256": "61ad26283a7f1775b4dbc34a7577a47509134e0335e5aa5e669b19b7803e961f",
+  "input_sha256": "125e80b29a628c959d4e56aa92c75c4e80287be4507473308590866fa653468e",
+  "metadata_sha256": "47321dead41496f06a3cc9ec7845938cf609987bf79a97e1564bb4cdd4d10050",
+  "affected_sha256": "bd795bdd03741fd3c85441071b2ac00defc95719e6d5ae3d3b3a2d7df17b6af0",
+  "parent_release": "fec2b8188cc7519ef13bb2f0608110b20151586f"
+}

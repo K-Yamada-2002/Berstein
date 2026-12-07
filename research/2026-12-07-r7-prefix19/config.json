@@ -1,0 +1,12 @@
+{
+  "lower": "4373473241263/1000000000000",
+  "upper": "109336921/25000000",
+  "radius": 28,
+  "additional_bans": [
+    "3121213",
+    "13111312121213",
+    "31113121212131113121212",
+    "1312121213111312121"
+  ],
+  "analytic_scope": "ternary L and M; right and left outward arms use the same declared restrictions, not across the marked 3"
+}
