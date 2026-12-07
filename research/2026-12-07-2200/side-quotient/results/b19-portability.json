@@ -1,0 +1,20 @@
+{
+  "source_states": 130,
+  "quotient_states": 100,
+  "source_rows": 10360706,
+  "source_direct": 4677241,
+  "quotient_rows": 6597868,
+  "quotient_portable": 4612793,
+  "quotient_direct": 1985075,
+  "raw_bytes_sha256": {
+    "candidate.dat": "125e80b29a628c959d4e56aa92c75c4e80287be4507473308590866fa653468e",
+    "closed.bin": "61ad26283a7f1775b4dbc34a7577a47509134e0335e5aa5e669b19b7803e961f",
+    "affected.bin": "bd795bdd03741fd3c85441071b2ac00defc95719e6d5ae3d3b3a2d7df17b6af0"
+  },
+  "quotient_bytes_sha256": {
+    "candidate.dat": "ca0d0a8445c8cb0ae008e33dc7cfae4fde3a94ab0265e950259d86457666d9cd",
+    "source-map.json": "1dc4687a985f39863396b085e1258b6834863aa684f5a649a054bd93ee11239a",
+    "stock-quotient.bin": "72685ffeeee447eaa544868b76aa610d144a785d6bd3b46ef407ac404fd9dba3",
+    "affected-quotient.bin": "4060a1e375f8796c77027394bb857c496b88c94ea0f9fcd0f0a97d1694dea0de"
+  }
+}
