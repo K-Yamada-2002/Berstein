@@ -75,4 +75,6 @@ for i in range(10,20):
  assert len(X)==len(Y)==1 and [X[0][k]for k in ('left','right')]==[Y[0][k]for k in ('left','right')]
 (p/'summary.json').write_text(json.dumps(R,indent=2)+'\n')
 PY
+python3 periodic-detour.py "$out/p100.json" > "$out/detour-periodic.json"
+CF_TERMS=300 node independent-bulk-periods.mjs "$out/detour-periodic.json" > "$out/detour-audit.json"
 printf '%s\n' "$out"

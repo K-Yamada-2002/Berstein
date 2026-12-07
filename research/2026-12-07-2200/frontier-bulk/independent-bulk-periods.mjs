@@ -13,7 +13,8 @@ for (const f of process.argv.slice(2)){
  const z=JSON.parse(fs.readFileSync(f,'utf8'));
  const caps=exact(z.certified_bulk[0]);let prior;
  for(const q of z.periodic_controls){
-  const p=q.word,n=p.length,k=92;
+  const p=q.word,n=p.length,k=Number(process.env.CF_TERMS??92);
+  assert(Number.isSafeInteger(k)&&k>0);
   for(const b of z.bans)assert(!(p.repeat(2+Math.ceil(b.length/n))).includes(b));
   const bounds=[];
   for(let i=0;i<n;i++){

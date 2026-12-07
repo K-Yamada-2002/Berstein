@@ -55,6 +55,16 @@ and in each language the five displayed values strictly increase. These
 controls illustrate the convergence argument; the proof of membership
 does not depend on inferring a pattern from the finite list.
 
+In model 100 there is a simple periodic detour even though the cap itself
+is periodic. The words `(11131212121213)^k 213` are cycles at suffix
+state `213`. Their periods are not divisible by 14, so none is the
+unique maximizing orbit; they have strictly smaller values. A window in
+the middle of the repeated block converges to the maximizing word as
+`k` increases. Thus at this particular value there is *no adjacent
+gap on the left in the full spectra*. This says nothing about distinct
+small gaps approaching the same value from the left. The independent
+audit checks six samples, ending with a distance of about 3.59e-53.
+
 None of this shows that a full interval goes down to any listed cap,
 that the cap is an endpoint of a connected component, or that the
 unrestricted spectrum has a gap. An interval also needs the marked
