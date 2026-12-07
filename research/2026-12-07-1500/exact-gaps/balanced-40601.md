@@ -2,8 +2,10 @@
 
 This test point was mentioned in the numerical list in
 [§1.2 of *Boundary of the Lagrange and Markov spectra near Hall's ray*](https://arxiv.org/html/2611.27731v1#S1.SS2).
-The exact endpoints below are certified here for both classical spectra.
-They are outside the Berstein interval. No Lean claim.
+The exact endpoints and the two-peak argument were already established in
+[the 23 November certificate](https://github.com/K-Yamada-2002/Berstein/blob/da9f2937c829fd795d7ca365654ef6aa81c23afd/research/2026-11-23-below-4p1-gaps/README.md#exact-endpoints-of-the-five-numerical-leads).
+This is an independent replay and returns the same endpoints in both
+classical spectra, outside the Berstein interval. No Lean claim.
 
     approximately (4.060093624987275..., 4.060117376873709...)
 
@@ -12,7 +14,7 @@ expressions. The right endpoint has two maximizing positions at distance
 five. At first, the relaxed graph gave candidate right endpoints that
 were not Markov values: a nearby 3 had a larger height. Raising the
 finite-radius cutoff in that one-peak search did not prove the endpoint.
-The new observation is that the two peaks must be treated together.
+As in the original proof, both peaks have to be treated together.
 
 ## The symmetric comparison
 

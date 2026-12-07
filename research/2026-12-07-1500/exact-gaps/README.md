@@ -1,13 +1,15 @@
 # Automatic exact gaps from local-height constraints and reversible tails
 
-This is a separate, reproducible gap experiment, not evidence about a gap
-inside the Berstein interval. Section 1.2 of [*Boundary of the Lagrange and
-Markov spectra near Hall's ray*](https://arxiv.org/html/2611.27731v1#S1.SS2)
-lists numerical gaps containing the test points below. The authors' worked
-example at 4.080495 is the control. The other verified rows turn numerical
-locations mentioned there into explicit exact endpoints; this is not a claim
-to have originated the proposed locations. No interval or figure registry
-is changed in this draft.
+Independent implementation and regression records for the already
+certified gaps below 4.1. The five originally numerical leads were
+[already proved on 2026-11-23](https://github.com/K-Yamada-2002/Berstein/blob/da9f2937c829fd795d7ca365654ef6aa81c23afd/research/2026-11-23-below-4p1-gaps/README.md#exact-endpoints-of-the-five-numerical-leads).
+This folder reproduces their exact endpoints and the published
+4.080495 control using a separate suffix-graph implementation. It
+does not claim new gap locations, endpoints, or any gap inside the
+Berstein interval. See [the 4.0601 regression](balanced-40601.md)
+for the last of the five earlier results and
+[the paper's numerical list](https://arxiv.org/html/2611.27731v1#S1.SS2)
+for the original leads. No interval or figure registry is changed here.
 
 | Nominal point | Left endpoint (approx.) | Right endpoint (approx.) |
 |---|---:|---:|
