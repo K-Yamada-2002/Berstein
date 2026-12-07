@@ -228,3 +228,10 @@ Perron の局所値を「中央の数字＋左右の連分数の尾」で表す�
 - **Why it helps:** The symmetric model cannot reach the whole window `[4.3952,4.3959]`. An explicit guarded binary-tail product in the asymmetric `11/133` family lies strictly inside that window. This is a model obstruction, not a spectral gap. The three families together have 49 certified physical grafts from `4.3775` to the prior `4.44537` endpoint.
 - **Applicability:** The guard is an independent radius-eight exact ternary rational check, with no assumed `313` ban. The ban `21312` requires a 1 after an outward cut ending in `2131` before the separating run of at least five 2s. The other cut is reflected. This preserves the background language and allows a single Lagrange word via increasingly long marked blocks.
 - **Replay:** [Proof and trusted boundaries](../research/2026-11-27-mixed-floor/README.md); run `bash research/2026-11-27-mixed-floor/verify.sh`. Full independent audit covers 676 geometries and 4,644,327 adopted rows, with 5,558,342,299 exact endpoint comparisons. Discovery scheduling and cached witnesses do not enter the verification. The true component endpoint remains open.
+
+## 2026-12-07：Lean の後続行検算の共通化（ドラフト #40）
+
+| 工夫 | 元の証明から何を変えたか | 効いたところ・適用条件 |
+| --- | --- | --- |
+| **Lean の正確な比較をキャッシュ** | 左右それぞれを従来と同じ方法で正規化し、繰り返し出る有理数端点の計算を再利用。キーがなければ従来の比較で判定する。 | どの入力・表・証人でも従来の真偽値と同じと Lean で証明。#39 の同一 28,501 行で検算部分が 14–16 秒から 5–6 秒。全工程の計測ではない。[等価性の証明・実測](../research/2026-11-27-lean-mixed39/replay-memo/README.md) |
+| **同じ腕なら比を区間でなく厳密に 1 と判定** | 左右の実語と状態が同じ場合は導関数の比が厳密に 1。独立な有理数区間で挟む代わりに、その等式を使って境界の比ビンを検査する。 | #39 の対称な 5 入口で使用。通常の非対称な入口の判定は変更しない。[健全性と入口](../research/2026-11-27-lean-mixed39/spine/r39/README.md) |

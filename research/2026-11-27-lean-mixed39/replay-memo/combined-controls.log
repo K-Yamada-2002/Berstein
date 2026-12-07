@@ -1,0 +1,4 @@
+{"passed":true,"geometry_range":[6307,6308],"adopted_rows":1461,"adopted_cells":101,"child_vertices":107490,"endpoint_tests":3518294,"pair_tests":1591516,"certified_unions":15178,"failed_cells":0}
+accepted through 6307: 101 cells, 1461 adopted rows, elapsed_ms=800; grouped=true; memo=true
+{"passed":true,"geometry_range":[288,289],"adopted_rows":7078,"adopted_cells":281,"child_vertices":959147,"endpoint_tests":37995358,"pair_tests":17941363,"certified_unions":122068,"failed_cells":0}
+accepted through 288: 281 cells, 7078 adopted rows, elapsed_ms=1652; grouped=true; memo=true
