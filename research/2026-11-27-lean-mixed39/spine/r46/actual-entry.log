@@ -1,0 +1,8 @@
+checked all 60 ratio caches from the graph input
+R46 atlas and the single physical graft accepted, labels=604 states=60 extensions=511 elapsed_ms=13121; mutated word, common tag and cleared root atom rejected
+real 43.71
+user 21.20
+sys 8.26
+preflight: 60 states, 511 extensions, 281 ratio bins, 32371200 bitmap bytes
+rejected mutation: child geometry=1355, bin=4, type=1
+accepted through 1352: 1 cells, 27 adopted rows, elapsed_ms=244; grouped=true

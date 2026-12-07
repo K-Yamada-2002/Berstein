@@ -1,0 +1,82 @@
+{
+  "full_successor_replay": false,
+  "geometry_count": 64,
+  "scope": 676,
+  "adopted_rows_accepted": 455927,
+  "adopted_rows_total": 4644327,
+  "full_kernel_reduction": false,
+  "shards": [
+    {
+      "geometry_range": [
+        136,
+        144
+      ],
+      "rows": 56807,
+      "cells": 2248,
+      "lean_ms": 23104
+    },
+    {
+      "geometry_range": [
+        160,
+        168
+      ],
+      "rows": 56825,
+      "cells": 2248,
+      "lean_ms": 26342
+    },
+    {
+      "geometry_range": [
+        184,
+        192
+      ],
+      "rows": 56994,
+      "cells": 2248,
+      "lean_ms": 22757
+    },
+    {
+      "geometry_range": [
+        208,
+        216
+      ],
+      "rows": 56912,
+      "cells": 2248,
+      "lean_ms": 26906
+    },
+    {
+      "geometry_range": [
+        216,
+        224
+      ],
+      "rows": 56576,
+      "cells": 2248,
+      "lean_ms": 24447
+    },
+    {
+      "geometry_range": [
+        240,
+        248
+      ],
+      "rows": 57162,
+      "cells": 2248,
+      "lean_ms": 25505
+    },
+    {
+      "geometry_range": [
+        264,
+        272
+      ],
+      "rows": 57421,
+      "cells": 2248,
+      "lean_ms": 21285
+    },
+    {
+      "geometry_range": [
+        288,
+        296
+      ],
+      "rows": 57230,
+      "cells": 2248,
+      "lean_ms": 21876
+    }
+  ]
+}
