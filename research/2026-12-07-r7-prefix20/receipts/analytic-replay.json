@@ -1,0 +1,27 @@
+{
+  "cold_reconstruction": true,
+  "exact_entry": {
+    "root_rows": 1,
+    "interval": [
+      "4373473940903/1000000000000",
+      "109336921/25000000"
+    ],
+    "exact": true,
+    "admissible_mask_bytes": 161460352,
+    "claimed_graft_join_exact": true
+  },
+  "seams": {
+    "contexts": 65,
+    "legal_finite_words": 657030,
+    "separator_length": 71,
+    "passed": true
+  },
+  "radius_24_guards": 2,
+  "erased_required_root_rejected": true,
+  "adopted_input_digests": [
+    "a5ef99983fcd50ca63acaba5cb7f573c881bb6c816fbf9689fd10c8f1a5a12e4  candidate.dat",
+    "27998a179e81e3112ecb054a0d86e4117cf86db580dfe5029ce9cfbe71a43d9c  candidate.json",
+    "68acbafc3ae204e56b08bac64c07f661df0cc0f06452bc4f1e3bce5d0c312b50  adopted.bin",
+    "0755fd786c809ef30def99022a2bf9e0efcef0de70f74d0dd558eaa22425439c  affected.bin"
+  ]
+}
