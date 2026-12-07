@@ -1,0 +1,41 @@
+{
+  "cold_reconstruction": true,
+  "exact_entry": {
+    "root_rows": 1,
+    "interval": [
+      "2186737967737/500000000000",
+      "109336921/25000000"
+    ],
+    "exact": true,
+    "admissible_mask_bytes": 166316032,
+    "claimed_graft_join_exact": true
+  },
+  "seams": {
+    "contexts": 66,
+    "legal_finite_words": 657030,
+    "separator_length": 71,
+    "passed": true
+  },
+  "two_radius_24_guards_passed": true,
+  "erased_required_root_rejected": true,
+  "adopted_input_digests": [
+    "e70d060e5dce9c5896088bb044c2e571aec036fe5ddf4e56a0fa85acf7148b7b  candidate.dat",
+    "1994ef21867f69d10d8fe152d8927f5d5d00c04e71afe814f288f76bf0d0b206  candidate.json",
+    "33a7762b69028c482f91c0584f96103de084aba90b74c1dc93f3bc8d421cf4bf  adopted.bin",
+    "064bdbc656adbb75022c5a07144ceb809993ad633e59b28f7cd675c443070e4a  affected.bin"
+  ],
+  "inherited_sample": {
+    "passed": true,
+    "geometry_range": [
+      0,
+      18496
+    ],
+    "adopted_rows": 785,
+    "adopted_cells": 785,
+    "child_vertices": 809652,
+    "endpoint_tests": 8281045,
+    "pair_tests": 23434,
+    "certified_unions": 41092,
+    "failed_cells": 0
+  }
+}

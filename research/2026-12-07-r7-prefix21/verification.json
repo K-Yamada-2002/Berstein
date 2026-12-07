@@ -1,0 +1,89 @@
+{
+  "passed": true,
+  "sizes": [
+    18496,
+    11052326
+  ],
+  "input_sha256": "e70d060e5dce9c5896088bb044c2e571aec036fe5ddf4e56a0fa85acf7148b7b",
+  "mask_sha256": "33a7762b69028c482f91c0584f96103de084aba90b74c1dc93f3bc8d421cf4bf",
+  "parent_probe_sha256": "064bdbc656adbb75022c5a07144ceb809993ad633e59b28f7cd675c443070e4a",
+  "portable_rows": 8564972,
+  "direct_rows": 2487354,
+  "stock": {
+    "passed": true,
+    "complete_geometry_range": [
+      0,
+      18496
+    ],
+    "adopted_rows": 2487354,
+    "pieces": [
+      {
+        "geometry_range": [
+          0,
+          10362
+        ],
+        "adopted_rows": 1600674,
+        "failed_cells": 0,
+        "passed": true,
+        "receipt_type": "completed_prefix_before_cloud_pause",
+        "progress_log_sha256": "e427996496e97e4ebb0e741077f99704164a8ce26d7e2c43110a7bf2b15265e6"
+      },
+      {
+        "passed": true,
+        "geometry_range": [
+          10362,
+          12600
+        ],
+        "adopted_rows": 403844,
+        "adopted_cells": 51022,
+        "child_vertices": 61099117,
+        "endpoint_tests": 636791896,
+        "pair_tests": 8248113,
+        "certified_unions": 11098796,
+        "failed_cells": 0
+      },
+      {
+        "passed": true,
+        "geometry_range": [
+          12600,
+          14800
+        ],
+        "adopted_rows": 300013,
+        "adopted_cells": 34866,
+        "child_vertices": 33314368,
+        "endpoint_tests": 350597037,
+        "pair_tests": 6146014,
+        "certified_unions": 7883939,
+        "failed_cells": 0
+      },
+      {
+        "passed": true,
+        "geometry_range": [
+          14800,
+          16650
+        ],
+        "adopted_rows": 109794,
+        "adopted_cells": 16444,
+        "child_vertices": 15879937,
+        "endpoint_tests": 167566057,
+        "pair_tests": 3198317,
+        "certified_unions": 4036443,
+        "failed_cells": 0
+      },
+      {
+        "passed": true,
+        "geometry_range": [
+          16650,
+          18496
+        ],
+        "adopted_rows": 73029,
+        "adopted_cells": 9356,
+        "child_vertices": 8997110,
+        "endpoint_tests": 94700312,
+        "pair_tests": 1601351,
+        "certified_unions": 2042841,
+        "failed_cells": 0
+      }
+    ]
+  }
+}
