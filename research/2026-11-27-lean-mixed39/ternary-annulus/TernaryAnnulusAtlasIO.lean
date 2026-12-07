@@ -1,6 +1,7 @@
 import TernaryAnnulusGuard
 import TernaryAnnulusFinite
 import TernaryAnnulusAtlasLabels
+import TernaryAnnulusActualWords
 import SemanticAtlas
 import SparseReplayInput
 
@@ -101,6 +102,9 @@ def main (args : List String) : IO UInt32 := do
     unless Berstein.TernaryAnnulus.Bands.atlasLabelsOK I D do
       throw (IO.userError "all-scale seed greedy label does not agree with the actual atlas")
     IO.println "all 76 actual seed atlas labels equal the certified greedy streams"
+    unless Berstein.TernaryAnnulus.Bands.seedArmsCheck I D do
+      throw (IO.userError "all-scale seed physical words rejected")
+    IO.println "all 38 actual seed arms pass the check for legality, context, parity and shape at every scale"
     let p := Berstein.TernaryAnnulus.Guard.profile
     let S := Berstein.TernaryAnnulus.FiniteGraft.span
     let R := Berstein.TernaryAnnulus.FiniteGraft.roots

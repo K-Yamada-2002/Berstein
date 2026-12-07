@@ -23,7 +23,7 @@ export LEAN_PATH="$build:$mixed:$outward:$r7/src:$r7/overlay:$(env -u LEAN_PATH 
 cd "$build"
 cp "$here"/TernaryAnnulus*.lean .
 mapfile -t guard < "$here/fixtures/guard-modules.txt"
-for f in TernaryAnnulus{,Gain,Den,Glue,Expr,Bands,Ratio,Coeffs,Prefixes,Greedy,Limit,Automaton,Seeds,Context,Shape}    "${guard[@]}" TernaryAnnulus{Point,Wide,FiniteData,Finite,Labels,Bits,AtlasLabels}; do
+for f in TernaryAnnulus{,Gain,Den,Glue,Expr,Bands,Ratio,Coeffs,Prefixes,Greedy,Limit,Automaton,Seeds,Context,Shape}    "${guard[@]}" TernaryAnnulus{Point,Wide,FiniteData,Finite,Labels,Bits,AtlasLabels,Words,Scaled,DenCore,ActualWords}; do
   "$lean" -DautoImplicit=false -o "$f.olean" "$f.lean"
 done
 if [[ -n $data ]]; then

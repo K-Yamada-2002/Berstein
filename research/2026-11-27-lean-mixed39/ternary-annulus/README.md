@@ -45,12 +45,16 @@ acceptance is not full reduction of the table in the kernel.
   check and removing a required bit failed. A finite-cycle
   checker also established that all 76 actual seed atlas labels
   are equal to their chosen greedy streams (see [atlas label
-  replay](atlas-labels.log)).
+  replay](atlas-labels.log)). All 38 actual seed arms passed their
+  all-scale legality, state, parity and shape tests. The exact
+  `seed_value_formula` and `whole_den` lemmas also identify the
+  normalized expressions with real continued fractions and the
+  actual composed continuant denominators.
 - `normalized_annulus` glues the realized bands at all scales to
   the common limiting height. The remaining obligation is to connect
-  each normalized-band formula, tag, physical prefix and seed address
-  to a `RealRow` of the actual length-four atlas for every n, then
-  use that gluing theorem. This draft does not yet prove the entire
+  the verified seed arithmetic and exact physical ratio to a
+  `RealRow` of the actual length-four atlas for every n, then
+  assemble the two finite chains at each scale and apply that gluing theorem. This draft does not yet prove the entire
   all-scale interval, let alone [√20, α] or the whole component.
 
 ## Reproduce

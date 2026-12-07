@@ -21,3 +21,12 @@ after preparing the memo build. It verifies pinned hashes and retains
 disjoint receipts in the output directory. The packed-bin C++ path
 is an untrusted witness generator; Lean checks every emitted tape.
 Use a separate output directory for each frozen graph.
+
+`SpineThroughSeven.connected_left_spine_sound` states the precise
+conditional result from the exact #53 floor to 4.46467619. It adds
+no new mathematical assumption other than acceptance of the
+remaining fixed tables. Compile it with the built #53, mixed, and
+seven-palindrome overlays on the pinned Lean path. The two packed
+#46 pilot shards accepted 169,060 separate adopted rows in 24
+geometries. The two corresponding #43 shards accepted 171,005 rows
+in 24 geometries. No full replay is claimed for #46, #43 or the seven band.
