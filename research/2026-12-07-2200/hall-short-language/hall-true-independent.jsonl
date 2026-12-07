@@ -1,0 +1,7 @@
+{"bans":["131","313","212"],"independent_certificates":2193,"all_graphs":2193,"all_true_thickness_lt_one":true}
+{"bans":["131","313"],"independent_certificates":835,"all_graphs":835,"all_true_thickness_lt_one":true}
+{"bans":["131","323"],"independent_certificates":964,"all_graphs":964,"all_true_thickness_lt_one":true}
+{"bans":["131"],"independent_certificates":54,"all_graphs":54,"all_true_thickness_lt_one":true}
+{"bans":["313","323"],"independent_certificates":117,"all_graphs":117,"all_true_thickness_lt_one":true}
+{"bans":["313"],"independent_certificates":54,"all_graphs":54,"all_true_thickness_lt_one":true}
+{"bans":["323"],"independent_certificates":54,"all_graphs":54,"all_true_thickness_lt_one":true}

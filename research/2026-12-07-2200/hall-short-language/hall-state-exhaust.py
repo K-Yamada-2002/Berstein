@@ -69,11 +69,12 @@ def evaluate(E,n):
  S=[v for a in A if (v:=state(a)) is not None]
  assert S
  return tuple(min(q[t]for q in S)for t in range(3))
-for b in sys.argv[1:]:
- S,E,M=subgraphs(b.split(','));pl=[]
- for m in sorted(M):
-  q=evaluate(m,len(S));pl.append((q,m))
- out=[]
- for i in range(3):
-  q,m=max(pl,key=lambda k:k[0][i]);out.append(dict(value=str(q[i]),decimal=float(q[i]),edges=[(S[a],str(d),S[t])for a,d,t in m]))
- print(json.dumps(dict(bans=b,original_states=len(S),original_edges=len(E),scc_languages=len(M),best=dict(zip(('certified_lower','upper_at_shape_zero','upper_for_any_shape'),out)))),flush=True)
+if __name__=='__main__':
+ for b in sys.argv[1:]:
+  S,E,M=subgraphs(b.split(','));pl=[]
+  for m in sorted(M):
+   q=evaluate(m,len(S));pl.append((q,m))
+  out=[]
+  for i in range(3):
+   q,m=max(pl,key=lambda k:k[0][i]);out.append(dict(value=str(q[i]),decimal=float(q[i]),edges=[(S[a],str(d),S[t])for a,d,t in m]))
+  print(json.dumps(dict(bans=b,original_states=len(S),original_edges=len(E),scc_languages=len(M),best=dict(zip(('certified_lower','upper_at_shape_zero','upper_for_any_shape'),out)))),flush=True)
