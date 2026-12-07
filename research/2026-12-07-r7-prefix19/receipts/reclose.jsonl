@@ -1,0 +1,17 @@
+{"round":1,"cells":1088547,"checked":540652,"lost":133924,"total_lost":133924,"lost_roots":0,"remaining":10442104,"seconds":232.651}
+{"round":2,"cells":1080193,"checked":281386,"lost":45470,"total_lost":179394,"lost_roots":0,"remaining":10396634,"seconds":182.448}
+{"round":3,"cells":1076773,"checked":316658,"lost":15088,"total_lost":194482,"lost_roots":0,"remaining":10381546,"seconds":208.87}
+{"round":4,"cells":1076221,"checked":284136,"lost":7396,"total_lost":201878,"lost_roots":0,"remaining":10374150,"seconds":140.494}
+{"round":5,"cells":1076049,"checked":248104,"lost":4434,"total_lost":206312,"lost_roots":0,"remaining":10369716,"seconds":150.32}
+{"round":6,"cells":1075985,"checked":194764,"lost":3184,"total_lost":209496,"lost_roots":0,"remaining":10366532,"seconds":107.018}
+{"round":7,"cells":1075933,"checked":152155,"lost":2038,"total_lost":211534,"lost_roots":0,"remaining":10364494,"seconds":122.379}
+{"round":8,"cells":1075921,"checked":106806,"lost":1378,"total_lost":212912,"lost_roots":0,"remaining":10363116,"seconds":89.5112}
+{"round":9,"cells":1075905,"checked":82290,"lost":1046,"total_lost":213958,"lost_roots":0,"remaining":10362070,"seconds":67.5835}
+{"round":10,"cells":1075865,"checked":67916,"lost":640,"total_lost":214598,"lost_roots":0,"remaining":10361430,"seconds":43.7326}
+{"round":11,"cells":1075855,"checked":42956,"lost":406,"total_lost":215004,"lost_roots":0,"remaining":10361024,"seconds":37.288}
+{"round":12,"cells":1075849,"checked":27341,"lost":232,"total_lost":215236,"lost_roots":0,"remaining":10360792,"seconds":25.602}
+{"round":13,"cells":1075847,"checked":10813,"lost":72,"total_lost":215308,"lost_roots":0,"remaining":10360720,"seconds":8.25778}
+{"round":14,"cells":1075847,"checked":2328,"lost":9,"total_lost":215317,"lost_roots":0,"remaining":10360711,"seconds":1.914}
+{"round":15,"cells":1075847,"checked":2678,"lost":1,"total_lost":215318,"lost_roots":0,"remaining":10360710,"seconds":1.65192}
+{"round":16,"cells":1075847,"checked":1553,"lost":4,"total_lost":215322,"lost_roots":0,"remaining":10360706,"seconds":1.1014}
+{"round":17,"cells":1075847,"checked":2469,"lost":0,"total_lost":215322,"lost_roots":0,"remaining":10360706,"seconds":1.30641}

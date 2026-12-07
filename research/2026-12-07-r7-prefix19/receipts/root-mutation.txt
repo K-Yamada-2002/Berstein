@@ -1,0 +1,1 @@
+Required physical entry bit: erased in a separate copy; independent checker rejected that copy.
