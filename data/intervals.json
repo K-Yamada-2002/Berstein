@@ -537,6 +537,36 @@
         "date": "2026-12-06",
         "code_commit": "a401b2ce2047ebb3e50c266592e8fa4a96b4ab12"
       }
+    },
+    {
+      "id": "r7-prefix21-20261207",
+      "lower": "4.373475935474",
+      "upper": "4.37347684",
+      "date": "2026-12-07",
+      "date_kind": "verification",
+      "status": "verified",
+      "forbidden_words": [
+        "1313",
+        "21312",
+        "311131213",
+        "312131113",
+        "3131",
+        "131212131",
+        "3121213",
+        "13111312121213",
+        "31113121212131113121212",
+        "131212121311131212121"
+      ],
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/dff13821ff0683a37406fd69cb6b2f71ccef2b91/research/2026-12-07-r7-prefix21/README.md",
+      "source_commit": "dff13821ff0683a37406fd69cb6b2f71ccef2b91",
+      "proof_path": "research/2026-12-07-r7-prefix21/README.md",
+      "notes": "Both L_3 and M_3. Shorten the third outward forbidden word by two digits. Exact transfer for 8,564,972 rows and direct independent stock replay for 2,487,354. Not the true component endpoint.",
+      "verification": {
+        "report_path": "research/2026-12-07-r7-prefix21/verification.json",
+        "command": "bash research/2026-12-07-r7-prefix21/verify.sh",
+        "date": "2026-12-07",
+        "code_commit": "dff13821ff0683a37406fd69cb6b2f71ccef2b91"
+      }
     }
   ]
 }
