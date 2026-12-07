@@ -1,0 +1,254 @@
+[
+  {
+    "tag": "plusBulk",
+    "ctr": "none",
+    "profile": "profile",
+    "encoded": "LRLR.LRL..R.LRL.R.LRL.R....................RRLR..L.RLR.L.RLR.L..RLR.LLRL.R...R.RL.R..L..RRLRL..R..L................................................."
+  },
+  {
+    "tag": "minusBulk",
+    "ctr": "none",
+    "profile": "(reversed profile)",
+    "encoded": "LRLR.LRL..R.LRL.R.LRL.R..LRL.RRLR.L...L.LR.L..R..LLRLR..L..R...........................................RRLR..L.RLR.L.RLR.L.........................."
+  },
+  {
+    "tag": "m20",
+    "ctr": "(some (-20))",
+    "profile": "profile",
+    "encoded": "LRLR.LRL..R.LRL.R.LRL.R..LRL.RRLR.L...L.LR.L..R..LLR.......................................RRLR..L.RLR.L.RLR.L.........................."
+  },
+  {
+    "tag": "m19",
+    "ctr": "(some (-19))",
+    "profile": "profile",
+    "encoded": "LRLR.LRL..R.LRL.R.LRL.R..LRL.RRLR.L...L.LR.L..R..LLR.......................................RRLR..L.RLR.L.RLR.L.........................."
+  },
+  {
+    "tag": "m18",
+    "ctr": "(some (-18))",
+    "profile": "profile",
+    "encoded": "LRLR.LRL..R.LRL.R.LRL.R..LRL.RRLR.L...L.LR..................................RRLR..L.RLR.L.RLR.L.........................."
+  },
+  {
+    "tag": "m17",
+    "ctr": "(some (-17))",
+    "profile": "profile",
+    "encoded": "LRLR.LRL..R.LRL.R.LRL.R..LRL.RRLR..L.LR..................................RRLR..L.RLR.L.RLR.L.........................."
+  },
+  {
+    "tag": "m16",
+    "ctr": "(some (-16))",
+    "profile": "profile",
+    "encoded": "LRLR.LRL..R.LRL.R.LRL.R..LRL.RR...........................RRLR..L.RLR.L.RLR.L.........................."
+  },
+  {
+    "tag": "m15",
+    "ctr": "(some (-15))",
+    "profile": "profile",
+    "encoded": "LRLR.LRL..R.LRL.R.LRL.R..LRL.R.........................RRLR..L.RLR.L.RLR.L.........................."
+  },
+  {
+    "tag": "m14",
+    "ctr": "(some (-14))",
+    "profile": "profile",
+    "encoded": "LRLR.LRL..R.LRL.R.LRL.R..LR......................RRLR..L.RLR.L.RLR.L.........................."
+  },
+  {
+    "tag": "m13",
+    "ctr": "(some (-13))",
+    "profile": "profile",
+    "encoded": "LRLR.LRL..R.LRL.R.LRL.R..LR......................RRLR..L.RLR.L.RLR........................."
+  },
+  {
+    "tag": "m12",
+    "ctr": "(some (-12))",
+    "profile": "profile",
+    "encoded": "LRLR.LRL..R.LRL.R.LR.................RRLR..L.RLR.L.R....................."
+  },
+  {
+    "tag": "m11",
+    "ctr": "(some (-11))",
+    "profile": "profile",
+    "encoded": "LRLR.LRL..R.LRL.R..............RRLR..L.RLR..................."
+  },
+  {
+    "tag": "m10",
+    "ctr": "(some (-10))",
+    "profile": "profile",
+    "encoded": "LRLR.LRL..R.LR...........RRLR..L.R..............."
+  },
+  {
+    "tag": "m9",
+    "ctr": "(some (-9))",
+    "profile": "profile",
+    "encoded": "LRLR.LRL..R........RRLR..L.R..............."
+  },
+  {
+    "tag": "m8",
+    "ctr": "(some (-8))",
+    "profile": "profile",
+    "encoded": "LRLR.LR......RR.........."
+  },
+  {
+    "tag": "m7",
+    "ctr": "(some (-7))",
+    "profile": "profile",
+    "encoded": "LRLR...R........"
+  },
+  {
+    "tag": "m6",
+    "ctr": "(some (-6))",
+    "profile": "profile",
+    "encoded": "LR....."
+  },
+  {
+    "tag": "m5",
+    "ctr": "(some (-5))",
+    "profile": "profile",
+    "encoded": "LR....."
+  },
+  {
+    "tag": "m4",
+    "ctr": "(some (-4))",
+    "profile": "profile",
+    "encoded": "L..."
+  },
+  {
+    "tag": "m3",
+    "ctr": "(some (-3))",
+    "profile": "profile",
+    "encoded": "."
+  },
+  {
+    "tag": "m2",
+    "ctr": "(some (-2))",
+    "profile": "profile",
+    "encoded": "."
+  },
+  {
+    "tag": "m1",
+    "ctr": "(some (-1))",
+    "profile": "profile",
+    "encoded": "."
+  },
+  {
+    "tag": "p1",
+    "ctr": "(some (1))",
+    "profile": "profile",
+    "encoded": "."
+  },
+  {
+    "tag": "p2",
+    "ctr": "(some (2))",
+    "profile": "profile",
+    "encoded": "."
+  },
+  {
+    "tag": "p3",
+    "ctr": "(some (3))",
+    "profile": "profile",
+    "encoded": "."
+  },
+  {
+    "tag": "p4",
+    "ctr": "(some (4))",
+    "profile": "profile",
+    "encoded": "LR....."
+  },
+  {
+    "tag": "p5",
+    "ctr": "(some (5))",
+    "profile": "profile",
+    "encoded": "."
+  },
+  {
+    "tag": "p6",
+    "ctr": "(some (6))",
+    "profile": "profile",
+    "encoded": "L..."
+  },
+  {
+    "tag": "p7",
+    "ctr": "(some (7))",
+    "profile": "profile",
+    "encoded": "LRL.RRL............"
+  },
+  {
+    "tag": "p8",
+    "ctr": "(some (8))",
+    "profile": "profile",
+    "encoded": "LRLR.L....RRL............"
+  },
+  {
+    "tag": "p9",
+    "ctr": "(some (9))",
+    "profile": "profile",
+    "encoded": "LRLR.LRL........RRLR..L.RL................."
+  },
+  {
+    "tag": "p10",
+    "ctr": "(some (10))",
+    "profile": "profile",
+    "encoded": "LRLR.LRL..R.L.........RRLR..L.RL................."
+  },
+  {
+    "tag": "p11",
+    "ctr": "(some (11))",
+    "profile": "profile",
+    "encoded": "LRLR.LRL..R.LRL.R.L...............RRLR..L.RLR.L.RL......................."
+  },
+  {
+    "tag": "p12",
+    "ctr": "(some (12))",
+    "profile": "profile",
+    "encoded": "LRLR.LRL..R.LRL.R.L...............RRLR..L.RLR.L.RL......................."
+  },
+  {
+    "tag": "p13",
+    "ctr": "(some (13))",
+    "profile": "profile",
+    "encoded": "LRLR.LRL..R.LRL.R.LRL.R....................RRLR..L.RLR.L.RLR.L.........................."
+  },
+  {
+    "tag": "p14",
+    "ctr": "(some (14))",
+    "profile": "profile",
+    "encoded": "LRLR.LRL..R.LRL.R.LRL.R....................RRLR..L.RLR.L.RLR.L..RL............................"
+  },
+  {
+    "tag": "p15",
+    "ctr": "(some (15))",
+    "profile": "profile",
+    "encoded": "LRLR.LRL..R.LRL.R.LRL.R....................RRLR..L.RLR.L.RLR.L..RLR.L..............................."
+  },
+  {
+    "tag": "p16",
+    "ctr": "(some (16))",
+    "profile": "profile",
+    "encoded": "LRLR.LRL..R.LRL.R.LRL.R....................RRLR..L.RLR.L.RLR.L..RLR.LL................................."
+  },
+  {
+    "tag": "p17",
+    "ctr": "(some (17))",
+    "profile": "profile",
+    "encoded": "LRLR.LRL..R.LRL.R.LRL.R....................RRLR..L.RLR.L.RLR.L..RLR.LLRL.R......................................"
+  },
+  {
+    "tag": "p18",
+    "ctr": "(some (18))",
+    "profile": "profile",
+    "encoded": "LRLR.LRL..R.LRL.R.LRL.R....................RRLR..L.RLR.L.RLR.L..RLR.LLRL.R...R.RL.R..L..RRLRL................................................."
+  },
+  {
+    "tag": "p19",
+    "ctr": "(some (19))",
+    "profile": "profile",
+    "encoded": "LRLR.LRL..R.LRL.R.LRL.R....................RRLR..L.RLR.L.RLR.L..RLR.LLRL.R...R.RL.R..L........................................."
+  },
+  {
+    "tag": "p20",
+    "ctr": "(some (20))",
+    "profile": "profile",
+    "encoded": "LRLR.LRL..R.LRL.R.LRL.R....................RRLR..L.RLR.L.RLR.L..RLR.LLRL.R...R.RL.R..L..RRL............................................."
+  }
+]

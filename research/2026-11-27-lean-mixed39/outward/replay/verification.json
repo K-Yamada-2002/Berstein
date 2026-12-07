@@ -1,0 +1,1045 @@
+{
+  "source_main": "14bacf5f70efe248460ce7632bf3987119d94bb2",
+  "interval": [
+    "4.37347670335604129040107708\u2026",
+    "4.37347684"
+  ],
+  "lean_revision": "f054605aea4b840552cca2e725580bffd1e1b704",
+  "mathlib_revision": "520045ab14e26149ee970e2e617ca04b09bde5d6",
+  "artifact_sha256": {
+    "candidate.dat": "24667bb9c4ed12f6d984a036af2ccf5f506972107147f059c1054b2f4fc63173",
+    "candidate.json": "182ea6b3075030e42d37b5b3a58ef9c944ee9ccb17406d7ceabe04be14f00018",
+    "adopted.bin": "81de7df8775a0d3237d37f63812ea8b5f520592538ab059ac253371d65b919f6",
+    "atlas.dat": "45db6222373381950f9e19014844e2228c8dd2454f6c52a571e96dd5e6aacdb0"
+  },
+  "compiled_execution": {
+    "full_successor_replay": true,
+    "adopted_rows_accepted": 4167714,
+    "cells_accepted": 429589,
+    "geometries_checked": 6724,
+    "scope_total": 6724,
+    "shards": [
+      {
+        "geometry_range": [
+          0,
+          64
+        ],
+        "cells": 7636,
+        "rows": 70876,
+        "lean_ms": 103052,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          64,
+          128
+        ],
+        "cells": 8534,
+        "rows": 83946,
+        "lean_ms": 113653,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          128,
+          192
+        ],
+        "cells": 7770,
+        "rows": 80582,
+        "lean_ms": 109279,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          192,
+          256
+        ],
+        "cells": 6038,
+        "rows": 77872,
+        "lean_ms": 80725,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          256,
+          384
+        ],
+        "cells": 10282,
+        "rows": 115042,
+        "lean_ms": 162796,
+        "exporter": "original"
+      },
+      {
+        "geometry_range": [
+          384,
+          512
+        ],
+        "cells": 7363,
+        "rows": 73640,
+        "lean_ms": 123196,
+        "exporter": "original"
+      },
+      {
+        "geometry_range": [
+          512,
+          640
+        ],
+        "cells": 7301,
+        "rows": 66292,
+        "lean_ms": 115242,
+        "exporter": "original"
+      },
+      {
+        "geometry_range": [
+          640,
+          704
+        ],
+        "cells": 2776,
+        "rows": 18361,
+        "lean_ms": 55508,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          704,
+          768
+        ],
+        "cells": 2745,
+        "rows": 19330,
+        "lean_ms": 60968,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          768,
+          832
+        ],
+        "cells": 2621,
+        "rows": 18318,
+        "lean_ms": 58699,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          832,
+          896
+        ],
+        "cells": 2877,
+        "rows": 26085,
+        "lean_ms": 58062,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          896,
+          960
+        ],
+        "cells": 3309,
+        "rows": 30665,
+        "lean_ms": 62924,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          960,
+          1024
+        ],
+        "cells": 2714,
+        "rows": 23343,
+        "lean_ms": 52990,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          1024,
+          1088
+        ],
+        "cells": 2397,
+        "rows": 19966,
+        "lean_ms": 57821,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          1088,
+          1152
+        ],
+        "cells": 3132,
+        "rows": 26430,
+        "lean_ms": 61059,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          1152,
+          1280
+        ],
+        "cells": 2412,
+        "rows": 11717,
+        "lean_ms": 32305,
+        "exporter": "original"
+      },
+      {
+        "geometry_range": [
+          1280,
+          1344
+        ],
+        "cells": 1278,
+        "rows": 6344,
+        "lean_ms": 20303,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          1344,
+          1408
+        ],
+        "cells": 1117,
+        "rows": 5837,
+        "lean_ms": 23546,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          1408,
+          1472
+        ],
+        "cells": 1435,
+        "rows": 7626,
+        "lean_ms": 22897,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          1472,
+          1536
+        ],
+        "cells": 8886,
+        "rows": 114923,
+        "lean_ms": 116664,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          1536,
+          1600
+        ],
+        "cells": 8412,
+        "rows": 98602,
+        "lean_ms": 111876,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          1600,
+          1664
+        ],
+        "cells": 6519,
+        "rows": 67664,
+        "lean_ms": 102065,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          1664,
+          1728
+        ],
+        "cells": 3843,
+        "rows": 37944,
+        "lean_ms": 62590,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          1728,
+          1792
+        ],
+        "cells": 6765,
+        "rows": 75581,
+        "lean_ms": 88997,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          1792,
+          1856
+        ],
+        "cells": 6826,
+        "rows": 77481,
+        "lean_ms": 96281,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          1856,
+          1920
+        ],
+        "cells": 6918,
+        "rows": 76523,
+        "lean_ms": 101127,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          1920,
+          1984
+        ],
+        "cells": 8844,
+        "rows": 94675,
+        "lean_ms": 129640,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          1984,
+          2048
+        ],
+        "cells": 9017,
+        "rows": 94579,
+        "lean_ms": 136806,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          2048,
+          2112
+        ],
+        "cells": 5019,
+        "rows": 41981,
+        "lean_ms": 93174,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          2112,
+          2176
+        ],
+        "cells": 6938,
+        "rows": 76980,
+        "lean_ms": 88520,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          2176,
+          2240
+        ],
+        "cells": 6912,
+        "rows": 74655,
+        "lean_ms": 96918,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          2240,
+          2304
+        ],
+        "cells": 6575,
+        "rows": 70273,
+        "lean_ms": 93546,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          2304,
+          2368
+        ],
+        "cells": 6947,
+        "rows": 65172,
+        "lean_ms": 95779,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          2368,
+          2432
+        ],
+        "cells": 7037,
+        "rows": 61459,
+        "lean_ms": 82506,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          2432,
+          2496
+        ],
+        "cells": 3392,
+        "rows": 19071,
+        "lean_ms": 59186,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          2496,
+          2560
+        ],
+        "cells": 3513,
+        "rows": 29282,
+        "lean_ms": 45650,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          2560,
+          2624
+        ],
+        "cells": 8220,
+        "rows": 80517,
+        "lean_ms": 107326,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          2624,
+          2688
+        ],
+        "cells": 8702,
+        "rows": 80494,
+        "lean_ms": 103708,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          2688,
+          2752
+        ],
+        "cells": 3799,
+        "rows": 22024,
+        "lean_ms": 54677,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          2752,
+          2816
+        ],
+        "cells": 3442,
+        "rows": 39688,
+        "lean_ms": 47337,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          2816,
+          2880
+        ],
+        "cells": 4353,
+        "rows": 55032,
+        "lean_ms": 58825,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          2880,
+          2944
+        ],
+        "cells": 4868,
+        "rows": 57327,
+        "lean_ms": 69408,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          2944,
+          3008
+        ],
+        "cells": 2936,
+        "rows": 36947,
+        "lean_ms": 33406,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          3008,
+          3072
+        ],
+        "cells": 2625,
+        "rows": 32414,
+        "lean_ms": 30464,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          3072,
+          3136
+        ],
+        "cells": 3215,
+        "rows": 41475,
+        "lean_ms": 43705,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          3136,
+          3200
+        ],
+        "cells": 6078,
+        "rows": 75657,
+        "lean_ms": 79745,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          3200,
+          3264
+        ],
+        "cells": 5280,
+        "rows": 64205,
+        "lean_ms": 68664,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          3264,
+          3328
+        ],
+        "cells": 6834,
+        "rows": 84934,
+        "lean_ms": 89266,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          3328,
+          3392
+        ],
+        "cells": 5965,
+        "rows": 71180,
+        "lean_ms": 75603,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          3392,
+          3456
+        ],
+        "cells": 4536,
+        "rows": 49833,
+        "lean_ms": 65766,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          3456,
+          3520
+        ],
+        "cells": 5024,
+        "rows": 49764,
+        "lean_ms": 83908,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          3520,
+          3584
+        ],
+        "cells": 6139,
+        "rows": 61701,
+        "lean_ms": 89956,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          3584,
+          3648
+        ],
+        "cells": 4796,
+        "rows": 41155,
+        "lean_ms": 70942,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          3648,
+          3712
+        ],
+        "cells": 4403,
+        "rows": 36367,
+        "lean_ms": 76965,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          3712,
+          3776
+        ],
+        "cells": 4994,
+        "rows": 42806,
+        "lean_ms": 76959,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          3776,
+          3840
+        ],
+        "cells": 6290,
+        "rows": 52171,
+        "lean_ms": 97304,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          3840,
+          3904
+        ],
+        "cells": 6688,
+        "rows": 57271,
+        "lean_ms": 99415,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          3904,
+          3968
+        ],
+        "cells": 4391,
+        "rows": 29645,
+        "lean_ms": 59650,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          3968,
+          4032
+        ],
+        "cells": 3491,
+        "rows": 23490,
+        "lean_ms": 53009,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          4032,
+          4096
+        ],
+        "cells": 4065,
+        "rows": 26565,
+        "lean_ms": 54996,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          4096,
+          4160
+        ],
+        "cells": 5089,
+        "rows": 38834,
+        "lean_ms": 79754,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          4160,
+          4224
+        ],
+        "cells": 4337,
+        "rows": 32200,
+        "lean_ms": 65744,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          4224,
+          4288
+        ],
+        "cells": 3992,
+        "rows": 36525,
+        "lean_ms": 68181,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          4288,
+          4352
+        ],
+        "cells": 3821,
+        "rows": 42748,
+        "lean_ms": 63471,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          4352,
+          4416
+        ],
+        "cells": 4020,
+        "rows": 43620,
+        "lean_ms": 65457,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          4416,
+          4480
+        ],
+        "cells": 5130,
+        "rows": 54629,
+        "lean_ms": 84486,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          4480,
+          4544
+        ],
+        "cells": 4147,
+        "rows": 42691,
+        "lean_ms": 71477,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          4544,
+          4608
+        ],
+        "cells": 3205,
+        "rows": 31607,
+        "lean_ms": 55353,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          4608,
+          4672
+        ],
+        "cells": 2623,
+        "rows": 21727,
+        "lean_ms": 52180,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          4672,
+          4736
+        ],
+        "cells": 3016,
+        "rows": 25202,
+        "lean_ms": 50235,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          4736,
+          4800
+        ],
+        "cells": 2988,
+        "rows": 24739,
+        "lean_ms": 45998,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          4800,
+          4864
+        ],
+        "cells": 2634,
+        "rows": 21993,
+        "lean_ms": 49242,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          4864,
+          4928
+        ],
+        "cells": 2797,
+        "rows": 22892,
+        "lean_ms": 46559,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          4928,
+          4992
+        ],
+        "cells": 2240,
+        "rows": 18614,
+        "lean_ms": 55784,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          4992,
+          5056
+        ],
+        "cells": 2621,
+        "rows": 22054,
+        "lean_ms": 50597,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          5056,
+          5120
+        ],
+        "cells": 2145,
+        "rows": 17707,
+        "lean_ms": 47374,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          5120,
+          5184
+        ],
+        "cells": 1772,
+        "rows": 14966,
+        "lean_ms": 43800,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          5184,
+          5248
+        ],
+        "cells": 2613,
+        "rows": 21882,
+        "lean_ms": 50184,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          5248,
+          5312
+        ],
+        "cells": 1651,
+        "rows": 9521,
+        "lean_ms": 30408,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          5312,
+          5376
+        ],
+        "cells": 1417,
+        "rows": 8094,
+        "lean_ms": 22550,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          5376,
+          5440
+        ],
+        "cells": 1390,
+        "rows": 9074,
+        "lean_ms": 26864,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          5440,
+          5504
+        ],
+        "cells": 1416,
+        "rows": 8598,
+        "lean_ms": 25112,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          5504,
+          5568
+        ],
+        "cells": 1607,
+        "rows": 10607,
+        "lean_ms": 41692,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          5568,
+          5632
+        ],
+        "cells": 4919,
+        "rows": 53443,
+        "lean_ms": 78484,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          5632,
+          5696
+        ],
+        "cells": 4708,
+        "rows": 45088,
+        "lean_ms": 70629,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          5696,
+          5760
+        ],
+        "cells": 4041,
+        "rows": 34040,
+        "lean_ms": 67502,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          5760,
+          5824
+        ],
+        "cells": 4050,
+        "rows": 30279,
+        "lean_ms": 67330,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          5824,
+          5888
+        ],
+        "cells": 4605,
+        "rows": 35147,
+        "lean_ms": 79705,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          5888,
+          5952
+        ],
+        "cells": 3451,
+        "rows": 34465,
+        "lean_ms": 49235,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          5952,
+          6016
+        ],
+        "cells": 2915,
+        "rows": 29353,
+        "lean_ms": 45336,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          6016,
+          6080
+        ],
+        "cells": 2181,
+        "rows": 20959,
+        "lean_ms": 40345,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          6080,
+          6144
+        ],
+        "cells": 1895,
+        "rows": 21813,
+        "lean_ms": 35478,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          6144,
+          6208
+        ],
+        "cells": 2514,
+        "rows": 30342,
+        "lean_ms": 41979,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          6208,
+          6272
+        ],
+        "cells": 1443,
+        "rows": 6961,
+        "lean_ms": 25502,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          6272,
+          6336
+        ],
+        "cells": 1025,
+        "rows": 3780,
+        "lean_ms": 15567,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          6336,
+          6400
+        ],
+        "cells": 1322,
+        "rows": 5005,
+        "lean_ms": 20747,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          6400,
+          6464
+        ],
+        "cells": 629,
+        "rows": 2877,
+        "lean_ms": 8888,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          6464,
+          6528
+        ],
+        "cells": 1146,
+        "rows": 6315,
+        "lean_ms": 18527,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          6528,
+          6592
+        ],
+        "cells": 1468,
+        "rows": 17779,
+        "lean_ms": 22228,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          6592,
+          6656
+        ],
+        "cells": 1410,
+        "rows": 15190,
+        "lean_ms": 21759,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          6656,
+          6720
+        ],
+        "cells": 1958,
+        "rows": 22555,
+        "lean_ms": 27299,
+        "exporter": "lazy-error-string"
+      },
+      {
+        "geometry_range": [
+          6720,
+          6724
+        ],
+        "cells": 4,
+        "rows": 20,
+        "lean_ms": 110,
+        "exporter": "lazy-error-string"
+      }
+    ]
+  },
+  "full_table_kernel_reduction": false
+}
