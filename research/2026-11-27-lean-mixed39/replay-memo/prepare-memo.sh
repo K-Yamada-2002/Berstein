@@ -16,7 +16,7 @@ cd -- "$root"
 lean="$(lake env lean --print-prefix)/bin/lean"
 "$lean" --version | grep -F f054605aea4b840552cca2e725580bffd1e1b704
 export LEAN_PATH="$m:$r7/src:$r7/overlay:$(env -u LEAN_PATH lake env printenv LEAN_PATH)"
-cp "$here"/Memo{Replay,ReplayMain,Bench}.lean "$m/"
+cp "$here"/Memo{Replay,ReplayMain,Bench,Stream}.lean "$m/"
 cd -- "$m"
 "$lean" -DautoImplicit=false -o MemoReplay.olean MemoReplay.lean
 t=$(mktemp -d)
@@ -31,4 +31,7 @@ cp "$root/scripts/export_graph.cpp" "$t/"
   python3 -B "$here/emit-prefilter.py"
   echo '6d20962fb823cd9ba225e66fcd965eb7bc902c3a0328aa4dd9d96cdb92078fbf  export-perf/export_graph_prefilter.cpp' | sha256sum -c -
   "${CXX:-c++}" -std=c++17 -O3 export-perf/export_graph_prefilter.cpp -o "$m/export_graph_prefilter"
+  cp "$here/emit-two-sided.py" export-perf/
+  python3 -B export-perf/emit-two-sided.py
+  "${CXX:-c++}" -std=c++17 -O3 export-perf/export_graph_two_sided.cpp -o "$m/export_graph_two_sided"
 )

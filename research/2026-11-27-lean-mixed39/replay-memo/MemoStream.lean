@@ -35,8 +35,12 @@ def run (args : List String) : IO UInt32 := do
   if args.length != 2 then throw (IO.userError "usage: MemoStream.lean graph.dat adopted.bin")
   let i ← readInput args[0]!
   let a ← IO.FS.readBinFile args[1]!
-  if a.size != i.states*i.states*i.bins*i.types || !(a.data.all (fun b => b == 0 || b == 1)) then
-    throw (IO.userError "invalid bitmap")
+  if a.size != i.states*i.states*i.bins*i.types then
+    throw (IO.userError "invalid bitmap length")
+  -- ByteArray's ForIn indexes packed bytes. Calling Array.all on a.data
+  -- expands the complete bitmap to boxed storage first.
+  for b in a do
+    if b != 0 && b != 1 then throw (IO.userError "nonbinary bitmap byte")
   let input ← IO.getStdin
   let output ← IO.getStdout
   output.putStrLn s!"ready states={i.states} bins={i.bins} types={i.types} bytes={a.size}"

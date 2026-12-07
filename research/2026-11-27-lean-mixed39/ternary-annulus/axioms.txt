@@ -9,3 +9,15 @@
 'Berstein.TernaryAnnulus.scales_tend_to_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berstein.TernaryAnnulus.annulus_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berstein.TernaryAnnulus.normalized_annulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.TernaryAnnulus.ScaleExpr.positive_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.TernaryAnnulus.Bands.checked_comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.TernaryAnnulus.Bands.checked_bin_comparisons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.TernaryAnnulus.Bands.sq_ratio_between_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.TernaryAnnulus.Bands.normalized_comparisons_of_rawInput' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berstein.TernaryAnnulus.Bands.bin_comparisons_of_rawInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.TernaryAnnulus.Bands.prefix_coefficientInput_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.TernaryAnnulus.Bands.greedy_is_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.TernaryAnnulus.Bands.greedy_is_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.TernaryAnnulus.fixed_height_realized' depends on axioms: [propext, Classical.choice, Quot.sound]

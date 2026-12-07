@@ -54,3 +54,14 @@ and can be run with
 `lean --run MemoStream.lean GRAPH MASK` in the prepared environment.
 A caller must verify that every disjoint scope, tape and expected row
 count is accounted for; process readiness alone is not acceptance.
+
+
+The stream now scans packed bitmap bytes without constructing a boxed
+array. The optional second-stage C++ witness generator adds a positive
+fast path, keeps a 16-bit prefix counter after checking the bin count,
+and accepts disjoint requests without reparsing the graph. It is
+still untrusted. The old and new generators produced byte-identical
+tapes on #39 [288,292) including a repeat request (28,501 rows), and
+on #53 [6306,6310) also including a repeat request (11,400 rows).
+The [automated proof](MemoReplay.lean) checks the same Boolean
+condition regardless of how the tape was generated.
