@@ -1,0 +1,30 @@
+[
+  {
+    "length": 5,
+    "return_words": 71,
+    "dimension_lower_exact": "131/256",
+    "dimension_lower": 0.51171875,
+    "minima_sum_exact": "502864037839/500000000000"
+  },
+  {
+    "length": 6,
+    "return_words": 201,
+    "dimension_lower_exact": "137/256",
+    "dimension_lower": 0.53515625,
+    "minima_sum_exact": "1007537520209/1000000000000"
+  },
+  {
+    "length": 7,
+    "return_words": 569,
+    "dimension_lower_exact": "283/512",
+    "dimension_lower": 0.552734375,
+    "minima_sum_exact": "501905322443/500000000000"
+  },
+  {
+    "length": 8,
+    "return_words": 1611,
+    "dimension_lower_exact": "579/1024",
+    "dimension_lower": 0.5654296875,
+    "minima_sum_exact": "1008494358541/1000000000000"
+  }
+]

@@ -1,0 +1,38 @@
+--- a/reclose-fast.cpp
++++ b/reclose-fast.cpp
+@@ -296,7 +296,7 @@
+     int failed_type=-1;
+     std::vector<long double> sample_cache;
+     std::vector<Range> normalized_bound, midpoint_bound;
+-    std::vector<std::vector<uint16_t>> legal_menu;
++    std::vector<std::vector<uint32_t>> legal_menu;
+     explicit Verifier(const std::string& input,const std::string& bits):data(read_input(input)) {
+         left_count=right_count=data.states;
+         if(const char* flag=std::getenv("LEFT_COUNT")){
+@@ -307,7 +307,7 @@
+                 require((i<left_count)==(q.state<left_count),"orientation partition not invariant");
+         }
+         for(auto& side:data.sides)prepare_differences(side);
+-        require(data.pairs.size()<=UINT16_MAX,"legal menu too large for packed index");
++        require(data.pairs.size()<=UINT32_MAX,"legal menu too large for packed index");
+         legal_menu.resize(std::size_t(left_count)*right_count);
+         for(std::size_t g=0;g<legal_menu.size();++g) {
+             const auto& l=data.sides[left_index(g)];
+@@ -448,7 +448,7 @@
+         const auto& left=data.sides[left_index(geometry)];
+         const auto& right=data.sides[right_index(geometry)];
+         std::vector<ActivePair> active;
+-        for(uint16_t key:legal_menu[geometry]){
++        for(uint32_t key:legal_menu[geometry]){
+             const auto p=data.pairs[key];
+             const auto& x=left.transitions[p.left];
+             const auto& y=right.transitions[p.right];
+@@ -855,7 +855,7 @@
+             [](uint64_t z){return z!=0;})){
+            const auto& a=v.data.sides[v.left_index(pg)].transitions;
+            const auto& b=v.data.sides[v.right_index(pg)].transitions;
+-           for(uint16_t item:v.legal_menu[pg]){
++           for(uint32_t item:v.legal_menu[pg]){
+              auto m=v.data.pairs[item]; const auto& l=a[m.left]; const auto& r=b[m.right];
+              int child=v.child_index(l.state,r.state);
+              if(change[child*(P+1)+P])dirty_menu.push_back({child,&l,&r});

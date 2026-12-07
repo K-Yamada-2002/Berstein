@@ -1,0 +1,11 @@
+{"round":1,"cells":41796,"checked":41796,"lost":31162,"total_lost":31162,"lost_roots":0,"remaining":1306310,"seconds":52.7747}
+{"round":2,"cells":41796,"checked":41796,"lost":38025,"total_lost":69187,"lost_roots":0,"remaining":1268285,"seconds":69.3698}
+{"round":3,"cells":41796,"checked":41796,"lost":42394,"total_lost":111581,"lost_roots":0,"remaining":1225891,"seconds":139.102}
+{"round":4,"cells":41796,"checked":41796,"lost":48998,"total_lost":160579,"lost_roots":0,"remaining":1176893,"seconds":179.296}
+{"round":5,"cells":41796,"checked":41796,"lost":72311,"total_lost":232890,"lost_roots":0,"remaining":1104582,"seconds":189.035}
+{"round":6,"cells":41796,"checked":41796,"lost":102068,"total_lost":334958,"lost_roots":0,"remaining":1002514,"seconds":205.543}
+{"round":7,"cells":41796,"checked":41796,"lost":137835,"total_lost":472793,"lost_roots":0,"remaining":864679,"seconds":417.567}
+{"round":8,"cells":41796,"checked":41796,"lost":206348,"total_lost":679141,"lost_roots":0,"remaining":658331,"seconds":291.642}
+{"round":9,"cells":41790,"checked":41790,"lost":306893,"total_lost":986034,"lost_roots":0,"remaining":351438,"seconds":315.032}
+{"round":10,"cells":41406,"checked":41406,"lost":285829,"total_lost":1271863,"lost_roots":0,"remaining":65609,"seconds":208.686}
+{"round":11,"cells":27499,"checked":27499,"lost":63324,"total_lost":1335187,"lost_roots":1,"remaining":2285,"seconds":20.2149}
