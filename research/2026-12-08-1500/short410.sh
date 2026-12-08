@@ -1,13 +1,13 @@
 #!/bin/bash
 set -euo pipefail
 P=$(realpath ../numeric_20261207_2200)
-W=/tmp/ber1207e/today;D=$W/short-low/branch-$1;mkdir -p "$D"
+W=/tmp/ber1207e/today;D=$W/short-low/branch-$1${BRANCH_SUFFIX:-};mkdir -p "$D"
 AT="$P/main/research/2026-11-29-evening-palindrome/src"
 E="$P/main/research/2026-12-03-w13-closed/src/audit-split-physical.mjs"
 S=$PWD;C=$W/short-low/marks-4.1.json
 I="$1"
 B=$(jq -r --argjson i "$I" '.guards[]|select(.rank==$i)|.bans|join(",")' "$C")
-ROOT=$(jq -r --argjson i "$I" '.guards[]|select(.rank==$i)|.root|join("/")' "$C")
+ROOT=${ENTRY_OVERRIDE:-$(jq -r --argjson i "$I" '.guards[]|select(.rank==$i)|.root|join("/")' "$C")}
 L=819999/200000;H=820001/200000
 cd "$D";date -u +%FT%TZ >start.utc
 MARKED_ENTRY_SPEC="$ROOT" python3 "$S/generate-directed.py" base "$B" --memory 2 --depth 4 --spine 10 --width 110 --pitch 51/50 --shape-steps 15 --grid 32 > graph.log

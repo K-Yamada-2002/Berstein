@@ -1,0 +1,8 @@
+{"rank":0,"bans":["131","132","231"],"root":"121/211","nodes":82,"maxdepth":9,"remaining":0,"passed":true,"certified_gap":[["71508","17441"],["1894516","462077"]]}
+{"rank":1,"bans":["131","132","231","313"],"root":"121/211","nodes":82,"maxdepth":9,"remaining":0,"passed":true,"certified_gap":[["71508","17441"],["1894516","462077"]]}
+{"rank":3,"bans":["131","132","231","323"],"root":"121/211","nodes":82,"maxdepth":9,"remaining":0,"passed":true,"certified_gap":[["71508","17441"],["1894516","462077"]]}
+{"rank":4,"bans":["131","132","231","333"],"root":"121/211","nodes":80,"maxdepth":9,"remaining":0,"passed":true,"certified_gap":[["71508","17441"],["1454537","354765"]]}
+{"rank":5,"bans":["131","132","231","232"],"root":"121/211","nodes":81,"maxdepth":9,"remaining":0,"passed":true,"certified_gap":[["102655","25038"],["1894516","462077"]]}
+{"rank":13,"bans":["131","23","32"],"root":"121/211","nodes":67,"maxdepth":9,"remaining":0,"passed":true,"certified_gap":[["21861","5332"],["1894516","462077"]]}
+{"rank":17,"bans":["131","23","313","32"],"root":"121/211","nodes":67,"maxdepth":9,"remaining":0,"passed":true,"certified_gap":[["21861","5332"],["1894516","462077"]]}
+{"rank":21,"bans":["131","23","32","333"],"root":"121/211","nodes":66,"maxdepth":9,"remaining":0,"passed":true,"certified_gap":[["21861","5332"],["1014558","247453"]]}

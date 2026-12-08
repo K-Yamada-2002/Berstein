@@ -1,0 +1,14 @@
+{
+  "center": "41/10",
+  "bans": [
+    "131",
+    "132",
+    "231"
+  ],
+  "prefix": "121/212",
+  "period_limit": 4,
+  "depth": 11,
+  "distinct_ray_values": 130188,
+  "count": 0,
+  "pairs": []
+}

@@ -1,0 +1,12 @@
+{"bans": ["131", "132", "231"], "root": "121/211", "target": "4.10000", "nodes": 19, "remaining": 0, "depth": 24, "gap_certified": true, "interior_gap": ["4726935625298525879/1152921504606846976", "4726981353786833061/1152921504606846976"]}
+{"bans": ["131", "132", "231"], "root": "121/211", "target": "4.10001", "nodes": 31, "remaining": 0, "depth": 24, "gap_certified": true, "interior_gap": ["2363494764549070077/576460752303423488", "2363515080182755949/576460752303423488"]}
+{"bans": ["131", "132", "231"], "root": "121/211", "target": "4.101", "nodes": 18354, "remaining": 4791, "depth": 24, "gap_certified": false}
+{"bans": ["131", "132", "231"], "root": "121/211", "target": "4.1099995", "nodes": 64065, "remaining": 25465, "depth": 24, "gap_certified": false}
+{"bans": ["131", "132", "231"], "root": "121/211", "target": "4.11000", "nodes": 53141, "remaining": 18893, "depth": 24, "gap_certified": false}
+{"bans": ["131", "213", "312", "313"], "root": "121/211", "target": "4.10000", "nodes": 3628, "remaining": 524, "depth": 24, "gap_certified": false}
+{"bans": ["131", "213", "312", "313"], "root": "121/211", "target": "4.10001", "nodes": 12204, "remaining": 2874, "depth": 24, "gap_certified": false}
+{"bans": ["131", "213", "312", "313"], "root": "121/211", "target": "4.101", "nodes": 43512, "remaining": 12813, "depth": 24, "gap_certified": false}
+{"bans": ["131", "213", "312", "313"], "root": "121/211", "target": "4.1099995", "nodes": 69000, "remaining": 26395, "depth": 24, "gap_certified": false}
+{"bans": ["131", "213", "312", "313"], "root": "121/211", "target": "4.11000", "nodes": 69000, "remaining": 23921, "depth": 24, "gap_certified": false}
+{"bans": ["131", "132", "231"], "root": "123/222", "target": "4.1099995", "nodes": 41046, "remaining": 10222, "depth": 24, "gap_certified": false}
+{"bans": ["131", "132", "231"], "root": "123/222", "target": "4.11000", "nodes": 65679, "remaining": 24315, "depth": 24, "gap_certified": false}

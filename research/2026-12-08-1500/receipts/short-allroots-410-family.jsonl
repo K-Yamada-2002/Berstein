@@ -1,0 +1,23 @@
+{"bans": ["131", "132", "231"], "root": "/", "target": "4.1", "nodes": 3252, "remaining": 152, "depth": 19, "gap_certified": false, "rank": 0}
+{"bans": ["131", "132", "231", "313"], "root": "/", "target": "4.1", "nodes": 3236, "remaining": 152, "depth": 19, "gap_certified": false, "rank": 1}
+{"bans": ["131", "213", "312", "313"], "root": "/", "target": "4.1", "nodes": 5628, "remaining": 512, "depth": 19, "gap_certified": false, "rank": 2}
+{"bans": ["131", "132", "231", "323"], "root": "/", "target": "4.1", "nodes": 3238, "remaining": 152, "depth": 19, "gap_certified": false, "rank": 3}
+{"bans": ["131", "132", "231", "333"], "root": "/", "target": "4.1", "nodes": 3226, "remaining": 152, "depth": 19, "gap_certified": false, "rank": 4}
+{"bans": ["131", "132", "231", "232"], "root": "/", "target": "4.1", "nodes": 3234, "remaining": 148, "depth": 19, "gap_certified": false, "rank": 5}
+{"bans": ["13", "31"], "root": "/", "target": "4.1", "nodes": 1370, "remaining": 64, "depth": 19, "gap_certified": false, "rank": 6}
+{"bans": ["13", "31", "333"], "root": "/", "target": "4.1", "nodes": 1370, "remaining": 64, "depth": 19, "gap_certified": false, "rank": 7}
+{"bans": ["13", "31", "323"], "root": "/", "target": "4.1", "nodes": 1370, "remaining": 64, "depth": 19, "gap_certified": false, "rank": 8}
+{"bans": ["13", "31", "323", "333"], "root": "/", "target": "4.1", "nodes": 1370, "remaining": 64, "depth": 19, "gap_certified": false, "rank": 9}
+{"bans": ["13", "233", "31", "332"], "root": "/", "target": "4.1", "nodes": 1366, "remaining": 60, "depth": 19, "gap_certified": false, "rank": 10}
+{"bans": ["13", "31", "33"], "root": "/", "target": "4.1", "nodes": 1366, "remaining": 60, "depth": 19, "gap_certified": false, "rank": 11}
+{"bans": ["131", "132", "231", "33"], "root": "/", "target": "4.1", "nodes": 1366, "remaining": 60, "depth": 19, "gap_certified": false, "rank": 12}
+{"bans": ["131", "23", "32"], "root": "/", "target": "4.1", "nodes": 1826, "remaining": 76, "depth": 19, "gap_certified": false, "rank": 13}
+{"bans": ["13", "31", "323", "33"], "root": "/", "target": "4.1", "nodes": 1366, "remaining": 60, "depth": 19, "gap_certified": false, "rank": 14}
+{"bans": ["123", "13", "31", "321"], "root": "/", "target": "4.1", "nodes": 1160, "remaining": 54, "depth": 19, "gap_certified": false, "rank": 15}
+{"bans": ["13", "232", "31"], "root": "/", "target": "4.1", "nodes": 1366, "remaining": 60, "depth": 19, "gap_certified": false, "rank": 16}
+{"bans": ["131", "23", "313", "32"], "root": "/", "target": "4.1", "nodes": 1826, "remaining": 76, "depth": 19, "gap_certified": false, "rank": 17}
+{"bans": ["13", "232", "31", "323"], "root": "/", "target": "4.1", "nodes": 1366, "remaining": 60, "depth": 19, "gap_certified": false, "rank": 18}
+{"bans": ["13", "223", "31", "322"], "root": "/", "target": "4.1", "nodes": 1164, "remaining": 60, "depth": 19, "gap_certified": false, "rank": 19}
+{"bans": ["13", "232", "31", "333"], "root": "/", "target": "4.1", "nodes": 1366, "remaining": 60, "depth": 19, "gap_certified": false, "rank": 20}
+{"bans": ["131", "23", "32", "333"], "root": "/", "target": "4.1", "nodes": 1826, "remaining": 76, "depth": 19, "gap_certified": false, "rank": 21}
+{"bans": ["13", "23", "31", "32"], "root": "/", "target": "4.1", "nodes": 970, "remaining": 50, "depth": 19, "gap_certified": false, "rank": 22}

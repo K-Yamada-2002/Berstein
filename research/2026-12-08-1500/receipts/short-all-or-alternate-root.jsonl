@@ -1,0 +1,6 @@
+{"bans": ["131", "132", "231"], "root": "121/212", "target": "4.1", "nodes": 5014, "remaining": 253, "depth": 24, "gap_certified": false}
+{"bans": ["131", "132", "231"], "root": "121/212", "target": "4.100001", "nodes": 22289, "remaining": 4867, "depth": 24, "gap_certified": false}
+{"bans": ["131", "132", "231"], "root": "121/212", "target": "4.10001", "nodes": 25088, "remaining": 9196, "depth": 24, "gap_certified": false}
+{"bans": ["131", "132", "231"], "root": "/", "target": "4.1", "nodes": 10096, "remaining": 506, "depth": 24, "gap_certified": false}
+{"bans": ["131", "132", "231"], "root": "/", "target": "4.100001", "nodes": 44643, "remaining": 9734, "depth": 24, "gap_certified": false}
+{"bans": ["131", "132", "231"], "root": "/", "target": "4.10001", "nodes": 50266, "remaining": 18392, "depth": 24, "gap_certified": false}

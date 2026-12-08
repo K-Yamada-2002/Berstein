@@ -1,0 +1,23 @@
+{"bans": ["131", "132", "231"], "root": "121/211", "target": "4.1", "nodes": 19, "remaining": 0, "depth": 19, "gap_certified": true, "interior_gap": ["4726935625298525879/1152921504606846976", "4726981353786833061/1152921504606846976"], "rank": 0}
+{"bans": ["131", "132", "231", "313"], "root": "121/211", "target": "4.1", "nodes": 19, "remaining": 0, "depth": 19, "gap_certified": true, "interior_gap": ["2363465928940929055/576460752303423488", "4726981397596197685/1152921504606846976"], "rank": 1}
+{"bans": ["131", "213", "312", "313"], "root": "121/211", "target": "4.1", "nodes": 901, "remaining": 102, "depth": 19, "gap_certified": false, "rank": 2}
+{"bans": ["131", "132", "231", "323"], "root": "121/211", "target": "4.1", "nodes": 19, "remaining": 0, "depth": 19, "gap_certified": true, "interior_gap": ["4726933285844662817/1152921504606846976", "4726981353786833061/1152921504606846976"], "rank": 3}
+{"bans": ["131", "132", "231", "333"], "root": "121/211", "target": "4.1", "nodes": 19, "remaining": 0, "depth": 19, "gap_certified": true, "interior_gap": ["4726935572108221669/1152921504606846976", "2363491545056537823/576460752303423488"], "rank": 4}
+{"bans": ["131", "132", "231", "232"], "root": "121/211", "target": "4.1", "nodes": 19, "remaining": 0, "depth": 19, "gap_certified": true, "interior_gap": ["4726911433143292391/1152921504606846976", "4726981353786833061/1152921504606846976"], "rank": 5}
+{"bans": ["13", "31"], "root": "121/212", "target": "4.1", "nodes": 671, "remaining": 32, "depth": 19, "gap_certified": false, "rank": 6}
+{"bans": ["13", "31", "333"], "root": "121/212", "target": "4.1", "nodes": 671, "remaining": 32, "depth": 19, "gap_certified": false, "rank": 7}
+{"bans": ["13", "31", "323"], "root": "121/212", "target": "4.1", "nodes": 671, "remaining": 32, "depth": 19, "gap_certified": false, "rank": 8}
+{"bans": ["13", "31", "323", "333"], "root": "121/212", "target": "4.1", "nodes": 671, "remaining": 32, "depth": 19, "gap_certified": false, "rank": 9}
+{"bans": ["13", "233", "31", "332"], "root": "121/212", "target": "4.1", "nodes": 669, "remaining": 30, "depth": 19, "gap_certified": false, "rank": 10}
+{"bans": ["13", "31", "33"], "root": "121/212", "target": "4.1", "nodes": 669, "remaining": 30, "depth": 19, "gap_certified": false, "rank": 11}
+{"bans": ["131", "132", "231", "33"], "root": "121/212", "target": "4.1", "nodes": 669, "remaining": 30, "depth": 19, "gap_certified": false, "rank": 12}
+{"bans": ["131", "23", "32"], "root": "121/211", "target": "4.1", "nodes": 18, "remaining": 0, "depth": 19, "gap_certified": true, "interior_gap": ["4726790182403550989/1152921504606846976", "4726981353786833061/1152921504606846976"], "rank": 13}
+{"bans": ["13", "31", "323", "33"], "root": "121/212", "target": "4.1", "nodes": 669, "remaining": 30, "depth": 19, "gap_certified": false, "rank": 14}
+{"bans": ["123", "13", "31", "321"], "root": "121/212", "target": "4.1", "nodes": 567, "remaining": 27, "depth": 19, "gap_certified": false, "rank": 15}
+{"bans": ["13", "232", "31"], "root": "121/212", "target": "4.1", "nodes": 669, "remaining": 30, "depth": 19, "gap_certified": false, "rank": 16}
+{"bans": ["131", "23", "313", "32"], "root": "121/211", "target": "4.1", "nodes": 18, "remaining": 0, "depth": 19, "gap_certified": true, "interior_gap": ["4726786411843608473/1152921504606846976", "4726981397596197685/1152921504606846976"], "rank": 17}
+{"bans": ["13", "232", "31", "323"], "root": "121/212", "target": "4.1", "nodes": 669, "remaining": 30, "depth": 19, "gap_certified": false, "rank": 18}
+{"bans": ["13", "223", "31", "322"], "root": "121/212", "target": "4.1", "nodes": 568, "remaining": 30, "depth": 19, "gap_certified": false, "rank": 19}
+{"bans": ["13", "232", "31", "333"], "root": "121/212", "target": "4.1", "nodes": 669, "remaining": 30, "depth": 19, "gap_certified": false, "rank": 20}
+{"bans": ["131", "23", "32", "333"], "root": "121/211", "target": "4.1", "nodes": 18, "remaining": 0, "depth": 19, "gap_certified": true, "interior_gap": ["4726789655014588333/1152921504606846976", "4726986504908990973/1152921504606846976"], "rank": 21}
+{"bans": ["13", "23", "31", "32"], "root": "121/212", "target": "4.1", "nodes": 473, "remaining": 25, "depth": 19, "gap_certified": false, "rank": 22}
