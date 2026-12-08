@@ -4,8 +4,9 @@ from fractions import Fraction as F
 from functools import cache
 from pathlib import Path
 import numpy as np
-src=Path(__file__).resolve().parent.parent/'numeric_20261207_2200'
-D=runpy.run_path(str(src/'exact-bulk-dfa.py'))
+root=Path(__file__).resolve().parent.parent
+candidates=[root/'numeric_20261207_2200/exact-bulk-dfa.py',root/'2026-12-07-2200/frontier-bulk/exact-bulk-dfa.py']
+D=runpy.run_path(str(next(p for p in candidates if p.is_file())))
 mk,ray,box=D['mk'],D['ray'],D['box']
 def qs(a):
  return tuple(sorted(set(a)))
