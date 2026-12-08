@@ -53,7 +53,7 @@ for r in j['critical']:
 PY
 if [[ "${1-}" == --prepare-only ]];then echo 'Only preparation/guard/entry were replayed; successor closure was not checked.';exit 0;fi
 echo "$(cat "$here/audit-source-sha256.txt")  $atlas/audit-closure.cpp" | sha256sum -c -
-jobs=${AUDIT_JOBS:-4};[[ "$jobs" =~ ^[1-9][0-9]*$ && "$jobs" -le 32 ]]
+jobs=${AUDIT_JOBS:-2};[[ "$jobs" =~ ^[1-9][0-9]*$ && "$jobs" -le 32 ]]
 "${CXX:-g++}" -std=c++17 -O3 -DNDEBUG "$atlas/audit-closure.cpp" -o stock-reclose
 bash "$r7/fixed-stock.sh" . adopted.bin "$jobs" >closure.json
 python3 - <<'PY'

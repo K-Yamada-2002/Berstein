@@ -24,14 +24,15 @@ not a claim to the left endpoint of the component):
   4.373473241262 to 4.37347684, so it straddles g. At all
   noncentral positions, the marked guard above is at most g.
   Adopted successor covers therefore give (M₃)-inclusion
-  from g. As in #58, the empty interior of (M\setminus L)
+  from g. As in [the B19 proof](../2026-12-08-r7-prefix19-exact-guard/README.md), the empty interior of (M\setminus L)
   and closedness of L give L-inclusion including both endpoints.
   Below 4.4 the classical L-values are eventually ternary, so
   the included interval is also in L₃.
 
 Run `bash research/2026-12-08-r7-prefix18-closed/verify.sh`
-from any directory; set `AUDIT_JOBS=8` if appropriate. The
-fixed certificate uses Python 3, Node.js, a C++17 compiler and
+from the repository root. The default is two parallel shards; raise
+`AUDIT_JOBS` only when the machine has ample memory. The
+fixed certificate uses Python 3 with NumPy, Node.js, a C++17 compiler and
 standard shell utilities. The optional `--prepare-only` stops
 before checking successor closure, so it is **not** a full
 verification. The B19 certificate remains unchanged. No Lean
