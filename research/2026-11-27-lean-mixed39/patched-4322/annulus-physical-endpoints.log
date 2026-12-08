@@ -1,0 +1,3 @@
+'Berstein.AnnulusAddresses.address_constructs_scaled_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AnnulusAddresses.anchor_from_checked_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AnnulusAddresses.joinAt_from_exact_four_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]

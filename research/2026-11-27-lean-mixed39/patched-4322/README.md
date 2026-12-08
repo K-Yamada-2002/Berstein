@@ -47,3 +47,7 @@ length-four inputs and `lean AnnulusFormulaAudit.lean`.
 same unaltered arrays. A clean run processes the actual expanded source
 and rejects missing seed bits. The kernel still does not reduce an
 entire closure table; compiled acceptance is a separate receipt.
+
+## Completed patched bridge replay
+
+The subsequent five-family run and its actual entrance checks are in [bridge-replay.md](bridge-replay.md). The five separate results are joined by `PatchedSpine.lean`; read the trust boundary there before quoting the closed interval. The 33-insertion thread remains distinct.

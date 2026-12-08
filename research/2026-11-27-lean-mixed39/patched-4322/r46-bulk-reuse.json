@@ -1,0 +1,20 @@
+{
+  "case_centers": [
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32
+  ],
+  "same_frozen_tree_as_plusBulk": true,
+  "encoding_sha256": "7fefce5df4a3d6cd9031ca4b7421b28856d5dc24637b8b3c57fa34f74b05079a",
+  "tree_nodes": 220,
+  "left_depth_bound": 16,
+  "fixed_right_length": 6,
+  "strict_start_after_right_root": true
+}
