@@ -42,3 +42,6 @@ g++ -O3 -std=c++17 -DNDEBUG replay.cpp -o replay
 ./replay candidate.dat seed.bin entry.json.demand "$r/request.txt" >loss.jsonl
 cmp "$r/independent-loss.jsonl" loss.jsonl
 cat loss.jsonl
+./replay candidate.dat seed.bin entry.json.demand "$r/binary-depth6-minimized.requests" > minimized.jsonl
+cmp "$r/binary-depth6-minimized.audit.jsonl" minimized.jsonl
+cat minimized.jsonl

@@ -143,13 +143,13 @@ parent against the then-current whole child mask. Remove it only
 if the stock checker reports an uncovered band, and reconstruct
 the union-of-atomic-bands bits for the changed child cell. All
 295 deletions were independently accepted, including demanded
-indices 349525, 349526, and 349527. Every step starts with a
-superset of any feasible family that could survive the previous
-steps, since adding child bands cannot invalidate a valid cover.
-This rules out the **selected entrance in the selected
-depth-six chart/cover rule**, not every entrance, and not
-an interval in the actual binary tail sum or either spectrum.
-It coexists with exact full dimension of the latter local sum.
+indices 349525, 349526, and 349527. This certifies the sequence of rejected checks in the explicitly
+stated inputs and reproduces the failure of that pruning path.
+A stock rejection is not by itself an exclusion of every possible
+witness or even a proof of monotonicity of all the rounded
+acceptance tests under arbitrary re-masking. The separate outer
+calculation in [the addendum](ADDENDUM.md) supplies the true
+restricted missing interval for this physical entrance.
 
 Replay with `bash run-depth6-loss.sh MAIN_CHECKOUT NEW_WORK_DIRECTORY`.
 The verifier source, candidate, seed and demand must match the

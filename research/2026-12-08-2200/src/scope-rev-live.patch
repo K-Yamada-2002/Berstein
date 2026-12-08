@@ -1,0 +1,59 @@
+--- scope-wide.cpp
++++ scope-rev-live.cpp
+@@ -914,6 +914,15 @@
+   struct Rev { uint32_t parent, prev; };
+   std::vector<uint32_t> rev_heads(cell_inverse?N/T:0,0);
+   std::vector<Rev> rev{{0,0}};
++  size_t live_links=0, compactions=0;
++  const char* cv=std::getenv("SCOPE_REV_COMPACT");
++  const size_t compact_slack=cv?std::stoull(cv):0;
++  audit::require(!compact_slack||cell_inverse,"reverse compaction requires cell inverse");
++  auto drop_live_links=[&](const W& d){
++    if(!compact_slack)return;
++    size_t last=N/T;
++    for(auto a:d){const size_t q=a/T;if(q!=last){audit::require(live_links>0,"live link accounting");--live_links;last=q;}}
++  };
+   auto index_witness=[&](uint32_t a,const W& d) {
+     if(!cell_inverse)return;
+     size_t previous=N/T;
+@@ -922,7 +931,7 @@
+       if(c==previous)continue;
+       previous=c;
+       audit::require(rev.size()<std::numeric_limits<uint32_t>::max(),"reverse index limit");
+-      rev.push_back({a,rev_heads[c]});rev_heads[c]=uint32_t(rev.size()-1);
++      rev.push_back({a,rev_heads[c]});rev_heads[c]=uint32_t(rev.size()-1);if(compact_slack)++live_links;
+     }
+   };
+   const bool eager_reopen=std::getenv("SCOPE_REOPEN_FIRST")!=nullptr;
+@@ -1096,7 +1105,7 @@
+         std::sort(reuse.begin(),reuse.end());
+         reuse.erase(std::unique(reuse.begin(),reuse.end()),reuse.end());
+         for(auto p:reuse)if(done[p]){
+-          done[p]=0;solved_prefer(p,false);children.erase(p);reopened++;add(p,true);
++          done[p]=0;solved_prefer(p,false);drop_live_links(children.at(p));children.erase(p);reopened++;add(p,true);
+         }
+       }else{
+       auto it=dependents.find(a);
+@@ -1129,7 +1138,21 @@
+       audit::require(added,"duplicate live witness");index_witness(a,it->second);done[a]=1;solved_prefer(a,true);
+     }
+     if(checks%1000==0)stats();
+-    } // commit job in stable order
++     } // commit job in stable order
++    if(compact_slack && rev.size()-1>live_links+compact_slack) {
++      const auto counted=live_links, historical=rev.size()-1;
++      std::vector<Rev>{{0,0}}.swap(rev); // Drop old capacity before rebuilding.
++      std::fill(rev_heads.begin(),rev_heads.end(),0);
++      live_links=0;
++      for(const auto& [a,d]:children){
++        audit::require(done[a],"stale witness dictionary");
++        index_witness(a,d);
++      }
++      audit::require(live_links==counted,"live reverse links changed");
++      ++compactions;
++      std::cerr<<"reverse-live compact "<<compactions<<" after "<<checks
++               <<" cells: "<<historical<<" -> "<<live_links<<'\n';
++    }
+     if(every>0&&checks/every>old/every)save();
+   }
+   stats();

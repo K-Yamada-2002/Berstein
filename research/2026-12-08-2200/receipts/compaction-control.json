@@ -1,0 +1,28 @@
+{
+  "live": {
+    "maxrss_kib": 491260,
+    "wall": 55.55184211799997,
+    "process_cpu": 71.361448,
+    "exit": 3
+  },
+  "history": {
+    "maxrss_kib": 473048,
+    "wall": 61.84716185399998,
+    "process_cpu": 74.860467,
+    "exit": 3
+  },
+  "live_compactions": [
+    "reverse-live compact 1 after 241483 cells: 2387123 -> 2371588",
+    "reverse-live compact 2 after 243451 cells: 2395341 -> 2380058",
+    "reverse-live compact 3 after 244939 cells: 2395332 -> 2380264",
+    "reverse-live compact 4 after 246475 cells: 2395824 -> 2380243",
+    "reverse-live compact 5 after 248059 cells: 2395888 -> 2380398",
+    "reverse-live compact 6 after 249691 cells: 2397249 -> 2382201",
+    "reverse-live compact 7 after 251419 cells: 2403466 -> 2388188",
+    "reverse-live compact 8 after 253195 cells: 2409037 -> 2393886",
+    "reverse-live compact 9 after 254827 cells: 2410359 -> 2394491"
+  ],
+  "initial": "{'slots': 97257472, 'types': 32, 'roots': 2, 'cells': 240043, 'tests': 1017119, 'failed': 39651, 'reopened': 288337, 'queued': 87274}",
+  "identical_checkpoint_sha256": "0def087808efb15a3cd32c6274bc51bcbadfbfc5bd9591f52e5e81e834a55ec2",
+  "identical_output_mask": true
+}
