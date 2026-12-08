@@ -1,0 +1,30 @@
+[
+  {
+    "charts": 1581,
+    "exact_parent_rows": 1569,
+    "removed": 88,
+    "valid_parent_rows": 1481,
+    "covered": true
+  },
+  {
+    "charts": 5161,
+    "exact_parent_rows": 5161,
+    "removed": 495,
+    "valid_parent_rows": 4666,
+    "covered": true
+  },
+  {
+    "charts": 7129,
+    "exact_parent_rows": 7014,
+    "removed": 323,
+    "valid_parent_rows": 6691,
+    "covered": true
+  },
+  {
+    "charts": 7072,
+    "exact_parent_rows": 7072,
+    "removed": 488,
+    "valid_parent_rows": 6584,
+    "covered": true
+  }
+]

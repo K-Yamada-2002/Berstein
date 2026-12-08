@@ -64,3 +64,47 @@ For a future Lean port, the new guard naturally separates graph-language
 semantics, a finite tail-enclosure induction, and a pair of quadratic
 identification checks. It need not start by formalizing a million
 new successor rows; the adopted table is unchanged on #58.
+
+## Short-word controls around 4.1 and the B19 floor
+
+In a finite census of 221 reversal-symmetric reduced ban sets with at
+most four words of lengths two and three (at most three reversal
+orbits), 23 passed the bulk-bound and depth-three entry-hull screen
+at 4.1. All 23 passed an independently rebuilt exact one-mark guard
+for one of the screened entries. In particular:
+
+| Outward bans | Entry | Noncentral cap, approximately | Rows on first pass (before → after) |
+| --- | --- | --- | --- |
+| 131, 132, 231 | 121 / 211 | 4.074019285 | 1569 → 1481 |
+| 131, 213, 312, 313 | 121 / 211 | 4.07921561 | 7014 → 6691 |
+
+For each row set in this table, the physical entry still covers
+[4.099995, 4.100005] after the stock one-step checks. The checks took
+the full atlas as child inventory, so this does not give a closed
+family. At 4.101 the corresponding counts were 5161 → 4666 and
+7072 → 6584, also with entry surviving one pass. Iterating the
+depth-four rule instead of just checking the entry is the harder
+step. Root-directed depth-four trials lost their selected demanded
+rows in both cases, and the depth-five test of the second also lost
+its chosen entry. These are diagnostics of a sufficient cover rule,
+not exclusions in the spectrum or in either proposed tail set.
+
+As an exact alphabet control, the isolated center-3 family with
+both outward tails over {1,2} has a gap around 4.11, with endpoints
+(772644849 − 9247√3)/187987602 and
+(2316807437 + 51337√3)/563721622. The JavaScript audit checks all
+131,328 unordered pairs of nine-digit binary cylinders with exact
+quadratic arithmetic and verifies attainment of both endpoints.
+This gap is for 3 + C({1,2}) + C({1,2}) only. Separately, near 4.101
+the selected depth-four binary atlas, starting from all 452,608
+rows, reached the empty mask after ten pruning rounds; that does
+not prove a gap at 4.101.
+
+Independently checking every marked noncentral edge also shows an
+exact plateau of the B19 guard across B10 through B19, not merely
+equality of the unmarked bulk maxima. B10 uses the additional word
+1312121213. For the existing window, the B10 projection shrinks the
+cover atlas from 130 to 94 states per side; on its initial projection,
+4,030,246 rows have exactly unchanged local child inventories and
+2,467,350 do not. Initial physical entry and exact guard verified;
+these counts do not by themselves show that a B10 mask is closed.

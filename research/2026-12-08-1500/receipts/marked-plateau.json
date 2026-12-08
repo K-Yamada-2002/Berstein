@@ -1,0 +1,72 @@
+[
+  {
+    "length": 10,
+    "states": 101,
+    "noncentral_edges": 70,
+    "maximizers": 2,
+    "exactly_B19_cap": true
+  },
+  {
+    "length": 11,
+    "states": 110,
+    "noncentral_edges": 80,
+    "maximizers": 2,
+    "exactly_B19_cap": true
+  },
+  {
+    "length": 12,
+    "states": 110,
+    "noncentral_edges": 80,
+    "maximizers": 2,
+    "exactly_B19_cap": true
+  },
+  {
+    "length": 13,
+    "states": 121,
+    "noncentral_edges": 87,
+    "maximizers": 2,
+    "exactly_B19_cap": true
+  },
+  {
+    "length": 14,
+    "states": 118,
+    "noncentral_edges": 83,
+    "maximizers": 2,
+    "exactly_B19_cap": true
+  },
+  {
+    "length": 15,
+    "states": 126,
+    "noncentral_edges": 91,
+    "maximizers": 2,
+    "exactly_B19_cap": true
+  },
+  {
+    "length": 16,
+    "states": 128,
+    "noncentral_edges": 91,
+    "maximizers": 2,
+    "exactly_B19_cap": true
+  },
+  {
+    "length": 17,
+    "states": 134,
+    "noncentral_edges": 96,
+    "maximizers": 2,
+    "exactly_B19_cap": true
+  },
+  {
+    "length": 18,
+    "states": 134,
+    "noncentral_edges": 94,
+    "maximizers": 2,
+    "exactly_B19_cap": true
+  },
+  {
+    "length": 19,
+    "states": 140,
+    "noncentral_edges": 100,
+    "maximizers": 2,
+    "exactly_B19_cap": true
+  }
+]
