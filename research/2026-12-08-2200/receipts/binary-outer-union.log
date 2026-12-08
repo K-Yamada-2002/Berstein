@@ -1,0 +1,18 @@
+4.0999999998581 4.099999999907639 1024
+{"result": "completed finite outer union", "nodes": 194627, "outer_leaves": 96382, "resolution": 1024, "gaps": 0, "largest": []}
+4.099999999876514138 4.099999999876543644 1024
+{"result": "completed finite outer union", "nodes": 310227, "outer_leaves": 153354, "resolution": 1024, "gaps": 0, "largest": []}
+4.099999999 4.100000001 1024
+{"result": "completed finite outer union", "nodes": 111407, "outer_leaves": 55262, "resolution": 1024, "gaps": 0, "largest": []}
+4.0999999998581 4.099999999907639 32768
+{"result": "budget", "nodes": 350000, "queue": 25, "outer_leaves": 174905, "resolution": 32768}
+4.099999999876514138 4.099999999876543644 32768
+{"result": "budget", "nodes": 350000, "queue": 29, "outer_leaves": 174926, "resolution": 32768}
+4.099999999 4.100000001 32768
+{"result": "budget", "nodes": 350000, "queue": 23, "outer_leaves": 174929, "resolution": 32768}
+4.0999999998581 4.099999999907639 1048576
+{"result": "budget", "nodes": 350000, "queue": 27, "outer_leaves": 174972, "resolution": 1048576}
+4.099999999876514138 4.099999999876543644 1048576
+{"result": "budget", "nodes": 350000, "queue": 33, "outer_leaves": 174961, "resolution": 1048576}
+4.099999999 4.100000001 1048576
+{"result": "budget", "nodes": 350000, "queue": 29, "outer_leaves": 174975, "resolution": 1048576}
