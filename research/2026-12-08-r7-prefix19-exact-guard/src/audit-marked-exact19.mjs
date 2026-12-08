@@ -76,6 +76,17 @@ for(let change=true;change;){
 const rightReach=R.filter(w=>vi.has(tuple('R',w)));
 assert(rightReach.every(w=>markReach.has(tuple('R',w))));
 assert(close.some(e=>JSON.parse(e[0])[0]==='R'));
+// Right-state graph with no mark: every admissible finite path closes
+// into a periodic path, and both maximizing rays must be attained for
+// alpha itself to be a periodic value.
+const rightSet=new Set(rightReach.map(w=>vi.get(tuple('R',w))));
+const start=vi.get(tuple('R',rightReach[0]));
+for(const graph of [pre,post]){
+ const reached=new Set([start]),Q=[start];
+ for(const i of Q)for(const [,j] of graph[i])if(rightSet.has(j)&&!reached.has(j)){reached.add(j);Q.push(j);}
+ assert.equal(reached.size,rightSet.size);
+}
+
 
 const M=w=>[...w].reduce(([a,b,c,d],x)=>[b,a+b*BigInt(x),d,c+d*BigInt(x)],[1n,0n,0n,1n]);
 function certifyTail(G,s,candidate,box){
@@ -115,6 +126,11 @@ for(const [u,d,v]of close){
  const l=certifyTail(pre,u,left,x),r=certifyTail(post,v,right,y);
  modes.push([JSON.parse(u),JSON.parse(v),l,r]);
 }
+const periods=modes.filter(m=>m[0][0]==='R').map(m=>m.slice(2).map(([,w])=>{
+ const p=Array.from({length:w.length},(_,i)=>i+1).find(k=>w.length%k===0&&w.slice(0,k).repeat(w.length/k)===w);
+ return p;
+}));
+assert(periods.length===1&&periods[0][0]!==periods[0][1]);
 const fmt=x=>`${x/D}.${(x%D).toString().padStart(66,'0')}`;
-console.log(JSON.stringify({passed:true,states:V.length,right_states_reachable_from_mark:rightReach.length,center_cases:E.filter(x=>!x[3]&&x[1]==='3').length,cap_bracket:goal.map(fmt),critical:modes,
+console.log(JSON.stringify({passed:true,states:V.length,right_states_reachable_from_mark:rightReach.length,right_pure_strongly_connected:true,right_maximal_tail_periods:periods[0],center_cases:E.filter(x=>!x[3]&&x[1]==='3').length,cap_bracket:goal.map(fmt),critical:modes,
   cap:'3 + (1234-2*sqrt(10))/1677 + (-2131+6*sqrt(252590))/1379'}));

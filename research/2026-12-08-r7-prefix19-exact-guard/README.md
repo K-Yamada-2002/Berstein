@@ -74,6 +74,21 @@ no digit at least 5; infinitely many 4s would then force limsup
 at least 4 + 2/5. Deleting a finite initial segment does not affect
 the Lagrange value.
 
+## Periodic points accumulate immediately below the bound
+
+The unmarked right-arm graph is strongly connected (checked in both
+directions). Close longer and longer finite windows of the maximizing
+right-arm path into periodic paths in this graph. The corresponding
+Markov and Lagrange values agree, are at most g, and tend to g by
+continued fraction convergence at the center of the copied window.
+They are strictly below g: equality on a periodic path would force
+the unique maximizing left and right rays at its maximizing edge,
+but their minimal eventual periods have different lengths, 4 and 14.
+The two rays of one bi-infinite periodic path have the same minimal
+period. Hence no true gap is directly adjacent on the left of g.
+This does not show that the interval extends farther left or that
+gaps cannot accumulate there.
+
 ## Reproduce
 
 Run `bash research/2026-12-08-r7-prefix19-exact-guard/verify.sh`.

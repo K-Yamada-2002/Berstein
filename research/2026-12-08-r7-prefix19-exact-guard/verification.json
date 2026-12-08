@@ -38,5 +38,14 @@
     "independent_direct_rows_previously": 4677241,
     "exact_transferred_rows_previously": 5683465,
     "full_direct_replay_this_run": false
+  },
+  "left_accumulation": {
+    "strict_periodic_values_in_both": true,
+    "pure_right_strongly_connected": true,
+    "maximizer_tail_minimal_periods": [
+      4,
+      14
+    ],
+    "no_left_adjacent_gap": true
   }
 }
