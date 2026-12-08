@@ -627,6 +627,36 @@
         "date": "2026-12-07",
         "code_commit": "58e23d176bfb183f0f968a0e7bd7a76149699289"
       }
+    },
+    {
+      "id": "r7-prefix19-exact-guard-20261208",
+      "lower": "4.373473241262008879",
+      "upper": "4.37347684",
+      "date": "2026-12-08",
+      "date_kind": "verification",
+      "status": "verified",
+      "forbidden_words": [
+        "1313",
+        "3131",
+        "21312",
+        "311131213",
+        "312131113",
+        "131212131",
+        "3121213",
+        "13111312121213",
+        "31113121212131113121212",
+        "1312121213111312121"
+      ],
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/dde84408c4ad7d9644a22721944d6b0e672eff5a/research/2026-12-08-r7-prefix19-exact-guard/README.md",
+      "source_commit": "dde84408c4ad7d9644a22721944d6b0e672eff5a",
+      "proof_path": "research/2026-12-08-r7-prefix19-exact-guard/README.md",
+      "notes": "Both ternary spectra. Decimal lower bound is rounded inward; the source gives the exact algebraic guard. Same adopted table as B19 and new physical-entry and all-position checks. Not the true component endpoint.",
+      "verification": {
+        "report_path": "research/2026-12-08-r7-prefix19-exact-guard/verification.json",
+        "command": "bash research/2026-12-08-r7-prefix19-exact-guard/verify.sh",
+        "date": "2026-12-08",
+        "code_commit": "dde84408c4ad7d9644a22721944d6b0e672eff5a"
+      }
     }
   ]
 }
