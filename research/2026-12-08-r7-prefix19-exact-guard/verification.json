@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "spectra": [
+    "M3",
+    "L3"
+  ],
+  "exact_lower": "3 + (1234-2*sqrt(10))/1677 + (-2131+6*sqrt(252590))/1379",
+  "exact_cap_bracket": [
+    "4.373473241262008878706334211068314536330219697956816507129469120141",
+    "4.373473241262008878706334211068314536330219697956816507129469120143"
+  ],
+  "inward_plot_lower": "4.373473241262008879",
+  "upper": "4.37347684",
+  "true_left_endpoint": false,
+  "lean": false,
+  "noncentral": {
+    "states": 140,
+    "unmarked_three_edges": 100,
+    "strictly_below": 98,
+    "exact_maximizers": 2,
+    "independent_audit": true
+  },
+  "physical": {
+    "root_rows": 1,
+    "interval": [
+      "437347324/100000000",
+      "109336921/25000000"
+    ],
+    "exact": true,
+    "admissible_mask_bytes": 151964800,
+    "claimed_graft_join_exact": true
+  },
+  "required_entry_mutation_rejected": true,
+  "inherited": {
+    "proof": "research/2026-12-07-r7-prefix19",
+    "base_main": "2a073c762a57f7491ae9b2a20e4044606e97d101",
+    "adopted_sha256": "61ad26283a7f1775b4dbc34a7577a47509134e0335e5a669b19b7803e961f",
+    "independent_direct_rows_previously": 4677241,
+    "exact_transferred_rows_previously": 5683465,
+    "full_direct_replay_this_run": false
+  }
+}
