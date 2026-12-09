@@ -1,0 +1,2 @@
+'Berstein.B19Guard.pad_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.B19Guard.ready' depends on axioms: [propext, Classical.choice, Quot.sound]
