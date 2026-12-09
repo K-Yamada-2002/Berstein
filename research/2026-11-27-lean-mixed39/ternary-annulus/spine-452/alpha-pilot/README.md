@@ -1,0 +1,5 @@
+# Period arithmetic for the remaining right attachment
+
+`PeriodicMobius.lean` proves the determinant-one all-scale cross-ratio identity for an arbitrary even-period Möbius map with two fixed points. `RightPeriod.lean` instantiates it for the archived outward period `311131312131`. The matrix is (949, 1203; 3456, 4381), with dominant scale `2665 + 12√49321`. The positive fixed point is also exactly the value of the periodic continued-fraction tail, not just a root of its polynomial.
+
+The previously archived two words ending in that periodic tail yield their algebraic marked value strictly between 4.52079422589200137769698475050 and 4.52079422589200137769698475051. The bound follows from a rational enclosure of √49321 and Lean-checked continuing fraction enclosures of the two concrete words. This is an arithmetic and contraction lemma: it does not yet put the remaining interval into either spectrum, or verify the exclusion gap on the right. The next step is the fixed-exception real-row invariant for the 36+57 archived graft groups, then actual ratios/addresses and overlap across periods.
