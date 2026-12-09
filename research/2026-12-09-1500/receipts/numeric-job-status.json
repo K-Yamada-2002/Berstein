@@ -1,0 +1,628 @@
+{
+  "start_utc": "2026-12-09T06:04:07Z",
+  "observed_utc": "2026-12-09T06:57:54Z",
+  "elapsed_seconds": 3227.205711,
+  "pinned_main": "7c26e89fd3c04bce371b80e284f29a314ab532bb",
+  "status": "Results are scoped search unless explicitly independently verified",
+  "concurrent_wall_not_additive": true,
+  "per_process_seconds_note": "Resumed counters include prior cells; seconds reset at the start of a process; tool/network waiting was not instrumented separately.",
+  "possible_search_successes": null,
+  "jobs": [
+    {
+      "branch": "1213111312121212131",
+      "variant": "normal",
+      "kind": "scoped",
+      "start_utc": "2026-12-09T06:05:40Z",
+      "end_utc": "2026-12-09T06:17:20Z",
+      "exit": "137",
+      "last": {
+        "cells": 475000,
+        "atoms": 3301916,
+        "failed": 6,
+        "reopened": 5,
+        "witnesses": 3301903,
+        "queued_cells": 36272,
+        "seconds": 682.477
+      },
+      "reachable": null,
+      "final_audit": null
+    },
+    {
+      "branch": "1213111312121212131",
+      "variant": "compact-resume",
+      "kind": "scoped",
+      "start_utc": "2026-12-09T06:18:05Z",
+      "end_utc": "2026-12-09T06:20:18Z",
+      "exit": "137",
+      "last": {
+        "cells": 494000,
+        "atoms": 3405568,
+        "failed": 63,
+        "reopened": 24,
+        "witnesses": 3405479,
+        "queued_cells": 31198,
+        "seconds": 118.309
+      },
+      "reachable": null,
+      "final_audit": null
+    },
+    {
+      "branch": "1213111312121212131",
+      "variant": "paged-recovery",
+      "kind": "scoped",
+      "start_utc": "2026-12-09T06:31:24Z",
+      "end_utc": "2026-12-09T06:37:55Z",
+      "exit": "3",
+      "last": {
+        "cells": 640000,
+        "atoms": 3906651,
+        "failed": 30709,
+        "reopened": 88167,
+        "witnesses": 3786548,
+        "queued_cells": 19734,
+        "seconds": 365.995
+      },
+      "reachable": {
+        "reachable": 3639658,
+        "unset": 40729
+      },
+      "final_audit": null
+    },
+    {
+      "branch": "1312121212131113121",
+      "variant": "normal",
+      "kind": "scoped",
+      "start_utc": "2026-12-09T06:05:40Z",
+      "end_utc": "2026-12-09T06:17:20Z",
+      "exit": "137",
+      "last": {
+        "cells": 452000,
+        "atoms": 3080362,
+        "failed": 689,
+        "reopened": 465,
+        "witnesses": 3079175,
+        "queued_cells": 22485,
+        "seconds": 684.228
+      },
+      "reachable": null,
+      "final_audit": null
+    },
+    {
+      "branch": "1312121212131113121",
+      "variant": "narrow-paged",
+      "kind": "scoped",
+      "start_utc": "2026-12-09T06:48:07Z",
+      "end_utc": "2026-12-09T06:53:45Z",
+      "exit": "3",
+      "last": {
+        "cells": 590000,
+        "atoms": 3474930,
+        "failed": 39446,
+        "reopened": 100898,
+        "witnesses": 3332891,
+        "queued_cells": 15093,
+        "seconds": 319.155
+      },
+      "reachable": {
+        "reachable": 3143727,
+        "unset": 22090
+      },
+      "final_audit": null
+    },
+    {
+      "branch": "3121212131113121212",
+      "variant": "normal",
+      "kind": "scoped",
+      "start_utc": "2026-12-09T06:06:40Z",
+      "end_utc": "2026-12-09T06:22:17Z",
+      "exit": "3",
+      "last": {
+        "cells": 600000,
+        "atoms": 3545980,
+        "failed": 27438,
+        "reopened": 100004,
+        "witnesses": 3417211,
+        "queued_cells": 15831,
+        "seconds": 907.617
+      },
+      "reachable": {
+        "reachable": 3220882,
+        "unset": 22129
+      },
+      "final_audit": null
+    },
+    {
+      "branch": "3121212131113121212",
+      "variant": "paged-resume",
+      "kind": "scoped",
+      "start_utc": "2026-12-09T06:22:26Z",
+      "end_utc": "2026-12-09T06:31:21Z",
+      "exit": "3",
+      "last": {
+        "cells": 780000,
+        "atoms": 3747572,
+        "failed": 75180,
+        "reopened": 349545,
+        "witnesses": 3319153,
+        "queued_cells": 47252,
+        "seconds": 515.726
+      },
+      "reachable": {
+        "reachable": 2831305,
+        "unset": 67943
+      },
+      "final_audit": null
+    },
+    {
+      "branch": "1311131212121",
+      "variant": "normal",
+      "kind": "scoped",
+      "start_utc": "2026-12-09T06:09:50Z",
+      "end_utc": "2026-12-09T06:29:38Z",
+      "exit": "3",
+      "last": {
+        "cells": 450000,
+        "atoms": 2132812,
+        "failed": 49579,
+        "reopened": 326925,
+        "witnesses": 1753297,
+        "queued_cells": 93151,
+        "seconds": 1179.18
+      },
+      "reachable": {
+        "reachable": 1894496,
+        "unset": 309569
+      },
+      "final_audit": null
+    },
+    {
+      "branch": "1212121311131212121",
+      "variant": "prune-scope",
+      "kind": "scoped",
+      "start_utc": "2026-12-09T06:16:15Z",
+      "end_utc": "2026-12-09T06:33:39Z",
+      "exit": "3",
+      "last": {
+        "cells": 450000,
+        "atoms": 3157356,
+        "failed": 218,
+        "reopened": 719,
+        "witnesses": 3156398,
+        "queued_cells": 76182,
+        "seconds": 1028.39
+      },
+      "reachable": {
+        "reachable": 3524286,
+        "unset": 368776
+      },
+      "final_audit": null
+    },
+    {
+      "branch": "1212121311131212121",
+      "variant": "prune-paged",
+      "kind": "scoped",
+      "start_utc": "2026-12-09T06:33:42Z",
+      "end_utc": "2026-12-09T06:43:03Z",
+      "exit": "3",
+      "last": {
+        "cells": 680000,
+        "atoms": 3793935,
+        "failed": 29953,
+        "reopened": 197086,
+        "witnesses": 3564556,
+        "queued_cells": 90080,
+        "seconds": 541.626
+      },
+      "reachable": {
+        "reachable": 3654008,
+        "unset": 281338
+      },
+      "final_audit": null
+    },
+    {
+      "branch": "1212121311131212121",
+      "variant": "late-scope",
+      "kind": "scoped",
+      "start_utc": "2026-12-09T06:50:20Z",
+      "end_utc": "2026-12-09T06:57:44Z",
+      "exit": "3",
+      "last": {
+        "cells": 180000,
+        "atoms": 901854,
+        "failed": 29790,
+        "reopened": 196602,
+        "witnesses": 672962,
+        "queued_cells": 103699,
+        "seconds": 435.387
+      },
+      "reachable": {
+        "reachable": 1268166,
+        "unset": 648833
+      },
+      "final_audit": null
+    },
+    {
+      "branch": "static-3121212131113121212",
+      "variant": "static-test",
+      "kind": "scoped",
+      "start_utc": "2026-12-09T06:28:36Z",
+      "end_utc": "2026-12-09T06:33:06Z",
+      "exit": "3",
+      "last": {
+        "cells": 150000,
+        "atoms": 1312420,
+        "failed": 364,
+        "reopened": 387,
+        "witnesses": 1311651,
+        "queued_cells": 63573,
+        "seconds": 251.367
+      },
+      "reachable": {
+        "reachable": 1658847,
+        "unset": 348080
+      },
+      "final_audit": null
+    },
+    {
+      "branch": "mid-200-111",
+      "variant": "mid",
+      "kind": "scoped",
+      "start_utc": "2026-12-09T06:12:33Z",
+      "end_utc": "2026-12-09T06:19:46Z",
+      "exit": "3",
+      "last": {
+        "cells": 140000,
+        "atoms": 724716,
+        "failed": 84675,
+        "reopened": 185949,
+        "witnesses": 452609,
+        "queued_cells": 26636,
+        "seconds": 431.75
+      },
+      "reachable": {
+        "reachable": 596447,
+        "unset": 184531
+      },
+      "final_audit": "not observed"
+    },
+    {
+      "branch": "mid-200-133",
+      "variant": "mid",
+      "kind": "scoped",
+      "start_utc": "2026-12-09T06:11:26Z",
+      "end_utc": "2026-12-09T06:21:30Z",
+      "exit": "3",
+      "last": {
+        "cells": 180000,
+        "atoms": 858540,
+        "failed": 97657,
+        "reopened": 237649,
+        "witnesses": 521421,
+        "queued_cells": 29138,
+        "seconds": 602.539
+      },
+      "reachable": {
+        "reachable": 655698,
+        "unset": 176885
+      },
+      "final_audit": "not observed"
+    },
+    {
+      "branch": "mid-220-232",
+      "variant": "mid",
+      "kind": "scoped",
+      "start_utc": "2026-12-09T06:12:33Z",
+      "end_utc": "2026-12-09T06:20:31Z",
+      "exit": "3",
+      "last": {
+        "cells": 140000,
+        "atoms": 745687,
+        "failed": 87275,
+        "reopened": 181613,
+        "witnesses": 475344,
+        "queued_cells": 28953,
+        "seconds": 477.174
+      },
+      "reachable": {
+        "reachable": 630535,
+        "unset": 187087
+      },
+      "final_audit": "not observed"
+    },
+    {
+      "branch": "mid-220-sym",
+      "variant": "mid",
+      "kind": "scoped",
+      "start_utc": "2026-12-09T06:11:26Z",
+      "end_utc": "2026-12-09T06:11:26Z",
+      "exit": "1",
+      "last": {
+        "cells": 88,
+        "atoms": 1491,
+        "failed": 58,
+        "reopened": 41,
+        "witnesses": 1392,
+        "queued_cells": 120,
+        "seconds": 0.265799
+      },
+      "reachable": null,
+      "final_audit": "not observed"
+    },
+    {
+      "branch": "1212121311131212121",
+      "variant": "transfer-prune",
+      "kind": "rounds",
+      "start_utc": "2026-12-09T06:07:13Z",
+      "end_utc": "2026-12-09T06:15:49Z",
+      "exit": "3",
+      "last": {
+        "round": 7,
+        "cells": 769700,
+        "checked": 80110,
+        "lost": 1531,
+        "total_lost": 62417,
+        "lost_roots": 0,
+        "remaining": 7061390,
+        "seconds": 101.03
+      },
+      "reachable": null,
+      "final_audit": null
+    },
+    {
+      "branch": "1212121311131212121",
+      "variant": "prune-resume",
+      "kind": "rounds",
+      "start_utc": "2026-12-09T06:19:28Z",
+      "end_utc": "2026-12-09T06:50:15Z",
+      "exit": "3",
+      "last": {
+        "round": 14,
+        "cells": 769492,
+        "checked": 442146,
+        "lost": 1613,
+        "total_lost": 11450,
+        "lost_roots": 0,
+        "remaining": 7049940,
+        "seconds": 385.559
+      },
+      "reachable": null,
+      "final_audit": null
+    }
+  ],
+  "checkpoint_loss_only_pins": {
+    "A-440k.seed.json": {
+      "source": "a1d62c95badfa4b7ad7343ed282b36fe5a2157fe554930d7a776184f8b41c383",
+      "candidate": "04d8691ef0bf2d18939889e9fb69fd72421cc2fd7140c13ef8a9851db7e466aa",
+      "checkpoint": "3f633426a5903fa0b3579c80ee38dfc0179e023999246a5d6f849d33d78b32f3",
+      "delta_sha256_uncompressed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "delta_sha256_xz": "0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275",
+      "admissible": "a1d62c95badfa4b7ad7343ed282b36fe5a2157fe554930d7a776184f8b41c383",
+      "lost": 0,
+      "cells": 440042,
+      "tests": 3109452,
+      "failed": 0,
+      "reopened": 0,
+      "queued": 44174,
+      "roots": [
+        115470670
+      ],
+      "status": "untrusted search seed; not a proof or full survivor set"
+    },
+    "A-compact.seed.json": {
+      "source": "a1d62c95badfa4b7ad7343ed282b36fe5a2157fe554930d7a776184f8b41c383",
+      "candidate": "04d8691ef0bf2d18939889e9fb69fd72421cc2fd7140c13ef8a9851db7e466aa",
+      "checkpoint": "c6babb24b02a43d2b2dab44e230c93708e304d72a8c0839c3af6103f8d0b2d92",
+      "delta_sha256_uncompressed": "a48756d9a55c62f339e48d408d9d53724d5d208ea9b5ace2c2636c9aeed7ad62",
+      "delta_sha256_xz": "890f5167bf0f9f3bcfc75e6ad652a6bb6663aee3e5491f50625ec2ceca5fba7b",
+      "admissible": "fd2c47e416bf4bbd8320ef843dd566f0a93bc318d77d029d059f75b724e776bf",
+      "lost": 11,
+      "cells": 480026,
+      "tests": 3328970,
+      "failed": 11,
+      "reopened": 11,
+      "queued": 35121,
+      "roots": [
+        115470670
+      ],
+      "status": "untrusted search seed; not a proof or full survivor set"
+    },
+    "A-paged-640k.seed.json": {
+      "source": "a1d62c95badfa4b7ad7343ed282b36fe5a2157fe554930d7a776184f8b41c383",
+      "candidate": "04d8691ef0bf2d18939889e9fb69fd72421cc2fd7140c13ef8a9851db7e466aa",
+      "checkpoint": "804f97f624984379beaf984c33c4379c13c2db09d33ae67cc9343b79074b4e1e",
+      "delta_sha256_uncompressed": "b6920ae2eeb45004c14303032e7cb64d5c4b7779ca71d2f233775475834a4a76",
+      "delta_sha256_xz": "1ed3a293d7abad6850e67731a3d2751f5f02ec23e57cea96fd8b30751866b0ad",
+      "admissible": "5304fd68fb6fc149516fc766a53502ce751b05d21150a8ffa2e9f7153a7139b3",
+      "lost": 30709,
+      "cells": 640000,
+      "tests": 3906651,
+      "failed": 30709,
+      "reopened": 88167,
+      "queued": 19734,
+      "roots": [
+        115470670
+      ],
+      "status": "untrusted search seed; not a proof or full survivor set"
+    },
+    "B-narrow.seed.json": {
+      "source": "2e47a79d4006b0d6416eb7c97a560080a285d29c667b4551d766cac6ede18686",
+      "candidate": "b197d9355cc16c1194481571da3294de51c14e8fd31cf9b062e6a4ca64a007d4",
+      "checkpoint": "b79d88f03adce1e84aebe085781f59626ceb3b689470ed9912258e6a1fe98257",
+      "delta_sha256_uncompressed": "b3e0dbaa14c7a02fc13ae7668ee7a10305cbc689e2a27f159929013916b4c7d9",
+      "delta_sha256_xz": "c8bb7d2411880e6441e0f8dcdb310c2faad2562fa9443be5eecbd143523112cb",
+      "admissible": "f104cc50decad78f7d6b6d6773edb6f1c9a892bdc67fcc7a44e5319d35f99945",
+      "lost": 39446,
+      "cells": 590000,
+      "tests": 3474930,
+      "failed": 39446,
+      "reopened": 100898,
+      "queued": 15093,
+      "roots": [
+        89681614
+      ],
+      "status": "untrusted search seed; not a proof or full survivor set"
+    },
+    "B.seed.json": {
+      "source": "2e47a79d4006b0d6416eb7c97a560080a285d29c667b4551d766cac6ede18686",
+      "candidate": "b197d9355cc16c1194481571da3294de51c14e8fd31cf9b062e6a4ca64a007d4",
+      "checkpoint": "e6c7f25b045783ceb6380ef09c1e1553a5002222d3b9ce3bc7e6cb6baf6d8b75",
+      "delta_sha256_uncompressed": "b9ffdbd8830932176c8ffb59f35739a0faed00114e892c64248fa47ecd8f9e95",
+      "delta_sha256_xz": "3f0eba40400b33c4eaf75636dcf813066a6fa8a9b96be31f7fc47fbcf6358981",
+      "admissible": "67767bfbedbdc6fe776eb67e4020580cf36fb300442b281cedd97f47bd6bed04",
+      "lost": 204,
+      "cells": 440042,
+      "tests": 3018887,
+      "failed": 204,
+      "reopened": 135,
+      "queued": 25259,
+      "roots": [
+        89681614
+      ],
+      "status": "untrusted search seed; not a proof or full survivor set"
+    },
+    "C-600k.seed.json": {
+      "source": "81534f127b0625efbf65345179998db59d70b83dac776ca48d84e503ee2cd197",
+      "candidate": "bec99522dc7b129505ae35f5c9f253192ae584c4516983157a811adb89394312",
+      "checkpoint": "1f9dabb64747b2f1363874b4e15c280a64b1a09f39c2020c0ed0dddff01625d0",
+      "delta_sha256_uncompressed": "ed8e6a49e5ae7372d8066fc01190be3a18c487e30ad4e5dfb454b99905fdd6d7",
+      "delta_sha256_xz": "680ed797be3fd9fa65f1dc6ca81073d3cf8a0ead8b3273a4b680d51e2d7bbe71",
+      "admissible": "505365fe2db00cb526b8e25c9e1c04998bee88eef9c384df35b9766a692cab57",
+      "lost": 27438,
+      "cells": 600000,
+      "tests": 3545980,
+      "failed": 27438,
+      "reopened": 100004,
+      "queued": 15831,
+      "roots": [
+        98835470
+      ],
+      "status": "untrusted search seed; not a proof or full survivor set"
+    },
+    "C-780k.seed.json": {
+      "source": "81534f127b0625efbf65345179998db59d70b83dac776ca48d84e503ee2cd197",
+      "candidate": "bec99522dc7b129505ae35f5c9f253192ae584c4516983157a811adb89394312",
+      "checkpoint": "00ec042e1f566b6d2f43128630dd109d7bd9cb9f728a4187a6ba236124d4ebea",
+      "delta_sha256_uncompressed": "1b8c06428f3e2b0d3f35234b2ef5c0d10666bd93cedd655066f11a888db78032",
+      "delta_sha256_xz": "3a9cfb43a8f83671f06c2280240d708963ae8376604c3fd43ad8f7e3b5be816f",
+      "admissible": "6d0f90aad9d1130b85c1cdd1d63daa1758adc00cb61a6c01539c1e0279359cb2",
+      "lost": 75180,
+      "cells": 780000,
+      "tests": 3747572,
+      "failed": 75180,
+      "reopened": 349545,
+      "queued": 47252,
+      "roots": [
+        98835470
+      ],
+      "status": "untrusted search seed; not a proof or full survivor set"
+    },
+    "C-static-150k.seed.json": {
+      "source": "25cb49129ab44edd19d3d191c3a3a9b9cff7b902e0dcf7cce28b25c418b45fac",
+      "candidate": "5472b1d3b6db0987d8cc7dc10cdaa4943fc84b74f7d2aee6371ab3f292186c66",
+      "checkpoint": "87542a9fa91303aa0351301f8bc49b671e2d948f6ad8694e7a7d8612768a4d59",
+      "delta_sha256_uncompressed": "e89517742190a1c629da44e4938b980729cf986b471b862b6590001f66a3c0cb",
+      "delta_sha256_xz": "00d301c618aa82c48a021f917eb8d9b3415bde55e2cd8d25bdd9ed9bff533d51",
+      "admissible": "9acbfe9e216bc00b4207ae2a3efa6d884c055cfed5406c771c4ccf889cf01a5d",
+      "lost": 364,
+      "cells": 150000,
+      "tests": 1312420,
+      "failed": 364,
+      "reopened": 387,
+      "queued": 63573,
+      "roots": [
+        69431630
+      ],
+      "status": "untrusted search seed; not a proof or full survivor set"
+    },
+    "T1-680k.seed.json": {
+      "source": "49a2a0bc8112ff837013241f02cc1dabe01a8e7da996b897a3a5d7dd4b8c3b78",
+      "candidate": "a304972d6caa80f3855df481fecec4ca899315460d547509857bd5368f50117f",
+      "checkpoint": "c61b0d40d25d744016bb1a0cf842f5f08293beb1b103704a3216955df9d5b2bc",
+      "delta_sha256_uncompressed": "2d8305596f49ba35348bbb17308044438e9462980bd385a25715a41a91092f33",
+      "delta_sha256_xz": "1d38237548544877941a6aa712d03bf1787d59d33f28010f2da1fb316e08c3fb",
+      "admissible": "bb26081026e0be86763e5def417ac9c00f90af9980a1b1a52948ac5501b8ff3c",
+      "lost": 29953,
+      "cells": 680000,
+      "tests": 3793935,
+      "failed": 29953,
+      "reopened": 197086,
+      "queued": 90080,
+      "roots": [
+        115488654
+      ],
+      "status": "untrusted search seed; not a proof or full survivor set"
+    },
+    "T1-late.seed.json": {
+      "source": "6829180e5dd68a844e00e0b6497ec59f81fb8da145e0610404fa681672bb9b16",
+      "candidate": "a304972d6caa80f3855df481fecec4ca899315460d547509857bd5368f50117f",
+      "checkpoint": "b00b5e8f38f79afa3422db1810ff3719aaf3baa56c9b9eb80c769293341519ac",
+      "delta_sha256_uncompressed": "4c06e9d26da5c6cb299b53b7eea8d2af064ecd3064b93ba8710c8e8026af5c3c",
+      "delta_sha256_xz": "7a989b56333d1f9d54f638a643b26547eb1dc0cbc7c05c3aaa7f010ad56fa031",
+      "admissible": "414c7d5d749a9321f5c9669024a04e3160c60abe2b0d2c956c00066f6aa4cc7f",
+      "lost": 29790,
+      "cells": 180000,
+      "tests": 901854,
+      "failed": 29790,
+      "reopened": 196602,
+      "queued": 103699,
+      "roots": [
+        115488654
+      ],
+      "status": "untrusted search seed; not a proof or full survivor set"
+    },
+    "T1-scope.seed.json": {
+      "source": "49a2a0bc8112ff837013241f02cc1dabe01a8e7da996b897a3a5d7dd4b8c3b78",
+      "candidate": "a304972d6caa80f3855df481fecec4ca899315460d547509857bd5368f50117f",
+      "checkpoint": "8cddbefbbf44b3fbf942734c8c880bd2c9b93343c14d9ac9a40f00ba46188868",
+      "delta_sha256_uncompressed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "delta_sha256_xz": "0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275",
+      "admissible": "49a2a0bc8112ff837013241f02cc1dabe01a8e7da996b897a3a5d7dd4b8c3b78",
+      "lost": 0,
+      "cells": 200042,
+      "tests": 1680765,
+      "failed": 0,
+      "reopened": 0,
+      "queued": 104485,
+      "roots": [
+        115488654
+      ],
+      "status": "untrusted search seed; not a proof or full survivor set"
+    },
+    "short-450k.seed.json": {
+      "source": "aea46c8b8f81c9835a839fffe4e188504dc6c0615a06fece4177bc5a2e5d2fc1",
+      "candidate": "e4c0dade7a649fa57c73cadf4293a54a7efb581d07a26610ebcb77991731db1a",
+      "checkpoint": "7b7525ffed65aa02a3989fefcb3b20071ef173b58f97ad253aef0efe3621fc79",
+      "delta_sha256_uncompressed": "8dba5208f7cc6ee17831a546f80a5838bc93d96cbbdaa2656bc95f29aacce0ea",
+      "delta_sha256_xz": "230fa176e7e861c5c20cfea466bddef4f57c4ac79d49725cf2d1f818b23713dc",
+      "admissible": "0680601aef93465b30421cd3fe93966fd239908d8dc6cd8fdea7eede9230b9e0",
+      "lost": 49579,
+      "cells": 450000,
+      "tests": 2132812,
+      "failed": 49579,
+      "reopened": 326925,
+      "queued": 93151,
+      "roots": [
+        66104590
+      ],
+      "status": "untrusted search seed; not a proof or full survivor set"
+    },
+    "short.seed.json": {
+      "source": "aea46c8b8f81c9835a839fffe4e188504dc6c0615a06fece4177bc5a2e5d2fc1",
+      "candidate": "e4c0dade7a649fa57c73cadf4293a54a7efb581d07a26610ebcb77991731db1a",
+      "checkpoint": "51b43f40ca2676b0e4029096946f00df3ccf2f8d5d12f470ddaf61d15d2df7ed",
+      "delta_sha256_uncompressed": "f6ac50c216b9ca28ebce4336d12751d1cfc7c96aae3b73ffc044e39217073a82",
+      "delta_sha256_xz": "4b929301da9b0482993799aeae10c946d10469bd011838a9ffb9a79705e97f43",
+      "admissible": "376ed9e8429e60b6083709a36fcfd6bf1fe4457bca9a2fcb4f0ed19b11b9a2e8",
+      "lost": 26882,
+      "cells": 360026,
+      "tests": 2031354,
+      "failed": 26882,
+      "reopened": 173714,
+      "queued": 76917,
+      "roots": [
+        66104590
+      ],
+      "status": "untrusted search seed; not a proof or full survivor set"
+    }
+  }
+}

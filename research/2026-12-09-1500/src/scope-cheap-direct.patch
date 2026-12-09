@@ -1,0 +1,20 @@
+--- /tmp/ber-dec9-1500/scope-paged.cpp	2026-12-09 15:21:53.981768348 +0900
++++ /tmp/ber-dec9-1500/scope-cheap.cpp	2026-12-09 15:42:36.705778183 +0900
+@@ -584,7 +584,16 @@
+             for(int i=0;i<(int)vertices.size();i++)
+              if(vertices[i].left_knot<=band_knots[t].first){prev[i]=-1;q.push_back(i);}
+             int finish=-1;
+-            for(size_t j=0;j<q.size();j++){int i=q[j];
++            static const bool cheap_direct=std::getenv("SCOPE_CHEAP_DIRECT")!=nullptr;
++            if(cheap_direct){
++              uint64_t cost=std::numeric_limits<uint64_t>::max();
++              for(int i:q){
++                const auto& v=vertices[i];if(v.right_knot<band_knots[t].second)continue;
++                const uint64_t c=uint64_t(v.last-v.first+1)*uint64_t(knotidx(v.upper)-knotidx(v.lower));
++                if(c<cost){cost=c;finish=i;}
++              }
++            }
++            for(size_t j=0;finish<0&&j<q.size();j++){int i=q[j];
+               if(vertices[i].right_knot>=band_knots[t].second){finish=i;break;}
+               for(int n:adj[i])if(prev[n]==-2){prev[n]=i;q.push_back(n);}
+             }

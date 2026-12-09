@@ -1,0 +1,13 @@
+--- /workspace/scratch/c24743a8cc3c/berstein_work/numeric_20261207_2200/main/research/2026-11-29-evening-palindrome/src/audit-closure.cpp	2026-12-05 22:34:02.512047518 +0900
++++ /tmp/ber-dec9-1500/stock-probe-stream.cpp	2026-12-09 15:33:31.022007118 +0900
+@@ -530,7 +530,9 @@
+         audit::Verifier verifier(argv[1],argv[2]);
+         std::ifstream parent(argv[5],std::ios::binary);
+         audit::require(bool(parent),"cannot open parent probe mask");
+-        verifier.parents=std::vector<unsigned char>(std::istreambuf_iterator<char>(parent),{});
++        verifier.parents.resize(verifier.alive.size());
++        parent.read(reinterpret_cast<char*>(verifier.parents.data()),static_cast<std::streamsize>(verifier.parents.size()));
++        audit::require(bool(parent)&&parent.peek()==EOF,"wrong parent probe size");
+         audit::require(verifier.parents.size()==verifier.alive.size(),"wrong parent probe size");
+         audit::require(std::all_of(verifier.parents.begin(),verifier.parents.end(),[](auto x){return x<=1;}),"non-Boolean parent probe");
+         int first=std::stoi(argv[3]),last=std::stoi(argv[4]);
