@@ -1,0 +1,3575 @@
+{
+  "1212121311131212121": {
+    "guard.json": {
+      "passed": true,
+      "states": 168,
+      "center_cases": 120,
+      "right_strongly_connected": true,
+      "right_maximal_periods": [
+        [
+          4,
+          4
+        ]
+      ],
+      "pure_arm_periodic_strict_left": false,
+      "exact_range": [
+        "4.373472559380036411049977774736343373386416505416636844645757758425",
+        "4.373472559380036411049977774736343373386416505416636844645757758427"
+      ],
+      "critical": [
+        {
+          "edge": [
+            [
+              "L",
+              "2121213111"
+            ],
+            [
+              "L",
+              "21212131113"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "1113121212",
+              "2313"
+            ],
+            "surd": [
+              "1497684",
+              "-1",
+              "1440",
+              "2334942"
+            ]
+          },
+          "right": {
+            "ray": [
+              "121212132",
+              "3132"
+            ],
+            "surd": [
+              "7404",
+              "-1",
+              "1440",
+              "10062"
+            ]
+          }
+        },
+        {
+          "edge": [
+            [
+              "R",
+              "1212121"
+            ],
+            [
+              "R",
+              "12121213"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "12121213",
+              "2313"
+            ],
+            "surd": [
+              "7404",
+              "-1",
+              "1440",
+              "10062"
+            ]
+          },
+          "right": {
+            "ray": [
+              "11131212122",
+              "3132"
+            ],
+            "surd": [
+              "1497684",
+              "-1",
+              "1440",
+              "2334942"
+            ]
+          }
+        }
+      ]
+    },
+    "physical.json": {
+      "root_rows": 1,
+      "interval": [
+        "5466841539077511098383/1250000000000000000000",
+        "437347324127/100000000000"
+      ],
+      "exact": true,
+      "admissible_mask_bytes": 224476288,
+      "claimed_graft_join_exact": true
+    },
+    "full-guard-physical.json": {
+      "root_rows": 1,
+      "interval": [
+        "2733420349612522757/625000000000000000",
+        "437347324127/100000000000"
+      ],
+      "exact": true,
+      "admissible_mask_bytes": 224476288,
+      "claimed_graft_join_exact": true
+    },
+    "entry.json": {
+      "guard_floor": "5466841539077511098383/1250000000000000000000",
+      "upper": "437347324127/100000000000",
+      "chain": [
+        [
+          "5466841539077511098383/1250000000000000000000",
+          "437347324127/100000000000",
+          "11133",
+          "12132",
+          12843,
+          -3,
+          14,
+          115488654,
+          14
+        ]
+      ]
+    },
+    "full-guard-entry.json": {
+      "guard_floor": "2733420349612522757/625000000000000000",
+      "upper": "437347324127/100000000000",
+      "chain": [
+        [
+          "2733420349612522757/625000000000000000",
+          "437347324127/100000000000",
+          "11133",
+          "12132",
+          12843,
+          -3,
+          14,
+          115488654,
+          14
+        ]
+      ]
+    },
+    "overlay.json": {
+      "mode": "split",
+      "old_states": 60,
+      "states": 158,
+      "extra_bans": [
+        "3121213",
+        "13111312121213",
+        "31113121212131113121212",
+        "131212121311131212",
+        "1212121311131212121"
+      ],
+      "kept": 53684,
+      "dropped": 5616,
+      "destination_suppressed": 0,
+      "ambiguous": 24,
+      "sizes": {
+        "1": 34,
+        "2": 0,
+        "3": 0,
+        "4": 8,
+        "5": 12,
+        "6": 0,
+        "7": 0
+      }
+    },
+    "transfer.json": {
+      "unchanged_parent_rows": 6968814,
+      "changed_parent_rows": 154993,
+      "changed_parent_cells": 19347,
+      "verified_old_states": 126,
+      "new_states": 158,
+      "all_candidate_rows": 7123807,
+      "exact_partition": true
+    },
+    "atlas.json": {
+      "mode": "split",
+      "states": 158,
+      "reachable": 166,
+      "moves": 53684,
+      "checked": 80580,
+      "passed": true
+    },
+    "inputs.sha256": [
+      "a304972d6caa80f3855df481fecec4ca899315460d547509857bd5368f50117f  candidate.dat",
+      "20b0042ecf5bedbfbefe2a920515a73a06c6056166c7cfdbe025ec7818a625d7  candidate.json",
+      "0424e8d5abd752c305de4d41f5fd0c7f969265add87249c80f055c110a1bd1cc  projected.bin",
+      "8fd7e83ecbe099ef37cad614b04fd960e9273a6ebe34bd0df4e1586df4fd6e20  demand.bin"
+    ]
+  },
+  "1213111312121212131": {
+    "guard.json": {
+      "passed": true,
+      "states": 162,
+      "center_cases": 115,
+      "right_strongly_connected": true,
+      "right_maximal_periods": [
+        [
+          4,
+          4
+        ]
+      ],
+      "pure_arm_periodic_strict_left": false,
+      "exact_range": [
+        "4.373473239822328378531884957449704939890270165336903203467257233511",
+        "4.373473239822328378531884957449704939890270165336903203467257233513"
+      ],
+      "critical": [
+        {
+          "edge": [
+            [
+              "L",
+              "2121213111"
+            ],
+            [
+              "L",
+              "21212131113"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "11131212121213",
+              "2313"
+            ],
+            "surd": [
+              "15687102",
+              "-1",
+              "1440",
+              "24457278"
+            ]
+          },
+          "right": {
+            "ray": [
+              "121212132",
+              "3132"
+            ],
+            "surd": [
+              "7404",
+              "-1",
+              "1440",
+              "10062"
+            ]
+          }
+        },
+        {
+          "edge": [
+            [
+              "R",
+              "121"
+            ],
+            [
+              "R",
+              "1213"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "12121213",
+              "2313"
+            ],
+            "surd": [
+              "7404",
+              "-1",
+              "1440",
+              "10062"
+            ]
+          },
+          "right": {
+            "ray": [
+              "111312121212132",
+              "3132"
+            ],
+            "surd": [
+              "15687102",
+              "-1",
+              "1440",
+              "24457278"
+            ]
+          }
+        }
+      ]
+    },
+    "physical.json": {
+      "root_rows": 1,
+      "interval": [
+        "5466841549890385512241/1250000000000000000000",
+        "437347324127/100000000000"
+      ],
+      "exact": true,
+      "admissible_mask_bytes": 224476288,
+      "claimed_graft_join_exact": true
+    },
+    "full-guard-physical.json": {
+      "root_rows": 1,
+      "interval": [
+        "43734732398223283787/10000000000000000000",
+        "437347324127/100000000000"
+      ],
+      "exact": true,
+      "admissible_mask_bytes": 224476288,
+      "claimed_graft_join_exact": true
+    },
+    "entry.json": {
+      "guard_floor": "5466841549890385512241/1250000000000000000000",
+      "upper": "437347324127/100000000000",
+      "chain": [
+        [
+          "5466841549890385512241/1250000000000000000000",
+          "437347324127/100000000000",
+          "11133",
+          "12132",
+          12841,
+          -3,
+          14,
+          115470670,
+          14
+        ]
+      ]
+    },
+    "full-guard-entry.json": {
+      "guard_floor": "43734732398223283787/10000000000000000000",
+      "upper": "437347324127/100000000000",
+      "chain": [
+        [
+          "43734732398223283787/10000000000000000000",
+          "437347324127/100000000000",
+          "11133",
+          "12132",
+          12841,
+          -3,
+          14,
+          115470670,
+          14
+        ]
+      ]
+    },
+    "overlay.json": {
+      "mode": "split",
+      "old_states": 60,
+      "states": 158,
+      "extra_bans": [
+        "3121213",
+        "13111312121213",
+        "31113121212131113121212",
+        "131212121311131212",
+        "1213111312121212131"
+      ],
+      "kept": 53312,
+      "dropped": 5746,
+      "destination_suppressed": 0,
+      "ambiguous": 24,
+      "sizes": {
+        "1": 34,
+        "2": 0,
+        "3": 0,
+        "4": 6,
+        "5": 14,
+        "6": 0,
+        "7": 2
+      }
+    },
+    "transfer.json": {
+      "unchanged_parent_rows": 4595101,
+      "changed_parent_rows": 1521312,
+      "changed_parent_cells": 152380,
+      "verified_old_states": 126,
+      "new_states": 158,
+      "all_candidate_rows": 6116413,
+      "exact_partition": true
+    },
+    "atlas.json": {
+      "mode": "split",
+      "states": 158,
+      "reachable": 166,
+      "moves": 53312,
+      "checked": 80580,
+      "passed": true
+    },
+    "inputs.sha256": [
+      "04d8691ef0bf2d18939889e9fb69fd72421cc2fd7140c13ef8a9851db7e466aa  candidate.dat",
+      "981e68cb8872cc98b953b11b2efd1f9f8c540986a14e21e039ebadfefb7e937c  candidate.json",
+      "a1d62c95badfa4b7ad7343ed282b36fe5a2157fe554930d7a776184f8b41c383  projected.bin",
+      "026c6eea3447fde5dbaa3b29ed6f1721dfb9d469cb9f0ae1e6972e99d8897114  demand.bin"
+    ]
+  },
+  "1311131212121": {
+    "guard.json": {
+      "passed": true,
+      "states": 144,
+      "center_cases": 104,
+      "right_strongly_connected": true,
+      "right_maximal_periods": [
+        [
+          4,
+          4
+        ]
+      ],
+      "pure_arm_periodic_strict_left": false,
+      "exact_range": [
+        "4.373472559380036411049977774736343373386416505416636844645757758425",
+        "4.373472559380036411049977774736343373386416505416636844645757758427"
+      ],
+      "critical": [
+        {
+          "edge": [
+            [
+              "L",
+              "2121213111"
+            ],
+            [
+              "L",
+              "21212131113"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "1113121212",
+              "2313"
+            ],
+            "surd": [
+              "1497684",
+              "-1",
+              "1440",
+              "2334942"
+            ]
+          },
+          "right": {
+            "ray": [
+              "121212132",
+              "3132"
+            ],
+            "surd": [
+              "7404",
+              "-1",
+              "1440",
+              "10062"
+            ]
+          }
+        },
+        {
+          "edge": [
+            [
+              "R",
+              "21"
+            ],
+            [
+              "R",
+              "213"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "12121213",
+              "2313"
+            ],
+            "surd": [
+              "7404",
+              "-1",
+              "1440",
+              "10062"
+            ]
+          },
+          "right": {
+            "ray": [
+              "11131212122",
+              "3132"
+            ],
+            "surd": [
+              "1497684",
+              "-1",
+              "1440",
+              "2334942"
+            ]
+          }
+        }
+      ]
+    },
+    "physical.json": {
+      "root_rows": 1,
+      "interval": [
+        "5466841539077511098383/1250000000000000000000",
+        "437347324127/100000000000"
+      ],
+      "exact": true,
+      "admissible_mask_bytes": 138260992,
+      "claimed_graft_join_exact": true
+    },
+    "entry.json": {
+      "guard_floor": "5466841539077511098383/1250000000000000000000",
+      "upper": "437347324127/100000000000",
+      "chain": [
+        [
+          "5466841539077511098383/1250000000000000000000",
+          "437347324127/100000000000",
+          "11133",
+          "12132",
+          7351,
+          -3,
+          14,
+          66104590,
+          14
+        ]
+      ]
+    },
+    "overlay.json": {
+      "mode": "split",
+      "old_states": 60,
+      "states": 124,
+      "extra_bans": [
+        "3121213",
+        "13111312121213",
+        "31113121212131113121212",
+        "131212121311131212",
+        "1311131212121"
+      ],
+      "kept": 41750,
+      "dropped": 4440,
+      "destination_suppressed": 0,
+      "ambiguous": 24,
+      "sizes": {
+        "1": 34,
+        "2": 0,
+        "3": 8,
+        "4": 14,
+        "5": 2,
+        "6": 0,
+        "7": 0
+      }
+    },
+    "transfer.json": {
+      "unchanged_parent_rows": 2996403,
+      "changed_parent_rows": 79666,
+      "changed_parent_cells": 10129,
+      "verified_old_states": 126,
+      "new_states": 124,
+      "all_candidate_rows": 3076069,
+      "exact_partition": true
+    },
+    "atlas.json": {
+      "mode": "split",
+      "states": 124,
+      "reachable": 132,
+      "moves": 41750,
+      "checked": 63240,
+      "passed": true
+    },
+    "inputs.sha256": [
+      "e4c0dade7a649fa57c73cadf4293a54a7efb581d07a26610ebcb77991731db1a  candidate.dat",
+      "09374e83bf0b64d414af081f21e9b4d5d54a1b6f4e4c5a92b83f549edb62d4f7  candidate.json",
+      "aea46c8b8f81c9835a839fffe4e188504dc6c0615a06fece4177bc5a2e5d2fc1  projected.bin",
+      "796bca4fdfc6c5029966fd0e702df2e65cd0b6fb08a5dccfaf94ab632449655e  demand.bin"
+    ]
+  },
+  "1312121212131": {
+    "guard.json": {
+      "passed": true,
+      "states": 142,
+      "center_cases": 102,
+      "right_strongly_connected": true,
+      "right_maximal_periods": [
+        [
+          4,
+          4
+        ]
+      ],
+      "pure_arm_periodic_strict_left": false,
+      "exact_range": [
+        "4.373473239822328378531884957449704939890270165336903203467257233511",
+        "4.373473239822328378531884957449704939890270165336903203467257233513"
+      ],
+      "critical": [
+        {
+          "edge": [
+            [
+              "L",
+              "2121213111"
+            ],
+            [
+              "L",
+              "21212131113"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "11131212121213",
+              "2313"
+            ],
+            "surd": [
+              "15687102",
+              "-1",
+              "1440",
+              "24457278"
+            ]
+          },
+          "right": {
+            "ray": [
+              "121212132",
+              "3132"
+            ],
+            "surd": [
+              "7404",
+              "-1",
+              "1440",
+              "10062"
+            ]
+          }
+        },
+        {
+          "edge": [
+            [
+              "R",
+              "21"
+            ],
+            [
+              "R",
+              "213"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "12121213",
+              "2313"
+            ],
+            "surd": [
+              "7404",
+              "-1",
+              "1440",
+              "10062"
+            ]
+          },
+          "right": {
+            "ray": [
+              "111312121212132",
+              "3132"
+            ],
+            "surd": [
+              "15687102",
+              "-1",
+              "1440",
+              "24457278"
+            ]
+          }
+        }
+      ]
+    },
+    "physical.json": {
+      "root_rows": 1,
+      "interval": [
+        "5466841549890385512241/1250000000000000000000",
+        "437347324127/100000000000"
+      ],
+      "exact": true,
+      "admissible_mask_bytes": 156676608,
+      "claimed_graft_join_exact": true
+    },
+    "entry.json": {
+      "guard_floor": "5466841549890385512241/1250000000000000000000",
+      "upper": "437347324127/100000000000",
+      "chain": [
+        [
+          "5466841549890385512241/1250000000000000000000",
+          "437347324127/100000000000",
+          "11133",
+          "12132",
+          8881,
+          -3,
+          14,
+          79862350,
+          14
+        ]
+      ]
+    },
+    "overlay.json": {
+      "mode": "split",
+      "old_states": 60,
+      "states": 132,
+      "extra_bans": [
+        "3121213",
+        "13111312121213",
+        "31113121212131113121212",
+        "131212121311131212",
+        "1312121212131"
+      ],
+      "kept": 44542,
+      "dropped": 4850,
+      "destination_suppressed": 0,
+      "ambiguous": 24,
+      "sizes": {
+        "1": 34,
+        "2": 0,
+        "3": 6,
+        "4": 14,
+        "5": 0,
+        "6": 4,
+        "7": 0
+      }
+    },
+    "transfer.json": {
+      "unchanged_parent_rows": 3033799,
+      "changed_parent_rows": 1306898,
+      "changed_parent_cells": 133600,
+      "verified_old_states": 126,
+      "new_states": 132,
+      "all_candidate_rows": 4340697,
+      "exact_partition": true
+    },
+    "atlas.json": {
+      "mode": "split",
+      "states": 132,
+      "reachable": 140,
+      "moves": 44542,
+      "checked": 67320,
+      "passed": true
+    },
+    "inputs.sha256": [
+      "df51694003368e8468142b65e20467a16a990af9e3c2093990c15aa23eea10eb  candidate.dat",
+      "c8361b59f777f617b41b39419b0a5d8553d3bc184774dd62c00d192417f46bd4  candidate.json",
+      "1fd51d931fa67ec02b84b2cb227e4cfd59afe4978b8cc36dc8f4ab1cfcd0f769  projected.bin",
+      "128dda700ff25833418ca37975adb916e8a8a032a3092111f4d9ee5fd91e5545  demand.bin"
+    ]
+  },
+  "1312121212131113121": {
+    "guard.json": {
+      "passed": true,
+      "states": 160,
+      "center_cases": 114,
+      "right_strongly_connected": true,
+      "right_maximal_periods": [
+        [
+          4,
+          4
+        ]
+      ],
+      "pure_arm_periodic_strict_left": false,
+      "exact_range": [
+        "4.373473241261111363321068207035826126803607243499378829021898296696",
+        "4.373473241261111363321068207035826126803607243499378829021898296698"
+      ],
+      "critical": [
+        {
+          "edge": [
+            [
+              "L",
+              "2121213111"
+            ],
+            [
+              "L",
+              "21212131113"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "11131212121213111312",
+              "2313"
+            ],
+            "surd": [
+              "1052520312072",
+              "-1",
+              "1440",
+              "1640955995838"
+            ]
+          },
+          "right": {
+            "ray": [
+              "121212132",
+              "3132"
+            ],
+            "surd": [
+              "7404",
+              "-1",
+              "1440",
+              "10062"
+            ]
+          }
+        },
+        {
+          "edge": [
+            [
+              "R",
+              "21"
+            ],
+            [
+              "R",
+              "213"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "12121213",
+              "2313"
+            ],
+            "surd": [
+              "7404",
+              "-1",
+              "1440",
+              "10062"
+            ]
+          },
+          "right": {
+            "ray": [
+              "111312121212131113122",
+              "3132"
+            ],
+            "surd": [
+              "1052520312072",
+              "-1",
+              "1440",
+              "1640955995838"
+            ]
+          }
+        }
+      ]
+    },
+    "physical.json": {
+      "root_rows": 1,
+      "interval": [
+        "43734732412611674580327/10000000000000000000000",
+        "437347324127/100000000000"
+      ],
+      "exact": true,
+      "admissible_mask_bytes": 186458112,
+      "claimed_graft_join_exact": true
+    },
+    "full-guard-physical.json": {
+      "root_rows": 1,
+      "interval": [
+        "8746946482522222727/2000000000000000000",
+        "437347324127/100000000000"
+      ],
+      "exact": true,
+      "admissible_mask_bytes": 186458112,
+      "claimed_graft_join_exact": true
+    },
+    "entry.json": {
+      "guard_floor": "43734732412611674580327/10000000000000000000000",
+      "upper": "437347324127/100000000000",
+      "chain": [
+        [
+          "43734732412611674580327/10000000000000000000000",
+          "437347324127/100000000000",
+          "11133",
+          "12132",
+          9973,
+          -3,
+          14,
+          89681614,
+          14
+        ]
+      ]
+    },
+    "full-guard-entry.json": {
+      "guard_floor": "8746946482522222727/2000000000000000000",
+      "upper": "437347324127/100000000000",
+      "chain": [
+        [
+          "8746946482522222727/2000000000000000000",
+          "437347324127/100000000000",
+          "11133",
+          "12132",
+          9973,
+          -3,
+          14,
+          89681614,
+          14
+        ]
+      ]
+    },
+    "overlay.json": {
+      "mode": "split",
+      "old_states": 60,
+      "states": 144,
+      "extra_bans": [
+        "3121213",
+        "13111312121213",
+        "31113121212131113121212",
+        "131212121311131212",
+        "1312121212131113121"
+      ],
+      "kept": 48732,
+      "dropped": 4896,
+      "destination_suppressed": 0,
+      "ambiguous": 24,
+      "sizes": {
+        "1": 34,
+        "2": 0,
+        "3": 4,
+        "4": 6,
+        "5": 10,
+        "6": 4,
+        "7": 0
+      }
+    },
+    "transfer.json": {
+      "unchanged_parent_rows": 4270480,
+      "changed_parent_rows": 845774,
+      "changed_parent_cells": 93099,
+      "verified_old_states": 126,
+      "new_states": 144,
+      "all_candidate_rows": 5116254,
+      "exact_partition": true
+    },
+    "atlas.json": {
+      "mode": "split",
+      "states": 144,
+      "reachable": 152,
+      "moves": 48732,
+      "checked": 73440,
+      "passed": true
+    },
+    "inputs.sha256": [
+      "b197d9355cc16c1194481571da3294de51c14e8fd31cf9b062e6a4ca64a007d4  candidate.dat",
+      "f7deaa79d7fb87245651ccd87e999927da3339d71237932ed4d7eecd2696be0b  candidate.json",
+      "2e47a79d4006b0d6416eb7c97a560080a285d29c667b4551d766cac6ede18686  projected.bin",
+      "597cc71d344519c1a969e69d401b230ad884803a4b362930276c3454f6de9eb1  demand.bin"
+    ]
+  },
+  "2121212131": {
+    "guard.json": {
+      "passed": true,
+      "states": 143,
+      "center_cases": 103,
+      "right_strongly_connected": true,
+      "right_maximal_periods": [
+        [
+          4,
+          4
+        ]
+      ],
+      "pure_arm_periodic_strict_left": false,
+      "exact_range": [
+        "4.373473239822328378531884957449704939890270165336903203467257233511",
+        "4.373473239822328378531884957449704939890270165336903203467257233513"
+      ],
+      "critical": [
+        {
+          "edge": [
+            [
+              "L",
+              "2121213111"
+            ],
+            [
+              "L",
+              "21212131113"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "11131212121213",
+              "2313"
+            ],
+            "surd": [
+              "15687102",
+              "-1",
+              "1440",
+              "24457278"
+            ]
+          },
+          "right": {
+            "ray": [
+              "121212132",
+              "3132"
+            ],
+            "surd": [
+              "7404",
+              "-1",
+              "1440",
+              "10062"
+            ]
+          }
+        },
+        {
+          "edge": [
+            [
+              "R",
+              "212121"
+            ],
+            [
+              "R",
+              "213"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "12121213",
+              "2313"
+            ],
+            "surd": [
+              "7404",
+              "-1",
+              "1440",
+              "10062"
+            ]
+          },
+          "right": {
+            "ray": [
+              "111312121212132",
+              "3132"
+            ],
+            "surd": [
+              "15687102",
+              "-1",
+              "1440",
+              "24457278"
+            ]
+          }
+        }
+      ]
+    },
+    "physical.json": {
+      "root_rows": 1,
+      "interval": [
+        "5466841549890385512241/1250000000000000000000",
+        "437347324127/100000000000"
+      ],
+      "exact": true,
+      "admissible_mask_bytes": 176243200,
+      "claimed_graft_join_exact": true
+    },
+    "entry.json": {
+      "guard_floor": "5466841549890385512241/1250000000000000000000",
+      "upper": "437347324127/100000000000",
+      "chain": [
+        [
+          "5466841549890385512241/1250000000000000000000",
+          "437347324127/100000000000",
+          "11133",
+          "12132",
+          10541,
+          -3,
+          14,
+          94789070,
+          14
+        ]
+      ]
+    },
+    "overlay.json": {
+      "mode": "split",
+      "old_states": 60,
+      "states": 140,
+      "extra_bans": [
+        "3121213",
+        "13111312121213",
+        "31113121212131113121212",
+        "131212121311131212",
+        "2121212131"
+      ],
+      "kept": 47686,
+      "dropped": 5150,
+      "destination_suppressed": 0,
+      "ambiguous": 24,
+      "sizes": {
+        "1": 34,
+        "2": 0,
+        "3": 6,
+        "4": 14,
+        "5": 0,
+        "6": 0,
+        "7": 0
+      }
+    },
+    "transfer.json": {
+      "unchanged_parent_rows": 4740635,
+      "changed_parent_rows": 1939482,
+      "changed_parent_cells": 190533,
+      "verified_old_states": 126,
+      "new_states": 140,
+      "all_candidate_rows": 6680117,
+      "exact_partition": true
+    },
+    "atlas.json": {
+      "mode": "split",
+      "states": 140,
+      "reachable": 148,
+      "moves": 47686,
+      "checked": 71400,
+      "passed": true
+    },
+    "inputs.sha256": [
+      "67de4a92a0c96f36567ae4f950f0d28a02341aace0236dbf8611a4c245ba0dce  candidate.dat",
+      "c7afac1cb48410f5d68f0a0079ac514ae5ad654927398d92436da4cd035e6e8f  candidate.json",
+      "3227f1e197279b5e02163890053e941f9d3cb49470a189394729ef209073afe3  projected.bin",
+      "15d01de1b4b7fe875e113abc7bb3c8abe3e7f3b9544022ecbeb8fa2a5f96f1d3  demand.bin"
+    ]
+  },
+  "2121311131212121": {
+    "guard.json": {
+      "passed": true,
+      "states": 161,
+      "center_cases": 114,
+      "right_strongly_connected": true,
+      "right_maximal_periods": [
+        [
+          4,
+          4
+        ]
+      ],
+      "pure_arm_periodic_strict_left": false,
+      "exact_range": [
+        "4.373472559380036411049977774736343373386416505416636844645757758425",
+        "4.373472559380036411049977774736343373386416505416636844645757758427"
+      ],
+      "critical": [
+        {
+          "edge": [
+            [
+              "L",
+              "2121213111"
+            ],
+            [
+              "L",
+              "21212131113"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "1113121212",
+              "2313"
+            ],
+            "surd": [
+              "1497684",
+              "-1",
+              "1440",
+              "2334942"
+            ]
+          },
+          "right": {
+            "ray": [
+              "121212132",
+              "3132"
+            ],
+            "surd": [
+              "7404",
+              "-1",
+              "1440",
+              "10062"
+            ]
+          }
+        },
+        {
+          "edge": [
+            [
+              "R",
+              "2121"
+            ],
+            [
+              "R",
+              "21213"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "12121213",
+              "2313"
+            ],
+            "surd": [
+              "7404",
+              "-1",
+              "1440",
+              "10062"
+            ]
+          },
+          "right": {
+            "ray": [
+              "11131212122",
+              "3132"
+            ],
+            "surd": [
+              "1497684",
+              "-1",
+              "1440",
+              "2334942"
+            ]
+          }
+        }
+      ]
+    },
+    "physical.json": {
+      "root_rows": 1,
+      "interval": [
+        "5466841539077511098383/1250000000000000000000",
+        "437347324127/100000000000"
+      ],
+      "exact": true,
+      "admissible_mask_bytes": 207751168,
+      "claimed_graft_join_exact": true
+    },
+    "entry.json": {
+      "guard_floor": "5466841539077511098383/1250000000000000000000",
+      "upper": "437347324127/100000000000",
+      "chain": [
+        [
+          "5466841539077511098383/1250000000000000000000",
+          "437347324127/100000000000",
+          "11133",
+          "12132",
+          11443,
+          -3,
+          14,
+          102899854,
+          14
+        ]
+      ]
+    },
+    "overlay.json": {
+      "mode": "split",
+      "old_states": 60,
+      "states": 152,
+      "extra_bans": [
+        "3121213",
+        "13111312121213",
+        "31113121212131113121212",
+        "131212121311131212",
+        "2121311131212121"
+      ],
+      "kept": 51196,
+      "dropped": 5548,
+      "destination_suppressed": 0,
+      "ambiguous": 24,
+      "sizes": {
+        "1": 34,
+        "2": 0,
+        "3": 0,
+        "4": 8,
+        "5": 12,
+        "6": 2,
+        "7": 2
+      }
+    },
+    "transfer.json": {
+      "unchanged_parent_rows": 5130929,
+      "changed_parent_rows": 113977,
+      "changed_parent_cells": 14319,
+      "verified_old_states": 126,
+      "new_states": 152,
+      "all_candidate_rows": 5244906,
+      "exact_partition": true
+    },
+    "atlas.json": {
+      "mode": "split",
+      "states": 152,
+      "reachable": 160,
+      "moves": 51196,
+      "checked": 77520,
+      "passed": true
+    },
+    "inputs.sha256": [
+      "33ff97f5248a2c4bfe78c34429b219e2d8a0cf6beddb7d8b8ce5f512f0c58fff  candidate.dat",
+      "1473c692781340eaf20586ab332593b031bdad037a6ba20384ebe7285c00d52f  candidate.json",
+      "443d8a09af108a1dfc49585552eb3634a105cc0003b68a76ef52d66c43711b36  projected.bin",
+      "ee7898fcc08b82b2b664d17ec410b567854d4f4d6ed9fa930e4dda13a46604ad  demand.bin"
+    ]
+  },
+  "2313231323121212131": {
+    "guard.json": {
+      "passed": true,
+      "states": 162,
+      "center_cases": 121,
+      "right_strongly_connected": true,
+      "right_maximal_periods": [
+        [
+          4,
+          14
+        ]
+      ],
+      "pure_arm_periodic_strict_left": true,
+      "exact_range": [
+        "4.373473241260778909332001103849506556328415736114871985373131778356",
+        "4.373473241260778909332001103849506556328415736114871985373131778358"
+      ],
+      "critical": [
+        {
+          "edge": [
+            [
+              "L",
+              "2121213111"
+            ],
+            [
+              "L",
+              "21212131113"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "1113121212",
+              "12131113121212"
+            ],
+            "surd": [
+              "-8524",
+              "1",
+              "145491840",
+              "5516"
+            ]
+          },
+          "right": {
+            "ray": [
+              "12121213231323133313",
+              "2313"
+            ],
+            "surd": [
+              "7058094634584",
+              "-1",
+              "1440",
+              "9641330494512"
+            ]
+          }
+        },
+        {
+          "edge": [
+            [
+              "R",
+              "21"
+            ],
+            [
+              "R",
+              "213"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "12121213231323133313",
+              "2313"
+            ],
+            "surd": [
+              "7058094634584",
+              "-1",
+              "1440",
+              "9641330494512"
+            ]
+          },
+          "right": {
+            "ray": [
+              "",
+              "11131212121213"
+            ],
+            "surd": [
+              "-8524",
+              "1",
+              "145491840",
+              "5516"
+            ]
+          }
+        }
+      ]
+    },
+    "physical.json": {
+      "root_rows": 1,
+      "interval": [
+        "43734732412608557824179/10000000000000000000000",
+        "437347324127/100000000000"
+      ],
+      "exact": true,
+      "admissible_mask_bytes": 224476288,
+      "claimed_graft_join_exact": true
+    },
+    "entry.json": {
+      "guard_floor": "43734732412608557824179/10000000000000000000000",
+      "upper": "437347324127/100000000000",
+      "chain": [
+        [
+          "43734732412608557824179/10000000000000000000000",
+          "437347324127/100000000000",
+          "11133",
+          "12132",
+          12523,
+          -3,
+          14,
+          112611214,
+          14
+        ]
+      ]
+    },
+    "overlay.json": {
+      "mode": "split",
+      "old_states": 60,
+      "states": 158,
+      "extra_bans": [
+        "3121213",
+        "13111312121213",
+        "31113121212131113121212",
+        "131212121311131212",
+        "2313231323121212131"
+      ],
+      "kept": 53876,
+      "dropped": 5540,
+      "destination_suppressed": 0,
+      "ambiguous": 36,
+      "sizes": {
+        "1": 22,
+        "2": 4,
+        "3": 12,
+        "4": 16,
+        "5": 0,
+        "6": 0,
+        "7": 4
+      }
+    },
+    "transfer.json": {
+      "unchanged_parent_rows": 5702283,
+      "changed_parent_rows": 1669219,
+      "changed_parent_cells": 166278,
+      "verified_old_states": 126,
+      "new_states": 158,
+      "all_candidate_rows": 7371502,
+      "exact_partition": true
+    },
+    "atlas.json": {
+      "mode": "split",
+      "states": 158,
+      "reachable": 166,
+      "moves": 53876,
+      "checked": 80580,
+      "passed": true
+    },
+    "inputs.sha256": [
+      "0ee12ccf45d98a52516899ca5b4078652da3e058a127b06efb8ee366ab1594b1  candidate.dat",
+      "36bebb8b7fe36d00e6fbc2a81e6abb860debe50a5a957eaeefdf16c6834b28f6  candidate.json",
+      "310a1d655fe8a1b56eb633feaa54a0a3f114023eec5cdc3d4e4e1703600a6ada  projected.bin",
+      "ec861248e5dcdd85f421bd859ed82a5e65c2d553d6b507e37723773ce726eaa1  demand.bin"
+    ]
+  },
+  "3111312121212131": {
+    "guard.json": {
+      "passed": true,
+      "states": 145,
+      "center_cases": 103,
+      "right_strongly_connected": true,
+      "right_maximal_periods": [
+        [
+          4,
+          4
+        ]
+      ],
+      "pure_arm_periodic_strict_left": false,
+      "exact_range": [
+        "4.373473239822328378531884957449704939890270165336903203467257233511",
+        "4.373473239822328378531884957449704939890270165336903203467257233513"
+      ],
+      "critical": [
+        {
+          "edge": [
+            [
+              "L",
+              "2121213111"
+            ],
+            [
+              "L",
+              "21212131113"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "11131212121213",
+              "2313"
+            ],
+            "surd": [
+              "15687102",
+              "-1",
+              "1440",
+              "24457278"
+            ]
+          },
+          "right": {
+            "ray": [
+              "121212132",
+              "3132"
+            ],
+            "surd": [
+              "7404",
+              "-1",
+              "1440",
+              "10062"
+            ]
+          }
+        },
+        {
+          "edge": [
+            [
+              "R",
+              "21"
+            ],
+            [
+              "R",
+              "213"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "12121213",
+              "2313"
+            ],
+            "surd": [
+              "7404",
+              "-1",
+              "1440",
+              "10062"
+            ]
+          },
+          "right": {
+            "ray": [
+              "111312121212132",
+              "3132"
+            ],
+            "surd": [
+              "15687102",
+              "-1",
+              "1440",
+              "24457278"
+            ]
+          }
+        }
+      ]
+    },
+    "physical.json": {
+      "root_rows": 1,
+      "interval": [
+        "5466841549890385512241/1250000000000000000000",
+        "437347324127/100000000000"
+      ],
+      "exact": true,
+      "admissible_mask_bytes": 156676608,
+      "claimed_graft_join_exact": true
+    },
+    "entry.json": {
+      "guard_floor": "5466841549890385512241/1250000000000000000000",
+      "upper": "437347324127/100000000000",
+      "chain": [
+        [
+          "5466841549890385512241/1250000000000000000000",
+          "437347324127/100000000000",
+          "11133",
+          "12132",
+          8881,
+          -3,
+          14,
+          79862350,
+          14
+        ]
+      ]
+    },
+    "overlay.json": {
+      "mode": "split",
+      "old_states": 60,
+      "states": 132,
+      "extra_bans": [
+        "3121213",
+        "13111312121213",
+        "31113121212131113121212",
+        "131212121311131212",
+        "3111312121212131"
+      ],
+      "kept": 44634,
+      "dropped": 4758,
+      "destination_suppressed": 0,
+      "ambiguous": 24,
+      "sizes": {
+        "1": 34,
+        "2": 0,
+        "3": 6,
+        "4": 14,
+        "5": 0,
+        "6": 4,
+        "7": 0
+      }
+    },
+    "transfer.json": {
+      "unchanged_parent_rows": 3068889,
+      "changed_parent_rows": 1271808,
+      "changed_parent_cells": 128570,
+      "verified_old_states": 126,
+      "new_states": 132,
+      "all_candidate_rows": 4340697,
+      "exact_partition": true
+    },
+    "atlas.json": {
+      "mode": "split",
+      "states": 132,
+      "reachable": 140,
+      "moves": 44634,
+      "checked": 67320,
+      "passed": true
+    },
+    "inputs.sha256": [
+      "41d5108df74f104e2c894c587888fbae0f7671244cc66a4fb1cfc6d6cf1fc733  candidate.dat",
+      "698f13c6ed39dc258c9d6cad57c029642389bb4f6448eb9748726ac65927c3b1  candidate.json",
+      "8fe1a1f3f442701599675bf7184e570944aefd732f38a5e7f26790ad86447d8b  projected.bin",
+      "128dda700ff25833418ca37975adb916e8a8a032a3092111f4d9ee5fd91e5545  demand.bin"
+    ]
+  },
+  "3121212131113121212": {
+    "guard.json": {
+      "passed": true,
+      "states": 145,
+      "center_cases": 100,
+      "right_strongly_connected": true,
+      "right_maximal_periods": [
+        [
+          4,
+          14
+        ]
+      ],
+      "pure_arm_periodic_strict_left": true,
+      "exact_range": [
+        "4.373470478808402913132725912013828991757508857324766492950434551181",
+        "4.373470478808402913132725912013828991757508857324766492950434551183"
+      ],
+      "critical": [
+        {
+          "edge": [
+            [
+              "L",
+              "21213111"
+            ],
+            [
+              "L",
+              "212131113"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "1113121211131213111",
+              "21311131212121"
+            ],
+            "surd": [
+              "21451163129828",
+              "-1",
+              "145491840",
+              "33444073180756"
+            ]
+          },
+          "right": {
+            "ray": [
+              "121212132",
+              "3132"
+            ],
+            "surd": [
+              "7404",
+              "-1",
+              "1440",
+              "10062"
+            ]
+          }
+        },
+        {
+          "edge": [
+            [
+              "R",
+              "31212121"
+            ],
+            [
+              "R",
+              "312121213"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "12121213",
+              "2313"
+            ],
+            "surd": [
+              "7404",
+              "-1",
+              "1440",
+              "10062"
+            ]
+          },
+          "right": {
+            "ray": [
+              "11131212111312131112",
+              "13111312121212"
+            ],
+            "surd": [
+              "21451163129828",
+              "-1",
+              "145491840",
+              "33444073180756"
+            ]
+          }
+        }
+      ]
+    },
+    "physical.json": {
+      "root_rows": 1,
+      "interval": [
+        "5466841539077511098383/1250000000000000000000",
+        "437347324127/100000000000"
+      ],
+      "exact": true,
+      "admissible_mask_bytes": 202320000,
+      "claimed_graft_join_exact": true
+    },
+    "full-guard-physical.json": {
+      "root_rows": 1,
+      "interval": [
+        "43734704788084029133/10000000000000000000",
+        "437347324127/100000000000"
+      ],
+      "exact": true,
+      "admissible_mask_bytes": 202320000,
+      "claimed_graft_join_exact": true
+    },
+    "entry.json": {
+      "guard_floor": "5466841539077511098383/1250000000000000000000",
+      "upper": "437347324127/100000000000",
+      "chain": [
+        [
+          "5466841539077511098383/1250000000000000000000",
+          "437347324127/100000000000",
+          "11133",
+          "12132",
+          10991,
+          -3,
+          14,
+          98835470,
+          14
+        ]
+      ]
+    },
+    "full-guard-entry.json": {
+      "guard_floor": "43734704788084029133/10000000000000000000",
+      "upper": "437347324127/100000000000",
+      "chain": [
+        [
+          "43734704788084029133/10000000000000000000",
+          "437347324127/100000000000",
+          "11133",
+          "12132",
+          10991,
+          -3,
+          14,
+          98835470,
+          14
+        ]
+      ]
+    },
+    "overlay.json": {
+      "mode": "split",
+      "old_states": 60,
+      "states": 150,
+      "extra_bans": [
+        "3121213",
+        "13111312121213",
+        "31113121212131113121212",
+        "131212121311131212",
+        "3121212131113121212"
+      ],
+      "kept": 50598,
+      "dropped": 5258,
+      "destination_suppressed": 0,
+      "ambiguous": 24,
+      "sizes": {
+        "1": 34,
+        "2": 0,
+        "3": 0,
+        "4": 8,
+        "5": 12,
+        "6": 4,
+        "7": 0
+      }
+    },
+    "transfer.json": {
+      "unchanged_parent_rows": 4956351,
+      "changed_parent_rows": 234251,
+      "changed_parent_cells": 28661,
+      "verified_old_states": 126,
+      "new_states": 150,
+      "all_candidate_rows": 5190602,
+      "exact_partition": true
+    },
+    "atlas.json": {
+      "mode": "split",
+      "states": 150,
+      "reachable": 158,
+      "moves": 50598,
+      "checked": 76500,
+      "passed": true
+    },
+    "inputs.sha256": [
+      "bec99522dc7b129505ae35f5c9f253192ae584c4516983157a811adb89394312  candidate.dat",
+      "d730818a6c0b157714178b5883c54a40d20760e1aef242a3dfff46b7c6fbd0f0  candidate.json",
+      "81534f127b0625efbf65345179998db59d70b83dac776ca48d84e503ee2cd197  projected.bin",
+      "dd8770aaade9572f4bcd32d01c51181db13d6167362b88fac45fed443af089ab  demand.bin"
+    ]
+  },
+  "3132312121213111312": {
+    "guard.json": {
+      "passed": true,
+      "states": 163,
+      "center_cases": 116,
+      "right_strongly_connected": true,
+      "right_maximal_periods": [
+        [
+          4,
+          14
+        ]
+      ],
+      "pure_arm_periodic_strict_left": true,
+      "exact_range": [
+        "4.373473231380318508264034023101662773959011191075310470710610271648",
+        "4.373473231380318508264034023101662773959011191075310470710610271650"
+      ],
+      "critical": [
+        {
+          "edge": [
+            [
+              "R",
+              "21"
+            ],
+            [
+              "R",
+              "213"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "1212121323121311133313",
+              "2313"
+            ],
+            "surd": [
+              "11458983617022",
+              "-1",
+              "1440",
+              "15652928360142"
+            ]
+          },
+          "right": {
+            "ray": [
+              "",
+              "11131212121213"
+            ],
+            "surd": [
+              "-8524",
+              "1",
+              "145491840",
+              "5516"
+            ]
+          }
+        }
+      ]
+    },
+    "physical.json": {
+      "root_rows": 1,
+      "interval": [
+        "43734732319979241564167/10000000000000000000000",
+        "437347324127/100000000000"
+      ],
+      "exact": true,
+      "admissible_mask_bytes": 218829312,
+      "claimed_graft_join_exact": true
+    },
+    "entry.json": {
+      "guard_floor": "43734732319979241564167/10000000000000000000000",
+      "upper": "437347324127/100000000000",
+      "chain": [
+        [
+          "43734732319979241564167/10000000000000000000000",
+          "437347324127/100000000000",
+          "11133",
+          "12132",
+          12052,
+          -3,
+          14,
+          108375982,
+          14
+        ]
+      ]
+    },
+    "overlay.json": {
+      "mode": "split",
+      "old_states": 60,
+      "states": 156,
+      "extra_bans": [
+        "3121213",
+        "13111312121213",
+        "31113121212131113121212",
+        "131212121311131212",
+        "3132312121213111312"
+      ],
+      "kept": 53312,
+      "dropped": 5420,
+      "destination_suppressed": 0,
+      "ambiguous": 34,
+      "sizes": {
+        "1": 24,
+        "2": 10,
+        "3": 4,
+        "4": 8,
+        "5": 8,
+        "6": 0,
+        "7": 4
+      }
+    },
+    "transfer.json": {
+      "unchanged_parent_rows": 5483929,
+      "changed_parent_rows": 1140908,
+      "changed_parent_cells": 125354,
+      "verified_old_states": 126,
+      "new_states": 156,
+      "all_candidate_rows": 6624837,
+      "exact_partition": true
+    },
+    "atlas.json": {
+      "mode": "split",
+      "states": 156,
+      "reachable": 164,
+      "moves": 53312,
+      "checked": 79560,
+      "passed": true
+    },
+    "inputs.sha256": [
+      "617a5882eee45083e50b11ed7b42fea6963fa7ade8a87a1f027c7f10a6999d23  candidate.dat",
+      "1bc33309150e59a9aa44188e22b9c0a9c10207b361e003ee903f6efafdef7542  candidate.json",
+      "196d0dff13adcac8f820e3cfb9a1ab7ed3a530d3d5a49a788150577ed76b26fa  projected.bin",
+      "3971e1d85e97b7e8db9c198a7f4bc216fe3b54221e02acdf003500b0a18eee31  demand.bin"
+    ]
+  },
+  "mid-200-111": {
+    "guard.json": {
+      "passed": true,
+      "states": 17,
+      "center_cases": 10,
+      "right_strongly_connected": true,
+      "right_maximal_periods": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "pure_arm_periodic_strict_left": false,
+      "exact_range": [
+        "4.197581242283030474575249922831490736726439502119334250400067385801",
+        "4.197581242283030474575249922831490736726439502119334250400067385803"
+      ],
+      "critical": [
+        {
+          "edge": [
+            [
+              "L",
+              "1"
+            ],
+            [
+              "L",
+              "13"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "13",
+              "2213"
+            ],
+            "surd": [
+              "-15",
+              "1",
+              "837",
+              "18"
+            ]
+          },
+          "right": {
+            "ray": [
+              "",
+              "2213"
+            ],
+            "surd": [
+              "-23",
+              "1",
+              "837",
+              "14"
+            ]
+          }
+        },
+        {
+          "edge": [
+            [
+              "L",
+              ""
+            ],
+            [
+              "L",
+              "3"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "2",
+              "2132"
+            ],
+            "surd": [
+              "-23",
+              "1",
+              "837",
+              "14"
+            ]
+          },
+          "right": {
+            "ray": [
+              "1",
+              "3221"
+            ],
+            "surd": [
+              "-15",
+              "1",
+              "837",
+              "18"
+            ]
+          }
+        },
+        {
+          "edge": [
+            [
+              "R",
+              "1"
+            ],
+            [
+              "R",
+              "13"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "13",
+              "2213"
+            ],
+            "surd": [
+              "-15",
+              "1",
+              "837",
+              "18"
+            ]
+          },
+          "right": {
+            "ray": [
+              "",
+              "2213"
+            ],
+            "surd": [
+              "-23",
+              "1",
+              "837",
+              "14"
+            ]
+          }
+        },
+        {
+          "edge": [
+            [
+              "R",
+              ""
+            ],
+            [
+              "R",
+              "3"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "2",
+              "2132"
+            ],
+            "surd": [
+              "-23",
+              "1",
+              "837",
+              "14"
+            ]
+          },
+          "right": {
+            "ray": [
+              "1",
+              "3221"
+            ],
+            "surd": [
+              "-15",
+              "1",
+              "837",
+              "18"
+            ]
+          }
+        }
+      ]
+    },
+    "entry.json": {
+      "guard_floor": "83999/20000",
+      "upper": "84001/20000",
+      "chain": [
+        [
+          "83999/20000",
+          "84001/20000",
+          "11112",
+          "1122",
+          37,
+          23,
+          22,
+          289942,
+          22
+        ]
+      ]
+    },
+    "atlas.json": {
+      "transitions": 2570,
+      "aliases": 1964,
+      "states": 18,
+      "pairs": 10733,
+      "tags": 45,
+      "bindings": 4
+    }
+  },
+  "mid-200-133": {
+    "guard.json": {
+      "passed": true,
+      "states": 16,
+      "center_cases": 10,
+      "right_strongly_connected": true,
+      "right_maximal_periods": [
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          6
+        ]
+      ],
+      "pure_arm_periodic_strict_left": false,
+      "exact_range": [
+        "4.176056317482081912400467029337612034175647927619534345562155060570",
+        "4.176056317482081912400467029337612034175647927619534345562155060572"
+      ],
+      "critical": [
+        {
+          "edge": [
+            [
+              "L",
+              "1"
+            ],
+            [
+              "L",
+              "13"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "1",
+              "213231"
+            ],
+            "surd": [
+              "-92",
+              "1",
+              "20160",
+              "68"
+            ]
+          },
+          "right": {
+            "ray": [
+              "",
+              "231213"
+            ],
+            "surd": [
+              "-112",
+              "1",
+              "20160",
+              "68"
+            ]
+          }
+        },
+        {
+          "edge": [
+            [
+              "L",
+              ""
+            ],
+            [
+              "L",
+              "3"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "2",
+              "312132"
+            ],
+            "surd": [
+              "-112",
+              "1",
+              "20160",
+              "68"
+            ]
+          },
+          "right": {
+            "ray": [
+              "",
+              "121323"
+            ],
+            "surd": [
+              "-92",
+              "1",
+              "20160",
+              "68"
+            ]
+          }
+        },
+        {
+          "edge": [
+            [
+              "R",
+              "1"
+            ],
+            [
+              "R",
+              "13"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "1",
+              "213231"
+            ],
+            "surd": [
+              "-92",
+              "1",
+              "20160",
+              "68"
+            ]
+          },
+          "right": {
+            "ray": [
+              "",
+              "231213"
+            ],
+            "surd": [
+              "-112",
+              "1",
+              "20160",
+              "68"
+            ]
+          }
+        },
+        {
+          "edge": [
+            [
+              "R",
+              ""
+            ],
+            [
+              "R",
+              "3"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "2",
+              "312132"
+            ],
+            "surd": [
+              "-112",
+              "1",
+              "20160",
+              "68"
+            ]
+          },
+          "right": {
+            "ray": [
+              "",
+              "121323"
+            ],
+            "surd": [
+              "-92",
+              "1",
+              "20160",
+              "68"
+            ]
+          }
+        }
+      ]
+    },
+    "atlas.json": {
+      "transitions": 2970,
+      "aliases": 2180,
+      "states": 18,
+      "pairs": 11327,
+      "tags": 56,
+      "bindings": 4
+    }
+  },
+  "mid-210-132": {
+    "guard.json": {
+      "passed": true,
+      "states": 15,
+      "center_cases": 10,
+      "right_strongly_connected": true,
+      "right_maximal_periods": [],
+      "pure_arm_periodic_strict_left": false,
+      "exact_range": [
+        "4.215793270141514004264549649196114661024239038930422210821464019262",
+        "4.215793270141514004264549649196114661024239038930422210821464019264"
+      ],
+      "critical": [
+        {
+          "edge": [
+            [
+              "L",
+              "2"
+            ],
+            [
+              "L",
+              "23"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "2",
+              "312132"
+            ],
+            "surd": [
+              "-112",
+              "1",
+              "20160",
+              "68"
+            ]
+          },
+          "right": {
+            "ray": [
+              "13231",
+              "213231"
+            ],
+            "surd": [
+              "-80",
+              "1",
+              "20160",
+              "80"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "mid-220-232": {
+    "guard.json": {
+      "passed": true,
+      "states": 15,
+      "center_cases": 12,
+      "right_strongly_connected": true,
+      "right_maximal_periods": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "pure_arm_periodic_strict_left": false,
+      "exact_range": [
+        "4.216370213557839109331858059243624711626073519100289102476673137056",
+        "4.216370213557839109331858059243624711626073519100289102476673137058"
+      ],
+      "critical": [
+        {
+          "edge": [
+            [
+              "L",
+              "1"
+            ],
+            [
+              "L",
+              "13"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "13",
+              "2313"
+            ],
+            "surd": [
+              "-24",
+              "1",
+              "1440",
+              "18"
+            ]
+          },
+          "right": {
+            "ray": [
+              "",
+              "2313"
+            ],
+            "surd": [
+              "-30",
+              "1",
+              "1440",
+              "18"
+            ]
+          }
+        },
+        {
+          "edge": [
+            [
+              "L",
+              "2"
+            ],
+            [
+              "L",
+              "23"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "2",
+              "3132"
+            ],
+            "surd": [
+              "-30",
+              "1",
+              "1440",
+              "18"
+            ]
+          },
+          "right": {
+            "ray": [
+              "",
+              "1323"
+            ],
+            "surd": [
+              "-24",
+              "1",
+              "1440",
+              "18"
+            ]
+          }
+        },
+        {
+          "edge": [
+            [
+              "R",
+              "1"
+            ],
+            [
+              "R",
+              "13"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "1",
+              "3231"
+            ],
+            "surd": [
+              "-24",
+              "1",
+              "1440",
+              "18"
+            ]
+          },
+          "right": {
+            "ray": [
+              "",
+              "2313"
+            ],
+            "surd": [
+              "-30",
+              "1",
+              "1440",
+              "18"
+            ]
+          }
+        },
+        {
+          "edge": [
+            [
+              "R",
+              "2"
+            ],
+            [
+              "R",
+              "23"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "2",
+              "3132"
+            ],
+            "surd": [
+              "-30",
+              "1",
+              "1440",
+              "18"
+            ]
+          },
+          "right": {
+            "ray": [
+              "",
+              "1323"
+            ],
+            "surd": [
+              "-24",
+              "1",
+              "1440",
+              "18"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "mid-220-sym": {
+    "guard.json": {
+      "passed": true,
+      "states": 11,
+      "center_cases": 8,
+      "right_strongly_connected": true,
+      "right_maximal_periods": [
+        [
+          4,
+          4
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "pure_arm_periodic_strict_left": false,
+      "exact_range": [
+        "4.216370213557839109331858059243624711626073519100289102476673137056",
+        "4.216370213557839109331858059243624711626073519100289102476673137058"
+      ],
+      "critical": [
+        {
+          "edge": [
+            [
+              "L",
+              "1"
+            ],
+            [
+              "L",
+              "13"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "13",
+              "2313"
+            ],
+            "surd": [
+              "-24",
+              "1",
+              "1440",
+              "18"
+            ]
+          },
+          "right": {
+            "ray": [
+              "",
+              "2313"
+            ],
+            "surd": [
+              "-30",
+              "1",
+              "1440",
+              "18"
+            ]
+          }
+        },
+        {
+          "edge": [
+            [
+              "L",
+              ""
+            ],
+            [
+              "L",
+              ""
+            ]
+          ],
+          "left": {
+            "ray": [
+              "2",
+              "3132"
+            ],
+            "surd": [
+              "-30",
+              "1",
+              "1440",
+              "18"
+            ]
+          },
+          "right": {
+            "ray": [
+              "",
+              "1323"
+            ],
+            "surd": [
+              "-24",
+              "1",
+              "1440",
+              "18"
+            ]
+          }
+        },
+        {
+          "edge": [
+            [
+              "R",
+              "1"
+            ],
+            [
+              "R",
+              "13"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "1",
+              "3231"
+            ],
+            "surd": [
+              "-24",
+              "1",
+              "1440",
+              "18"
+            ]
+          },
+          "right": {
+            "ray": [
+              "",
+              "2313"
+            ],
+            "surd": [
+              "-30",
+              "1",
+              "1440",
+              "18"
+            ]
+          }
+        },
+        {
+          "edge": [
+            [
+              "R",
+              ""
+            ],
+            [
+              "R",
+              ""
+            ]
+          ],
+          "left": {
+            "ray": [
+              "2",
+              "3132"
+            ],
+            "surd": [
+              "-30",
+              "1",
+              "1440",
+              "18"
+            ]
+          },
+          "right": {
+            "ray": [
+              "",
+              "1323"
+            ],
+            "surd": [
+              "-24",
+              "1",
+              "1440",
+              "18"
+            ]
+          }
+        }
+      ]
+    },
+    "atlas.json": {
+      "transitions": 2962,
+      "aliases": 2076,
+      "states": 18,
+      "pairs": 10247,
+      "tags": 35,
+      "bindings": 4
+    }
+  },
+  "static-1213111312121212131": {
+    "guard.json": {
+      "passed": true,
+      "states": 162,
+      "center_cases": 115,
+      "right_strongly_connected": true,
+      "right_maximal_periods": [
+        [
+          4,
+          4
+        ]
+      ],
+      "pure_arm_periodic_strict_left": false,
+      "exact_range": [
+        "4.373473239822328378531884957449704939890270165336903203467257233511",
+        "4.373473239822328378531884957449704939890270165336903203467257233513"
+      ],
+      "critical": [
+        {
+          "edge": [
+            [
+              "L",
+              "2121213111"
+            ],
+            [
+              "L",
+              "21212131113"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "11131212121213",
+              "2313"
+            ],
+            "surd": [
+              "15687102",
+              "-1",
+              "1440",
+              "24457278"
+            ]
+          },
+          "right": {
+            "ray": [
+              "121212132",
+              "3132"
+            ],
+            "surd": [
+              "7404",
+              "-1",
+              "1440",
+              "10062"
+            ]
+          }
+        },
+        {
+          "edge": [
+            [
+              "R",
+              "121"
+            ],
+            [
+              "R",
+              "1213"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "12121213",
+              "2313"
+            ],
+            "surd": [
+              "7404",
+              "-1",
+              "1440",
+              "10062"
+            ]
+          },
+          "right": {
+            "ray": [
+              "111312121212132",
+              "3132"
+            ],
+            "surd": [
+              "15687102",
+              "-1",
+              "1440",
+              "24457278"
+            ]
+          }
+        }
+      ]
+    },
+    "physical.json": {
+      "root_rows": 1,
+      "interval": [
+        "5466841549890385512241/1250000000000000000000",
+        "437347324127/100000000000"
+      ],
+      "exact": true,
+      "admissible_mask_bytes": 142756992,
+      "claimed_graft_join_exact": true
+    },
+    "entry.json": {
+      "guard_floor": "5466841549890385512241/1250000000000000000000",
+      "upper": "437347324127/100000000000",
+      "chain": [
+        [
+          "5466841549890385512241/1250000000000000000000",
+          "437347324127/100000000000",
+          "11133",
+          "12132",
+          7721,
+          -3,
+          14,
+          69431630,
+          14
+        ]
+      ]
+    },
+    "static.json": {
+      "states": 126,
+      "split_states": 158,
+      "kept": 42434,
+      "removed": 364,
+      "strictly_conservative": 364,
+      "empty_states": 0,
+      "map": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        10,
+        11,
+        12,
+        13,
+        13,
+        14,
+        15,
+        16,
+        16,
+        17,
+        18,
+        19,
+        19,
+        20,
+        21,
+        22,
+        23,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        36,
+        37,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        41,
+        42,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        46,
+        46,
+        47,
+        48,
+        49,
+        49,
+        49,
+        50,
+        51,
+        52,
+        52,
+        53,
+        54,
+        55,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        64,
+        65,
+        66,
+        67,
+        68,
+        68,
+        69,
+        70,
+        71,
+        72,
+        72,
+        73,
+        74,
+        75,
+        76,
+        76,
+        77,
+        78,
+        79,
+        80,
+        80,
+        81,
+        82,
+        83,
+        84,
+        84,
+        85,
+        86,
+        87,
+        88,
+        88,
+        89,
+        90,
+        91,
+        92,
+        92,
+        93,
+        94,
+        95,
+        96,
+        96,
+        97,
+        98,
+        99,
+        100,
+        100,
+        101,
+        102,
+        103,
+        104,
+        104,
+        105,
+        106,
+        107,
+        108,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125
+      ]
+    },
+    "independent-static.json": {
+      "passed": true,
+      "static": 126,
+      "split": 158,
+      "retained": 42434,
+      "removed": 364,
+      "strictlyConservative": 364
+    },
+    "inputs.sha256": [
+      "38e12ba40ae729a25b20eb21f54df953ce95f4ca20d90f5981531487343cf3c4  candidate.dat",
+      "03c0e7d8e312f386ac2292afb272026e1194943b57cd52859334da13f221e18b  candidate.json",
+      "25cb49129ab44edd19d3d191c3a3a9b9cff7b902e0dcf7cce28b25c418b45fac  projected.bin",
+      "1e967419a2416d86a590f078cee6ad9b941007081b2b6ae22875700200690ffe  demand.bin"
+    ]
+  },
+  "static-1312121212131113121": {
+    "guard.json": {
+      "passed": true,
+      "states": 160,
+      "center_cases": 114,
+      "right_strongly_connected": true,
+      "right_maximal_periods": [
+        [
+          4,
+          4
+        ]
+      ],
+      "pure_arm_periodic_strict_left": false,
+      "exact_range": [
+        "4.373473241261111363321068207035826126803607243499378829021898296696",
+        "4.373473241261111363321068207035826126803607243499378829021898296698"
+      ],
+      "critical": [
+        {
+          "edge": [
+            [
+              "L",
+              "2121213111"
+            ],
+            [
+              "L",
+              "21212131113"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "11131212121213111312",
+              "2313"
+            ],
+            "surd": [
+              "1052520312072",
+              "-1",
+              "1440",
+              "1640955995838"
+            ]
+          },
+          "right": {
+            "ray": [
+              "121212132",
+              "3132"
+            ],
+            "surd": [
+              "7404",
+              "-1",
+              "1440",
+              "10062"
+            ]
+          }
+        },
+        {
+          "edge": [
+            [
+              "R",
+              "21"
+            ],
+            [
+              "R",
+              "213"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "12121213",
+              "2313"
+            ],
+            "surd": [
+              "7404",
+              "-1",
+              "1440",
+              "10062"
+            ]
+          },
+          "right": {
+            "ray": [
+              "111312121212131113122",
+              "3132"
+            ],
+            "surd": [
+              "1052520312072",
+              "-1",
+              "1440",
+              "1640955995838"
+            ]
+          }
+        }
+      ]
+    },
+    "physical.json": {
+      "root_rows": 1,
+      "interval": [
+        "43734732412611674580327/10000000000000000000000",
+        "437347324127/100000000000"
+      ],
+      "exact": true,
+      "admissible_mask_bytes": 142756992,
+      "claimed_graft_join_exact": true
+    },
+    "entry.json": {
+      "guard_floor": "43734732412611674580327/10000000000000000000000",
+      "upper": "437347324127/100000000000",
+      "chain": [
+        [
+          "43734732412611674580327/10000000000000000000000",
+          "437347324127/100000000000",
+          "11133",
+          "12132",
+          7721,
+          -3,
+          14,
+          69431630,
+          14
+        ]
+      ]
+    },
+    "static.json": {
+      "states": 126,
+      "split_states": 144,
+      "kept": 42488,
+      "removed": 310,
+      "strictly_conservative": 304,
+      "empty_states": 0,
+      "map": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        22,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        29,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        36,
+        39,
+        40,
+        41,
+        42,
+        43,
+        41,
+        44,
+        45,
+        46,
+        46,
+        47,
+        48,
+        49,
+        49,
+        50,
+        51,
+        52,
+        52,
+        53,
+        54,
+        55,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        64,
+        65,
+        66,
+        67,
+        68,
+        68,
+        69,
+        70,
+        71,
+        72,
+        72,
+        73,
+        74,
+        75,
+        76,
+        76,
+        77,
+        78,
+        79,
+        80,
+        80,
+        81,
+        82,
+        83,
+        84,
+        84,
+        85,
+        86,
+        87,
+        88,
+        88,
+        89,
+        90,
+        91,
+        92,
+        92,
+        93,
+        94,
+        95,
+        96,
+        96,
+        97,
+        98,
+        99,
+        100,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125
+      ]
+    },
+    "independent-static.json": {
+      "passed": true,
+      "static": 126,
+      "split": 144,
+      "retained": 42488,
+      "removed": 310,
+      "strictlyConservative": 304
+    },
+    "inputs.sha256": [
+      "41163f7b1f0fbc2e36e073a112e1b7e098937c3d96f0f096176ec6686f30c502  candidate.dat",
+      "6a8b80eaa342493eca22f87e679b87cea4ac4c3bdb8d8bedda738e521bafa10a  candidate.json",
+      "25cb49129ab44edd19d3d191c3a3a9b9cff7b902e0dcf7cce28b25c418b45fac  projected.bin",
+      "1e967419a2416d86a590f078cee6ad9b941007081b2b6ae22875700200690ffe  demand.bin"
+    ]
+  },
+  "static-3121212131113121212": {
+    "guard.json": {
+      "passed": true,
+      "states": 145,
+      "center_cases": 100,
+      "right_strongly_connected": true,
+      "right_maximal_periods": [
+        [
+          4,
+          14
+        ]
+      ],
+      "pure_arm_periodic_strict_left": true,
+      "exact_range": [
+        "4.373470478808402913132725912013828991757508857324766492950434551181",
+        "4.373470478808402913132725912013828991757508857324766492950434551183"
+      ],
+      "critical": [
+        {
+          "edge": [
+            [
+              "L",
+              "21213111"
+            ],
+            [
+              "L",
+              "212131113"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "1113121211131213111",
+              "21311131212121"
+            ],
+            "surd": [
+              "21451163129828",
+              "-1",
+              "145491840",
+              "33444073180756"
+            ]
+          },
+          "right": {
+            "ray": [
+              "121212132",
+              "3132"
+            ],
+            "surd": [
+              "7404",
+              "-1",
+              "1440",
+              "10062"
+            ]
+          }
+        },
+        {
+          "edge": [
+            [
+              "R",
+              "31212121"
+            ],
+            [
+              "R",
+              "312121213"
+            ]
+          ],
+          "left": {
+            "ray": [
+              "12121213",
+              "2313"
+            ],
+            "surd": [
+              "7404",
+              "-1",
+              "1440",
+              "10062"
+            ]
+          },
+          "right": {
+            "ray": [
+              "11131212111312131112",
+              "13111312121212"
+            ],
+            "surd": [
+              "21451163129828",
+              "-1",
+              "145491840",
+              "33444073180756"
+            ]
+          }
+        }
+      ]
+    },
+    "physical.json": {
+      "root_rows": 1,
+      "interval": [
+        "5466841539077511098383/1250000000000000000000",
+        "437347324127/100000000000"
+      ],
+      "exact": true,
+      "admissible_mask_bytes": 142756992,
+      "claimed_graft_join_exact": true
+    },
+    "entry.json": {
+      "guard_floor": "5466841539077511098383/1250000000000000000000",
+      "upper": "437347324127/100000000000",
+      "chain": [
+        [
+          "5466841539077511098383/1250000000000000000000",
+          "437347324127/100000000000",
+          "11133",
+          "12132",
+          7721,
+          -3,
+          14,
+          69431630,
+          14
+        ]
+      ]
+    },
+    "static.json": {
+      "states": 126,
+      "split_states": 150,
+      "kept": 42564,
+      "removed": 234,
+      "strictly_conservative": 234,
+      "empty_states": 0,
+      "map": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        10,
+        13,
+        14,
+        15,
+        13,
+        16,
+        17,
+        18,
+        16,
+        19,
+        20,
+        21,
+        19,
+        22,
+        23,
+        24,
+        25,
+        26,
+        22,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        29,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        36,
+        41,
+        42,
+        43,
+        44,
+        45,
+        41,
+        46,
+        47,
+        48,
+        46,
+        49,
+        50,
+        51,
+        49,
+        52,
+        53,
+        54,
+        52,
+        55,
+        56,
+        57,
+        55,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        64,
+        68,
+        69,
+        70,
+        71,
+        68,
+        72,
+        73,
+        74,
+        75,
+        72,
+        76,
+        77,
+        78,
+        79,
+        76,
+        80,
+        81,
+        82,
+        83,
+        80,
+        84,
+        85,
+        86,
+        87,
+        84,
+        88,
+        89,
+        90,
+        91,
+        88,
+        92,
+        93,
+        94,
+        95,
+        92,
+        96,
+        97,
+        98,
+        99,
+        96,
+        100,
+        101,
+        102,
+        103,
+        100,
+        104,
+        105,
+        106,
+        107,
+        104,
+        108,
+        109,
+        110,
+        111,
+        108,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125
+      ]
+    },
+    "independent-static.json": {
+      "passed": true,
+      "static": 126,
+      "split": 150,
+      "retained": 42564,
+      "removed": 234,
+      "strictlyConservative": 234
+    },
+    "inputs.sha256": [
+      "5472b1d3b6db0987d8cc7dc10cdaa4943fc84b74f7d2aee6371ab3f292186c66  candidate.dat",
+      "0f2047a060351a2c63853f0527b3fcfe2864581b226f1696810694ff22a1ed42  candidate.json",
+      "25cb49129ab44edd19d3d191c3a3a9b9cff7b902e0dcf7cce28b25c418b45fac  projected.bin",
+      "1e967419a2416d86a590f078cee6ad9b941007081b2b6ae22875700200690ffe  demand.bin"
+    ]
+  }
+}
