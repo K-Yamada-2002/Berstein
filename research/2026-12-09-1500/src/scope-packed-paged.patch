@@ -1,0 +1,143 @@
+--- /tmp/ber-dec9-1500/scope-compact.cpp	2026-12-09 15:17:55.418114553 +0900
++++ /tmp/ber-dec9-1500/scope-paged.cpp	2026-12-09 15:21:53.981768348 +0900
+@@ -839,6 +839,40 @@
+ 
+ #include <deque>
+ #include <unordered_map>
++// Checkpoints keep the old byte format. Only the live representation changes.
++class PackedWitness {
++  std::unique_ptr<uint8_t[]> data;
++  uint32_t n=0;
++  static uint32_t read(const uint8_t*& p) {
++    uint32_t z=0;unsigned sh=0;
++    for(;;){uint8_t b=*p++;z|=uint32_t(b&127)<<sh;if(!(b&128))return z;sh+=7;}
++  }
++ public:
++  PackedWitness()=default;
++  template<class I> PackedWitness(I first,I last){
++    uint32_t prev=0;std::vector<uint8_t> temp;
++    for(auto i=first;i!=last;++i){auto v=uint32_t(*i);uint32_t d=v-prev;prev=v;
++      while(d>127){temp.push_back(uint8_t(d&127)|128);d>>=7;}
++      temp.push_back(uint8_t(d));++n;
++    }
++    data=std::make_unique<uint8_t[]>(temp.size());
++    std::copy(temp.begin(),temp.end(),data.get());
++  }
++  class It {
++    const uint8_t* p=nullptr;uint32_t left=0,pos=0;
++   public:
++    It()=default;
++    It(const uint8_t* s,uint32_t n):p(s),left(n){if(left)pos=read(p);}
++    uint32_t operator*()const{return pos;}
++    bool operator!=(const It& x)const{return left!=x.left;}
++    It& operator++(){if(--left)pos+=read(p);return *this;}
++  };
++  It begin()const{return It(data.get(),n);}
++  It end()const{return It();}
++  size_t size()const{return n;}
++  bool contains(uint32_t x)const{for(auto z:*this){if(z==x)return true;if(z>x)break;}return false;}
++};
++
+ int main(int argc,char**argv) {
+  try {
+   audit::require(argc==7,"usage batch-deps graph seed roots max-cells output [regular|benchmark|singles]");
+@@ -906,24 +940,25 @@
+   using W=std::vector<uint32_t>;
+   const bool no_loss=std::getenv("SCOPE_NO_LOSS")!=nullptr;
+   const bool lazy_inverse=std::getenv("SCOPE_LAZY_INVERSE")!=nullptr;
+-  std::unordered_map<size_t,W> children,dependents;
++  std::unordered_map<uint32_t,PackedWitness> children;
++  std::unordered_map<size_t,W> dependents;
+   // Coarse index by child cell, not child atom. Historical edges can be
+   // stale; a live witness is always consulted before any requeue.
+   const bool cell_inverse=std::getenv("SCOPE_CELL_INVERSE")!=nullptr;
+   audit::require(!cell_inverse || lazy_inverse,"cell inverse requires lazy inverse");
+   struct Rev { uint32_t parent, prev; };
+   std::vector<uint32_t> rev_heads(cell_inverse?N/T:0,0);
+-  std::vector<Rev> rev{{0,0}};
++  std::deque<Rev> rev{{0,0}};
+   size_t live_links=0, compactions=0;
+   const char* cv=std::getenv("SCOPE_REV_COMPACT");
+   const size_t compact_slack=cv?std::stoull(cv):0;
+   audit::require(!compact_slack||cell_inverse,"reverse compaction requires cell inverse");
+-  auto drop_live_links=[&](const W& d){
++  auto drop_live_links=[&](const auto& d){
+     if(!compact_slack)return;
+     size_t last=N/T;
+     for(auto a:d){const size_t q=a/T;if(q!=last){audit::require(live_links>0,"live link accounting");--live_links;last=q;}}
+   };
+-  auto index_witness=[&](uint32_t a,const W& d) {
++  auto index_witness=[&](uint32_t a,const auto& d) {
+     if(!cell_inverse)return;
+     size_t previous=N/T;
+     for(auto b:d){
+@@ -996,9 +1031,9 @@
+     for(size_t i=0;i<m;i++){
+       auto a=read_int(in),d=read_int(in);
+       audit::require(a<N&&done[a]&&d>0&&d<=N&&!children.count(a),"bad checkpoint witness");
+-      auto& c=children[a];c.reserve(d);
++      W c;c.reserve(d);
+       for(size_t j=0;j<d;j++){auto b=read_int(in);audit::require(b<N&&v.alive[b]&&(!j||c.back()<b),"bad checkpoint dependency");c.push_back(b);if(!no_loss&&!lazy_inverse)dependents[b].push_back(a);}
+-      index_witness(a,c);
++      children.emplace(a,PackedWitness(c.begin(),c.end()));index_witness(a,c);
+     }
+     audit::require(m==std::count(done.begin(),done.end(),1)&&in.peek()==std::char_traits<char>::eof(),"trailing or missing witnesses");
+     if(flow){pipebuf.reset();audit::require(pclose(flow)==0,"checkpoint decoder failed");}
+@@ -1096,11 +1131,11 @@
+             const auto p=rev[i].parent;
+             if(!done[p])continue;
+             const auto& d=children.at(p);
+-            if(std::binary_search(d.begin(),d.end(),a))reuse.push_back(p);
++            if(d.contains(a))reuse.push_back(p);
+           }
+         }else{
+           for(const auto& [p,d]:children)
+-            if(std::binary_search(d.begin(),d.end(),a))reuse.push_back(p);
++            if(d.contains(a))reuse.push_back(p);
+         }
+         std::sort(reuse.begin(),reuse.end());
+         reuse.erase(std::unique(reuse.begin(),reuse.end()),reuse.end());
+@@ -1116,7 +1151,7 @@
+        it->second.erase(std::unique(it->second.begin(),it->second.end()),it->second.end());
+        for(auto p:it->second)if(done[p]){
+         auto j=children.find(p);audit::require(j!=children.end(),"missing witness");
+-        if(std::binary_search(j->second.begin(),j->second.end(),a)){
++        if(j->second.contains(a)){
+           done[p]=0;solved_prefer(p,false);children.erase(j);reopened++;add(p,true);
+         }
+        }
+@@ -1134,14 +1169,14 @@
+       audit::require(!d.empty(),"missing successful witness");
+       if(std::any_of(d.begin(),d.end(),[&](size_t b){return !v.alive[b];})){add(a);continue;}
+       for(auto b:d){if(!no_loss&&!lazy_inverse)dependents[b].push_back(a);add(b);}
+-      auto [it,added]=children.emplace(a,W(d.begin(),d.end()));
++      auto [it,added]=children.emplace(a,PackedWitness(d.begin(),d.end()));
+       audit::require(added,"duplicate live witness");index_witness(a,it->second);done[a]=1;solved_prefer(a,true);
+     }
+     if(checks%1000==0)stats();
+      } // commit job in stable order
+     if(compact_slack && rev.size()-1>live_links+compact_slack) {
+       const auto counted=live_links, historical=rev.size()-1;
+-      std::vector<Rev>{{0,0}}.swap(rev); // Drop old capacity before rebuilding.
++      std::deque<Rev>{{0,0}}.swap(rev); // Drop old capacity before rebuilding.
+       std::fill(rev_heads.begin(),rev_heads.end(),0);
+       live_links=0;
+       for(const auto& [a,d]:children){
+@@ -1158,7 +1193,7 @@
+   stats();
+   if(benchmark)return 0;
+   save();
+-  W reach=roots;std::vector<unsigned char> used(N);
++  W reach=roots;std::vector<bool> used(N);
+   for(auto a:roots)used[a]=1;
+   size_t unset=0;
+   for(size_t k=0;k<reach.size();k++){
+@@ -1172,7 +1207,7 @@
+     std::ofstream out(filename+".partial",std::ios::binary);write_packed(out,v.alive);
+     audit::require(bool(out),"failed snapshot");return 3;
+   }
+-  std::ofstream out(filename,std::ios::binary);out.write(reinterpret_cast<const char*>(used.data()),N);
++  std::ofstream out(filename,std::ios::binary);write_packed(out,used);
+   audit::require(bool(out),"failed snapshot");return 0;
+  }catch(const std::exception& e){std::cerr<<e.what()<<std::endl;return 2;}
+ }
