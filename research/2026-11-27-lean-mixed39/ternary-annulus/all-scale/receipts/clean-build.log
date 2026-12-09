@@ -1,0 +1,134 @@
+Lean (version 4.32.1, x86_64-unknown-linux-gnu, commit f054605aea4b840552cca2e725580bffd1e1b704, Release)
+candidate.dat: OK
+candidate.meta.json: OK
+atlas.dat: OK
+adopted.bin: OK
+'Berstein.TernaryGraphLift.scale_ratio_from_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.TernaryGraphLift.rowFromNormalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AnnulusAddresses.address_constructs_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AnnulusAddresses.address_constructs_row_by_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AnnulusAddresses.address_constructs_scaled_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AnnulusAddresses.anchor_from_checked_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AnnulusAddresses.joinAt_from_exact_four_endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+/tmp/ber-dec9-lean/stage/AnnulusFormulaLink.lean:90:8: warning: This simp argument is unused:
+  e
+
+Hint: Omit it from the simp argument list.
+  simp [e̵,̵f]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/ber-dec9-lean/stage/AnnulusFormulaLink.lean:90:10: warning: This simp argument is unused:
+  f
+
+Hint: Omit it from the simp argument list.
+  simp [e,̵f̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/ber-dec9-lean/stage/AnnulusFormulaLink.lean:90:17: warning: 'congr 1' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/tmp/ber-dec9-lean/stage/AnnulusFormulaLink.lean:90:29: warning: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/tmp/ber-dec9-lean/stage/AnnulusFormulaLink.lean:90:17: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/tmp/ber-dec9-lean/stage/AnnulusFormulaLink.lean:90:29: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/tmp/ber-dec9-lean/stage/AnnulusFormulaLink.lean:97:8: warning: This simp argument is unused:
+  e
+
+Hint: Omit it from the simp argument list.
+  simp [e̵,̵f]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/ber-dec9-lean/stage/AnnulusFormulaLink.lean:97:10: warning: This simp argument is unused:
+  f
+
+Hint: Omit it from the simp argument list.
+  simp [e,̵f̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/ber-dec9-lean/stage/AnnulusFormulaLink.lean:97:29: warning: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/tmp/ber-dec9-lean/stage/AnnulusFormulaLink.lean:97:29: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/tmp/ber-dec9-lean/stage/AnnulusFormulaLink.lean:97:13: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/tmp/ber-dec9-lean/stage/AnnulusFormulaLink.lean:104:8: warning: This simp argument is unused:
+  e
+
+Hint: Omit it from the simp argument list.
+  simp [e̵,̵f]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/ber-dec9-lean/stage/AnnulusFormulaLink.lean:104:10: warning: This simp argument is unused:
+  f
+
+Hint: Omit it from the simp argument list.
+  simp [e,̵f̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/ber-dec9-lean/stage/AnnulusFormulaLink.lean:104:29: warning: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/tmp/ber-dec9-lean/stage/AnnulusFormulaLink.lean:104:29: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/tmp/ber-dec9-lean/stage/AnnulusFormulaLink.lean:104:13: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/tmp/ber-dec9-lean/stage/AnnulusFormulaLink.lean:142:8: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/tmp/ber-dec9-lean/stage/AnnulusFormulaLink.lean:142:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Berstein.TernaryAnnulus.Bands.linked_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.TernaryAnnulus.Bands.formulaMatches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.TernaryAnnulus.Bands.coefficient_v' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.TernaryAnnulus.Bands.coefficient_z' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.TernaryAnnulus.Bands.coefficient_d' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.TernaryAnnulus.Bands.exact_ratio_all_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.TernaryAnnulus.Bands.actual_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.TernaryAnnulus.Bands.normalized_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.TernaryAnnulus.Bands.actual_row_at_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+/tmp/ber-dec9-lean/stage/AnnulusScaleGlue.lean:119:10: warning: This simp argument is unused:
+  Nat.add_zero
+
+Hint: Omit it from the simp argument list.
+  simp [̵N̵a̵t̵.̵a̵d̵d̵_̵z̵e̵r̵o̵]̵ ̵at e
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/ber-dec9-lean/stage/AnnulusScaleGlue.lean:121:26: warning: This simp argument is unused:
+  ← List.append_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [̵L̵i̵s̵t̵.̵m̵a̵p̵_̵a̵p̵p̵e̵n̵d̵,̵←̵L̵i̵s̵t̵.̵a̵p̵p̵e̵n̵d̵_̵a̵s̵s̵o̵c̵,̵ ̵G̵u̵a̵r̵d̵.̵p̵r̵o̵f̵i̵l̵e̵,̵s̵h̵o̵w̵ ̵o̵n̵e̵.̵v̵a̵l̵=̵1̵[̲L̲i̲s̲t̲.̲m̲a̲p̲_̲a̲p̲p̲e̲n̲d̲,̲ ̲G̲u̲a̲r̲d̲.̲p̲r̲o̲f̲i̲l̲e̲,̲ ̲s̲h̲o̲w̲ ̲o̲n̲e̲.̲v̲a̲l̲ ̲=̲ ̲1̲ by d̵e̵c̵i̵d̵e̵,̵s̵h̵o̵w̵ ̵t̵w̵o̵.̵v̵a̵l̵=̵2̵d̲e̲c̲i̲d̲e̲,̲ ̲s̲h̲o̲w̲ ̲t̲w̲o̲.̲v̲a̲l̲ ̲=̲ ̲2̲ by decide]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/tmp/ber-dec9-lean/stage/AnnulusScaleGlue.lean:125:26: warning: This simp argument is unused:
+  ← List.append_assoc
+
+Hint: Omit it from the simp argument list.
+  simp [̵L̵i̵s̵t̵.̵m̵a̵p̵_̵a̵p̵p̵e̵n̵d̵,̵←̵L̵i̵s̵t̵.̵a̵p̵p̵e̵n̵d̵_̵a̵s̵s̵o̵c̵,̵ ̵G̵u̵a̵r̵d̵.̵p̵r̵o̵f̵i̵l̵e̵,̵s̵h̵o̵w̵ ̵o̵n̵e̵.̵v̵a̵l̵=̵1̵[̲L̲i̲s̲t̲.̲m̲a̲p̲_̲a̲p̲p̲e̲n̲d̲,̲ ̲G̲u̲a̲r̲d̲.̲p̲r̲o̲f̲i̲l̲e̲,̲ ̲s̲h̲o̲w̲ ̲o̲n̲e̲.̲v̲a̲l̲ ̲=̲ ̲1̲ by d̵e̵c̵i̵d̵e̵,̵s̵h̵o̵w̵ ̵t̵h̵r̵e̵e̵.̵v̵a̵l̵=̵3̵d̲e̲c̲i̲d̲e̲,̲ ̲s̲h̲o̲w̲ ̲t̲h̲r̲e̲e̲.̲v̲a̲l̲ ̲=̲ ̲3̲ by decide]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Berstein.TernaryAnnulus.Bands.actual_seed_sounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.TernaryAnnulus.Bands.annulus_release_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.TernaryAnnulus.Bands.annulus_rational_release' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AnnulusReuse.Guard1211.all_other_positions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AnnulusReuse.Guard1212.all_other_positions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AnnulusReuse.reuse_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AnnulusReuse.joined_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+30 ratio caches; 3 profile atlas checks; 76 labels; 38 arms; 19 annulus rows and knots
+15 new finite graft groups plus 10 old groups; all covers accepted
+19 seed bit erasures and 1 finite-reuse bit erasure rejected

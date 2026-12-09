@@ -1,0 +1,2 @@
+'Berstein.TernaryAnnulus.Bands.annulus_release_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.TernaryAnnulus.Bands.annulus_rational_release' depends on axioms: [propext, Classical.choice, Quot.sound]
