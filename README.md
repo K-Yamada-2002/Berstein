@@ -19,3 +19,5 @@ Regenerate the figure with `python3 scripts/render_right_end.py`.
 ## Below 4.1
 
 [Exact endpoints of a maximal gap just above 4.0805](research/2026-11-30-gap-4080500/README.md), outside Berstein’s target interval.
+
+[Five more maximal gaps near 4.0805–4.0806, with exact endpoints](research/2026-12-09-gap-40806-five/README.md).
