@@ -1,0 +1,26 @@
+{
+  "scale": 1000000000000000,
+  "begin": 4099950000000000,
+  "end": 4100050000000000,
+  "join_ceiling_or_window_end": 4100050000000000,
+  "mesh": 10000,
+  "shard_bins": 80000,
+  "shards": 125,
+  "witnesses": 10000000,
+  "adjacent_bins_inequality": "strict",
+  "possible_gap_width_strictly_less_than": 20000,
+  "ordered_witness_manifest_sha256": "3a6c3675cf12c34d773fb7e0e7f182dd51078767318e84b6160edf5f01c572f8",
+  "manifest_group_size": 80,
+  "groups": [
+    {
+      "shard_begin": 0,
+      "shard_end_exclusive": 80,
+      "sha256": "0005ff2ebf1a765dbcae8abd22eda3a122de9fc966da0c5452c574332cba9e94"
+    },
+    {
+      "shard_begin": 80,
+      "shard_end_exclusive": 125,
+      "sha256": "005822d667b40652048e0c7e28eebaa5146870578be34d341408478b2780e997"
+    }
+  ]
+}

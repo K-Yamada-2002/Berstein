@@ -1,0 +1,231 @@
+{
+  "scale": 1000000000000000,
+  "begin": 4100000000000000,
+  "end": 4373473241262008,
+  "join_ceiling_or_window_end": 4373473241262009,
+  "mesh": 1000000,
+  "shard_bins": 80000,
+  "shards": 3419,
+  "witnesses": 273473242,
+  "adjacent_bins_inequality": "strict",
+  "possible_gap_width_strictly_less_than": 2000000,
+  "ordered_witness_manifest_sha256": "c960d6689b870929d4778f37ab13a2794b8fda985ef2c6282d9def5555e861f4",
+  "manifest_group_size": 80,
+  "groups": [
+    {
+      "shard_begin": 0,
+      "shard_end_exclusive": 80,
+      "sha256": "b124b2e1e2bb4eba7ce81c9e7de1fb0f65146a42077fce6daaf392971159b47e"
+    },
+    {
+      "shard_begin": 80,
+      "shard_end_exclusive": 160,
+      "sha256": "1472ca92636f7476e5794ca34196bd13be19363d3f56532cbe19adb32cd3edbe"
+    },
+    {
+      "shard_begin": 160,
+      "shard_end_exclusive": 240,
+      "sha256": "8b3adfcdd5953c50b6a8c2018a9e9271ddf5bcc758fc850aa1f703e02d617a40"
+    },
+    {
+      "shard_begin": 240,
+      "shard_end_exclusive": 320,
+      "sha256": "252f0aaa9a9656fdddbb65d81982686231f9a44c2117cdf71a86ca2a580c231f"
+    },
+    {
+      "shard_begin": 320,
+      "shard_end_exclusive": 400,
+      "sha256": "11f0f4e93734afd46cc0c945f7427a2e30f340abff82ceba59f09ab1cd049d36"
+    },
+    {
+      "shard_begin": 400,
+      "shard_end_exclusive": 480,
+      "sha256": "d45713d358fe397b1e6867415872b945e14bbdbb60cea75ed3971323702eb6d7"
+    },
+    {
+      "shard_begin": 480,
+      "shard_end_exclusive": 560,
+      "sha256": "27bc91f21f5cf7411a8ee616cf9a5786df4fcde2e0f3dc4ba8253e4b025e308b"
+    },
+    {
+      "shard_begin": 560,
+      "shard_end_exclusive": 640,
+      "sha256": "95412ddf8f2697d3f8de7bbb9e354a42ab88bc7999ae13f275f0cd4f572424c8"
+    },
+    {
+      "shard_begin": 640,
+      "shard_end_exclusive": 720,
+      "sha256": "b94722b1e60fe3fab35f460025230baaff4b1b6644c923723966f6b24ab545a5"
+    },
+    {
+      "shard_begin": 720,
+      "shard_end_exclusive": 800,
+      "sha256": "979e47fef3252f36187b9237b54e4925f05f19c9c9cea54de5c6d81588f357f2"
+    },
+    {
+      "shard_begin": 800,
+      "shard_end_exclusive": 880,
+      "sha256": "b74c9d03cc3bb3cc99a572876eaf5ad903f6a65afeb7adc5eb50dd3172e66983"
+    },
+    {
+      "shard_begin": 880,
+      "shard_end_exclusive": 960,
+      "sha256": "bc0955ec96f4330aaf525642438c71d8173894150aab2bca4b1f63f6f129465e"
+    },
+    {
+      "shard_begin": 960,
+      "shard_end_exclusive": 1040,
+      "sha256": "afc7578da021dbfb217747fd49d07ce84e1084b1b59be3b3df4be8e236f9d85c"
+    },
+    {
+      "shard_begin": 1040,
+      "shard_end_exclusive": 1120,
+      "sha256": "ce3bb70bcc6c5e4ec746dbcf55f50c50b3be2fdef2d3697d2b8694197ae1f0f8"
+    },
+    {
+      "shard_begin": 1120,
+      "shard_end_exclusive": 1200,
+      "sha256": "fbe2fe451501414c4bf4ff52bc5257fff8c77ecc6472a0ca1392ccd652606d6c"
+    },
+    {
+      "shard_begin": 1200,
+      "shard_end_exclusive": 1280,
+      "sha256": "8ea56b05f3af5a7562d4a315520f4509f7708699cf01b8e75b7a2e1b32316381"
+    },
+    {
+      "shard_begin": 1280,
+      "shard_end_exclusive": 1360,
+      "sha256": "46ca24ee45b9b640b50e135186bae2592c2f645088a3e15ab1fced28161cdd7f"
+    },
+    {
+      "shard_begin": 1360,
+      "shard_end_exclusive": 1440,
+      "sha256": "e561e4602a1ab00f91fb256c3af4abc7d6ecfe375e21422a9e9d66e676483b26"
+    },
+    {
+      "shard_begin": 1440,
+      "shard_end_exclusive": 1520,
+      "sha256": "4d596bdbc79f34c176536db6013dd5942ac6fc355757c944aff79dad32d18666"
+    },
+    {
+      "shard_begin": 1520,
+      "shard_end_exclusive": 1600,
+      "sha256": "84ff3e3461cd06b2819c4b33fe075a7dad16afbab93c593e869f2a262771332d"
+    },
+    {
+      "shard_begin": 1600,
+      "shard_end_exclusive": 1680,
+      "sha256": "0e541bef95fc770253ca85c3f3e13e9739d3e98fb53c5bbd9836c2c59204a280"
+    },
+    {
+      "shard_begin": 1680,
+      "shard_end_exclusive": 1760,
+      "sha256": "67d48359e45b5845517baff425f4d466929019ccb334c3a823561b7b367d3efc"
+    },
+    {
+      "shard_begin": 1760,
+      "shard_end_exclusive": 1840,
+      "sha256": "4b45848f73926ba7faa69465f2209dcee787c2339a5c80d71e23dfb7b27c27a7"
+    },
+    {
+      "shard_begin": 1840,
+      "shard_end_exclusive": 1920,
+      "sha256": "89d23ae0c292c245c5c6b9d9105d74ea03d9f89c7c0f25a9514382fe8ffa6a42"
+    },
+    {
+      "shard_begin": 1920,
+      "shard_end_exclusive": 2000,
+      "sha256": "a9e7c2732ac07502d6d030f05e9adf623817b9f5693c76ec2567e719eb5f5479"
+    },
+    {
+      "shard_begin": 2000,
+      "shard_end_exclusive": 2080,
+      "sha256": "9fbe5359d2b5d3f9a7d417dc9f6ea3acfac549509411e46b1b41fd61b9673c5e"
+    },
+    {
+      "shard_begin": 2080,
+      "shard_end_exclusive": 2160,
+      "sha256": "9a79c3f610260cdfb7285de5b85d735e6aabc59d009d8bbbec0f8ca099a591fa"
+    },
+    {
+      "shard_begin": 2160,
+      "shard_end_exclusive": 2240,
+      "sha256": "2ef73b90e3e6eb29cca5f0241f8a3faafdfd56c5af6b7f56fe3f5318fddef01a"
+    },
+    {
+      "shard_begin": 2240,
+      "shard_end_exclusive": 2320,
+      "sha256": "74bf25e718bd59d71d311a001bd1a75a843086b704cfc6a944e38bb4e5adbc56"
+    },
+    {
+      "shard_begin": 2320,
+      "shard_end_exclusive": 2400,
+      "sha256": "3a4c2b87298c4171d247e230d6dd1897f18db4f7ca499cc3f3746cb0193f8d13"
+    },
+    {
+      "shard_begin": 2400,
+      "shard_end_exclusive": 2480,
+      "sha256": "f6a07adbaac4f87bd8392aeff79992aa43ade75c0bccbce19e6dc26933b1fd80"
+    },
+    {
+      "shard_begin": 2480,
+      "shard_end_exclusive": 2560,
+      "sha256": "e13ef83085a08c577c5d7003b4ebe798848308460b95f1d392957d5345e27f33"
+    },
+    {
+      "shard_begin": 2560,
+      "shard_end_exclusive": 2640,
+      "sha256": "192f7cf291a00fb38c9d31c0d49bf0f2419d02a4433cb87b874dc52e18a89115"
+    },
+    {
+      "shard_begin": 2640,
+      "shard_end_exclusive": 2720,
+      "sha256": "14af7c8280d0c320f0c6808066402d612d5eca76aa203cfd7e19d163158c0361"
+    },
+    {
+      "shard_begin": 2720,
+      "shard_end_exclusive": 2800,
+      "sha256": "71c0fa53860054954d17905594fc953ed39078eb632a0afaea2c2aed45b10a2b"
+    },
+    {
+      "shard_begin": 2800,
+      "shard_end_exclusive": 2880,
+      "sha256": "3284d5bc21a01fe7cc08a9d79d7409c68f04c4aaa81e546febf657b321aa42bf"
+    },
+    {
+      "shard_begin": 2880,
+      "shard_end_exclusive": 2960,
+      "sha256": "0f784cd01e6340a6197527d4af4daef130cdb92669b243430b2482ac1e9d3d81"
+    },
+    {
+      "shard_begin": 2960,
+      "shard_end_exclusive": 3040,
+      "sha256": "6f6a0bf5aab47b802863eedca43613f68b80b69eb55cdb90dd2c815502a1f21d"
+    },
+    {
+      "shard_begin": 3040,
+      "shard_end_exclusive": 3120,
+      "sha256": "0646b02c52326073d9200e5679654766365008f8237c1cebeccad2a49fb2c96b"
+    },
+    {
+      "shard_begin": 3120,
+      "shard_end_exclusive": 3200,
+      "sha256": "b8b81aaee0f08823d873b61a9839b7ac9dbd96bfcec8a845ec0e1e6e17f16bba"
+    },
+    {
+      "shard_begin": 3200,
+      "shard_end_exclusive": 3280,
+      "sha256": "2498f9d4c9f0b86c2ef7f1d99d8a7d45b7049744742d611f7eecff6ab9d78f88"
+    },
+    {
+      "shard_begin": 3280,
+      "shard_end_exclusive": 3360,
+      "sha256": "a5960d474245ffa510c6def489f57cdbd09815c7348452531b15d0b3efe34232"
+    },
+    {
+      "shard_begin": 3360,
+      "shard_end_exclusive": 3419,
+      "sha256": "448e095f234bc47eab3c9d4f012a213a1c00a94951cd5d89be71a371c5eb1149"
+    }
+  ]
+}
