@@ -1,0 +1,22 @@
+--- entry-split.py
++++ entry-memory.py
+@@ -25,6 +25,7 @@
+  j+=e
+ assert j==len(rows)
+ m=Path(bits).read_bytes(); assert len(m)==n*n*(H-L+1)*t
++MEM=len(S['geometry'][0][2]);assert MEM>=2 and all(len(x[2])==MEM for x in S['geometry'])
+ B=S['forbidden']+S.get('additional_bans',[])
+ PREF=[sorted({w[:i]for w in T for i in range(len(w))}|{''},key=lambda s:(-len(s),s))
+  for T in (S['forbidden'],S.get('additional_bans',[]))]
+@@ -45,9 +46,9 @@
+ def side(w,arm):
+  a,b,c,d=1,0,0,1
+  for z in reversed(w):a,b,c,d=c,d,a+int(z)*c,b+int(z)*d
+- if len(w)<2:return
++ if len(w)<MEM:return
+  extra=next(p for p in PREF[1] if w.endswith(p)) if S.get('filter_mode')=='split' else ''
+- s=state.get(((next(x for x in PREF[0] if w.endswith(x)),len(w)%2,w[-2:]),extra))
++ s=state.get(((next(x for x in PREF[0] if w.endswith(x)),len(w)%2,w[-MEM:]),extra))
+  if s is None:return
+  _,r,x,y=G[s]
+  if not(r[0]<=F(c,d)<=r[1]):return

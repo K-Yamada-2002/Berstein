@@ -1,0 +1,64 @@
+--- scope-packed-index.cpp
++++ scope-packed-deep.cpp
+@@ -307,7 +307,7 @@
+     int failed_type=-1;
+     std::vector<long double> sample_cache;
+     std::vector<Range> normalized_bound, midpoint_bound;
+-    std::vector<std::vector<uint16_t>> legal_menu;
++    std::vector<std::vector<uint32_t>> legal_menu;
+     std::vector<int> menu_class;
+     int classes=0;
+     explicit Verifier(const std::string& input,const std::string& bits):data(read_input(input)) {
+@@ -320,7 +320,7 @@
+                 require((i<left_count)==(q.state<left_count),"orientation partition not invariant");
+         }
+         for(auto& side:data.sides)prepare_differences(side);
+-        require(data.pairs.size()<=UINT16_MAX,"legal menu too large for packed index");
++        require(data.pairs.size()<=UINT32_MAX,"legal menu too large for packed index");
+         std::map<std::vector<uint8_t>,int> signatures;
+         menu_class.resize(data.states);
+         std::vector<int> representative;
+@@ -499,7 +499,7 @@
+         const auto& left=data.sides[left_index(geometry)];
+         const auto& right=data.sides[right_index(geometry)];
+         std::vector<ActivePair> active;
+-        for(uint16_t key:legal_menu[menu_class[left_index(geometry)]*classes+menu_class[right_index(geometry)]]){
++        for(uint32_t key:legal_menu[menu_class[left_index(geometry)]*classes+menu_class[right_index(geometry)]]){
+             const auto p=data.pairs[key];
+             const auto& x=left.transitions[p.left];
+             const auto& y=right.transitions[p.right];
+@@ -866,8 +866,16 @@
+     }
+   };
+   read_packed(f,root);audit::require(f.peek()==EOF,"trailing demand");
+-  auto mirror=[](size_t a){return a;};
+   const bool sym_preference=std::getenv("PREFERENCE_ORBITS")!=nullptr;
++  audit::require(!sym_preference||std::getenv("LEFT_COUNT")==nullptr,
++    "orbit preferences require the full square geometry");
++  auto mirror=[&](size_t a){
++    if(!sym_preference)return a;
++    const auto n=static_cast<size_t>(v.data.states),t=a%T,g=a/T/stride;
++    const int k=int(a/T%stride)+v.data.first,j=-k-1-v.data.first;
++    if(j<0||j>=stride)return a;
++    return ((g%n*n+g/n)*stride+j)*T+t;
++  };
+   const bool live_preference=std::getenv("PREFERENCE_LIVE")!=nullptr;
+   if(live_preference&&v.preferred.empty())v.preferred.resize(N/T,0);
+   auto prefer_atom=[&](size_t a) {
+@@ -882,12 +890,14 @@
+   if(verified_first)v.verified_preferred.resize(N/T,0);
+   auto solved_prefer=[&](size_t a,bool yes){
+     if(!verified_first)return;
++    const auto b=mirror(a);
++    if(b!=a)yes=yes||done[b];
+     auto change=[&](size_t z){
+       if(z>=N)return;
+       auto x=uint64_t(1)<<(z%T);
+       if(yes)v.verified_preferred[z/T]|=x;else v.verified_preferred[z/T]&=~x;
+     };
+-    change(a);change(mirror(a));
++    change(a);change(b);
+   };
+   // check() uses the supplied adopted bands; no shared parent mask is read.
+   std::deque<size_t> todo;
+

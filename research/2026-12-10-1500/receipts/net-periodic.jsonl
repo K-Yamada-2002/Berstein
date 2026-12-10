@@ -1,0 +1,2 @@
+{"file": "netwide-131,132,231.txt", "bins": 50000, "results": [{"pad": 3, "miss": 51, "max_digits": 42}, {"pad": 6, "miss": 0, "max_digits": 45}]}
+{"file": "netwide-131,213,312,313.txt", "bins": 50000, "results": [{"pad": 3, "miss": 51, "max_digits": 41}, {"pad": 6, "miss": 0, "max_digits": 44}]}

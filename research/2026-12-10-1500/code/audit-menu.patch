@@ -1,0 +1,22 @@
+--- audit-directed.py
++++ audit-menu.py
+@@ -153,6 +153,19 @@
+   if 2<=u<=4 and 2<=v<=4 and u+v<=7:
+    x,y=sorted((matrix(a)[3],matrix(b)[3]))
+    if 2*y<=3*x:expected.add((i,j,0))
++ if 'mixed_menu' in m:
++  supplement={(i,j,0) for i,j in product(range(en),repeat=2)
++              if min(len(X[i]),len(X[j]))>=2
++              and 6<=len(X[i])+len(X[j])<=8 and len(X[i])!=len(X[j])
++              and max(matrix(X[i])[3],matrix(X[j])[3])<=2*min(matrix(X[i])[3],matrix(X[j])[3])}
++  assert len(supplement-expected)==m['mixed_menu']
++  expected.update(supplement)
++ if 'long_unilateral' in m:
++  assert not X[0]
++  supplement={(i,j,0) for i,j in product(range(en),repeat=2)
++              if min(len(X[i]),len(X[j]))==0 and 5<=max(len(X[i]),len(X[j]))<=8}
++  assert len(supplement-expected)==m['long_unilateral']
++  expected.update(supplement)
+  assert B==expected
+  def fine(i):
+   e,r=divmod(i,2)

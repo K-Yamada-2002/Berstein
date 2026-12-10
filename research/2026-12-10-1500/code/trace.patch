@@ -1,0 +1,11 @@
+--- scope-packed-deep.cpp
++++ trace.cpp
+@@ -1079,7 +1079,7 @@
+       auto a=c*T+t;lost.push_back(a);
+       failures++;
+       if(benchmark){std::cout<<"lost "<<a<<"\n";continue;}
+-      v.alive[a]=0;v.elementary[c]&=~(uint64_t(1)<<t);hit|=root[a];
++      std::cout << "delete " << a << "\n";v.alive[a]=0;v.elementary[c]&=~(uint64_t(1)<<t);hit|=root[a];
+       if(lazy_inverse){
+         W reuse;
+         if(cell_inverse){

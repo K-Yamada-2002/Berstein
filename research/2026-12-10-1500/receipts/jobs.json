@@ -1,0 +1,902 @@
+[
+  {
+    "case": "chart410a",
+    "kind": "stock",
+    "exit": 1,
+    "stats": {
+      "cells": 161,
+      "atoms": 2667,
+      "failed": 269,
+      "reopened": 136,
+      "witnesses": 2257,
+      "queued_cells": 143,
+      "seconds": 0.158635
+    },
+    "reach": null,
+    "atlas": {
+      "transitions": 2658,
+      "aliases": 2060,
+      "states": 18,
+      "pairs": 11327,
+      "tags": 50,
+      "bindings": 4
+    },
+    "begin": "2026-12-10T06:01:46Z",
+    "end": "2026-12-10T06:01:46Z",
+    "files": {
+      "stock.dat": "9fae25f3355df2dbb536415acbc7fddc6cb91776b611671e5689b21a8f6a0116",
+      "entry.json": "4eec56d8c612e7d9d369ce6a9319c5e95cd111e515d32f4f3570cffe49e8da84",
+      "entry.json.demand": "656f40ae3a0c184df03033a6d1aea6d701b819e84ee2babaf7ff7047149738ae",
+      "seed.bin": "887572dcd36be4488d229c672a0ecd23e43fcfc06fce85cba642867a5635339c"
+    },
+    "marked_cap": [
+      "4.074019285189341682408993245448250483505198443241198035053667938103",
+      "4.074019285189341682408993245448250483505198443241198035053667938105"
+    ]
+  },
+  {
+    "case": "chart410a",
+    "kind": "mixed",
+    "exit": 1,
+    "stats": {
+      "cells": 161,
+      "atoms": 2667,
+      "failed": 269,
+      "reopened": 136,
+      "witnesses": 2257,
+      "queued_cells": 143,
+      "seconds": 0.210376
+    },
+    "reach": null,
+    "atlas": {
+      "transitions": 2658,
+      "aliases": 2060,
+      "states": 18,
+      "pairs": 12149,
+      "tags": 50,
+      "bindings": 4
+    },
+    "begin": "2026-12-10T06:01:46Z",
+    "end": "2026-12-10T06:01:46Z",
+    "files": {
+      "mixed.dat": "c25ca07db8c439c1e1cd18ad4361aed3589797890e03369c8ba98743025b0c95",
+      "entry.json": "4eec56d8c612e7d9d369ce6a9319c5e95cd111e515d32f4f3570cffe49e8da84",
+      "entry.json.demand": "656f40ae3a0c184df03033a6d1aea6d701b819e84ee2babaf7ff7047149738ae",
+      "seed.bin": "887572dcd36be4488d229c672a0ecd23e43fcfc06fce85cba642867a5635339c"
+    },
+    "marked_cap": [
+      "4.074019285189341682408993245448250483505198443241198035053667938103",
+      "4.074019285189341682408993245448250483505198443241198035053667938105"
+    ]
+  },
+  {
+    "case": "chart410b",
+    "kind": "stock",
+    "exit": 1,
+    "stats": {
+      "cells": 698,
+      "atoms": 9915,
+      "failed": 669,
+      "reopened": 539,
+      "witnesses": 8682,
+      "queued_cells": 758,
+      "seconds": 0.606183
+    },
+    "reach": null,
+    "atlas": {
+      "transitions": 2968,
+      "aliases": 2308,
+      "states": 18,
+      "pairs": 12839,
+      "tags": 69,
+      "bindings": 4
+    },
+    "begin": "2026-12-10T06:01:46Z",
+    "end": "2026-12-10T06:01:47Z",
+    "files": {
+      "stock.dat": "a98ab5410277918aaa51ea6772cd3738421e74eecb2fcf6cb7dbfe14c5114e56",
+      "entry.json": "91b6ce22d37603f545744f678922b1c4ff1c507a17a1f664ff9730110d69f7bb",
+      "entry.json.demand": "30861c84662a90c2e43b57d73543bae6a97b26242f22aa93d6ee81ab4e7ac141",
+      "seed.bin": "887572dcd36be4488d229c672a0ecd23e43fcfc06fce85cba642867a5635339c"
+    },
+    "marked_cap": [
+      "4.079215610874227864022579287218225591651016756879677126067976643540",
+      "4.079215610874227864022579287218225591651016756879677126067976643542"
+    ]
+  },
+  {
+    "case": "chart410b",
+    "kind": "mixed",
+    "exit": 1,
+    "stats": {
+      "cells": 698,
+      "atoms": 9915,
+      "failed": 669,
+      "reopened": 539,
+      "witnesses": 8681,
+      "queued_cells": 759,
+      "seconds": 0.948214
+    },
+    "reach": null,
+    "atlas": {
+      "transitions": 2968,
+      "aliases": 2308,
+      "states": 18,
+      "pairs": 13983,
+      "tags": 69,
+      "bindings": 4
+    },
+    "begin": "2026-12-10T06:01:46Z",
+    "end": "2026-12-10T06:01:47Z",
+    "files": {
+      "mixed.dat": "2b3526e9e50a76fc5bd3cd770a69196b541cbe9451cdda527fd65d9b5177932e",
+      "entry.json": "91b6ce22d37603f545744f678922b1c4ff1c507a17a1f664ff9730110d69f7bb",
+      "entry.json.demand": "30861c84662a90c2e43b57d73543bae6a97b26242f22aa93d6ee81ab4e7ac141",
+      "seed.bin": "887572dcd36be4488d229c672a0ecd23e43fcfc06fce85cba642867a5635339c"
+    },
+    "marked_cap": [
+      "4.079215610874227864022579287218225591651016756879677126067976643540",
+      "4.079215610874227864022579287218225591651016756879677126067976643542"
+    ]
+  },
+  {
+    "case": "chart420",
+    "kind": "stock",
+    "exit": 3,
+    "stats": {
+      "cells": 70000,
+      "atoms": 450314,
+      "failed": 60637,
+      "reopened": 105157,
+      "witnesses": 283710,
+      "queued_cells": 16307,
+      "seconds": 187.483
+    },
+    "reach": {
+      "reachable": 397247,
+      "unset": 124339
+    },
+    "atlas": {
+      "transitions": 3222,
+      "aliases": 2328,
+      "states": 18,
+      "pairs": 11327,
+      "tags": 56,
+      "bindings": 5
+    },
+    "begin": "2026-12-10T06:01:58Z",
+    "end": "2026-12-10T06:05:07Z",
+    "files": {
+      "stock.dat": "c4df793fa3c3898268821e1e08e025398ba80947e699497a859728d954c60d3e",
+      "entry.json": "ca632b46007127657c64bd931a297ef4f232775a35380456f2721caa78ff4a23",
+      "entry.json.demand": "efae493b65305929cda40d1268bf12dba27b1b31fc78bea3ec1ee0648c948193",
+      "seed.bin": "f437d4700b7e90fc9d30681ac4bfd57abc4779e868d89285f0e01474d6a4a449"
+    },
+    "marked_cap": [
+      "4.176056317482081912400467029337612034175647927619534345562155060570",
+      "4.176056317482081912400467029337612034175647927619534345562155060572"
+    ]
+  },
+  {
+    "case": "chart420",
+    "kind": "mixed",
+    "exit": 3,
+    "stats": {
+      "cells": 70000,
+      "atoms": 442834,
+      "failed": 59174,
+      "reopened": 105084,
+      "witnesses": 277727,
+      "queued_cells": 16121,
+      "seconds": 384.714
+    },
+    "reach": {
+      "reachable": 389421,
+      "unset": 121585
+    },
+    "atlas": {
+      "transitions": 3222,
+      "aliases": 2328,
+      "states": 18,
+      "pairs": 12253,
+      "tags": 56,
+      "bindings": 5
+    },
+    "begin": "2026-12-10T06:01:58Z",
+    "end": "2026-12-10T06:08:23Z",
+    "files": {
+      "mixed.dat": "c8be2d2aaf93a1642c87623dd276d30f9871657f114ffbce9349ebdd04603f1b",
+      "entry.json": "ca632b46007127657c64bd931a297ef4f232775a35380456f2721caa78ff4a23",
+      "entry.json.demand": "efae493b65305929cda40d1268bf12dba27b1b31fc78bea3ec1ee0648c948193",
+      "seed.bin": "f437d4700b7e90fc9d30681ac4bfd57abc4779e868d89285f0e01474d6a4a449"
+    },
+    "marked_cap": [
+      "4.176056317482081912400467029337612034175647927619534345562155060570",
+      "4.176056317482081912400467029337612034175647927619534345562155060572"
+    ]
+  },
+  {
+    "case": "chart420",
+    "kind": "uni",
+    "exit": 3,
+    "stats": {
+      "cells": 70000,
+      "atoms": 450314,
+      "failed": 60637,
+      "reopened": 105157,
+      "witnesses": 283710,
+      "queued_cells": 16307,
+      "seconds": 250.037
+    },
+    "reach": {
+      "reachable": 397247,
+      "unset": 124339
+    },
+    "atlas": {
+      "transitions": 3222,
+      "aliases": 2328,
+      "states": 18,
+      "pairs": 11471,
+      "tags": 56,
+      "bindings": 5
+    },
+    "begin": "2026-12-10T06:04:10Z",
+    "end": "2026-12-10T06:08:23Z",
+    "files": {
+      "uni.dat": "a338c8985b6dfbd273b4ae74e57e4c95182aa6e2ee803241aea8be02a88c118d",
+      "entry.json": "ca632b46007127657c64bd931a297ef4f232775a35380456f2721caa78ff4a23",
+      "entry.json.demand": "efae493b65305929cda40d1268bf12dba27b1b31fc78bea3ec1ee0648c948193",
+      "seed.bin": "f437d4700b7e90fc9d30681ac4bfd57abc4779e868d89285f0e01474d6a4a449"
+    },
+    "marked_cap": [
+      "4.176056317482081912400467029337612034175647927619534345562155060570",
+      "4.176056317482081912400467029337612034175647927619534345562155060572"
+    ]
+  },
+  {
+    "case": "frontier",
+    "kind": "stock",
+    "exit": 3,
+    "stats": {
+      "cells": 70000,
+      "atoms": 695214,
+      "failed": 24952,
+      "reopened": 45239,
+      "witnesses": 624732,
+      "queued_cells": 28089,
+      "seconds": 130.888
+    },
+    "reach": {
+      "reachable": 903684,
+      "unset": 308865
+    },
+    "atlas": {
+      "transitions": 23688,
+      "aliases": 17316,
+      "states": 62,
+      "pairs": 39965,
+      "tags": 246,
+      "bindings": 3
+    },
+    "begin": "2026-12-10T06:02:08Z",
+    "end": "2026-12-10T06:04:21Z",
+    "files": {
+      "stock.dat": "3802e6e940734789e7005b09e192266dd366d5ba71f9fee1885ff61ba2ed8343",
+      "entry.json": "f7fb3e389e5fd09fb2bceb3310a1b4d59b4ae3bef496ea5e880f5b6a52a2c3bc",
+      "entry.json.demand": "ec01cc6184ceb7ea47dd44896047354fc04faffccdbc1695081ebeb61ddce145",
+      "seed.bin": "39bf04dc286d5ce12e7f35db6dcadb05d4580bd7e5e7d38a0f6b7696d70531b4"
+    },
+    "marked_cap": [
+      "4.373339547548763128268416671809522009277341348327324717115427480980",
+      "4.373339547548763128268416671809522009277341348327324717115427480982"
+    ]
+  },
+  {
+    "case": "frontier",
+    "kind": "mixed",
+    "exit": 3,
+    "stats": {
+      "cells": 70000,
+      "atoms": 680608,
+      "failed": 24062,
+      "reopened": 45532,
+      "witnesses": 610727,
+      "queued_cells": 27467,
+      "seconds": 292.874
+    },
+    "reach": {
+      "reachable": 883355,
+      "unset": 299031
+    },
+    "atlas": {
+      "transitions": 23688,
+      "aliases": 17316,
+      "states": 62,
+      "pairs": 41607,
+      "tags": 246,
+      "bindings": 3
+    },
+    "begin": "2026-12-10T06:02:08Z",
+    "end": "2026-12-10T06:07:03Z",
+    "files": {
+      "mixed.dat": "6b8dda900f4adfc3ac083d9d5470881118d014a973fd701cc12d26224fcffe33",
+      "entry.json": "f7fb3e389e5fd09fb2bceb3310a1b4d59b4ae3bef496ea5e880f5b6a52a2c3bc",
+      "entry.json.demand": "ec01cc6184ceb7ea47dd44896047354fc04faffccdbc1695081ebeb61ddce145",
+      "seed.bin": "39bf04dc286d5ce12e7f35db6dcadb05d4580bd7e5e7d38a0f6b7696d70531b4"
+    },
+    "marked_cap": [
+      "4.373339547548763128268416671809522009277341348327324717115427480980",
+      "4.373339547548763128268416671809522009277341348327324717115427480982"
+    ]
+  },
+  {
+    "case": "frontier",
+    "kind": "uni",
+    "exit": 3,
+    "stats": {
+      "cells": 70000,
+      "atoms": 695214,
+      "failed": 24952,
+      "reopened": 45239,
+      "witnesses": 624732,
+      "queued_cells": 28089,
+      "seconds": 229.112
+    },
+    "reach": {
+      "reachable": 903684,
+      "unset": 308865
+    },
+    "atlas": {
+      "transitions": 23688,
+      "aliases": 17316,
+      "states": 62,
+      "pairs": 40505,
+      "tags": 246,
+      "bindings": 3
+    },
+    "begin": "2026-12-10T06:04:10Z",
+    "end": "2026-12-10T06:08:15Z",
+    "files": {
+      "uni.dat": "4afd4471004c6d8a2d4183243aa78329e36fc90b826e750057ad62c15483e566",
+      "entry.json": "f7fb3e389e5fd09fb2bceb3310a1b4d59b4ae3bef496ea5e880f5b6a52a2c3bc",
+      "entry.json.demand": "ec01cc6184ceb7ea47dd44896047354fc04faffccdbc1695081ebeb61ddce145",
+      "seed.bin": "39bf04dc286d5ce12e7f35db6dcadb05d4580bd7e5e7d38a0f6b7696d70531b4"
+    },
+    "marked_cap": [
+      "4.373339547548763128268416671809522009277341348327324717115427480980",
+      "4.373339547548763128268416671809522009277341348327324717115427480982"
+    ]
+  },
+  {
+    "case": "wide410a",
+    "kind": "stock",
+    "exit": 3,
+    "stats": {
+      "cells": 70000,
+      "atoms": 501594,
+      "failed": 87946,
+      "reopened": 126582,
+      "witnesses": 285894,
+      "queued_cells": 20584,
+      "seconds": 126.597
+    },
+    "reach": {
+      "reachable": 14,
+      "unset": 9
+    },
+    "atlas": {
+      "transitions": 2658,
+      "aliases": 2060,
+      "states": 18,
+      "pairs": 11327,
+      "tags": 50,
+      "bindings": 4
+    },
+    "begin": "2026-12-10T06:02:36Z",
+    "end": "2026-12-10T06:04:43Z",
+    "files": {
+      "stock.dat": "97499d5e5f92bba12251dcf19d3eec65c3dd985005cd6a89c9ae19d9144eb008",
+      "entry.json": "58a4223c13f28b8e0171280e83c92f6134edd72999903368b2e3d0d7211eaafb",
+      "entry.json.demand": "dd6b33e91e7c5686a31904f1d017b42a95c72844af37585e637ff74b79731c50",
+      "seed.bin": "87c1cff9ea50d033487a5918e41cf4d3e3f607cc2f126dfc5a87e1620605454c"
+    },
+    "marked_cap": [
+      "4.074019285189341682408993245448250483505198443241198035053667938103",
+      "4.074019285189341682408993245448250483505198443241198035053667938105"
+    ]
+  },
+  {
+    "case": "wide410a",
+    "kind": "mixed",
+    "exit": 3,
+    "stats": {
+      "cells": 70000,
+      "atoms": 489083,
+      "failed": 85944,
+      "reopened": 126455,
+      "witnesses": 275659,
+      "queued_cells": 20328,
+      "seconds": 227.267
+    },
+    "reach": {
+      "reachable": 14,
+      "unset": 9
+    },
+    "atlas": {
+      "transitions": 2658,
+      "aliases": 2060,
+      "states": 18,
+      "pairs": 12149,
+      "tags": 50,
+      "bindings": 4
+    },
+    "begin": "2026-12-10T06:02:36Z",
+    "end": "2026-12-10T06:06:24Z",
+    "files": {
+      "mixed.dat": "ffe9ef3a85f27e3d7cb2061d4042c03135e59e767e7f19ddfd7c1f853b9c61df",
+      "entry.json": "58a4223c13f28b8e0171280e83c92f6134edd72999903368b2e3d0d7211eaafb",
+      "entry.json.demand": "dd6b33e91e7c5686a31904f1d017b42a95c72844af37585e637ff74b79731c50",
+      "seed.bin": "87c1cff9ea50d033487a5918e41cf4d3e3f607cc2f126dfc5a87e1620605454c"
+    },
+    "marked_cap": [
+      "4.074019285189341682408993245448250483505198443241198035053667938103",
+      "4.074019285189341682408993245448250483505198443241198035053667938105"
+    ]
+  },
+  {
+    "case": "wide410b",
+    "kind": "stock",
+    "exit": 3,
+    "stats": {
+      "cells": 70000,
+      "atoms": 481889,
+      "failed": 86549,
+      "reopened": 131845,
+      "witnesses": 262304,
+      "queued_cells": 18387,
+      "seconds": 223.987
+    },
+    "reach": {
+      "reachable": 400944,
+      "unset": 148638
+    },
+    "atlas": {
+      "transitions": 2968,
+      "aliases": 2308,
+      "states": 18,
+      "pairs": 12839,
+      "tags": 69,
+      "bindings": 4
+    },
+    "begin": "2026-12-10T06:02:37Z",
+    "end": "2026-12-10T06:06:21Z",
+    "files": {
+      "stock.dat": "e3cf7fae7ab2767a2dbd5f3284f336d4509558479647b39c73ba3b730bc87ead",
+      "entry.json": "631aecdc1cd2adbc922cf5141e1579959d754efd78d67b8e2c6e77409f5f73ef",
+      "entry.json.demand": "645164e70978c42110222f45b2aeefd06e2874166943fd78ebb97c1b81683cf0",
+      "seed.bin": "87c1cff9ea50d033487a5918e41cf4d3e3f607cc2f126dfc5a87e1620605454c"
+    },
+    "marked_cap": [
+      "4.079215610874227864022579287218225591651016756879677126067976643540",
+      "4.079215610874227864022579287218225591651016756879677126067976643542"
+    ]
+  },
+  {
+    "case": "wide410b",
+    "kind": "mixed",
+    "exit": 3,
+    "stats": {
+      "cells": 70000,
+      "atoms": 469250,
+      "failed": 83960,
+      "reopened": 130989,
+      "witnesses": 253084,
+      "queued_cells": 18200,
+      "seconds": 344.198
+    },
+    "reach": {
+      "reachable": 387937,
+      "unset": 144445
+    },
+    "atlas": {
+      "transitions": 2968,
+      "aliases": 2308,
+      "states": 18,
+      "pairs": 13983,
+      "tags": 69,
+      "bindings": 4
+    },
+    "begin": "2026-12-10T06:02:37Z",
+    "end": "2026-12-10T06:08:21Z",
+    "files": {
+      "mixed.dat": "985e43702038130e268b26228838ff3ebd25e9d403e3bf2394a1a5b397b46044",
+      "entry.json": "631aecdc1cd2adbc922cf5141e1579959d754efd78d67b8e2c6e77409f5f73ef",
+      "entry.json.demand": "645164e70978c42110222f45b2aeefd06e2874166943fd78ebb97c1b81683cf0",
+      "seed.bin": "87c1cff9ea50d033487a5918e41cf4d3e3f607cc2f126dfc5a87e1620605454c"
+    },
+    "marked_cap": [
+      "4.079215610874227864022579287218225591651016756879677126067976643540",
+      "4.079215610874227864022579287218225591651016756879677126067976643542"
+    ]
+  },
+  {
+    "case": "alt410a",
+    "kind": "stock",
+    "exit": 3,
+    "stats": {
+      "cells": 100000,
+      "atoms": 616084,
+      "failed": 97671,
+      "reopened": 151746,
+      "witnesses": 365289,
+      "queued_cells": 25074,
+      "seconds": 334.684
+    },
+    "reach": {
+      "reachable": 486108,
+      "unset": 184031
+    },
+    "atlas": {
+      "transitions": 2658,
+      "aliases": 2060,
+      "states": 18,
+      "pairs": 11327,
+      "tags": 50,
+      "bindings": 5
+    },
+    "begin": "2026-12-10T06:03:45Z",
+    "end": "2026-12-10T06:09:20Z",
+    "files": {
+      "stock.dat": "1a1a569f7ab462a306e9f84c850369ff30315277c681ab4fb5559be1d2a55389",
+      "entry.json": "5fc7562c00d8674fa475536e1013e8d517ad8d73b8ec29f4ebeb9e6378f4599d",
+      "entry.json.demand": "664c3931a1cb34078d9cce7a5ebaf39a79e268e63288103bc97c9a5b0ba02819",
+      "seed.bin": "086fd190025fa06e6457420546201569aa7c17a1e458f6040d6981186d52c40d"
+    },
+    "marked_cap": [
+      "4.074019285189341682408993245448250483505198443241198035053667938103",
+      "4.074019285189341682408993245448250483505198443241198035053667938105"
+    ]
+  },
+  {
+    "case": "alt410a",
+    "kind": "mixed",
+    "exit": 3,
+    "stats": {
+      "cells": 100000,
+      "atoms": 603643,
+      "failed": 95098,
+      "reopened": 151331,
+      "witnesses": 355878,
+      "queued_cells": 24534,
+      "seconds": 392.214
+    },
+    "reach": {
+      "reachable": 478101,
+      "unset": 182562
+    },
+    "atlas": {
+      "transitions": 2658,
+      "aliases": 2060,
+      "states": 18,
+      "pairs": 12149,
+      "tags": 50,
+      "bindings": 5
+    },
+    "begin": "2026-12-10T06:03:45Z",
+    "end": "2026-12-10T06:10:17Z",
+    "files": {
+      "mixed.dat": "d65db6cd1e5a755a5a0b09d9a1fe55752ccef0c9ea52d136b2d80cfe71c7413c",
+      "entry.json": "5fc7562c00d8674fa475536e1013e8d517ad8d73b8ec29f4ebeb9e6378f4599d",
+      "entry.json.demand": "664c3931a1cb34078d9cce7a5ebaf39a79e268e63288103bc97c9a5b0ba02819",
+      "seed.bin": "086fd190025fa06e6457420546201569aa7c17a1e458f6040d6981186d52c40d"
+    },
+    "marked_cap": [
+      "4.074019285189341682408993245448250483505198443241198035053667938103",
+      "4.074019285189341682408993245448250483505198443241198035053667938105"
+    ]
+  },
+  {
+    "case": "alt410b",
+    "kind": "stock",
+    "exit": 3,
+    "stats": {
+      "cells": 100000,
+      "atoms": 578399,
+      "failed": 75679,
+      "reopened": 139165,
+      "witnesses": 362350,
+      "queued_cells": 22788,
+      "seconds": 338.76
+    },
+    "reach": {
+      "reachable": 497376,
+      "unset": 167766
+    },
+    "atlas": {
+      "transitions": 2968,
+      "aliases": 2308,
+      "states": 18,
+      "pairs": 12839,
+      "tags": 69,
+      "bindings": 5
+    },
+    "begin": "2026-12-10T06:03:47Z",
+    "end": "2026-12-10T06:09:26Z",
+    "files": {
+      "stock.dat": "bdda6e5c4758eb4ce1c726c804888654b0e6c929661c2fc014dbbf023f5f363a",
+      "entry.json": "da4b82012af178b45912009021c0196cc4b641e7a4054bb5b78bf233b3df463b",
+      "entry.json.demand": "d26528c826cf6a1b9bf2548d2e1be8e4a057cc25f92f3ad9b767331f7a040c08",
+      "seed.bin": "086fd190025fa06e6457420546201569aa7c17a1e458f6040d6981186d52c40d"
+    },
+    "marked_cap": [
+      "4.079215610874227864022579287218225591651016756879677126067976643540",
+      "4.079215610874227864022579287218225591651016756879677126067976643542"
+    ]
+  },
+  {
+    "case": "alt410b",
+    "kind": "mixed",
+    "exit": 3,
+    "stats": {
+      "cells": 100000,
+      "atoms": 569836,
+      "failed": 73532,
+      "reopened": 138690,
+      "witnesses": 356342,
+      "queued_cells": 22488,
+      "seconds": 428.382
+    },
+    "reach": {
+      "reachable": 492911,
+      "unset": 165936
+    },
+    "atlas": {
+      "transitions": 2968,
+      "aliases": 2308,
+      "states": 18,
+      "pairs": 13983,
+      "tags": 69,
+      "bindings": 5
+    },
+    "begin": "2026-12-10T06:03:47Z",
+    "end": "2026-12-10T06:10:55Z",
+    "files": {
+      "mixed.dat": "4d7d99150b598b5f04d6ee3e5859914abcae8c265f4498f506386d00100466af",
+      "entry.json": "da4b82012af178b45912009021c0196cc4b641e7a4054bb5b78bf233b3df463b",
+      "entry.json.demand": "d26528c826cf6a1b9bf2548d2e1be8e4a057cc25f92f3ad9b767331f7a040c08",
+      "seed.bin": "086fd190025fa06e6457420546201569aa7c17a1e458f6040d6981186d52c40d"
+    },
+    "marked_cap": [
+      "4.079215610874227864022579287218225591651016756879677126067976643540",
+      "4.079215610874227864022579287218225591651016756879677126067976643542"
+    ]
+  },
+  {
+    "case": "alt410c",
+    "kind": "stock",
+    "exit": 3,
+    "stats": {
+      "cells": 100000,
+      "atoms": 583898,
+      "failed": 114251,
+      "reopened": 180832,
+      "witnesses": 286761,
+      "queued_cells": 20522,
+      "seconds": 265.083
+    },
+    "reach": {
+      "reachable": 389792,
+      "unset": 149639
+    },
+    "atlas": {
+      "transitions": 1526,
+      "aliases": 1232,
+      "states": 14,
+      "pairs": 10247,
+      "tags": 31,
+      "bindings": 5
+    },
+    "begin": "2026-12-10T06:03:43Z",
+    "end": "2026-12-10T06:08:08Z",
+    "files": {
+      "stock.dat": "80286aa6059973d34a779bc246bba1aea0b1b0683f4acaca0b07058d2eaa6412",
+      "entry.json": "b6736e32cc12ad882481d6513dca33f08225d88a14f66d0c670cd1d399ab0a72",
+      "entry.json.demand": "77b1600ac9b4f8d3900e8ae93121f30c31154f69f0fdc4508513c2bd56cf4d83",
+      "seed.bin": "60f1bba869268c6e7ea9d9a4a77813f4a21c566bcb88c88b7c212acd118b69b2"
+    },
+    "marked_cap": [
+      "3.872983346207416885179265399782399610832921705291590826587573766112",
+      "3.872983346207416885179265399782399610832921705291590826587573766114"
+    ]
+  },
+  {
+    "case": "alt410c",
+    "kind": "mixed",
+    "exit": 3,
+    "stats": {
+      "cells": 100000,
+      "atoms": 577146,
+      "failed": 112149,
+      "reopened": 180642,
+      "witnesses": 282264,
+      "queued_cells": 20467,
+      "seconds": 365.939
+    },
+    "reach": {
+      "reachable": 386570,
+      "unset": 148617
+    },
+    "atlas": {
+      "transitions": 1526,
+      "aliases": 1232,
+      "states": 14,
+      "pairs": 11183,
+      "tags": 31,
+      "bindings": 5
+    },
+    "begin": "2026-12-10T06:03:43Z",
+    "end": "2026-12-10T06:09:49Z",
+    "files": {
+      "mixed.dat": "f5865efb978a3546e8738022d254252617b8dcd3becca0ff6d5cb48b21451247",
+      "entry.json": "b6736e32cc12ad882481d6513dca33f08225d88a14f66d0c670cd1d399ab0a72",
+      "entry.json.demand": "77b1600ac9b4f8d3900e8ae93121f30c31154f69f0fdc4508513c2bd56cf4d83",
+      "seed.bin": "60f1bba869268c6e7ea9d9a4a77813f4a21c566bcb88c88b7c212acd118b69b2"
+    },
+    "marked_cap": [
+      "3.872983346207416885179265399782399610832921705291590826587573766112",
+      "3.872983346207416885179265399782399610832921705291590826587573766114"
+    ]
+  },
+  {
+    "case": "memory410b",
+    "kind": "stock",
+    "exit": 3,
+    "stats": {
+      "cells": 110000,
+      "atoms": 945395,
+      "failed": 98925,
+      "reopened": 140012,
+      "witnesses": 705567,
+      "queued_cells": 48677,
+      "seconds": 170.848
+    },
+    "reach": {
+      "reachable": 1116984,
+      "unset": 487533
+    },
+    "atlas": {
+      "transitions": 7836,
+      "aliases": 6092,
+      "states": 46,
+      "pairs": 12839,
+      "tags": 69,
+      "bindings": 4
+    },
+    "begin": "2026-12-10T06:05:08Z",
+    "end": "2026-12-10T06:08:00Z",
+    "files": {
+      "stock.dat": "2323b5b09bcc0e6dc48f2dc6e379397e63388a7bebfd652344d82e904b32ff7f",
+      "entry.json": "59a89eb6ee63977fc88f038d722b7abe9a8f670d3a3d9a6263664e70f37afc82",
+      "entry.json.demand": "c0be7cebc91a60cedf1d0bee425ac3ab51fd3485f734930b1c9914be3a14c75f",
+      "seed.bin": "af6a6a233526434ed9817c07fc4a8b9574dc3c10ffb103168070fcaddcea53a9"
+    },
+    "marked_cap": [
+      "4.079215610874227864022579287218225591651016756879677126067976643540",
+      "4.079215610874227864022579287218225591651016756879677126067976643542"
+    ]
+  },
+  {
+    "case": "memory410b",
+    "kind": "mixed",
+    "exit": 3,
+    "stats": {
+      "cells": 110000,
+      "atoms": 929483,
+      "failed": 96411,
+      "reopened": 140239,
+      "witnesses": 691949,
+      "queued_cells": 47931,
+      "seconds": 250.225
+    },
+    "reach": {
+      "reachable": 1105513,
+      "unset": 482715
+    },
+    "atlas": {
+      "transitions": 7836,
+      "aliases": 6092,
+      "states": 46,
+      "pairs": 13983,
+      "tags": 69,
+      "bindings": 4
+    },
+    "begin": "2026-12-10T06:05:08Z",
+    "end": "2026-12-10T06:09:20Z",
+    "files": {
+      "mixed.dat": "ebb7a0f905d28fcd3f262875eaf773e053334747d5ff473c4a9c1a5a8af153cc",
+      "entry.json": "59a89eb6ee63977fc88f038d722b7abe9a8f670d3a3d9a6263664e70f37afc82",
+      "entry.json.demand": "c0be7cebc91a60cedf1d0bee425ac3ab51fd3485f734930b1c9914be3a14c75f",
+      "seed.bin": "af6a6a233526434ed9817c07fc4a8b9574dc3c10ffb103168070fcaddcea53a9"
+    },
+    "marked_cap": [
+      "4.079215610874227864022579287218225591651016756879677126067976643540",
+      "4.079215610874227864022579287218225591651016756879677126067976643542"
+    ]
+  },
+  {
+    "case": "memoryFront",
+    "kind": "stock",
+    "exit": 3,
+    "stats": {
+      "cells": 110000,
+      "atoms": 1175611,
+      "failed": 34995,
+      "reopened": 66813,
+      "witnesses": 1073416,
+      "queued_cells": 50577,
+      "seconds": 149.805
+    },
+    "reach": {
+      "reachable": 1625173,
+      "unset": 604681
+    },
+    "atlas": {
+      "transitions": 34534,
+      "aliases": 25220,
+      "states": 86,
+      "pairs": 39965,
+      "tags": 246,
+      "bindings": 3
+    },
+    "begin": "2026-12-10T06:05:37Z",
+    "end": "2026-12-10T06:08:09Z",
+    "files": {
+      "stock.dat": "b94312d8dfa6ec7322a38ff0635aeae1029fffdfe4dd0fa4642c59aa59fbbe29",
+      "entry.json": "6c47faffa518b24fa1a5d7cbcdd982211d97418f0835e5f9316665ffcdcee41b",
+      "entry.json.demand": "3b12ffe9ad9dff63b346d6910332d34470d23cbd869a60af3d474aa20d0930e7",
+      "seed.bin": "2fcb14d99e9be831b33d961aaed4d7ce54e0465224c1342b25ab66be277d5e2c"
+    },
+    "marked_cap": [
+      "4.373339547548763128268416671809522009277341348327324717115427480980",
+      "4.373339547548763128268416671809522009277341348327324717115427480982"
+    ]
+  },
+  {
+    "case": "memoryFront",
+    "kind": "mixed",
+    "exit": 3,
+    "stats": {
+      "cells": 110000,
+      "atoms": 1145323,
+      "failed": 34059,
+      "reopened": 68491,
+      "witnesses": 1042393,
+      "queued_cells": 49658,
+      "seconds": 293.01
+    },
+    "reach": {
+      "reachable": 1581010,
+      "unset": 586944
+    },
+    "atlas": {
+      "transitions": 34534,
+      "aliases": 25220,
+      "states": 86,
+      "pairs": 41607,
+      "tags": 246,
+      "bindings": 3
+    },
+    "begin": "2026-12-10T06:05:37Z",
+    "end": "2026-12-10T06:10:33Z",
+    "files": {
+      "mixed.dat": "8e31dd95e4a185469592b63367e8849e37998e4c6af637afbee15f66fcdea557",
+      "entry.json": "6c47faffa518b24fa1a5d7cbcdd982211d97418f0835e5f9316665ffcdcee41b",
+      "entry.json.demand": "3b12ffe9ad9dff63b346d6910332d34470d23cbd869a60af3d474aa20d0930e7",
+      "seed.bin": "2fcb14d99e9be831b33d961aaed4d7ce54e0465224c1342b25ab66be277d5e2c"
+    },
+    "marked_cap": [
+      "4.373339547548763128268416671809522009277341348327324717115427480980",
+      "4.373339547548763128268416671809522009277341348327324717115427480982"
+    ]
+  }
+]

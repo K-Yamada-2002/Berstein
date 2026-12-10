@@ -1,0 +1,12 @@
+--- audit-split-physical.mjs
++++ audit-entry-memory.mjs
+@@ -30,7 +30,8 @@
+ const suffixes=[...new Set(S.forbidden.flatMap(x=>Array.from({length:x.length},(_,i)=>x.slice(0,i))))].sort((a,b)=>b.length-a.length);
+ const extra=S.additional_bans??[];
+ const X=[...new Set(extra.flatMap(w=>Array.from({length:w.length},(_,i)=>w.slice(0,i))))].sort((a,b)=>b.length-a.length);
+-const key=w=>[suffixes.find(k=>w.endsWith(k)),w.length%2,w.slice(-2)];
++const mem=S.geometry[0][2].length;assert(mem>=2&&S.geometry.every(x=>x[2].length===mem));
++const key=w=>[suffixes.find(k=>w.endsWith(k)),w.length%2,w.slice(-mem)];
+ const mix=(a,b,t)=>add(mul(a,sub([1n,1n],t)),mul(b,t));
+ const legal=w=>!S.forbidden.some(x=>w.includes(x));
+ function side(w,index){
