@@ -83,3 +83,30 @@ No interval registry, numerical-release source, or upstream changes.
 
 This does not formalize the remaining right attachment to alpha or prove
 that the current left reach is the component endpoint.
+
+## Completed successor replay
+
+The archive and independent scope summary cover all 16,900 geometries
+and 10,360,706 adopted rows without relying on the previous C++
+transfer partition. Rehydrate the per-scope raw summaries with
+archive-replay.py and check again against the pinned original mask.
+The 4.32.1 clean build and exact entry check are in verify-sharp.log;
+the row receipts use the already pinned 4.32.2 native Lean checker.
+Refer to the axiom logs and the certificate acceptance implication
+rather than interpreting the native process as a kernel reduction.
+
+Combined with the existing #53-to-right chain, the verified span is
+[g, 4.52074679392250] in M₃ intersect classical L, where
+
+    g = 3 + (1234 - 2 sqrt(10))/1677 + (-2131 + 6 sqrt(252590))/1379
+      = 4.3734732412620088787063342110683...
+
+This catches up to the current exact numerical left reach. It does not
+claim this is the component endpoint and does not change the verified
+right spectral reach.
+
+    (cd CHECKPOINT && sha256sum -c receipts-sha256.txt)
+    cat CHECKPOINT/receipts-part-* > all-scopes.jsonl
+    python3 CHECKPOINT/archive-replay.py unpack all-scopes.jsonl FRESH_LOGS
+    python3 CHECKPOINT/summarize.py FRESH_LOGS DATA/adopted.bin
+

@@ -1,0 +1,2 @@
+'Berstein.FixedExceptionSuffix.vertex_with_moves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.FixedExceptionSuffix.grouped_with_moves' depends on axioms: [propext, Classical.choice, Quot.sound]
