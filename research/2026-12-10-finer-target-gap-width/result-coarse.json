@@ -1,0 +1,61 @@
+{
+  "scale": 1000000000000000,
+  "begin": 4100000000000000,
+  "end": 4373473241262008,
+  "join_ceiling_or_window_end": 4373473241262009,
+  "mesh": 5000000,
+  "shard_bins": 80000,
+  "shards": 684,
+  "witnesses": 54694649,
+  "adjacent_bins_inequality": "strict",
+  "possible_gap_width_strictly_less_than": 10000000,
+  "ordered_witness_manifest_sha256": "ccc5bd7aa86976f7f401c66e1187a8f90b753df5a527fb1d635d7e010c5796db",
+  "manifest_group_size": 80,
+  "groups": [
+    {
+      "shard_begin": 0,
+      "shard_end_exclusive": 80,
+      "sha256": "5e92a193ccb1a708a5eca68c1fbf099d11e29124fedccdab01108bcb079248a9"
+    },
+    {
+      "shard_begin": 80,
+      "shard_end_exclusive": 160,
+      "sha256": "fce9c62da9201e07772c621fdee380bcfecae53364c66c4b709aed80ccf82444"
+    },
+    {
+      "shard_begin": 160,
+      "shard_end_exclusive": 240,
+      "sha256": "31d65002ecb9b81fce78d531caa2573ea56cc9b2f8f34eedc7e30dc3eeeb2595"
+    },
+    {
+      "shard_begin": 240,
+      "shard_end_exclusive": 320,
+      "sha256": "837f7f71f6c6e359b9be0c59950de6f27d5983410d337ff85d42cee27383624b"
+    },
+    {
+      "shard_begin": 320,
+      "shard_end_exclusive": 400,
+      "sha256": "f75f3ff0bccad7b65ad9a14a284ea3c58bc4acb96d15cda22f94b5dc4eb09e0f"
+    },
+    {
+      "shard_begin": 400,
+      "shard_end_exclusive": 480,
+      "sha256": "72c9897e9890b5a7619e00a50f19a42ed621d62053a0cdb105b6a7cd62e7ed85"
+    },
+    {
+      "shard_begin": 480,
+      "shard_end_exclusive": 560,
+      "sha256": "c2c5eb6777582fcb48249bd07392049273736b2e32bdee54b1beacd63cd94417"
+    },
+    {
+      "shard_begin": 560,
+      "shard_end_exclusive": 640,
+      "sha256": "824c3fe1ec3e3ec113585fb998ed7f1959d290a8627a36983cdb58956acc2280"
+    },
+    {
+      "shard_begin": 640,
+      "shard_end_exclusive": 684,
+      "sha256": "c0c1499ab9602bfd03ec8ca40aa9ad837d36fac347a2cc3e1b11f1826b1f1c6e"
+    }
+  ]
+}
