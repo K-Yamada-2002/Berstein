@@ -1,0 +1,5 @@
+{"file": "base18/candidate.dat", "states": 126, "partition_sizes": [58, 90, 98, 98], "quotient": 98}
+{"file": "charts/edge-context/candidate.dat", "states": 162, "partition_sizes": [58, 110, 130, 134, 134], "quotient": 134}
+{"file": "charts/short-deep/candidate.dat", "states": 88, "partition_sizes": [56, 60, 60], "quotient": 60}
+{"file": "charts/short-mid/candidate.dat", "states": 138, "partition_sizes": [58, 82, 90, 90], "quotient": 90}
+{"file": "charts/mid-r13/candidate.dat", "states": 188, "partition_sizes": [58, 118, 154, 164, 164], "quotient": 164}

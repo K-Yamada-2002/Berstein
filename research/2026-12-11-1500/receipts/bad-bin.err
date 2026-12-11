@@ -1,0 +1,1 @@
+audit-all-marks: audit-all-marks.cpp:45: int main(int, char**): Assertion `K*(lo-a)>I(idx)*(b-a)&&K*(hi-a)<I(idx+1)*(b-a)' failed.

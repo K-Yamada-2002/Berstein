@@ -1,0 +1,17 @@
+charts/edge-alternate/scope.time real 179.510 user 326.252 sys 5.781
+charts/edge-context/changed0.0.time real 252.491 user 241.308 sys 1.958
+charts/edge-context/changed0.1.time real 101.054 user 92.206 sys 1.135
+charts/edge-context/extended.time real 239.665 user 610.773 sys 12.291
+charts/edge-context/long-resume.time real 207.600 user 510.998 sys 12.069
+charts/edge-context/resume.time real 189.736 user 459.894 sys 10.070
+charts/edge-context/scope.time real 296.635 user 486.004 sys 7.150
+charts/edge-context/transfer.time real 18.401 user 14.698 sys 1.762
+charts/edge-long/scope.time real 159.181 user 262.184 sys 3.114
+charts/edge-long/transfer.time real 18.358 user 14.286 sys 2.073
+charts/mid-r13/scope.time real 159.121 user 259.986 sys 3.734
+charts/short-deep/changed0.0.time real 532.425 user 520.823 sys 1.422
+charts/short-deep/changed0.1.time real 604.572 user 593.738 sys 1.627
+charts/short-deep/scope.time real 232.387 user 388.122 sys 3.980
+charts/short-deep/transfer.time real 10.698 user 8.015 sys 1.257
+charts/short-mid-cap/scope.time real 171.400 user 306.626 sys 4.572
+charts/short-mid-quotient/scope.time real 194.647 user 359.688 sys 4.500

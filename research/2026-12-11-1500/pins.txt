@@ -1,0 +1,7 @@
+c5d06ee8d0832ca3a392e74629a6868790cf857969ddd679882526a40a24a5ef  scope.cpp
+9ac28cc8cd6075a99176952159bc4b163e680208d51daa3cad1c2d666e54e3d4  replay/research/2026-11-29-evening-palindrome/src/audit-closure.cpp
+cdce57b09bfd5e4884f0de1d71e8983c3e4c6da2a2db03f32542a869f6035679  replay/research/2026-12-06-r7-outward/src/directional-overlay.py
+5391d032387dc37b8c9b2390e5cb72b0b10a7730f482fd992483355263272d88  replay/research/2026-12-06-r7-outward/src/audit-outward.py
+1b93ce5f0731265de97ba5f868eef701a86b46a2499a927399fc0c305f7fe5f0  replay/research/2026-12-03-w13-closed/src/audit-split-physical.mjs
+8dea27712bc3dd9c07baef89af5f188ad163259ebf73734bb15a0f578cabc56e  replay/research/2026-12-07-r7-prefix20/src/project.py
+052cc9b118d65fa917d182b1e10898c8cd0b981a3acfb2ebd87f0d760455aa18  replay/research/2026-12-07-r7-prefix20/src/check-transfer.inc

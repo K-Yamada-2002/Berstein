@@ -1,0 +1,302 @@
+{
+  "edge-context": {
+    "entry-5.audit.json": {
+      "root_rows": 1,
+      "interval": [
+        "4373473/1000000",
+        "437347324127/100000000000"
+      ],
+      "exact": true,
+      "admissible_mask_bytes": 235986048,
+      "claimed_graft_join_exact": true
+    },
+    "deep-entry.audit.json": {
+      "root_rows": 1,
+      "interval": [
+        "4373472917116577/1000000000000000",
+        "437347324127/100000000000"
+      ],
+      "exact": true,
+      "admissible_mask_bytes": 235986048,
+      "claimed_graft_join_exact": true
+    },
+    "transfer.json": {
+      "unchanged_parent_rows": 6140255,
+      "changed_parent_rows": 251575,
+      "changed_parent_cells": 31178,
+      "verified_old_states": 126,
+      "new_states": 162,
+      "all_candidate_rows": 6391830,
+      "exact_partition": true
+    },
+    "fail-overlap.json": {
+      "projected_failure_rows": 8857,
+      "pending_failure_rows": 0,
+      "completed_failure_rows": 0,
+      "completed_scope_rows": 2829468
+    },
+    "changed0.receipt": {
+      "rows": 251575,
+      "counts": [
+        3612,
+        395
+      ],
+      "passed": false,
+      "failed_rows": 8857
+    },
+    "scope": {
+      "counts": {
+        "cells": 220000,
+        "atoms": 1702200,
+        "failed": 0,
+        "reopened": 0,
+        "witnesses": 1702200,
+        "queued_cells": 72168,
+        "seconds": 286.388
+      },
+      "extra": {
+        "reachable": 2081723,
+        "unset": 379523
+      },
+      "exit": 3,
+      "timing": "real 296.635 user 486.004 sys 7.150"
+    },
+    "resume": {
+      "counts": {
+        "cells": 420000,
+        "atoms": 2829468,
+        "failed": 0,
+        "reopened": 0,
+        "witnesses": 2829468,
+        "queued_cells": 39405,
+        "seconds": 173.148
+      },
+      "extra": {
+        "reachable": 3026691,
+        "unset": 197223
+      },
+      "exit": 3,
+      "timing": "real 189.736 user 459.894 sys 10.070"
+    },
+    "long-resume": {
+      "counts": {
+        "cells": 650000,
+        "atoms": 3676809,
+        "failed": 34400,
+        "reopened": 152488,
+        "witnesses": 3488733,
+        "queued_cells": 41883,
+        "seconds": 187.591
+      },
+      "extra": {
+        "reachable": 3275907,
+        "unset": 46800
+      },
+      "exit": 3,
+      "timing": "real 207.600 user 510.998 sys 12.069"
+    },
+    "extended": {
+      "counts": {
+        "cells": 820000,
+        "atoms": 3992082,
+        "failed": 122496,
+        "reopened": 700766,
+        "witnesses": 3165012,
+        "queued_cells": 185740,
+        "seconds": 219.475
+      },
+      "extra": {
+        "reachable": 2725488,
+        "unset": 235440
+      },
+      "exit": 3,
+      "timing": "real 239.665 user 610.773 sys 12.291"
+    }
+  },
+  "edge-long": {
+    "entry-5.audit.json": {
+      "root_rows": 1,
+      "interval": [
+        "10933683/2500000",
+        "437347324127/100000000000"
+      ],
+      "exact": true,
+      "admissible_mask_bytes": 247783552,
+      "claimed_graft_join_exact": true
+    },
+    "scope": {
+      "counts": {
+        "cells": 119000,
+        "atoms": 1044401,
+        "failed": 0,
+        "reopened": 0,
+        "witnesses": 1044401,
+        "queued_cells": 70971,
+        "seconds": 153.017
+      },
+      "extra": {},
+      "exit": 137,
+      "timing": "real 159.181 user 262.184 sys 3.114"
+    }
+  },
+  "mid-r13": {
+    "entry-5.audit.json": {
+      "root_rows": 1,
+      "interval": [
+        "437347/100000",
+        "437347324127/100000000000"
+      ],
+      "exact": true,
+      "admissible_mask_bytes": 317813248,
+      "claimed_graft_join_exact": true
+    },
+    "scope": {
+      "counts": {
+        "cells": 116000,
+        "atoms": 1024235,
+        "failed": 0,
+        "reopened": 0,
+        "witnesses": 1024235,
+        "queued_cells": 71634,
+        "seconds": 152.173
+      },
+      "extra": {},
+      "exit": 137,
+      "timing": "real 159.121 user 259.986 sys 3.734"
+    }
+  },
+  "short-deep": {
+    "entry-5.audit.json": {
+      "root_rows": 1,
+      "interval": [
+        "21867/5000",
+        "437347324127/100000000000"
+      ],
+      "exact": true,
+      "admissible_mask_bytes": 69634048,
+      "claimed_graft_join_exact": true
+    },
+    "deep-entry.audit.json": {
+      "root_rows": 1,
+      "interval": [
+        "87466921/20000000",
+        "437347324127/100000000000"
+      ],
+      "exact": true,
+      "admissible_mask_bytes": 69634048,
+      "claimed_graft_join_exact": true
+    },
+    "transfer.json": {
+      "unchanged_parent_rows": 1617368,
+      "changed_parent_rows": 1109915,
+      "changed_parent_cells": 128699,
+      "verified_old_states": 126,
+      "new_states": 88,
+      "all_candidate_rows": 2727283,
+      "exact_partition": true
+    },
+    "changed0.receipt": {
+      "rows": 1109915,
+      "counts": [
+        4875,
+        9782
+      ],
+      "passed": false,
+      "failed_rows": 55264
+    },
+    "scope": {
+      "counts": {
+        "cells": 180000,
+        "atoms": 1397411,
+        "failed": 7360,
+        "reopened": 5039,
+        "witnesses": 1384737,
+        "queued_cells": 56997,
+        "seconds": 227.479
+      },
+      "extra": {
+        "reachable": 1653695,
+        "unset": 276467
+      },
+      "exit": 3,
+      "timing": "real 232.387 user 388.122 sys 3.980"
+    }
+  },
+  "short-mid-cap": {
+    "entry.audit.json": {
+      "root_rows": 1,
+      "interval": [
+        "87468767/20000000",
+        "437347324127/100000000000"
+      ],
+      "exact": true,
+      "admissible_mask_bytes": 171243648,
+      "claimed_graft_join_exact": true
+    },
+    "scope": {
+      "counts": {
+        "cells": 140000,
+        "atoms": 1172132,
+        "failed": 679,
+        "reopened": 429,
+        "witnesses": 1171004,
+        "queued_cells": 67749,
+        "seconds": 164.315
+      },
+      "extra": {
+        "reachable": 1533279,
+        "unset": 363647
+      },
+      "exit": 3,
+      "timing": "real 171.400 user 306.626 sys 4.572"
+    }
+  },
+  "edge-alternate": {
+    "entry.audit.json": {
+      "root_rows": 1,
+      "interval": [
+        "4373472917116577/1000000000000000",
+        "437347324127/100000000000"
+      ],
+      "exact": true,
+      "admissible_mask_bytes": 235986048,
+      "claimed_graft_join_exact": true
+    },
+    "scope": {
+      "counts": {
+        "cells": 160000,
+        "atoms": 1313241,
+        "failed": 0,
+        "reopened": 0,
+        "witnesses": 1313241,
+        "queued_cells": 70480,
+        "seconds": 170.741
+      },
+      "extra": {
+        "reachable": 1693831,
+        "unset": 380590
+      },
+      "exit": 3,
+      "timing": "real 179.510 user 326.252 sys 5.781"
+    }
+  },
+  "short-mid-quotient": {
+    "scope": {
+      "counts": {
+        "cells": 180000,
+        "atoms": 1413594,
+        "failed": 913,
+        "reopened": 563,
+        "witnesses": 1412095,
+        "queued_cells": 61126,
+        "seconds": 190.031
+      },
+      "extra": {
+        "reachable": 1719151,
+        "unset": 308044
+      },
+      "exit": 3,
+      "timing": "real 194.647 user 359.688 sys 4.500"
+    }
+  }
+}
