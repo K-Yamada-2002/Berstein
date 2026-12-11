@@ -1,0 +1,161 @@
+--- scope.cpp
++++ scope-bit-menu.cpp
+@@ -1,3 +1,5 @@
++#include <map>
++#include <bit>
+ #include <ext/stdio_filebuf.h>
+ #include <memory>
+ #include <cstdio>
+@@ -288,7 +290,7 @@
+         require(0<=l&&l<left_count&&right_start<=r&&r<right_start+right_count,"move crosses orientation partition");
+         return l*right_count+r-right_start;
+     }
+-    std::vector<unsigned char> alive;
++    std::vector<bool> alive;
+     std::vector<Integer> knots;
+     std::vector<std::pair<int,int>> band_knots;
+     Counts counts;
+@@ -306,7 +308,9 @@
+     int failed_type=-1;
+     std::vector<long double> sample_cache;
+     std::vector<Range> normalized_bound, midpoint_bound;
+-    std::vector<std::vector<uint16_t>> legal_menu;
++    std::vector<std::vector<uint64_t>> legal_menu;
++    std::vector<int> menu_class;
++    int classes=0;
+     explicit Verifier(const std::string& input,const std::string& bits):data(read_input(input)) {
+         left_count=right_count=data.states;
+         if(const char* flag=std::getenv("LEFT_COUNT")){
+@@ -317,26 +321,42 @@
+                 require((i<left_count)==(q.state<left_count),"orientation partition not invariant");
+         }
+         for(auto& side:data.sides)prepare_differences(side);
+-        require(data.pairs.size()<=UINT16_MAX,"legal menu too large for packed index");
+-        legal_menu.resize(std::size_t(left_count)*right_count);
++        std::map<std::vector<uint8_t>,int> signatures;
++        menu_class.resize(data.states);
++        std::vector<int> representative;
++        for(int i=0;i<data.states;++i){
++            std::vector<uint8_t> row;
++            for(const auto& t:data.sides[i].transitions)
++                row.push_back(t.state<0?0:t.spine?2:1);
++            auto [j,novel]=signatures.emplace(std::move(row),representative.size());
++            if(novel)representative.push_back(i);
++            menu_class[i]=j->second;
++        }
++        classes=representative.size();
++        legal_menu.resize(std::size_t(classes)*classes);
+         for(std::size_t g=0;g<legal_menu.size();++g) {
+-            const auto& l=data.sides[left_index(g)];
+-            const auto& r=data.sides[right_index(g)];
+-            auto& q=legal_menu[g];
++            const auto& l=data.sides[representative[g/classes]];
++            const auto& r=data.sides[representative[g%classes]];
++            auto& q=legal_menu[g];q.resize((data.pairs.size()+63)/64);
+             for(std::size_t p=0;p<data.pairs.size();++p){
+                 const auto move=data.pairs[p];
+                 const auto& x=l.transitions[move.left];
+                 const auto& y=r.transitions[move.right];
+-                if(x.state>=0&&y.state>=0&&(!move.spine||(x.spine&&y.spine)))q.push_back(p);
++                if(x.state>=0&&y.state>=0&&(!move.spine||(x.spine&&y.spine)))q[p/64]|=uint64_t(1)<<(p%64);
+             }
+         }
++        std::cerr<<"shared menu classes="<<classes<<" side states="<<data.states<<'\n';
+         const std::size_t size=std::size_t(left_count)*right_count*data.bins()*data.types;
+         std::ifstream binary(bits,std::ios::binary);require(bool(binary),"cannot open adopted table");
+         alive.resize(size);
+-        binary.read(reinterpret_cast<char*>(alive.data()),static_cast<std::streamsize>(size));
+-        require(binary.gcount()==static_cast<std::streamsize>(size),"adopted table size mismatch");
+-        char extra;require(!binary.get(extra),"adopted table contains trailing bytes");
+-        for(auto value:alive)require(value==0 || value==1,"adopted table is not Boolean");
++        std::vector<char> block(1<<20);
++        for(size_t k=0;k<size;k+=block.size()){
++            const auto n=std::min(block.size(),size-k);
++            binary.read(block.data(),n);
++            require(bool(binary),"adopted table size mismatch");
++            for(size_t i=0;i<n;++i){require(block[i]==0||block[i]==1,"adopted table is not Boolean");alive[k+i]=block[i];}
++        }
++        require(binary.peek()==EOF,"adopted table contains trailing bytes");
+         require(std::count(alive.begin(),alive.end(),1)>0,"empty adopted table");
+         for(auto band:data.bands) {knots.push_back(band.lower);knots.push_back(band.upper);}
+         std::sort(knots.begin(),knots.end());knots.erase(std::unique(knots.begin(),knots.end()),knots.end());
+@@ -479,7 +499,9 @@
+         const auto& left=data.sides[left_index(geometry)];
+         const auto& right=data.sides[right_index(geometry)];
+         std::vector<ActivePair> active;
+-        for(uint16_t key:legal_menu[geometry]){
++        const auto& menu=legal_menu[menu_class[left_index(geometry)]*classes+menu_class[right_index(geometry)]];
++        for(size_t pack=0;pack<menu.size();++pack)for(uint64_t bits=menu[pack];bits;bits&=bits-1){
++            const size_t key=64*pack+std::countr_zero(bits);
+             const auto p=data.pairs[key];
+             const auto& x=left.transitions[p.left];
+             const auto& y=right.transitions[p.right];
+@@ -883,7 +905,7 @@
+   audit::require(!cell_inverse || lazy_inverse,"cell inverse requires lazy inverse");
+   struct Rev { uint32_t parent, prev; };
+   std::vector<uint32_t> rev_heads(cell_inverse?N/T:0,0);
+-  std::vector<Rev> rev{{0,0}};
++  std::deque<Rev> rev{{0,0}};
+   auto index_witness=[&](uint32_t a,const W& d) {
+     if(!cell_inverse)return;
+     size_t previous=N/T;
+@@ -895,11 +917,12 @@
+       rev.push_back({a,rev_heads[c]});rev_heads[c]=uint32_t(rev.size()-1);
+     }
+   };
+-  auto add=[&](size_t a){
++  const bool eager_reopen=std::getenv("SCOPE_REOPEN_FIRST")!=nullptr;
++  auto add=[&](size_t a,bool reopen=false){
+     if(!v.alive[a]||done[a])return;
+     auto c=a/T;pending[a]=1;
+     if(live_preference)prefer_atom(a);
+-    if(!queued[c]){queued[c]=1;todo.push_back(c);}
++    if(!queued[c]){queued[c]=1;if(reopen&&eager_reopen)todo.push_front(c);else todo.push_back(c);}
+   };
+   for(size_t a=0;a<N;++a){
+     audit::require(root[a]<=1,"bad demand atom");
+@@ -952,7 +975,7 @@
+     todo.clear();std::fill(queued.begin(),queued.end(),0);
+     auto nt=read_int(in);audit::require(nt<=N/T,"bad queue size");
+     for(size_t i=0;i<nt;i++){auto c=read_int(in);audit::require(c<N/T&&!queued[c],"bad queued cell");queued[c]=1;todo.push_back(c);}
+-    auto m=read_int(in);audit::require(m<=N,"bad witness count");
++    auto m=read_int(in);audit::require(m<=N,"bad witness count");children.reserve(m + m/8 + 1);
+     for(size_t i=0;i<m;i++){
+       auto a=read_int(in),d=read_int(in);
+       audit::require(a<N&&done[a]&&d>0&&d<=N&&!children.count(a),"bad checkpoint witness");
+@@ -983,7 +1006,7 @@
+     }else plain.open(fn,std::ios::binary);
+     std::ostream out(zipped?static_cast<std::streambuf*>(pipebuf.get()):plain.rdbuf());
+     write_int(out,0x53434f5045303031ull);write_int(out,N);write_int(out,T);
+-    out.write(reinterpret_cast<const char*>(v.alive.data()),v.alive.size());
++    write_packed(out,v.alive);
+     write_packed(out,pending);write_packed(out,done);
+     write_int(out,roots.size());for(auto a:roots)write_int(out,a);
+     for(auto v:{checks,atomchecks,failures,reopened})write_int(out,v);
+@@ -1065,7 +1088,7 @@
+         std::sort(reuse.begin(),reuse.end());
+         reuse.erase(std::unique(reuse.begin(),reuse.end()),reuse.end());
+         for(auto p:reuse)if(done[p]){
+-          done[p]=0;solved_prefer(p,false);children.erase(p);reopened++;add(p);
++          done[p]=0;solved_prefer(p,false);children.erase(p);reopened++;add(p,true);
+         }
+       }else{
+       auto it=dependents.find(a);
+@@ -1077,7 +1100,7 @@
+        for(auto p:it->second)if(done[p]){
+         auto j=children.find(p);audit::require(j!=children.end(),"missing witness");
+         if(std::binary_search(j->second.begin(),j->second.end(),a)){
+-          done[p]=0;solved_prefer(p,false);children.erase(j);reopened++;add(p);
++          done[p]=0;solved_prefer(p,false);children.erase(j);reopened++;add(p,true);
+         }
+        }
+        dependents.erase(it);
+@@ -1115,7 +1138,7 @@
+   std::cout<<"{\"reachable\":"<<reach.size()<<",\"unset\":"<<unset<<"}"<<std::endl;
+   const auto filename=std::string(argv[5]);
+   if(unset){
+-    std::ofstream out(filename+".partial",std::ios::binary);out.write(reinterpret_cast<const char*>(v.alive.data()),N);
++    std::ofstream out(filename+".partial",std::ios::binary);write_packed(out,v.alive);
+     audit::require(bool(out),"failed snapshot");return 3;
+   }
+   std::ofstream out(filename,std::ios::binary);out.write(reinterpret_cast<const char*>(used.data()),N);

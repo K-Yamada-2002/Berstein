@@ -1,0 +1,12 @@
+{"removed": 0, "failed": false, "seconds": 17.61}
+{"removed": 22, "failed": true, "seconds": 16.106}
+{"removed": 11, "failed": false, "seconds": 15.608}
+{"removed": 11, "failed": true, "seconds": 15.395}
+{"removed": 6, "failed": true, "seconds": 14.637}
+{"removed": 3, "failed": false, "seconds": 15.018}
+{"removed": 3, "failed": true, "seconds": 18.374}
+{"removed": 2, "failed": true, "seconds": 16.095}
+{"removed": 1, "failed": true, "seconds": 16.464}
+{"removed": 1, "failed": true, "seconds": 15.773}
+{"removed": 0, "failed": false, "seconds": 16.845}
+{"target": [5626, -88, 6], "minimal_deletion_set": [[5687, -83, 9]], "verified_stock": true, "minimality": "one restoration at a time; not minimum cardinality"}

@@ -1,0 +1,341 @@
+{
+  "scopes": [
+    {
+      "chart": "edge-context",
+      "stage": "resume22",
+      "exit": "137",
+      "tail": [
+        {
+          "cells": 1045000,
+          "atoms": 4739873,
+          "failed": 421516,
+          "reopened": 1982399,
+          "witnesses": 2325998,
+          "queued_cells": 331094
+        },
+        {
+          "cells": 1046000,
+          "atoms": 4744064,
+          "failed": 423655,
+          "reopened": 1988881,
+          "witnesses": 2321532,
+          "queued_cells": 331412
+        },
+        {
+          "cells": 1047000,
+          "atoms": 4748228,
+          "failed": 425509,
+          "reopened": 1995887,
+          "witnesses": 2316813,
+          "queued_cells": 331938
+        }
+      ],
+      "reach": null,
+      "time": [
+        "real 824.957 user 1436.691 sys 9.678"
+      ],
+      "start": "2026-12-11T13:07:13Z",
+      "end": "2026-12-11T13:20:58Z"
+    },
+    {
+      "chart": "edge-alternate",
+      "stage": "resume22.stage1",
+      "exit": "137",
+      "tail": [
+        {
+          "cells": 534000,
+          "atoms": 3400562,
+          "failed": 1252,
+          "reopened": 1432,
+          "witnesses": 3397789,
+          "queued_cells": 8268
+        },
+        {
+          "cells": 535000,
+          "atoms": 3405551,
+          "failed": 1306,
+          "reopened": 1507,
+          "witnesses": 3402649,
+          "queued_cells": 7906
+        },
+        {
+          "cells": 536000,
+          "atoms": 3409995,
+          "failed": 1502,
+          "reopened": 1708,
+          "witnesses": 3406680,
+          "queued_cells": 7588
+        }
+      ],
+      "reach": null,
+      "time": [
+        "real 682.065 user 862.910 sys 8.264"
+      ],
+      "start": "2026-12-11T13:11:39Z",
+      "end": "2026-12-11T13:23:01Z"
+    },
+    {
+      "chart": "edge-alternate",
+      "stage": "resume22.shared-failed",
+      "exit": "137",
+      "tail": [],
+      "reach": null,
+      "time": [
+        "real 26.459 user 10.074 sys 3.236"
+      ],
+      "start": "2026-12-11T13:24:38Z",
+      "end": "2026-12-11T13:25:05Z"
+    },
+    {
+      "chart": "edge-alternate",
+      "stage": "resume22",
+      "exit": "3",
+      "tail": [
+        {
+          "cells": 760000,
+          "atoms": 3814848,
+          "failed": 87269,
+          "reopened": 523930,
+          "witnesses": 3200619,
+          "queued_cells": 152601
+        },
+        {
+          "cells": 760000,
+          "atoms": 3814848,
+          "failed": 87269,
+          "reopened": 523930,
+          "witnesses": 3200619,
+          "queued_cells": 152601
+        },
+        {
+          "reachable": 2814035,
+          "unset": 191895
+        }
+      ],
+      "reach": {
+        "reachable": 2814035,
+        "unset": 191895
+      },
+      "time": [
+        "real 617.042 user 940.196 sys 22.162"
+      ],
+      "start": "2026-12-11T13:26:06Z",
+      "end": "2026-12-11T13:36:23Z"
+    },
+    {
+      "chart": "q-and",
+      "stage": "scope",
+      "exit": "1",
+      "tail": [
+        {
+          "cells": 1,
+          "atoms": 2,
+          "failed": 1,
+          "reopened": 0,
+          "witnesses": 0,
+          "queued_cells": 0
+        }
+      ],
+      "reach": null,
+      "time": [
+        "real 2.025 user 1.646 sys 0.329"
+      ],
+      "start": "2026-12-11T13:07:57Z",
+      "end": "2026-12-11T13:07:59Z"
+    },
+    {
+      "chart": "q-majority",
+      "stage": "scope",
+      "exit": "1",
+      "tail": [
+        {
+          "cells": 6,
+          "atoms": 34,
+          "failed": 5,
+          "reopened": 2,
+          "witnesses": 26,
+          "queued_cells": 34
+        }
+      ],
+      "reach": null,
+      "time": [
+        "real 1.735 user 1.447 sys 0.272"
+      ],
+      "start": "2026-12-11T13:07:57Z",
+      "end": "2026-12-11T13:07:59Z"
+    },
+    {
+      "chart": "q-or",
+      "stage": "scope",
+      "exit": "3",
+      "tail": [
+        {
+          "cells": 550000,
+          "atoms": 2751089,
+          "failed": 117258,
+          "reopened": 642994,
+          "witnesses": 1986594,
+          "queued_cells": 159650
+        },
+        {
+          "cells": 550000,
+          "atoms": 2751089,
+          "failed": 117258,
+          "reopened": 642994,
+          "witnesses": 1986594,
+          "queued_cells": 159650
+        },
+        {
+          "reachable": 1835760,
+          "unset": 249906
+        }
+      ],
+      "reach": {
+        "reachable": 1835760,
+        "unset": 249906
+      },
+      "time": [
+        "real 1329.474 user 1602.135 sys 10.497"
+      ],
+      "start": "2026-12-11T13:08:23Z",
+      "end": "2026-12-11T13:30:33Z"
+    },
+    {
+      "chart": "rare-predecessor",
+      "stage": "scope",
+      "exit": "3",
+      "tail": [
+        {
+          "cells": 210000,
+          "atoms": 1663292,
+          "failed": 0,
+          "reopened": 0,
+          "witnesses": 1663292,
+          "queued_cells": 75377
+        },
+        {
+          "cells": 210000,
+          "atoms": 1663292,
+          "failed": 0,
+          "reopened": 0,
+          "witnesses": 1663292,
+          "queued_cells": 75377
+        },
+        {
+          "reachable": 2062875,
+          "unset": 399583
+        }
+      ],
+      "reach": {
+        "reachable": 2062875,
+        "unset": 399583
+      },
+      "time": [
+        "real 430.509 user 481.885 sys 5.828"
+      ],
+      "start": "",
+      "end": ""
+    },
+    {
+      "chart": "rare-predecessor",
+      "stage": "resume22",
+      "exit": "3",
+      "tail": [
+        {
+          "cells": 365000,
+          "atoms": 2550209,
+          "failed": 0,
+          "reopened": 0,
+          "witnesses": 2550209,
+          "queued_cells": 53825
+        },
+        {
+          "cells": 365000,
+          "atoms": 2550209,
+          "failed": 0,
+          "reopened": 0,
+          "witnesses": 2550209,
+          "queued_cells": 53825
+        },
+        {
+          "reachable": 2820763,
+          "unset": 270554
+        }
+      ],
+      "reach": {
+        "reachable": 2820763,
+        "unset": 270554
+      },
+      "time": [
+        "real 231.742 user 395.642 sys 13.968"
+      ],
+      "start": "2026-12-11T13:31:55Z",
+      "end": "2026-12-11T13:35:47Z"
+    }
+  ],
+  "first_alternate_stock": [
+    {
+      "passed": false,
+      "geometry_range": [
+        5626,
+        5627
+      ],
+      "adopted_rows": 1,
+      "adopted_cells": 1,
+      "child_vertices": 1181,
+      "endpoint_tests": 812263,
+      "pair_tests": 557641,
+      "certified_unions": 1149,
+      "failed_cells": 1
+    }
+  ],
+  "alt_single_restoration": [
+    {
+      "passed": true,
+      "geometry_range": [
+        5626,
+        5627
+      ],
+      "adopted_rows": 1,
+      "adopted_cells": 1,
+      "child_vertices": 1181,
+      "endpoint_tests": 12688,
+      "pair_tests": 401,
+      "certified_unions": 428,
+      "failed_cells": 0
+    }
+  ],
+  "alt_wide": [
+    {
+      "passed": false,
+      "geometry_range": [
+        5626,
+        5627
+      ],
+      "adopted_rows": 1,
+      "adopted_cells": 1,
+      "child_vertices": 1660,
+      "endpoint_tests": 1610238,
+      "pair_tests": 1087431,
+      "certified_unions": 1634,
+      "failed_cells": 1
+    }
+  ],
+  "alt_depth": [
+    {
+      "passed": false,
+      "geometry_range": [
+        5626,
+        5627
+      ],
+      "adopted_rows": 1,
+      "adopted_cells": 1,
+      "child_vertices": 3961,
+      "endpoint_tests": 9168912,
+      "pair_tests": 5828282,
+      "certified_unions": 3919,
+      "failed_cells": 1
+    }
+  ],
+  "cutoff": "2026-12-11T13:36:30Z"
+}

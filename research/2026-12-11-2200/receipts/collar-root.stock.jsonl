@@ -1,0 +1,7 @@
+{"geometry_finished":10,"rows":20,"vertices":370,"pair_tests":9299,"failures":1,"seconds":0.00330074}
+{"geometry_finished":21,"rows":20,"vertices":370,"pair_tests":9299,"failures":1,"seconds":0.00342807}
+{"geometry_finished":32,"rows":20,"vertices":370,"pair_tests":9299,"failures":1,"seconds":0.00350158}
+{"geometry_finished":43,"rows":20,"vertices":370,"pair_tests":9299,"failures":1,"seconds":0.00357412}
+{"geometry_finished":54,"rows":20,"vertices":370,"pair_tests":9299,"failures":1,"seconds":0.00364668}
+{"geometry_finished":63,"rows":20,"vertices":370,"pair_tests":9299,"failures":1,"seconds":0.00370599}
+{"passed":false,"geometry_range":[0,64],"adopted_rows":20,"adopted_cells":2,"child_vertices":370,"endpoint_tests":18128,"pair_tests":9299,"certified_unions":198,"failed_cells":1}

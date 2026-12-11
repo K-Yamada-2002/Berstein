@@ -1,0 +1,4 @@
+{"round": 1, "removed": 23397, "remaining": 314523, "cells": 10560, "elapsed_seconds": 31.367}
+{"round": 2, "removed": 30215, "remaining": 284308, "cells": 10560, "elapsed_seconds": 80.457}
+{"round": 3, "removed": 36766, "remaining": 247542, "cells": 10560, "elapsed_seconds": 274.338}
+{"round": 4, "removed": 59704, "remaining": 187838, "cells": 10560, "elapsed_seconds": 748.323}

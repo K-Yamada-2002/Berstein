@@ -1,0 +1,32 @@
+[
+  {
+    "target": "837/200",
+    "points_in_fully_excluded_binary_bins": 184,
+    "total_points": 184
+  },
+  {
+    "target": "839/200",
+    "points_in_fully_excluded_binary_bins": 179,
+    "total_points": 256
+  },
+  {
+    "target": "1681/400",
+    "points_in_fully_excluded_binary_bins": 256,
+    "total_points": 256
+  },
+  {
+    "target": "841/200",
+    "points_in_fully_excluded_binary_bins": 142,
+    "total_points": 142
+  },
+  {
+    "target": "421/100",
+    "points_in_fully_excluded_binary_bins": 0,
+    "total_points": 176
+  },
+  {
+    "target": "843/200",
+    "points_in_fully_excluded_binary_bins": 16,
+    "total_points": 157
+  }
+]
