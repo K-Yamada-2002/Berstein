@@ -1,0 +1,23 @@
+Lean (version 4.32.1, x86_64-unknown-linux-gnu, commit f054605aea4b840552cca2e725580bffd1e1b704, Release)
+'Berstein.RightAnnulusWindow.five_period_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulusWindow.signed_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulusWindow.match_prefixes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulusWindow.all_periods_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulusWindow.reference_avoids' depends on axioms: [propext, Quot.sound]
+'Berstein.RightAnnulusWindow.template_collar_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulusWindow.reference_collar_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulusWindow.template_height_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+annulus reference 1: 45 roots, 1272 pointed trees
+annulus reference 2: 45 roots, 1632 pointed trees
+annulus reference 3: 45 roots, 1992 pointed trees
+annulus reference 4: 45 roots, 2352 pointed trees
+annulus reference 5: 45 roots, 2712 pointed trees
+removed required window rejected
+
+Regression after generalization:
+'Berstein.RightProtectedSplice.both_of_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightProtectedSplice.both_of_collar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightFixedJoined.span_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+all 93 checked entry roots linked to kernel-checked noncentral guards
+93 physical roots, 186 collars, 2449 selected type instances, and finite entry cover accepted
+entry row 920612 erasure and wrong collar rejected

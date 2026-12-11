@@ -18,8 +18,17 @@ private theorem center_eq (u v : Nat → PartialQuotient) :
 /-- A fixed-collar witness has a real ternary two-sided maximum and a
 constructive one-sided Perron limsup at the same value. The splice uses
 larger copied blocks, not an unproved equivalence of interiors. -/
-theorem both_of_collar (l r : List Nat) (c : ℚ) (xs : List (Int × String))
-    (pass : checkAll (mkProfile l r c) xs = true)
+def CollarBound (l r : List Nat) (c : ℚ) : Prop :=
+  ∀ u v : Nat → PartialQuotient,
+    (∀ i, (u i).val ≤ 3) → (∀ i, (v i).val ≤ 3) →
+    (pref u l.length).map Subtype.val = l → (pref v r.length).map Subtype.val = r →
+    (∀ k, Avoids (mkProfile l r c) (((pref u k).map Subtype.val).drop (l.length-4))) →
+    (∀ k, Avoids (mkProfile l r c) (((pref v k).map Subtype.val).drop (r.length-4))) →
+    ∀ j : Int, j ≠ 0 →
+      (((rooted u v j).val : ℝ) + value 0 (outwardLeft (rooted u v) j) +
+        value 0 (outwardRight (rooted u v) j)) ≤ (c : ℝ)
+
+theorem both_of_guard (l r : List Nat) (c : ℚ) (bound : CollarBound l r c)
     (u v : Nat → PartialQuotient) (hu : ∀ i, (u i).val ≤ 3) (hv : ∀ i, (v i).val ≤ 3)
     (hl : (pref u l.length).map Subtype.val = l) (hr : (pref v r.length).map Subtype.val = r)
     (lu : ∀ k, Avoids (mkProfile l r c) (((pref u k).map Subtype.val).drop (l.length-4)))
@@ -32,8 +41,7 @@ theorem both_of_collar (l r : List Nat) (c : ℚ) (xs : List (Int × String))
   have hS := rooted_digits u v hu hv
   have peak (j : Int) (hj : j ≠ 0) :
       ((S j).val : ℝ) + value 0 (outwardLeft S j) + value 0 (outwardRight S j) ≤ (c : ℝ) :=
-    all_noncentral l r c xs pass S hS (rooted_fixed (mkProfile l r c) u v hl hr)
-      (from_arm_collars l r c u v lu lv) j hj
+    bound u v hu hv hl hr lu lv j hj
   have LE (j : Int) : leftDigits S j = outwardLeft S j := by
     funext i; unfold leftDigits outwardLeft; congr 1; omega
   have RE (j : Int) : rightDigits S j = outwardRight S j := by
@@ -84,11 +92,10 @@ theorem both_of_collar (l r : List Nat) (c : ℚ) (xs : List (Int × String))
         rw [unchanged_head u l.length _ (by unfold radius; dsimp [C]; omega),hl]
       have Vr : (pref V r.length).map Subtype.val = r := by
         rw [unchanged_head v r.length _ (by unfold radius; dsimp [C]; omega),hr]
-      have P := all_noncentral l r c xs pass a (rooted_digits U V hU hV)
-        (rooted_fixed (mkProfile l r c) U V Ul Vr)
-        (from_arm_collars l r c U V
+      have P := bound U V hU hV Ul Vr
           (padAt_legal l r c u (l.length-4) (radius C k) lu)
-          (padAt_legal l r c v (r.length-4) (radius C k) lv)) j jq
+          (padAt_legal l r c v (r.length-4) (radius C k) lv) j jq
+      change (((a j).val : ℝ) + value 0 (outwardLeft a j) + value 0 (outwardRight a j)) ≤ _ at P
       have m := matches_ref C u v n R hn
       have h := (abs_le.mp (oneSidedHeight_cmp z n R _ _ _ rN m.1 m.2.1 m.2.2)).2
       change oneSidedHeight z n -
@@ -108,5 +115,24 @@ theorem both_of_collar (l r : List Nat) (c : ℚ) (xs : List (Int × String))
     change _ ≤ oneSidedHeight z (mark C k) - ((3 : ℝ)+value 0 u+value 0 v) at h
     exact ⟨mark C k,kn.trans km,by linarith⟩
 
+theorem fixed_collar_bound (l r : List Nat) (c : ℚ) (xs : List (Int × String))
+    (pass : checkAll (mkProfile l r c) xs = true) : CollarBound l r c := by
+  intro u v hu hv hl hr lu lv j hj
+  exact all_noncentral l r c xs pass (rooted u v) (rooted_digits u v hu hv)
+    (rooted_fixed (mkProfile l r c) u v hl hr) (from_arm_collars l r c u v lu lv) j hj
+
+theorem both_of_collar (l r : List Nat) (c : ℚ) (xs : List (Int × String))
+    (pass : checkAll (mkProfile l r c) xs = true)
+    (u v : Nat → PartialQuotient) (hu : ∀ i, (u i).val ≤ 3) (hv : ∀ i, (v i).val ≤ 3)
+    (hl : (pref u l.length).map Subtype.val = l) (hr : (pref v r.length).map Subtype.val = r)
+    (lu : ∀ k, Avoids (mkProfile l r c) (((pref u k).map Subtype.val).drop (l.length-4)))
+    (lv : ∀ k, Avoids (mkProfile l r c) (((pref v k).map Subtype.val).drop (r.length-4)))
+    {t : ℝ} (ct : (c : ℝ) ≤ t) (ht : 2 < t)
+    (center : (3 : ℝ) + value 0 u + value 0 v = t) :
+    (∃ s : BiSequence, (∀ j, (s j).val ≤ 3) ∧ BddAbove (Set.range (localValue s)) ∧
+        t = markovValue s) ∧ t ∈ Berstein.Perron.classicalSpectrum :=
+  both_of_guard l r c (fixed_collar_bound l r c xs pass) u v hu hv hl hr lu lv ct ht center
+
+#print axioms both_of_guard
 #print axioms both_of_collar
 end Berstein.RightProtectedSplice
