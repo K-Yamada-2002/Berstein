@@ -28,20 +28,21 @@ def CollarBound (l r : List Nat) (c : ℚ) : Prop :=
       (((rooted u v j).val : ℝ) + value 0 (outwardLeft (rooted u v) j) +
         value 0 (outwardRight (rooted u v) j)) ≤ (c : ℝ)
 
-theorem both_of_guard (l r : List Nat) (c : ℚ) (bound : CollarBound l r c)
-    (u v : Nat → PartialQuotient) (hu : ∀ i, (u i).val ≤ 3) (hv : ∀ i, (v i).val ≤ 3)
-    (hl : (pref u l.length).map Subtype.val = l) (hr : (pref v r.length).map Subtype.val = r)
-    (lu : ∀ k, Avoids (mkProfile l r c) (((pref u k).map Subtype.val).drop (l.length-4)))
-    (lv : ∀ k, Avoids (mkProfile l r c) (((pref v k).map Subtype.val).drop (r.length-4)))
-    {t : ℝ} (ct : (c : ℝ) ≤ t) (ht : 2 < t)
-    (center : (3 : ℝ) + value 0 u + value 0 v = t) :
+theorem both_of_padding (C : Nat) (u v : Nat → PartialQuotient)
+    (hu : ∀ i, (u i).val ≤ 3) (hv : ∀ i, (v i).val ≤ 3)
+    {t : ℝ} (ht : 2 < t)
+    (center : (3 : ℝ) + value 0 u + value 0 v = t)
+    (peak : ∀ j : Int, j ≠ 0 →
+      ((rooted u v j).val : ℝ) + value 0 (outwardLeft (rooted u v) j) +
+        value 0 (outwardRight (rooted u v) j) ≤ t)
+    (refPeak : ∀ k : Nat, let N := radius C k; ∀ j : Int, j ≠ 0 →
+      ((rooted (padAt u N) (padAt v N) j).val : ℝ) +
+        value 0 (outwardLeft (rooted (padAt u N) (padAt v N)) j) +
+        value 0 (outwardRight (rooted (padAt u N) (padAt v N)) j) ≤ t) :
     (∃ s : BiSequence, (∀ j, (s j).val ≤ 3) ∧ BddAbove (Set.range (localValue s)) ∧
         t = markovValue s) ∧ t ∈ Berstein.Perron.classicalSpectrum := by
-  let S := Berstein.ProtectedRightGuard.rooted u v
+  let S := rooted u v
   have hS := rooted_digits u v hu hv
-  have peak (j : Int) (hj : j ≠ 0) :
-      ((S j).val : ℝ) + value 0 (outwardLeft S j) + value 0 (outwardRight S j) ≤ (c : ℝ) :=
-    bound u v hu hv hl hr lu lv j hj
   have LE (j : Int) : leftDigits S j = outwardLeft S j := by
     funext i; unfold leftDigits outwardLeft; congr 1; omega
   have RE (j : Int) : rightDigits S j = outwardRight S j := by
@@ -53,12 +54,11 @@ theorem both_of_guard (l r : List Nat) (c : ℚ) (bound : CollarBound l r c)
     by_cases H : j = 0
     · simp [H]
     rw [sc,localValue,LE,RE]
-    exact (peak j H).trans ct
+    exact peak j H
   refine ⟨⟨S, hS, ⟨localValue S 0, ?_⟩, sc.symm.trans (markovValue_eq_of_dominant S 0 dominant).symm⟩, ?_⟩
   · rintro x ⟨j,rfl⟩
     exact dominant j
   apply Berstein.Perron.perron_gt_two_subset_classical ht
-  let C := max l.length r.length
   let z := splice C u v
   have hz := splice_digits C u v hu hv
   have hi : atTop.IsBoundedUnder (· ≤ ·) (oneSidedHeight z) :=
@@ -83,18 +83,8 @@ theorem both_of_guard (l r : List Nat) (c : ℚ) (bound : CollarBound l r c)
       have h := (abs_le.mp (oneSidedHeight_cmp z n R u v three rN m.1 m.2.1 m.2.2)).2
       change oneSidedHeight z n - ((3 : ℝ)+value 0 u+value 0 v) ≤ _ at h
       linarith
-    · let U := padAt u (radius C k)
-      let V := padAt v (radius C k)
-      let a := ref C u v k
-      have hU := padAt_digits u hu (radius C k)
-      have hV := padAt_digits v hv (radius C k)
-      have Ul : (pref U l.length).map Subtype.val = l := by
-        rw [unchanged_head u l.length _ (by unfold radius; dsimp [C]; omega),hl]
-      have Vr : (pref V r.length).map Subtype.val = r := by
-        rw [unchanged_head v r.length _ (by unfold radius; dsimp [C]; omega),hr]
-      have P := bound U V hU hV Ul Vr
-          (padAt_legal l r c u (l.length-4) (radius C k) lu)
-          (padAt_legal l r c v (r.length-4) (radius C k) lv) j jq
+    · let a := ref C u v k
+      have P := refPeak k j jq
       change (((a j).val : ℝ) + value 0 (outwardLeft a j) + value 0 (outwardRight a j)) ≤ _ at P
       have m := matches_ref C u v n R hn
       have h := (abs_le.mp (oneSidedHeight_cmp z n R _ _ _ rN m.1 m.2.1 m.2.2)).2
@@ -115,6 +105,33 @@ theorem both_of_guard (l r : List Nat) (c : ℚ) (bound : CollarBound l r c)
     change _ ≤ oneSidedHeight z (mark C k) - ((3 : ℝ)+value 0 u+value 0 v) at h
     exact ⟨mark C k,kn.trans km,by linarith⟩
 
+theorem both_of_guard (l r : List Nat) (c : ℚ) (bound : CollarBound l r c)
+    (u v : Nat → PartialQuotient) (hu : ∀ i, (u i).val ≤ 3) (hv : ∀ i, (v i).val ≤ 3)
+    (hl : (pref u l.length).map Subtype.val = l) (hr : (pref v r.length).map Subtype.val = r)
+    (lu : ∀ k, Avoids (mkProfile l r c) (((pref u k).map Subtype.val).drop (l.length-4)))
+    (lv : ∀ k, Avoids (mkProfile l r c) (((pref v k).map Subtype.val).drop (r.length-4)))
+    {t : ℝ} (ct : (c : ℝ) ≤ t) (ht : 2 < t)
+    (center : (3 : ℝ) + value 0 u + value 0 v = t) :
+    (∃ s : BiSequence, (∀ j, (s j).val ≤ 3) ∧ BddAbove (Set.range (localValue s)) ∧
+        t = markovValue s) ∧ t ∈ Berstein.Perron.classicalSpectrum := by
+  let C := max l.length r.length
+  apply both_of_padding C u v hu hv ht center
+  · intro j hj
+    exact (bound u v hu hv hl hr lu lv j hj).trans ct
+  · intro k
+    dsimp only
+    intro j hj
+    let N := radius C k
+    have hn : C ≤ N := by unfold N radius; omega
+    have ul : (pref (padAt u N) l.length).map Subtype.val = l := by
+      rw [unchanged_head _ _ _ (by dsimp [C] at hn; omega),hl]
+    have vr : (pref (padAt v N) r.length).map Subtype.val = r := by
+      rw [unchanged_head _ _ _ (by dsimp [C] at hn; omega),hr]
+    change ((rooted (padAt u N) (padAt v N) j).val : ℝ) + _ + _ ≤ t
+    exact (bound _ _ (padAt_digits u hu N) (padAt_digits v hv N) ul vr
+      (padAt_legal l r c u (l.length-4) N lu)
+      (padAt_legal l r c v (r.length-4) N lv) j hj).trans ct
+
 theorem fixed_collar_bound (l r : List Nat) (c : ℚ) (xs : List (Int × String))
     (pass : checkAll (mkProfile l r c) xs = true) : CollarBound l r c := by
   intro u v hu hv hl hr lu lv j hj
@@ -133,6 +150,7 @@ theorem both_of_collar (l r : List Nat) (c : ℚ) (xs : List (Int × String))
         t = markovValue s) ∧ t ∈ Berstein.Perron.classicalSpectrum :=
   both_of_guard l r c (fixed_collar_bound l r c xs pass) u v hu hv hl hr lu lv ct ht center
 
+#print axioms both_of_padding
 #print axioms both_of_guard
 #print axioms both_of_collar
 end Berstein.RightProtectedSplice

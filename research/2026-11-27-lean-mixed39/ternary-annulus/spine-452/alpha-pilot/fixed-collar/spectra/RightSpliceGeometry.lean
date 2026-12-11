@@ -8,8 +8,8 @@ namespace Berstein.RightProtectedSplice
 open HallRay.ContinuedFraction Berstein.GuardTree Berstein.GuardCases
 open Berstein.ProtectedRightGuard
 
-def radius (C k : Nat) : Nat := C+k
-def start (C k : Nat) : Nat := 2*k*k+(2*C+1)*k
+def radius (C k : Nat) : Nat := C+6+12*k
+def start (C k : Nat) : Nat := 13*k*k+(2*C+2)*k
 def mark (C k : Nat) : Nat := start C k + (k+1) + radius C k
 
 theorem start_succ (C k : Nat) :
@@ -25,7 +25,7 @@ theorem strict_start (C : Nat) : StrictMono (start C) := by
 
 theorem self_le_start (C k : Nat) : k ≤ start C k := by
   unfold start
-  have h := Nat.mul_le_mul_right k (show 1 ≤ 2*C+1 by omega)
+  have h := Nat.mul_le_mul_right k (show 1 ≤ 2*C+2 by omega)
   omega
 
 theorem mark_in_slot (C k : Nat) :
