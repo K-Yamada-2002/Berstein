@@ -1,0 +1,50 @@
+--- verify.cpp
++++ verify.cpp
+@@ -11,2 +11,10 @@
+-using Mask = uint64_t;
+-constexpr int atoms = 64;
++using Mask = __uint128_t;
++int trailing(Mask z) {
++    // Caller tests z != 0. Search the low half before the high half.
++    auto lo = uint64_t(z);
++    return lo ? __builtin_ctzll(lo) : 64 + __builtin_ctzll(uint64_t(z >> 64));
++}
++int ones(Mask z) {
++    return __builtin_popcountll(uint64_t(z)) + __builtin_popcountll(uint64_t(z >> 64));
++}
++constexpr int atoms = 128;
+@@ -48,2 +56,2 @@
+-            unsigned char bytes[8];
+-            in.read(reinterpret_cast<char*>(bytes),8);
++            unsigned char bytes[16];
++            in.read(reinterpret_cast<char*>(bytes),16);
+@@ -51 +59 @@
+-            for (int i=0; i<8; i++) word |= Mask(bytes[i]) << (8*i);
++            for (int i=0; i<16; i++) word |= Mask(bytes[i]) << (8*i);
+@@ -182 +190 @@
+-        int j=__builtin_ctzll(need);
++        int j=trailing(need);
+@@ -202 +210 @@
+-                    int x=__builtin_ctzll(bits);
++                    int x=trailing(bits);
+@@ -205 +213 @@
+-                    int y=stop ? __builtin_ctzll(stop) : atoms;
++                    int y=stop ? trailing(stop) : atoms;
+@@ -246 +254 @@
+-            int x=__builtin_ctzll(bits);
++            int x=trailing(bits);
+@@ -248 +256 @@
+-            int y=stop ? __builtin_ctzll(stop) : atoms;
++            int y=stop ? trailing(stop) : atoms;
+@@ -289 +297 @@
+-            rows += __builtin_popcountll(want);
++            rows += ones(want);
+@@ -293 +301 @@
+-            split += __builtin_popcountll(rest);
++            split += ones(rest);
+@@ -299 +307 @@
+-                    part |= retry(piece,offers,__builtin_ctzll(m));
++                    part |= retry(piece,offers,trailing(m));
+@@ -303 +311 @@
+-                        << i << ' ' << (rest & ~part) << '\n';
++                        << i << ' ' << trailing(rest & ~part) << '\n';
