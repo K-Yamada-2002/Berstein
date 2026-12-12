@@ -1074,6 +1074,43 @@
         "date": "2026-12-13",
         "code_commit": "7d4ca7c39ca2fd7a42ed4a1a4c9e0e252b1931f9"
       }
+    },
+    {
+      "id": "selective-pair-20261213",
+      "lower": "4.343896680136368212",
+      "upper": "4.3458",
+      "date": "2026-12-13",
+      "date_kind": "verification",
+      "status": "verified",
+      "forbidden_words": [
+        "1313",
+        "3131",
+        "21312",
+        "31113121",
+        "12131113",
+        "21113121",
+        "12131112",
+        "11131213",
+        "31213111",
+        "31113122",
+        "22131113",
+        "311111312",
+        "213111113",
+        "111131212",
+        "212131111",
+        "2111113121",
+        "1213111112"
+      ],
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/ed8993d8bd6ad496f710a96ef93a6a8e1937156a/research/2026-12-13-selective-pair/README.md",
+      "source_commit": "ed8993d8bd6ad496f710a96ef93a6a8e1937156a",
+      "proof_path": "research/2026-12-13-selective-pair/README.md",
+      "notes": "Both ternary spectra. Inward rounding of (1248918375860-23064117*sqrt(10))/287494278220. The additional pair 2111113121 and 1213111112 gives four overlapping entries, 130,553,098 fixed rows and 4,761 joins. Sharp for the auxiliary background only.",
+      "verification": {
+        "report_path": "research/2026-12-13-selective-pair/verification.json",
+        "command": "python3 -B research/2026-12-13-selective-pair/verify.py",
+        "date": "2026-12-13",
+        "code_commit": "ed8993d8bd6ad496f710a96ef93a6a8e1937156a"
+      }
     }
   ]
 }
