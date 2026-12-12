@@ -1,0 +1,448 @@
+--- search.cpp
++++ search.cpp
+@@ -9,11 +9,16 @@
+-using namespace audit;
+-using Bits = uint64_t;
+-constexpr int atoms=64;
+-constexpr double eps=1e-12;
+-struct Axis { int ext; double start[2], size[2]; };
+-struct Move { int child, lo, hi; Axis x,y; };
+-struct Dependency { int move, piece; Bits bits; };
+-struct Sample { int u,v,j; double x[2],y[2]; };
+-
+-Input chart;
+-int n,width,parts;
++using namespace std;using namespace audit;
++struct Span { int16_t a,b; };
++constexpr int N=1024;
++struct Row {
++ vector<Span> z;
++ int end=-1;
++ int size()const{
++  int n=0;for(auto v:z)n+=v.b-v.a;return n;
++ }
++ void add(int a,int b) {
++  if(b<=a)return;
++  if(!z.empty()&&z.back().b>=a)z.back().b=max<int>(z.back().b,b);
++  else z.push_back({short(a),short(b)});
++ }
++};
++int n,width,parts,lim,mint,cap;
+@@ -21,3 +26,6 @@
+-vector<Range> cuts;
+-vector<double> ratios, knots;
+-vector<vector<Axis>> axes;
++vector<Row> tab;
++vector<double> ratios;
++struct Dep {int move,q,a,b;};
++vector<vector<Dep>> cache;
++struct Ax {double x,y,w,v;};
++struct Move {int child,lo,hi; Ax a,b;};
+@@ -25,8 +33,40 @@
+-vector<Bits> table;
+-vector<vector<Dependency>> cache;
+-
+-double mid(Range r) { return (r.lower+r.upper)/(2.0*unit); }
+-
+-int index_of(int g,int k) {
+-    if (k<0) return g*width+k+width;
+-    return (g%n*n+g/n)*width+width-1-k;
++vector<vector<Ax>> axes;
++double mid(Range r){return double(r.lower+r.upper)/(2*unit);}
++int idx(int g,int k){return k<0?g*width+k+width:(g%n*n+g/n)*width+width-1-k;}
++double shrink;
++void build(Input& d){
++ for(auto& s:d.sides){
++  axes.emplace_back();
++  for(auto& t:s.transitions){
++    Ax a{};
++    if(t.state>=0){
++      auto z=[&](int j,int i){
++       double r=mid(s.shape)+(i?1:-1)*shrink*(s.shape.upper-s.shape.lower)/(2.*unit);
++       double x=mid(s.tails[j]),b=mid(s.tails[s.anchor]);
++       return (s.parity?-1:1)*(x-b)*(1+r*b)/(1+r*x);
++      };
++      a.x=z(t.endpoint[0],0);a.y=z(t.endpoint[0],1);
++      a.w=z(t.endpoint[1],0)-a.x;a.v=z(t.endpoint[1],1)-a.y;
++    }
++    axes.back().push_back(a);
++  }
++ }
++ for(int i=0;i<n;i++)for(int j=0;j<n;j++){
++  vector<Move> v;
++  for(auto p:d.pairs){
++   auto&x=d.sides[i].transitions[p.left];auto& y=d.sides[j].transitions[p.right];
++   if(x.state<0||y.state<0||(p.spine&&(!x.spine||!y.spine)))continue;
++   int lo=0,hi=0;
++   if(!(x.constant&&x.constant==y.constant)){
++    auto a=x.derivative,b=y.derivative;
++    double l=shrink*(a.upper-a.lower)/(2.*unit),r=shrink*(b.upper-b.lower)/(2.*unit);
++    lo=floor(log((mid(b)-r)/(mid(a)+l))/pitch_log*parts+1e-9);
++    hi=ceil(log((mid(b)+r)/(mid(a)-l))/pitch_log*parts-1e-9);
++   }
++   if(lo<=-2*parts*width||hi>=2*parts*width)continue;
++   v.push_back({x.state*n+y.state,lo,hi,axes[i][p.left],axes[j][p.right]});
++  }
++  stable_sort(v.begin(),v.end(),[](auto& x,auto& y){return x.a.w*x.b.w>y.a.w*y.b.w;});
++  if(cap>0&&v.size()>cap)v.resize(cap);
++  graph.push_back(move(v));
++ }
+@@ -34,3 +74,13 @@
+-
+-Bits run_mask(int a,int b) {
+-    return (~Bits(0)<<a) & (~Bits(0)>>(atoms-b));
++int floorq(int a) {return a>=0?a/parts:-1-((-1-a)/parts);}
++bool run(const Move& m,int k,int q,double at,int& a,int& b) {
++ int left=k+floorq(m.lo+(q==parts?0:q));
++ int right=k+floorq(m.hi+(q==parts?parts-1:q));
++ if(left<-width||right>=width)return false;
++ a=0;b=N;
++ for(int t=left;t<=right;t++){
++   const auto& z=tab[idx(m.child,t)].z;
++   auto it=lower_bound(z.begin(),z.end(),at+1e-8,[](Span u,double v){return u.b<v;});
++   if(it==z.end()||it->a>at+1e-8)return false;
++   a=max<int>(a,it->a);b=min<int>(b,it->b);
++ }
++ return a<b;
+@@ -38,9 +88,3 @@
+-
+-Bits available(const Move& m,int k,int q) {
+-    // q == parts means the whole parent bin.
+-    int a=k+int(floor(double(m.lo+(q==parts ? 0 : q))/parts));
+-    int b=k+int(floor(double(m.hi+(q==parts ? parts-1 : q))/parts));
+-    if (a < -width || b >= width) return 0;
+-    Bits z=table[index_of(m.child,a)];
+-    for (int i=a+1; i<=b && z; i++) z &= table[index_of(m.child,i)];
+-    return z;
++struct Point{double x,y,z,w;};
++Point at(const Ax& a,const Ax& b,int i){
++ double t=double(i)/N;return {a.x+t*a.w,a.y+t*a.v,b.x+t*b.w,b.y+t*b.v};
+@@ -48,14 +92,13 @@
+-
+-pair<int,int> shifts(const Transition& x,const Transition& y) {
+-    if (x.constant && x.constant==y.constant) return {0,0};
+-    auto l=x.derivative, r=y.derivative;
+-    if (cuts.empty()) {
+-        double a=log(double(r.lower)/l.upper)/pitch_log;
+-        double b=log(double(r.upper)/l.lower)/pitch_log;
+-        return {int(floor(a*parts+1e-9)),int(ceil(b*parts-1e-9))};
+-    }
+-    auto a=upper_bound(cuts.begin(),cuts.end(),Wide(r.lower)*unit,
+-        [&](Wide z,Range v){return z<Wide(v.upper)*l.upper;});
+-    auto b=lower_bound(cuts.begin(),cuts.end(),Wide(r.upper)*unit,
+-        [&](Range v,Wide z){return Wide(v.lower)*l.lower<z;});
+-    return {int(a-cuts.begin())-2*width*parts-1,int(b-cuts.begin())-2*width*parts};
++constexpr double eps=1e-12;
++constexpr int B=64;
++vector<int> listb[B];
++void setup(int g,int k,int maxk) {
++ auto& v=graph[g];auto &x=axes[g/n][0],&y=axes[g%n][0];
++ double l=ratios[(width+k)*parts],r=ratios[(width+maxk)*parts];
++ for(auto& a:listb)a.clear();
++ for(int i=0;i<v.size();i++){
++  auto &m=v[i];if(maxk+m.lo/parts<-width||k+m.hi/parts>=width)continue;
++  auto val=[&](double t,int z){return (m.a.x+z*m.a.w+t*(m.b.x+z*m.b.w))/(x.w+t*y.w);};
++  int a=max(0,int(B*min(val(l,0),val(r,0))-1e-7)),b=min(B-1,int(B*max(val(l,1),val(r,1))+1e-7));
++  for(int j=a;j<=b;j++)listb[j].push_back(i);
++ }
+@@ -63,20 +106,43 @@
+-
+-void prepare() {
+-    for (auto& side:chart.sides) {
+-        if (!cuts.empty()) prepare_differences(side);
+-        axes.emplace_back();
+-        for (auto& u:side.transitions) {
+-            Axis a{};
+-            a.ext=int(axes.back().size());
+-            if (u.state>=0) for (int i=0; i<2; i++) {
+-                double r=double(i ? side.shape.upper : side.shape.lower)/unit;
+-                double t=mid(side.tails[side.anchor]);
+-                auto value=[&](int j) {
+-                    double x=mid(side.tails[j]);
+-                    return (side.parity ? -1 : 1)*(x-t)*(1+r*t)/(1+r*x);
+-                };
+-                a.start[i]=value(u.endpoint[0]);
+-                a.size[i]=value(u.endpoint[1])-a.start[i];
+-            }
+-            axes.back().push_back(a);
+-        }
++Row sweep(int g,int k,int q,const Row& need,vector<Dep>& deps){
++ const auto& v=graph[g];auto& X=axes[g/n][0];auto& Y=axes[g%n][0];
++ double l=ratios[(width+k)*parts+(q==parts?0:q)];
++ double r=ratios[(width+k)*parts+(q==parts?parts:q+1)];
++ double m=(l+r)*.5,w=X.w+m*Y.w;
++ auto score=[&](Point p){return p.x+m*p.z;};
++ auto ge=[&](Point x,Point y){
++  double dy=min(x.z-y.z,x.w-y.w);
++  return min(x.x-y.x,x.y-y.y)+(dy<0?r:l)*dy>=-eps;
++ };
++ Row out;
++ for(Span s:need.z){
++  int i=s.a;
++  while(i<s.b){
++    Point front=at(X,Y,i);
++    int from=i,start=deps.size();
++    while(i<s.b){
++     Dep chosen{-1,q,0,0};Point next;
++     double h=score(front),best=h+eps;
++     int bucket=clamp(int(B*h/w),0,B-1);
++     for(int id:listb[bucket]){
++      const auto &u=v[id];
++      double a=u.a.x+m*u.b.x;
++      if(a>h+eps)continue;
++      double b=u.a.w+m*u.b.w;
++      if(a+b<=best)continue;
++      int j,t;
++      if(!run(u,k,q,(h-a)/b*N,j,t))continue;
++      double end=a+b*(double(t)/N);
++      if(end<=best||!ge(front,at(u.a,u.b,j)))continue;
++      chosen={id,q,j,t};next=at(u.a,u.b,t);
++      best=end;
++      if(id>=22)break;
++     }
++     if(chosen.move<0)break;
++     deps.push_back(chosen);front=next;
++     int hi=min<int>(s.b,int(best/w*N+1e-7));
++     if(hi>i && !ge(front,at(X,Y,hi))){
++      int a=i,b=hi;
++      while(a+1<b){int mid=(a+b)/2;if(ge(front,at(X,Y,mid)))a=mid;else b=mid;}
++      hi=a;
++     }
++     i=max(i,hi);
+@@ -84,14 +150,7 @@
+-    for (int a=0; a<n; a++) for (int b=0; b<n; b++) {
+-        vector<Move> moves;
+-        for (auto p:chart.pairs) {
+-            auto &x=chart.sides[a].transitions[p.left], &y=chart.sides[b].transitions[p.right];
+-            if (x.state<0 || y.state<0 || (p.spine && (!x.spine || !y.spine))) continue;
+-            auto [lo,hi]=shifts(x,y);
+-            if (hi>=2*width*parts || lo<=-2*width*parts) continue;
+-            moves.push_back({x.state*n+y.state,lo,hi,axes[a][p.left],axes[b][p.right]});
+-        }
+-        stable_sort(moves.begin(),moves.end(),[](const Move& a,const Move& b) {
+-            return a.x.size[0]*a.y.size[0] > b.x.size[0]*b.y.size[0];
+-        });
+-        graph.push_back(std::move(moves));
+-    }
++    if(i>from){out.add(from,i);continue;}
++    deps.resize(start);
++    // Large uncovered gaps waste probes; skip a few knots in the screening pass.
++    i+=lim;
++  }
++ }
++ return out;
+@@ -99,6 +158,9 @@
+-
+-Sample at(const Axis& a,const Axis& b,int j) {
+-    double t=knots[j];
+-    return {a.ext,b.ext,j,
+-            {a.start[0]+t*a.size[0],a.start[1]+t*a.size[1]},
+-            {b.start[0]+t*b.size[0],b.start[1]+t*b.size[1]}};
++Row minus_rows(const Row& x,const Row& y){
++ Row out;int i=0;
++ for(auto s:x.z){
++  int l=s.a;
++  while(i<y.z.size()&&y.z[i].b<=l)i++;
++  while(i<y.z.size()&&y.z[i].a<s.b){out.add(l,y.z[i].a);l=y.z[i].b;i++;}
++  out.add(l,s.b);
++ }
++ return out;
+@@ -106,81 +168,9 @@
+-
+-// A coarse index to shorten the scan for the next donor. It may miss donors.
+-struct Index {
+-    vector<int> buckets[48];
+-    void build(int g,int first,int stop) {
+-        const auto &x=axes[g/n][0], &y=axes[g%n][0];
+-        double r=ratios[(first+width)*parts], s=ratios[(stop+width)*parts];
+-        for (auto& b:buckets) b.clear();
+-        for (int i=0; i<int(graph[g].size()); i++) {
+-            const auto& m=graph[g][i];
+-            if (stop+m.lo/parts < -width || first+m.hi/parts>=width) continue;
+-            auto pos=[&](double t,int end) {
+-                return (m.x.start[0]+end*m.x.size[0]+t*(m.y.start[0]+end*m.y.size[0]))
+-                       /(x.size[0]+t*y.size[0]);
+-            };
+-            int l=max(0,int(48*min(pos(r,0),pos(s,0))-1e-7));
+-            int h=min(47,int(48*max(pos(r,1),pos(s,1))+1e-7));
+-            for (int j=l; j<=h; j++) buckets[j].push_back(i);
+-        }
+-    }
+-} indexer;
+-
+-Bits sweep(int g,int k,int q,Bits need,vector<Dependency>& used) {
+-    const auto &x=axes[g/n][0], &y=axes[g%n][0];
+-    int low=(k+width)*parts+(q==parts ? 0 : q);
+-    int high=(k+width)*parts+(q==parts ? parts : q+1);
+-    double r=(ratios[low]+ratios[high])*0.5;
+-    auto score=[&](Sample p){return p.x[0]+r*p.y[0];};
+-    auto ge=[&](Sample a,Sample b) {
+-        double dx=min(a.x[0]-b.x[0],a.x[1]-b.x[1]);
+-        double dy=min(a.y[0]-b.y[0],a.y[1]-b.y[1]);
+-        if (dx+(dy<0 ? ratios[high] : ratios[low])*dy < -eps) return false;
+-        if (cuts.empty()) return true;
+-        Integer t=unit/atoms*a.j, s=unit/atoms*b.j;
+-        Integer u=endpoint_difference(chart.sides[g/n],{a.u,t},{b.u,s}).lower;
+-        Integer v=endpoint_difference(chart.sides[g%n],{a.v,t},{b.v,s}).lower;
+-        Integer lo=cuts[low+width*parts].lower, hi=cuts[high+width*parts].upper;
+-        return Wide(u)*unit+Wide(v)*(v<0 ? hi : lo)>=0;
+-    };
+-    Bits covered=0, rest=need;
+-    while (rest) {
+-        int j=__builtin_ctzll(rest), pos=j;
+-        auto front=at(x,y,j);
+-        size_t start=used.size();
+-        while (pos<atoms && (rest>>pos)) {
+-            double best=score(front)+eps;
+-            Dependency chosen{-1,q,0};
+-            Sample next{};
+-            int b=int(48*score(front)/(x.size[0]+r*y.size[0]));
+-            for (int i:indexer.buckets[clamp(b,0,47)]) {
+-                const auto& m=graph[g][i];
+-                double l=m.x.start[0]+r*m.y.start[0];
+-                if (l>score(front)+eps) continue;
+-                double w=m.x.size[0]+r*m.y.size[0];
+-                if (l+w<=best) continue;
+-                Bits z=available(m,k,q);
+-                while (z) {
+-                    int a=__builtin_ctzll(z);
+-                    if (l+knots[a]*w>score(front)+eps) break;
+-                    Bits stop=(~z)&(~Bits(0)<<a);
+-                    int h=stop ? __builtin_ctzll(stop) : atoms;
+-                    Bits run=run_mask(a,h);
+-                    z ^= run;
+-                    if (l+knots[h]*w<=best || !ge(front,at(m.x,m.y,a))) continue;
+-                    best=l+knots[h]*w;
+-                    chosen={i,q,run};
+-                    next=at(m.x,m.y,h);
+-                    break;
+-                }
+-                if (chosen.move>=0 && i>=32) break;
+-            }
+-            if (chosen.move<0) break;
+-            used.push_back(chosen);
+-            front=next;
+-            while (pos<atoms && ge(front,at(x,y,pos+1))) pos++;
+-        }
+-        if (pos>j) covered |= run_mask(j,pos);
+-        else used.resize(start);
+-        rest &= ~run_mask(j,max(pos,j+1));
+-    }
+-    return need & covered;
++Row unite(const Row& x,const Row& y){
++ Row out;int i=0,j=0;
++ while(i<x.z.size()||j<y.z.size()){
++  auto z=(j==y.z.size()||(i<x.z.size()&&x.z[i].a<y.z[j].a))?x.z[i++]:y.z[j++];
++  out.add(z.a,z.b);
++ }
++ auto& v=out.z;
++ v.erase(remove_if(v.begin(),v.end(),[](Span s){return s.b-s.a<mint;}),v.end());
++ return out;
+@@ -188,24 +178,17 @@
+-
+-int main(int argc,char **argv) {
+-    require(argc==9 || argc==11,
+-            "graph.dat out.bin pitch width parts skew rounds stop_fraction [cuts seed.bin]");
+-    chart=read_input(argv[1]);
+-    n=chart.states;
+-    pitch_log=log(stod(argv[3]));
+-    width=stoi(argv[4]);
+-    parts=stoi(argv[5]);
+-    double skew=stod(argv[6]), threshold=stod(argv[8]);
+-    int rounds=stoi(argv[7]);
+-    require(n<=100 && pitch_log>0 && width>0 && width<=500 &&
+-            parts>=1 && parts<=16 && skew>-1 && skew<0.5 && rounds>0, "bad parameters");
+-    table.resize(n*n*width,~Bits(0));
+-    cache.resize(table.size());
+-    if (argc==11) {
+-        require(skew==0 && width==chart.last && chart.types==atoms, "wrong chart for repair");
+-        ifstream grid(argv[9]), seed(argv[10],ios::binary);
+-        int w,p;
+-        grid >> w >> p;
+-        require(grid && w==width && p==parts,"wrong cuts");
+-        for (int i=-2*width*parts; i<=2*width*parts; i++) cuts.push_back(read_range(grid));
+-        seed.read(reinterpret_cast<char*>(table.data()),8*table.size());
+-        require(bool(seed) && seed.peek()==EOF,"wrong seed length");
++int main(int argc,char**argv){
++ auto d=read_input(argv[1]);n=d.states;pitch_log=log(atof(argv[2]));width=round(atof(argv[3])/pitch_log);parts=atoi(argv[4]);
++ int rounds=atoi(argv[5]);double stop=atof(argv[6]);shrink=atof(argv[7]);lim=atoi(argv[8]);mint=atoi(argv[9]);cap=atoi(argv[10]);
++ for(int i=0;i<=width*parts;i++)ratios.push_back(exp((i-width*parts)*pitch_log/parts));
++ build(d);tab.resize(n*n*width,Row{{{0,N}}});cache.resize(tab.size());
++ auto start=chrono::steady_clock::now();
++ for(int it=1;it<=rounds;it++){
++  long long total=0,sizes=0;int changes=0,tries=0;
++  for(int g=0;g<n*n;g++)for(int k0=-width;k0<0;k0+=16){
++   int stopk=min(0,k0+16);bool ready=false;
++   for(int k=k0;k<stopk;k++){
++    int b=idx(g,k);auto& f=tab[b];auto& dep=cache[b];
++    if(!f.z.size())continue;
++    bool ok=it>1;
++    for(auto e:dep){
++     int a,t;
++     if(!run(graph[g][e.move],k,e.q,(e.a+e.b)*.5,a,t)||a>e.a||t<e.b){ok=false;break;}
+@@ -213,3 +196,9 @@
+-    for (int i=0; i<=atoms; i++) {
+-        double x=2.*i/atoms-1;
+-        knots.push_back((x*(1+skew*(1-x*x))+1)/2);
++    if(!ok){
++     if(!ready){setup(g,k0,stopk);ready=true;}
++     int old=f.size();dep.clear();tries++;
++     Row whole=sweep(g,k,parts,f,dep);
++     Row rest=minus_rows(f,whole);
++     if(parts>1)for(int z=0;z<parts&&rest.z.size();z++)rest=sweep(g,k,z,rest,dep);
++     else rest.z.clear();
++     f=unite(whole,rest);
++     changes+=f.size()!=old;
+@@ -217,45 +206,7 @@
+-    for (int i=0; i<=width*parts; i++)
+-        ratios.push_back(cuts.empty() ? exp((i-width*parts)*pitch_log/parts)
+-                                      : mid(cuts[i+width*parts]));
+-    prepare();
+-    for (int it=1; it<=rounds; it++) {
+-        long long rows=0;
+-        int changes=0;
+-        for (int g=0; g<n*n; g++) for (int first=-width; first<0; first+=40) {
+-            int stop=min(0,first+40);
+-            bool ready=false;
+-            for (int k=first; k<stop; k++) {
+-                int cell=index_of(g,k);
+-                auto& bits=table[cell];
+-                if (!bits) continue;
+-                auto& used=cache[cell];
+-                bool valid=it>1;
+-                for (auto w:used) {
+-                    if ((available(graph[g][w.move],k,w.piece)&w.bits)!=w.bits) {
+-                        valid=false;
+-                        break;
+-                    }
+-                }
+-                if (!valid) {
+-                    if (!ready) {
+-                        indexer.build(g,first,stop);
+-                        ready=true;
+-                    }
+-                    Bits old=bits;
+-                    used.clear();
+-                    Bits whole=sweep(g,k,parts,bits,used);
+-                    bits &= ~whole;
+-                    for (int q=0; q<parts && bits; q++) bits=sweep(g,k,q,bits,used);
+-                    bits |= whole;
+-                    changes += bits!=old;
+-                }
+-                rows += __builtin_popcountll(bits);
+-            }
+-        }
+-        cout << it << ' ' << rows << ' ' << changes << endl;
+-        if (!changes || !rows || double(rows)/table.size()/atoms<threshold) break;
+-    }
+-    ofstream out(argv[2],ios::binary);
+-    out.write(reinterpret_cast<const char*>(table.data()),8*table.size());
+-    out.close();
+-    require(bool(out),"failed to write candidate");
++    total+=f.size();sizes+=f.z.size();
++   }
++  }
++  double left=double(total)/tab.size()/N;
++  cout<<it<<" "<<left<<" "<<double(sizes)/tab.size()<<" "<<changes<<" "<<tries<<" "<<chrono::duration<double>(chrono::steady_clock::now()-start).count()<<endl;
++  if(left<stop||!changes)break;
++ }

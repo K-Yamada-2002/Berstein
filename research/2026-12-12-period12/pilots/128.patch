@@ -1,0 +1,39 @@
+--- search.cpp
++++ search.cpp
+@@ -10,2 +10,5 @@
+-using Bits = uint64_t;
+-constexpr int atoms=64;
++using Bits = __uint128_t;
++int zeros(Bits z) { return (uint64_t)z ? __builtin_ctzll(z) : 64+__builtin_ctzll(z>>64); }
++int pop(Bits z) { return __builtin_popcountll(z)+__builtin_popcountll(z>>64); }
++constexpr int atoms=128;
++double tighten=1.0,thin=1.0;
+@@ -53,2 +56,2 @@
+-        double a=log(double(r.lower)/l.upper)/pitch_log;
+-        double b=log(double(r.upper)/l.lower)/pitch_log;
++        double a=log((mid(r)-thin*(r.upper-r.lower)/(2.*unit))/(mid(l)+thin*(l.upper-l.lower)/(2.*unit)))/pitch_log;
++        double b=log((mid(r)+thin*(r.upper-r.lower)/(2.*unit))/(mid(l)-thin*(l.upper-l.lower)/(2.*unit)))/pitch_log;
+@@ -72 +75 @@
+-                double r=double(i ? side.shape.upper : side.shape.lower)/unit;
++                double r=mid(side.shape)+(i?1:-1)*tighten*(side.shape.upper-side.shape.lower)/(2.*unit);
+@@ -147 +150 @@
+-        int j=__builtin_ctzll(rest), pos=j;
++        int j=zeros(rest), pos=j;
+@@ -163 +166 @@
+-                    int a=__builtin_ctzll(z);
++                    int a=zeros(z);
+@@ -166 +169 @@
+-                    int h=stop ? __builtin_ctzll(stop) : atoms;
++                    int h=stop ? zeros(stop) : atoms;
+@@ -189,0 +193,2 @@
++    if(getenv("T"))tighten=atof(getenv("T"));
++    if(getenv("R"))thin=atof(getenv("R"));
+@@ -210 +215 @@
+-        seed.read(reinterpret_cast<char*>(table.data()),8*table.size());
++        seed.read(reinterpret_cast<char*>(table.data()),16*table.size());
+@@ -252 +257 @@
+-                rows += __builtin_popcountll(bits);
++                rows += pop(bits);
+@@ -259 +264 @@
+-    out.write(reinterpret_cast<const char*>(table.data()),8*table.size());
++    out.write(reinterpret_cast<const char*>(table.data()),16*table.size());

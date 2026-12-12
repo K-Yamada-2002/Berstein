@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-12",
+  "lower_exact": "(38626-1885*sqrt(10))/7508",
+  "lower_inward_decimal": "4.350706794163905829",
+  "upper": "4.35373",
+  "last_entry_lower_bound_ceiling": "244507703/56202496",
+  "stems": [
+    "111312",
+    "12"
+  ],
+  "common_period": "2313",
+  "guard": {
+    "radius": 12,
+    "residual_bulk": [
+      [
+        "111312231323",
+        "122313231323"
+      ],
+      [
+        "122313231323",
+        "111312231323"
+      ]
+    ],
+    "bulk_visits": 230,
+    "near_visits": 2099,
+    "near_positions": 72,
+    "residual_near": 0
+  },
+  "graph_sha256": "c6be1fe4d098b88110e4873c0d5544661ff9628808d6d23ea02ecf845864e84d",
+  "mask_sha256": "38071eb3076031899cfc627e0dd4ed7251c415cb8504c50bcfdf58d45efb7a64",
+  "closure": {
+    "geometries": 9216,
+    "rows": 71670397,
+    "split_rows": 80280,
+    "retries": 62,
+    "failures": 0
+  },
+  "entry_count": 3,
+  "padding_pairs": 2401
+}

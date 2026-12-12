@@ -1,0 +1,262 @@
+{
+  "fiber": [
+    [
+      "1112",
+      "2111"
+    ],
+    [
+      "1122",
+      "2211"
+    ],
+    [
+      "2111",
+      "1112"
+    ],
+    [
+      "2211",
+      "1122"
+    ]
+  ],
+  "tests": [
+    {
+      "center": "21/5",
+      "roots": "11/11",
+      "guard": "419761/100000",
+      "bans": "131,32313,31323",
+      "returns": {
+        "A": [
+          19,
+          50,
+          30,
+          79
+        ],
+        "B": [
+          44,
+          105,
+          75,
+          179
+        ],
+        "commutator_det": -562500,
+        "right_seed": "112222",
+        "min_separation": "1/2000"
+      },
+      "renewal_hypotheses": {
+        "max_derivative": "121/10972772001",
+        "min_margin": "10550055898077616771593575/31730571131471846983454157"
+      },
+      "matrices": [
+        [
+          -3,
+          8,
+          -5,
+          13
+        ],
+        [
+          -3,
+          11,
+          -5,
+          18
+        ]
+      ],
+      "meshes": [
+        {
+          "parameter": [
+            "0",
+            "0"
+          ],
+          "positive": 1079375,
+          "negative": 1079375,
+          "relative_step_upper_e12": 8398619
+        },
+        {
+          "parameter": [
+            "5/13",
+            "5/13"
+          ],
+          "positive": 1079375,
+          "negative": 1079375,
+          "relative_step_upper_e12": 8399105
+        },
+        {
+          "parameter": [
+            "50/129",
+            "50/129"
+          ],
+          "positive": 1079375,
+          "negative": 1079375,
+          "relative_step_upper_e12": 8399139
+        },
+        {
+          "parameter": [
+            "1237498723/3192500000",
+            "1237501277/3192500000"
+          ],
+          "positive": 1079375,
+          "negative": 1079375,
+          "relative_step_upper_e12": 9596472
+        }
+      ],
+      "witnesses": 8635000
+    },
+    {
+      "center": "17/4",
+      "roots": "11/11",
+      "guard": "10541/2500",
+      "bans": "131",
+      "returns": {
+        "A": [
+          49,
+          128,
+          80,
+          209
+        ],
+        "B": [
+          121,
+          288,
+          192,
+          457
+        ],
+        "commutator_det": 9437184,
+        "right_seed": "11122222",
+        "min_separation": "1/2000"
+      },
+      "renewal_hypotheses": {
+        "max_derivative": "121/525954201529",
+        "min_margin": "306381694741859191733058401920/968415919071652936556103367307"
+      },
+      "matrices": [
+        [
+          -5,
+          13,
+          -8,
+          21
+        ],
+        [
+          -5,
+          18,
+          -8,
+          29
+        ]
+      ],
+      "meshes": [
+        {
+          "parameter": [
+            "0",
+            "0"
+          ],
+          "positive": 106280,
+          "negative": 106280,
+          "relative_step_upper_e12": 88995820
+        },
+        {
+          "parameter": [
+            "8/21",
+            "8/21"
+          ],
+          "positive": 106280,
+          "negative": 106280,
+          "relative_step_upper_e12": 88953333
+        },
+        {
+          "parameter": [
+            "128/337",
+            "128/337"
+          ],
+          "positive": 106280,
+          "negative": 106280,
+          "relative_step_upper_e12": 88919923
+        },
+        {
+          "parameter": [
+            "5139994587/13532500000",
+            "5140005413/13532500000"
+          ],
+          "positive": 106280,
+          "negative": 106280,
+          "relative_step_upper_e12": 90301788
+        }
+      ],
+      "witnesses": 850240
+    },
+    {
+      "center": "30/7",
+      "roots": "11/12",
+      "guard": "10541/2500",
+      "bans": "131",
+      "returns": {
+        "A": [
+          29,
+          75,
+          75,
+          194
+        ],
+        "B": [
+          65,
+          154,
+          176,
+          417
+        ],
+        "commutator_det": -5336100,
+        "right_seed": "1222222",
+        "min_separation": "1/2000"
+      },
+      "renewal_hypotheses": {
+        "max_derivative": "121/283807645696",
+        "min_margin": "71145976036119975704679133/237288628530770097796546560"
+      },
+      "matrices": [
+        [
+          -4,
+          11,
+          -7,
+          19
+        ],
+        [
+          -4,
+          15,
+          -7,
+          26
+        ]
+      ],
+      "meshes": [
+        {
+          "parameter": [
+            "0",
+            "0"
+          ],
+          "positive": 106280,
+          "negative": 106280,
+          "relative_step_upper_e12": 88985803
+        },
+        {
+          "parameter": [
+            "7/19",
+            "7/19"
+          ],
+          "positive": 106280,
+          "negative": 106280,
+          "relative_step_upper_e12": 88959859
+        },
+        {
+          "parameter": [
+            "105/284",
+            "105/284"
+          ],
+          "positive": 106280,
+          "negative": 106280,
+          "relative_step_upper_e12": 88916692
+        },
+        {
+          "parameter": [
+            "3919995759/10602500000",
+            "3920004241/10602500000"
+          ],
+          "positive": 106280,
+          "negative": 106280,
+          "relative_step_upper_e12": 90192391
+        }
+      ],
+      "witnesses": 850240
+    }
+  ]
+}

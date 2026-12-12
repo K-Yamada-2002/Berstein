@@ -1,0 +1,83 @@
+{
+  "verification_date": "2026-12-12",
+  "lower_exact": "sqrt(5184725)/523",
+  "upper": "4.35712",
+  "lower_inward_decimal": "4.353726810040394176",
+  "sharp_guard": {
+    "radius": 12,
+    "residual_bulk": [
+      [
+        "111113121213",
+        "121213111113"
+      ],
+      [
+        "121213111113",
+        "111113121213"
+      ]
+    ],
+    "bulk_visits": 127,
+    "near_visits": 933,
+    "near_positions": 48,
+    "residual_near": 0,
+    "periods": [
+      "111113121213",
+      "121213111113"
+    ],
+    "equations": [
+      [
+        523,
+        1627,
+        -1213
+      ],
+      [
+        523,
+        1511,
+        -1387
+      ]
+    ]
+  },
+  "separate_rational_guard": "4353726810041/1000000000000",
+  "graph_sha256": "f2c19ec291477450ef66803aa68353122a5482243fbad4d13bed1aac5b242752",
+  "half_mask_sha256": "f335e1c70b282312ab79201ab87d211d3fc6134bd469696db0973fd9c51d5655",
+  "geometry": {
+    "transitions": 23572,
+    "aliases": 17322,
+    "concrete_chain_exact_shape": 2,
+    "states": 68,
+    "pairs": 36581,
+    "tags": 226,
+    "bindings": 3
+  },
+  "entry": {
+    "root_rows": 2,
+    "interval": [
+      "108843170251/25000000000",
+      "13616/3125"
+    ],
+    "exact": true,
+    "admissible_mask_bytes": 92036096,
+    "claimed_graft_join_exact": true
+  },
+  "guard_radius": 28,
+  "padding_pairs": 1225,
+  "dead_suffix": "312131",
+  "guard_checks": [
+    {
+      "root": "11121/121111",
+      "fraction_cases": 5256,
+      "integer_cases": 5851
+    },
+    {
+      "root": "11121/12112",
+      "fraction_cases": 5364,
+      "integer_cases": 5910
+    }
+  ],
+  "closure": {
+    "geometries": 4624,
+    "rows": 37184910,
+    "split_rows": 30009,
+    "retries": 11,
+    "failures": 0
+  }
+}
