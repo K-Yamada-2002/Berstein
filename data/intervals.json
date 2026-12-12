@@ -868,6 +868,39 @@
         "date": "2026-12-12",
         "code_commit": "2c4e400f90e1007d4b409fb8ffdd2e1aafd3fcca"
       }
+    },
+    {
+      "id": "eight-letter-20261213",
+      "lower": "4.346779364408751623",
+      "upper": "4.34965",
+      "date": "2026-12-13",
+      "date_kind": "verification",
+      "status": "verified",
+      "forbidden_words": [
+        "1313",
+        "3131",
+        "21312",
+        "31113121",
+        "12131113",
+        "21113121",
+        "12131112",
+        "11131213",
+        "31213111",
+        "1111131212",
+        "2121311111",
+        "31113122",
+        "22131113"
+      ],
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/e9afd2f5d88d3819d61d8786bd60aa2bfea8e074/research/2026-12-13-eight-letter/README.md",
+      "source_commit": "e9afd2f5d88d3819d61d8786bd60aa2bfea8e074",
+      "proof_path": "research/2026-12-13-eight-letter/README.md",
+      "notes": "Both ternary spectra. Inward rounding of (3273597228725 - 60456932 sqrt(10))/753064688289. Shortened one reversal pair to 11131213 and 31213111. Four entries, 93,944,882 fixed rows and 3,249 joins. Sharp for this background language only.",
+      "verification": {
+        "report_path": "research/2026-12-13-eight-letter/verification.json",
+        "command": "python3 -B research/2026-12-13-eight-letter/verify.py",
+        "date": "2026-12-13",
+        "code_commit": "e9afd2f5d88d3819d61d8786bd60aa2bfea8e074"
+      }
     }
   ]
 }
