@@ -1150,6 +1150,45 @@
         "date": "2026-12-13",
         "code_commit": "8905d3a32dd993bf12565a305aa4b6a6f0e887d3"
       }
+    },
+    {
+      "id": "reachable-covers-20261213",
+      "lower": "4.343892032320643313",
+      "upper": "4.3438983",
+      "date": "2026-12-13",
+      "date_kind": "verification",
+      "status": "verified",
+      "forbidden_words": [
+        "1313",
+        "3131",
+        "21312",
+        "31113121",
+        "12131113",
+        "21113121",
+        "12131112",
+        "11131213",
+        "31213111",
+        "31113122",
+        "22131113",
+        "311111312",
+        "213111113",
+        "111131212",
+        "212131111",
+        "2111113121",
+        "1213111112",
+        "11111113121",
+        "12131111111"
+      ],
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/bd51301985917c64a6d9de3c1bc3db586578f585/research/2026-12-13-reachable-covers/README.md",
+      "source_commit": "bd51301985917c64a6d9de3c1bc3db586578f585",
+      "proof_path": "research/2026-12-13-reachable-covers/README.md",
+      "notes": "Both ternary spectra. Inward rounding of (2509408-122185*sqrt(10))/488738. The shortened pair 11111113121 and 12131111111 gives one entry atom, 152,376,452 fixed rows and 5,776 joins. Sharp for the auxiliary background only.",
+      "verification": {
+        "report_path": "research/2026-12-13-reachable-covers/verification.json",
+        "command": "python3 -B research/2026-12-13-reachable-covers/verify.py",
+        "date": "2026-12-13",
+        "code_commit": "bd51301985917c64a6d9de3c1bc3db586578f585"
+      }
     }
   ]
 }
