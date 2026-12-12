@@ -1,0 +1,103 @@
+--- sieve.cpp
++++ half.cpp
+@@ -11,3 +11,10 @@
+ using namespace audit;
+-using Mask = uint64_t;
++using Mask = __uint128_t;
++int trailing(Mask m) {
++    assert(m);
++    return uint64_t(m) ? __builtin_ctzll(uint64_t(m)) : 64+__builtin_ctzll(uint64_t(m>>64));
++}
++int pop(Mask m) {
++    return __builtin_popcountll(uint64_t(m))+__builtin_popcountll(uint64_t(m>>64));
++}
+ using Table = std::vector<Range>;
+@@ -102,3 +109,13 @@
+     parts.clear();
+-    auto full=lower(left[64],right[64]);
++    auto full=lower(left[128],right[128]);
++    // Only the inner test intervals for surviving atoms matter.
++    // Adding outer hulls of missing runs can only retain extra rows.
++    Mask missing=~old;
++    while (missing) {
++        int i=trailing(missing);
++        Mask end=(~missing)&(~Mask(0)<<i);
++        int j=end ? trailing(end) : 128;
++        cover.add(lower(left[i],right[i]),upper(left[j],right[j]));
++        missing=j==128 ? 0 : missing&(~Mask(0)<<j);
++    }
+     for (const auto& m:moves) {
+@@ -106,10 +123,11 @@
+         if (first < -stock.width || last >= stock.width) continue;
+-        if (cover.contains(lower(m.left[0],m.right[0]),upper(m.left[64],m.right[64]))) continue;
+         auto bits=stock.get(m.child,first);
++        if (!bits || !stock.get(m.child,last)) continue;
++        if (cover.contains(lower(m.left[0],m.right[0]),upper(m.left[128],m.right[128]))) continue;
+         for (int j=first+1;bits && j<=last;j++) bits &= stock.get(m.child,j);
+         while (bits) {
+-            int lo=__builtin_ctzll(bits);
++            int lo=trailing(bits);
+             Mask end=(~bits)&(~Mask(0)<<lo);
+-            int hi=end ? __builtin_ctzll(end) : 64;
+-            bits=hi==64 ? 0 : bits&(~Mask(0)<<hi);
++            int hi=end ? trailing(end) : 128;
++            bits=hi==128 ? 0 : bits&(~Mask(0)<<hi);
+             cover.add(lower(m.left[lo],m.right[lo]),upper(m.left[hi],m.right[hi]));
+@@ -121,3 +139,3 @@
+     while (old) {
+-        int i=__builtin_ctzll(old);
++        int i=trailing(old);
+         old &= old-1;
+@@ -136,7 +154,7 @@
+     auto d=read_input(argv[1]);
+-    const int n=d.states,w=d.last,bins=2*w;
++    const int n=d.states,w=2*d.last,bins=2*w;
+     int rounds=std::stoi(argv[3]);
+-    assert(rounds>0 && n<=100 && w>0 && w<=500 && d.first==-w && d.types==64);
+-    for (int i=0;i<64;i++)
+-        assert(d.bands[i].lower==unit*i/64 && d.bands[i].upper==unit*(i+1)/64);
++    assert(rounds>0 && n<=100 && w>0 && w<=500 && 2*d.first==-w && d.types==128);
++    for (int i=0;i<128;i++)
++        assert(d.bands[i].lower==unit*i/128 && d.bands[i].upper==unit*(i+1)/128);
+     std::ifstream file(argv[2]);
+@@ -144,3 +162,4 @@
+     file>>width>>parts;
+-    assert(file && width==w && parts==8);
++    assert(file && 2*width==w && parts==16);
++    parts/=2;
+     Table grid;
+@@ -151,4 +170,4 @@
+         grid.push_back(r);
+-        if (j%parts==0 && -w<=j/parts && j/parts<=w) {
+-            auto original=d.grid[w+j/parts];
++        if (j%(2*parts)==0 && -w<=j/parts && j/parts<=w) {
++            auto original=d.grid[(w+j/parts)/2];
+             assert(original.lower==r.lower && original.upper==r.upper);
+@@ -158,3 +177,3 @@
+     Cover cover;
+-    long long total=64LL*n*n*w;
++    long long total=128LL*n*n*w;
+     if (argc==5) {
+@@ -163,8 +182,8 @@
+         for (auto& bits:stock.rows) {
+-            unsigned char bytes[8];
+-            mask.read(reinterpret_cast<char*>(bytes),8);
++            unsigned char bytes[16];
++            mask.read(reinterpret_cast<char*>(bytes),16);
+             assert(mask);
+             bits=0;
+-            for (int i=0;i<8;i++) bits |= Mask(bytes[i])<<(8*i);
+-            total+=__builtin_popcountll(bits);
++            for (int i=0;i<16;i++) bits |= Mask(bytes[i])<<(8*i);
++            total+=pop(bits);
+         }
+@@ -182,3 +201,3 @@
+         for (int j=0;j<d.extensions;j++)
+-            axes[side][i].push_back(coordinates(s,j,64,r));
++            axes[side][i].push_back(coordinates(s,j,128,r));
+     }
+@@ -211,3 +230,3 @@
+                                 k,ratio,stock,row,cover);
+-                total-=__builtin_popcountll(row^keep);
++                total-=pop(row^keep);
+                 row=keep;
