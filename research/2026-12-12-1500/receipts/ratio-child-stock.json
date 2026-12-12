@@ -1,0 +1,1 @@
+{"geometry": 8555, "bin": -82, "type": 8, "atom": 76928424, "projected_bit": 1, "stock": {"passed": true, "geometry_range": [8555, 8556], "adopted_rows": 1, "adopted_cells": 1, "child_vertices": 1007, "endpoint_tests": 10128, "pair_tests": 29, "certified_unions": 86, "failed_cells": 0}, "diagnostic": ""}

@@ -1,0 +1,1 @@
+{"geometry": 26, "bin": -86, "type": 15, "atom": 176175, "projected_bit": 1, "stock": {"passed": false, "geometry_range": [26, 27], "adopted_rows": 1, "adopted_cells": 1, "child_vertices": 1388, "endpoint_tests": 610943, "pair_tests": 415207, "certified_unions": 1386, "failed_cells": 1}, "diagnostic": "uncovered adopted row(s): geometry=26 bin=-86 types=15, vertices=1388\n"}

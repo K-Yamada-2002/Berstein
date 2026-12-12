@@ -1,0 +1,983 @@
+{
+  "B313/roots/11-11": {
+    "scope": [],
+    "guard_python": true,
+    "guard_js": true,
+    "physical": [
+      "840499/200000",
+      "840501/200000"
+    ],
+    "entrance": [
+      [
+        "840499/200000",
+        "840501/200000",
+        "1123",
+        "11112",
+        219,
+        8,
+        14,
+        1482318,
+        14
+      ]
+    ]
+  },
+  "B313/roots/11-112": {
+    "scope": [
+      {
+        "cells": 10000,
+        "atoms": 155186,
+        "failed": 7085,
+        "reopened": 9899,
+        "witnesses": 138126,
+        "queued_cells": 9605,
+        "seconds": 19.2284
+      },
+      {
+        "cells": 20000,
+        "atoms": 274202,
+        "failed": 15246,
+        "reopened": 26012,
+        "witnesses": 232778,
+        "queued_cells": 15055,
+        "seconds": 44.4449
+      },
+      {
+        "cells": 30000,
+        "atoms": 373312,
+        "failed": 23967,
+        "reopened": 45104,
+        "witnesses": 303962,
+        "queued_cells": 18959,
+        "seconds": 78.6996
+      },
+      {
+        "cells": 40000,
+        "atoms": 460310,
+        "failed": 33155,
+        "reopened": 69038,
+        "witnesses": 357751,
+        "queued_cells": 22476,
+        "seconds": 123.827
+      },
+      {
+        "cells": 48000,
+        "atoms": 515582,
+        "failed": 40426,
+        "reopened": 89440,
+        "witnesses": 385258,
+        "queued_cells": 24296,
+        "seconds": 167.762
+      },
+      {
+        "cells": 50000,
+        "atoms": 530287,
+        "failed": 42234,
+        "reopened": 94551,
+        "witnesses": 393024,
+        "queued_cells": 24685,
+        "seconds": 178.942
+      },
+      {
+        "cells": 60000,
+        "atoms": 596091,
+        "failed": 51712,
+        "reopened": 122382,
+        "witnesses": 421389,
+        "queued_cells": 27087,
+        "seconds": 242.792
+      },
+      {
+        "cells": 70000,
+        "atoms": 656043,
+        "failed": 61630,
+        "reopened": 152189,
+        "witnesses": 441480,
+        "queued_cells": 29162,
+        "seconds": 307.36
+      },
+      {
+        "cells": 80000,
+        "atoms": 712347,
+        "failed": 71633,
+        "reopened": 183150,
+        "witnesses": 456670,
+        "queued_cells": 31052,
+        "seconds": 381.919
+      },
+      {
+        "cells": 81000,
+        "atoms": 718179,
+        "failed": 72691,
+        "reopened": 186135,
+        "witnesses": 458445,
+        "queued_cells": 31198,
+        "seconds": 390.082
+      },
+      {
+        "cells": 82000,
+        "atoms": 724333,
+        "failed": 73926,
+        "reopened": 190151,
+        "witnesses": 459323,
+        "queued_cells": 31503,
+        "seconds": 399.126
+      }
+    ],
+    "guard_python": true,
+    "guard_js": true,
+    "physical": [
+      "840499/200000",
+      "840501/200000"
+    ],
+    "entrance": [
+      [
+        "840499/200000",
+        "840501/200000",
+        "11112",
+        "1123",
+        66,
+        -9,
+        14,
+        448718,
+        14
+      ]
+    ],
+    "exit": 124
+  },
+  "B313/roots/113-111": {
+    "scope": [],
+    "guard_python": true,
+    "guard_js": true,
+    "physical": [
+      "840499/200000",
+      "840501/200000"
+    ],
+    "entrance": [
+      [
+        "840499/200000",
+        "840501/200000",
+        "1132",
+        "1113",
+        46,
+        41,
+        8,
+        315272,
+        8
+      ]
+    ]
+  },
+  "B313/roots/13-221": {
+    "scope": [],
+    "guard_python": false,
+    "entrance": []
+  },
+  "B313/roots/13-23": {
+    "scope": [],
+    "guard_python": false,
+    "physical": [
+      "840499/200000",
+      "840501/200000"
+    ],
+    "entrance": [
+      [
+        "840499/200000",
+        "840501/200000",
+        "13311",
+        "2322",
+        145,
+        -1,
+        21,
+        982389,
+        22
+      ]
+    ]
+  },
+  "B313/roots/133-232": {
+    "scope": [
+      {
+        "cells": 10000,
+        "atoms": 151942,
+        "failed": 8027,
+        "reopened": 11187,
+        "witnesses": 132637,
+        "queued_cells": 10049,
+        "seconds": 19.6338
+      },
+      {
+        "cells": 20000,
+        "atoms": 268800,
+        "failed": 16023,
+        "reopened": 27085,
+        "witnesses": 225534,
+        "queued_cells": 15466,
+        "seconds": 50.4421
+      },
+      {
+        "cells": 30000,
+        "atoms": 364662,
+        "failed": 24107,
+        "reopened": 48061,
+        "witnesses": 292222,
+        "queued_cells": 19457,
+        "seconds": 88.574
+      },
+      {
+        "cells": 35000,
+        "atoms": 409702,
+        "failed": 28539,
+        "reopened": 59801,
+        "witnesses": 321048,
+        "queued_cells": 21076,
+        "seconds": 112.218
+      },
+      {
+        "reachable": 420064,
+        "unset": 119649
+      }
+    ],
+    "guard_python": true,
+    "guard_js": true,
+    "physical": [
+      "840499/200000",
+      "840501/200000"
+    ],
+    "entrance": [
+      [
+        "840499/200000",
+        "840501/200000",
+        "13311",
+        "2322",
+        145,
+        -1,
+        21,
+        982389,
+        22
+      ]
+    ],
+    "exit": 3
+  },
+  "B313/roots/23-13": {
+    "scope": [],
+    "guard_python": false,
+    "physical": [
+      "840499/200000",
+      "840501/200000"
+    ],
+    "entrance": [
+      [
+        "840499/200000",
+        "840501/200000",
+        "2322",
+        "13311",
+        26,
+        0,
+        21,
+        178933,
+        22
+      ]
+    ]
+  },
+  "B323/roots/11-11": {
+    "scope": [],
+    "guard_python": true,
+    "guard_js": true,
+    "physical": [
+      "840499/200000",
+      "840501/200000"
+    ],
+    "entrance": [
+      [
+        "840499/200000",
+        "840501/200000",
+        "1123",
+        "11112",
+        218,
+        8,
+        14,
+        1475566,
+        14
+      ]
+    ]
+  },
+  "B323/roots/11-112": {
+    "scope": [],
+    "guard_python": true,
+    "guard_js": true,
+    "physical": [
+      "840499/200000",
+      "840501/200000"
+    ],
+    "entrance": [
+      [
+        "840499/200000",
+        "840501/200000",
+        "11112",
+        "1123",
+        48,
+        -9,
+        14,
+        327182,
+        14
+      ]
+    ]
+  },
+  "B323/roots/113-111": {
+    "scope": [
+      {
+        "cells": 10000,
+        "atoms": 159321,
+        "failed": 8044,
+        "reopened": 10972,
+        "witnesses": 140189,
+        "queued_cells": 9994,
+        "seconds": 17.7341
+      },
+      {
+        "cells": 20000,
+        "atoms": 277571,
+        "failed": 16794,
+        "reopened": 29086,
+        "witnesses": 231453,
+        "queued_cells": 15614,
+        "seconds": 42.4482
+      },
+      {
+        "cells": 30000,
+        "atoms": 373842,
+        "failed": 26818,
+        "reopened": 52487,
+        "witnesses": 294199,
+        "queued_cells": 20374,
+        "seconds": 74.9495
+      },
+      {
+        "cells": 40000,
+        "atoms": 461138,
+        "failed": 36515,
+        "reopened": 77499,
+        "witnesses": 346672,
+        "queued_cells": 23428,
+        "seconds": 117.857
+      },
+      {
+        "cells": 48000,
+        "atoms": 528147,
+        "failed": 44402,
+        "reopened": 99153,
+        "witnesses": 384046,
+        "queued_cells": 26106,
+        "seconds": 158.067
+      },
+      {
+        "cells": 50000,
+        "atoms": 542275,
+        "failed": 46295,
+        "reopened": 104364,
+        "witnesses": 391051,
+        "queued_cells": 26567,
+        "seconds": 168.841
+      },
+      {
+        "cells": 60000,
+        "atoms": 608947,
+        "failed": 57110,
+        "reopened": 132342,
+        "witnesses": 418773,
+        "queued_cells": 28677,
+        "seconds": 234.784
+      },
+      {
+        "cells": 70000,
+        "atoms": 672541,
+        "failed": 68504,
+        "reopened": 163770,
+        "witnesses": 439403,
+        "queued_cells": 30509,
+        "seconds": 296.516
+      },
+      {
+        "cells": 80000,
+        "atoms": 732780,
+        "failed": 80182,
+        "reopened": 194708,
+        "witnesses": 456861,
+        "queued_cells": 32074,
+        "seconds": 365.896
+      },
+      {
+        "cells": 83000,
+        "atoms": 751950,
+        "failed": 83828,
+        "reopened": 203782,
+        "witnesses": 463272,
+        "queued_cells": 32549,
+        "seconds": 389.877
+      },
+      {
+        "cells": 84000,
+        "atoms": 757412,
+        "failed": 85048,
+        "reopened": 206947,
+        "witnesses": 464333,
+        "queued_cells": 32734,
+        "seconds": 397.392
+      }
+    ],
+    "guard_python": true,
+    "guard_js": true,
+    "physical": [
+      "840499/200000",
+      "840501/200000"
+    ],
+    "entrance": [
+      [
+        "840499/200000",
+        "840501/200000",
+        "1132",
+        "1113",
+        298,
+        45,
+        5,
+        2016901,
+        5
+      ]
+    ],
+    "exit": 124
+  },
+  "B323/roots/13-221": {
+    "scope": [],
+    "guard_python": true,
+    "guard_js": true,
+    "entrance": []
+  },
+  "B323/roots/13-23": {
+    "scope": [],
+    "guard_python": false,
+    "physical": [
+      "840499/200000",
+      "840501/200000"
+    ],
+    "entrance": [
+      [
+        "840499/200000",
+        "840501/200000",
+        "13311",
+        "2322",
+        127,
+        -1,
+        21,
+        860853,
+        22
+      ]
+    ]
+  },
+  "B323/roots/133-232": {
+    "scope": [
+      {
+        "cells": 10000,
+        "atoms": 158299,
+        "failed": 8775,
+        "reopened": 11821,
+        "witnesses": 137597,
+        "queued_cells": 10699,
+        "seconds": 18.083
+      },
+      {
+        "cells": 20000,
+        "atoms": 278830,
+        "failed": 17980,
+        "reopened": 29377,
+        "witnesses": 231267,
+        "queued_cells": 16429,
+        "seconds": 45.535
+      },
+      {
+        "cells": 30000,
+        "atoms": 371162,
+        "failed": 27650,
+        "reopened": 52936,
+        "witnesses": 290268,
+        "queued_cells": 20732,
+        "seconds": 83.3969
+      },
+      {
+        "cells": 35000,
+        "atoms": 419647,
+        "failed": 33100,
+        "reopened": 64290,
+        "witnesses": 321913,
+        "queued_cells": 22395,
+        "seconds": 108.692
+      },
+      {
+        "reachable": 428371,
+        "unset": 128391
+      }
+    ],
+    "guard_python": true,
+    "guard_js": true,
+    "physical": [
+      "840499/200000",
+      "840501/200000"
+    ],
+    "entrance": [
+      [
+        "840499/200000",
+        "840501/200000",
+        "13311",
+        "2322",
+        127,
+        -1,
+        21,
+        860853,
+        22
+      ]
+    ],
+    "exit": 3
+  },
+  "B323/roots/23-13": {
+    "scope": [],
+    "guard_python": false,
+    "physical": [
+      "840499/200000",
+      "840501/200000"
+    ],
+    "entrance": [
+      [
+        "840499/200000",
+        "840501/200000",
+        "2322",
+        "13311",
+        25,
+        0,
+        21,
+        172181,
+        22
+      ]
+    ]
+  },
+  "B323-fine/roots/113-111": {
+    "scope": [
+      {
+        "cells": 10000,
+        "atoms": 162241,
+        "failed": 7936,
+        "reopened": 10883,
+        "witnesses": 143324,
+        "queued_cells": 10648,
+        "seconds": 16.6738
+      },
+      {
+        "cells": 20000,
+        "atoms": 285545,
+        "failed": 15978,
+        "reopened": 26702,
+        "witnesses": 242711,
+        "queued_cells": 16546,
+        "seconds": 41.8166
+      },
+      {
+        "cells": 30000,
+        "atoms": 391544,
+        "failed": 25361,
+        "reopened": 47790,
+        "witnesses": 318157,
+        "queued_cells": 22116,
+        "seconds": 73.0551
+      },
+      {
+        "cells": 40000,
+        "atoms": 482384,
+        "failed": 34647,
+        "reopened": 70100,
+        "witnesses": 377303,
+        "queued_cells": 25395,
+        "seconds": 111.092
+      },
+      {
+        "cells": 48000,
+        "atoms": 554498,
+        "failed": 42184,
+        "reopened": 89693,
+        "witnesses": 422195,
+        "queued_cells": 28291,
+        "seconds": 148.951
+      },
+      {
+        "cells": 48000,
+        "atoms": 554498,
+        "failed": 42184,
+        "reopened": 89693,
+        "witnesses": 422195,
+        "queued_cells": 28291,
+        "seconds": 148.951
+      },
+      {
+        "reachable": 558800,
+        "unset": 162380
+      }
+    ],
+    "guard_python": true,
+    "guard_js": true,
+    "physical": [
+      "840499/200000",
+      "840501/200000"
+    ],
+    "entrance": [
+      [
+        "840499/200000",
+        "840501/200000",
+        "1132",
+        "1113",
+        298,
+        58,
+        5,
+        2571333,
+        5
+      ]
+    ],
+    "exit": 3
+  },
+  "F1323/roots/11-11": {
+    "scope": [],
+    "guard_python": true,
+    "guard_js": true,
+    "physical": [
+      "840499/200000",
+      "840501/200000"
+    ],
+    "entrance": [
+      [
+        "840499/200000",
+        "840501/200000",
+        "1123",
+        "11112",
+        310,
+        8,
+        14,
+        2096750,
+        14
+      ]
+    ]
+  },
+  "F1323/roots/113-111": {
+    "scope": [
+      {
+        "cells": 10000,
+        "atoms": 155688,
+        "failed": 8274,
+        "reopened": 11645,
+        "witnesses": 135630,
+        "queued_cells": 10294,
+        "seconds": 19.898
+      },
+      {
+        "cells": 20000,
+        "atoms": 282762,
+        "failed": 15842,
+        "reopened": 27470,
+        "witnesses": 239245,
+        "queued_cells": 17062,
+        "seconds": 46.2739
+      },
+      {
+        "cells": 30000,
+        "atoms": 387035,
+        "failed": 24898,
+        "reopened": 49516,
+        "witnesses": 312341,
+        "queued_cells": 22307,
+        "seconds": 79.8817
+      },
+      {
+        "cells": 40000,
+        "atoms": 481514,
+        "failed": 34009,
+        "reopened": 70942,
+        "witnesses": 376172,
+        "queued_cells": 26024,
+        "seconds": 122.028
+      },
+      {
+        "cells": 48000,
+        "atoms": 548962,
+        "failed": 41256,
+        "reopened": 90515,
+        "witnesses": 416724,
+        "queued_cells": 28601,
+        "seconds": 156.938
+      },
+      {
+        "cells": 50000,
+        "atoms": 566822,
+        "failed": 43173,
+        "reopened": 95199,
+        "witnesses": 427974,
+        "queued_cells": 29053,
+        "seconds": 165.173
+      },
+      {
+        "cells": 60000,
+        "atoms": 642421,
+        "failed": 53577,
+        "reopened": 121656,
+        "witnesses": 466610,
+        "queued_cells": 31541,
+        "seconds": 210.411
+      },
+      {
+        "cells": 70000,
+        "atoms": 715467,
+        "failed": 64591,
+        "reopened": 149944,
+        "witnesses": 500229,
+        "queued_cells": 34060,
+        "seconds": 261.491
+      },
+      {
+        "cells": 80000,
+        "atoms": 781742,
+        "failed": 75732,
+        "reopened": 180934,
+        "witnesses": 524218,
+        "queued_cells": 36406,
+        "seconds": 315.445
+      },
+      {
+        "cells": 90000,
+        "atoms": 845499,
+        "failed": 87912,
+        "reopened": 212793,
+        "witnesses": 543803,
+        "queued_cells": 38825,
+        "seconds": 373.57
+      },
+      {
+        "cells": 90000,
+        "atoms": 845499,
+        "failed": 87912,
+        "reopened": 212793,
+        "witnesses": 543803,
+        "queued_cells": 38825,
+        "seconds": 373.57
+      },
+      {
+        "reachable": 643286,
+        "unset": 154654
+      }
+    ],
+    "guard_python": true,
+    "guard_js": true,
+    "physical": [
+      "840499/200000",
+      "840501/200000"
+    ],
+    "entrance": [
+      [
+        "840499/200000",
+        "840501/200000",
+        "11322",
+        "11133",
+        83,
+        14,
+        22,
+        564246,
+        23
+      ]
+    ],
+    "exit": 3
+  },
+  "F1323/roots/133-232": {
+    "scope": [],
+    "guard_python": true,
+    "guard_js": true,
+    "physical": [
+      "840499/200000",
+      "840501/200000"
+    ],
+    "entrance": [
+      [
+        "840499/200000",
+        "840501/200000",
+        "13311",
+        "2322",
+        155,
+        -1,
+        21,
+        1049909,
+        22
+      ]
+    ]
+  },
+  "F2313/roots/11-11": {
+    "scope": [],
+    "guard_python": true,
+    "guard_js": true,
+    "physical": [
+      "840499/200000",
+      "840501/200000"
+    ],
+    "entrance": [
+      [
+        "840499/200000",
+        "840501/200000",
+        "1122",
+        "11111",
+        156,
+        11,
+        3,
+        1057027,
+        3
+      ]
+    ]
+  },
+  "F2313/roots/113-111": {
+    "scope": [
+      {
+        "cells": 10000,
+        "atoms": 150699,
+        "failed": 7893,
+        "reopened": 11078,
+        "witnesses": 131621,
+        "queued_cells": 10080,
+        "seconds": 20.163
+      },
+      {
+        "cells": 20000,
+        "atoms": 272768,
+        "failed": 16501,
+        "reopened": 27672,
+        "witnesses": 228391,
+        "queued_cells": 16467,
+        "seconds": 51.0074
+      },
+      {
+        "cells": 30000,
+        "atoms": 377351,
+        "failed": 25224,
+        "reopened": 48175,
+        "witnesses": 303684,
+        "queued_cells": 21296,
+        "seconds": 86.3391
+      },
+      {
+        "cells": 40000,
+        "atoms": 464146,
+        "failed": 33489,
+        "reopened": 67417,
+        "witnesses": 362871,
+        "queued_cells": 24442,
+        "seconds": 129.084
+      },
+      {
+        "cells": 48000,
+        "atoms": 534899,
+        "failed": 41321,
+        "reopened": 85888,
+        "witnesses": 407251,
+        "queued_cells": 27291,
+        "seconds": 165.071
+      },
+      {
+        "cells": 50000,
+        "atoms": 549855,
+        "failed": 43217,
+        "reopened": 90852,
+        "witnesses": 415323,
+        "queued_cells": 28006,
+        "seconds": 173.542
+      },
+      {
+        "cells": 60000,
+        "atoms": 627553,
+        "failed": 52777,
+        "reopened": 114916,
+        "witnesses": 459285,
+        "queued_cells": 30741,
+        "seconds": 224.049
+      },
+      {
+        "cells": 70000,
+        "atoms": 699745,
+        "failed": 62898,
+        "reopened": 140678,
+        "witnesses": 495469,
+        "queued_cells": 33413,
+        "seconds": 278.824
+      },
+      {
+        "cells": 80000,
+        "atoms": 767998,
+        "failed": 75140,
+        "reopened": 167990,
+        "witnesses": 524048,
+        "queued_cells": 35796,
+        "seconds": 332.655
+      },
+      {
+        "cells": 90000,
+        "atoms": 833020,
+        "failed": 86241,
+        "reopened": 197344,
+        "witnesses": 548489,
+        "queued_cells": 38521,
+        "seconds": 393.171
+      },
+      {
+        "cells": 90000,
+        "atoms": 833020,
+        "failed": 86241,
+        "reopened": 197344,
+        "witnesses": 548489,
+        "queued_cells": 38521,
+        "seconds": 393.171
+      },
+      {
+        "reachable": 640136,
+        "unset": 152477
+      }
+    ],
+    "guard_python": true,
+    "guard_js": true,
+    "physical": [
+      "840499/200000",
+      "840501/200000"
+    ],
+    "entrance": [
+      [
+        "840499/200000",
+        "840501/200000",
+        "1132",
+        "1113",
+        180,
+        41,
+        8,
+        1220040,
+        8
+      ]
+    ],
+    "exit": 3
+  },
+  "F2313/roots/133-232": {
+    "scope": [],
+    "guard_python": true,
+    "guard_js": true,
+    "physical": [
+      "840499/200000",
+      "840501/200000"
+    ],
+    "entrance": [
+      [
+        "840499/200000",
+        "840501/200000",
+        "13311",
+        "2322",
+        51,
+        -1,
+        21,
+        347701,
+        22
+      ]
+    ]
+  }
+}

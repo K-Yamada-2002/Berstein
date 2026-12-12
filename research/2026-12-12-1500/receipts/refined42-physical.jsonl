@@ -1,0 +1,7 @@
+{"grammar": "B323", "root": "132/232", "atlas_physical": false, "visited": 1, "disjoint": 1, "unresolved": 0, "max_depth": 0, "witness": null, "excluded": true}
+{"grammar": "B323", "root": "132/233", "atlas_physical": false, "visited": 1, "disjoint": 1, "unresolved": 0, "max_depth": 0, "witness": null, "excluded": true}
+{"grammar": "B323", "root": "133/232", "atlas_physical": true, "visited": 23, "disjoint": 11, "unresolved": 0, "max_depth": 13, "witness": {"left": "1332123", "right": "232132", "period": "2", "floor": 4202503579359942051094, "ceil": 4202503579359942051095}, "excluded": false}
+{"grammar": "B323", "root": "133/233", "atlas_physical": false, "visited": 7, "disjoint": 5, "unresolved": 0, "max_depth": 7, "witness": null, "excluded": true}
+{"grammar": "B313", "root": "133/231", "atlas_physical": false, "visited": 9, "disjoint": 6, "unresolved": 0, "max_depth": 8, "witness": null, "excluded": true}
+{"grammar": "B313", "root": "133/232", "atlas_physical": true, "visited": 26, "disjoint": 14, "unresolved": 0, "max_depth": 13, "witness": {"left": "1332123", "right": "232132", "period": "2", "floor": 4202503579359942051094, "ceil": 4202503579359942051095}, "excluded": false}
+{"grammar": "B313", "root": "133/233", "atlas_physical": false, "visited": 7, "disjoint": 5, "unresolved": 0, "max_depth": 7, "witness": null, "excluded": true}
