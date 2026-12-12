@@ -1,0 +1,143 @@
+{
+  "dimensions": [
+    {
+      "letters": [
+        "3313",
+        "313",
+        "331213",
+        "31213"
+      ],
+      "rho": "531/2000",
+      "lower": "112/629",
+      "upper": "427/2398",
+      "weights": [
+        243222,
+        372037,
+        152094,
+        232653
+      ],
+      "costs": [
+        243214,
+        372029,
+        152092,
+        232651
+      ]
+    },
+    {
+      "letters": [
+        "3",
+        "3123",
+        "313"
+      ],
+      "rho": "757/2500",
+      "lower": "514/2147",
+      "upper": "159/664",
+      "weights": [
+        564360,
+        171019,
+        264636
+      ],
+      "costs": [
+        564288,
+        170967,
+        264723
+      ]
+    }
+  ],
+  "families": [
+    {
+      "prefixes": [
+        "1211331",
+        "2132121"
+      ],
+      "forced": {
+        "3313": {
+          "checked": 25,
+          "depth": 4,
+          "matched": 1
+        },
+        "313": {
+          "checked": 19,
+          "depth": 3,
+          "matched": 1
+        },
+        "331213": {
+          "checked": 43,
+          "depth": 6,
+          "matched": 1
+        },
+        "31213": {
+          "checked": 37,
+          "depth": 5,
+          "matched": 1
+        }
+      },
+      "membership": {
+        "suffixes": 9,
+        "windows": 71,
+        "upper": "7415081/1820017"
+      }
+    },
+    {
+      "prefixes": [
+        "123312121",
+        "211113321"
+      ],
+      "forced": {
+        "3313": {
+          "checked": 25,
+          "depth": 4,
+          "matched": 1
+        },
+        "313": {
+          "checked": 19,
+          "depth": 3,
+          "matched": 1
+        },
+        "331213": {
+          "checked": 49,
+          "depth": 6,
+          "matched": 1
+        },
+        "31213": {
+          "checked": 43,
+          "depth": 5,
+          "matched": 1
+        }
+      },
+      "membership": {
+        "suffixes": 10,
+        "windows": 78,
+        "upper": "7415081/1820017"
+      }
+    },
+    {
+      "prefixes": [
+        "123312211132",
+        "21111321321111"
+      ],
+      "forced": {
+        "3": {
+          "checked": 7,
+          "depth": 1,
+          "matched": 1
+        },
+        "3123": {
+          "checked": 58,
+          "depth": 5,
+          "matched": 1
+        },
+        "313": {
+          "checked": 19,
+          "depth": 3,
+          "matched": 1
+        }
+      },
+      "membership": {
+        "suffixes": 55,
+        "windows": 206,
+        "upper": "587605/144074"
+      }
+    }
+  ]
+}
