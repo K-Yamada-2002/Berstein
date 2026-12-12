@@ -1,0 +1,267 @@
+{
+  "verification_date": "2026-12-12",
+  "scope": "Classical M and L below 4.4, hence also both ternary spectra",
+  "lower_exact": "(19900228285 - 5423609*sqrt(10))/4546289982",
+  "lower_inward_decimal": "4.373473184980353028",
+  "upper": "4.37347324127",
+  "independently_certified_geometry_count": 28900,
+  "independently_replayed_rows": 3613048,
+  "entry": {
+    "root_rows": 1,
+    "interval": [
+      "218673659249/50000000000",
+      "437347324127/100000000000"
+    ],
+    "exact": true,
+    "admissible_mask_bytes": 259868800,
+    "claimed_graft_join_exact": true
+  },
+  "guard": {
+    "passed": true,
+    "states": 179,
+    "center_cases": 129,
+    "right_strongly_connected": true,
+    "right_maximal_periods": [
+      [
+        4,
+        4
+      ]
+    ],
+    "pure_arm_periodic_strict_left": false,
+    "exact_range": [
+      "4.373473184980353027630422016705922655301940618109555401451051609352",
+      "4.373473184980353027630422016705922655301940618109555401451051609354"
+    ],
+    "critical": [
+      {
+        "edge": [
+          [
+            "L",
+            "2121213111"
+          ],
+          [
+            "L",
+            "21212131113"
+          ]
+        ],
+        "left": {
+          "ray": [
+            "1113121212122313",
+            "2313"
+          ],
+          "surd": [
+            "20866020",
+            "-1",
+            "1440",
+            "32531592"
+          ]
+        },
+        "right": {
+          "ray": [
+            "121212132",
+            "3132"
+          ],
+          "surd": [
+            "7404",
+            "-1",
+            "1440",
+            "10062"
+          ]
+        }
+      },
+      {
+        "edge": [
+          [
+            "R",
+            "13231212121"
+          ],
+          [
+            "R",
+            "132312121213"
+          ]
+        ],
+        "left": {
+          "ray": [
+            "12121213231",
+            "3231"
+          ],
+          "surd": [
+            "7404",
+            "-1",
+            "1440",
+            "10062"
+          ]
+        },
+        "right": {
+          "ray": [
+            "1113121212122313",
+            "2313"
+          ],
+          "surd": [
+            "20866020",
+            "-1",
+            "1440",
+            "32531592"
+          ]
+        }
+      }
+    ]
+  },
+  "stock_compiled_source_sha256": "9ac28cc8cd6075a99176952159bc4b163e680208d51daa3cad1c2d666e54e3d4",
+  "replay": {
+    "passed": true,
+    "sizes": [
+      28900,
+      3613048
+    ],
+    "input_sha256": "0cb978ad9cad0bbbaed12b1bb4284bd8a1a56671dff617c5caf1176929888478",
+    "mask_sha256": "6fc149f741a7ad08dc1ed5d961392078ada3e6f81f18971c74bbb255aa04b9a9",
+    "completed_pieces": [
+      {
+        "geometry_range": [
+          0,
+          7225
+        ],
+        "adopted_rows": 1276852,
+        "failed_cells": 0,
+        "report": {
+          "passed": true,
+          "geometry_range": [
+            0,
+            7225
+          ],
+          "adopted_rows": 1276852,
+          "adopted_cells": 141878,
+          "child_vertices": 130114248,
+          "endpoint_tests": 1360345182,
+          "pair_tests": 19444097,
+          "certified_unions": 24565087,
+          "failed_cells": 0
+        },
+        "log_sha256": "d802dff91acd66ecb62958591a28eaeb9fed96d275dbf4d9aad30c328b0d92bd",
+        "kind": "stock exit summary"
+      },
+      {
+        "geometry_range": [
+          7225,
+          9865
+        ],
+        "adopted_rows": 394217,
+        "failed_cells": 0,
+        "report": {
+          "geometry_finished": 9864,
+          "rows": 394217,
+          "vertices": 44761242,
+          "pair_tests": 5586193,
+          "failures": 0,
+          "seconds": 154.414
+        },
+        "log_sha256": "d39573b1564c0da8b6e4e0d93726866d2825f62145290541641607430ad56ab1",
+        "kind": "completed stock progress prefix; process later interrupted"
+      },
+      {
+        "geometry_range": [
+          9865,
+          14450
+        ],
+        "adopted_rows": 609404,
+        "failed_cells": 0,
+        "report": {
+          "passed": true,
+          "geometry_range": [
+            9865,
+            14450
+          ],
+          "adopted_rows": 609404,
+          "adopted_cells": 64332,
+          "child_vertices": 49177311,
+          "endpoint_tests": 514193038,
+          "pair_tests": 6588107,
+          "certified_unions": 8891296,
+          "failed_cells": 0
+        },
+        "log_sha256": "f3fd1b696b3fa86cced47926a8f8e21f8d82989c278b2abd8e15192712f8caaf",
+        "kind": "stock exit summary"
+      },
+      {
+        "geometry_range": [
+          14450,
+          14890
+        ],
+        "adopted_rows": 183979,
+        "failed_cells": 0,
+        "report": {
+          "geometry_finished": 14889,
+          "rows": 183979,
+          "vertices": 15169711,
+          "pair_tests": 2136556,
+          "failures": 0,
+          "seconds": 52.1136
+        },
+        "log_sha256": "a2c8437b1e120aa6e0b85d8b8cc95861f5191b7a8fdf27900da63eda49e76f4d",
+        "kind": "completed stock progress prefix; process later interrupted"
+      },
+      {
+        "geometry_range": [
+          14890,
+          21675
+        ],
+        "adopted_rows": 665975,
+        "failed_cells": 0,
+        "report": {
+          "passed": true,
+          "geometry_range": [
+            14890,
+            21675
+          ],
+          "adopted_rows": 665975,
+          "adopted_cells": 92154,
+          "child_vertices": 87821663,
+          "endpoint_tests": 921436098,
+          "pair_tests": 14982791,
+          "certified_unions": 18811614,
+          "failed_cells": 0
+        },
+        "log_sha256": "22ae7b4a02f1323e99322379357dacc63d5e88d9e32724d6a182f39ee24c88b2",
+        "kind": "stock exit summary"
+      },
+      {
+        "geometry_range": [
+          21675,
+          28900
+        ],
+        "adopted_rows": 482621,
+        "failed_cells": 0,
+        "report": {
+          "passed": true,
+          "geometry_range": [
+            21675,
+            28900
+          ],
+          "adopted_rows": 482621,
+          "adopted_cells": 63865,
+          "child_vertices": 56155555,
+          "endpoint_tests": 591012521,
+          "pair_tests": 10046585,
+          "certified_unions": 12851922,
+          "failed_cells": 0
+        },
+        "log_sha256": "5241384fb4863a4b3da9c3d22e83581607932e8ac76a853bbcd5389352d60195",
+        "kind": "stock exit summary"
+      }
+    ]
+  },
+  "clean_prepare": true,
+  "entry_deletion_control": {
+    "accepted": false,
+    "removed_atom": 133436686,
+    "position": [
+      14839,
+      -3,
+      14
+    ],
+    "first_error": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:"
+  },
+  "lean": false,
+  "not_true_endpoint": true
+}
