@@ -804,6 +804,37 @@
         "date": "2026-12-12",
         "code_commit": "51b5cb6065586200814475d494681cf61af08fba"
       }
+    },
+    {
+      "id": "selective10-sharp-20261212",
+      "lower": "4.350706794163905829",
+      "upper": "4.35373",
+      "date": "2026-12-12",
+      "date_kind": "verification",
+      "status": "verified",
+      "forbidden_words": [
+        "1313",
+        "3131",
+        "21312",
+        "31113121",
+        "12131113",
+        "21113121",
+        "12131112",
+        "1111131213",
+        "3121311111",
+        "1111131212",
+        "2121311111"
+      ],
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/865e677d8b665b7b72276a8b613daeff8e22fb7a/research/2026-12-12-period12/selective.md",
+      "source_commit": "865e677d8b665b7b72276a8b613daeff8e22fb7a",
+      "proof_path": "research/2026-12-12-period12/selective.md",
+      "notes": "Both ternary spectra. The inward decimal rounds (38626 - 1885 sqrt(10))/7508. The same selective table and three entries now reach the sharp maximum for this background language. The true component endpoint remains open.",
+      "verification": {
+        "report_path": "research/2026-12-12-period12/selective.json",
+        "command": "python3 -B research/2026-12-12-period12/selective.py",
+        "date": "2026-12-12",
+        "code_commit": "865e677d8b665b7b72276a8b613daeff8e22fb7a"
+      }
     }
   ]
 }
