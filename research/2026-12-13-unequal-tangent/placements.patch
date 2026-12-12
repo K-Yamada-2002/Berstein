@@ -1,0 +1,134 @@
+--- cover.cpp
++++ placements.cpp
+@@ -1,2 +1,2 @@
+-// Derived from moving-bands/project.cpp. The Python driver checks each
+-// exceptional prefix pair. Integer comparisons decide each advance.
++// Two independent placements for a single root on the one-ban graph.
++// The Python driver checks the root and the coordinate enclosures.
+@@ -19,0 +20,4 @@
++// Placement i is 1+scale[i]*(z-alpha)/(beta[i]+gamma[i]*z).
++// Both derivatives have numerator 5 after normalizing the bottom rows.
++Range alpha,scale[2],betas[2],gammas[2];
++const Range one{unit,unit};
+@@ -22 +26 @@
+-    int a,b,c,d,id;
++    int a,b,c,d,id,arm;
+@@ -28,2 +32,3 @@
+-    Node(int a,int b,int c,int d,int id):
+-        a(a),b(b),c(c),d(d),id(id) {
++    Node(int a,int b,int c,int d,int id,int arm):
++        a(a),b(b),c(c),d(d),id(id),arm(arm) {
++        Range beta=betas[arm],gamma=gammas[arm];
+@@ -33 +38,8 @@
+-        inside=Wide(d)*(s.shape.lower+1)<=Wide(c)*unit && Wide(c)*unit<=Wide(d)*(s.shape.upper-1);
++        auto coef=[](int a,int c,Integer x,Integer y){
++            return Wide(a)*x+Wide(c)*y;
++        };
++        // Use independent outer bounds on numerator and denominator.
++        inside = Wide(s.shape.lower+1)*coef(b,d,gamma.upper,beta.upper)
++                   < unit*coef(a,c,gamma.lower,beta.lower) &&
++                 unit*coef(a,c,gamma.upper,beta.upper)
++                   < Wide(s.shape.upper-1)*coef(b,d,gamma.lower,beta.lower);
+@@ -36,2 +48,5 @@
+-        low=floor_quotient(denom(anchor.lower),unit/1024);
+-        high=ceil_quotient(denom(anchor.upper),unit/1024);
++        auto bound=[&](Integer z,Integer x,Integer y) {
++            return coef(a,c,x,y)*z+coef(b,d,x,y)*unit;
++        };
++        low=floor_quotient(bound(anchor.lower,gamma.lower,beta.lower),Wide(unit)*(unit/1024));
++        high=ceil_quotient(bound(anchor.upper,gamma.upper,beta.upper),Wide(unit)*(unit/1024));
+@@ -44 +59 @@
+-            return Range{floor_quotient(num(t.lower),denom(t.lower)),
++            Range z{floor_quotient(num(t.lower),denom(t.lower)),
+@@ -45,0 +61,2 @@
++            auto diff=product(scale[arm],sum(z,negative(alpha)));
++            return sum(one,quotient(diff,sum(beta,product(gamma,z))));
+@@ -48 +65 @@
+-        require(0<=lo.lower && hi.upper<=unit && lo.lower<=hi.upper,"range");
++        require(0<=lo.lower && hi.upper<=2*unit && lo.lower<=hi.upper,"range");
+@@ -57 +74 @@
+-        pool.emplace_back(s->b,s->a+k*s->b,s->d,s->c+k*s->d,v);
++        pool.emplace_back(s->b,s->a+k*s->b,s->d,s->c+k*s->d,v,s->arm);
+@@ -141 +158 @@
+-// Root matrices, state indices and exceptional-prefix guards are
++// Root matrices and state indices are
+@@ -144,2 +161,2 @@
+-map<string,Node*> stems;
+-Node* load() {
++map<string,Node*> stems[2];
++Node* load(int arm) {
+@@ -149 +166 @@
+-    auto& ptr=stems[word];
++    auto& ptr=stems[arm][word];
+@@ -152 +169 @@
+-        pool.emplace_back(a,b,c,d,i);
++        pool.emplace_back(a,b,c,d,i,arm);
+@@ -162,14 +179,3 @@
+-    stems.clear();
+-    vector<Root> roots;
+-    vector<int> hits;
+-    auto read_roots=[&](){
+-        int k;
+-        require(bool(cin>>k) && k>=0 && k<20000,"bad number of roots");
+-        while(k-->0){
+-            auto x=load(),y=load();
+-            roots.push_back({x,y});
+-            hits.push_back(0);
+-        }
+-    };
+-    read_roots();
+-    int base=int(roots.size());
++    stems[0].clear();
++    stems[1].clear();
++    auto x=load(0),y=load(1);
+@@ -178,3 +184,2 @@
+-    auto offer_root=[&](int i){
+-        auto [x,y]=roots[i];
+-        if(x->lo.lower+y->lo.lower>front || x->hi.upper+y->hi.upper<=front)return;
++    for(front=lo;front<hi;front=best){
++        best=front;
+@@ -185,17 +190 @@
+-        if(best>front) hits[i]++;
+-    };
+-    for(front=lo;front<hi;front=best){
+-        best=front;
+-        for(int i=0; i<base && best==front; ++i) offer_root(i);
+-        for(int i=int(roots.size())-1; i>=base && best==front; --i) offer_root(i);
+-        if(best<=front){
+-            // Add the next fixed group when the current menus stop advancing.
+-            int old=int(roots.size());
+-            read_roots();
+-            for(int i=int(roots.size())-1; i>=old && best==front; --i) offer_root(i);
+-        }
+-        if(best<=front){
+-            cerr.precision(17);
+-            cerr<<"stalled "<<front<<" "<<double(front)/unit<<" count "<<count<<" tree "<<pool.size()<<endl;
+-            exit(2);
+-        }
++        require(best>front,"stalled");
+@@ -204 +193 @@
+-        if(count>3200000)throw runtime_error("band cap");
++        if(count>700000)throw runtime_error("band cap");
+@@ -207,2 +195,0 @@
+-    for(auto u:hits)cout<<u<<" ";
+-    cout<<endl;
+@@ -217,0 +205 @@
++    factor*=5;
+@@ -244,2 +232,15 @@
+-    run(l,r);
+-}
++    alpha=read_range(cin);
++    int n=0;
++    require(bool(cin>>n) && n>0 && n<=48,"boxes");
++    for(int k=0;k<n;k++) {
++        for(int a=0;a<2;a++){
++            scale[a]=read_range(cin);
++            betas[a]=read_range(cin);
++            gammas[a]=read_range(cin);
++            require(scale[a].lower>0 && scale[a].upper<3*unit &&
++                    betas[a].lower>0 && gammas[a].lower>0 &&
++                    betas[a].upper+gammas[a].upper<4*unit,"placement");
++        }
++        run(l,r);
++    }
++}

@@ -1,0 +1,37 @@
+{
+  "common_block": 23,
+  "excluded_max_length": 24,
+  "scale": 281474976710656,
+  "margin": "2^-80",
+  "advances": 4100718,
+  "checks": [
+    {
+      "language": "five",
+      "start": "4.1",
+      "stop": "4.217",
+      "roots": 16,
+      "guard": "139957/34155",
+      "comparisons": 10,
+      "lo": 309622474381721,
+      "hi": 342555046656869,
+      "reached": 342555062830134,
+      "advances": 2078027,
+      "visits": 303883128,
+      "peak_visits": 275
+    },
+    {
+      "language": "one",
+      "start": "4.217",
+      "stop": "4.343896680136368212",
+      "roots": 30,
+      "guard": "165907/39346",
+      "comparisons": 28,
+      "lo": 342555046656868,
+      "hi": 378273286742913,
+      "reached": 378273317026876,
+      "advances": 2022691,
+      "visits": 235615991,
+      "peak_visits": 237
+    }
+  ]
+}
