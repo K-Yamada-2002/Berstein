@@ -773,6 +773,37 @@
         "date": "2026-12-12",
         "code_commit": "b073e7607b855a75689b974208b4c4fca5996840"
       }
+    },
+    {
+      "id": "adaptive-selective10-20261212",
+      "lower": "4.3507067942",
+      "upper": "4.35373",
+      "date": "2026-12-12",
+      "date_kind": "verification",
+      "status": "verified",
+      "forbidden_words": [
+        "1313",
+        "3131",
+        "21312",
+        "31113121",
+        "12131113",
+        "21113121",
+        "12131112",
+        "1111131213",
+        "3121311111",
+        "1111131212",
+        "2121311111"
+      ],
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/51b5cb6065586200814475d494681cf61af08fba/research/2026-12-12-adaptive-selective10/README.md",
+      "source_commit": "51b5cb6065586200814475d494681cf61af08fba",
+      "proof_path": "research/2026-12-12-adaptive-selective10/README.md",
+      "notes": "Both ternary spectra. Keeps the extension by 1 after the nine-digit stem, while ruling out 2 and 3. Three exact marked entries; 71,670,397 fixed rows and two independent guards.",
+      "verification": {
+        "report_path": "research/2026-12-12-adaptive-selective10/verification.json",
+        "command": "python3 -B research/2026-12-12-adaptive-selective10/verify.py",
+        "date": "2026-12-12",
+        "code_commit": "51b5cb6065586200814475d494681cf61af08fba"
+      }
     }
   ]
 }
