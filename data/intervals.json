@@ -1111,6 +1111,45 @@
         "date": "2026-12-13",
         "code_commit": "ed8993d8bd6ad496f710a96ef93a6a8e1937156a"
       }
+    },
+    {
+      "id": "successor-ranges-20261213",
+      "lower": "4.343892444745096283",
+      "upper": "4.3438983",
+      "date": "2026-12-13",
+      "date_kind": "verification",
+      "status": "verified",
+      "forbidden_words": [
+        "1313",
+        "3131",
+        "21312",
+        "31113121",
+        "12131113",
+        "21113121",
+        "12131112",
+        "11131213",
+        "31213111",
+        "31113122",
+        "22131113",
+        "311111312",
+        "213111113",
+        "111131212",
+        "212131111",
+        "2111113121",
+        "1213111112",
+        "311111113121",
+        "121311111113"
+      ],
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/8905d3a32dd993bf12565a305aa4b6a6f0e887d3/research/2026-12-13-successor-ranges/README.md",
+      "source_commit": "8905d3a32dd993bf12565a305aa4b6a6f0e887d3",
+      "proof_path": "research/2026-12-13-successor-ranges/README.md",
+      "notes": "Both ternary spectra. Inward rounding of 3+(2*sqrt(6806)-73)/145+3/2-sqrt(10)/4. The additional pair 311111113121 and 121311111113 gives one entry atom, 159,779,216 fixed rows and 5,776 joins. Sharp for the auxiliary background only.",
+      "verification": {
+        "report_path": "research/2026-12-13-successor-ranges/verification.json",
+        "command": "python3 -B research/2026-12-13-successor-ranges/verify.py",
+        "date": "2026-12-13",
+        "code_commit": "8905d3a32dd993bf12565a305aa4b6a6f0e887d3"
+      }
     }
   ]
 }
