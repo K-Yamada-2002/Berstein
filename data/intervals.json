@@ -1004,6 +1004,76 @@
         "date": "2026-12-13",
         "code_commit": "5fefc749fb95629a4b39a2b6a0c7b2cfcc7c1843"
       }
+    },
+    {
+      "id": "nine-letter-20261213",
+      "lower": "4.346273025316166716",
+      "upper": "4.34654",
+      "date": "2026-12-13",
+      "date_kind": "verification",
+      "status": "verified",
+      "forbidden_words": [
+        "1313",
+        "3131",
+        "21312",
+        "31113121",
+        "12131113",
+        "21113121",
+        "12131112",
+        "11131213",
+        "31213111",
+        "1111131212",
+        "2121311111",
+        "31113122",
+        "22131113",
+        "311111312",
+        "213111113"
+      ],
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/7d4ca7c39ca2fd7a42ed4a1a4c9e0e252b1931f9/research/2026-12-13-nine-letter/README.md",
+      "source_commit": "7d4ca7c39ca2fd7a42ed4a1a4c9e0e252b1931f9",
+      "proof_path": "research/2026-12-13-nine-letter/README.md",
+      "notes": "Both ternary spectra. Inward rounding of (3065480-11617*sqrt(10))/696860. Shortened the reversed pair to 311111312 and 213111113. One entry, 123,014,835 fixed rows and 4,225 joins. Sharp for the auxiliary background only.",
+      "verification": {
+        "report_path": "research/2026-12-13-nine-letter/verification.json",
+        "command": "python3 -B research/2026-12-13-nine-letter/verify.py",
+        "date": "2026-12-13",
+        "code_commit": "7d4ca7c39ca2fd7a42ed4a1a4c9e0e252b1931f9"
+      }
+    },
+    {
+      "id": "two-periods-20261213",
+      "lower": "4.345786977344251017",
+      "upper": "4.34628",
+      "date": "2026-12-13",
+      "date_kind": "verification",
+      "status": "verified",
+      "forbidden_words": [
+        "1313",
+        "3131",
+        "21312",
+        "31113121",
+        "12131113",
+        "21113121",
+        "12131112",
+        "11131213",
+        "31213111",
+        "31113122",
+        "22131113",
+        "311111312",
+        "213111113",
+        "111131212",
+        "212131111"
+      ],
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/7d4ca7c39ca2fd7a42ed4a1a4c9e0e252b1931f9/research/2026-12-13-two-periods/README.md",
+      "source_commit": "7d4ca7c39ca2fd7a42ed4a1a4c9e0e252b1931f9",
+      "proof_path": "research/2026-12-13-two-periods/README.md",
+      "notes": "Both ternary spectra. Inward rounding of 3+(8*sqrt(62)-45)/29+(18092-2*sqrt(10))/24933. Periods 11111213 and 2313. Two entries meeting at 4.346, 104,405,541 fixed rows and 3,844 live joins. Sharp for the auxiliary background only.",
+      "verification": {
+        "report_path": "research/2026-12-13-two-periods/verification.json",
+        "command": "python3 -B research/2026-12-13-two-periods/verify.py",
+        "date": "2026-12-13",
+        "code_commit": "7d4ca7c39ca2fd7a42ed4a1a4c9e0e252b1931f9"
+      }
     }
   ]
 }
