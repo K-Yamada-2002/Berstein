@@ -969,6 +969,41 @@
         "date": "2026-12-13",
         "code_commit": "048be91e6fa03d22b6bc3e3c99cf3c0f69c6377c"
       }
+    },
+    {
+      "id": "ten-letter-20261213",
+      "lower": "4.346528658934342053",
+      "upper": "4.34672",
+      "date": "2026-12-13",
+      "date_kind": "verification",
+      "status": "verified",
+      "forbidden_words": [
+        "1313",
+        "3131",
+        "21312",
+        "31113121",
+        "12131113",
+        "21113121",
+        "12131112",
+        "11131213",
+        "31213111",
+        "1111131212",
+        "2121311111",
+        "31113122",
+        "22131113",
+        "1311111312",
+        "2131111131"
+      ],
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/5fefc749fb95629a4b39a2b6a0c7b2cfcc7c1843/research/2026-12-13-ten-letter/README.md",
+      "source_commit": "5fefc749fb95629a4b39a2b6a0c7b2cfcc7c1843",
+      "proof_path": "research/2026-12-13-ten-letter/README.md",
+      "notes": "Both ternary spectra. Inward rounding of (4279318 - 16700 sqrt(10))/972387. Replaced the eleven-digit palindrome by its two ten-digit subwords. One entry, 135,578,343 fixed rows and 4,624 joins. Sharp for the auxiliary background only.",
+      "verification": {
+        "report_path": "research/2026-12-13-ten-letter/verification.json",
+        "command": "python3 -B research/2026-12-13-ten-letter/verify.py",
+        "date": "2026-12-13",
+        "code_commit": "5fefc749fb95629a4b39a2b6a0c7b2cfcc7c1843"
+      }
     }
   ]
 }
