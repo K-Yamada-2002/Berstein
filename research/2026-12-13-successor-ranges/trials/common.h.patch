@@ -1,0 +1,16 @@
+--- common.h
++++ common.h
+@@ -5 +5 @@
+-    return (16*j+(s.parity?1:-1)*min(j,64-j))*(unit/1024);
++    return (16*j+(s.parity?1:-1)*min(j,128-j))*(unit/2048);
+@@ -53,0 +54,10 @@
++
++// Each chart has 128 target atoms.
++int first_set(unsigned __int128 m) {
++    require(m != 0, "empty mask");
++    if (uint64_t(m)) return __builtin_ctzll(uint64_t(m));
++    return 64 + __builtin_ctzll(uint64_t(m >> 64));
++}
++int population(unsigned __int128 m) {
++    return __builtin_popcountll(uint64_t(m)) + __builtin_popcountll(uint64_t(m >> 64));
++}

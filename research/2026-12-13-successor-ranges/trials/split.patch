@@ -1,0 +1,151 @@
+--- verify.cpp
++++ refine.cpp
+@@ -27 +27 @@
+-        require(data.first == -width && width > 0 && width <= 500 && n <= 100 &&
++        require(data.first == -width && width > 0 && width <= 500 && n <= 126 &&
+@@ -64,0 +65,5 @@
++#include "shape.h"
++#ifdef SEARCH
++struct Dependency {Mask bits; int child; short a,b;};
++vector<Dependency>* recording;
++#endif
+@@ -75 +80 @@
+-    Box(const Chart& chart, int geom, int bin, int a, int b)
++    Box(const Chart& chart, int geom, int bin, int a, int b, const Side *x=nullptr, const Side *y=nullptr)
+@@ -77 +82 @@
+-          left(c.data.sides[g/c.n]), right(c.data.sides[g%c.n]),
++          left(x ? *x : c.data.sides[g/c.n]), right(y ? *y : c.data.sides[g%c.n]),
+@@ -104,0 +110,3 @@
++#ifdef SEARCH
++        recording->push_back({need,x.state*c.n+y.state,short(a),short(b)});
++#endif
+@@ -145,2 +153,2 @@
+-vector<Offer> menu(const Chart& c, int g) {
+-    const auto &left=c.data.sides[g/c.n], &right=c.data.sides[g%c.n];
++vector<Offer> menu(const Chart& c, const Side& left, const Side& right,
++                   const vector<Offer>* parent=nullptr) {
+@@ -148 +156,3 @@
+-    for (int i=0; i<int(c.data.pairs.size()); i++) {
++    int count=parent ? int(parent->size()) : int(c.data.pairs.size());
++    for (int index=0; index<count; index++) {
++        int i=parent ? (*parent)[index].id : index;
+@@ -281 +291,6 @@
+-    require(argc==4,"usage: verify graph.dat powers mask");
++#ifdef SEARCH
++    require(argc==7,"search graph powers mask words parts output");
++    Chart c(argv[1],argv[2],argv[3]);
++    vector<vector<Dependency>> cache(c.bits.size());
++#else
++    require(argc==6,"verify graph powers mask words parts");
+@@ -283,4 +298,17 @@
+-    long long rows=0, split=0, failures=0, retries=0;
+-    for (int g=0; g<c.n*c.n; g++) {
+-        auto offers=menu(c,g);
+-        for (int k=-c.width; k<0; k++) {
++#endif
++    int parts=stoi(argv[5]);
++    require(1<=parts && parts<=8,"bad shape count");
++    auto words=read_words(c,argv[4]);
++    vector<Side> small;
++    for(int i=0;i<c.n;i++)
++        for(int j=0;j<parts;j++)
++            small.push_back(tile(c,words,i,j,parts));
++#ifdef SEARCH
++    for(int round=1;round<=45;round++) {
++#endif
++    long long rows=0, split=0, failures=0, retries=0, rescued=0;
++    for(int g=0;g<c.n*c.n;g++) {
++
++        vector<Offer> offers;
++        vector<vector<Offer>> sub(parts*parts);
++        for(int k=-c.width;k<0;k++) {
+@@ -288,10 +316,24 @@
+-            if (!want) continue;
+-            rows += __builtin_popcountll(want);
+-            Mask whole=cover(Box(c,g,k,0,c.parts),offers,want);
+-            Mask rest=want & ~whole;
+-            if (!rest) continue;
+-            split += __builtin_popcountll(rest);
+-            for (int i=0; i<c.parts; i++) {
+-                Box piece(c,g,k,i,i+1);
+-                Mask part=cover(piece,offers,rest);
+-                for (Mask m=rest & ~part; m; m &= m-1) {
++            if(!want)continue;
++            rows+=__builtin_popcountll(want);
++#ifdef SEARCH
++            recording=&cache[g*c.width+c.width+k];
++            bool valid=round>1;
++            for(auto h:*recording) {
++                for(int t=h.a;t<=h.b;t++)
++                    if((c.row(h.child,t)&h.bits)!=h.bits){valid=false;break;}
++                if(!valid)break;
++            }
++            if(valid)continue;
++            recording->clear();
++#endif
++            if(offers.empty()) offers=menu(c,c.data.sides[g/c.n],c.data.sides[g%c.n]);
++            Mask rest=want & ~cover(Box(c,g,k,0,c.parts),offers,want);
++            if(!rest)continue;
++            split+=__builtin_popcountll(rest);
++            Mask missed=0, tiled=0;
++            for(int i=0;i<c.parts && (rest & ~missed);i++) {
++                Box box(c,g,k,i,i+1);
++                Mask need=rest & ~missed;
++                Mask residual=need & ~cover(box,offers,need);
++#ifdef FULL_RETRY
++                for(Mask m=residual;m;m&=m-1){
+@@ -299 +341 @@
+-                    part |= retry(piece,offers,__builtin_ctzll(m));
++                    residual &= ~retry(box,offers,__builtin_ctzll(m));
+@@ -301,4 +343,11 @@
+-                if (rest & ~part) {
+-                    if (failures<10) cerr << "uncovered " << g << ' ' << k << ' '
+-                        << i << ' ' << (rest & ~part) << '\n';
+-                    failures++;
++#endif
++                if(!residual)continue;
++                tiled |= residual;
++                Mask passed=residual;
++                for(int j=0;j<parts*parts && passed;j++) {
++                    auto& x=small[(g/c.n)*parts+j/parts];
++                    auto& y=small[(g%c.n)*parts+j%parts];
++                    if(sub[j].empty())sub[j]=menu(c,x,y,&offers);
++                    Box piece(c,g,k,i,i+1,&x,&y);
++                    Mask proved=cover(piece,sub[j],passed);
++                    passed &= proved;
+@@ -306,3 +355,24 @@
+-            }
+-        }
+-    }
++                missed |= residual & ~passed;
++            }
++            rescued+=__builtin_popcountll(tiled & ~missed);
++            if(missed) {
++                failures+=__builtin_popcountll(missed);
++#ifdef SEARCH
++                c.bits[g*c.width+c.width+k]&=~missed;
++#else
++                if(failures<15) cerr<<"failed "<<g<<" "<<k<<" "<<missed<<endl;
++#endif
++            }
++        }
++    }
++#ifdef SEARCH
++    cout<<round<<" "<<rows-failures<<" "<<split<<" "<<retries<<" "<<rescued<<" "<<failures<<endl;
++    if(!failures||round==1||round%5==0) {
++        ofstream out(argv[6],ios::binary);
++        out.write(reinterpret_cast<const char*>(c.bits.data()),c.bits.size()*8);
++        out.close();
++        require(bool(out),"output failed");
++    }
++    if(!failures || failures>20000)break;
++    }
++#else
+@@ -310 +380,2 @@
+-         << ",\"split_rows\":" << split << ",\"retries\":" << retries << ",\"failures\":" << failures << "}\n";
++         << ",\"split_rows\":" << split << ",\"retries\":" << retries
++         << ",\"shape_rows\":"<<rescued<<",\"failures\":" << failures << "}\n";
+@@ -312 +383,2 @@
+-}
++#endif
++}
