@@ -688,6 +688,33 @@
         "date": "2026-12-12",
         "code_commit": "d6487d58edd702b9c3fc5c8008e1c3e5a20741f6"
       }
+    },
+    {
+      "id": "adaptive-bins-20261212",
+      "lower": "4.357119437876171802",
+      "upper": "4.37348",
+      "date": "2026-12-12",
+      "date_kind": "verification",
+      "status": "verified",
+      "forbidden_words": [
+        "1313",
+        "3131",
+        "21312",
+        "31113121",
+        "12131113",
+        "21113121",
+        "12131112"
+      ],
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/173a24ea0b5cf2c01af7206111dd8c62ab122a3c/research/2026-12-12-adaptive-bins/README.md",
+      "source_commit": "173a24ea0b5cf2c01af7206111dd8c62ab122a3c",
+      "proof_path": "research/2026-12-12-adaptive-bins/README.md",
+      "notes": "Both ternary spectra. The registry rounds 6 sqrt(646)/35 inward. This is the sharp background maximum for these seven bans. The exact component endpoint is open. The fixed proof checks 25,277,370 stored rows and 19 physical entries.",
+      "verification": {
+        "report_path": "research/2026-12-12-adaptive-bins/verification.json",
+        "command": "python3 -B research/2026-12-12-adaptive-bins/verify.py",
+        "date": "2026-12-12",
+        "code_commit": "173a24ea0b5cf2c01af7206111dd8c62ab122a3c"
+      }
     }
   ]
 }
