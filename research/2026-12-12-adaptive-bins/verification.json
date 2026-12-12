@@ -1,0 +1,177 @@
+{
+  "verification_date": "2026-12-12",
+  "lower_exact": "6*sqrt(646)/35",
+  "upper": "4.37348",
+  "lower_inward_decimal": "4.357119437876171802",
+  "sharp_guard": {
+    "radius": 12,
+    "residual_bulk": [
+      [
+        "111113121311",
+        "121311111312"
+      ],
+      [
+        "121311111312",
+        "111113121311"
+      ]
+    ],
+    "bulk_visits": 115,
+    "near_visits": 7645,
+    "near_positions": 456,
+    "residual_near": 0,
+    "periods": [
+      "1111131213",
+      "1213111113"
+    ],
+    "equations": [
+      [
+        140,
+        436,
+        -325
+      ],
+      [
+        140,
+        404,
+        -373
+      ]
+    ]
+  },
+  "separate_rational_guard": "4357119437877/1000000000000",
+  "graph_sha256": "243a02308e74538a67191b8651050a888fc704b940f2587ba935b92c255b5a32",
+  "half_mask_sha256": "5e338a54e0e8fb5a148b8cb323462ed0937227a20dc3397fbb5150da1b38182a",
+  "geometry": {
+    "transitions": 18332,
+    "aliases": 13368,
+    "concrete_chain_exact_shape": 19,
+    "states": 56,
+    "pairs": 31973,
+    "tags": 197,
+    "bindings": 3
+  },
+  "entry": {
+    "root_rows": 19,
+    "interval": [
+      "1089279859469/250000000000",
+      "109337/25000"
+    ],
+    "exact": true,
+    "admissible_mask_bytes": 62418944,
+    "claimed_graft_join_exact": true
+  },
+  "guard_radius": 28,
+  "padding_pairs": 729,
+  "guard_checks": [
+    {
+      "root": "1112/1212",
+      "fraction_cases": 5688,
+      "integer_cases": 5764
+    },
+    {
+      "root": "11121/121111",
+      "fraction_cases": 5297,
+      "integer_cases": 5452
+    },
+    {
+      "root": "11121/12121",
+      "fraction_cases": 5434,
+      "integer_cases": 5549
+    },
+    {
+      "root": "111211/12132",
+      "fraction_cases": 5142,
+      "integer_cases": 5244
+    },
+    {
+      "root": "111211/12133",
+      "fraction_cases": 5158,
+      "integer_cases": 5254
+    },
+    {
+      "root": "111212/12133",
+      "fraction_cases": 5053,
+      "integer_cases": 5114
+    },
+    {
+      "root": "111213/121212",
+      "fraction_cases": 4895,
+      "integer_cases": 4957
+    },
+    {
+      "root": "111213/121213",
+      "fraction_cases": 4956,
+      "integer_cases": 5008
+    },
+    {
+      "root": "11131111/12111311",
+      "fraction_cases": 4342,
+      "integer_cases": 4493
+    },
+    {
+      "root": "11133/121321",
+      "fraction_cases": 5135,
+      "integer_cases": 5226
+    },
+    {
+      "root": "11133/12133",
+      "fraction_cases": 5277,
+      "integer_cases": 5336
+    },
+    {
+      "root": "12113/11133",
+      "fraction_cases": 5315,
+      "integer_cases": 5376
+    },
+    {
+      "root": "1212/11132",
+      "fraction_cases": 5465,
+      "integer_cases": 5534
+    },
+    {
+      "root": "12121/111212",
+      "fraction_cases": 5132,
+      "integer_cases": 5219
+    },
+    {
+      "root": "12121/111311",
+      "fraction_cases": 5279,
+      "integer_cases": 5406
+    },
+    {
+      "root": "12121/11132",
+      "fraction_cases": 5337,
+      "integer_cases": 5419
+    },
+    {
+      "root": "12121/11133",
+      "fraction_cases": 5353,
+      "integer_cases": 5429
+    },
+    {
+      "root": "121213/1112133",
+      "fraction_cases": 4692,
+      "integer_cases": 4741
+    },
+    {
+      "root": "12131123/11122313",
+      "fraction_cases": 4049,
+      "integer_cases": 4103
+    }
+  ],
+  "unsplit_control": {
+    "geometry": 0,
+    "bin": -102,
+    "atom": 28,
+    "common_runs": 5719,
+    "missed_normalized_interval": [
+      "209907/1000000",
+      "209909/1000000"
+    ]
+  },
+  "closure": {
+    "geometries": 3136,
+    "rows": 25277370,
+    "split_rows": 20105,
+    "retries": 9,
+    "failures": 0
+  }
+}
