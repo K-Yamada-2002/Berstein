@@ -835,6 +835,39 @@
         "date": "2026-12-12",
         "code_commit": "865e677d8b665b7b72276a8b613daeff8e22fb7a"
       }
+    },
+    {
+      "id": "keep3-eighths-20261212",
+      "lower": "4.349640191226409210",
+      "upper": "4.35071",
+      "date": "2026-12-12",
+      "date_kind": "verification",
+      "status": "verified",
+      "forbidden_words": [
+        "1313",
+        "3131",
+        "21312",
+        "31113121",
+        "12131113",
+        "21113121",
+        "12131112",
+        "1111131213",
+        "3121311111",
+        "1111131212",
+        "2121311111",
+        "31113122",
+        "22131113"
+      ],
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/2c4e400f90e1007d4b409fb8ffdd2e1aafd3fcca/research/2026-12-12-keep3/README.md",
+      "source_commit": "2c4e400f90e1007d4b409fb8ffdd2e1aafd3fcca",
+      "proof_path": "research/2026-12-12-keep3/README.md",
+      "notes": "Both ternary spectra. The inward decimal rounds (618245 - 2348 sqrt(10))/140430. Keeps 3 after 3111312. One entry and 86,287,631 stored rows with eight ratio pieces. Sharp for this unmarked language only.",
+      "verification": {
+        "report_path": "research/2026-12-12-keep3/verification.json",
+        "command": "python3 -B research/2026-12-12-keep3/verify.py",
+        "date": "2026-12-12",
+        "code_commit": "2c4e400f90e1007d4b409fb8ffdd2e1aafd3fcca"
+      }
     }
   ]
 }

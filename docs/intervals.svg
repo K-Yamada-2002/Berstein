@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="3484" viewBox="0 0 1200 3484" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="3594" viewBox="0 0 1200 3594" role="img" aria-labelledby="title desc">
 <title id="title">Berstein interval atlas: Markov spectrum</title>
 <desc id="desc">The target is [4.1,4.52]. Colored segments are recorded interval inclusions; uncolored regions are not classified. Amber means upstream-reported, green means locally verified.</desc>
-<rect width="1200" height="3484" fill="#f8fafc"/>
+<rect width="1200" height="3594" fill="#f8fafc"/>
 <g font-family="sans-serif" fill="#17263b">
 <text x="60" y="50" font-size="30">Berstein conjecture · recorded intervals in M</text>
 <text x="60" y="84" font-size="18">Target [4.1, 4.52] · uncolored = unclassified, not excluded from M</text>
@@ -18,6 +18,7 @@
 <text x="1053.476" y="190" font-size="16">4.5</text>
 <line x1="1120.000" y1="140" x2="1120.000" y2="164" stroke="#56687c"/>
 <text x="1103.000" y="190" font-size="16">4.52</text>
+<line x1="698.156664" y1="150" x2="700.805714" y2="150" stroke="#12836b" stroke-width="12"><title>keep3-eighths-20261212</title></line>
 <line x1="700.797776" y1="150" x2="708.283810" y2="150" stroke="#12836b" stroke-width="12"><title>selective10-sharp-20261212</title></line>
 <line x1="700.797776" y1="150" x2="708.283810" y2="150" stroke="#12836b" stroke-width="12"><title>adaptive-selective10-20261212</title></line>
 <line x1="708.275911" y1="150" x2="716.678095" y2="150" stroke="#12836b" stroke-width="12"><title>adaptive-period10-20261212</title></line>
@@ -50,120 +51,124 @@
 <line x1="1096.486987" y1="150" x2="1098.346383" y2="150" stroke="#12836b" stroke-width="12"><title>pairs4-reuse-upper-20261122</title></line>
 <line x1="1096.488423" y1="150" x2="1098.346383" y2="150" stroke="#12836b" stroke-width="12"><title>pairs4-31313-13131-31213-20261122</title></line>
 <line x1="1097.835322" y1="150" x2="1120.000000" y2="150" stroke="#b7791f" stroke-width="12"><title>lower-31313-13131-20261015</title></line>
-<text x="60" y="231" font-size="17">Recorded union: 40.3079% of target length (overlaps counted once)</text>
+<text x="60" y="231" font-size="17">Recorded union: 40.5619% of target length (overlaps counted once)</text>
 <text x="60" y="282" font-size="19" fill="#12836b">2026-12-12 (verification) · forbidden {1313, 3131, 21312, 31113121, 12131113, 21113121,</text>
-<text x="60" y="306" font-size="19" fill="#12836b">12131112, 1111131213, 3121311111, 1111131212, 2121311111}</text>
-<text x="60" y="333" font-size="19">[4.350706794163905829, 4.35373] ⊂ M · verified</text>
-<text x="60" y="357" font-size="14">Source 865e677d8b66 · selective10-sharp-20261212</text>
+<text x="60" y="306" font-size="19" fill="#12836b">12131112, 1111131213, 3121311111, 1111131212, 2121311111, 31113122, 22131113}</text>
+<text x="60" y="333" font-size="19">[4.349640191226409210, 4.35071] ⊂ M · verified</text>
+<text x="60" y="357" font-size="14">Source 2c4e400f90e1 · keep3-eighths-20261212</text>
 <text x="60" y="392" font-size="19" fill="#12836b">2026-12-12 (verification) · forbidden {1313, 3131, 21312, 31113121, 12131113, 21113121,</text>
 <text x="60" y="416" font-size="19" fill="#12836b">12131112, 1111131213, 3121311111, 1111131212, 2121311111}</text>
-<text x="60" y="443" font-size="19">[4.3507067942, 4.35373] ⊂ M · verified</text>
-<text x="60" y="467" font-size="14">Source 51b5cb606558 · adaptive-selective10-20261212</text>
+<text x="60" y="443" font-size="19">[4.350706794163905829, 4.35373] ⊂ M · verified</text>
+<text x="60" y="467" font-size="14">Source 865e677d8b66 · selective10-sharp-20261212</text>
 <text x="60" y="502" font-size="19" fill="#12836b">2026-12-12 (verification) · forbidden {1313, 3131, 21312, 31113121, 12131113, 21113121,</text>
-<text x="60" y="526" font-size="19" fill="#12836b">12131112, 1111131213, 3121311111}</text>
-<text x="60" y="553" font-size="19">[4.3537268101, 4.35712] ⊂ M · verified</text>
-<text x="60" y="577" font-size="14">Source b073e7607b85 · adaptive-period10-20261212</text>
+<text x="60" y="526" font-size="19" fill="#12836b">12131112, 1111131213, 3121311111, 1111131212, 2121311111}</text>
+<text x="60" y="553" font-size="19">[4.3507067942, 4.35373] ⊂ M · verified</text>
+<text x="60" y="577" font-size="14">Source 51b5cb606558 · adaptive-selective10-20261212</text>
 <text x="60" y="612" font-size="19" fill="#12836b">2026-12-12 (verification) · forbidden {1313, 3131, 21312, 31113121, 12131113, 21113121,</text>
-<text x="60" y="636" font-size="19" fill="#12836b">12131112, 121311111312, 213111113121}</text>
-<text x="60" y="663" font-size="19">[4.3570398722, 4.35712] ⊂ M · verified</text>
-<text x="60" y="687" font-size="14">Source 6cebd708df69 · adaptive-period12-20261212</text>
+<text x="60" y="636" font-size="19" fill="#12836b">12131112, 1111131213, 3121311111}</text>
+<text x="60" y="663" font-size="19">[4.3537268101, 4.35712] ⊂ M · verified</text>
+<text x="60" y="687" font-size="14">Source b073e7607b85 · adaptive-period10-20261212</text>
 <text x="60" y="722" font-size="19" fill="#12836b">2026-12-12 (verification) · forbidden {1313, 3131, 21312, 31113121, 12131113, 21113121,</text>
-<text x="60" y="746" font-size="19" fill="#12836b">12131112}</text>
-<text x="60" y="773" font-size="19">[4.357119437876171802, 4.37348] ⊂ M · verified</text>
-<text x="60" y="797" font-size="14">Source 173a24ea0b5c · adaptive-bins-20261212</text>
-<text x="60" y="832" font-size="19" fill="#12836b">2026-12-12 (verification) · forbidden {1313, 3131, 21312, 311131213, 312131113,</text>
-<text x="60" y="856" font-size="19" fill="#12836b">131212131, 3121213, 13111312121213, 31113121212131113121212, 131212121311131212,</text>
-<text x="60" y="880" font-size="19" fill="#12836b">1323121212131113121212121}</text>
-<text x="60" y="907" font-size="19">[4.373473184980353028, 4.37347324127] ⊂ M · verified</text>
-<text x="60" y="931" font-size="14">Source d6487d58edd7 · predecessor-ratio-holes-20261212</text>
-<text x="60" y="966" font-size="19" fill="#12836b">2026-12-08 (verification) · forbidden {1313, 3131, 21312, 311131213, 312131113,</text>
-<text x="60" y="990" font-size="19" fill="#12836b">131212131, 3121213, 13111312121213, 31113121212131113121212, 1312121213111312121}</text>
-<text x="60" y="1017" font-size="19">[4.373473241262008879, 4.37347684] ⊂ M · verified</text>
-<text x="60" y="1041" font-size="14">Source dde84408c4ad · r7-prefix19-exact-guard-20261208</text>
-<text x="60" y="1076" font-size="19" fill="#12836b">2026-12-07 (verification) · forbidden {1313, 3131, 21312, 311131213, 312131113,</text>
+<text x="60" y="746" font-size="19" fill="#12836b">12131112, 121311111312, 213111113121}</text>
+<text x="60" y="773" font-size="19">[4.3570398722, 4.35712] ⊂ M · verified</text>
+<text x="60" y="797" font-size="14">Source 6cebd708df69 · adaptive-period12-20261212</text>
+<text x="60" y="832" font-size="19" fill="#12836b">2026-12-12 (verification) · forbidden {1313, 3131, 21312, 31113121, 12131113, 21113121,</text>
+<text x="60" y="856" font-size="19" fill="#12836b">12131112}</text>
+<text x="60" y="883" font-size="19">[4.357119437876171802, 4.37348] ⊂ M · verified</text>
+<text x="60" y="907" font-size="14">Source 173a24ea0b5c · adaptive-bins-20261212</text>
+<text x="60" y="942" font-size="19" fill="#12836b">2026-12-12 (verification) · forbidden {1313, 3131, 21312, 311131213, 312131113,</text>
+<text x="60" y="966" font-size="19" fill="#12836b">131212131, 3121213, 13111312121213, 31113121212131113121212, 131212121311131212,</text>
+<text x="60" y="990" font-size="19" fill="#12836b">1323121212131113121212121}</text>
+<text x="60" y="1017" font-size="19">[4.373473184980353028, 4.37347324127] ⊂ M · verified</text>
+<text x="60" y="1041" font-size="14">Source d6487d58edd7 · predecessor-ratio-holes-20261212</text>
+<text x="60" y="1076" font-size="19" fill="#12836b">2026-12-08 (verification) · forbidden {1313, 3131, 21312, 311131213, 312131113,</text>
 <text x="60" y="1100" font-size="19" fill="#12836b">131212131, 3121213, 13111312121213, 31113121212131113121212, 1312121213111312121}</text>
-<text x="60" y="1127" font-size="19">[4.373473241263, 4.37347684] ⊂ M · verified</text>
-<text x="60" y="1151" font-size="14">Source 58e23d176bfb · r7-prefix19-20261207</text>
-<text x="60" y="1186" font-size="19" fill="#12836b">2026-12-07 (verification) · forbidden {1313, 21312, 311131213, 312131113, 3131,</text>
-<text x="60" y="1210" font-size="19" fill="#12836b">131212131, 3121213, 13111312121213, 31113121212131113121212, 13121212131113121212}</text>
-<text x="60" y="1237" font-size="19">[4.373473940903, 4.37347684] ⊂ M · verified</text>
-<text x="60" y="1261" font-size="14">Source ae1e4fac2f6c · r7-prefix20-20261207</text>
+<text x="60" y="1127" font-size="19">[4.373473241262008879, 4.37347684] ⊂ M · verified</text>
+<text x="60" y="1151" font-size="14">Source dde84408c4ad · r7-prefix19-exact-guard-20261208</text>
+<text x="60" y="1186" font-size="19" fill="#12836b">2026-12-07 (verification) · forbidden {1313, 3131, 21312, 311131213, 312131113,</text>
+<text x="60" y="1210" font-size="19" fill="#12836b">131212131, 3121213, 13111312121213, 31113121212131113121212, 1312121213111312121}</text>
+<text x="60" y="1237" font-size="19">[4.373473241263, 4.37347684] ⊂ M · verified</text>
+<text x="60" y="1261" font-size="14">Source 58e23d176bfb · r7-prefix19-20261207</text>
 <text x="60" y="1296" font-size="19" fill="#12836b">2026-12-07 (verification) · forbidden {1313, 21312, 311131213, 312131113, 3131,</text>
-<text x="60" y="1320" font-size="19" fill="#12836b">131212131, 3121213, 13111312121213, 31113121212131113121212, 131212121311131212121}</text>
-<text x="60" y="1347" font-size="19">[4.373475935474, 4.37347684] ⊂ M · verified</text>
-<text x="60" y="1371" font-size="14">Source dff13821ff06 · r7-prefix21-20261207</text>
-<text x="60" y="1406" font-size="19" fill="#12836b">2026-12-06 (verification) · forbidden {1313, 21312, 311131213, 312131113, 3131,</text>
-<text x="60" y="1430" font-size="19" fill="#12836b">131212131, 3121213, 13111312121213, 31113121212131113121212, 13121212131113121212121}</text>
-<text x="60" y="1457" font-size="19">[4.3734765611, 4.37347684] ⊂ M · verified</text>
-<text x="60" y="1481" font-size="14">Source a401b2ce2047 · r7-third-outward-20261206</text>
+<text x="60" y="1320" font-size="19" fill="#12836b">131212131, 3121213, 13111312121213, 31113121212131113121212, 13121212131113121212}</text>
+<text x="60" y="1347" font-size="19">[4.373473940903, 4.37347684] ⊂ M · verified</text>
+<text x="60" y="1371" font-size="14">Source ae1e4fac2f6c · r7-prefix20-20261207</text>
+<text x="60" y="1406" font-size="19" fill="#12836b">2026-12-07 (verification) · forbidden {1313, 21312, 311131213, 312131113, 3131,</text>
+<text x="60" y="1430" font-size="19" fill="#12836b">131212131, 3121213, 13111312121213, 31113121212131113121212, 131212121311131212121}</text>
+<text x="60" y="1457" font-size="19">[4.373475935474, 4.37347684] ⊂ M · verified</text>
+<text x="60" y="1481" font-size="14">Source dff13821ff06 · r7-prefix21-20261207</text>
 <text x="60" y="1516" font-size="19" fill="#12836b">2026-12-06 (verification) · forbidden {1313, 21312, 311131213, 312131113, 3131,</text>
-<text x="60" y="1540" font-size="19" fill="#12836b">131212131, 3121213, 13111312121213, 31113121212131113121212}</text>
-<text x="60" y="1567" font-size="19">[4.373476617354999912608, 4.37347684] ⊂ M · verified</text>
-<text x="60" y="1591" font-size="14">Source 0adb5272a1a8 · r7-second-outward-20261206</text>
+<text x="60" y="1540" font-size="19" fill="#12836b">131212131, 3121213, 13111312121213, 31113121212131113121212, 13121212131113121212121}</text>
+<text x="60" y="1567" font-size="19">[4.3734765611, 4.37347684] ⊂ M · verified</text>
+<text x="60" y="1591" font-size="14">Source a401b2ce2047 · r7-third-outward-20261206</text>
 <text x="60" y="1626" font-size="19" fill="#12836b">2026-12-06 (verification) · forbidden {1313, 21312, 311131213, 312131113, 3131,</text>
-<text x="60" y="1650" font-size="19" fill="#12836b">131212131, 3121213, 13111312121213}</text>
-<text x="60" y="1677" font-size="19">[4.3734767033560412905, 4.37347684] ⊂ M · verified</text>
-<text x="60" y="1701" font-size="14">Source 5904d6fdcc4a · r7-outward-20261206</text>
-<text x="60" y="1736" font-size="19" fill="#12836b">2026-12-05 (verification) · forbidden {1313, 21312, 311131213, 312131113, 3131,</text>
-<text x="60" y="1760" font-size="19" fill="#12836b">131212131, 3121213}</text>
-<text x="60" y="1787" font-size="19">[4.373476835166522, 4.37363719] ⊂ M · verified</text>
-<text x="60" y="1811" font-size="14">Source 9c484db82402 · r7-alternate-root-20261203</text>
-<text x="60" y="1846" font-size="19" fill="#12836b">2026-12-03 (verification) · forbidden {1313, 21312, 311131213, 312131113, 3131,</text>
-<text x="60" y="1870" font-size="19" fill="#12836b">131212131, 2121311131212}</text>
-<text x="60" y="1897" font-size="19">[4.373637185009, 4.373676789] ⊂ M · verified</text>
-<text x="60" y="1921" font-size="14">Source 175ff5af4de1 · w13-split-fixed-family-20261203</text>
-<text x="60" y="1956" font-size="19" fill="#12836b">2026-12-01 (verification) · forbidden {1313, 21312, 311131213, 312131113, 3131,</text>
-<text x="60" y="1980" font-size="19" fill="#12836b">131212131}</text>
-<text x="60" y="2007" font-size="19">[4.373676788060, 4.37367680] ⊂ M · verified</text>
-<text x="60" y="2031" font-size="14">Source 08da465e801d · exact-rival-floor-20261201</text>
-<text x="60" y="2066" font-size="19" fill="#12836b">2026-11-29 (verification) · forbidden {1313, 21312, 311131213, 312131113, 3131,</text>
+<text x="60" y="1650" font-size="19" fill="#12836b">131212131, 3121213, 13111312121213, 31113121212131113121212}</text>
+<text x="60" y="1677" font-size="19">[4.373476617354999912608, 4.37347684] ⊂ M · verified</text>
+<text x="60" y="1701" font-size="14">Source 0adb5272a1a8 · r7-second-outward-20261206</text>
+<text x="60" y="1736" font-size="19" fill="#12836b">2026-12-06 (verification) · forbidden {1313, 21312, 311131213, 312131113, 3131,</text>
+<text x="60" y="1760" font-size="19" fill="#12836b">131212131, 3121213, 13111312121213}</text>
+<text x="60" y="1787" font-size="19">[4.3734767033560412905, 4.37347684] ⊂ M · verified</text>
+<text x="60" y="1811" font-size="14">Source 5904d6fdcc4a · r7-outward-20261206</text>
+<text x="60" y="1846" font-size="19" fill="#12836b">2026-12-05 (verification) · forbidden {1313, 21312, 311131213, 312131113, 3131,</text>
+<text x="60" y="1870" font-size="19" fill="#12836b">131212131, 3121213}</text>
+<text x="60" y="1897" font-size="19">[4.373476835166522, 4.37363719] ⊂ M · verified</text>
+<text x="60" y="1921" font-size="14">Source 9c484db82402 · r7-alternate-root-20261203</text>
+<text x="60" y="1956" font-size="19" fill="#12836b">2026-12-03 (verification) · forbidden {1313, 21312, 311131213, 312131113, 3131,</text>
+<text x="60" y="1980" font-size="19" fill="#12836b">131212131, 2121311131212}</text>
+<text x="60" y="2007" font-size="19">[4.373637185009, 4.373676789] ⊂ M · verified</text>
+<text x="60" y="2031" font-size="14">Source 175ff5af4de1 · w13-split-fixed-family-20261203</text>
+<text x="60" y="2066" font-size="19" fill="#12836b">2026-12-01 (verification) · forbidden {1313, 21312, 311131213, 312131113, 3131,</text>
 <text x="60" y="2090" font-size="19" fill="#12836b">131212131}</text>
-<text x="60" y="2117" font-size="19">[4.37367679, 4.37373] ⊂ M · verified</text>
-<text x="60" y="2141" font-size="14">Source 073f374c2b08 · palindrome-guarded-seam-20261129</text>
-<text x="60" y="2176" font-size="19" fill="#12836b">2026-11-28 (verification) · forbidden {1313, 3131, 21312, 311131213, 312131113}</text>
-<text x="60" y="2203" font-size="19">[4.37372570974, 4.37719584] ⊂ M · verified</text>
-<text x="60" y="2227" font-size="14">Source c8d405e7451c · surgical-exact-cap-20261128</text>
-<text x="60" y="2262" font-size="19" fill="#12836b">2026-11-28 (verification) · forbidden {1313, 3131, 21312}</text>
-<text x="60" y="2289" font-size="19">[4.37719583303, 4.37719584] ⊂ M · verified</text>
-<text x="60" y="2313" font-size="14">Source c2b89b8a09f0 · mixed-exact-guard-20261128</text>
-<text x="60" y="2348" font-size="19" fill="#12836b">2026-11-28 (verification) · forbidden {1313, 3131, 21312}</text>
-<text x="60" y="2375" font-size="19">[4.37719584, 4.3775] ⊂ M · verified</text>
-<text x="60" y="2399" font-size="14">Source 7a40ef4d16dc · mixed-guard-grafts-20261128</text>
-<text x="60" y="2434" font-size="19" fill="#12836b">2026-11-27 (verification) · forbidden {1313, 3131, 21312}</text>
-<text x="60" y="2461" font-size="19">[4.3775, 4.44537] ⊂ M · verified</text>
-<text x="60" y="2485" font-size="14">Source e9d416ded075 · three-root-left-20261127</text>
-<text x="60" y="2520" font-size="19" fill="#12836b">2026-11-27 (verification) · forbidden {313, 1213121}</text>
-<text x="60" y="2547" font-size="19">[4.44537, 4.46467619] ⊂ M · verified</text>
-<text x="60" y="2571" font-size="14">Source fc074f3a7ba6 · seven-palindrome-left-20261127</text>
-<text x="60" y="2606" font-size="19" fill="#12836b">2026-11-27 (verification) · forbidden {313, 31213}</text>
-<text x="60" y="2633" font-size="19">[4.46467619, 4.468395306] ⊂ M · verified</text>
-<text x="60" y="2657" font-size="14">Source 301bcc4f7de2 · five-palindrome-left-20261127</text>
-<text x="60" y="2692" font-size="19" fill="#12836b">2026-11-27 (verification) · forbidden {313, 312131213}</text>
-<text x="60" y="2719" font-size="19">[4.468395306, 4.47197] ⊂ M · verified</text>
-<text x="60" y="2743" font-size="14">Source 117dae19701e · nine-palindrome-left-20261127</text>
-<text x="60" y="2778" font-size="19" fill="#12836b">2026-11-26 (verification) · forbidden {313, 12131213121}</text>
-<text x="60" y="2805" font-size="19">[4.47197, 4.47214] ⊂ M · verified</text>
-<text x="60" y="2829" font-size="14">Source 0939da0cf691 · atomic-313-left-20261126</text>
-<text x="60" y="2864" font-size="19" fill="#12836b">2026-11-24 (verification) · forbidden {313}</text>
-<text x="60" y="2891" font-size="19">[4.47213595499959, 4.50929088] ⊂ M · verified</text>
-<text x="60" y="2915" font-size="14">Source 2f4ba0f8ad33 · short313-sqrt20-20261124</text>
-<text x="60" y="2950" font-size="19" fill="#12836b">2026-11-23 (verification) · forbidden {31313, 13131, 31213, 1212131, 1312121}</text>
-<text x="60" y="2977" font-size="19">[4.50527928, 4.50963520] ⊂ M · verified</text>
-<text x="60" y="3001" font-size="14">Source 435e18fcdb8c · selective-seven-20261123</text>
-<text x="60" y="3036" font-size="19" fill="#12836b">2026-11-22 (verification) · forbidden {31313, 13131, 31213}</text>
-<text x="60" y="3063" font-size="19">[4.50720882, 4.51050429] ⊂ M · verified</text>
-<text x="60" y="3087" font-size="14">Source c55c881f2ee3 · pairs4-reuse-lower-20261122</text>
-<text x="60" y="3122" font-size="19" fill="#12836b">2026-11-22 (verification) · forbidden {31313, 13131, 31213}</text>
-<text x="60" y="3149" font-size="19">[4.51050429, 4.51050436] ⊂ M · verified</text>
-<text x="60" y="3173" font-size="14">Source 743f8b366add · pairs4-twofour-bridge-20261122</text>
-<text x="60" y="3208" font-size="19" fill="#12836b">2026-11-22 (verification) · forbidden {31313, 13131, 31213}</text>
-<text x="60" y="3235" font-size="19">[4.51050436, 4.51125527] ⊂ M · verified</text>
-<text x="60" y="3259" font-size="14">Source c55c881f2ee3 · pairs4-reuse-upper-20261122</text>
-<text x="60" y="3294" font-size="19" fill="#12836b">2026-11-22 (verification) · forbidden {31313, 13131, 31213}</text>
-<text x="60" y="3321" font-size="19">[4.51050494, 4.51125527] ⊂ M · verified</text>
-<text x="60" y="3345" font-size="14">Source 40bab33e2b4a · pairs4-31313-13131-31213-20261122</text>
-<text x="60" y="3380" font-size="19" fill="#b7791f">2026-10-15 (source-record) · forbidden {31313, 13131}</text>
-<text x="60" y="3407" font-size="19">[4.51104888, 4.52] ⊂ M · upstream-reported</text>
-<text x="60" y="3431" font-size="14">Source 32bb8505435c · lower-31313-13131-20261015</text>
-<text x="60" y="3459" font-size="16">Amber: upstream proof record, not rerun here. Green: full verification record attached.</text>
+<text x="60" y="2117" font-size="19">[4.373676788060, 4.37367680] ⊂ M · verified</text>
+<text x="60" y="2141" font-size="14">Source 08da465e801d · exact-rival-floor-20261201</text>
+<text x="60" y="2176" font-size="19" fill="#12836b">2026-11-29 (verification) · forbidden {1313, 21312, 311131213, 312131113, 3131,</text>
+<text x="60" y="2200" font-size="19" fill="#12836b">131212131}</text>
+<text x="60" y="2227" font-size="19">[4.37367679, 4.37373] ⊂ M · verified</text>
+<text x="60" y="2251" font-size="14">Source 073f374c2b08 · palindrome-guarded-seam-20261129</text>
+<text x="60" y="2286" font-size="19" fill="#12836b">2026-11-28 (verification) · forbidden {1313, 3131, 21312, 311131213, 312131113}</text>
+<text x="60" y="2313" font-size="19">[4.37372570974, 4.37719584] ⊂ M · verified</text>
+<text x="60" y="2337" font-size="14">Source c8d405e7451c · surgical-exact-cap-20261128</text>
+<text x="60" y="2372" font-size="19" fill="#12836b">2026-11-28 (verification) · forbidden {1313, 3131, 21312}</text>
+<text x="60" y="2399" font-size="19">[4.37719583303, 4.37719584] ⊂ M · verified</text>
+<text x="60" y="2423" font-size="14">Source c2b89b8a09f0 · mixed-exact-guard-20261128</text>
+<text x="60" y="2458" font-size="19" fill="#12836b">2026-11-28 (verification) · forbidden {1313, 3131, 21312}</text>
+<text x="60" y="2485" font-size="19">[4.37719584, 4.3775] ⊂ M · verified</text>
+<text x="60" y="2509" font-size="14">Source 7a40ef4d16dc · mixed-guard-grafts-20261128</text>
+<text x="60" y="2544" font-size="19" fill="#12836b">2026-11-27 (verification) · forbidden {1313, 3131, 21312}</text>
+<text x="60" y="2571" font-size="19">[4.3775, 4.44537] ⊂ M · verified</text>
+<text x="60" y="2595" font-size="14">Source e9d416ded075 · three-root-left-20261127</text>
+<text x="60" y="2630" font-size="19" fill="#12836b">2026-11-27 (verification) · forbidden {313, 1213121}</text>
+<text x="60" y="2657" font-size="19">[4.44537, 4.46467619] ⊂ M · verified</text>
+<text x="60" y="2681" font-size="14">Source fc074f3a7ba6 · seven-palindrome-left-20261127</text>
+<text x="60" y="2716" font-size="19" fill="#12836b">2026-11-27 (verification) · forbidden {313, 31213}</text>
+<text x="60" y="2743" font-size="19">[4.46467619, 4.468395306] ⊂ M · verified</text>
+<text x="60" y="2767" font-size="14">Source 301bcc4f7de2 · five-palindrome-left-20261127</text>
+<text x="60" y="2802" font-size="19" fill="#12836b">2026-11-27 (verification) · forbidden {313, 312131213}</text>
+<text x="60" y="2829" font-size="19">[4.468395306, 4.47197] ⊂ M · verified</text>
+<text x="60" y="2853" font-size="14">Source 117dae19701e · nine-palindrome-left-20261127</text>
+<text x="60" y="2888" font-size="19" fill="#12836b">2026-11-26 (verification) · forbidden {313, 12131213121}</text>
+<text x="60" y="2915" font-size="19">[4.47197, 4.47214] ⊂ M · verified</text>
+<text x="60" y="2939" font-size="14">Source 0939da0cf691 · atomic-313-left-20261126</text>
+<text x="60" y="2974" font-size="19" fill="#12836b">2026-11-24 (verification) · forbidden {313}</text>
+<text x="60" y="3001" font-size="19">[4.47213595499959, 4.50929088] ⊂ M · verified</text>
+<text x="60" y="3025" font-size="14">Source 2f4ba0f8ad33 · short313-sqrt20-20261124</text>
+<text x="60" y="3060" font-size="19" fill="#12836b">2026-11-23 (verification) · forbidden {31313, 13131, 31213, 1212131, 1312121}</text>
+<text x="60" y="3087" font-size="19">[4.50527928, 4.50963520] ⊂ M · verified</text>
+<text x="60" y="3111" font-size="14">Source 435e18fcdb8c · selective-seven-20261123</text>
+<text x="60" y="3146" font-size="19" fill="#12836b">2026-11-22 (verification) · forbidden {31313, 13131, 31213}</text>
+<text x="60" y="3173" font-size="19">[4.50720882, 4.51050429] ⊂ M · verified</text>
+<text x="60" y="3197" font-size="14">Source c55c881f2ee3 · pairs4-reuse-lower-20261122</text>
+<text x="60" y="3232" font-size="19" fill="#12836b">2026-11-22 (verification) · forbidden {31313, 13131, 31213}</text>
+<text x="60" y="3259" font-size="19">[4.51050429, 4.51050436] ⊂ M · verified</text>
+<text x="60" y="3283" font-size="14">Source 743f8b366add · pairs4-twofour-bridge-20261122</text>
+<text x="60" y="3318" font-size="19" fill="#12836b">2026-11-22 (verification) · forbidden {31313, 13131, 31213}</text>
+<text x="60" y="3345" font-size="19">[4.51050436, 4.51125527] ⊂ M · verified</text>
+<text x="60" y="3369" font-size="14">Source c55c881f2ee3 · pairs4-reuse-upper-20261122</text>
+<text x="60" y="3404" font-size="19" fill="#12836b">2026-11-22 (verification) · forbidden {31313, 13131, 31213}</text>
+<text x="60" y="3431" font-size="19">[4.51050494, 4.51125527] ⊂ M · verified</text>
+<text x="60" y="3455" font-size="14">Source 40bab33e2b4a · pairs4-31313-13131-31213-20261122</text>
+<text x="60" y="3490" font-size="19" fill="#b7791f">2026-10-15 (source-record) · forbidden {31313, 13131}</text>
+<text x="60" y="3517" font-size="19">[4.51104888, 4.52] ⊂ M · upstream-reported</text>
+<text x="60" y="3541" font-size="14">Source 32bb8505435c · lower-31313-13131-20261015</text>
+<text x="60" y="3569" font-size="16">Amber: upstream proof record, not rerun here. Green: full verification record attached.</text>
 </g></svg>
