@@ -1,0 +1,51 @@
+--- cover.cpp
++++ scaled.cpp
+@@ -19,0 +20,4 @@
++// Add a common placement 1+sqrt(5)*(z-alpha)/(beta+gamma*z),
++// p=(-alpha^2)^n, beta=1+alpha+p*alpha, gamma=1-p.
++Range p,alpha,radical,beta,gamma;
++const Range one{unit,unit};
+@@ -33 +37,8 @@
+-        inside=Wide(d)*(s.shape.lower+1)<=Wide(c)*unit && Wide(c)*unit<=Wide(d)*(s.shape.upper-1);
++        auto coef=[](int a,int c,Integer x,Integer y){
++            return Wide(a)*x+Wide(c)*y;
++        };
++        // Use independent outer bounds on numerator and denominator.
++        inside = Wide(s.shape.lower+1)*coef(b,d,gamma.upper,beta.upper)
++                   < unit*coef(a,c,gamma.lower,beta.lower) &&
++                 unit*coef(a,c,gamma.upper,beta.upper)
++                   < Wide(s.shape.upper-1)*coef(b,d,gamma.lower,beta.lower);
+@@ -36,2 +47,5 @@
+-        low=floor_quotient(denom(anchor.lower),unit/1024);
+-        high=ceil_quotient(denom(anchor.upper),unit/1024);
++        auto bound=[&](Integer z,Integer x,Integer y) {
++            return coef(a,c,x,y)*z+coef(b,d,x,y)*unit;
++        };
++        low=floor_quotient(bound(anchor.lower,gamma.lower,beta.lower),Wide(unit)*(unit/1024));
++        high=ceil_quotient(bound(anchor.upper,gamma.upper,beta.upper),Wide(unit)*(unit/1024));
+@@ -44 +58 @@
+-            return Range{floor_quotient(num(t.lower),denom(t.lower)),
++            Range z{floor_quotient(num(t.lower),denom(t.lower)),
+@@ -45,0 +60,2 @@
++            auto diff=product(radical,sum(z,negative(alpha)));
++            return sum(one,quotient(diff,sum(beta,product(gamma,z))));
+@@ -48 +64 @@
+-        require(0<=lo.lower && hi.upper<=unit && lo.lower<=hi.upper,"range");
++        require(0<=lo.lower && hi.upper<=2*unit && lo.lower<=hi.upper,"range");
+@@ -204 +220 @@
+-        if(count>3200000)throw runtime_error("band cap");
++        if(count>80000)throw runtime_error("band cap");
+@@ -217,0 +234 @@
++    factor*=5;
+@@ -244 +261,10 @@
+-    run(l,r);
++    alpha=read_range(cin);
++    radical=read_range(cin);
++    int n=0;
++    require(bool(cin>>n) && n>0 && n<=30,"boxes");
++    for(int k=0;k<n;k++) {
++        p=read_range(cin);
++        beta=sum(sum(one,alpha),product(p,alpha));
++        gamma=sum(one,negative(p));
++        run(l,r);
++    }

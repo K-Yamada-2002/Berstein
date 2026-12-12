@@ -1,0 +1,349 @@
+{
+  "graph": {
+    "transitions": 2962,
+    "aliases": 2076,
+    "states": 18,
+    "pairs": 10247,
+    "tags": 35,
+    "bindings": 3
+  },
+  "proof": {
+    "sha256": "13947de3e00990aa419b9e8d8284beeb215c51524375f3fe3161135541f1c4b8",
+    "levels": 52,
+    "closure": {
+      "geometries": 324,
+      "rows": 2943586,
+      "split_rows": 163920,
+      "retries": 773,
+      "failures": 0
+    }
+  },
+  "guard": {
+    "ceiling": "165907/39346",
+    "radius": 3,
+    "pads": {
+      "": "",
+      "1": "",
+      "13": ""
+    },
+    "joins": 9
+  },
+  "exceptional_upper": "408899/97160",
+  "roots": [
+    [
+      "2113",
+      2,
+      7,
+      5,
+      18,
+      16
+    ],
+    [
+      "13112",
+      7,
+      18,
+      9,
+      23,
+      5
+    ]
+  ],
+  "tolerance": "1/10000000000000",
+  "last_box_from": 32,
+  "bands": 517754,
+  "projections": [
+    {
+      "n": 12,
+      "parameter": [
+        2714791156,
+        2714791157
+      ],
+      "bands": 24675,
+      "peak": 257,
+      "min_level": 23,
+      "max_level": 49,
+      "nodes": 37292,
+      "visits": 6043841,
+      "stop": 534461871113718
+    },
+    {
+      "n": 13,
+      "parameter": [
+        -1036957950,
+        -1036957949
+      ],
+      "bands": 24674,
+      "peak": 257,
+      "min_level": 23,
+      "max_level": 49,
+      "nodes": 38089,
+      "visits": 6042631,
+      "stop": 534461871620273
+    },
+    {
+      "n": 14,
+      "parameter": [
+        396082691,
+        396082692
+      ],
+      "bands": 24652,
+      "peak": 257,
+      "min_level": 23,
+      "max_level": 49,
+      "nodes": 37178,
+      "visits": 6037525,
+      "stop": 534461873382871
+    },
+    {
+      "n": 15,
+      "parameter": [
+        -151290126,
+        -151290125
+      ],
+      "bands": 24672,
+      "peak": 257,
+      "min_level": 23,
+      "max_level": 49,
+      "nodes": 37693,
+      "visits": 6042670,
+      "stop": 534461871865885
+    },
+    {
+      "n": 16,
+      "parameter": [
+        57787685,
+        57787686
+      ],
+      "bands": 24643,
+      "peak": 257,
+      "min_level": 23,
+      "max_level": 49,
+      "nodes": 37522,
+      "visits": 6035226,
+      "stop": 534461872064742
+    },
+    {
+      "n": 17,
+      "parameter": [
+        -22072932,
+        -22072931
+      ],
+      "bands": 24658,
+      "peak": 257,
+      "min_level": 23,
+      "max_level": 49,
+      "nodes": 37825,
+      "visits": 6039183,
+      "stop": 534461871903288
+    },
+    {
+      "n": 18,
+      "parameter": [
+        8431109,
+        8431110
+      ],
+      "bands": 24650,
+      "peak": 257,
+      "min_level": 23,
+      "max_level": 49,
+      "nodes": 37730,
+      "visits": 6037169,
+      "stop": 534461871036008
+    },
+    {
+      "n": 19,
+      "parameter": [
+        -3220398,
+        -3220397
+      ],
+      "bands": 24652,
+      "peak": 257,
+      "min_level": 23,
+      "max_level": 49,
+      "nodes": 37712,
+      "visits": 6037673,
+      "stop": 534461871092010
+    },
+    {
+      "n": 20,
+      "parameter": [
+        1230082,
+        1230083
+      ],
+      "bands": 24651,
+      "peak": 257,
+      "min_level": 23,
+      "max_level": 49,
+      "nodes": 37684,
+      "visits": 6037369,
+      "stop": 534461871266704
+    },
+    {
+      "n": 21,
+      "parameter": [
+        -469850,
+        -469849
+      ],
+      "bands": 24651,
+      "peak": 257,
+      "min_level": 23,
+      "max_level": 49,
+      "nodes": 37722,
+      "visits": 6037430,
+      "stop": 534461871199977
+    },
+    {
+      "n": 22,
+      "parameter": [
+        179466,
+        179467
+      ],
+      "bands": 24652,
+      "peak": 257,
+      "min_level": 23,
+      "max_level": 49,
+      "nodes": 37739,
+      "visits": 6037608,
+      "stop": 534461871225465
+    },
+    {
+      "n": 23,
+      "parameter": [
+        -68551,
+        -68550
+      ],
+      "bands": 24652,
+      "peak": 257,
+      "min_level": 23,
+      "max_level": 49,
+      "nodes": 37711,
+      "visits": 6037606,
+      "stop": 534461871215729
+    },
+    {
+      "n": 24,
+      "parameter": [
+        26183,
+        26184
+      ],
+      "bands": 24652,
+      "peak": 257,
+      "min_level": 23,
+      "max_level": 49,
+      "nodes": 37727,
+      "visits": 6037610,
+      "stop": 534461871219448
+    },
+    {
+      "n": 25,
+      "parameter": [
+        -10002,
+        -10001
+      ],
+      "bands": 24654,
+      "peak": 257,
+      "min_level": 23,
+      "max_level": 49,
+      "nodes": 37774,
+      "visits": 6038115,
+      "stop": 534461871218028
+    },
+    {
+      "n": 26,
+      "parameter": [
+        3820,
+        3821
+      ],
+      "bands": 24652,
+      "peak": 257,
+      "min_level": 23,
+      "max_level": 49,
+      "nodes": 37755,
+      "visits": 6037609,
+      "stop": 534461871218570
+    },
+    {
+      "n": 27,
+      "parameter": [
+        -1460,
+        -1459
+      ],
+      "bands": 24652,
+      "peak": 257,
+      "min_level": 23,
+      "max_level": 49,
+      "nodes": 37733,
+      "visits": 6037605,
+      "stop": 534461871218363
+    },
+    {
+      "n": 28,
+      "parameter": [
+        557,
+        558
+      ],
+      "bands": 24652,
+      "peak": 257,
+      "min_level": 23,
+      "max_level": 49,
+      "nodes": 37730,
+      "visits": 6037609,
+      "stop": 534461871218442
+    },
+    {
+      "n": 29,
+      "parameter": [
+        -213,
+        -212
+      ],
+      "bands": 24652,
+      "peak": 257,
+      "min_level": 23,
+      "max_level": 49,
+      "nodes": 37736,
+      "visits": 6037604,
+      "stop": 534461871218412
+    },
+    {
+      "n": 30,
+      "parameter": [
+        81,
+        82
+      ],
+      "bands": 24652,
+      "peak": 257,
+      "min_level": 23,
+      "max_level": 49,
+      "nodes": 37736,
+      "visits": 6037613,
+      "stop": 534461871218423
+    },
+    {
+      "n": 31,
+      "parameter": [
+        -32,
+        -31
+      ],
+      "bands": 24652,
+      "peak": 257,
+      "min_level": 23,
+      "max_level": 49,
+      "nodes": 37726,
+      "visits": 6037610,
+      "stop": 534461871218419
+    },
+    {
+      "n": 32,
+      "parameter": [
+        -12,
+        12
+      ],
+      "bands": 24654,
+      "peak": 257,
+      "min_level": 23,
+      "max_level": 49,
+      "nodes": 37862,
+      "visits": 6038122,
+      "stop": 534461871218417
+    }
+  ]
+}

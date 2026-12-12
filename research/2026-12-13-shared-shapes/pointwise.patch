@@ -1,0 +1,137 @@
+--- sieve.cpp
++++ pointwise.cpp
+@@ -16 +16 @@
+-    int child, offset, span;
++    int child, offset, span, other, lo, hi;
+@@ -66,6 +66,16 @@
+-// Mandatory bins for a single parent ratio pitch^(k+phase/8).
+-// cuts[j+bins-1] encloses pitch^(j-phase/8) for 1-bins <= j <= bins.
+-std::pair<int,int> shifts(const Transition& x, const Transition& y,
+-                          const Table& cuts, int bins) {
+-    if (x.constant && x.constant==y.constant) return {0,0};
+-    const auto a=x.derivative, b=y.derivative;
++// Pointwise derivative using the actual shape at this probe.
++Range factor(const Input& d, int i, int e, Integer r, int c, int b, int end) {
++    const auto& s=d.sides[i];
++    const auto& v=s.transitions[e];
++    if(v.state<0) return {};
++    const auto& t=d.sides[v.state];
++    const Range one{unit,unit},shape{r,r};
++    Range base=sum({b*unit,b*unit},product({c*unit,c*unit},t.tails[t.transitions[0].endpoint[end]]));
++    Range Q=quotient(sum(one,product(shape,s.tails[s.anchor])),
++                     sum(one,product(shape,s.tails[v.endpoint[end]])));
++    auto val=quotient(Q,base);
++    return product(val,val);
++}
++
++// Include either child on an actual or ambiguous bin boundary.
++std::pair<int,int> shifts(Range a, Range b, const Table& cuts, int bins) {
+@@ -73,9 +83,5 @@
+-    auto low=std::upper_bound(cuts.begin(),cuts.end(),Wide(b.lower)*unit,
+-        [&](Wide z,Range p){return z<Wide(a.upper)*p.lower;});
+-    auto high=std::lower_bound(cuts.begin(),cuts.end(),Wide(b.upper)*unit,
+-        [&](Range p,Wide z){return Wide(a.lower)*p.upper<z;});
+-    int first=int(low-cuts.begin())-bins;
+-    int last=int(high-cuts.begin())-bins;
+-    // An ambiguous equality would require a separate boundary rule.
+-    assert(first<=last);
+-    return {first,last};
++    auto low=std::lower_bound(cuts.begin(),cuts.end(),Wide(b.lower)*unit,
++        [&](Range p,Wide z){return Wide(a.upper)*p.upper<z;});
++    auto high=std::upper_bound(cuts.begin(),cuts.end(),Wide(b.upper)*unit,
++        [&](Wide z,Range p){return z<Wide(a.lower)*p.lower;});
++    return {int(low-cuts.begin())-bins,int(high-cuts.begin())-bins};
+@@ -92,0 +99,9 @@
++// A reflected donor starts at the other end of the 64 target atoms.
++Mask reverse_bits(Mask x) {
++    for (int k=1;k<64;k*=2) {
++        const Mask bits = ~Mask(0) / ((Mask(1)<<k)+1);
++        x=((x&bits)<<k)|((x>>k)&bits);
++    }
++    return x;
++}
++
+@@ -103,0 +119,8 @@
++    Mask missing=~old;
++    while (missing) {
++        int i=__builtin_ctzll(missing);
++        Mask end=(~missing)&(~Mask(0)<<i);
++        int j=end ? __builtin_ctzll(end) : 64;
++        cover.add(lower(left[i],right[i]),upper(left[j],right[j]));
++        missing=j==64 ? 0 : missing&(~Mask(0)<<j);
++    }
+@@ -105,2 +127,0 @@
+-        int first=k+m.offset,last=k+m.span;
+-        if (first < -stock.width || last >= stock.width) continue;
+@@ -108,2 +129,8 @@
+-        auto bits=stock.get(m.child,first);
+-        for (int j=first+1;bits && j<=last;j++) bits &= stock.get(m.child,j);
++        auto available=[&](int g,int lo,int hi) {
++            Mask out=0;
++            for (int j=std::max(k+lo,-stock.width);j<=std::min(k+hi,stock.width-1);j++)
++                out |= stock.get(g,j);
++            return out;
++        };
++        Mask bits=available(m.child,m.offset,m.span) |
++                  reverse_bits(available(m.other,m.lo,m.hi));
+@@ -135 +162,3 @@
+-    require(argc==4 || argc==5,"graph.dat cuts rounds [known-good-mask]");
++    require(argc==5,"graph.dat cuts rounds reflect");
++    const bool reflect=std::stoi(argv[4])!=0;
++    for (int i=0;i<64;i++) assert(reverse_bits(Mask(1)<<i)==(Mask(1)<<(63-i)));
+@@ -160,14 +188,0 @@
+-    if (argc==5) {
+-        std::ifstream mask(argv[4],std::ios::binary);
+-        total=0;
+-        for (auto& bits:stock.rows) {
+-            unsigned char bytes[8];
+-            mask.read(reinterpret_cast<char*>(bytes),8);
+-            assert(mask);
+-            bits=0;
+-            for (int i=0;i<8;i++) bits |= Mask(bytes[i])<<(8*i);
+-            total+=__builtin_popcountll(bits);
+-        }
+-        assert(mask.peek()==EOF && total>0 && rounds==1);
+-    }
+-
+@@ -178,0 +194,12 @@
++    std::vector<Table> rates[2]={std::vector<Table>(n),std::vector<Table>(n)};
++    std::vector<int> c(d.extensions), b(d.extensions);
++    for(int j=0;j<d.extensions;j++) {
++        assert(std::cin>>c[j]>>b[j]);
++        assert(0<=c[j] && c[j]<=b[j] && b[j]<=30000);
++    }
++    int opposite[100];
++    for (int i=0;i<n;i++) {
++        assert(std::cin>>opposite[i]);
++        assert(0<=opposite[i] && opposite[i]<n);
++    }
++    std::vector<Table> mirror[2]={std::vector<Table>(n),std::vector<Table>(n)};
+@@ -181 +208,2 @@
+-        Integer r=side ? s.shape.upper : s.shape.lower;
++        Integer r=side ? s.shape.upper-1 : s.shape.lower+1;
++        assert(s.shape.upper-s.shape.lower>=2);
+@@ -183,0 +212,4 @@
++        for (int j=0;j<d.extensions;j++)
++            rates[side][i].push_back(factor(d,i,j,r,c[j],b[j],0));
++        for (int j=0;j<d.extensions;j++)
++            mirror[side][i].push_back(factor(d,i,j,r,c[j],b[j],1));
+@@ -192 +223,0 @@
+-        long long before=total;
+@@ -200,2 +231,6 @@
+-                auto [l,h]=shifts(x,y,cuts,bins);
+-                if (l<=-bins || h>=bins) continue;
++                auto [l,h]=shifts(rates[(step-1)%2][a][p.left],
++                                  rates[((step-1)/2)%2][b][p.right],cuts,bins);
++                auto [u,v]=shifts(mirror[(step-1)%2][a][p.left],
++                                  mirror[((step-1)/2)%2][b][p.right],cuts,bins);
++                if (!reflect) {u=bins; v=-bins;}
++                if ((h<=-bins || l>=bins) && (v<=-bins || u>=bins)) continue;
+@@ -203 +238 @@
+-                                 x.state*n+y.state,l,h});
++                                 x.state*n+y.state,l,h,opposite[x.state]*n+opposite[y.state],u,v});
+@@ -217,4 +251,0 @@
+-        if (argc==5) {
+-            require(total==before,"positive control lost rows");
+-            return 0;
+-        }
