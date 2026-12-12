@@ -935,6 +935,40 @@
         "date": "2026-12-13",
         "code_commit": "39cc648abfd5583aa80556b103e7749f1178748d"
       }
+    },
+    {
+      "id": "palindrome11-20261213",
+      "lower": "4.346708508203433409",
+      "upper": "4.34677",
+      "date": "2026-12-13",
+      "date_kind": "verification",
+      "status": "verified",
+      "forbidden_words": [
+        "1313",
+        "3131",
+        "21312",
+        "31113121",
+        "12131113",
+        "21113121",
+        "12131112",
+        "11131213",
+        "31213111",
+        "1111131212",
+        "2121311111",
+        "31113122",
+        "22131113",
+        "21311111312"
+      ],
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/048be91e6fa03d22b6bc3e3c99cf3c0f69c6377c/research/2026-12-13-palindrome11/README.md",
+      "source_commit": "048be91e6fa03d22b6bc3e3c99cf3c0f69c6377c",
+      "proof_path": "research/2026-12-13-palindrome11/README.md",
+      "notes": "Both ternary spectra. Inward rounding of (211500098518 - 3905605 sqrt(10))/48654688372. Shortened the palindrome to 21311111312. One entry, 116,050,309 fixed rows and 3,969 joins. Sharp for the auxiliary background only.",
+      "verification": {
+        "report_path": "research/2026-12-13-palindrome11/verification.json",
+        "command": "python3 -B research/2026-12-13-palindrome11/verify.py",
+        "date": "2026-12-13",
+        "code_commit": "048be91e6fa03d22b6bc3e3c99cf3c0f69c6377c"
+      }
     }
   ]
 }
