@@ -1,0 +1,3 @@
+0cb978ad9cad0bbbaed12b1bb4284bd8a1a56671dff617c5caf1176929888478  candidate.dat
+e8a4da160640b4f54fb61d50cf1df386f9241c6f893cbbce3054d4db40f698ae  candidate.json
+6fc149f741a7ad08dc1ed5d961392078ada3e6f81f18971c74bbb255aa04b9a9  ratio-clean.bin

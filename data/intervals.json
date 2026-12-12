@@ -657,6 +657,37 @@
         "date": "2026-12-08",
         "code_commit": "dde84408c4ad7d9644a22721944d6b0e672eff5a"
       }
+    },
+    {
+      "id": "predecessor-ratio-holes-20261212",
+      "lower": "4.373473184980353028",
+      "upper": "4.37347324127",
+      "date": "2026-12-12",
+      "date_kind": "verification",
+      "status": "verified",
+      "forbidden_words": [
+        "1313",
+        "3131",
+        "21312",
+        "311131213",
+        "312131113",
+        "131212131",
+        "3121213",
+        "13111312121213",
+        "31113121212131113121212",
+        "131212121311131212",
+        "1323121212131113121212121"
+      ],
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/d6487d58edd702b9c3fc5c8008e1c3e5a20741f6/research/2026-12-12-predecessor-ratio-holes/README.md",
+      "source_commit": "d6487d58edd702b9c3fc5c8008e1c3e5a20741f6",
+      "proof_path": "research/2026-12-12-predecessor-ratio-holes/README.md",
+      "notes": "Both ternary spectra. The decimal lower bound is rounded inward from the exact quadratic bound h. The old exact lower bound lies strictly inside this interval. Fixed stock replay: 3,613,048 rows. Not the true component endpoint or a Lean claim.",
+      "verification": {
+        "report_path": "research/2026-12-12-predecessor-ratio-holes/verification.json",
+        "command": "bash research/2026-12-12-predecessor-ratio-holes/verify.sh",
+        "date": "2026-12-12",
+        "code_commit": "d6487d58edd702b9c3fc5c8008e1c3e5a20741f6"
+      }
     }
   ]
 }

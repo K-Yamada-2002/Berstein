@@ -1,0 +1,10 @@
+{
+  "accepted": false,
+  "removed_atom": 133436686,
+  "position": [
+    14839,
+    -3,
+    14
+  ],
+  "first_error": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:"
+}
