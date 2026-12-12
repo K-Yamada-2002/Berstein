@@ -715,6 +715,35 @@
         "date": "2026-12-12",
         "code_commit": "173a24ea0b5cf2c01af7206111dd8c62ab122a3c"
       }
+    },
+    {
+      "id": "adaptive-period12-20261212",
+      "lower": "4.3570398722",
+      "upper": "4.35712",
+      "date": "2026-12-12",
+      "date_kind": "verification",
+      "status": "verified",
+      "forbidden_words": [
+        "1313",
+        "3131",
+        "21312",
+        "31113121",
+        "12131113",
+        "21113121",
+        "12131112",
+        "121311111312",
+        "213111113121"
+      ],
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/6cebd708df69c135f959a1e9471933d684ed4f1c/research/2026-12-12-adaptive-period12/README.md",
+      "source_commit": "6cebd708df69c135f959a1e9471933d684ed4f1c",
+      "proof_path": "research/2026-12-12-adaptive-period12/README.md",
+      "notes": "Both ternary spectra. The rational guard is not claimed sharp. One exact entrance and 49,204,377 fixed rows; overlaps the seven-ban adaptive interval.",
+      "verification": {
+        "report_path": "research/2026-12-12-adaptive-period12/verification.json",
+        "command": "python3 -B research/2026-12-12-adaptive-period12/verify.py",
+        "date": "2026-12-12",
+        "code_commit": "6cebd708df69c135f959a1e9471933d684ed4f1c"
+      }
     }
   ]
 }
