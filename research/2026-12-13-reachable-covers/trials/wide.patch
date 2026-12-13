@@ -1,0 +1,43 @@
+--- search.cpp
++++ wide.cpp
+@@ -10,2 +10,11 @@
+-using Bits = uint64_t;
+-constexpr int atoms=64;
++using Bits = unsigned __int128;
++int first_set(Bits m) {
++    require(m != 0, "empty mask");
++    if (uint64_t(m)) return __builtin_ctzll(uint64_t(m));
++    return 64 + __builtin_ctzll(uint64_t(m >> 64));
++}
++int population(Bits m) {
++    return __builtin_popcountll(uint64_t(m)) + __builtin_popcountll(uint64_t(m >> 64));
++}
++
++constexpr int atoms=128;
+@@ -147 +156 @@
+-        int j=__builtin_ctzll(rest), pos=j;
++        int j=first_set(rest), pos=j;
+@@ -163 +172 @@
+-                    int a=__builtin_ctzll(z);
++                    int a=first_set(z);
+@@ -166 +175 @@
+-                    int h=stop ? __builtin_ctzll(stop) : atoms;
++                    int h=stop ? first_set(stop) : atoms;
+@@ -205 +214 @@
+-        seed.read(reinterpret_cast<char*>(table.data()),8*table.size());
++        seed.read(reinterpret_cast<char*>(table.data()),16*table.size());
+@@ -209 +218 @@
+-        require(skew==0 && width==chart.last && chart.types==atoms, "wrong chart for repair");
++        require(skew==0 && width==chart.last && chart.types==64, "wrong chart for repair");
+@@ -215 +224 @@
+-        seed.read(reinterpret_cast<char*>(table.data()),8*table.size());
++        seed.read(reinterpret_cast<char*>(table.data()),16*table.size());
+@@ -257 +266 @@
+-                rows += __builtin_popcountll(bits);
++                rows += population(bits);
+@@ -263 +272 @@
+-            save.write(reinterpret_cast<const char*>(table.data()),8*table.size());
++            save.write(reinterpret_cast<const char*>(table.data()),16*table.size());
+@@ -270 +279 @@
+-    out.write(reinterpret_cast<const char*>(table.data()),8*table.size());
++    out.write(reinterpret_cast<const char*>(table.data()),16*table.size());

@@ -1,0 +1,39 @@
+--- search.cpp
++++ search.cpp
+@@ -10,2 +10,10 @@
+-using Bits = uint64_t;
+-constexpr int atoms=64;
++using Bits = __uint128_t;
++int trailing(Bits z) {
++    // Caller tests z != 0. Search the low half before the high half.
++    auto lo = uint64_t(z);
++    return lo ? __builtin_ctzll(lo) : 64 + __builtin_ctzll(uint64_t(z >> 64));
++}
++int ones(Bits z) {
++    return __builtin_popcountll(uint64_t(z)) + __builtin_popcountll(uint64_t(z >> 64));
++}
++constexpr int atoms=128;
+@@ -147 +155 @@
+-        int j=__builtin_ctzll(rest), pos=j;
++        int j=trailing(rest), pos=j;
+@@ -163 +171 @@
+-                    int a=__builtin_ctzll(z);
++                    int a=trailing(z);
+@@ -166 +174 @@
+-                    int h=stop ? __builtin_ctzll(stop) : atoms;
++                    int h=stop ? trailing(stop) : atoms;
+@@ -205 +213 @@
+-        seed.read(reinterpret_cast<char*>(table.data()),8*table.size());
++        seed.read(reinterpret_cast<char*>(table.data()),16*table.size());
+@@ -215 +223 @@
+-        seed.read(reinterpret_cast<char*>(table.data()),8*table.size());
++        seed.read(reinterpret_cast<char*>(table.data()),16*table.size());
+@@ -257 +265 @@
+-                rows += __builtin_popcountll(bits);
++                rows += ones(bits);
+@@ -263 +271 @@
+-            save.write(reinterpret_cast<const char*>(table.data()),8*table.size());
++            save.write(reinterpret_cast<const char*>(table.data()),16*table.size());
+@@ -270 +278 @@
+-    out.write(reinterpret_cast<const char*>(table.data()),8*table.size());
++    out.write(reinterpret_cast<const char*>(table.data()),16*table.size());

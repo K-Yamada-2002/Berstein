@@ -1,0 +1,110 @@
+--- verify.cpp
++++ deeper.cpp
+@@ -27 +27 @@
+-        require(data.first == -width && width > 0 && width <= 500 && n <= 100 &&
++        require(data.first == -width && width > 0 && width <= 500 && n <= 144 &&
+@@ -64,0 +65,2 @@
++struct Dependency { Mask bits; int child; short a,b; };
++vector<Dependency>* recording;
+@@ -104,0 +107 @@
++        recording->push_back({need,x.state*c.n+y.state,short(a),short(b)});
+@@ -145 +148 @@
+-vector<Offer> menu(const Chart& c, int g) {
++vector<Offer> menu(const Chart& c, int g, int start, int end) {
+@@ -148 +151 @@
+-    for (int i=0; i<int(c.data.pairs.size()); i++) {
++    for (int i=start; i<end; i++) {
+@@ -281,19 +284,27 @@
+-    require(argc==4,"usage: verify graph.dat powers mask");
+-    const Chart c(argv[1],argv[2],argv[3]);
+-    long long rows=0, split=0, failures=0, retries=0;
+-    for (int g=0; g<c.n*c.n; g++) {
+-        auto offers=menu(c,g);
+-        for (int k=-c.width; k<0; k++) {
+-            Mask want=c.row(g,k);
+-            if (!want) continue;
+-            rows += __builtin_popcountll(want);
+-            Mask whole=cover(Box(c,g,k,0,c.parts),offers,want);
+-            Mask rest=want & ~whole;
+-            if (!rest) continue;
+-            split += __builtin_popcountll(rest);
+-            for (int i=0; i<c.parts; i++) {
+-                Box piece(c,g,k,i,i+1);
+-                Mask part=cover(piece,offers,rest);
+-                for (Mask m=rest & ~part; m; m &= m-1) {
+-                    retries++;
+-                    part |= retry(piece,offers,__builtin_ctzll(m));
++    require(argc==6,"search graph powers seed bound output");
++    Chart c(argv[1],argv[2],argv[3]);
++    int len=stoi(argv[4]), original=c.data.pairs.size();
++    int n=121;
++    int depths[121];
++    for(int i=0;i<n;i++)depths[i]=i==0?0:i<4?1:i<13?2:i<40?3:4;
++    bool found[121][121]{};
++    for(auto p:c.data.pairs)if(!p.spine && p.left<n && p.right<n)found[p.left][p.right]=true;
++    for(int i=1;i<n;i++)for(int j=1;j<n;j++){
++        if(!found[i][j] && depths[i]+depths[j]<=len)c.data.pairs.push_back({i,j,false});
++    }
++    cerr<<"extra "<<c.data.pairs.size()-original<<endl;
++    vector<vector<Dependency>> cache(c.bits.size());
++    for(int round=1;round<=45;round++) {
++        long long rows=0,split=0,kept=0,drop=0;
++        for(int g=0;g<c.n*c.n;g++) {
++            vector<Offer> old,extended;
++            for(int k=-c.width;k<0;k++) {
++                Mask want=c.row(g,k);
++                if(!want)continue;
++                rows+=__builtin_popcountll(want);
++                recording=&cache[g*c.width+c.width+k];
++                bool valid=round>1;
++                for(auto h:*recording) {
++                    for(int t=h.a;t<=h.b;t++)
++                        if((c.row(h.child,t)&h.bits)!=h.bits){valid=false;break;}
++                    if(!valid)break;
+@@ -301,4 +312,19 @@
+-                if (rest & ~part) {
+-                    if (failures<10) cerr << "uncovered " << g << ' ' << k << ' '
+-                        << i << ' ' << (rest & ~part) << '\n';
+-                    failures++;
++                if(valid)continue;
++                recording->clear();
++                if(old.empty())old=menu(c,g,0,original);
++                Mask rest=want & ~cover(Box(c,g,k,0,c.parts),old,want);
++                if(!rest)continue;
++                split+=__builtin_popcountll(rest);
++                Mask fail=0,used=0;
++                for(int i=0;i<c.parts && (rest & ~fail);i++){
++                    Box piece(c,g,k,i,i+1);
++                    Mask need=rest & ~fail;
++                    Mask retry=need & ~cover(piece,old,need);
++                    if(!retry)continue;
++                    if(extended.empty()){
++                        extended=old;
++                        auto extra=menu(c,g,original,c.data.pairs.size());
++                        extended.insert(extended.end(),extra.begin(),extra.end());
++                    }
++                    fail |= retry & ~cover(piece,extended,retry);
++                    used |= retry;
+@@ -306,7 +332,15 @@
+-            }
+-        }
+-    }
+-    cout << "{\"geometries\":" << c.n*c.n << ",\"rows\":" << rows
+-         << ",\"split_rows\":" << split << ",\"retries\":" << retries << ",\"failures\":" << failures << "}\n";
+-    require(rows>0 && !failures,"fixed closure failed");
+-}
++                kept+=__builtin_popcountll(used & ~fail);
++                drop+=__builtin_popcountll(fail);
++                c.bits[g*c.width+c.width+k]&=~fail;
++            }
++        }
++        cout<<round<<" "<<rows-drop<<" "<<split<<" "<<kept<<" "<<drop<<endl;
++        if(!drop||round==1||round%5==0) {
++            ofstream out(argv[5],ios::binary);
++            out.write(reinterpret_cast<const char*>(c.bits.data()),c.bits.size()*8);
++            out.close();
++            require(bool(out),"output failed");
++        }
++        if(!drop||drop>24000)break;
++    }
++}

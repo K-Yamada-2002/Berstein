@@ -1,0 +1,47 @@
+--- search.cpp
++++ search.cpp
+@@ -14 +14 @@
+-struct Move { int child, lo, hi; Axis x,y; };
++struct Move { int child, lo, hi; const Axis *x,*y; };
+@@ -91 +91 @@
+-            moves.push_back({x.state*n+y.state,lo,hi,axes[a][p.left],axes[b][p.right]});
++            moves.push_back({x.state*n+y.state,lo,hi,&axes[a][p.left],&axes[b][p.right]});
+@@ -94 +94 @@
+-            return a.x.size[0]*a.y.size[0] > b.x.size[0]*b.y.size[0];
++            return a.x->size[0]*a.y->size[0] > b.x->size[0]*b.y->size[0];
+@@ -118 +118 @@
+-                return (m.x.start[0]+end*m.x.size[0]+t*(m.y.start[0]+end*m.y.size[0]))
++                return (m.x->start[0]+end*m.x->size[0]+t*(m.y->start[0]+end*m.y->size[0]))
+@@ -157 +157 @@
+-                double l=m.x.start[0]+r*m.y.start[0];
++                double l=m.x->start[0]+r*m.y->start[0];
+@@ -159 +159 @@
+-                double w=m.x.size[0]+r*m.y.size[0];
++                double w=m.x->size[0]+r*m.y->size[0];
+@@ -169 +169 @@
+-                    if (l+knots[h]*w<=best || !ge(front,at(m.x,m.y,a))) continue;
++                    if (l+knots[h]*w<=best || !ge(front,at(*m.x,*m.y,a))) continue;
+@@ -172 +172 @@
+-                    next=at(m.x,m.y,h);
++                    next=at(*m.x,*m.y,h);
+@@ -190,2 +190,2 @@
+-    require(argc==9 || argc==11,
+-            "graph.dat out.bin pitch width parts skew rounds stop_fraction [cuts seed.bin]");
++    require(argc>=9 && argc<=11,
++            "graph.dat out.bin pitch width parts skew rounds stop_fraction [[cuts] seed.bin]");
+@@ -199 +199 @@
+-    require(n<=100 && pitch_log>0 && width>0 && width<=500 &&
++    require(n<=120 && pitch_log>0 && width>0 && width<=500 &&
+@@ -202,0 +203,5 @@
++    if (argc==10) {
++        ifstream seed(argv[9],ios::binary);
++        seed.read(reinterpret_cast<char*>(table.data()),8*table.size());
++        require(bool(seed) && seed.peek()==EOF, "wrong seed length");
++    }
+@@ -255,0 +261,6 @@
++        if (it%8==0) {
++            ofstream save(string(argv[2])+".tmp",ios::binary);
++            save.write(reinterpret_cast<const char*>(table.data()),8*table.size());
++            save.close();
++            require(bool(save),"failed checkpoint");
++        }
