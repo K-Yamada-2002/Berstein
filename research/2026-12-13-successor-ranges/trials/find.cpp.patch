@@ -1,0 +1,42 @@
+--- find.cpp
++++ find.cpp
+@@ -10,2 +10,2 @@
+-using Bits = uint64_t;
+-constexpr int atoms=64;
++using Bits = unsigned __int128;
++constexpr int atoms=128;
+@@ -35 +35 @@
+-// The result has scale 1024 * unit.
++// The result has scale 2048 * unit.
+@@ -39,2 +39,2 @@
+-    const Integer x=fraction(chart.sides[a.state],i)/(unit/1024);
+-    const Integer y=fraction(chart.sides[b.state],j)/(unit/1024);
++    const Integer x=fraction(chart.sides[a.state],i)/(unit/2048);
++    const Integer y=fraction(chart.sides[b.state],j)/(unit/2048);
+@@ -42 +42 @@
+-    Integer ans=(1024-max(x,y))*d(0,0)+min(x,y)*d(1,1);
++    Integer ans=(2048-max(x,y))*d(0,0)+min(x,y)*d(1,1);
+@@ -179 +179 @@
+-        int j=__builtin_ctzll(rest), pos=j;
++        int j=first_set(rest), pos=j;
+@@ -198 +198 @@
+-                    int a=__builtin_ctzll(z);
++                    int a=first_set(z);
+@@ -201 +201 @@
+-                    int h=stop ? __builtin_ctzll(stop) : atoms;
++                    int h=stop ? first_set(stop) : atoms;
+@@ -230 +230 @@
+-    require(width==155 && n==26 && rounds>0 && rounds<=60,"bad input");
++    require(width==155 && n==26 && rounds>0 && rounds<=96,"bad input");
+@@ -243 +243 @@
+-    out.write(reinterpret_cast<const char*>(known.back().data()),8*known.back().size());
++    out.write(reinterpret_cast<const char*>(known.back().data()),16*known.back().size());
+@@ -257 +257 @@
+-                if(level<=terminal[cell]) { rows+=64; continue; }
++                if(level<=terminal[cell]) { rows+=128; continue; }
+@@ -279 +279 @@
+-                rows += __builtin_popcountll(bits);
++                rows += population(bits);
+@@ -283 +283 @@
+-        out.write(reinterpret_cast<const char*>(table.data()),8*table.size());
++        out.write(reinterpret_cast<const char*>(table.data()),16*table.size());

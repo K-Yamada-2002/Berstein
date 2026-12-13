@@ -7,6 +7,7 @@ from html import escape
 import json
 from pathlib import Path
 import re
+import textwrap
 
 ROOT = Path(__file__).resolve().parents[1]
 STATUSES = {"upstream-reported": "#b7791f", "verified": "#12836b"}
@@ -64,7 +65,13 @@ def merged_length(rows):
 def render(data):
     lo, hi = validate(data)
     rows = sorted(data["intervals"], key=lambda r: (number(r["lower"]), r["date"], r["id"]))
-    height = 300 + max(1, len(rows)) * 86
+    labels = []
+    for row in rows:
+        label = f'{row["date"]} ({row["date_kind"]}) · forbidden ' + '{' + ', '.join(row['forbidden_words']) + '}'
+        # Only break at spaces, so a forbidden word always stays intact.
+        labels.append(textwrap.wrap(label, width=88, break_long_words=False, break_on_hyphens=False))
+    extra = sum(len(lines)-1 for lines in labels) * 24
+    height = 300 + max(1, len(rows)) * 86 + extra
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="{height}" viewBox="0 0 1200 {height}" role="img" aria-labelledby="title desc">',
              '<title id="title">Berstein interval atlas: Markov spectrum</title>',
              '<desc id="desc">The target is [4.1,4.52]. Colored segments are recorded interval inclusions; uncolored regions are not classified. Amber means upstream-reported, green means locally verified.</desc>',
@@ -89,12 +96,16 @@ def render(data):
     text(60,231,f'Recorded union: {float(merged_length(rows)/(hi-lo)*100):.4f}% of target length (overlaps counted once)',17)
     if not rows:
         text(60,285,"No established interval records yet.")
-    for i,row in enumerate(rows):
-        y=282+i*86
+    y=282
+    for row,lines in zip(rows,labels):
         color=STATUSES[row['status']]
-        text(60,y,f'{row["date"]} ({row["date_kind"]}) · forbidden '+'{'+', '.join(row['forbidden_words'])+'}',19,color)
+        for i,line in enumerate(lines):
+            if i:
+                y += 24
+            text(60,y,line,19,color)
         text(60,y+27,f'[{row["lower"]}, {row["upper"]}] ⊂ M · {row["status"]}',19)
         text(60,y+51,f'Source {row["source_commit"][:12]} · '+row['id'],14)
+        y += 86
     text(60,height-25,"Amber: upstream proof record, not rerun here. Green: full verification record attached.",16)
     parts.append('</g></svg>')
     return '\n'.join(parts)+'\n'

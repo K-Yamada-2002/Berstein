@@ -1,0 +1,14 @@
+--- audit-closure.cpp
++++ audit-closure.cpp
+@@ -32 +32 @@
+-void require(bool condition, const std::string& message) {
++void require(bool condition, const char* message) {
+@@ -88 +88,7 @@
+-    Range delta(int x, int y) const { return differences[x*tails.size()+y]; }
++    std::vector<Range> factors;
++    Range delta(int x, int y) const {
++        if(factors.empty()) return differences[x*tails.size()+y];
++        if(x==y) return {0,0};
++        Range z=product(sum(tails[x],negative(tails[y])),product(factors[x],factors[y]));
++        return parity ? negative(z) : z;
++    }

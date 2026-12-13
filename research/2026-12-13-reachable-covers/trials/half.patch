@@ -1,0 +1,125 @@
+--- verify.cpp
++++ half.cpp
+@@ -11,2 +11,10 @@
+-using Mask = uint64_t;
+-constexpr int atoms = 64;
++using Mask = unsigned __int128;
++int first_set(Mask m) {
++    require(m != 0, "empty mask");
++    if (uint64_t(m)) return __builtin_ctzll(uint64_t(m));
++    return 64 + __builtin_ctzll(uint64_t(m >> 64));
++}
++int population(Mask m) {
++    return __builtin_popcountll(uint64_t(m)) + __builtin_popcountll(uint64_t(m >> 64));
++}
++constexpr int atoms = 128;
+@@ -27,5 +35,5 @@
+-        require(data.first == -width && width > 0 && width <= 500 && n <= 100 &&
+-                data.types == atoms, "unexpected geometry");
+-        for (int i=0; i<atoms; i++)
+-            require(data.bands[i].lower == i*(unit/atoms) &&
+-                    data.bands[i].upper == (i+1)*(unit/atoms), "unexpected target knots");
++        require(data.first == -width && width > 0 && width <= 500 && n <= 126 &&
++                data.types == 64, "unexpected geometry");
++        for (int i=0; i<64; i++)
++            require(data.bands[i].lower == i*(unit/64) &&
++                    data.bands[i].upper == (i+1)*(unit/64), "unexpected target knots");
+@@ -48,2 +56,2 @@
+-            unsigned char bytes[8];
+-            in.read(reinterpret_cast<char*>(bytes),8);
++            unsigned char bytes[16];
++            in.read(reinterpret_cast<char*>(bytes),16);
+@@ -51 +59 @@
+-            for (int i=0; i<8; i++) word |= Mask(bytes[i]) << (8*i);
++            for (int i=0; i<16; i++) word |= Mask(bytes[i]) << (8*i);
+@@ -64,0 +73,4 @@
++#ifdef SEARCH
++struct Dependency { Mask bits; int child; short a,b; };
++vector<Dependency>* recording;
++#endif
+@@ -104,0 +117,3 @@
++#ifdef SEARCH
++        recording->push_back({need,x.state*c.n+y.state,short(a),short(b)});
++#endif
+@@ -182 +197 @@
+-        int j=__builtin_ctzll(need);
++        int j=first_set(need);
+@@ -202 +217 @@
+-                    int x=__builtin_ctzll(bits);
++                    int x=first_set(bits);
+@@ -205 +220 @@
+-                    int y=stop ? __builtin_ctzll(stop) : atoms;
++                    int y=stop ? first_set(stop) : atoms;
+@@ -246 +261 @@
+-            int x=__builtin_ctzll(bits);
++            int x=first_set(bits);
+@@ -248 +263 @@
+-            int y=stop ? __builtin_ctzll(stop) : atoms;
++            int y=stop ? first_set(stop) : atoms;
+@@ -279,0 +295,51 @@
++#ifdef SEARCH
++int main(int argc,char **argv) {
++    require(argc==5,"search graph powers seed output");
++    Chart c(argv[1],argv[2],argv[3]);
++    vector<vector<Dependency>> cache(c.bits.size());
++    for(int round=1;round<=45;round++) {
++        long long rows=0,split=0,kept=0,drop=0;
++        for(int g=0;g<c.n*c.n;g++) {
++            vector<Offer> old;
++            for(int k=-c.width;k<0;k++) {
++                Mask want=c.row(g,k);
++                if(!want)continue;
++                rows+=population(want);
++                recording=&cache[g*c.width+c.width+k];
++                bool valid=round>1;
++                for(auto h:*recording) {
++                    for(int t=h.a;t<=h.b;t++)
++                        if((c.row(h.child,t)&h.bits)!=h.bits){valid=false;break;}
++                    if(!valid)break;
++                }
++                if(valid)continue;
++                recording->clear();
++                if(old.empty())old=menu(c,g);
++                Mask rest=want & ~cover(Box(c,g,k,0,c.parts),old,want);
++                if(!rest)continue;
++                split+=population(rest);
++                Mask fail=0,used=0;
++                for(int i=0;i<c.parts && (rest & ~fail);i++){
++                    Box piece(c,g,k,i,i+1);
++                    Mask need=rest & ~fail;
++                    Mask retry=need & ~cover(piece,old,need);
++                    if(!retry)continue;
++                    fail |= retry;
++                }
++                kept+=population(used & ~fail);
++                drop+=population(fail);
++                c.bits[g*c.width+c.width+k]&=~fail;
++            }
++        }
++        cout<<round<<" "<<rows-drop<<" "<<split<<" "<<kept<<" "<<drop<<endl;
++        if(!drop||round==1||round%5==0) {
++            ofstream out(argv[4],ios::binary);
++            out.write(reinterpret_cast<const char*>(c.bits.data()),c.bits.size()*16);
++            out.close();
++            require(bool(out),"output failed");
++        }
++        if(!drop||drop>44000)break;
++    }
++}
++
++#else
+@@ -289 +355 @@
+-            rows += __builtin_popcountll(want);
++            rows += population(want);
+@@ -293 +359 @@
+-            split += __builtin_popcountll(rest);
++            split += population(rest);
+@@ -299 +365 @@
+-                    part |= retry(piece,offers,__builtin_ctzll(m));
++                    part |= retry(piece,offers,first_set(m));
+@@ -303 +369 @@
+-                        << i << ' ' << (rest & ~part) << '\n';
++                        << i << ' ' << first_set(rest & ~part) << '\n';
+@@ -312,0 +379,2 @@
++
++#endif

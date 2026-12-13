@@ -19,6 +19,23 @@ class IntervalsTest(unittest.TestCase):
         ET.fromstring(m.render(self.data))
     def test_determinism(self):
         self.assertEqual(m.render(self.data), m.render(copy.deepcopy(self.data)))
+    def test_long_forbidden_list(self):
+        row = self.data['intervals'][0]
+        self.data['intervals'] = [row]
+        row['forbidden_words'] = ['131']
+        short = ET.fromstring(m.render(self.data))
+        row['forbidden_words'] = ['1'*n+'323' for n in range(1,20)]
+        svg = ET.fromstring(m.render(self.data))
+        lines = [t for t in svg.iter('{http://www.w3.org/2000/svg}text')
+                 if int(t.attrib['y']) >= 282]
+        label = lines[:-3]  # Exclude interval, source, and footer.
+        self.assertGreater(len(label), 1)
+        self.assertTrue(all(len(t.text) <= 88 for t in label))
+        self.assertEqual(' '.join(t.text for t in label),
+                         f"{row['date']} ({row['date_kind']}) · forbidden "
+                         + '{' + ', '.join(row['forbidden_words']) + '}')
+        self.assertEqual(int(svg.attrib['height']) - int(short.attrib['height']), 24*(len(label)-1))
+        self.assertEqual(int(lines[-3].attrib['y']) - int(label[-1].attrib['y']), 27)
     def test_empty(self):
         self.data['intervals']=[]
         self.assertIn('No established', m.render(self.data))
