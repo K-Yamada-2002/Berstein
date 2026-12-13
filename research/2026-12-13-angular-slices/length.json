@@ -1,0 +1,13 @@
+{
+  "upper": {
+    "forms": 33,
+    "rows": 53,
+    "start": 5,
+    "step": 52,
+    "final_rows": 36,
+    "digit_pairs": 324
+  },
+  "lower_corners": 16,
+  "epsilon": "1e-43",
+  "length": 173
+}

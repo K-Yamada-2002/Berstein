@@ -1,0 +1,196 @@
+--- pilot.cpp
++++ walk.cpp
+@@ -21,2 +21 @@
+-struct Word { double x,v,h; int i,sign,n; };
+-struct Offer { Word l,r; };
++struct Word { double x,v,h; int i,sign,n; int kids; };
+@@ -28 +26,0 @@
+-    vector<Offer> menu;
+@@ -37 +35,5 @@
+-void words(vector<Word>& out,int i,int j,int n,Map w) {
++
++struct Fork { Word e[3]; };
++vector<Fork> forest;
++vector<Word> roots;
++Word grow(int i,int j,int n,Map w,int start) {
+@@ -39 +40,0 @@
+-    assert(m.d!=0);
+@@ -42,5 +43,13 @@
+-    out.push_back({x,sign*m.a/m.d-h*x,h,j,int(sign),n});
+-    if(n<M)for(int k=1;k<=3;++k){
+-        int e=sides[j].next[k-1];
+-        if(e>=0)words(out,i,e,n+1,w*Map{0,1,1,k});
+-    }
++    Word o{start*x, sign*m.a/m.d-h*x, start*h,j,int(sign)*start,n,-1};
++    if(n<M && n<9 && o.v>1e-7){
++        o.kids=int(forest.size());
++        forest.push_back({});
++        for(int k=1;k<=3;k++){
++            int e=sides[j].next[k-1];
++            if(e>=0){
++                Word z=grow(i,e,n+1,w*Map{0,1,1,k},start);
++                forest[o.kids].e[k-1]=z;
++            }
++        }
++    }
++    return o;
+@@ -52,2 +61,2 @@
+-    vector<vector<Word>> all(N);
+-    for(int i=0;i<N;i++)words(all[i],i,i,0,{1,0,0,1});
++
++    for(int i=0;i<N;i++)for(int o:{1,-1})roots.push_back(grow(i,i,0,{1,0,0,1},o));
+@@ -57,9 +65,0 @@
+-        for(auto l:all[i])for(auto r:all[j]){
+-            if(l.n+r.n==0||l.n+r.n>M)continue;
+-            r.sign*=s; r.h*=s; r.x*=s;
+-            g.menu.push_back({l,r});
+-        }
+-        sort(g.menu.begin(),g.menu.end(),[](const Offer&a,const Offer&b){
+-            return a.l.v*a.r.v>b.l.v*b.r.v;
+-        });
+-        if(int(g.menu.size())>R)g.menu.resize(R);
+@@ -104,2 +104,3 @@
+-void transfer(const Offer& e, double p,double a) {
+-    auto x=e.l,y=e.r;
++long long visits=0;
++void expand(const Word& x,const Word& y,double p,double a,bool can){
++    visits++;
+@@ -113,41 +114,45 @@
+-    tried++;
+-    for(int swap=0;swap<2;swap++){
+-        double t=swap?g:f,d=swap?-y.h:-x.h;
+-        double l=(t+d*lo)/(v+w*lo),h=(t+d*hi)/(v+w*hi);
+-        if(l>h)std::swap(l,h);
+-        if(!isfinite(l)||!isfinite(h)||h<.5)continue;
+-        int s=swap?y.sign:x.sign;
+-        auto& child=charts[index_of(swap?y.i:x.i,swap?x.i:y.i,x.sign*y.sign)];
+-        auto it=lower_bound(child.bins.begin(),child.bins.end(),l,
+-            [](Bin b,double v){return b.high<v;});
+-        for(;it!=child.bins.end()&&it->low<=h;++it) {
+-            Range rg{lo,hi};
+-            rg.clip(t-it->low*v,d-it->low*w);
+-            rg.clip(it->high*v-t,it->high*w-d);
+-            if(!(rg.l<rg.h)) continue;
+-            double c=s*(A+B*rg.l)/(v+w*rg.l),j=s*(A+B*rg.h)/(v+w*rg.h);
+-            if(j<c)std::swap(c,j);
+-            if(!isfinite(c)||!isfinite(j)||c>it->cap||j< -it->cap)continue;
+-            int start=c<0 ? 0 : int((1+c/it->cap)*D*.5);
+-            for(int z=start;z<D;z++) {
+-                double cl=it->cap*(2.*z/D-1),ch=it->cap*(2.*(z+1)/D-1);
+-                if(cl>j)break;
+-                Range r=rg;
+-                r.clip(s*A-cl*v,s*B-cl*w);
+-                r.clip(ch*v-s*A,ch*w-s*B);
+-                if(r.l>=r.h)continue;
+-                auto pos=[&](double b){
+-                    double b0=s*b;
+-                    return b0*(v+b0*A)/(1-b0*(w+b0*B));
+-                };
+-                const auto& src=tab[it->base+z];
+-                auto inv=[&](double z){
+-                    double b=z/(v+w*z);
+-                    return s*2*b/(1+sqrt(1+4*b*(A+B*z)/(v+w*z)));
+-                };
+-                double bot=inv(s==1?r.l:r.h),top=inv(s==1?r.h:r.l);
+-                auto k=lower_bound(src.begin(),src.end(),bot,[](Segment a,double t){return a.h<t;});
+-                for(;k!=src.end()&&k->l<=top;k++){
+-                    double left=s==1?pos(k->l):pos(k->h),right=s==1?pos(k->h):pos(k->l);
+-                    double start=max(r.l,left),stop=min(r.h,right);
+-                    if(start<stop){cover.add(u+start-1e-12,u+stop+1e-12);donors++;}
++    // Try reaching the table now. If any target is missed, keep growing.
++    int depth=x.n+y.n;
++    if(depth && min(f,g)*14>=max(f,g)){
++        tried++;
++        for(int swap=0;swap<2;swap++){
++            double t=swap?g:f,d=swap?-y.h:-x.h;
++            double l=(t+d*lo)/(v+w*lo),h=(t+d*hi)/(v+w*hi);
++            if(l>h)std::swap(l,h);
++            if(!isfinite(l)||!isfinite(h)||h<.5)continue;
++            int s=swap?y.sign:x.sign;
++            auto& child=charts[index_of(swap?y.i:x.i,swap?x.i:y.i,x.sign*y.sign)];
++            auto it=lower_bound(child.bins.begin(),child.bins.end(),l,
++                [](Bin b,double v){return b.high<v;});
++            for(;it!=child.bins.end()&&it->low<=h;++it) {
++                Range rg{lo,hi};
++                rg.clip(t-it->low*v,d-it->low*w);
++                rg.clip(it->high*v-t,it->high*w-d);
++                if(!(rg.l<rg.h)) continue;
++                double c=s*(A+B*rg.l)/(v+w*rg.l),j=s*(A+B*rg.h)/(v+w*rg.h);
++                if(j<c)std::swap(c,j);
++                if(!isfinite(c)||!isfinite(j)||c>it->cap||j< -it->cap)continue;
++                int start=c<0 ? 0 : int((1+c/it->cap)*D*.5);
++                for(int z=start;z<D;z++) {
++                    double cl=it->cap*(2.*z/D-1),ch=it->cap*(2.*(z+1)/D-1);
++                    if(cl>j)break;
++                    Range r=rg;
++                    r.clip(s*A-cl*v,s*B-cl*w);
++                    r.clip(ch*v-s*A,ch*w-s*B);
++                    if(r.l>=r.h)continue;
++                    auto pos=[&](double b){
++                        double b0=s*b;
++                        return b0*(v+b0*A)/(1-b0*(w+b0*B));
++                    };
++                    const auto& src=tab[it->base+z];
++                    auto inv=[&](double z){
++                        double b=z/(v+w*z);
++                        return s*2*b/(1+sqrt(1+4*b*(A+B*z)/(v+w*z)));
++                    };
++                    double bot=inv(s==1?r.l:r.h),top=inv(s==1?r.h:r.l);
++                    auto k=lower_bound(src.begin(),src.end(),bot,[](Segment a,double t){return a.h<t;});
++                    for(;k!=src.end()&&k->l<=top;k++){
++                        double left=s==1?pos(k->l):pos(k->h),right=s==1?pos(k->h):pos(k->l);
++                        double start=max(r.l,left),stop=min(r.h,right);
++                        if(start<stop){cover.add(u+start-1e-12,u+stop+1e-12);donors++;}
++                    }
+@@ -157 +162,15 @@
+-    }
++        if(cover.has(u+lo,u+hi))return;
++    }
++    if(depth>=M || !can || (R && visits>R))return;
++    bool left=f>=g;
++    auto extend=[&](bool first,bool more){
++        int k=first?x.kids:y.kids;
++        if(k<0)return;
++        for(auto& child:forest[k].e)if(child.sign){
++            if(first)expand(child,y,p,a,more);else expand(x,child,p,a,more);
++        }
++    };
++    // Split the larger side first. Also try the other side for one step.
++    extend(left,true);
++    if(min(f,g)*5.0>=max(f,g) && !cover.has(u+lo,u+hi))extend(!left,false);
++
+@@ -169,4 +188,5 @@
+-    for(const auto& e:g.menu){
+-        transfer(e,p,a);
+-        if(cover.has(-1+a,1+a))return false;
+-    }
++
++    int h=&g-charts.data();
++    visits=0;
++    expand(roots[2*(h/2/N)],roots[h%(2*N)],p,a,true);
++    if(cover.has(-1+a,1+a))return false;
+@@ -189 +209 @@
+-    assert(argc>=9);
++    assert(argc==9 || argc==10);
+@@ -193,6 +213 @@
+-    int startAt=0;
+-    if(argc>10){
+-        ifstream src(argv[10],ios::binary);
+-        for(auto& row:tab){int n;src.read((char*)&n,4);row.resize(n);src.read((char*)row.data(),n*sizeof(Segment));}
+-        assert(src);
+-    }
++
+@@ -201,10 +216,3 @@
+-        double phi[]={0.000001, .999999,.5};
+-        double phase=phi[(step/2+startAt)%3],pc=phi[(step%2+startAt)%3];
+-#ifndef VARY
+-        if(argc>10)
+-#endif
+-        {
+-            phase=fmod((step+1)*.61803398874989,1.);
+-            pc=step%4==0?.0000001:step%4==1?.9999999:fmod((step+1)*.2718281828,1.);
+-            if(step%11==7||step%11==8)phase=(step%11==7)?.0000001:.9999999;
+-        }
++        double phase=fmod((step+1)*.61803398874989,1.);
++        double pc=step%4==0?.0000001:step%4==1?.9999999:fmod((step+1)*.2718281828,1.);
++        if(step%11==7||step%11==8)phase=(step%11==7)?.0000001:.9999999;

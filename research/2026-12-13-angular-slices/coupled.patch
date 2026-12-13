@@ -1,0 +1,60 @@
+--- project.cpp
++++ coupled.cpp
+@@ -21,0 +22,3 @@
++constexpr Integer pivot0=109107459634934;
++constexpr Range anchor{pivot0,pivot0};
++Integer radius;
+@@ -61 +64,3 @@
+-            return quotient(y?negative(u):u,sum(one,negative(product(p,u))));
++            auto f=quotient(u,sum(one,negative(product(anchor,u))));
++            require(f.lower>=(unit*7+9)/10 && f.upper<=unit*9/10,"slope");
++            return y?negative(f):f;
+@@ -96,0 +102 @@
++    // Reserve a factor of 1.0001 for the common squared scale.
+@@ -98 +104 @@
+-    if(Wide(error[w][H])*factor>limit)return false;
++    if(Wide(error[w][H])*factor*10001>limit*10000)return false;
+@@ -103 +109 @@
+-        if(Wide(error[w][m])*factor<=limit) h=m;
++        if(Wide(error[w][m])*factor*10001<=limit*10000) h=m;
+@@ -122,0 +129,5 @@
++    if(!z)return false;
++    // The two placements share the same angle. Bound the drift
++    // of their normalized sum on the product of the two hulls.
++    Integer h0=max(abs(x->lo.lower+y->lo.lower),abs(x->hi.upper+y->hi.upper));
++    Integer drift=Integer((Wide(h0)*radius*256+unit-1)/unit);
+@@ -129 +140 @@
+-        if(left>front*1024)continue;
++        if(left+drift>front*1024)continue;
+@@ -130,0 +142 @@
++        right-=drift;
+@@ -145 +157,2 @@
+-    if(small>front||large<=best)return;
++    Integer margin=Integer((Wide(max(abs(small),abs(large)))*radius+unit-1)/unit);
++    if(small>front+margin||large+margin<=best)return;
+@@ -177 +190 @@
+-        if(count>1500000)throw runtime_error("bound reached");
++        if(count>1850000)throw runtime_error("bound reached");
+@@ -182 +195 @@
+-    require(argc==6,"graph table B p.txt example");
++    require(argc==8,"graph table B p.txt example lo hi");
+@@ -184 +197 @@
+-    require(0<=example && example<3,"example");
++    require(example==0,"example");
+@@ -189 +202 @@
+-    require(B>0 && B<=1000000000,"bound");
++    require(B>0 && B<=100000000000000LL,"bound");
+@@ -216 +229,3 @@
+-    for (int n=0;n<8;n++) {
++    Integer start=stoll(argv[6]),end=stoll(argv[7]);
++    require(0<start && start<end && end<=unit/1000,"window");
++    for (int n=0;n<1;n++) {
+@@ -219,3 +234,5 @@
+-        for(int s:{1,-1})run(unit/outer[example],(unit+999)/1000,s);
+-    }
+-}
++        radius=max(pivot0-p.lower,p.upper-pivot0);
++        require(0<=radius && radius<=unit/100000,"radius");
++        for(int s:{1,-1})run(start,end,s);
++    }
++}
