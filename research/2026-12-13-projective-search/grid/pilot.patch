@@ -1,0 +1,125 @@
+--- sieve.cpp
++++ pilot.cpp
+@@ -1,5 +1 @@
+-// Sweep the whole table. Floating point nominates deletions.
+-// reject.h checks each deletion against *all* allowed words.
+-#ifdef NDEBUG
+-#error Build with assertions enabled
+-#endif
++// Local pilot using the full coupled (angle, curvature, target) equation.
+@@ -10,0 +7 @@
++#include <fstream>
+@@ -36 +33 @@
+-
++double P,SL;
+@@ -52 +48,0 @@
+-#include "reject.h"
+@@ -56,3 +51,0 @@
+-    int w;cin>>w;assert(cin&&w==W);
+-    cuts.resize(W+1);for(auto& p:cuts)cin>>p;
+-    check_input();
+@@ -74,2 +67,3 @@
+-            double lo=double(cuts[k])/scale,hi=double(cuts[k+1])/scale;
+-            double a=double(cap(i,j,k))/scale;
++            double lo=1/(1+exp(-P*k)),hi=1/(1+exp(-P*(k+1)));
++            auto cap=[&](double t){return ((1-t)*sides[i].rad+t*sides[j].rad)*1e-7;};
++            double a=max(cap(lo),cap(hi))*SL+0.000001;
+@@ -179 +172,0 @@
+-    // Floating point proposes a witness in each uncovered part.
+@@ -181 +174 @@
+-    int id=int(&current-tab.data()), k=id%W;
++    auto inv=[&](double l){return 2*l/(1+sqrt(1+4*l*a));};
+@@ -184,21 +177,7 @@
+-        int start=int(r.l*256)+256;
+-        for(int j=start;j<int(r.h*256)+256;j++){
+-            double l=pos((j-256)/256.), h=pos((j-255)/256.);
+-            while(at<int(cover.intervals.size())&&cover.intervals[at].h<=l)at++;
+-            bool drop=false;
+-            for(int t=at;t<=int(cover.intervals.size())&&l<h;t++){
+-                double y=t<int(cover.intervals.size())?min(h,cover.intervals[t].l):h;
+-                if(l<y && isfinite(l) && isfinite(y) && exact.reject(id/W,k,j,int(p*scale),int(a*scale),
+-                        int(round((l+y)*target*.5)))){
+-                    drop=true;
+-                    break;
+-                }
+-                if(t==int(cover.intervals.size()))break;
+-                l=max(l,cover.intervals[t].h);
+-            }
+-            if(drop){
+-                if(start<j)next.push_back({(start-256)/256.,(j-256)/256.});
+-                start=j+1;
+-            }
+-        }
+-        if(start<int(r.h*256)+256)next.push_back({(start-256)/256.,r.h});
++        while(at<int(cover.intervals.size())&&cover.intervals[at].h<pos(r.l))at++;
++        for(int q=at;q<int(cover.intervals.size())&&cover.intervals[q].l<=pos(r.h);q++){
++            auto t=cover.intervals[q];
++            double l=max(r.l,2.*ceil((inv(t.l)+1)*K/2)/K-1);
++            double h=min(r.h,2.*floor((inv(t.h)+1)*K/2)/K-1);
++            if(l<h)next.push_back({l,h});
++        }
+@@ -210,3 +189,3 @@
+-    assert(argc==3);
+-    W=26;D=1;K=512;M=atoi(argv[1]);R=2000;
+-    int steps=atoi(argv[2]);
++    assert(argc>=9);
++    W=atoi(argv[1]);P=atof(argv[2]);D=atoi(argv[3]);K=atoi(argv[4]);
++    M=atoi(argv[5]);R=atoi(argv[6]);SL=atof(argv[7]);int steps=atoi(argv[8]);
+@@ -213,0 +193,6 @@
++    int startAt=0;
++    if(argc>10){
++        ifstream src(argv[10],ios::binary);
++        for(auto& row:tab){int n;src.read((char*)&n,4);row.resize(n);src.read((char*)row.data(),n*sizeof(Segment));}
++        assert(src);
++    }
+@@ -215,23 +200,27 @@
+-        double phase=fmod((step+1)*.61803398874989,1.);
+-        double pc=step%4==0?0:step%4==1?1:fmod((step+1)*.2718281828,1.);
+-        if(step%11==7||step%11==8)phase=step%11==7?0:1;
+-        long long count=0;
+-        for(auto& g:charts)for(auto& b:g.bins){
+-            auto& row=tab[b.base];
+-            double p=round(scale*(b.low+(b.high-b.low)*phase))/scale;
+-            double a=round(scale*b.cap*(2*pc-1))/scale;
+-            run(row,g,p,a);
+-            double prev=-2;
+-            for(auto r:row){
+-                assert(prev<r.l && -1<=r.l && r.l<r.h && r.h<=1);
+-                assert(r.l*256==int(r.l*256) && r.h*256==int(r.h*256));
+-                count+=int((r.h-r.l)*K/2);
+-                prev=r.h;
+-            }
+-        }
+-        assert(count+exact.failed==int(tab.size())*K);
+-        cout<<step+1<<" "<<count<<" "<<exact.kept<<" "<<exact.nodes<<endl;
+-        if(!count)return 0;
+-    }
+-    return 1;
+-}
++        tried=donors=0;
++        double phi[]={0.000001, .999999,.5};
++        double phase=phi[(step/2+startAt)%3],pc=phi[(step%2+startAt)%3];
++#ifndef VARY
++        if(argc>10)
++#endif
++        {
++            phase=fmod((step+1)*.61803398874989,1.);
++            pc=step%4==0?.0000001:step%4==1?.9999999:fmod((step+1)*.2718281828,1.);
++            if(step%11==7||step%11==8)phase=(step%11==7)?.0000001:.9999999;
++        }
++        int changes=0,spans=0,peak=0,live=0; long long count=0;
++        for(auto& g:charts)for(auto& b:g.bins)for(int i=0;i<D;i++){
++            auto& row=tab[b.base+i];
++            changes+=run(row,g,b.low+(b.high-b.low)*phase,b.cap*(2*(i+pc)/D-1));
++            if(!row.empty())live++;
++            spans+=row.size();peak=max(peak,int(row.size()));
++            for(auto r:row)count+=llround((r.h-r.l)*K/2);
++        }
++        cout<<step+1<<" "<<count<<" "<<changes<<" "<<live<<" "<<spans<<" "<<peak<<" "<<tried<<" "<<donors<<endl;
++        if(argc>9 && (step+1==steps || step%8==7)) {
++            ofstream dst(argv[9],ios::binary);
++            for(auto& row:tab){int n=row.size();dst.write((char*)&n,4);dst.write((char*)row.data(),n*sizeof(Segment));}
++        }
++        if(!count)break;
++    }
++}

@@ -1,0 +1,27 @@
+{
+  "comparisons": {
+    "reached": 64,
+    "live": 63,
+    "edges": 87
+  },
+  "lower": {
+    "power": "441/1000",
+    "memory": 5,
+    "vertices": 3255,
+    "steps": 116,
+    "strict_slack": "62103532206296562866",
+    "max_entry": "2549838230866823980"
+  },
+  "upper": {
+    "power": "221/500",
+    "memory": 5,
+    "vertices": 3326,
+    "steps": 112,
+    "strict_slack": "156023868967748885424",
+    "max_entry": "2523049794050844418"
+  },
+  "guards": {
+    "ordinary": 370,
+    "near": 1355
+  }
+}

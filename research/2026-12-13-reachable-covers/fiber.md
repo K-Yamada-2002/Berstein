@@ -14,7 +14,7 @@ $$
 In particular the upper box dimension of the heights from recombining
 exact witnesses, even without checking other positions after the
 exchange, is less than $0.884$. This improves the
-[previous upper bound](https://github.com/K-Yamada-2002/Berstein/blob/efb51a929c03c71fae419a16aa1c85601997d61c/research/2026-12-13-fiber-density/README.md) of $0.912$.
+[previous upper bound](https://github.com/K-Yamada-2002/Berstein/blob/4e8c3c8670bff0059f8535a73fd733d95318125e/research/2026-12-13-fiber-density/README.md) of $0.912$.
 
 There is also a restriction on **approximate** recombination. Within
 $[q-r,q+r]$ the total length of heights with a marked 3 for which

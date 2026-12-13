@@ -1,0 +1,128 @@
+--- pilot.cpp
++++ slant.cpp
+@@ -36,0 +37 @@
++vector<double> slopes;
+@@ -71 +72 @@
+-            for(int h=0;h<D;h++)tab.push_back({{-1,1}});
++            for(int h=0;h<D;h++)for(double tilt:slopes)tab.push_back({{-1,1}});
+@@ -138,0 +140,2 @@
++                for(int num=0;num<int(slopes.size());num++){
++                double mid=(it->low+it->high)/2;
+@@ -141 +144,2 @@
+-                    return b0*(v+b0*A)/(1-b0*(w+b0*B));
++                    double f=s*slopes[num]*(1-abs(b));
++                    return (b0*(v+b0*A)+f*(t-mid*v))/(1-b0*(w+b0*B)-f*(d-mid*w));
+@@ -143 +147 @@
+-                const auto& src=tab[it->base+z];
++                const auto& src=tab[it->base+z*slopes.size()+num];
+@@ -145,2 +149,3 @@
+-                    double b=z/(v+w*z);
+-                    return s*2*b/(1+sqrt(1+4*b*(A+B*z)/(v+w*z)));
++                    double div=v+w*z, beta=slopes[num]*((t+d*z)/div-mid);
++                    double arg=s*z/div-beta, factor=arg>=0 ? 1-beta:1+beta;
++                    return 2*arg/(factor+sqrt(factor*factor+4*arg*s*(A+B*z)/div));
+@@ -149,2 +154,2 @@
+-                auto k=lower_bound(src.begin(),src.end(),bot,[](Segment a,double t){return a.h<t;});
+-                for(;k!=src.end()&&k->l<=top;k++){
++                auto k=lower_bound(src.begin(),src.end(),bot-1e-12,[](Segment a,double t){return a.h<t;});
++                for(;k!=src.end()&&k->l<=top+1e-12;k++){
+@@ -159,2 +164,3 @@
+-bool run(Runs& current, const Chart& g, double p,double a){
+-    if(current.empty())return false;
++
++}
++bool run(int cell, const Chart& g,double p,double a,double mid){
+@@ -162,4 +168,10 @@
+-    auto pos=[&](double l){return l*(1+a*l);};
+-    double seq=-1;
+-    for(auto r:current){
+-        if(seq<r.l)cover.add(pos(seq)-1e-12,pos(r.l)+1e-12);
++    Cover needed;
++    for(int n=0;n<int(slopes.size());n++){
++        double beta=slopes[n]*(p-mid);
++        auto pos=[&](double l){return l*(1+a*l)+beta*(1-abs(l));};
++        for(auto r:tab[cell+n])needed.add(pos(r.l),pos(r.h));
++    }
++    if(needed.intervals.empty())return false;
++    double seq=-1+a;
++    for(auto r:needed.intervals){
++        if(seq<r.l)cover.add(seq-1e-12,r.l+1e-12);
+@@ -168 +180 @@
+-    if(seq<1)cover.add(pos(seq)-1e-12,pos(1)+1e-12);
++    if(seq<1+a)cover.add(seq-1e-12,1+a+1e-12);
+@@ -173,13 +185,21 @@
+-    Runs next;
+-    auto inv=[&](double l){return 2*l/(1+sqrt(1+4*l*a));};
+-    int at=0;
+-    for(auto r:current){
+-        while(at<int(cover.intervals.size())&&cover.intervals[at].h<pos(r.l))at++;
+-        for(int q=at;q<int(cover.intervals.size())&&cover.intervals[q].l<=pos(r.h);q++){
+-            auto t=cover.intervals[q];
+-            double l=max(r.l,2.*ceil((inv(t.l)+1)*K/2)/K-1);
+-            double h=min(r.h,2.*floor((inv(t.h)+1)*K/2)/K-1);
+-            if(l<h)next.push_back({l,h});
+-        }
+-    }
+-    current.swap(next);
++    for(int n=0;n<int(slopes.size());n++){
++        auto& current=tab[cell+n];
++        double beta=slopes[n]*(p-mid);
++        auto pos=[&](double l){return l*(1+a*l)+beta*(1-abs(l));};
++        auto inv=[&](double z){
++            double arg=z-beta,factor=arg>=0?1-beta:1+beta;
++            return 2*arg/(factor+sqrt(factor*factor+4*arg*a));
++        };
++        Runs next;
++        int at=0;
++        for(auto r:current){
++            while(at<int(cover.intervals.size())&&cover.intervals[at].h<pos(r.l))at++;
++            for(int q=at;q<int(cover.intervals.size())&&cover.intervals[q].l<=pos(r.h);q++){
++                auto t=cover.intervals[q];
++                double l=max(r.l,2.*ceil((inv(t.l)+1)*K/2)/K-1);
++                double h=min(r.h,2.*floor((inv(t.h)+1)*K/2)/K-1);
++                if(l<h)next.push_back({l,h});
++            }
++        }
++        current.swap(next);
++    }
+@@ -189 +209 @@
+-    assert(argc>=9);
++    assert(argc>=10);
+@@ -191,0 +212,3 @@
++    double angle=atof(argv[9]);
++    slopes={0,angle,-angle};
++    if(argc>10)slopes={0,angle,-angle,angle/2,-angle/2};
+@@ -193,6 +215,0 @@
+-    int startAt=0;
+-    if(argc>10){
+-        ifstream src(argv[10],ios::binary);
+-        for(auto& row:tab){int n;src.read((char*)&n,4);row.resize(n);src.read((char*)row.data(),n*sizeof(Segment));}
+-        assert(src);
+-    }
+@@ -202,5 +219,2 @@
+-        double phase=phi[(step/2+startAt)%3],pc=phi[(step%2+startAt)%3];
+-#ifndef VARY
+-        if(argc>10)
+-#endif
+-        {
++        double phase=phi[(step/2)%3],pc=phi[(step%2)%3];
++        if(true){
+@@ -213,5 +227,8 @@
+-            auto& row=tab[b.base+i];
+-            changes+=run(row,g,b.low+(b.high-b.low)*phase,b.cap*(2*(i+pc)/D-1));
+-            if(!row.empty())live++;
+-            spans+=row.size();peak=max(peak,int(row.size()));
+-            for(auto r:row)count+=llround((r.h-r.l)*K/2);
++            int idx=b.base+i*slopes.size();
++            changes+=run(idx,g,b.low+(b.high-b.low)*phase,b.cap*(2*(i+pc)/D-1),(b.low+b.high)*.5);
++            for(size_t n=0;n<slopes.size();n++){
++                auto& row=tab[idx+n];
++                if(!row.empty())live++;
++                spans+=row.size();peak=max(peak,int(row.size()));
++                for(auto r:row)count+=llround((r.h-r.l)*K/2);
++            }
+@@ -220,4 +236,0 @@
+-        if(argc>9 && (step+1==steps || step%8==7)) {
+-            ofstream dst(argv[9],ios::binary);
+-            for(auto& row:tab){int n=row.size();dst.write((char*)&n,4);dst.write((char*)row.data(),n*sizeof(Segment));}
+-        }

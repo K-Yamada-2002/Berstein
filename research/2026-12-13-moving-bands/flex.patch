@@ -1,0 +1,89 @@
+--- sieve.cpp
++++ flex.cpp
+@@ -44,3 +44,3 @@
+ // normalized endpoint identity as the independent verifier.
+-Table coordinates(const Side& s, int e, int n, Integer r) {
++Table coordinates(const Input& d, const Side& s, int e, int n, Integer r, int margin) {
+     auto t = s.transitions[e];
+@@ -57,4 +57,6 @@
+     for (int i=0;i<=n;i++) {
+-        auto lo=floor_quotient(Wide(n-i)*a.lower+Wide(i)*b.lower,n);
+-        auto hi=ceil_quotient(Wide(n-i)*a.upper+Wide(i)*b.upper,n);
++        int j=16*i+(d.sides[t.state].parity?1:-1)*std::min(i,64-i);
++        int l=std::max(0,j-margin), h=std::min(1024,j+margin);
++        auto lo=floor_quotient(Wide(1024-l)*a.lower+Wide(l)*b.lower,1024);
++        auto hi=ceil_quotient(Wide(1024-h)*a.upper+Wide(h)*b.upper,1024);
+         assert(0<=lo && lo<=hi && hi<unit);
+@@ -103,2 +105,10 @@
+     auto full=lower(left[64],right[64]);
++    Mask missing=~old;
++    while (missing) {
++        int i=__builtin_ctzll(missing);
++        Mask end=(~missing)&(~Mask(0)<<i);
++        int j=end ? __builtin_ctzll(end) : 64;
++        cover.add(lower(left[i],right[i]),upper(left[j],right[j]));
++        missing=j==64 ? 0 : missing&(~Mask(0)<<j);
++    }
+     for (const auto& m:moves) {
+@@ -106,5 +116,20 @@
+         if (first < -stock.width || last >= stock.width) continue;
++        if (!stock.get(m.child,first) || !stock.get(m.child,last)) continue;
+         if (cover.contains(lower(m.left[0],m.right[0]),upper(m.left[64],m.right[64]))) continue;
+         auto bits=stock.get(m.child,first);
+-        for (int j=first+1;bits && j<=last;j++) bits &= stock.get(m.child,j);
++        // A knot may still work if different child bins use different
++        // incident atoms. Interior knots fit in one additional 64-bit mask.
++        Mask edges=bits | (bits<<1);
++        for (int j=first+1;edges && j<=last;j++) {
++            Mask r=stock.get(m.child,j);
++            bits &= r;
++            edges &= r | (r<<1);
++        }
++        // Knot 64 needs bit 63 in every bin and is then already covered.
++        edges &= ~(bits | (bits<<1));
++        while (edges) {
++            int i=__builtin_ctzll(edges);
++            cover.add(lower(m.left[i],m.right[i]),upper(m.left[i],m.right[i]));
++            edges &= edges-1;
++        }
+         while (bits) {
+@@ -134,3 +159,5 @@
+ int main(int argc,char **argv) {
+-    require(argc==4 || argc==5,"graph.dat cuts rounds [known-good-mask]");
++    require(argc==5,"graph.dat cuts rounds margin");
++    int margin=std::stoi(argv[4]);
++    assert(0<=margin && margin<=7);
+     auto d=read_input(argv[1]);
+@@ -159,16 +186,2 @@
+     long long total=64LL*n*n*w;
+-    if (argc==5) {
+-        std::ifstream mask(argv[4],std::ios::binary);
+-        total=0;
+-        for (auto& bits:stock.rows) {
+-            unsigned char bytes[8];
+-            mask.read(reinterpret_cast<char*>(bytes),8);
+-            assert(mask);
+-            bits=0;
+-            for (int i=0;i<8;i++) bits |= Mask(bytes[i])<<(8*i);
+-            total+=__builtin_popcountll(bits);
+-        }
+-        assert(mask.peek()==EOF && total>0 && rounds==1);
+-    }
+-
+     // Any point of the closed parameter box gives a necessary test.
+@@ -182,3 +195,3 @@
+         for (int j=0;j<d.extensions;j++)
+-            axes[side][i].push_back(coordinates(s,j,64,r));
++            axes[side][i].push_back(coordinates(d,s,j,64,r,margin));
+     }
+@@ -191,3 +204,2 @@
+             cuts.push_back(grid[(bins+j)*parts-phase]);
+-        long long before=total;
+         std::vector<Move> moves;
+@@ -216,6 +228,2 @@
+         std::cout<<step<<" "<<total<<std::endl;
+-        if (argc==5) {
+-            require(total==before,"positive control lost rows");
+-            return 0;
+-        }
+         if (!total) return 0;

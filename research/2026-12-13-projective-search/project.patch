@@ -1,0 +1,19 @@
+--- project.cpp
++++ packet.cpp
+@@ -182 +182 @@
+-    require(argc==6,"graph table B p.txt example");
++    require(argc==8,"graph table B p.txt example lo hi");
+@@ -184 +184 @@
+-    require(0<=example && example<3,"example");
++    require(example==0,"example");
+@@ -189 +189 @@
+-    require(B>0 && B<=1000000000,"bound");
++    require(B>0 && B<=100000000000000LL,"bound");
+@@ -216 +216,3 @@
+-    for (int n=0;n<8;n++) {
++    Integer start=stoll(argv[6]),end=stoll(argv[7]);
++    require(0<start && start<end && end<=unit/1000,"window");
++    for (int n=0;n<1;n++) {
+@@ -219 +221 @@
+-        for(int s:{1,-1})run(unit/outer[example],(unit+999)/1000,s);
++        for(int s:{1,-1})run(start,end,s);
