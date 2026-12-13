@@ -1,0 +1,22 @@
+#!/usr/bin/env bash
+# Run against the upstream submodule and a cached Mathlib Lake working directory.
+set -euo pipefail
+here=$(cd -- "$(dirname -- "$0")" && pwd)
+upstream=$(realpath "$1")
+cache=$(realpath "$2")
+lean=$(realpath "$3")
+test "$(git -C "$upstream" rev-parse HEAD)" = 3d149dc34f94e67fee0bd2a9a51642a9ba8fd537
+test "$(git -C "$cache/.lake/packages/mathlib" rev-parse HEAD)" = 520045ab14e26149ee970e2e617ca04b09bde5d6
+"$lean" --version | grep 'commit f054605aea4b840552cca2e725580bffd1e1b704'
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+mkdir -p "$tmp/Berstein"
+git -C "$upstream" show HEAD:Lean/Berstein/IntervalArithmetic.lean > "$tmp/Berstein/IntervalArithmetic.lean"
+cp "$here"/Adaptive*.lean "$tmp"
+cd "$tmp"
+path=$(printf '%s:' "$cache"/.lake/packages/*/.lake/build/lib/lean)
+export LEAN_PATH=".:${path%:}"
+"$lean" -o Berstein/IntervalArithmetic.olean Berstein/IntervalArithmetic.lean
+for name in AdaptiveQuarter AdaptiveSampleData AdaptiveSample AdaptiveTransport AdaptiveTransportData AdaptiveState0; do
+  "$lean" -o "$name.olean" "$name.lean"
+done

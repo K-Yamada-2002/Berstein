@@ -1,0 +1,22 @@
+Lean (version 4.32.1, x86_64-unknown-linux-gnu, commit f054605aea4b840552cca2e725580bffd1e1b704, Release)
+'Berstein.AdaptiveQuarter.sample0_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveQuarter.sample_conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveQuarter.cut_shift_reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+AdaptiveTransportData.lean:83:21: warning: 'norm_num' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+AdaptiveTransportData.lean:83:21: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+AdaptiveTransportData.lean:253:22: warning: 'norm_num' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+AdaptiveTransportData.lean:253:22: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Berstein.AdaptiveQuarter.sampleState0_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveQuarter.sample_state0' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m23.645s
+user	0m24.462s
+sys	0m3.312s
