@@ -9,7 +9,10 @@ The inward decimal is **4.343891464532065090**, improving the
 [previous reach](../2026-12-14-left-guard-branches/README.md) by
 0.000000002063934910. With the overlapping earlier intervals this gives
 $[4.343891464532065090,4.52]\subset L\cap M$. Sharpness refers to the
-ordinary background of #86. The component endpoint and Berstein's
+ordinary background of #86. The verified ledger entries alone reach
+4.51125527. The last stretch uses the [separately recorded upstream
+interval](../2026-11-22-connected/README.md) from 4.51104888 to 4.52.
+The component endpoint and Berstein's
 conjecture remain open.
 
 Separately, [the classification](#one-additional-reversal-pair) answers
@@ -202,6 +205,7 @@ d=research/2026-12-15-sharp-frontier
 python3 -B "$d/verify.py" | diff -u "$d/verification.json" -
 python3 -B "$d/cuts.py" | diff -u "$d/cuts.json" -
 python3 -B "$d/maxima.py" | diff -u "$d/maxima.json" -
+python3 -B "$d/ledger.py"
 ```
 
 The first check imports #86's verified closure, geometry and padding
