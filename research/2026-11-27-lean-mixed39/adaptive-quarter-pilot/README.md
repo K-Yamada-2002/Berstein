@@ -60,3 +60,32 @@ The shell replay regenerates the numerical state graph and verifies
 the graph and bitmap hashes. It regenerates the exact witness and the
 two generated Lean files; floating-point search in the exporter may
 only propose paths, not accept proofs. It is not called by Lean.
+
+## Generalized grid and chart checker (2026-12-14)
+
+`AdaptiveGrid.row_sound` now covers an arbitrary contiguous list of closed
+pieces and separates the subdivision grid from the finite chart dimensions.
+It produces a donor covering the target, an original child bin containing the
+transported ratio, and the requisite bits in that bin. The exact positive
+grid root has a proved integer power equal to the original pitch. The
+equal-positive-multiplier alternative has a separate kernel lemma
+`sameMultiplier_sound`; interpreting the actual equality tags and routing
+them through the full row checker are still separate.
+
+The existing `verify-lean.sh` generates eighths and sixteenths of the
+same authentic #66 sample (geometry 0, bin −102, atom 28), by reusing the
+pinned quarter-row chains. Only the dyadic ratio and shift cuts are
+regenerated with exact rational arithmetic; none of the transport
+coefficients, derivative boxes, or mask words is changed. All 24 pieces
+pass in the kernel. The conditional real-row theorems `row8_real` and
+`row16_real` reuse the quarter witness’s 52 transport inequalities instead
+of assuming the overlap checks. Removing an interior piece from either row, repeating
+a piece, moving an outward cut inward, removing a child mask, and supplying
+an out-of-chart geometry are all rejected by kernel reduction.
+
+This is not a fresh search or independent replay of the #66 table, nor a new
+Lean interval. The whole table has not been authenticated in Lean. The row
+theorem still needs the chart-to-word identities, semantic tail and
+derivative bounds, and interpretation of mask bits. The whole-interval
+proof still needs those global inputs, every adopted row, and the spectral
+realization. See `grid-verification.txt` for the kernel replay.
