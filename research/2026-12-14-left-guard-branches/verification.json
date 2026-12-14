@@ -1,0 +1,63 @@
+{
+  "lower": "4.343891466596",
+  "upper": "4.3438983",
+  "graph_sha256": "fa0dfc0fd789a7ca23da07fbe394cd4bba70efa31debccd0b417f1cd0dc5bb64",
+  "mask_sha256": "50f4462878acad07d7819a7a20c06daeca5777fef18f2b2e6c405796454549a9",
+  "geometry": {
+    "transitions": 76273,
+    "aliases": 56424,
+    "concrete_chain_exact_shape": 1,
+    "states": 144,
+    "pairs": 99167,
+    "tags": 400,
+    "bindings": 2
+  },
+  "entry": {
+    "root_rows": 1,
+    "interval": [
+      "1085972866649/250000000000",
+      "43438983/10000000"
+    ],
+    "exact": true,
+    "admissible_mask_bytes": 412729344,
+    "claimed_graft_join_exact": true
+  },
+  "guard": {
+    "floor": "4.343891466596",
+    "bans": [
+      "111131212",
+      "11131213",
+      "1213111112",
+      "12131112",
+      "12131113",
+      "1313",
+      "2111113121",
+      "21113121",
+      "212131111",
+      "213111113",
+      "21312",
+      "2213111213",
+      "22131113",
+      "311111312",
+      "31113121",
+      "31113122",
+      "3121113122",
+      "31213111",
+      "3131"
+    ],
+    "dead": [
+      "21213111"
+    ],
+    "window_positions": 36,
+    "fraction_cases": 1902,
+    "directed_visits": 3014,
+    "padding_pairs": 5776
+  },
+  "closure": {
+    "geometries": 20736,
+    "rows": 158445613,
+    "split_rows": 282018,
+    "retries": 230,
+    "failures": 0
+  }
+}
