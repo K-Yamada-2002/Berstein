@@ -1189,6 +1189,45 @@
         "date": "2026-12-13",
         "code_commit": "bd51301985917c64a6d9de3c1bc3db586578f585"
       }
+    },
+    {
+      "id": "left-guard-branches-20261214",
+      "lower": "4.343891466596",
+      "upper": "4.3438983",
+      "date": "2026-12-14",
+      "date_kind": "verification",
+      "status": "verified",
+      "forbidden_words": [
+        "111131212",
+        "11131213",
+        "1213111112",
+        "12131112",
+        "12131113",
+        "1313",
+        "2111113121",
+        "21113121",
+        "212131111",
+        "213111113",
+        "21312",
+        "2213111213",
+        "22131113",
+        "311111312",
+        "31113121",
+        "31113122",
+        "3121113122",
+        "31213111",
+        "3131"
+      ],
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/baabe42bd069c4835e0216c13e7f7c6859da7d34/research/2026-12-14-left-guard-branches/README.md",
+      "source_commit": "baabe42bd069c4835e0216c13e7f7c6859da7d34",
+      "proof_path": "research/2026-12-14-left-guard-branches/README.md",
+      "notes": "Both ternary spectra. One entry atom in the new language; 158,445,613 fixed rows, two finite guards, and 5,776 seams. A rational safe lower reach, not an exact component endpoint.",
+      "verification": {
+        "report_path": "research/2026-12-14-left-guard-branches/verification.json",
+        "command": "python3 -B research/2026-12-14-left-guard-branches/verify.py",
+        "date": "2026-12-14",
+        "code_commit": "baabe42bd069c4835e0216c13e7f7c6859da7d34"
+      }
     }
   ]
 }
