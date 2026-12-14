@@ -1,0 +1,182 @@
+{
+  "lower": {
+    "graph": "c115db06b6deb323ef7094379c254df7e70cb7fd43b41d51d703dd7a97f61d46",
+    "geometry": {
+      "transitions": 4628,
+      "aliases": 3348,
+      "states": 24,
+      "pairs": 12839,
+      "tags": 69,
+      "bindings": 3
+    },
+    "bans": [
+      "1312",
+      "1313",
+      "2131",
+      "3131"
+    ],
+    "depth": 49,
+    "levels_sha256": "11abf263f81edfebe4d8a6d53699fad5dce5304e911d48ec3a2ad922cd237485",
+    "finite_check": {
+      "geometries": 576,
+      "rows": 5225263,
+      "split_rows": 262835,
+      "retries": 1269,
+      "failures": 0
+    },
+    "guards": {
+      "112/12": {
+        "ceiling": "4.281744192895",
+        "radius": 19,
+        "joins": 100
+      },
+      "11/12": {
+        "ceiling": "4.289",
+        "radius": 19,
+        "joins": 100
+      }
+    },
+    "distance_at_most": "1/5000000000000",
+    "gap_at_most": "1/2500000000000",
+    "projections": [
+      {
+        "start": "4.2817441929",
+        "stop": "4.29",
+        "bands": 157423,
+        "min_level": 32,
+        "max_level": 49,
+        "visits": 39578793,
+        "nodes": 139801,
+        "peak": 257,
+        "end": 363102721422194,
+        "uses": {
+          "112/12": 157423
+        }
+      },
+      {
+        "start": "4.29",
+        "stop": "4.303",
+        "bands": 249552,
+        "min_level": 30,
+        "max_level": 49,
+        "visits": 62734858,
+        "nodes": 209874,
+        "peak": 257,
+        "end": 366761899079530,
+        "uses": {
+          "11/12": 249552
+        }
+      },
+      {
+        "start": "4.303",
+        "stop": "4.315",
+        "bands": 230252,
+        "min_level": 30,
+        "max_level": 49,
+        "visits": 57885549,
+        "nodes": 186509,
+        "peak": 257,
+        "end": 370139600232561,
+        "uses": {
+          "11/12": 230252
+        }
+      },
+      {
+        "start": "4.315",
+        "stop": "4.32602",
+        "bands": 208572,
+        "min_level": 30,
+        "max_level": 49,
+        "visits": 52433961,
+        "nodes": 157038,
+        "peak": 257,
+        "end": 373241457881615,
+        "uses": {
+          "11/12": 208572
+        }
+      }
+    ]
+  },
+  "upper": {
+    "graph": "8e6ee23026d34bc48d901b461077e150748fd5732fa131edcd3e4f4c9b5f97a7",
+    "geometry": {
+      "transitions": 9188,
+      "aliases": 6740,
+      "states": 34,
+      "pairs": 22928,
+      "tags": 149,
+      "bindings": 3
+    },
+    "bans": [
+      "111312",
+      "1313",
+      "213111",
+      "21312",
+      "3131"
+    ],
+    "depth": 56,
+    "levels_sha256": "67ce6edcf94887df6fb9b47d099984186d8fbf7053388d29375354d440a424f7",
+    "finite_check": {
+      "geometries": 1156,
+      "rows": 10453856,
+      "split_rows": 262520,
+      "retries": 767,
+      "failures": 0
+    },
+    "guards": {
+      "112/133": {
+        "ceiling": "4.3260193",
+        "radius": 19,
+        "joins": 256
+      },
+      "113/1322": {
+        "ceiling": "4.3260193",
+        "radius": 19,
+        "joins": 256
+      },
+      "113/1323": {
+        "ceiling": "4.3260193",
+        "radius": 19,
+        "joins": 256
+      },
+      "113/133": {
+        "ceiling": "4.3260193",
+        "radius": 19,
+        "joins": 256
+      },
+      "11111/1211": {
+        "ceiling": "4.3260193",
+        "radius": 19,
+        "joins": 256
+      },
+      "11111/122": {
+        "ceiling": "4.3260193",
+        "radius": 19,
+        "joins": 256
+      }
+    },
+    "distance_at_most": "1/250000000000000",
+    "gap_at_most": "1/125000000000000",
+    "projections": [
+      {
+        "start": "4.32601931",
+        "stop": "4.343895",
+        "bands": 334387,
+        "min_level": 11,
+        "max_level": 56,
+        "visits": 75693729,
+        "nodes": 287772,
+        "peak": 257,
+        "end": 378272836675842,
+        "uses": {
+          "112/133": 40448,
+          "113/1322": 134136,
+          "113/1323": 40941,
+          "113/133": 105859,
+          "11111/1211": 12991,
+          "11111/122": 12
+        }
+      }
+    ]
+  }
+}
