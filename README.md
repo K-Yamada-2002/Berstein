@@ -5,7 +5,7 @@ Finding intervals contained in $M \cap [4.1, 4.52]$.
 ![Recorded intervals in the Markov spectrum](docs/intervals.svg)
 
 The connected interval within the target is currently verified down to
-[4.3734731849803530276…](research/2026-12-12-predecessor-ratio-holes/README.md), with the exact algebraic bound in the proof.
+[4.343891466596](research/2026-12-14-left-guard-branches/README.md) in both the Lagrange and Markov spectra.
 This is a certified lower extent, not a claim about the component endpoint.
 
 ## Right of 4.52
