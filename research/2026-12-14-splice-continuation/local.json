@@ -1,0 +1,23 @@
+{
+  "common_block": 28,
+  "excluded_max_length": 29,
+  "scale": 18014398509481984,
+  "margin": "2^-70",
+  "advances": 669,
+  "checks": [
+    {
+      "language": "five",
+      "start": "4.1828349",
+      "stop": "4.1828357",
+      "roots": 17,
+      "guard": "139957/34155",
+      "comparisons": 11,
+      "lo": 21308059259523271,
+      "hi": 21308073671042080,
+      "reached": 21308073675236763,
+      "advances": 669,
+      "visits": 4427645,
+      "peak_visits": 16156
+    }
+  ]
+}

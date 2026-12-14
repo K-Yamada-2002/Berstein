@@ -1,0 +1,151 @@
+{
+  "positive": {
+    "21/5 F 112/1111": {
+      "states": 5218,
+      "edges": 8736,
+      "cyclic": true,
+      "cap": 85
+    },
+    "17/4 S 1/1": {
+      "states": 1035,
+      "edges": 1650,
+      "cyclic": true,
+      "cap": 68
+    },
+    "43/10 S 112132/121111111": {
+      "states": 9178,
+      "edges": 14402,
+      "cyclic": true,
+      "cap": 170
+    }
+  },
+  "restricted_negative": {
+    "11/11": {
+      "states": 0,
+      "edges": 0,
+      "cyclic": false,
+      "cap": 170
+    },
+    "11/12": {
+      "states": 484,
+      "edges": 644,
+      "cyclic": false,
+      "cap": 170
+    },
+    "11/133": {
+      "states": 0,
+      "edges": 0,
+      "cyclic": false,
+      "cap": 267
+    },
+    "11/21": {
+      "states": 0,
+      "edges": 0,
+      "cyclic": false,
+      "cap": 170
+    },
+    "11/22": {
+      "states": 0,
+      "edges": 0,
+      "cyclic": false,
+      "cap": 170
+    },
+    "11/23": {
+      "states": 0,
+      "edges": 0,
+      "cyclic": false,
+      "cap": 170
+    },
+    "12/12": {
+      "states": 0,
+      "edges": 0,
+      "cyclic": false,
+      "cap": 170
+    },
+    "12/133": {
+      "states": 0,
+      "edges": 0,
+      "cyclic": false,
+      "cap": 183
+    },
+    "12/21": {
+      "states": 0,
+      "edges": 0,
+      "cyclic": false,
+      "cap": 170
+    },
+    "12/22": {
+      "states": 0,
+      "edges": 0,
+      "cyclic": false,
+      "cap": 170
+    },
+    "12/23": {
+      "states": 0,
+      "edges": 0,
+      "cyclic": false,
+      "cap": 170
+    },
+    "133/133": {
+      "states": 0,
+      "edges": 0,
+      "cyclic": false,
+      "cap": 170
+    },
+    "133/21": {
+      "states": 0,
+      "edges": 0,
+      "cyclic": false,
+      "cap": 183
+    },
+    "133/22": {
+      "states": 0,
+      "edges": 0,
+      "cyclic": false,
+      "cap": 170
+    },
+    "133/23": {
+      "states": 0,
+      "edges": 0,
+      "cyclic": false,
+      "cap": 170
+    },
+    "21/21": {
+      "states": 0,
+      "edges": 0,
+      "cyclic": false,
+      "cap": 170
+    },
+    "21/22": {
+      "states": 0,
+      "edges": 0,
+      "cyclic": false,
+      "cap": 170
+    },
+    "21/23": {
+      "states": 0,
+      "edges": 0,
+      "cyclic": false,
+      "cap": 170
+    },
+    "22/22": {
+      "states": 0,
+      "edges": 0,
+      "cyclic": false,
+      "cap": 170
+    },
+    "22/23": {
+      "states": 0,
+      "edges": 0,
+      "cyclic": false,
+      "cap": 170
+    },
+    "23/23": {
+      "states": 0,
+      "edges": 0,
+      "cyclic": false,
+      "cap": 170
+    }
+  },
+  "negative_live_roots": 1
+}
