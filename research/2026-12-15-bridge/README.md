@@ -143,8 +143,18 @@ Node.js and a C++17 compiler supporting 128-bit integers, run
 ```sh
 d=research/2026-12-15-bridge
 python3 -B "$d/corner.py" | diff -u "$d/corner.json" -
-python3 -B "$d/density.py" | diff -u "$d/density.json" -
+python3 -B "$d/density.py" > /tmp/berstein-bridge-replay.json
 ```
+
+The mathematical replay checks the graph, geometry and full generated
+finite table, then verifies all projected windows and guards. Discovery
+can yield a different table on another compiler. The original receipt
+is [density.json](density.json); with Debian GCC 14.2 the complete replay
+matches [density-gcc14.json](density-gcc14.json), with different table
+bytes and ten fewer split rows, but identical projections and guards.
+Use a byte-for-byte comparison only against a receipt for the same
+generated table. See [independent review](independent-review.md).
+
 
 Both use assertions. Discovery order can affect table hashes on another
 host. The checker verifies the actual table used in projection.

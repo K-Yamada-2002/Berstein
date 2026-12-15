@@ -87,8 +87,12 @@ def main():
         os.chdir(HERE)
     result["guards_all"] = corner.guards()
     previous = json.loads((BASE/"verification.json").read_text())["upper"]
-    for key in ("graph", "geometry", "bans", "depth", "finite_check"):
+    for key in ("graph", "geometry", "bans", "depth"):
         assert result[key] == previous[key]
+    # Discovery need not produce the same table on every compiler. The
+    # complete exact checker above must accept the actual table used.
+    assert result["finite_check"]["geometries"] == previous["finite_check"]["geometries"]
+    assert result["finite_check"]["failures"] == 0
     assert result["distance_at_most"] == str(Q(1,B))
     result["original_entry_bands"] = sum(row["bands"] for row in result["projections"])
     print(json.dumps(result, indent=2))
