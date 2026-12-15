@@ -12,12 +12,15 @@ tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
 mkdir -p "$tmp/Berstein"
 git -C "$upstream" show HEAD:Lean/Berstein/IntervalArithmetic.lean > "$tmp/Berstein/IntervalArithmetic.lean"
+git -C "$upstream" show HEAD:Lean/Berstein/FractionalLinear.lean > "$tmp/Berstein/FractionalLinear.lean"
 cp "$here"/Adaptive*.lean "$tmp"
+node "$here/replay-chart.mjs" --check
 python3 "$here/refine-grid-sample.py" "$here/AdaptiveSampleData.lean" > "$tmp/AdaptiveGridSample.lean"
 cd "$tmp"
 path=$(printf '%s:' "$cache"/.lake/packages/*/.lake/build/lib/lean)
 export LEAN_PATH=".:${path%:}"
 "$lean" -o Berstein/IntervalArithmetic.olean Berstein/IntervalArithmetic.lean
-for name in AdaptiveQuarter AdaptiveSampleData AdaptiveSample AdaptiveTransport AdaptiveTransportData AdaptiveState0 AdaptiveGrid AdaptiveGridSample; do
+"$lean" -o Berstein/FractionalLinear.olean Berstein/FractionalLinear.lean
+for name in AdaptiveQuarter AdaptiveSampleData AdaptiveSample AdaptiveTransport AdaptiveTransportData AdaptiveState0 AdaptiveGrid AdaptiveGridSample AdaptiveChart AdaptiveChartLabels AdaptiveTailPrefix AdaptiveDerivative AdaptivePhysicalSample; do
   "$lean" -o "$name.olean" "$name.lean"
 done

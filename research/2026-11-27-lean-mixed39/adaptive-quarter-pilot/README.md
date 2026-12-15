@@ -89,3 +89,44 @@ theorem still needs the chart-to-word identities, semantic tail and
 derivative bounds, and interpretation of mask bits. The whole-interval
 proof still needs those global inputs, every adopted row, and the spectral
 realization. See `grid-verification.txt` for the kernel replay.
+
+## Exact chart and derivative replay (2026-12-15)
+
+The shape invariant uses the unrounded rational 56-state chart.
+The kernel checks all 144 digit transitions and seven admitted
+literal seeds; in particular it checks a literal path into state
+zero. The finite label check validates next digit, longest forbidden
+prefix suffix, parity and recent digits for all represented states.
+Rounding both shape endpoints outward to 48 bits *before* feeding the
+chart into itself still fails on edges 3 → 4 and 6 → 9; the displayed
+rounded bounds are only used after passing through the exact invariant.
+The independent, integer/rational `replay-chart.mjs --check`
+reconstructs the chart and binds the declared move and extremal
+tail identifiers to the existing witness. This binding script is
+a replay, not part of the Lean kernel proof.
+
+The kernel now computes the interval enclosures for the 13 nontrivial
+extremal tail IDs, using 52 literal digits and a residual in
+`[1/4,4/5]`. It computes the eight actual move multipliers, including
+the identity, from their integer Möbius matrices. The general
+positive fractional enclosure theorem is reused unchanged from the
+pinned upstream `FractionalLinear.lean`. The recorded child
+destination and matrix match each of the 22 hops. Negative controls
+reject the two rounded edges, a collapsed chart state, a wrong tail
+prefix, a too-tight multiplier, and a wrong child label.
+
+`physical_sample_row` combines those results for geometry 0, bin
+−102, atom 28, with no assumed overlap, shape box, tail box, or
+derivative box beyond its stated chart-path and literal-prefix
+hypotheses. It is still **one row**, conditional on interpreting the
+binary certificate as those physical chart paths and tails, and it
+uses the existing supplied child-mask bits. It does not prove the
+geometric meaning of every compiled graph record, the invariant for
+arbitrary binary certificate rows, global closure, or the infinite
+Perron realization. The original shape hypotheses on the separate
+eighth/sixteenth refinements were not restated here. The noncentral
+guard and padding are not part of this row theorem.
+
+Use the existing `verify-lean.sh` invocation (also requires Node.js).
+See [the clean build log](chart-verification.txt) for the pinned
+toolchain, kernel checks and axiom list.
