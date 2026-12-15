@@ -1,0 +1,28 @@
+[
+  {
+    "pair": [
+      "1221111",
+      "1113212"
+    ],
+    "strictly_inside_schedule": true,
+    "closed_excluded_interval": [
+      "625962219441691343/144115188075855872",
+      "1251924438884494745/288230376151711744"
+    ],
+    "visits": 97,
+    "surviving_rectangles": 0
+  },
+  {
+    "pair": [
+      "1221111",
+      "1113211"
+    ],
+    "strictly_inside_schedule": true,
+    "closed_excluded_interval": [
+      "2503976633488554597/576460752303423488",
+      "625994158634247275/144115188075855872"
+    ],
+    "visits": 88,
+    "surviving_rectangles": 0
+  }
+]

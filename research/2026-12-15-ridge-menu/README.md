@@ -44,6 +44,25 @@ seven surviving bins. These bins describe the **instantaneous** factor at
 the target, not the kernel's normalized ratio at the extremal tails;
 the indices must not be substituted directly into the current kernel.
 
+## Falsification of the literal four-piece schedule
+
+A finer directed grid run near the three proposed switches found
+holes in the outgoing branch on the first two assigned pieces.
+[seam-check.py](seam-check.py) independently certifies two **closed
+excluded intervals** strictly inside those assigned pieces, by
+exact rational cylinder pruning to 17 total digits on each arm.
+An inward subset of each exclusion is:
+
+* `1221111 / 1113212`: [4.3434854285603, 4.3434854285639].
+* `1221111 / 1113211`: [4.3437070494101, 4.3437070512286].
+
+The literal coarse schedule is therefore impossible. The incoming
+branches had no hole in the directed grid window of radius about
+5 × 10⁻⁹ around each switch. This supports trying earlier switches
+or local patching, but does not establish that the schedule can
+be repaired. These are exclusions for the named restricted branches
+only, not for the four-entry union or either spectrum.
+
 ## Replay and next step
 
 From the repository root:
@@ -52,6 +71,7 @@ From the repository root:
 d=research/2026-12-15-ridge-menu
 python3 -B "$d/ridge-menu.py" | diff -u "$d/receipt.json" -
 python3 -B "$d/physical-bins.py" | diff -u "$d/bins.json" -
+python3 -B "$d/seam-check.py" | diff -u "$d/seams.json" -
 ```
 
 All projections and comparisons are rational. The proper-prefix
