@@ -1,0 +1,192 @@
+{
+  "graph": "8e6ee23026d34bc48d901b461077e150748fd5732fa131edcd3e4f4c9b5f97a7",
+  "geometry": {
+    "transitions": 9188,
+    "aliases": 6740,
+    "states": 34,
+    "pairs": 22928,
+    "tags": 149,
+    "bindings": 3
+  },
+  "bans": [
+    "111312",
+    "1313",
+    "213111",
+    "21312",
+    "3131"
+  ],
+  "depth": 56,
+  "levels_sha256": "67ce6edcf94887df6fb9b47d099984186d8fbf7053388d29375354d440a424f7",
+  "finite_check": {
+    "geometries": 1156,
+    "rows": 10453856,
+    "split_rows": 262520,
+    "retries": 767,
+    "failures": 0
+  },
+  "guards": {
+    "12211/11132": {
+      "ceiling": "4.3260193",
+      "radius": 19,
+      "joins": 256
+    }
+  },
+  "distance_at_most": "1/10000000000000000",
+  "gap_at_most": "1/5000000000000000",
+  "projections": [
+    {
+      "start": "4.343094",
+      "stop": "4.34309738",
+      "bands": 3417,
+      "min_level": 35,
+      "max_level": 56,
+      "visits": 555633,
+      "nodes": 6489,
+      "peak": 255,
+      "end": 378048303926825,
+      "uses": {
+        "12211/11132": 3417
+      }
+    },
+    {
+      "start": "4.34309783",
+      "stop": "4.343098",
+      "bands": 304,
+      "min_level": 43,
+      "max_level": 56,
+      "visits": 33463,
+      "nodes": 1153,
+      "peak": 239,
+      "end": 378048478503213,
+      "uses": {
+        "12211/11132": 304
+      }
+    },
+    {
+      "start": "4.343098",
+      "stop": "4.34344",
+      "bands": 244358,
+      "min_level": 27,
+      "max_level": 56,
+      "visits": 59982995,
+      "nodes": 206226,
+      "peak": 257,
+      "end": 378144742962367,
+      "uses": {
+        "12211/11132": 244358
+      }
+    },
+    {
+      "start": "4.34344",
+      "stop": "4.34393",
+      "bands": 337081,
+      "min_level": 41,
+      "max_level": 56,
+      "visits": 84775490,
+      "nodes": 296372,
+      "peak": 257,
+      "end": 378282666351308,
+      "uses": {
+        "12211/11132": 337081
+      }
+    },
+    {
+      "start": "4.34393",
+      "stop": "4.34432",
+      "bands": 268982,
+      "min_level": 38,
+      "max_level": 56,
+      "visits": 67648458,
+      "nodes": 228725,
+      "peak": 257,
+      "end": 378392440758657,
+      "uses": {
+        "12211/11132": 268982
+      }
+    },
+    {
+      "start": "4.34432",
+      "stop": "4.344697",
+      "bands": 262089,
+      "min_level": 32,
+      "max_level": 56,
+      "visits": 65598806,
+      "nodes": 225243,
+      "peak": 257,
+      "end": 378498556822015,
+      "uses": {
+        "12211/11132": 262089
+      }
+    }
+  ],
+  "bridge": {
+    "start": "434309737/100000000",
+    "stop": "86861957/20000000",
+    "arms": [
+      "1221113123",
+      245,
+      823,
+      348,
+      1169,
+      26,
+      "11132",
+      7,
+      16,
+      11,
+      25,
+      17
+    ],
+    "bands": 164789,
+    "peak": 257,
+    "min_level": 42,
+    "max_level": 56,
+    "nodes": 157460,
+    "visits": 41374112,
+    "end": 378048436049124,
+    "distance_at_most": "1/5000000000000000000",
+    "gap_at_most": "1/2500000000000000000"
+  },
+  "guards_all": [
+    {
+      "pair": "12211/11132",
+      "ceiling": "4.34",
+      "radius": 8,
+      "joins": 256,
+      "ordinary_visits": [
+        16,
+        23
+      ]
+    },
+    {
+      "pair": "111221/123",
+      "ceiling": "4.34",
+      "radius": 8,
+      "joins": 256,
+      "ordinary_visits": [
+        16,
+        23
+      ]
+    },
+    {
+      "pair": "11131113/123222222",
+      "ceiling": "4.34",
+      "radius": 8,
+      "joins": 256,
+      "ordinary_visits": [
+        16,
+        23
+      ]
+    },
+    {
+      "pair": "12211/11132",
+      "ceiling": "4.343461952988399153",
+      "radius": 30,
+      "joins": 4096,
+      "ordinary_visits": [
+        278,
+        1274
+      ]
+    }
+  ],
+  "original_entry_bands": 1116231
+}
