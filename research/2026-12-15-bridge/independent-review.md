@@ -28,3 +28,29 @@ was clean and unchanged.
 
 No new connected interval follows from #88 or #89, and no actual
 spectral gap is proved by their finite distance bounds.
+
+## Separate frontier diagnostics (not certificates)
+
+For the 17-ban ridge with the literal entry `12211 / 11132`, dyadic
+outward cylinder sums were tested independently. A uniform extra depth
+9 covered [4.343461952988399153, 4.34357] from the outside using
+15,377,334 contributing pairs. The depth-10 wide sweep ran out of
+memory. Narrowing to a window of width 10⁻⁸ at the lower guard and
+tightening each hull by the live automaton's greedy extremal tails
+left no visible hole through depth 12 (1,876,378 contributing pairs).
+These are outer covers, not spectral inclusion.
+
+A literal one-digit Hall split has the same pinch in the ridge and
+the proven #86 grammar. The live suffix `311131` admits exactly
+digits 2 and 1. For every fractional-linear prefix shape in [0, 1],
+the smaller-child bridge/gap ratio at this split is below 0.074.
+This is certified by bracketing the three greedy endpoint tails by
+34 digits, and bounding the bridge/gap ratio
+`(b-a)(1+rc)/((c-b)(1+ra))` for `a<b<c` and shape `r`. Thus a
+uniform "every literal split has both bridges longer than its gap"
+test fails even as a control on the already successful language.
+In the ridge the first such suffix surviving per-arm outer screening
+for targets through 4.34357 arises at depth 7: `122111311131` on
+the left, `111321311131` and `111322311131` on the right.
+This diagnoses the universal split rule, not a gap or the failure
+of a localized adaptive Hall proof.

@@ -4,40 +4,9 @@ Source Berstein `11059ae4bdcf97a397c9c4dfb558e353557ab26d` (#88).
 Origin main at fetch was `9371d9efe35e464c959dea708b610be62da0c6a7`.
 Upstream remains pinned at `3d149dc34f94e67fee0bd2a9a51642a9ba8fd537`.
 
-## Exact closure attempt (UNKNOWN)
+## Exact closure remains unknown
 
-The [#88 commands](../2026-12-15-wide-step/experiments.md#zero-error-pilots)
-give the 125-state `ridge.dat`, 16-part `ridge.cuts` and frozen prepass
-`ridge.pre.tmp` with hash starting `fadc4b`. From the same scratch
-directory, with `d` now pointing to this directory, the following
-commands reproduce the complete checkpoints used here. CPU-capped
-exploration requested more sweeps as recorded below.
-
-```sh
-./compact ridge.dat bridge.bin 1.018 155 16 0 8 .734 ridge.cuts ridge.pre.tmp >repair.log
-python3 -B "$d/fast.py" compact.cpp >fast.cpp
-c++ -std=c++17 -O3 fast.cpp -o fast
-./fast ridge.dat ready 1.018 155 16 0 20 .745 ridge.cuts bridge.bin.tmp >fast.log
-./reachable ridge.dat ridge.cuts bridge.bin.tmp 7290 -34 18 5000 local.bin
-./reachable ridge.dat ridge.cuts ready.tmp 7290 -34 18 7500 local.bin
-```
-
-* The first pass requested 42 sweeps under a 120 CPU-second cap.
-  Sweep 8 saved 119,058,960 bits, SHA-256
-  `7bffae5dc0e58ee9b622ac9814bbe3979167f45a25224222f8e4bc2ec0035a88`.
-  Sweep 9 still changed 78,682 cells. The traversal on sweep 8 first
-  failed at geometry 294, bin −81, slice 13, atom 60 after 267 rows.
-* The [exploratory variant](fast.py) uses two endpoint couplings in
-  integer knot units and guesses the farthest target knot before
-  checking overlap. It can choose a different subset and is used
-  only for discovery. It requested 68 sweeps under 165 CPU seconds.
-  Sweep 20 saved 117,424,487 bits, SHA-256
-  `ff01df715d4dcf2d0584087b3a49a096abfdb57fe2c514f59fbb1095967c86c6`.
-  Sweep 22 still changed 93,315 cells. The traversal on sweep 20
-  stopped at geometry 126, bin −38, slice 10, atom 49 after 776 rows.
-* Both search processes were interrupted at the CPU limit. Neither
-  the timeouts nor traversal failures exclude another route or a
-  closed family. No closure claim or interval follows from the counts.
+The experimental search code and its capped runs remain in [the original draft #89](https://github.com/K-Yamada-2002/Berstein/pull/89). They are not part of this integration and did not prove a closed family.
 
 The radius-30 ordinary and near-position guard at 4.343461952988399153
 passes in exact rational arithmetic. The original 60-bit directed
