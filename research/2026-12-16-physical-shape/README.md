@@ -138,3 +138,11 @@ with status 137 before the first scheduled snapshot (sweep 8).
 No new mask or result was accepted. A better target-first preflight
 would deduce literal dependencies only for A's physical window,
 then test narrower subcharts, before allocating all dense caches.
+
+## Evening follow-up: use another literal donor
+
+[Target-first corridor notes](literal-corridor/README.md) give a
+single different pair of prefixes whose attained points approximate
+the old branch exclusion band to within 10^-18, an independently checked
+finite eight-round literal cover, and the five-ban control. All remain
+finite approximations or diagnostics; no exact interval inclusion.
