@@ -59,3 +59,34 @@ python3 -B /path/to/shape-certificate.py graph/ridge.dat |
 
 The graph SHA-256 is pinned. The graph was independently regenerated
 to that hash; checker replay takes about two seconds.
+
+## A forward-invariant restriction for physical roots
+
+The suffix observation extends to all states. Enumerate legal length-N
+suffixes from every live starting context and group them by ending
+context and last two digits. Bound a reversed suffix by applying it
+to [0,1] and take the convex hull in each group. Appending a digit
+takes each suffix cylinder into the successor cylinder: dropping the
+first digit of a length-(N+1) word only puts that digit's fractional
+map into the free remainder, still in [0,1]. The update is monotone,
+so this property survives taking convex hulls.
+
+The exact check in suffix-refine.py verifies 152 un-oriented digit
+links for each of N=4,6,8; compared with the broad serialized chart,
+4, 10 and 27 of the 125 oriented side boxes respectively tighten or
+disappear. For context `111` the six-digit certificate gives
+[14/23,23/37]. The A roots have length seven so can use N=6
+immediately. N=8 must wait for both arms to reach the cutoff.
+
+The discovery-only narrow.py patch intersects the graph's exact shape
+bounds with the N=6 bounds (before rounding), drops the state without
+a length-six suffix and checks exact forward invariance again. The
+stock graph generator also checks every permitted extension's shape
+has landed in its child box. Same graph commands, substituting
+`python3 -B narrow.py path/to/generate-selective.py > gen-narrow.py`
+and running that copy, produce 124 side states. In this new graph the
+old geometry 251 is 124 and A is geometry 181, still in bin −36.
+The graph SHA-256 after the balanced extension step is
+`2c5156e6fd2508bd2c62628ed47f0fdb65ea7315a0ebd560fd89738054adbf21`.
+Do not apply masks keyed by the old geometry indices to this graph.
+No closure claim is made.
