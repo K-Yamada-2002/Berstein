@@ -10,9 +10,13 @@ test "$(git -C "$cache/.lake/packages/mathlib" rev-parse HEAD)" = 520045ab14e261
 "$lean" --version | grep 'commit f054605aea4b840552cca2e725580bffd1e1b704'
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
-mkdir -p "$tmp/Berstein"
+mkdir -p "$tmp/Berstein" "$tmp/HallRay/ContinuedFraction"
 git -C "$upstream" show HEAD:Lean/Berstein/IntervalArithmetic.lean > "$tmp/Berstein/IntervalArithmetic.lean"
 git -C "$upstream" show HEAD:Lean/Berstein/FractionalLinear.lean > "$tmp/Berstein/FractionalLinear.lean"
+# Use the unchanged upstream CF proof with an import-only replacement for
+# the umbrella Mathlib module, which is not built in the partial cache.
+git -C "$upstream" show HEAD:Lean/HallRay/ContinuedFraction/Basic.lean > "$tmp/HallRay/ContinuedFraction/Basic.lean"
+cp "$here/HallRayBasicImports.lean" "$tmp/HallRay/Basic.lean"
 cp "$here"/Adaptive*.lean "$tmp"
 node "$here/replay-chart.mjs" --check
 python3 "$here/refine-grid-sample.py" "$here/AdaptiveSampleData.lean" > "$tmp/AdaptiveGridSample.lean"
@@ -21,6 +25,8 @@ path=$(printf '%s:' "$cache"/.lake/packages/*/.lake/build/lib/lean)
 export LEAN_PATH=".:${path%:}"
 "$lean" -o Berstein/IntervalArithmetic.olean Berstein/IntervalArithmetic.lean
 "$lean" -o Berstein/FractionalLinear.olean Berstein/FractionalLinear.lean
-for name in AdaptiveQuarter AdaptiveSampleData AdaptiveSample AdaptiveTransport AdaptiveTransportData AdaptiveState0 AdaptiveGrid AdaptiveGridSample AdaptiveChart AdaptiveChartLabels AdaptiveTailPrefix AdaptiveDerivative AdaptivePhysicalSample; do
+"$lean" -o HallRay/Basic.olean HallRay/Basic.lean
+"$lean" -o HallRay/ContinuedFraction/Basic.olean HallRay/ContinuedFraction/Basic.lean
+for name in AdaptiveQuarter AdaptiveSampleData AdaptiveSample AdaptiveTransport AdaptiveTransportData AdaptiveState0 AdaptiveGrid AdaptiveGridSample AdaptiveChart AdaptiveChartLabels AdaptiveTailPrefix AdaptiveDerivative AdaptivePhysicalSample AdaptiveInfiniteTails AdaptiveLiteralPath AdaptiveConcreteRow AdaptiveAnchors AdaptiveRealizedHop AdaptiveMaskData AdaptivePackedMasks AdaptiveGreedy AdaptiveExtrema AdaptiveCylinderExtrema AdaptiveVerifiedRow; do
   "$lean" -o "$name.olean" "$name.lean"
 done

@@ -130,3 +130,49 @@ guard and padding are not part of this row theorem.
 Use the existing `verify-lean.sh` invocation (also requires Node.js).
 See [the clean build log](chart-verification.txt) for the pinned
 toolchain, kernel checks and axiom list.
+
+## Literal-prefix and packed-mask refinement (2026-12-16)
+
+The same real adaptive row now has a checked, explicitly nonempty local
+example. `AdaptiveVerifiedRow.actual_adaptive_row` covers every point in
+atom 28 for a literal left/right prefix pair in geometry 0, at its actual
+anchor-derivative ratio (~0.1631431, strictly inside bin −102). The two
+prefixes share the seed `11111` and append `3211111` / `311121111`.
+`exampleRow_nonempty` checks that its endpoints are strictly ordered.
+This is a normalized local coverage result, not a new spectral interval
+or a claim that this pair is one of #66's 19 entrance roots.
+
+* `AdaptiveInfiniteTails` uses the pinned upstream `value` (limit of
+  convergents). Actual infinite ternary tails have a common residual
+  enclosure [1/4, 4/5]; 52-digit checks for the stated periodic tails no
+  longer have to be assumed by the caller.
+* `AdaptiveLiteralPath` relates each digit of a checked chart path to
+  the shape of its actual continuant matrix. `AdaptiveAnchors` proves
+  equality of infinite streams by checking an initial segment and a
+  complete common period after both preperiods, not by assuming that
+  near-equal finite approximations are equal. All 22 hops pass all
+  anchor checks. `AdaptiveRealizedHop` relates the multiplier to the
+  squared quotient of the two continuant denominators.
+* `AdaptiveGreedy`, `AdaptiveExtrema` and `AdaptiveCylinderExtrema`
+  verify graph-relative extrema: the two state-0 tails and both ends
+  of all eight distinct moves used by this row. The infinite greedy
+  comparison follows from the reversed ordering at the first
+  differing digit, tracked through a finite lasso. A lasso cut
+  after extra full periods allows the chart state to settle without
+  changing the infinite digit stream.
+* `AdaptiveMaskData` contains 14 distinct eight-byte excerpts from the
+  3,888,640-byte packed file, corresponding to 36 reads. Extraction
+  checks the SHA-256 of the frozen #66 file; `AdaptivePackedMasks`
+  verifies offset, reciprocal side swap, little-endian decoding and
+  matches each mask used by the row. The independent numerical replay
+  still matches the graph, witness and transport data. Mutating byte
+  order or an anchor phase fails in Lean.
+
+Still outside the kernel: SHA-256/raw-file sourcing, completeness of
+the checked graph relative to the full forbidden-word language,
+coverage/closure of the entire table, uniform shrinking at all steps,
+central-position guards and padding, and Perron/Lagrange conclusion for
+the new interval. Next, reuse the graph-relative extrema checker beyond
+geometry 0 and try closure on stratified rows
+(contrasting ordinary and spine cases) instead of enlarging this pilot
+with more variants of the same row. No changes to main or to upstream.

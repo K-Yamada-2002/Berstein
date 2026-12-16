@@ -36,3 +36,6 @@ python3 "$here/emit-lean.py" < witness.txt > AdaptiveSampleData.lean
 python3 "$here/emit-transport.py" > AdaptiveTransportData.lean
 cmp "$here/AdaptiveSampleData.lean" AdaptiveSampleData.lean
 cmp "$here/AdaptiveTransportData.lean" AdaptiveTransportData.lean
+python3 "$here/extract-mask-bytes.py" rows witness.txt > AdaptiveMaskData.lean
+cmp "$here/AdaptiveMaskData.lean" AdaptiveMaskData.lean
+python3 "$here/check-literal-example.py" rows
