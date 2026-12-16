@@ -90,3 +90,51 @@ The graph SHA-256 after the balanced extension step is
 `2c5156e6fd2508bd2c62628ed47f0fdb65ea7315a0ebd560fd89738054adbf21`.
 Do not apply masks keyed by the old geometry indices to this graph.
 No closure claim is made.
+
+## A remaining literal obstruction in a different slice
+
+The forward-invariant refinement is not sufficient by itself.
+The literal A descendant `1221111331111 / 11132113231111`
+lands in the six-digit shape boxes and in **slice 3** of bin −106,
+rather than the slice 0 discussed above. At depth six it has a
+branch-specific closed exclusion inside atom 50, containing
+[4.34369025529755, 4.34369025529785]. This is independently checked
+by `python3 -B physical-witness.py | diff -u physical.txt -`, from
+the directory with the pinned ban list. This does not exclude the
+same heights from A with other choices of prefix. It shows why a
+single full-bin mask may still reject a physically useful row and
+why the slice number and literal ancestry matter.
+
+## Bounded successor trials
+
+The A window lies in atoms 8 through 61, zero-based. An independent
+drive of the adaptive exact traversal from five sample atoms
+(8, 18, 26, 42, 61), starting with all interior bits provisionally
+enabled (atoms 0 and 63 cleared), stalls in both charts. Compare the
+old chart to the suffix-refined chart at fixed 16 ratio slices:
+
+| A atom | Old geometry / bin / processed rows | Refined geometry / bin / processed rows |
+|---:|---|---|
+| 8 | 252 / −145 / 61 | 125 / −145 / 61 |
+| 18 | 273 / −112 / 58 | 146 / −112 / 58 |
+| 26 | 285 / −145 / 56 | 158 / −145 / 56 |
+| 42 | 7266 / −147 / 61 | 7083 / −147 / 60 |
+| 61 | 4481 / −147 / 820 | 4321 / −147 / 670 |
+
+Use the #88 `reachable.py` driver, stock and refined graph separately,
+root geometry 308 or 181 respectively, bin −36 and cap 3,500. Seed
+each with the little-endian word `0x7ffffffffffffffe` repeated
+`sides*sides*155` times. The five early failures do not mean the
+narrow chart is less useful: the traversal makes local greedy choices
+against a provisional superset, not a search over all closed families.
+They do mean that shortening the shape boxes on its own did not
+repair those traversals.
+
+A separate cold discovery run on the refined chart used the #88
+compact search with `./compact narrow.dat candidate 1.018 155 16 0 48 .73 cuts16 seed.bin`
+and a 110 CPU-second limit. Three sweeps completed: their retained
+bit counts were 136341766, 130950355 and 127933578. The process ended
+with status 137 before the first scheduled snapshot (sweep 8).
+No new mask or result was accepted. A better target-first preflight
+would deduce literal dependencies only for A's physical window,
+then test narrower subcharts, before allocating all dense caches.
