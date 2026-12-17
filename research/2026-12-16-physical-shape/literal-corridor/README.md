@@ -165,3 +165,7 @@ has SHA-256
 `c26529a9b1f99c2bf9549c8299e0fe8d38942c7e4b741f5a359238767fb7e4de`.
 This plateau favors carrying literal target intersections over further
 whole-bin exclusions.
+
+## December 17 continuation
+
+[Target-first rollback](target-first-rollback.md) verifies nine finite rounds over W in both languages and a full chart-bounded nine-round path cover for the 17-ban language. Neither closes an infinite certificate.
