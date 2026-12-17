@@ -39,3 +39,8 @@ cmp "$here/AdaptiveTransportData.lean" AdaptiveTransportData.lean
 python3 "$here/extract-mask-bytes.py" rows witness.txt > AdaptiveMaskData.lean
 cmp "$here/AdaptiveMaskData.lean" AdaptiveMaskData.lean
 python3 "$here/check-literal-example.py" rows
+python3 "$here/extract-more-rows.py" verify.cpp > more.cpp
+"${CXX:-c++}" -O2 -std=c++17 more.cpp -o more
+./more g.dat cuts rows > more-rows.txt
+cmp "$here/more-rows.txt" more-rows.txt
+python3 "$here/audit-more-rows.py"

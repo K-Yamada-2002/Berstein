@@ -176,3 +176,11 @@ the new interval. Next, reuse the graph-relative extrema checker beyond
 geometry 0 and try closure on stratified rows
 (contrasting ordinary and spine cases) instead of enlarging this pilot
 with more variants of the same row. No changes to main or to upstream.
+
+
+## Dec 17: language, another actual row, and shrinkage
+
+See [more-rows.md](more-rows.md) for the two-way forbidden-word binding,
+nonempty g517 equal-anchor step, g175 spine admission, and conditional
+actual cylinder contraction. The full repeated table and spectral
+conclusion are not covered yet.
