@@ -1,0 +1,394 @@
+% Standalone document: XeLaTeX / Codex LaTeX editor.
+\documentclass[10pt,a4paper]{article}
+\usepackage{fontspec,xeCJK}
+\setCJKmainfont{HaranoAjiMincho-Regular.otf}[BoldFont=HaranoAjiMincho-Bold.otf,ItalicFont=HaranoAjiMincho-Regular.otf,BoldItalicFont=HaranoAjiMincho-Bold.otf]
+\setCJKsansfont{HaranoAjiGothic-Medium.otf}
+\setCJKmonofont{HaranoAjiGothic-Medium.otf}
+\usepackage{amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=24mm]{geometry}
+\usepackage{hyperref,xurl}
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue}
+\setlength{\parindent}{1em}
+\setlength{\parskip}{3pt}
+\newcommand{\conv}{\operatorname{conv}}
+\newcommand{\KF}{K_{\mathrm F}}
+\newcommand{\file}[1]{{\small\nolinkurl{#1}}}
+\newtheorem{proposition}{命題}
+\renewcommand{\proofname}{証明}
+\title{$K_{\mathrm F}+K_{\mathrm F}$ の内点に関する証明案の検証\\
+\large Schecker の T 区間・補題2との対応}
+\author{}
+\date{2026年9月29日}
+\begin{document}
+\maketitle
+\noindent\textbf{研究史料。} 本文中のファイル名、実行方法と進捗は執筆時点のもの。
+今回の再検算の対象と手順は同梱の README を参照。
+\begin{abstract}
+\texttt{Berstein/kf\_sum} は，禁止語 $131$ を避ける連分数集合の和に
+正長区間が含まれると主張している．証明の構造は Schecker の補題2を有限状態表へ
+一般化したものだが，区間の重なり判定に誤りがあり，二つの主要な証明書の双方で
+局所被覆の具体的な反例を確認した．端点付き連結被覆の局所定理と，それを無限和へ
+移すための条件付き閉包定理は証明できる一方，その仮定を全到達状態で満たす表は
+得られていない．したがって，現状の証明書から内点の存在は結論できない．
+\end{abstract}
+
+\section{T 区間に対応する凸包}
+\[
+ \KF=\{[0;a_1,a_2,\ldots]:a_i\in\{1,2,3\},\ (a_i)\text{ は }131\text{ を含まない}\}.
+\]
+有限語 $U=(u_1,\ldots,u_h)$ に対して
+\[
+ F_U(x)=[0;u_1,\ldots,u_h+x],\qquad
+ \KF(U)=\{[0;U,w]\in\KF\}
+\]
+とおく．$x=[0;w]$ なら $F_U(x)=[0;U,w]$ である．
+左右の語はともに中心から外向きに読む．$131$ 回避は固定語 $U$ の内部だけでなく，
+固定語と尾 $w$ の継ぎ目にも課す．対象とする区間は
+\begin{equation}\label{eq:hull}
+ H(U,V)=\conv\bigl(\KF(U)+\KF(V)\bigr).
+\end{equation}
+ここで $+$ は集合の和であり，\textbf{凸包と実際の和集合を同一視してはいけない}．
+
+$C(m)=\{[0;a_1,a_2,\ldots]:1\le a_i\le m\}$ とすれば，
+\file{Schecker/doc/schecker.tex} の T 区間は
+\[
+ I(U\mid V)=\conv\bigl((F_U(C(3))+F_V(C(2)))
+                  \cup(F_U(C(2))+F_V(C(3)))\bigr)
+\]
+と書ける．同資料の $\eta_i,\theta_i$ は $C(3),C(2)$ の周期的な極値尾であり，
+偶奇に応じて左右端を指定する．式\eqref{eq:hull}はこの構成を，左右とも
+$131$ 回避を課す対称なモデルに変更したものに当たる．
+禁止語で表せば，数字を $1,2,3,4$ としたとき左右とも $\{4,131\}$ を禁止する．
+従って，元の補題2の後続リストをそのまま適用したわけではない．
+
+\section{正しい区間判定による Lemma 2 型局所定理}
+有限語 $A$ と追加禁止語集合 $B$ に対し，$\mathcal C(A;B)$ を，基礎禁止語を避け，
+固定語 $A$ の後ろの可変尾が $B$ を避ける連分数の集合とする．固定語と尾の境界を
+またぐ禁止語も判定する．固定語内部まで $B$ を禁止する規約では，さらに $A$ が
+$B$ を避けることを仮定する．左右の親 $P=(A_-,A_+;B_1,B_2)$ の許容和集合を
+\[
+ S(P)=\bigl(\mathcal C(A_-;B_1)+\mathcal C(A_+;B_2)\bigr)
+       \cup\bigl(\mathcal C(A_-;B_2)+\mathcal C(A_+;B_1)\bigr),
+ \qquad I(P)=[\min S(P),\max S(P)]
+\]
+と置く．有限個の proper successor $e_i=(u_i,v_i)$ を選び，正しい禁止語状態を
+引き継いだ子区間を $I_i=I(A_-u_i,A_+v_i;B_{1,i},B_{2,i})$ とする．各 $I_i$ に
+非空な閉区間 $J_i=[\ell_i,r_i]\subset I_i$ を認証する．
+
+\begin{proposition}[端点付き連結被覆]\label{prop:endpoint-cover}
+交差グラフの辺を
+\[
+ i\sim j\quad\Longleftrightarrow\quad
+ r_i\ge \ell_j\ \textbf{かつ}\ r_j\ge \ell_i
+\]
+で定める．親の最小値・最大値を実現する全ての極値継続について，それぞれを
+含む子をアンカーとする．両端のアンカーが同じ交差グラフ成分 $C$ に属し，対応する
+実際の子区間が親の両端点を含むならば
+\[
+ I(P)\subseteq\bigcup_{i\in C} I_i.
+\]
+\end{proposition}
+\begin{proof}
+閉区間 $J_i,J_j$ が交わるためには二つの交差不等式がともに必要十分である．従って
+$C$ 内の $J_i$ の和は連結であり，各 $I_i$ が $J_i$ を含むので
+$\bigcup_{i\in C}I_i$ も連結である．仮定によりこの和は $I(P)$ の最小値と最大値を
+含む．実数の連結集合はその二点間を含むため結論を得る．\end{proof}
+
+この定理が与えるのは局所被覆であり，それ単独では
+$I(P)\subset\KF+\KF$ を意味しない．全到達状態で局所被覆が保たれ，子の許容集合が
+親のものに含まれ，全ての無限経路で左右の接頭語長がともに無限へ発散するときに限り，
+再帰的な区間包含から $I(P)\subset\KF+\KF$ が従う．この帰着の仮定と完全な証明は
+\file{Berstein/kf\_sum/lemma2\_generalized\_theorem.md} に記した．
+
+\section{補題2と有限状態表の対応}
+Schecker の補題2は，許容的な親に対し，所定の有限リストのどれかを選ぶと，
+後続がすべて許容的で，その区間の和集合が連結になる，という主張である．
+さらに親の両端がその和集合に含まれることを示すと，補題1の
+「親 T 区間は許容的後続で覆われる」が得られる．
+Berstein 側では，このリストの選択を chart と呼ぶ有限状態の表で行う．
+
+\begin{center}\small
+\begin{tabular}{p{.40\linewidth}p{.51\linewidth}}
+\toprule
+Schecker 側 & Berstein の証明案\\
+\midrule
+T 区間 $I(U\mid V)$ & $H(U,V)=\conv(\KF(U)+\KF(V))$\\
+許容的 $3$-後続 & 片側へ $1,2,3$ の一桁を追加し，禁止語・状態条件を保つ子\\
+補題2の有限リストと連結性 & 各パラメータ箱で子区間の重なりを検証\\
+親の両端を含むこと & 子の連結成分が親の最小値・最大値に届くこと\\
+後続の許容性 & 子パラメータが有限表中の状態へ戻ること\\
+T 比の上下界による両側成長 & 各側を伸ばさない回数を連続8回以下に制限\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+接頭語の収束分数を $p_U/q_U$ とし，直前の分母との比を $r_U=q_{h-1}/q_U$ とする．
+連分数の恒等式から
+\[
+ F_U(x)=\frac{p_U}{q_U}
+       +\frac{(-1)^h}{q_U^2}\frac{x}{1+r_Ux}.
+\]
+従って，親の和から収束分数の和を引き $q_U^2$ 倍すると，端点比較は
+\[
+ (-1)^h\frac{x}{1+r_Ux}
+ +\lambda(-1)^k\frac{y}{1+r_Vy},\qquad
+ \lambda=\frac{q_U^2}{q_V^2}
+\]
+の比較になる．これは Schecker の補助定理を使った端点比較に対応する．
+ただし $\lambda$ は T 比そのものではない．許容尾の凸包を
+$[\alpha_U,\beta_U]$ とし
+\[
+ D_U=\frac{\beta_U-\alpha_U}{(1+r_U\alpha_U)(1+r_U\beta_U)}
+\]
+とおけば，円筒幅は $D_U/q_U^2$ なので，対称モデルの幅比は
+$v_F(U,V)=\lambda D_V/D_U$ となる．
+
+状態には，左右の長さの偶奇，$131$ 回避の状態，末尾2桁，連続停止数，
+$\lambda$ の有理区間を記録する．末尾2桁は $r_U,r_V$ の有理区間を与える．
+左へ $a$ を追加すると
+\[
+ r_U'=\frac1{a+r_U},\qquad \lambda'=\lambda(a+r_U)^2;
+\]
+右へ $b$ を追加すると $r_V'=1/(b+r_V)$，$\lambda'=\lambda/(b+r_V)^2$ である．
+証明案では $\lambda\in[1/1000,1000]$ を比率 $3/2$ の区間で分割している．
+各状態の代表語は，偶奇・禁止語状態・末尾などを指定する雛形であり，
+その代表語の実際の $\lambda$ が当該区間に入るとは限らない．
+必要なのは，\emph{箱全体}での局所被覆と，すべての子パラメータの行き先の保証である．
+
+\begin{proposition}[再帰閉包原理]\label{prop:closure}
+根付き有限分岐木の各頂点 $v$ に，空でないコンパクト集合
+$X_v\subseteq\KF(U_v)\times\KF(V_v)$ と
+$I_v=\conv\{x+y:(x,y)\in X_v\}$ を対応させる．全到達頂点について，
+\begin{enumerate}
+\item 各辺 $v\to w$ で $X_w\subseteq X_v$ が成り立つ．
+\item 各頂点で $I_v\subseteq\bigcup_{w\text{ child of }v}I_w$ が成り立つ．
+\item 全ての無限経路で左右の接頭語長がともに無限大へ発散する．
+\end{enumerate}
+ならば $I_r\subseteq\KF(U_r)+\KF(V_r)$ である．
+\end{proposition}
+\begin{proof}
+$t\in I_r$ を取る．条件(2)を反復して，$t\in I_v$ を保つ無限経路を選ぶ．各段で子は有限個なので，この選択は有限分岐木の無限路として実現できる．経路上の頂点を $v_n$ とする．条件(3)と連分数円筒幅の収縮から $\operatorname{diam}(I_{v_n})\to0$ である．各 $n$ で $(x_n,y_n)\in X_{v_n}$ を取ると，$t$ と $x_n+y_n$ はともに $I_{v_n}$ に属するため
+\[
+ |t-(x_n+y_n)|\leq\operatorname{diam}(I_{v_n})\longrightarrow0.
+\]
+$X_{v_n}$ は入れ子なコンパクト集合であり，$\KF\times\KF$ のコンパクト性から部分列極限 $(x,y)$ を取れる．各固定段の円筒は閉集合なので $x\in\KF(U_r)$，$y\in\KF(V_r)$ であり，上の極限から $x+y=t$ を得る．$t$ は任意だから結論が従う．
+\end{proof}
+
+\begin{proposition}[同一接頭語の兄弟スライスをまとめる DAG 閉包]
+有限個の頂点を持つ各深さからなる層状有限分岐 DAG を考える．各頂点 $v$ に上と同じ $X_v,I_v$ と担当閉区間 $G_v\subseteq I_v$ を対応させ，根では $G_r=J$ とする．辺 $e:v\to w$ には閉区間 $J_e\subseteq G_v\cap I_w$ を付ける．さらに，
+\begin{enumerate}
+\item 各辺で $X_w\subseteq X_v$ かつ左右の接頭語は合法な proper successor である．
+\item 根以外の頂点 $w$ では，$G_w$ は入辺区間 $J_e$ の和集合の一つの連結成分そのものである．別成分は別頂点として扱う．
+\item 各深さ $n$ で $J\subseteq\bigcup_{v\in V_n}G_v$ が成り立つ．
+\item 全ての無限路で左右の接頭語長がともに発散する．
+\end{enumerate}
+ならば $J\subseteq\KF(U_r)+\KF(V_r)$ である．
+\end{proposition}
+\begin{proof}
+$t\in J$ を固定する．各深さで $t\in G_w$ となる頂点がある．条件(2)から，その $t$ は少なくとも一つの入辺区間 $J_e$ に属し，条件(1)から親の担当区間にも属する．従って，$t$ を通る根からの路は任意の有限長まで存在する．有限分岐性と König の補題により，$t\in J_e\subseteq I_w$ を保つ無限路を取れる．その路では条件(4)から $\operatorname{diam}(I_{v_n})\to0$ となる．各段から $(x_n,y_n)\in X_{v_n}$ を選ぶと $|t-(x_n+y_n)|\leq\operatorname{diam}(I_{v_n})\to0$ である．条件(1)の入れ子性とコンパクト性から部分列極限 $(x,y)\in\KF(U_r)\times\KF(V_r)$ を得て，$x+y=t$ となる．よって $J\subseteq\KF(U_r)+\KF(V_r)$ である．
+\end{proof}
+
+各辺が proper で，基礎 $\KF$ 円筒の左右幅比が共通の $[c,C]\subset(0,\infty)$ に入るなら，条件(3)/(4)の両側発散が従う．一方の接頭語長が有界ならその側の幅は正の下限を保つが，他方は0へ縮み，幅比がこの範囲を外れるためである．
+
+\section{旧有限状態表の監査と全深さ閉包の探索}
+\subsection*{区間の重なり判定}
+二つの閉区間 $J_i=[\ell_i,u_i]$，$J_j=[\ell_j,u_j]$ は
+\[
+ J_i\cap J_j\ne\varnothing
+ \iff (u_i\ge\ell_j)\ \boldsymbol{\text{かつ}}\ (u_j\ge\ell_i)
+\]
+のときに限り重なる．ところが共用の検証器
+\file{Freiman/schecker_bridge/certify_normalized_box.py} の
+\texttt{check\_box} は，二条件を \texttt{or} で結んで辺を張っている．
+$[0,1]$ と $[2,3]$ でさえ $3\ge0$ により連結扱いになる．
+別プロセスの再生器もこの関数を使うため，保存された成功判定はこの誤りを検出しない．
+
+\subsection*{根 $11\mid12$ の証明書での反例}
+128,409状態の証明書は，$[1.29,1.31]\subset\KF+\KF$ を主張する．
+その記録された遷移に沿って
+\[
+ 11\mid12\ \longrightarrow\ 11\mid122\ \longrightarrow\ 11\mid1221
+ \ \longrightarrow\ 11\mid12213
+\]
+と進むと，行番号（\texttt{id}）は $0\to10\to105\to804$ となる．
+最後の状態の実際のパラメータは
+\[
+ r_U=\frac12,\quad r_V=\frac{10}{37},\quad\lambda=\frac4{1369},
+\]
+であり，当該行の箱
+\[
+ [1/2,2/3]\times[1/4,2/7]\times
+ [32768/14348907,16384/4782969]
+\]
+に入る．この行のメニューは左への追加 $1\mid\varnothing,2\mid\varnothing,3\mid\varnothing$ のみである．
+独立に完全な接頭語から端点を計算すると次のようになる（表は概数）．
+\begin{center}\small
+\begin{tabular}{lll}
+\toprule
+区間 & 左端 & 右端\\
+\midrule
+$H(11,12213)$ & $1.265841905671$ & $1.342142514640$\\
+$H(111,12213)$ & $1.312311843532$ & $1.342142514640$\\
+$H(112,12213)$ & $1.278753906319$ & $1.292940946180$\\
+$H(113,12213)$ & $1.265841905671$ & $1.268924755632$\\
+\bottomrule
+\end{tabular}
+\end{center}
+従って親の内部にある $t_*=13/10$ は，指定された子のどれにも入らない．
+丸め誤差に依存しない有理数の比較として
+\[
+ \max\{\max H(112,12213),\max H(113,12213)\}
+ <\frac{1293}{1000}<\frac{13}{10}<\frac{1312}{1000}
+ <\min H(111,12213)
+\]
+を確認した．$t_*$ は主張された目標区間 $[1.29,1.31]$ の内部にもある．
+ただし，別の枝で $t_*$ が表現される可能性は排除していない．
+
+\subsection*{根 $2\mid2$ の証明書も同じ問題を持つ}
+129,107状態の別証明書は $[3-\sqrt5,2\sqrt2-2]\subset\KF+\KF$ を主張する．
+経路 $2\mid2\to22\mid2\to221\mid2\to2213\mid2$ は
+$0\to4\to44\to289$ に対応し，最後の実際のパラメータは
+$(r_U,r_V,\lambda)=(7/26,1/2,169)$ で箱内に入る．
+指定される子は $H(2213,21),H(2213,22),H(2213,23)$ だけだが，
+$41/50=0.82$ は親の内部にあって，どの子にも入らない．例えば
+\[
+ \max H(2213,21)<0.814<0.82<0.833
+ <\min\{\min H(2213,22),\min H(2213,23)\}
+\]
+を有理数で確認した．行289の保存された代表語は $2113\mid2$ だが，
+ここで用いた $2213\mid2$ は同じ離散状態・箱に属する到達可能な語である．
+
+\section{再現方法と結論}
+リポジトリの根で
+\begin{quote}\small
+\file{python3 Berstein/kf_sum/audit_interior_claim.py}
+\end{quote}
+を実行すれば，両経路の catalog 上の遷移，具体的パラメータの箱への包含，端点の有理上下界，
+反例点を \file{Berstein/kf_sum/interior_claim_audit.json} に保存する．スクリプトは
+大きな gzip catalog を一行ずつ読み，旧 \file{Freiman/schecker_bridge} の実装には依存しない．
+端点は $131$ を避ける極値語を桁の偶奇に従って貪欲に構成し，
+最終周期を24回繰り返した隣接収束分数で挟んだ．どの許容接頭語も $222\ldots$ へ
+延長できるので，この貪欲法は実際の無限許容語の極値を与える．
+この端点計算は元の正規化計算・禁止語オートマトンを再利用していない．
+
+両 catalog の全行を再生したのではない．ただし各証明書の到達可能な一状態で
+親 hull 内かつ指定された全子 hull 外の有理点を確認したので，各 catalog が主張する
+「全状態で局所被覆する」という命題は否定される．この監査は内点の不存在を示さない．
+
+\subsection*{全禁止語規約での新しい目標区間}
+固定部も $B_1=\{3,4\}$, $B_2=\{4\}$ を避ける規約では，固定語に $3$ が現れる親は
+片方または両方の割当てが空になる．この違いを避ける根 $U=112,V=122$ では，両固定語が
+$3,4$ を避けるので，full 規約と Schecker の tail 規約が一致する．有理 endpoint 評価により
+\[
+ H=\left[\frac{129307694}{10^8},\frac{1293076941}{10^9}\right]
+ \subset \operatorname{int} I(112;\{3,4\},\{4\})
+\]
+を確認した．認証された内側区間は概ね $[1.279253042761063,1.298247527734496]$ である
+（\file{Berstein/kf\_sum/full\_T\_root\_112\_122\_interval.json}）．
+合法な proper successor $\varepsilon\mid212$ の子 T hull の内側認証区間も概ね
+$[1.284107959572,1.298247527734496]$ で $H$ を含む．これは $H$ 上の一段の局所 witness であり，
+全ての再帰状態への閉包は含意しない．
+
+根 $11\mid12$ についても，後続 $\varepsilon\mid2$ と $\varepsilon\mid1$ の二子が
+full-word T hull の端点付き連結被覆を与える．証明書
+\file{Berstein/kf\_sum/full\_T\_local\_11\_12\_L5.json} を
+\file{verify\_full\_T\_local\_cover.py} が再生し，二子の交差と両端点アンカーを確認した．
+これは Lemma 2 型の局所定理をもう一つ具体化するが，その子状態以降の全深さ閉包は未証明である．
+
+同じ $H$ は，全ての合法な対称 $K_{\mathrm F}$ cylinder hull を使う有限深さ frontier でも
+深さ13まで被覆される．独立 verifier は13段の exact rational witness を再計算した．
+深さ14は40,000節点の上限に達して未判定であり，この計算は無限再帰閉包を与えない
+（\file{Berstein/kf\_sum/priority\_target\_112\_122\_depth14\_cap40000.json}）．従って，
+$H\subset K_{\mathrm F}+K_{\mathrm F}$ も，そこから従う Hall ray 左側の $L$ の内点も未証明である．
+
+一方，\file{verify_root_1112_interval.py} の周期証人の有理数検証は通り，
+$[1.29,1.31]\subset H(11,12)$ は確認できた．
+\textbf{欠けているのは，この凸包を実際の和集合に移す命題\ref{prop:closure}の条件(1)である．}
+有限表が閉じることや両側の語長が増えることだけでは補えない．
+従って現状では内点の存在を示せたとは認められず，そこから導いた
+$[4.29,4.31]\subset L$ もこの証明案では未確立である．
+これは内点の不存在の証明ではない．証明を完成させるには，正しい重なり判定の下で
+メニュー・状態分割などを再構成し，三条件をすべて検証し直す必要がある．
+
+
+\subsection*{兄弟スライス DAG の有限検証}
+一般化 Lemma 2 型定理の正しい交差条件は，閉区間 $[\ell_i,r_i]$ と $[\ell_j,r_j]$ について
+$r_i\ge\ell_j$ かつ $r_j\ge\ell_i$ である．同一接頭語へ複数経路から入る兄弟スライスは，入辺区間の連結成分ごとに分ければ定理4の DAG 形で追跡できる．有理区間の和集合を層ごとに再計算する探索器と独立検証器は
+\file{Berstein/kf_sum/explore_full_T_merged_frontier.py} と
+\file{Berstein/kf_sum/verify_full_T_merged_frontier.py} である．
+
+根 $1122\mid1222$ と
+\[
+ H=\left[\frac{129307694}{10^8},\frac{1293076941}{10^9}\right]
+\]
+に対し，総後続長5以下，左右円筒幅比 $[1/3,3]$ の全 successor を用いた探索を行った．深さ19までは $H$ 全体を含む状態を全て保持し，深さ20では185個の兄弟スライスを残した．深さ21には12,508個の連結成分があり，その和は $H$ を覆う．この層は greedy な最小区間被覆で2状態に縮められるが，その2状態だけを次段へ進めると深さ22に隙間が生じた．証明書
+\file{Berstein/kf_sum/full_T_H_global_partial_frontier_L5_coverresume.json.gz}
+は検証器で再生する．これは選んだ有限 successor 上の失敗であり，$H$ の非包含を示すものではない．
+
+全状態を保持する深さ21のチェックポイントも
+\file{Berstein/kf_sum/full_T_H_global_partial_frontier_L5.json.gz}
+に保存した．そこから次段を全て処理すると，12,508状態の後続メニューを再計算する必要があるため，メモリ上限を保ったまま処理を中断した．したがって，現時点で $H\subset\KF+\KF$ は証明されておらず，Hall ray 左側の $L$ の内点も未証明である．
+
+その後，深さ21の基底 frontier から選んだ親部分集合に対し，深さ22，23，24，25の四層を追加した．各層の局所 successor メニューと有理スライス成分を再計算する検証器
+\file{Berstein/kf\_sum/verify\_full\_T\_frontier\_layer.py} に加え，基底を再生し，各層の親状態が直前 frontier の子と接頭語・担当区間の双方で一致することを確認する連鎖検証器
+\file{Berstein/kf\_sum/verify\_full\_T\_frontier\_chain.py} を実行した．検証結果は基底深さ21から深さ25まで連続し，深さ22--25の親数・辺数・子状態数はそれぞれ
+$(132,12114,8207)$，$(27,2705,1993)$，$(216,21198,14593)$，$(46,12120,11188)$ である．従ってこの五段階の各 frontier が $H$ を覆うことは厳密に確認された．ただしこれは有限深さの証明であり，深さ25から先の帰納的不変条件または閉じた後続表を与えない．ゆえに依然として $H\subset\KF+\KF$ は導けず，Hall ray 左側の $L$ の内点も未証明である．再現コマンドは \file{Berstein/kf\_sum/README.md} に記載した．
+
+\subsection*{2026年9月29日の低メモリ継続探索}
+一般化 Lemma 2 型の局所被覆定理と，全深さの閉包に必要な仮定は
+\file{Berstein/kf\_sum/lemma2\_generalized\_theorem.md} に証明した．閉区間の交差判定には
+両方の端点不等式が必要である．ただし，全到達状態で仮定を満たす有限状態表は得られていない．
+
+目標区間 $H=[64653847/50000000,1293076941/10^9]$ の対称 $\KF$ 円筒和モデルについて，
+追加 sibling を含む
+\file{Berstein/kf\_sum/full\_T\_H\_KF\_symmetric\_depth3\_altpath9.json} は，独立 verifier により
+242節点・241辺，層数 $1,49,104,88$ として replay された．これは $H$ 全体の深さ3までの
+有限被覆である．後続総長9までの継続探索は，深さ4の局所メニューを14個選んで
+$1.293076940192590119\ldots$ まで進んだ後に停止した．探索 checkpoint は
+\file{Berstein/kf\_sum/full\_T\_H\_KF\_symmetric\_depth4\_altpath10.json.progress.json} に
+残るが，これは全区間を覆う深さ4証明書ではなく，選ばれた部分スライスの探索記録である．
+この停止は保存 frontier と後続総長9以下の範囲に限られ，非包含を示さない．探索時の最大 RSS は
+約129 MiB であった．
+
+従って，局所 Lemma 2 型定理の証明は完成している一方，そこから
+$H\subset\KF+\KF$ を結論する全深さ閉包は未完成である．$56/45$ より上の正長区間も，
+Hall ray 左側の $L$ の内点も，現状では証明されていない．
+
+\subsection*{$t_0=2-1/\sqrt2$ の厳密な一点証人と近傍探索}
+一点 $t_0$ 自体は，
+\[
+ x=[0;1,1,\overline2]=2-\sqrt2,\qquad
+ y=[0;1,\overline2]=1/\sqrt2
+\]
+と書けるので $t_0=x+y\in\KF+\KF$ である．どちらの列も数字 $1,2$ のみを含み，
+禁止語 $131$ を避ける．さらに
+\[
+ J_0=\left[\frac{1292893218813}{10^{12}},
+             \frac{1292893218814}{10^{12}}\right]
+\]
+は正長で $t_0$ を内部に含む．実際，次の厳密有理不等式が成立する：
+\[
+ \frac12-\left(2-\frac{1292893218814}{10^{12}}\right)^2
+ =\frac{193579108351}{250000000000000000000000}>0,
+\]
+\[
+ \left(2-\frac{1292893218813}{10^{12}}\right)^2-\frac12
+ =\frac{639897128969}{1000000000000000000000000}>0.
+\]
+また $\frac{1292893218813}{10^{12}}-\frac{56}{45}
+=\frac{436038969317}{9000000000000}>0$ である．
+根 $112\mid122$ から，full-word T 内側区間の assigned slice が $J_0$ 全体を含むように
+総後続長7以下の被覆を41段まで再生した．証明書
+\file{Berstein/kf\_sum/full\_T\_t0\_ultranarrow\_tree\_minimal\_L7\_depth60.json}
+の独立再生結果は41節点・41辺であるが，次の末端状態はその探索上限では閉じない．
+
+末端状態では，full-word 許容後続を総長12まで全列挙する代わりに，有理な子区間の
+上側包絡のみを保持するストリーミング探索を行った．3,457,097対を調べ，目標と交わる
+945,268候補の包絡は最大43区間，ピーク RSS は約139.5 MiB だったが，なお局所ギャップが残った
+(\file{Berstein/kf\_sum/scan\_full\_T\_target\_streaming.py},
+\file{Berstein/kf\_sum/full\_T\_t0\_ultranarrow\_depth41\_L12\_streamed.json})．
+これは総後続長12以下の候補走査の失敗であり，$J_0$ の非包含を示すものではない．
+現時点で証明したのは $t_0$ の一点所属だけで，$J_0\subset\KF+\KF$ やその近傍の内点は
+未証明である．従って，これを $L$ の Hall ray 左側の区間へ移す議論もまだ適用できない．
+
+\end{document}
