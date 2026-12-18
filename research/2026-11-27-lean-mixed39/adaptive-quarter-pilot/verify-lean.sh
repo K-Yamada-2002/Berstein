@@ -13,6 +13,7 @@ trap 'rm -rf "$tmp"' EXIT
 mkdir -p "$tmp/Berstein" "$tmp/HallRay/ContinuedFraction"
 git -C "$upstream" show HEAD:Lean/Berstein/IntervalArithmetic.lean > "$tmp/Berstein/IntervalArithmetic.lean"
 git -C "$upstream" show HEAD:Lean/Berstein/FractionalLinear.lean > "$tmp/Berstein/FractionalLinear.lean"
+git -C "$upstream" show HEAD:Lean/Berstein/Markov.lean > "$tmp/Berstein/Markov.lean"
 # Use the unchanged upstream CF proof with an import-only replacement for
 # the umbrella Mathlib module, which is not built in the partial cache.
 git -C "$upstream" show HEAD:Lean/HallRay/ContinuedFraction/Basic.lean > "$tmp/HallRay/ContinuedFraction/Basic.lean"
@@ -27,6 +28,7 @@ export LEAN_PATH=".:${path%:}"
 "$lean" -o Berstein/FractionalLinear.olean Berstein/FractionalLinear.lean
 "$lean" -o HallRay/Basic.olean HallRay/Basic.lean
 "$lean" -o HallRay/ContinuedFraction/Basic.olean HallRay/ContinuedFraction/Basic.lean
-for name in AdaptiveQuarter AdaptiveSampleData AdaptiveSample AdaptiveTransport AdaptiveTransportData AdaptiveState0 AdaptiveGrid AdaptiveGridSample AdaptiveChart AdaptiveChartLabels AdaptiveTailPrefix AdaptiveDerivative AdaptivePhysicalSample AdaptiveInfiniteTails AdaptiveLiteralPath AdaptiveConcreteRow AdaptiveAnchors AdaptiveRealizedHop AdaptiveMaskData AdaptivePackedMasks AdaptiveGreedy AdaptiveExtrema AdaptiveCylinderExtrema AdaptiveVerifiedRow AdaptiveLanguage AdaptiveLanguageBinding AdaptiveMoreRows AdaptiveProgress; do
+"$lean" -o Berstein/Markov.olean Berstein/Markov.lean
+for name in AdaptiveQuarter AdaptiveSampleData AdaptiveSample AdaptiveTransport AdaptiveTransportData AdaptiveState0 AdaptiveGrid AdaptiveGridSample AdaptiveChart AdaptiveChartLabels AdaptiveTailPrefix AdaptiveDerivative AdaptivePhysicalSample AdaptiveInfiniteTails AdaptiveLiteralPath AdaptiveConcreteRow AdaptiveAnchors AdaptiveRealizedHop AdaptiveMaskData AdaptivePackedMasks AdaptiveGreedy AdaptiveExtrema AdaptiveCylinderExtrema AdaptiveVerifiedRow AdaptiveLanguage AdaptiveLanguageBinding AdaptiveMoreRows AdaptiveProgress AdaptiveLiteralRows AdaptiveLiteralSteps AdaptiveWindowGuard AdaptiveWindowMarkov; do
   "$lean" -o "$name.olean" "$name.lean"
 done
