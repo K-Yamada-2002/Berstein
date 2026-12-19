@@ -3,7 +3,7 @@
 ## Recorded interval
 
 The connected interval within the target has a certified lower reach of
-[4.322724241060530742](../research/2026-12-20-width/README.md) in both the Lagrange and Markov spectra.
+[4.315759351607904953](../research/2026-12-20-width/README.md) in both the Lagrange and Markov spectra.
 The component endpoint remains open. The final overlap with 4.52 uses the upstream result documented below.
 
 ### Right of 4.52
