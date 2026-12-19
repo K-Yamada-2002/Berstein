@@ -20,6 +20,7 @@ git -C "$upstream" show HEAD:Lean/HallRay/ContinuedFraction/Basic.lean > "$tmp/H
 cp "$here/HallRayBasicImports.lean" "$tmp/HallRay/Basic.lean"
 cp "$here"/Adaptive*.lean "$tmp"
 node "$here/replay-chart.mjs" --check
+python3 -B "$here/audit-window-tape.py" | diff -u "$here/window-tape.json" -
 python3 "$here/refine-grid-sample.py" "$here/AdaptiveSampleData.lean" > "$tmp/AdaptiveGridSample.lean"
 cd "$tmp"
 path=$(printf '%s:' "$cache"/.lake/packages/*/.lake/build/lib/lean)
@@ -29,6 +30,6 @@ export LEAN_PATH=".:${path%:}"
 "$lean" -o HallRay/Basic.olean HallRay/Basic.lean
 "$lean" -o HallRay/ContinuedFraction/Basic.olean HallRay/ContinuedFraction/Basic.lean
 "$lean" -o Berstein/Markov.olean Berstein/Markov.lean
-for name in AdaptiveQuarter AdaptiveSampleData AdaptiveSample AdaptiveTransport AdaptiveTransportData AdaptiveState0 AdaptiveGrid AdaptiveGridSample AdaptiveChart AdaptiveChartLabels AdaptiveTailPrefix AdaptiveDerivative AdaptivePhysicalSample AdaptiveInfiniteTails AdaptiveLiteralPath AdaptiveConcreteRow AdaptiveAnchors AdaptiveRealizedHop AdaptiveMaskData AdaptivePackedMasks AdaptiveGreedy AdaptiveExtrema AdaptiveCylinderExtrema AdaptiveVerifiedRow AdaptiveLanguage AdaptiveLanguageBinding AdaptiveMoreRows AdaptiveProgress AdaptiveLiteralRows AdaptiveLiteralSteps AdaptiveWindowGuard AdaptiveWindowMarkov; do
+for name in AdaptiveQuarter AdaptiveSampleData AdaptiveSample AdaptiveTransport AdaptiveTransportData AdaptiveState0 AdaptiveGrid AdaptiveGridSample AdaptiveChart AdaptiveChartLabels AdaptiveTailPrefix AdaptiveDerivative AdaptivePhysicalSample AdaptiveInfiniteTails AdaptiveLiteralPath AdaptiveConcreteRow AdaptiveAnchors AdaptiveRealizedHop AdaptiveMaskData AdaptivePackedMasks AdaptiveGreedy AdaptiveExtrema AdaptiveCylinderExtrema AdaptiveVerifiedRow AdaptiveLanguage AdaptiveLanguageBinding AdaptiveMoreRows AdaptiveProgress AdaptiveLiteralRows AdaptiveLiteralSteps AdaptiveWindowGuard AdaptiveWindowMarkov AdaptiveWindowTape; do
   "$lean" -o "$name.olean" "$name.lean"
 done
