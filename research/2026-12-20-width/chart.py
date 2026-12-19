@@ -73,6 +73,7 @@ class Chart:
     scale: str
     memory: int = 2
     split: tuple[str, ...] = ()
+    group: str = ""
 
     def __post_init__(self):
         self.lg = lg = Language([1, 2, 3], [digits(b) for b in self.bans])
@@ -124,6 +125,51 @@ class Chart:
             assert F(1, 4) <= lo[0] < lo[1] < hi[0] < hi[1] <= F(4, 5)
             self.ends.append((lower(lo[0]), upper(lo[1]), lower(hi[0]), upper(hi[1])))
 
+        self.partial = [-1] * self.n
+        if self.group:
+            self.add_partial_states()
+
+    def add_partial_states(self):
+        """Restrict the next digit to a proper two-element subset, without consuming it."""
+        assert self.group in ("12", "23")
+        first, last = digits(self.group)
+        lookup = {}
+        for i in range(self.n):
+            edges = self.edges[i]
+            if min(edges) < 0:
+                continue
+            row = tuple(t if first <= d <= last else -1 for d,t in enumerate(edges,1))
+            key = row, self.reps[i][-1]
+            lo, hi = self.shapes[i]
+            if key not in lookup:
+                lookup[key] = len(self.edges)
+                self.edges.append(row)
+                self.shapes.append((lo,hi))
+                # Each digit reverses order, with disjoint digit intervals.
+                low = shape_image(self.ends[row[last-1]][2:], last)
+                high = shape_image(self.ends[row[first-1]][:2], first)
+                assert low[1] < high[0]
+                self.ends.append(low + high)
+                self.partial.append(-1)
+            j = lookup[key]
+            a,b = self.shapes[j]
+            self.shapes[j] = min(a,lo),max(b,hi)
+            self.partial[i] = j
+        for i,j in enumerate(self.partial):
+            if j < 0:
+                continue
+            assert i < self.n <= j and self.partial[j] == -1
+            assert self.shapes[j][0] <= self.shapes[i][0] < self.shapes[i][1] <= self.shapes[j][1]
+            for a,b in zip(self.edges[i],self.edges[j]):
+                assert b == -1 or a == b
+        # In particular, a merged shape hull must fit every successor.
+        for i in range(self.n,len(self.edges)):
+            for d,t in enumerate(self.edges[i],1):
+                if t >= 0:
+                    lo,hi = shape_image(self.shapes[i],d)
+                    assert self.shapes[t][0] <= lo < hi <= self.shapes[t][1]
+        self.n = len(self.edges)
+
     def key(self, w):
         p = self.lg.scan(w)
         if p is not None:
@@ -157,3 +203,5 @@ class Chart:
             for t, r, e in zip(self.edges, self.shapes, self.ends):
                 print(*t, *r, *e, file=f)
             print(*cuts, file=f)
+            if self.group:
+                print(*self.partial, file=f)

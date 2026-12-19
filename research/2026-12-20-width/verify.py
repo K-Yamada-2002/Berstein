@@ -60,6 +60,8 @@ class Binding:
 
     def cell(self, i, p, j, q, lo, hi):
         t = bisect_right(self.cuts, UNIT*lo) - 1
+        if lo == hi == 1:
+            t -= 1  # right endpoint of the last closed bin
         assert 0 <= t < self.chart.width*self.slots and lo <= hi
         k,offset = divmod(t,self.slots)
         idx = (2*(i*self.chart.n + j)+(p ^ q))*self.chart.width + k
@@ -88,7 +90,8 @@ class Binding:
             x, y = y, x
         i, p, m, M, u = x
         j, q, a, A, t = y
-        idx, k, runs = self.cell(i,p,j,q,t[0]/u[1],t[1]/u[0])
+        lo,hi = (F(1),F(1)) if w == v else (t[0]/u[1],t[1]/u[0])
+        idx, k, runs = self.cell(i,p,j,q,lo,hi)
         for left, right in runs:
             l, h = (c.grid-right,c.grid-left) if p else (left,right)
             low = 3 + ((c.grid-l)*(m[1]+a[1]) + l*(M[1]+A[1])) / c.grid
@@ -220,7 +223,8 @@ def verify(name, binary, tmp):
     cfg = json.loads((HERE/(name+".json")).read_text())
     assert name == cfg["name"]
     c = Chart(tuple(cfg["bans"]), cfg["width"], cfg["grid"], cfg["scale"],
-              split=tuple(cfg.get("split", ())))
+              split=tuple(cfg.get("split", ())), memory=cfg.get("memory",2),
+              group=cfg.get("group",""))
     path, fixed = tmp/"chart", tmp/"rows"
     c.write(path, cfg["ratio_parts"])
     slots = cfg.get("slots",1)

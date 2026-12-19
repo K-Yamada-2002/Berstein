@@ -24,6 +24,7 @@ Int ceil_q(Wide a, Int b) { return Int((a+b-1)/b); }
 struct Side {
     array<int,3> next;
     Range shape, m, M;
+    int partial=-1;
 };
 struct Band { int a, b; };
 using Row = vector<Band>;
@@ -65,6 +66,24 @@ void load(const char* graph, const char* fixed) {
         in >> x;
         check(in && last<x && x<=Q, "invalid ratio knot");
         last=x;
+    }
+    if (!(in>>ws).eof()) {
+        for (auto& s:sides) {
+            in>>s.partial;
+            check(in && -1<=s.partial && s.partial<N, "bad partial index");
+        }
+        for (const auto& s:sides) if (s.partial>=0) {
+            const auto& r=sides[s.partial];
+            check(r.partial<0 && r.shape.lo<=s.shape.lo && s.shape.hi<=r.shape.hi,
+                  "partial state cycle or missing shapes");
+            int choices=0;
+            for (int d=0;d<3;d++) {
+                check(s.next[d]>=0 && (r.next[d]<0 || r.next[d]==s.next[d]),
+                      "invalid partial transition");
+                choices+=r.next[d]>=0;
+            }
+            check(choices==2, "not a pair of digits");
+        }
     }
     check(last==Q && (in>>ws).eof(), "bad chart end");
     ifstream f(fixed);
@@ -135,6 +154,7 @@ struct Axis {
     Matrix f;
     bool at_min, at_max;
     vector<Segment> segments;
+    int partial=-1;
 };
 vector<vector<Axis>> tree;
 
@@ -147,16 +167,6 @@ void make_tree(int i) {
         const auto f=nodes[u].f;
         const bool odd=(n%2)!=0;
         const Side& h=sides[t];
-        Range l=image(f,odd?h.M:h.m), r=image(f,odd?h.m:h.M);
-        for (int j=0;j<=S;j++) {
-            Int p=shape(s,j);
-            Segment x{nodes[u].at_min ? Range{0,0} : fraction(s,p,l),
-                      nodes[u].at_max ? Range{Q,Q} : fraction(s,p,r)};
-            check(0<=x.left.lo && x.left.lo<=x.left.hi &&
-                  x.left.hi<x.right.lo && x.right.lo<=x.right.hi &&
-                  x.right.hi<=Q, "axis too small");
-            nodes[u].segments.push_back(x);
-        }
         if (n==depth) continue;
         int first=1,last=3;
         while (h.next[first-1]<0) first++;
@@ -171,6 +181,34 @@ void make_tree(int i) {
                              {f.b,f.a+k*f.b,f.d,f.c+k*f.d},low,high,{}});
         }
         nodes[u].end=int(nodes.size());
+    }
+    // A digit restriction is a possible landing, never an ordinary tree edge.
+    int ordinary=int(nodes.size());
+    for (int u=0;u<ordinary;u++) {
+        int p=sides[nodes[u].state].partial;
+        if (p<0) continue;
+        Axis child=nodes[u];
+        nodes[u].partial=int(nodes.size());
+        child.state=p;
+        bool odd=child.length%2;
+        child.at_min=child.at_min && sides[p].next[odd?0:2]>=0;
+        child.at_max=child.at_max && sides[p].next[odd?2:0]>=0;
+        nodes.push_back(child);
+    }
+    for (Axis& x:nodes) {
+        const Side& h=sides[x.state];
+        bool odd=x.length%2;
+        Range l=image(x.f,odd?h.M:h.m), r=image(x.f,odd?h.m:h.M);
+        x.segments.reserve(S+1);
+        for (int j=0;j<=S;j++) {
+            Int p=shape(s,j);
+            Segment z{x.at_min ? Range{0,0} : fraction(s,p,l),
+                      x.at_max ? Range{Q,Q} : fraction(s,p,r)};
+            check(0<=z.left.lo && z.left.lo<=z.left.hi &&
+                  z.left.hi<z.right.lo && z.right.lo<=z.right.hi &&
+                  z.right.hi<=Q, "axis too small");
+            x.segments.push_back(z);
+        }
     }
 }
 
@@ -301,6 +339,26 @@ struct Query {
             donate(first,last,x,y,x0,x1,z0,z1);
             if (!relevant()) return;
         }
+        auto restricted=[&](const Axis& a,const Axis& b) {
+            Segment l0=a.segments[box.x.a],l1=a.segments[box.x.b];
+            Segment r0=b.segments[box.y.a],r1=b.segments[box.y.b];
+            Segment v0=sign?r1.reflect():r0, v1=sign?r0.reflect():r1;
+            Int lo=project(D*l1.left.hi,D*v1.left.hi,true);
+            Int hi=project(D*l0.right.lo,D*v0.right.lo,false);
+            if (none_of(need.begin(),need.end(),[&](Range p){return p.hi>lo && p.lo<hi;}))
+                return;
+            tested++;
+            Range w=span(l0,l1,shape(sides[i],box.x.b)-shape(sides[i],box.x.a));
+            Range t=span(r0,r1,shape(sides[j],box.y.b)-shape(sides[j],box.y.a));
+            int start=locate(low,w.hi,t.lo,false);
+            int end=locate(high,w.lo,t.hi,true);
+            if (-W*F<=start && start<=end && end<W*F && end-start<256)
+                donate(start,end,a,b,l0,l1,v0,v1);
+        };
+        if (x.partial>=0) restricted(tree[i][x.partial],y);
+        if (y.partial>=0) restricted(x,tree[j][y.partial]);
+        if (x.partial>=0 && y.partial>=0) restricted(tree[i][x.partial],tree[j][y.partial]);
+        if (!relevant()) return;
         if (x.length+y.length>=depth) return;
         // Give each pair a unique order of construction by comparing the
         // widths before the most recent digit. Ties favor the first arm.
@@ -337,6 +395,7 @@ struct Query {
     }
 };
 
+#ifndef WIDTH_AS_LIBRARY
 int main(int argc,char** argv) try {
     check(argc==5 || argc==6,"usage: verify chart rows shape_parts max_digits [ratio_slots]");
     if (argc==6) F=stoi(argv[5]);
@@ -371,3 +430,4 @@ int main(int argc,char** argv) try {
     cerr << e.what() << "\n";
     return 1;
 }
+#endif

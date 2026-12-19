@@ -2,6 +2,7 @@
 from fractions import Fraction as F
 from itertools import product
 import json
+import lzma
 import os
 from pathlib import Path
 import shutil
@@ -17,10 +18,11 @@ from verify import Binding, background, periodic, periods
 
 
 def examples():
-    for name in json.loads((HERE / "verification.json").read_text()):
+    for name in [*json.loads((HERE / "verification.json").read_text()), "bud"]:
         cfg = json.loads((HERE / (name + ".json")).read_text())
         yield cfg, Chart(tuple(cfg["bans"]), cfg["width"], cfg["grid"],
-                         cfg["scale"], split=tuple(cfg.get("split", ())))
+                         cfg["scale"], memory=cfg.get("memory",2),
+                         split=tuple(cfg.get("split", ())), group=cfg.get("group",""))
 
 
 class WidthTest(unittest.TestCase):
@@ -34,7 +36,7 @@ class WidthTest(unittest.TestCase):
                 w = "".join(word)
                 if not any(b in w for b in c.bans):
                     histories[w] = c.index.get(c.key(digits(w)))
-            self.assertEqual(set(histories.values()) - {None}, set(range(c.n)))
+            self.assertEqual(set(histories.values()) - {None}, set(range(len(c.reps))))
             for w, i in histories.items():
                 if i is None:
                     continue
@@ -68,6 +70,34 @@ class WidthTest(unittest.TestCase):
             for pair in cfg["roots"]:
                 for w in pair:
                     self.assertTrue(all(w[::-1] not in arm for arm in arms))
+
+    def test_partial_states(self):
+        for cfg, c in examples():
+            extra = set(range(len(c.reps), c.n))
+            self.assertEqual(extra, set(c.partial)-{-1})
+            for i,j in enumerate(c.partial):
+                if j < 0:
+                    continue
+                self.assertEqual(c.partial[j], -1)
+                self.assertEqual(c.edges[j], tuple(a if d in cfg["group"] else -1
+                                                    for d,a in zip("123",c.edges[i])))
+                self.assertLessEqual(c.shapes[j][0], c.shapes[i][0])
+                self.assertLessEqual(c.shapes[i][1], c.shapes[j][1])
+                for high,d in enumerate(reversed(cfg["group"])):
+                    z = c.lg.step(c.lg.scan(c.reps[i]), int(d))
+                    tail = c.lg.extremal_tail(z, bool(high)).digits(70)
+                    lo,hi = F(0),F(1)
+                    for a in reversed((int(d),*tail)):
+                        lo,hi = 1/(a+hi),1/(a+lo)
+                    self.assertLessEqual(c.ends[j][2*high], lo*UNIT)
+                    self.assertLessEqual(hi*UNIT, c.ends[j][2*high+1])
+
+    def test_identical_prefix_at_ratio_one(self):
+        c = Chart(("1313","3131","21312"),16,36,"0.75",memory=1,group="23")
+        rows = lzma.decompress((HERE/"bud.txt.xz").read_bytes()).splitlines()
+        b = Binding(c, rows)
+        entry, = b.chain([("1211","1211")], F("4.44"), F("4.45"))
+        self.assertEqual((entry["cell"],entry["bin"],entry["run"]), (15,-1,[5,34]))
 
     def test_mixed_periods(self):
         data = dict(period=["1323", "1113"], stems=["11231323", "121113"],
@@ -142,6 +172,17 @@ class RejectWidthTable(unittest.TestCase):
 
     def test_uncovered_cell(self):
         self.check_bad("0 8", 2, "unproved 0")
+
+    def test_partial_cycle_rejected(self):
+        c = Chart(("1313","3131","21312"), 2,8,"0.75",memory=1,group="23")
+        graph = self.graph.with_suffix(".cycle")
+        i = next(j for j in c.partial if j >= 0)
+        c.partial[i] = i
+        c.write(graph, 2)
+        self.fixed.write_text("\n"*(2*c.n*c.n*c.width))
+        result = subprocess.run([self.binary,graph,self.fixed,"1","2"],capture_output=True)
+        self.assertEqual(result.returncode,1)
+        self.assertIn(b"partial state cycle",result.stderr)
 
     def test_incomplete_or_malformed_partition(self):
         for bad in ("1 0", "0 0 2 0", "3 0", "1 1 1 3 1 1 2 6", "2 0 7", "2 1 2"):

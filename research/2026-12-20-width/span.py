@@ -67,7 +67,8 @@ def connect(bind, pairs, start, top, radius, check=guard):
 def extend(name, base):
     cfg = json.loads((HERE/(name+".json")).read_text())
     c = Chart(tuple(cfg["bans"]),cfg["width"],cfg["grid"],cfg["scale"],
-              split=tuple(cfg.get("split",())))
+              split=tuple(cfg.get("split",())), memory=cfg.get("memory",2),
+              group=cfg.get("group",""))
     raw = (HERE/(name+".txt.xz")).read_bytes()
     assert sha256(raw).hexdigest() == cfg["sha256"]
     text = lzma.decompress(raw)
@@ -97,7 +98,8 @@ def main():
         run(os.environ.get("CXX","c++"),"-std=c++17","-O3",HERE/"verify.cpp","-o",binary)
         base = verify(args.name,binary,tmp)
         # The receipt is a regression check, not an input to either proof.
-        assert base == json.loads((HERE/"verification.json").read_text())[args.name]
+        receipt = "bud-check.json" if args.name=="bud" else "verification.json"
+        assert base == json.loads((HERE/receipt).read_text())[args.name]
         print(json.dumps(extend(args.name,base),indent=2))
 
 

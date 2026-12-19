@@ -25,6 +25,7 @@ RECIPES = {
     "spur":  (40, 8, 36, 1, 8, 32, 560, 80),
     "mix":   (40, 8, 36, 1, 8, 32, 560, 60),
     "iris":  (48, 5, 28, 0, 4, 8, 192, 60),
+    "bud":   (40, 5, 35, 1, 8, 24, 420, 54),
 }
 
 
@@ -35,11 +36,13 @@ def input_file(name, path, precision=None):
     try:
         chart.UNIT = 1 << (precision or RECIPES[name][0])
         c = chart.Chart(tuple(cfg["bans"]), cfg["width"], cfg["grid"], cfg["scale"],
-                        split=tuple(cfg.get("split", ())))
+                        split=tuple(cfg.get("split", ())), memory=cfg.get("memory", 2),
+                        group=cfg.get("group", ""))
         with path.open("w") as out:
             print(c.n, chart.UNIT, file=out)
-            for row, r, ends, word in zip(c.edges, c.shapes, c.ends, c.reps):
-                print(*row, *r, *ends, "".join(map(str, word)), file=out)
+            for i, (row, r, ends) in enumerate(zip(c.edges, c.shapes, c.ends)):
+                word = "".join(map(str, c.reps[i])) if i < len(c.reps) else "-"
+                print(*row, *r, *ends, word, c.partial[i], file=out)
     finally:
         chart.UNIT = original
     return cfg

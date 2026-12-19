@@ -21,6 +21,7 @@ struct State {
     int tr[3];
     double r[2], m, M;
     string word;
+    int partial;
 } s[MAX];
 int n, W, D, depth, tick;
 constexpr int drop = 1, period = 8;
@@ -39,6 +40,11 @@ vector<int> lastchange;
 struct Axis {
     int to, len, son, end, prev;
     double l, h, w, scale;
+    double left = 0, right = 0, level = 0;
+    bool restrictable() const { return s[to].partial >= 0; }
+    Axis restricted() const {
+        return {s[to].partial, len, 0, 0, prev, left, right, right - left, level};
+    }
 };
 using Mat = array<int, 4>;
 // Full axis tree for one state and one choice of shape.
@@ -58,6 +64,15 @@ struct Data {
             l = 0, h = 1;
         int root = a.size();
         a.push_back({i, len, 0, 0, prev, l, h, h - l, log(h - l) / lp});
+        if (a.back().restrictable()) {
+            auto &z = a.back();
+            const auto &alt = s[s[i].partial];
+            z.left = norm(alt.m);
+            z.right = norm(alt.M);
+            if (z.left > z.right)
+                swap(z.left, z.right);
+            z.level = log(z.right - z.left) / lp;
+        }
         return root;
     }
     void init(int i, double r) {
@@ -131,7 +146,11 @@ struct Box {
             return;
         visits++;
         double ratio = kk + b.scale - a.scale;
-        if (u || v) {
+        auto donate = [&](const Axis &a, const Axis &b) {
+            double l = p * a.l + q * (sg ? 1 - b.h : b.l), w = p * a.w + q * b.w;
+            if (!useful(l, l + w))
+                return;
+            double ratio = kk + b.scale - a.scale;
             int r = int(floor(ratio));
             if (-W <= r && r < W) {
                 int t = sg ^ ((a.len + b.len) & 1);
@@ -145,10 +164,18 @@ struct Box {
                     for (auto [x, y] : z)
                         cover(l + w * x / D, l + w * y / D);
                 }
-                if (missing.empty() || !useful(l, l + w))
-                    return;
             }
-        }
+        };
+        if (u || v)
+            donate(a,b);
+        if (a.restrictable())
+            donate(a.restricted(),b);
+        if (b.restrictable())
+            donate(a,b.restricted());
+        if (a.restrictable() && b.restrictable())
+            donate(a.restricted(),b.restricted());
+        if (missing.empty() || !useful(l, l + w))
+            return;
         if (a.len + b.len >= depth)
             return;
         bool x = !v || a.scale < kk + B[b.prev].scale;
@@ -448,16 +475,27 @@ struct Test {
             visits++;
             int lo = int(floor(slots * (k0 + min(y.scale, Y.scale) - max(x.scale, X.scale)) + 1e-9));
             int hi = int(ceil(slots * (k1 + max(y.scale, Y.scale) - min(x.scale, X.scale)) - 1e-9)) - 1;
-            if ((u || v) && lo >= -W * slots && hi < W * slots && lo <= hi) {
+            auto donate = [&](const Axis &x, const Axis &X, const Axis &y, const Axis &Y) {
+                double p0 = x.l, p1 = X.l, q0 = g ? 1 - y.h : y.l, q1 = g ? 1 - Y.h : Y.l;
+                if (!useful(project(p1,q1,1), project(x.h,g ? 1-y.l : y.h,0)))
+                    return;
+                int lo = int(floor(slots*(k0 + min(y.scale,Y.scale) - max(x.scale,X.scale)) + 1e-9));
+                int hi = int(ceil(slots*(k1 + max(y.scale,Y.scale) - min(x.scale,X.scale)) - 1e-9))-1;
                 int sign = g ^ ((x.len + y.len) & 1);
-                if (tryRange(lo, hi, x.to, y.to, sign, x.len & 1, p0, p1, q0, q1, x.w, X.w, y.w,
-                             Y.w)) {
+                if (lo >= -W*slots && hi < W*slots && lo <= hi &&
+                    tryRange(lo,hi,x.to,y.to,sign,x.len & 1,p0,p1,q0,q1,x.w,X.w,y.w,Y.w))
                     runs++;
-
-                    if (!useful(low, high))
-                        return;
-                }
-            }
+            };
+            if (u || v)
+                donate(x,X,y,Y);
+            if (x.restrictable())
+                donate(x.restricted(),X.restricted(),y,Y);
+            if (y.restrictable())
+                donate(x,X,y.restricted(),Y.restricted());
+            if (x.restrictable() && y.restrictable())
+                donate(x.restricted(),X.restricted(),y.restricted(),Y.restricted());
+            if (!useful(low, high))
+                return;
             if (x.len + y.len >= depth)
                 return;
             bool left = !v || x.scale < k0 + (*b[0])[y.prev].scale;
@@ -659,7 +697,7 @@ int main(int argc, char **argv) {
     for (int i = 0; i < n; i++) {
         auto &u = s[i];
         double a, b, c, d;
-        in >> u.tr[0] >> u.tr[1] >> u.tr[2] >> u.r[0] >> u.r[1] >> a >> b >> c >> d >> u.word;
+        in >> u.tr[0] >> u.tr[1] >> u.tr[2] >> u.r[0] >> u.r[1] >> a >> b >> c >> d >> u.word >> u.partial;
         assert(in);
         u.r[0] /= U;
         u.r[1] /= U;
