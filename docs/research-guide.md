@@ -4,7 +4,9 @@
 
 The connected interval within the target has a certified lower reach of
 [4.315759351607904953](../research/2026-12-20-width/README.md) in both the Lagrange and Markov spectra.
-The component endpoint remains open. The final overlap with 4.52 uses the upstream result documented below.
+The component endpoint remains open. A [single local certificate](../research/2026-12-20-width/span.md)
+now covers the full range from 4.315759351607904953 to 4.52. On overlaps, the
+green bar takes precedence. The original upstream record remains listed below.
 
 ### Right of 4.52
 

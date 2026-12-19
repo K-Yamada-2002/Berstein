@@ -42,6 +42,14 @@ class IntervalsTest(unittest.TestCase):
     def test_overlap_union(self):
         rows=[{'lower':'4.1','upper':'4.3'}, {'lower':'4.2','upper':'4.4'}]
         self.assertEqual(m.merged_length(rows),Fraction('0.3'))
+    def test_verified_overlap_visible(self):
+        upstream = next(r for r in self.data['intervals'] if r['status']=='upstream-reported')
+        checked = next(r for r in self.data['intervals'] if r['status']=='verified')
+        checked.update(lower='4.45',upper='4.52')
+        self.data['intervals'] = [checked,upstream]
+        picture = ET.fromstring(m.render(self.data))
+        strokes = [p.attrib['stroke'] for p in picture.iter() if p.attrib.get('stroke-width')=='12']
+        self.assertEqual(strokes,[m.STATUSES['upstream-reported'],m.STATUSES['verified']])
     def test_out_of_range(self):
         self.data['intervals'][0]['upper']='4.53'
         with self.assertRaises(ValueError): m.render(self.data)

@@ -1410,7 +1410,7 @@
     {
       "id": "width-mix-20261220",
       "lower": "4.315759351607904953",
-      "upper": "4.32273",
+      "upper": "4.52",
       "date": "2026-12-20",
       "date_kind": "verification",
       "status": "verified",
@@ -1425,15 +1425,15 @@
         "31213112",
         "3131"
       ],
-      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/934873f79027f74e77916e7a8cdcc5fd378fe03f/research/2026-12-20-width/README.md",
-      "source_commit": "934873f79027f74e77916e7a8cdcc5fd378fe03f",
-      "proof_path": "research/2026-12-20-width/README.md",
-      "notes": "Both ternary spectra. Inward rounding of (1041-28*sqrt(10)-13*sqrt(165))/182. Physical hull-width closure on 659,456 nonempty cells, 4 entries, periodic noncentral bound and 961 joins.",
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/32027aad932a39bef0e5b5ee35372cd89aa51776/research/2026-12-20-width/span.md",
+      "source_commit": "32027aad932a39bef0e5b5ee35372cd89aa51776",
+      "proof_path": "research/2026-12-20-width/span.md",
+      "notes": "Both ternary spectra. Inward rounding of (1041-28*sqrt(10)-13*sqrt(165))/182. Physical hull-width closure on 659,456 nonempty cells, 4 initial entries, periodic noncentral bound and 961 joins. Another 774 entries with individual noncentral bounds reach 4.52 directly.",
       "verification": {
-        "report_path": "research/2026-12-20-width/verification.json",
-        "command": "python3 -B -S research/2026-12-20-width/verify.py mix",
+        "report_path": "research/2026-12-20-width/mix-span.json",
+        "command": "python3 -B -S research/2026-12-20-width/span.py",
         "date": "2026-12-20",
-        "code_commit": "934873f79027f74e77916e7a8cdcc5fd378fe03f"
+        "code_commit": "32027aad932a39bef0e5b5ee35372cd89aa51776"
       }
     }
   ]

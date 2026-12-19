@@ -18,7 +18,8 @@
 <text x="1053.476" y="190" font-size="16">4.5</text>
 <line x1="1120.000" y1="140" x2="1120.000" y2="164" stroke="#56687c"/>
 <text x="1103.000" y="190" font-size="16">4.52</text>
-<line x1="614.261252" y1="150" x2="631.521905" y2="150" stroke="#12836b" stroke-width="12"><title>width-mix-20261220</title></line>
+<line x1="1097.835322" y1="150" x2="1120.000000" y2="150" stroke="#b7791f" stroke-width="12"><title>lower-31313-13131-20261015</title></line>
+<line x1="614.261252" y1="150" x2="1120.000000" y2="150" stroke="#12836b" stroke-width="12"><title>width-mix-20261220</title></line>
 <line x1="631.507645" y1="150" x2="639.693333" y2="150" stroke="#12836b" stroke-width="12"><title>width-spur-20261220</title></line>
 <line x1="639.666812" y1="150" x2="651.653333" y2="150" stroke="#12836b" stroke-width="12"><title>width-five-20261220</title></line>
 <line x1="651.568471" y1="150" x2="671.215238" y2="150" stroke="#12836b" stroke-width="12"><title>width-trim-20261220</title></line>
@@ -67,12 +68,11 @@
 <line x1="1096.486813" y1="150" x2="1096.486987" y2="150" stroke="#12836b" stroke-width="12"><title>pairs4-twofour-bridge-20261122</title></line>
 <line x1="1096.486987" y1="150" x2="1098.346383" y2="150" stroke="#12836b" stroke-width="12"><title>pairs4-reuse-upper-20261122</title></line>
 <line x1="1096.488423" y1="150" x2="1098.346383" y2="150" stroke="#12836b" stroke-width="12"><title>pairs4-31313-13131-31213-20261122</title></line>
-<line x1="1097.835322" y1="150" x2="1120.000000" y2="150" stroke="#b7791f" stroke-width="12"><title>lower-31313-13131-20261015</title></line>
 <text x="60" y="231" font-size="17">Recorded union: 48.6287% of target length (overlaps counted once)</text>
 <text x="60" y="282" font-size="19" fill="#12836b">2026-12-20 (verification) · forbidden {111312, 1313, 21131212, 21131213, 21213112,</text>
 <text x="60" y="306" font-size="19" fill="#12836b">213111, 21312, 31213112, 3131}</text>
-<text x="60" y="333" font-size="19">[4.315759351607904953, 4.32273] ⊂ M · verified</text>
-<text x="60" y="357" font-size="14">Source 934873f79027 · width-mix-20261220</text>
+<text x="60" y="333" font-size="19">[4.315759351607904953, 4.52] ⊂ M · verified</text>
+<text x="60" y="357" font-size="14">Source 32027aad932a · width-mix-20261220</text>
 <text x="60" y="392" font-size="19" fill="#12836b">2026-12-20 (verification) · forbidden {111312, 1313, 21131213, 213111, 21312, 31213112,</text>
 <text x="60" y="416" font-size="19" fill="#12836b">3131}</text>
 <text x="60" y="443" font-size="19">[4.322724241060530742, 4.32603] ⊂ M · verified</text>
