@@ -1,0 +1,23 @@
+{
+  "sha256": "e4c1f0af6481512e1bac9de22d7cfefe87a4a401b4ede86fd94d4bfdc03fc671",
+  "relevant_pairs": [
+    1,
+    2,
+    7,
+    19,
+    55,
+    157,
+    447,
+    1293,
+    3752,
+    10900
+  ],
+  "possible_rows": 30,
+  "tested_bands": 263,
+  "distinct_rows": 30,
+  "repair": 39643,
+  "usable": [
+    "0.143525990752117",
+    "0.143547049725094"
+  ]
+}
