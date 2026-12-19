@@ -14,7 +14,7 @@ from escape import margins, seams
 SOURCE = Path(__file__).resolve().parents[1] / "2026-11-24-near-4p1"
 
 
-def classification():
+def chart_data():
     # The older checker opens its helper module relative to its current directory.
     cwd = os.getcwd()
     try:
@@ -32,9 +32,13 @@ def classification():
     finally:
         os.chdir(cwd)
     assert len(chart)==936 and len(graph)==875
-    stats = dict(chart=chart_stats, local=local)
-    stats["escape"] = margins(mod.fiber,rules,chart)
-    stats["splice"], seeds = seams(mod.fiber,chart)
+    return mod.fiber, rules, chart, graph, dict(chart=chart_stats, local=local)
+
+
+def classification():
+    f, rules, chart, graph, stats = chart_data()
+    stats["escape"] = margins(f,rules,chart)
+    stats["splice"], seeds = seams(f,chart)
     entries = {i for i,u,v in seeds}
     assert len(entries)==127 and entries<=graph.keys()
     assert F(stats["escape"]["ban_margin"])>F(1,10**5)
@@ -54,7 +58,7 @@ def classification():
     return graph, stats
 
 
-def determinize(graph):
+def determinize(graph, with_roots=False):
     def closure(vertices):
         seen = set(vertices)
         stack = list(seen)
@@ -77,8 +81,7 @@ def determinize(graph):
             states.append(key)
         return lookup[key]
 
-    for i in sorted(graph):
-        index([i])
+    roots = {i:index([i]) for i in sorted(graph)}
     rows = []
     for x in states:
         row = tuple(index(j for i in x for j,d,left in graph[i] if left and d==k)
@@ -98,6 +101,8 @@ def determinize(graph):
     edges = list(index_by_row)
     for r,label in zip(rows,labels):
         assert tuple(labels[k] if k>=0 else -1 for k in r)==edges[label]
+    if with_roots:
+        return edges, {i:labels[k] for i,k in roots.items()}
     return edges, dict(subsets=len(states), max_size=max(map(len,states)), classes=len(edges))
 
 

@@ -12,7 +12,10 @@ try:
     spec = importlib.util.spec_from_file_location("witness_41",HERE/"check.py")
     witness = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(witness)
-    from projection import determinize, loop_discriminants
+    from projection import determinize, loop_discriminants, chart_data, components
+    import periods
+    import growth
+    from size import reversal, U, R, Z
     from transfer import UNIT, expansion, power
 finally:
     sys.path.pop(0)
@@ -77,6 +80,77 @@ class FiberTests(unittest.TestCase):
         self.assertEqual(receipt["states"],13)
         for key in ("upper","lower"):
             self.assertGreater(receipt[key]["minimum_margin_times_10_22"],0)
+
+
+class GrowthTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.f,_,cls.chart,cls.graph,_ = chart_data()
+        edges,_ = determinize(cls.graph)
+        main = components(edges)[0]
+        cls.edges = [[main.index(j) if j>=0 else -1 for j in edges[i]] for i in main]
+
+    def test_reversal_uses_preimages(self):
+        self.assertEqual(reversal(self.edges,range(len(self.edges))),595)
+        with self.assertRaises(AssertionError):
+            reversal([[1,-1,-1],[-1,2,-1],[-1,-1,0]],range(3))
+
+    def test_growth_proposals_cannot_certify_an_arbitrary_vector(self):
+        bad = {i:(1,0,1,0) for i in self.graph}
+        with self.assertRaises(AssertionError):
+            growth.audit(self.graph,bad)
+        vec,_ = periods.propose(periods.paths(self.edges))
+        vec[0] = (1,0,1,0)
+        with self.assertRaises(AssertionError):
+            periods.audit(self.edges,vec)
+
+    def test_actual_periodic_height_from_each_rotation(self):
+        # Compute the discriminant separately at every position. For a
+        # period matrix the squared height there is disc/b^2.
+        for indices in ("", "0", "0110", "100010", "11100011"):
+            loops = [(periods.FAST,periods.AUX)[int(k)] for k in indices]
+            for side,cap in enumerate(periods.CAPS):
+                arms = ["".join(row[t] for row in [periods.ENTRY,*loops,cap])
+                        for t in (0,1)]
+                period = "3"+arms[0]+arms[1][::-1]
+                values = []
+                for i in range(len(period)):
+                    a,b,c,d = self.f.Mat(period[i:]+period[:i])
+                    values.append(F((a+d)**2-4*(a*d-b*c),b*b))
+                _,_,_,den = self.f.Mat(period[1:])
+                self.assertEqual(values[0],F(41,10)**2+F(4 if side else -4,den**2))
+                self.assertLess(max(values[1:]),F("4.099131")**2)
+
+    def test_marker_pair_with_a_modified_tail(self):
+        # A concrete P=S=empty two-marker word. Compute its heights from
+        # both sides with arbitrary exterior tails beyond 90 extra 2s.
+        bridge = U+Z+R*4
+        tails = []
+        for w in (bridge, U+Z[::-1]+R*4):
+            todo = [(0,0,"")]
+            while todo:
+                i,n,v = todo.pop()
+                if n==len(w):
+                    tails.append(v+"111322"+"2"*90)
+                    break
+                for j,d,left in self.chart[i]:
+                    if left:
+                        if d==w[n]:
+                            todo.append((j,n+1,v))
+                    else:
+                        todo.append((j,n,v+d))
+        self.assertEqual(len(tails),2)
+        t = tails[0][::-1]+"3"+bridge+"213"+tails[1]
+        for i,d in enumerate(t):
+            if d!="3":
+                continue
+            left,right = t[:i][::-1],t[i+1:]
+            lo = 3+sum(self.f.edge_extreme(w,True) for w in (left,right))
+            hi = 3+sum(self.f.edge_extreme(w,False) for w in (left,right))
+            if i in (len(tails[0]),len(t)-len(tails[1])-1):
+                self.assertTrue(F("4.099999")<lo<=hi<F(41,10))
+            else:
+                self.assertLess(hi,F("4.099131"))
 
 
 if __name__=="__main__":
