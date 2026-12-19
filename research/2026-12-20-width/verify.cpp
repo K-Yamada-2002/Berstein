@@ -24,7 +24,7 @@ Int ceil_q(Wide a, Int b) { return Int((a+b-1)/b); }
 struct Side {
     array<int,3> next;
     Range shape, m, M;
-    int partial=-1;
+    int partial=-1, second=-1;
 };
 struct Band { int a, b; };
 using Row = vector<Band>;
@@ -72,9 +72,15 @@ void load(const char* graph, const char* fixed) {
             in>>s.partial;
             check(in && -1<=s.partial && s.partial<N, "bad partial index");
         }
-        for (const auto& s:sides) if (s.partial>=0) {
-            const auto& r=sides[s.partial];
-            check(r.partial<0 && r.shape.lo<=s.shape.lo && s.shape.hi<=r.shape.hi,
+        if (!(in>>ws).eof()) {
+            for (auto& s:sides) {
+                in>>s.second;
+                check(in && -1<=s.second && s.second<N, "bad second restriction");
+            }
+        }
+        for (const auto& s:sides) for (int p:{s.partial,s.second}) if (p>=0) {
+            const auto& r=sides[p];
+            check(r.partial<0 && r.second<0 && r.shape.lo<=s.shape.lo && s.shape.hi<=r.shape.hi,
                   "partial state cycle or missing shapes");
             int choices=0;
             for (int d=0;d<3;d++) {
@@ -154,7 +160,7 @@ struct Axis {
     Matrix f;
     bool at_min, at_max;
     vector<Segment> segments;
-    int partial=-1;
+    int partial=-1, second=-1;
 };
 vector<vector<Axis>> tree;
 
@@ -185,15 +191,21 @@ void make_tree(int i) {
     // A digit restriction is a possible landing, never an ordinary tree edge.
     int ordinary=int(nodes.size());
     for (int u=0;u<ordinary;u++) {
-        int p=sides[nodes[u].state].partial;
-        if (p<0) continue;
-        Axis child=nodes[u];
-        nodes[u].partial=int(nodes.size());
-        child.state=p;
-        bool odd=child.length%2;
-        child.at_min=child.at_min && sides[p].next[odd?0:2]>=0;
-        child.at_max=child.at_max && sides[p].next[odd?2:0]>=0;
-        nodes.push_back(child);
+        auto add=[&](int p) {
+            if (p<0) return -1;
+            Axis child=nodes[u];
+            child.partial=child.second=-1;
+            child.state=p;
+            bool odd=child.length%2;
+            child.at_min=child.at_min && sides[p].next[odd?0:2]>=0;
+            child.at_max=child.at_max && sides[p].next[odd?2:0]>=0;
+            nodes.push_back(child);
+            return int(nodes.size())-1;
+        };
+        const auto& h=sides[nodes[u].state];
+        int a=add(h.partial), b=add(h.second);
+        nodes[u].partial=a;
+        nodes[u].second=b;
     }
     for (Axis& x:nodes) {
         const Side& h=sides[x.state];
@@ -358,6 +370,11 @@ struct Query {
         if (x.partial>=0) restricted(tree[i][x.partial],y);
         if (y.partial>=0) restricted(x,tree[j][y.partial]);
         if (x.partial>=0 && y.partial>=0) restricted(tree[i][x.partial],tree[j][y.partial]);
+        if (x.second>=0) restricted(tree[i][x.second],y);
+        if (y.second>=0) restricted(x,tree[j][y.second]);
+        if (x.second>=0 && y.partial>=0) restricted(tree[i][x.second],tree[j][y.partial]);
+        if (x.partial>=0 && y.second>=0) restricted(tree[i][x.partial],tree[j][y.second]);
+        if (x.second>=0 && y.second>=0) restricted(tree[i][x.second],tree[j][y.second]);
         if (!relevant()) return;
         if (x.length+y.length>=depth) return;
         // Give each pair a unique order of construction by comparing the

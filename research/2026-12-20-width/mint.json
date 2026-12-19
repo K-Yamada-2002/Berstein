@@ -1,0 +1,38 @@
+{
+  "name": "mint",
+  "bans": [
+    "1313",
+    "3131",
+    "21312"
+  ],
+  "width": 8,
+  "grid": 36,
+  "scale": "0.75",
+  "ratio_parts": 192,
+  "shape_parts": 64,
+  "depth": 5,
+  "lower": "4.377195833022159576",
+  "upper": "4.37739",
+  "roots": [
+    [
+      "111132",
+      "13321"
+    ]
+  ],
+  "stems": [
+    "11131213",
+    "1213"
+  ],
+  "period": "11131213",
+  "radius": 7,
+  "guard_radius": 24,
+  "sha256": "2b1beae1d62d861a4ff522a63baf9efa506f2023388bda07128db8798ec334f5",
+  "algebraic": [
+    0,
+    6,
+    1495,
+    53
+  ],
+  "memory": 1,
+  "group": "23"
+}

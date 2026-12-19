@@ -18,7 +18,7 @@ from verify import Binding, background, periodic, periods
 
 
 def examples():
-    for name in [*json.loads((HERE / "verification.json").read_text()), "bud"]:
+    for name in [*json.loads((HERE / "verification.json").read_text()), "bud", "mint", "petal"]:
         cfg = json.loads((HERE / (name + ".json")).read_text())
         yield cfg, Chart(tuple(cfg["bans"]), cfg["width"], cfg["grid"],
                          cfg["scale"], memory=cfg.get("memory",2),
@@ -74,23 +74,29 @@ class WidthTest(unittest.TestCase):
     def test_partial_states(self):
         for cfg, c in examples():
             extra = set(range(len(c.reps), c.n))
-            self.assertEqual(extra, set(c.partial)-{-1})
-            for i,j in enumerate(c.partial):
-                if j < 0:
-                    continue
-                self.assertEqual(c.partial[j], -1)
-                self.assertEqual(c.edges[j], tuple(a if d in cfg["group"] else -1
-                                                    for d,a in zip("123",c.edges[i])))
-                self.assertLessEqual(c.shapes[j][0], c.shapes[i][0])
-                self.assertLessEqual(c.shapes[i][1], c.shapes[j][1])
-                for high,d in enumerate(reversed(cfg["group"])):
-                    z = c.lg.step(c.lg.scan(c.reps[i]), int(d))
-                    tail = c.lg.extremal_tail(z, bool(high)).digits(70)
-                    lo,hi = F(0),F(1)
-                    for a in reversed((int(d),*tail)):
-                        lo,hi = 1/(a+hi),1/(a+lo)
-                    self.assertLessEqual(c.ends[j][2*high], lo*UNIT)
-                    self.assertLessEqual(hi*UNIT, c.ends[j][2*high+1])
+            layers = [c.partial]
+            if hasattr(c, "second"):
+                layers.append(c.second)
+            groups = cfg.get("group","").split("+")
+            self.assertEqual(len(groups), len(layers))
+            self.assertEqual(extra, set().union(*layers)-{-1})
+            for layer, group in zip(layers, groups):
+                for i,j in enumerate(layer):
+                    if j < 0:
+                        continue
+                    self.assertTrue(all(z[j] == -1 for z in layers))
+                    self.assertEqual(c.edges[j], tuple(a if d in group else -1
+                                                        for d,a in zip("123",c.edges[i])))
+                    self.assertLessEqual(c.shapes[j][0], c.shapes[i][0])
+                    self.assertLessEqual(c.shapes[i][1], c.shapes[j][1])
+                    for high,d in enumerate(reversed(group)):
+                        z = c.lg.step(c.lg.scan(c.reps[i]), int(d))
+                        tail = c.lg.extremal_tail(z, bool(high)).digits(70)
+                        lo,hi = F(0),F(1)
+                        for a in reversed((int(d),*tail)):
+                            lo,hi = 1/(a+hi),1/(a+lo)
+                        self.assertLessEqual(c.ends[j][2*high], lo*UNIT)
+                        self.assertLessEqual(hi*UNIT, c.ends[j][2*high+1])
 
     def test_identical_prefix_at_ratio_one(self):
         c = Chart(("1313","3131","21312"),16,36,"0.75",memory=1,group="23")
@@ -98,6 +104,15 @@ class WidthTest(unittest.TestCase):
         b = Binding(c, rows)
         entry, = b.chain([("1211","1211")], F("4.44"), F("4.45"))
         self.assertEqual((entry["cell"],entry["bin"],entry["run"]), (15,-1,[5,34]))
+
+    def test_eight_bin_comparison(self):
+        self.assertEqual(ratio_cuts(8,48,"0.75"),ratio_cuts(8,192,"0.75")[::4])
+        for name, group, row in [("mint","23",796), ("petal","23+12",1036)]:
+            c = Chart(("1313","3131","21312"),8,36,"0.75",memory=1,group=group)
+            mask = lzma.decompress((HERE/(name+".txt.xz")).read_bytes()).splitlines()
+            self.assertEqual(len(mask), 2*c.n*c.n*8)
+            entry, = Binding(c, mask).chain([("111132","13321")], F("4.37719"), F("4.37739"))
+            self.assertEqual((entry["cell"],entry["bin"],entry["run"]), (row,-4,[2,33]))
 
     def test_mixed_periods(self):
         data = dict(period=["1323", "1113"], stems=["11231323", "121113"],
@@ -178,6 +193,18 @@ class RejectWidthTable(unittest.TestCase):
         graph = self.graph.with_suffix(".cycle")
         i = next(j for j in c.partial if j >= 0)
         c.partial[i] = i
+        c.write(graph, 2)
+        self.fixed.write_text("\n"*(2*c.n*c.n*c.width))
+        result = subprocess.run([self.binary,graph,self.fixed,"1","2"],capture_output=True)
+        self.assertEqual(result.returncode,1)
+        self.assertIn(b"partial state cycle",result.stderr)
+
+    def test_no_second_restriction_after_first(self):
+        c = Chart(("1313","3131","21312"), 2,8,"0.75",memory=1,group="23+12")
+        source = next(i for i,j in enumerate(c.partial) if j>=0)
+        self.assertGreaterEqual(c.second[source],0)
+        c.second[c.partial[source]] = c.second[source]
+        graph = self.graph.with_suffix(".overlap")
         c.write(graph, 2)
         self.fixed.write_text("\n"*(2*c.n*c.n*c.width))
         result = subprocess.run([self.binary,graph,self.fixed,"1","2"],capture_output=True)

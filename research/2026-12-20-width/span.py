@@ -98,7 +98,7 @@ def main():
         run(os.environ.get("CXX","c++"),"-std=c++17","-O3",HERE/"verify.cpp","-o",binary)
         base = verify(args.name,binary,tmp)
         # The receipt is a regression check, not an input to either proof.
-        receipt = "bud-check.json" if args.name=="bud" else "verification.json"
+        receipt = args.name+"-check.json" if args.name in ("bud","petal","mint") else "verification.json"
         assert base == json.loads((HERE/receipt).read_text())[args.name]
         print(json.dumps(extend(args.name,base),indent=2))
 

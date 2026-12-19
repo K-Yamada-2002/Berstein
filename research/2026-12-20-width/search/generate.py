@@ -26,6 +26,8 @@ RECIPES = {
     "mix":   (40, 8, 36, 1, 8, 32, 560, 60),
     "iris":  (48, 5, 28, 0, 4, 8, 192, 60),
     "bud":   (40, 5, 35, 1, 8, 24, 420, 54),
+    "mint":  (40, 5, 37, 1, 32, 192, 8192, 30),
+    "petal": (40, 5, 27, 1, 8, 24, 420, 55),
 }
 
 
@@ -43,6 +45,8 @@ def input_file(name, path, precision=None, ordinary=False):
             for i, (row, r, ends) in enumerate(zip(c.edges, c.shapes, c.ends)):
                 word = "".join(map(str, c.reps[i])) if i < len(c.reps) else "-"
                 print(*row, *r, *ends, word, c.partial[i], file=out)
+            if c.group == "23+12":
+                print(*c.second, file=out)
     finally:
         chart.UNIT = original
     return cfg

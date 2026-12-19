@@ -21,7 +21,7 @@ struct State {
     int tr[3];
     double r[2], m, M;
     string word;
-    int partial;
+    int partial, second = -1;
 } s[MAX];
 int n, W, D, depth, tick;
 constexpr int drop = 1, period = 8;
@@ -44,6 +44,11 @@ struct Axis {
     bool restrictable() const { return s[to].partial >= 0; }
     Axis restricted() const {
         return {s[to].partial, len, 0, 0, prev, left, right, right - left, level};
+    }
+    double left2 = 0, right2 = 0, level2 = 0;
+    bool other() const { return s[to].second >= 0; }
+    Axis alternative() const {
+        return {s[to].second, len, 0, 0, prev, left2, right2, right2 - left2, level2};
     }
 };
 using Mat = array<int, 4>;
@@ -72,6 +77,15 @@ struct Data {
             if (z.left > z.right)
                 swap(z.left, z.right);
             z.level = log(z.right - z.left) / lp;
+        }
+        if (a.back().other()) {
+            auto &z = a.back();
+            const auto &alt = s[s[i].second];
+            z.left2 = norm(alt.m);
+            z.right2 = norm(alt.M);
+            if (z.left2 > z.right2)
+                swap(z.left2, z.right2);
+            z.level2 = log(z.right2 - z.left2) / lp;
         }
         return root;
     }
@@ -174,6 +188,16 @@ struct Box {
             donate(a,b.restricted());
         if (a.restrictable() && b.restrictable())
             donate(a.restricted(),b.restricted());
+        if (a.other())
+            donate(a.alternative(),b);
+        if (b.other())
+            donate(a,b.alternative());
+        if (a.other() && b.restrictable())
+            donate(a.alternative(),b.restricted());
+        if (a.restrictable() && b.other())
+            donate(a.restricted(),b.alternative());
+        if (a.other() && b.other())
+            donate(a.alternative(),b.alternative());
         if (missing.empty() || !useful(l, l + w))
             return;
         if (a.len + b.len >= depth)
@@ -496,6 +520,16 @@ struct Test {
                 donate(x,X,y.restricted(),Y.restricted());
             if (x.restrictable() && y.restrictable())
                 donate(x.restricted(),X.restricted(),y.restricted(),Y.restricted());
+            if (x.other())
+                donate(x.alternative(),X.alternative(),y,Y);
+            if (y.other())
+                donate(x,X,y.alternative(),Y.alternative());
+            if (x.other() && y.restrictable())
+                donate(x.alternative(),X.alternative(),y.restricted(),Y.restricted());
+            if (x.restrictable() && y.other())
+                donate(x.restricted(),X.restricted(),y.alternative(),Y.alternative());
+            if (x.other() && y.other())
+                donate(x.alternative(),X.alternative(),y.alternative(),Y.alternative());
             if (!useful(low, high))
                 return;
             if (x.len + y.len >= depth)
@@ -718,6 +752,13 @@ int main(int argc, char **argv) {
         u.m = (a + b) / 2 / U;
         u.M = (c + d) / 2 / U;
     }
+    if (!(in >> ws).eof()) {
+        for (int i = 0; i < n; i++) {
+            in >> s[i].second;
+            assert(in && -1 <= s[i].second && s[i].second < n);
+        }
+    }
+    assert((in >> ws).eof());
     W = atoi(argv[2]);
     lp = atof(argv[3]) / W;
     D = atoi(argv[4]);
@@ -728,7 +769,7 @@ int main(int argc, char **argv) {
     int rounds = atoi(argv[9]), seed_depth = atoi(argv[10]), seed_steps = atoi(argv[11]);
     extreme = atoi(argv[12]) != 0;
     assert(1 <= W && W <= 600 && 1 <= D && D < 1024 && lp > 0);
-    assert(1 <= S && S <= 16 && 1 <= T && T <= 128 && 1 <= limit && limit <= 2000);
+    assert(1 <= S && S <= 32 && 1 <= T && T <= 192 && 1 <= limit && limit <= 8192);
     assert(1 <= seed_depth && seed_depth <= 8 && 1 <= depth && depth <= 8);
     assert((stage ? 0 : 1) <= seed_steps && seed_steps <= 80);
     assert((stage ? 0 : 1) <= rounds && rounds <= 100 && seed_steps + rounds > 0);

@@ -1,4 +1,4 @@
-// Optimistic elimination for ungrouped integer masks. Do not use this
+// Optimistic elimination for integer masks. Do not use this
 // direction of rounding to certify a positive interval.
 #define WIDTH_AS_LIBRARY
 #include "verify.cpp"
@@ -11,7 +11,7 @@ struct Exclusion {
         Wide value=Wide(Q)*a+Wide(ratio)*b;
         return high?ceil_q(value,Q+ratio):floor_q(value,Q+ratio);
     }
-    void visit(int u,int v) {
+    void visit(int u,int v,bool landing=false) {
         if (need.empty()) return;
         const Axis& x=tree[i][u];
         const Axis& y=tree[j][v];
@@ -44,6 +44,12 @@ struct Exclusion {
                 }
             }
         }
+        if (landing) return;
+        for (int r:{x.partial,x.second}) if (r>=0) {
+            visit(r,v,true);
+            for (int s:{y.partial,y.second}) if (s>=0) visit(r,s,true);
+        }
+        for (int s:{y.partial,y.second}) if (s>=0) visit(u,s,true);
         if (x.length+y.length>=depth) return;
         // Append the whole left word, then the whole right word.
         if (!v) for (int z=x.first;z<x.end;z++) visit(z,v);
@@ -69,26 +75,29 @@ struct Exclusion {
 };
 
 int main(int argc,char** argv) try {
-    check(argc==4,"usage: eliminate chart all-atoms depth");
-    S=1; depth=stoi(argv[3]);
+    bool middle=argc==5 && string(argv[4])=="middle";
+    check(argc==4 || middle,"usage: eliminate chart all-atoms depth [middle]");
+    S=middle?2:1;
+    depth=stoi(argv[3]);
     check(1<=depth && depth<=8,"bad depth");
     load(argv[1],argv[2]);
-    check(T>=3,"insufficient test points");
+    check(T>=3 && (!middle || T%8==0),"insufficient test points");
     for (const auto& r:table)
         check(r.size()==1 && r[0].a==0 && r[0].b==D,"mask not full");
     tree.resize(N);
-    for (int i=0;i<N;i++) {
-        check(sides[i].partial<0,"ungrouped chart required");
-        make_tree(i);
-    }
+    for (int i=0;i<N;i++) make_tree(i);
+    const int xs[9]={0,2,0,2,1,0,2,1,1};
+    const int ys[9]={0,0,2,2,1,1,1,0,2};
+    const int offsets[9]={1,T-1,T/2,T/4,3*T/4,T/8,7*T/8,3*T/8,5*T/8};
     cout<<"[";
     for (int r=0;r<128;r++) {
         Int live=0;
-        int offset=(r&4)?T-1:1;
+        int x=middle?xs[r%9]:r&1, y=middle?ys[r%9]:(r>>1)&1;
+        int offset=middle?offsets[(4*(r%9)+r/9)%9]:((r&4)?T-1:1);
         for (int u=0;u<2*N*N;u++) for (int k=-W;k<0;k++) {
             auto& row=table[(u+1)*W+k];
             if (row.empty()) continue;
-            Exclusion q{u/2/N,u/2%N,u%2,r&1,(r>>1)&1,cut(k*T+offset),{}};
+            Exclusion q{u/2/N,u/2%N,u%2,x,y,cut(k*T+offset),{}};
             row=q.filter(row);
             for (auto [a,b]:row) live+=b-a;
         }

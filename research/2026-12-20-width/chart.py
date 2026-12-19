@@ -127,12 +127,19 @@ class Chart:
 
         self.partial = [-1] * self.n
         if self.group:
-            self.add_partial_states()
+            if self.group == "23+12":
+                self.partial = self.add_partial_states("23")
+                self.second = self.add_partial_states("12")
+                self.partial.extend([-1]*(len(self.edges)-len(self.partial)))
+            else:
+                self.partial = self.add_partial_states(self.group)
+            self.n = len(self.edges)
 
-    def add_partial_states(self):
-        """Restrict the next digit to a proper two-element subset, without consuming it."""
-        assert self.group in ("12", "23")
-        first, last = digits(self.group)
+    def add_partial_states(self, group):
+        """One restriction per ordinary state, landing in a separate terminal layer."""
+        assert group in ("12", "23")
+        partial = [-1]*len(self.edges)
+        first, last = digits(group)
         lookup = {}
         for i in range(self.n):
             edges = self.edges[i]
@@ -150,15 +157,15 @@ class Chart:
                 high = shape_image(self.ends[row[first-1]][:2], first)
                 assert low[1] < high[0]
                 self.ends.append(low + high)
-                self.partial.append(-1)
+                partial.append(-1)
             j = lookup[key]
             a,b = self.shapes[j]
             self.shapes[j] = min(a,lo),max(b,hi)
-            self.partial[i] = j
-        for i,j in enumerate(self.partial):
+            partial[i] = j
+        for i,j in enumerate(partial):
             if j < 0:
                 continue
-            assert i < self.n <= j and self.partial[j] == -1
+            assert i < self.n <= j and partial[j] == -1
             assert self.shapes[j][0] <= self.shapes[i][0] < self.shapes[i][1] <= self.shapes[j][1]
             for a,b in zip(self.edges[i],self.edges[j]):
                 assert b == -1 or a == b
@@ -168,7 +175,7 @@ class Chart:
                 if t >= 0:
                     lo,hi = shape_image(self.shapes[i],d)
                     assert self.shapes[t][0] <= lo < hi <= self.shapes[t][1]
-        self.n = len(self.edges)
+        return partial
 
     def key(self, w):
         p = self.lg.scan(w)
@@ -205,3 +212,5 @@ class Chart:
             print(*cuts, file=f)
             if self.group:
                 print(*self.partial, file=f)
+                if self.group == "23+12":
+                    print(*self.second, file=f)

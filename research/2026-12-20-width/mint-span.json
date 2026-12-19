@@ -1,0 +1,38 @@
+{
+  "name": "mint",
+  "lower": "4.377195833022159576",
+  "upper": "4.52",
+  "algebraic": [
+    0,
+    6,
+    1495,
+    53
+  ],
+  "initial_upper": "4.37739",
+  "initial_count": 1,
+  "closure": {
+    "cells": 3600,
+    "intervals": 7348,
+    "atoms": 111823,
+    "boxes": 23596,
+    "nodes": 801989,
+    "donors": 489003,
+    "max_depth": 18,
+    "failures": 0
+  },
+  "rows_sha256": "a66117445c7a4c3ebf024ea50af76bf40165a8b98cb7751db76730c46298c3f1",
+  "pairs_sha256": "6e2c4dc3109fe6a24fd4a63d1711ddbcda977e1ff3dc66bb2e219d62d9f630b9",
+  "continuation": {
+    "count": 192,
+    "distinct": 191,
+    "radius": 24,
+    "near_positions_per_check": 9216,
+    "visits": [
+      85862,
+      86039
+    ],
+    "entry_sha256": "74dbcbe33ffe0194c30a4660192c4c66d37044adea2395d9f70e4a973d8a68f3",
+    "min_overlap_and_advance": "0.000000038457687824472878",
+    "last_bound": "4.520044277528237109875386"
+  }
+}
