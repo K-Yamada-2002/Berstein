@@ -28,8 +28,12 @@ struct Side {
 struct Band { int a, b; };
 using Row = vector<Band>;
 int N, W, D, T, S, depth;
+// One base bin contains F equal numbers of the T elementary ratio steps.
+// A mask can use a different partition of these slots in each base bin.
+int F=1;
 vector<Side> sides;
 vector<Row> table;
+vector<int> owner;
 vector<Int> cuts;
 Int cut(int k) { return cuts[W*T+k]; }  // k in [-WT,0]
 Int shape(const Side& s, int i) {
@@ -42,6 +46,7 @@ void load(const char* graph, const char* fixed) {
     in >> N >> W >> D >> T >> unit;
     check(in && unit==Q && 1<=N && N<=100 && 1<=W && W<=600 &&
           1<=D && D<=8192 && 1<=T && T<=256, "bad chart");
+    check(1<=F && F<=32 && T%F==0, "bad ratio subdivisions");
     sides.resize(N);
     for (Side& s : sides) {
         for (int& i : s.next) {
@@ -63,19 +68,38 @@ void load(const char* graph, const char* fixed) {
     }
     check(last==Q && (in>>ws).eof(), "bad chart end");
     ifstream f(fixed);
-    table.resize(2*N*N*W);
-    for (Row& row : table) {
+    const int base=2*N*N*W;
+    table.reserve(base);
+    owner.reserve(base*F);
+    for (int i=0;i<base;i++) {
         string line;
         check(bool(getline(f,line)), "short mask");
         istringstream pairs(line);
-        while (!(pairs>>ws).eof()) {
+        auto append=[&](Row& row) {
             int a,b;
             pairs >> a >> b;
             check(pairs && 0<=a && a<b && b<=D && (row.empty()||row.back().b<a),
                   "bad mask run");
             row.push_back({a,b});
+        };
+        if (F==1) {
+            owner.push_back(int(table.size()));
+            table.emplace_back();
+            while (!(pairs>>ws).eof()) append(table.back());
+            continue;
         }
+        for (int pos=0;pos<F;) {
+            int end,count;
+            pairs>>end>>count;
+            check(pairs && pos<end && end<=F && 0<=count && count<=D, "bad ratio partition");
+            owner.insert(owner.end(),end-pos,int(table.size()));
+            table.emplace_back();
+            for (int j=0;j<count;j++) append(table.back());
+            pos=end;
+        }
+        check((pairs>>ws).eof(),"trailing subrow data");
     }
+    check(int(owner.size())==base*F,"incomplete partitions");
     check(f.peek()==EOF, "trailing mask data");
 }
 
@@ -161,16 +185,16 @@ Range span(Segment x,Segment y,Int delta) {
     return {low,high};
 }
 
-// Compare (a/Q)*(v/u) with the cut at integer bin k.
+// Compare (a/Q)*(v/u) with the cut at integer slot k.
 // Positive cuts are the exact reciprocals of the negative ones.
 bool below(Int a,Int u,Int v,int k,bool equal) {
     Wide l=Wide(a)*v, r=Wide(Q)*u;
-    if (k<=0) r=Wide(cut(k*T))*u;
-    else { l*=cut(-k*T); r*=Q; }
+    if (k<=0) r=Wide(cut(k*(T/F)))*u;
+    else { l*=cut(-k*(T/F)); r*=Q; }
     return l<r || (equal && l==r);
 }
 int locate(Int a,Int u,Int v,bool upper) {
-    int lo=-W-1,hi=W+1;
+    int lo=-W*F-1,hi=W*F+1;
     while (lo+1<hi) {
         int k=lo+(hi-lo)/2;
         if (below(a,u,v,k,upper)) hi=k;
@@ -225,9 +249,9 @@ struct Query {
     void donate(int first,int last,const Axis& x,const Axis& y,
                 Segment x0,Segment x1,Segment y0,Segment y1) {
         int parity=sign^((x.length+y.length)&1);
-        auto lookup=[&](int k)->const Row& {
+        auto lookup=[&](int k) {
             int ab=k<0 ? x.state*N+y.state : y.state*N+x.state;
-            return table[(2*ab+parity)*W+W+(k<0?k:-1-k)];
+            return owner[(2*ab+parity+1)*W*F+(k<0?k:-1-k)];
         };
         auto flip=[&](int k) {return bool((x.length%2)^(parity && k>=0));};
         auto donor=[&](int a,int b){
@@ -239,10 +263,12 @@ struct Query {
         auto intersect_rows=[&](auto&& self,int k,int a,int b)->void {
             if (need.empty()) return;
             if (k>last) { donor(a,b); return; }
-            for (auto [l,h]:lookup(k)) {
+            int id=lookup(k), next=k+1;
+            while (next<=last && (next<0)==(k<0) && lookup(next)==id) next++;
+            for (auto [l,h]:table[id]) {
                 if (flip(k)) { int tmp=l; l=D-h; h=D-tmp; }
                 int start=max(l,a), end=min(h,b);
-                if (start<end) self(self,k+1,start,end);
+                if (start<end) self(self,next,start,end);
             }
         };
         intersect_rows(intersect_rows,first,0,D);
@@ -271,18 +297,18 @@ struct Query {
         Range t=span(y0,y1,shape(sides[j],box.y.b)-shape(sides[j],box.y.a));
         int first=locate(low,w.hi,t.lo,false);
         int last=locate(high,w.lo,t.hi,true);
-        if ((u||v) && -W<=first && first<=last && last<W) {
+        if ((u||v) && -W*F<=first && first<=last && last<W*F && last-first<256) {
             donate(first,last,x,y,x0,x1,z0,z1);
             if (!relevant()) return;
         }
         if (x.length+y.length>=depth) return;
         // Give each pair a unique order of construction by comparing the
         // widths before the most recent digit. Ties favor the first arm.
-        if (last<W && (!v || Wide(Q)*x0.width().hi <
+        if (last<W*F && (!v || Wide(Q)*x0.width().hi <
                         Wide(low)*tree[j][y.prev].segments[box.y.a].width().hi)) {
             for (int a=x.first;a<x.end;a++) visit(a,v);
         }
-        if (first>=-W && (!u || Wide(low)*y0.width().hi <=
+        if (first>=-W*F && (!u || Wide(low)*y0.width().hi <=
                            Wide(Q)*tree[i][x.prev].segments[box.x.a].width().hi)) {
             for (int b=y.first;b<y.end;b++) visit(u,b);
         }
@@ -312,25 +338,28 @@ struct Query {
 };
 
 int main(int argc,char** argv) try {
-    check(argc==5,"usage: verify chart rows shape_parts max_digits");
+    check(argc==5 || argc==6,"usage: verify chart rows shape_parts max_digits [ratio_slots]");
+    if (argc==6) F=stoi(argv[5]);
     S=stoi(argv[3]); depth=stoi(argv[4]);
     check(1<=S && S<=128 && 1<=depth && depth<=8,"bad refinement");
     load(argv[1],argv[2]);
     tree.resize(N);
     for (int i=0;i<N;i++) make_tree(i);
     Int failed=0, cells=0, intervals=0, atoms=0;
-    for (int g=0;g<2*N*N;g++) for (int k=-W;k<0;k++) {
-        int id=g*W+W+k;
+    for (int g=0;g<2*N*N;g++) for (int k=-W*F;k<0;) {
+        int base=(g+1)*W*F;
+        int id=owner[base+k], start=k++;
+        while (k<0 && owner[base+k]==id) k++;
         const Row& r=table[id];
         if (r.empty()) continue;
         cells++;
-        Query q{g/2/N,(g/2)%N,g%2,{{0,S},{0,S},{k*T,(k+1)*T}},0,0,{}};
+        Query q{g/2/N,(g/2)%N,g%2,{{0,S},{0,S},{start*(T/F),k*(T/F)}},0,0,{}};
         for (auto [a,b]:r) {
             q.need.push_back({a*Q,b*Q});
             intervals++; atoms+=b-a;
         }
         if (!q.proof(0)) {
-            if (++failed<=12) cerr<<"unproved "<<id<<" "<<g<<" "<<k<<"\n";
+            if (++failed<=12) cerr<<"unproved "<<id<<" "<<g<<" "<<start<<" "<<k<<"\n";
         }
     }
     cout<<"{\"cells\":"<<cells<<",\"intervals\":"<<intervals

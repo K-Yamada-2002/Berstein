@@ -98,6 +98,19 @@ class WidthTest(unittest.TestCase):
             self.assertEqual(pos[0], 1)
             self.assertTrue(all(x < y for x, y in zip(pos, pos[1:])))
 
+    def test_conditional_rows(self):
+        c = Chart(("131",), 3, 8, "2.765")
+        bind = Binding(c, [b"1 1 0 3 3 1 1 6 4 1 4 8"]*(c.n*c.n*2*c.width),4)
+        def read(l,h):
+            return bind.cell(0,0,0,0,F(bind.cuts[l],UNIT),F(bind.cuts[h],UNIT))
+        self.assertEqual(read(0,1), (0,[-3,0,1],[(0,3)]))
+        self.assertEqual(read(1,3), (0,[-3,1,3],[(1,6)]))
+        self.assertEqual(read(3,4), (0,[-3,3,4],[(4,8)]))
+        with self.assertRaises(AssertionError):
+            read(0,2)
+        with self.assertRaises(AssertionError):
+            read(2,4)
+
 
 @unittest.skipUnless(shutil.which(os.environ.get("CXX", "c++")), "requires C++17")
 class RejectWidthTable(unittest.TestCase):
@@ -129,6 +142,18 @@ class RejectWidthTable(unittest.TestCase):
 
     def test_uncovered_cell(self):
         self.check_bad("0 8", 2, "unproved 0")
+
+    def test_incomplete_or_malformed_partition(self):
+        for bad in ("1 0", "0 0 2 0", "3 0", "1 1 1 3 1 1 2 6", "2 0 7", "2 1 2"):
+            self.fixed.write_text(bad+"\n"+"2 0\n"*(self.count-1))
+            result = subprocess.run([self.binary,self.graph,self.fixed,"1","2","2"],
+                                    capture_output=True)
+            self.assertEqual(result.returncode,1)
+        self.fixed.write_text("1 1 0 8 2 0\n"+"2 0\n"*(self.count-1))
+        result = subprocess.run([self.binary,self.graph,self.fixed,"1","2","2"],
+                                capture_output=True)
+        self.assertEqual(result.returncode,2)
+        self.assertIn(b"unproved 0",result.stderr)
 
 
 if __name__ == "__main__":

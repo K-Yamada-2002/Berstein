@@ -24,15 +24,16 @@ RECIPES = {
     "five":  (40, 8, 40, 1, 8, 32, 560, 80),
     "spur":  (40, 8, 36, 1, 8, 32, 560, 80),
     "mix":   (40, 8, 36, 1, 8, 32, 560, 60),
+    "iris":  (48, 5, 28, 0, 4, 8, 192, 60),
 }
 
 
-def input_file(name, path):
+def input_file(name, path, precision=None):
     cfg = json.loads((BASE / (name+".json")).read_text())
     # The first three exploratory runs used a finer axis grid.
     original = chart.UNIT
     try:
-        chart.UNIT = 1 << RECIPES[name][0]
+        chart.UNIT = 1 << (precision or RECIPES[name][0])
         c = chart.Chart(tuple(cfg["bans"]), cfg["width"], cfg["grid"], cfg["scale"],
                         split=tuple(cfg.get("split", ())))
         with path.open("w") as out:
@@ -63,6 +64,15 @@ def main():
                         HERE/"discover.cpp", "-o", binary], check=True)
         command = [binary, graph, cfg["width"], cfg["scale"], cfg["grid"], cfg["depth"],
                    shapes, parts, limit, boxes, depth, sweeps, end, result]
+        if name == "iris":
+            # Initialize from a coarser chart. Only the final table at
+            # the new scale and depth enters the independent checker.
+            start = root/"initial"
+            command[3],command[5],command[13] = "2.8",5,start
+            subprocess.run(list(map(str,command)),check=True)
+            input_file(name,graph,precision=40)
+            command[3],command[5],command[13] = cfg["scale"],5,result
+            command.extend([cfg["slots"],start])
         subprocess.run(list(map(str, command)), check=True)
         data = result.read_bytes()
         if name in ("spur", "mix"):

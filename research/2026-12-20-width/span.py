@@ -74,7 +74,7 @@ def extend(name, base):
     assert base["rows_sha256"] == sha256(text).hexdigest()
     assert base["upper"] == cfg["upper"] and base["bans"] == list(c.bans)
     assert base["closure"]["failures"] == 0 and base["guards"]
-    bind = Binding(c,text.splitlines())
+    bind = Binding(c,text.splitlines(),cfg.get("slots",1))
     data = (HERE/(name+"-span.txt")).read_bytes()
     pairs = [line.split("/") for line in data.decode("ascii").splitlines()]
     assert all(len(p)==2 and all(w and set(w)<=set("123") for w in p) for p in pairs)

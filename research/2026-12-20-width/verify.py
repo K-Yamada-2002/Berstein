@@ -37,10 +37,12 @@ def inward(x, up, digits=24):
 class Binding:
     """Bind literal CF prefixes to a run, independently of the C++ reader."""
 
-    def __init__(self, c, rows):
+    def __init__(self, c, rows, slots=1):
         self.chart = c
         self.rows = rows
-        self.cuts = ratio_cuts(c.width, 1, c.scale)
+        assert type(slots) is int and 1 <= slots <= 32
+        self.slots = slots
+        self.cuts = ratio_cuts(c.width, slots, c.scale)
         assert len(rows) == c.n**2 * 2 * c.width
 
     def side(self, w):
@@ -58,10 +60,26 @@ class Binding:
 
     def cell(self, i, p, j, q, lo, hi):
         t = bisect_right(self.cuts, UNIT*lo) - 1
-        assert 0 <= t < self.chart.width and lo <= hi <= F(self.cuts[t+1], UNIT)
-        idx = (2*(i*self.chart.n + j)+(p ^ q))*self.chart.width + t
+        assert 0 <= t < self.chart.width*self.slots and lo <= hi
+        k,offset = divmod(t,self.slots)
+        idx = (2*(i*self.chart.n + j)+(p ^ q))*self.chart.width + k
         row = list(map(int, self.rows[idx].split()))
-        return idx, t-self.chart.width, list(zip(row[::2], row[1::2]))
+        if self.slots==1:
+            assert hi <= F(self.cuts[k+1], UNIT)
+            return idx,k-self.chart.width,list(zip(row[::2],row[1::2]))
+        first = pos = 0
+        while first < self.slots:
+            end,count = row[pos:pos+2]
+            assert first < end <= self.slots and 0 <= count <= self.chart.grid
+            pos += 2
+            data = row[pos:pos+2*count]
+            assert len(data)==2*count
+            if first <= offset < end:
+                assert hi <= F(self.cuts[k*self.slots+end], UNIT)
+                return idx,[k-self.chart.width,first,end],list(zip(data[::2],data[1::2]))
+            pos += 2*count
+            first = end
+        raise AssertionError("missing ratio subrow")
 
     def bands(self, w, v):
         c = self.chart
@@ -205,12 +223,15 @@ def verify(name, binary, tmp):
               split=tuple(cfg.get("split", ())))
     path, fixed = tmp/"chart", tmp/"rows"
     c.write(path, cfg["ratio_parts"])
-    assert ratio_cuts(c.width,cfg["ratio_parts"],c.scale)[::cfg["ratio_parts"]] == ratio_cuts(c.width,1,c.scale)
+    slots = cfg.get("slots",1)
+    parts = cfg["ratio_parts"]
+    assert type(slots) is int and 1<=slots<=32 and parts%slots==0
+    assert ratio_cuts(c.width,parts,c.scale)[::parts//slots] == ratio_cuts(c.width,slots,c.scale)
     raw = (HERE/(name+".txt.xz")).read_bytes()
     assert sha256(raw).hexdigest() == cfg["sha256"]
     text = lzma.decompress(raw)
     fixed.write_bytes(text)
-    bind = Binding(c, text.splitlines())
+    bind = Binding(c, text.splitlines(),slots)
     lo, hi = cfg["lower"],cfg["upper"]
     main = bind.chain(cfg["roots"], F(lo)-F(1,10**18), F(hi))
     roots = list(cfg["roots"])
@@ -219,8 +240,11 @@ def verify(name, binary, tmp):
         import ridge
         roots.append(["12211","11132"])
         extra = ridge.verify(bind)
+    if name == "iris":
+        import fine
+        extra = {"physical": fine.witness(bind)}
     rivals = guards(c, cfg, roots)
-    closure = json.loads(run(binary,path,fixed,cfg["shape_parts"],cfg["depth"]))
+    closure = json.loads(run(binary,path,fixed,cfg["shape_parts"],cfg["depth"],slots))
     assert closure["failures"] == 0 and closure["atoms"] > 0
     return dict(lower=lo,upper=hi,algebraic=background(cfg),bans=list(c.bans),states=c.n,
                 chart_sha256=sha256(path.read_bytes()).hexdigest(),

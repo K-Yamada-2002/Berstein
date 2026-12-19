@@ -245,6 +245,13 @@ struct Node {
     int edge[2], bottom[2], k[2];
 };
 int S, T, limit;
+int slots = 1, stride;
+vector<int> owner;
+struct Loss {
+    double l, h;
+    int first, end;
+};
+using Partition = vector<pair<int, Set>>;
 vector<double> weights;
 // Cached dependencies are a search optimization only. The low 20 bits
 // encode two height knots. The remaining bits encode a child row.
@@ -282,7 +289,7 @@ struct Test {
     int i, j, k, sg, cell;
     vector<vector<Continuous>> todo;
     Ledger &cache;
-    vector<Continuous> gaps;
+    vector<Loss> gaps;
 
     int seen = 0;
     Test(int i, int j, int k, int sg, int cell)
@@ -347,29 +354,44 @@ struct Test {
         // Common bands in every intersected row
         bool tryRange(int r, int s, int x, int y, int sign, int flip, double p0, double p1,
                       double q0, double q1, double a0, double a1, double b0, double b1) {
-            auto locate = [&](int k) {
-                return (k < 0 ? 2 * (x * n + y) + sign : 2 * (y * n + x) + sign) * W + W +
-                       (k < 0 ? k : -1 - k);
-            };
+            // Merge adjacent slots when they reference the same row in
+            // the same orientation. Restricting this list only skips moves.
+            int id[64], size = 0;
+            bool backwards[64];
+            for (int k = r; k <= s; k++) {
+                int ab = k < 0 ? x * n + y : y * n + x;
+                int j = (2 * ab + sign + 1) * W * slots + (k < 0 ? k : -1 - k);
+                if (slots > 1)
+                    j = owner[j];
+                bool rev = flip ^ (k >= 0 && sign);
+                if (size && id[size - 1] == j && backwards[size - 1] == rev)
+                    continue;
+                if (size == 64)
+                    return false;
+                id[size] = j;
+                backwards[size++] = rev;
+            }
+            r = 0;
+            s = size - 1;
             auto patch = [&](int l, int h) {
                 double z = project(p1 + a1 * (l / double(D)), q1 + b1 * (l / double(D)), 1);
                 double w = project(p0 + a0 * (h / double(D)), q0 + b0 * (h / double(D)), 0);
                 if (!apply(z, w))
                     return false;
                 for (int k = r; k <= s; k++) {
-                    bool rev = flip ^ (k >= 0 && sign);
+                    bool rev = backwards[k];
                     int a = rev ? D - h : l, b = rev ? D - l : h;
-                    uint64_t dep = (uint64_t(locate(k)) << 20) | (a << 10) | b;
+                    uint64_t dep = (uint64_t(id[k]) << 20) | (a << 10) | b;
                     t->cache.children.push_back(dep);
                 }
                 return true;
             };
             bool used = false;
-            auto &v = table[locate(r)];
+            auto &v = table[id[r]];
             if (v.empty())
                 return false;
             if (r == s) {
-                if (flip ^ (r >= 0 && sign)) {
+                if (backwards[r]) {
                     for (auto [l, h] : v)
                         used |= patch(D - h, D - l);
                 } else {
@@ -385,9 +407,9 @@ struct Test {
                 while (true) {
                     int end = D;
                     for (int k = r; k <= s; k++) {
-                        const auto &z = table[locate(k)];
+                        const auto &z = table[id[k]];
                         int &hidx = ptr[k - r];
-                        bool rev = flip ^ (k >= 0 && sign);
+                        bool rev = backwards[k];
                         while (hidx < int(z.size())) {
                             Span b = rev ? z[z.size() - 1 - hidx] : z[hidx];
                             int high = rev ? D - b.l : b.h;
@@ -424,9 +446,9 @@ struct Test {
             if (!useful(low, high))
                 return; // may miss descendants near an end
             visits++;
-            int lo = int(floor(k0 + min(y.scale, Y.scale) - max(x.scale, X.scale) + 1e-9));
-            int hi = int(ceil(k1 + max(y.scale, Y.scale) - min(x.scale, X.scale) - 1e-9)) - 1;
-            if ((u || v) && lo >= -W && hi < W && lo <= hi) {
+            int lo = int(floor(slots * (k0 + min(y.scale, Y.scale) - max(x.scale, X.scale)) + 1e-9));
+            int hi = int(ceil(slots * (k1 + max(y.scale, Y.scale) - min(x.scale, X.scale)) - 1e-9)) - 1;
+            if ((u || v) && lo >= -W * slots && hi < W * slots && lo <= hi) {
                 int sign = g ^ ((x.len + y.len) & 1);
                 if (tryRange(lo, hi, x.to, y.to, sign, x.len & 1, p0, p1, q0, q1, x.w, X.w, y.w,
                              Y.w)) {
@@ -440,11 +462,11 @@ struct Test {
                 return;
             bool left = !v || x.scale < k0 + (*b[0])[y.prev].scale;
             bool right = !u || k0 + y.scale <= (*a[0])[x.prev].scale;
-            if (left && hi < W) {
+            if (left && hi < W * slots) {
                 for (int z = x.son; z < x.end; z++)
                     visit(z, v);
             }
-            if (!want.empty() && right && lo >= -W) {
+            if (!want.empty() && right && lo >= -W * slots) {
                 for (int z = y.son; z < y.end; z++)
                     visit(u, z);
             }
@@ -485,8 +507,9 @@ struct Test {
             todo[lev + 1] = p.want;
             if (!gaps.empty()) {
                 Part z(this, y, lev + 1);
-                for (auto [l, h] : gaps)
-                    z.apply(l, h);
+                for (auto [l, h, first, end] : gaps)
+                    if (first * stride <= y.k[0] && y.k[1] <= end * stride)
+                        z.apply(l, h);
                 if (z.want.empty())
                     return;
             }
@@ -497,46 +520,139 @@ struct Test {
             for (auto [l, h] : p.want) {
                 holes++;
                 double low = floor(l * D + 1e-9) / D, high = ceil(h * D - 1e-9) / D;
-                gaps.push_back({low, high});
+                gaps.push_back({low, high, box.k[0] / stride, (box.k[1] + stride - 1) / stride});
             }
         }
     }
-    bool check() {
-
+    bool propose(int start, int last, Partition &out) {
         cache.children.clear();
         cache.done = true;
         cache.epoch = tick;
         auto &z = table[cell];
         for (auto [l, h] : z)
             todo[0].push_back({l / double(D), h / double(D)});
-        rec({{0, S}, {0, S}, {0, T}}, 0);
+        rec({{0, S}, {0, S}, {start * stride, last * stride}}, 0);
         auto &c = cache.children;
         sort(c.begin(), c.end());
         c.erase(unique(c.begin(), c.end()), c.end());
         deps += c.size();
         if (gaps.empty())
             return false;
-        todo[0].clear();
-        for (auto [l, h] : z)
-            todo[0].push_back({l / double(D), h / double(D)});
-        Part p(this, {{0, S}, {0, S}, {0, T}}, 0);
-        for (auto [l, h] : gaps)
-            p.apply(l, h);
-        Set v;
-        for (auto [l, h] : todo[0]) {
-            int a = round(l * D), b = round(h * D);
-            if (b - a >= drop)
-                v.push_back({a, b});
+
+        // Retain the other slots when an atom is lost in just one slot.
+        for (int f = start; f < last; f++) {
+            todo[0].clear();
+            for (auto [l, h] : z)
+                todo[0].push_back({l / double(D), h / double(D)});
+            Part p(this, {{0, S}, {0, S}, {0, T}}, 0);
+            for (auto [l, h, first, end] : gaps)
+                if (first <= f && f < end)
+                    p.apply(l, h);
+            Set v;
+            for (auto [l, h] : todo[0]) {
+                int a = round(l * D), b = round(h * D);
+                if (b - a >= drop)
+                    v.push_back({a, b});
+            }
+            if (!out.empty() && out.back().second == v)
+                out.back().first = f + 1;
+            else
+                out.emplace_back(f + 1, std::move(v));
         }
-        if (z == v)
+        return out.size() > 1 || out[0].second != z;
+    }
+
+    bool check() {
+        Partition out;
+        if (!propose(0, 1, out))
             return false;
-        z = std::move(v);
+        table[cell] = std::move(out[0].second);
         lastchange[cell] = ++tick;
         return true;
     }
 };
+
+// Split only where losses differ within a bin. A split retires the
+// original row, invalidating any cached reference to its old runs.
+int next_slot(int base, int start) {
+    int k = start + 1;
+    while (k < slots && owner[base + k] == owner[base + start])
+        k++;
+    return k;
+}
+int refine(const char *initial, const char *result, int rounds) {
+    int rows = 2 * n * n * W;
+    owner.resize(rows * slots);
+    ifstream in(initial);
+    for (int i = 0; i < rows; i++) {
+        string line;
+        assert(getline(in, line));
+        istringstream pairs(line);
+        table[i].clear();
+        while (!(pairs >> ws).eof()) {
+            int l, h;
+            pairs >> l >> h;
+            assert(pairs && 0 <= l && l < h && h <= D);
+            table[i].push_back({l, h});
+        }
+        fill_n(owner.begin() + i * slots, slots, i);
+    }
+    assert(in.peek() == EOF);
+    for (int r = 1; r <= rounds; r++) {
+        int changed = 0, leaves = 0;
+        for (int z = 0; z < rows; z++) {
+            int base = z * slots, g = z / W, k = z % W - W;
+            for (int f = 0; f < slots;) {
+                int id = owner[base + f], end = next_slot(base, f);
+                Partition out;
+                leaves++;
+                if (!table[id].empty() && !ledger[id].valid() &&
+                    Test(g / 2 / n, g / 2 % n, k, g % 2, id).propose(f, end, out)) {
+                    changed++;
+                    lastchange[id] = ++tick;
+                    if (out.size() == 1)
+                        table[id] = std::move(out.front().second);
+                    else {
+                        Set().swap(table[id]);
+                        ledger[id] = Ledger{};
+                        int start = f;
+                        for (auto &[h, v] : out) {
+                            fill_n(owner.begin() + base + start, h - start, int(table.size()));
+                            table.push_back(std::move(v));
+                            ledger.emplace_back();
+                            lastchange.push_back(tick);
+                            start = h;
+                        }
+                        leaves += int(out.size()) - 1;
+                    }
+                }
+                f = end;
+            }
+        }
+        cout << "slots " << r << " rows " << leaves << " changed " << changed << endl;
+        if (changed)
+            continue;
+        ofstream file(result);
+        for (int base = 0; base < rows * slots; base += slots) {
+            for (int f = 0; f < slots;) {
+                const auto &row = table[owner[base + f]];
+                int end = next_slot(base, f);
+                file << end << " " << row.size();
+                for (auto [l, h] : row)
+                    file << " " << l << " " << h;
+                file << (end < slots ? " " : "\n");
+                f = end;
+            }
+        }
+        file.close();
+        assert(file);
+        return 0;
+    }
+    return 2;
+}
+
 int main(int argc, char **argv) {
-    assert(argc == 14);
+    assert(argc == 14 || argc == 16);
     ifstream in(argv[1]);
     in >> n >> U;
     assert(in && n >= 1 && n < MAX);
@@ -563,18 +679,23 @@ int main(int argc, char **argv) {
     assert(1 <= S && S <= 16 && 1 <= T && T <= 128 && 1 <= limit && limit <= 2000);
     assert(1 <= seed_depth && seed_depth <= 8 && 1 <= depth && depth <= 8);
     assert(1 <= seed_steps && seed_steps <= 80 && 1 <= rounds && rounds <= 100);
+    slots = argc == 16 ? atoi(argv[14]) : 1;
+    assert(1 <= slots && slots <= 32 && T % slots == 0);
+    stride = T / slots;
     int final_depth = depth;
     depth = seed_depth;
     table.resize(2 * n * n * W, Set{{0, D}});
-    for (int i = 0; i < n; i++) {
-        axes[i].resize(2);
-        for (int j = 0; j < 2; j++)
-            axes[i][j].init(i, s[i].r[j]);
+    if (slots == 1) {
+        for (int i = 0; i < n; i++) {
+            axes[i].resize(2);
+            for (int j = 0; j < 2; j++)
+                axes[i][j].init(i, s[i].r[j]);
+        }
+        cout << "samples: pass fraction runs max_runs changed visits CPU_seconds" << endl;
+        sample(seed_steps);
+        for (int i = 0; i < n; i++)
+            axes[i].clear();
     }
-    cout << "samples: pass fraction runs max_runs changed visits CPU_seconds" << endl;
-    sample(seed_steps);
-    for (int i = 0; i < n; i++)
-        axes[i].clear();
     depth = final_depth;
     for (int i = 0; i < n; i++) {
         axes[i].resize(S + 1);
@@ -590,6 +711,8 @@ int main(int argc, char **argv) {
          << endl;
     ledger.resize(table.size());
     lastchange.resize(table.size());
+    if (slots > 1)
+        return refine(argv[15], argv[13], rounds);
     auto start = clock();
     for (int r = 1; r <= rounds; r++) {
         calls = visits = runs = miss = holes = deps = capped = 0;
