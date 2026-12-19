@@ -5,6 +5,7 @@ import argparse
 from bisect import bisect_right
 from fractions import Fraction as F
 from hashlib import sha256
+from math import isqrt
 import json
 import lzma
 import os
@@ -91,42 +92,56 @@ class Binding:
         return result
 
 
+def periods(cfg):
+    value = cfg["period"]
+    if isinstance(value,str):
+        value = [value,value]
+    assert isinstance(value,list) and len(value)==2
+    assert all(w and len(w)%2==0 and set(w)<=set("123") for w in value)
+    return value
+
+
 def background(cfg):
-    """Evaluate both eventually periodic arms as (a+b sqrt(s))/d."""
-    a, b, s, d = cfg["algebraic"]
-    assert d > 0 and b and s > 1
-    p, u, q, v = cf_matrix(digits(cfg["period"]))
-    # v*x*x + (q-u)*x - p = 0 has just one positive zero.
-    from math import isqrt
-    disc = (q-u)**2 + 4*v*p
-    k = isqrt(disc//s)
-    assert v and k*k*s == disc and isqrt(s)**2 < s
-    total = F(3), F(0)
-    for w in cfg["stems"]:
-        h, j, m, n = cf_matrix(digits(w))
-        x, y = 2*v*h + j*(u-q), j*k
-        z, t = 2*v*m + n*(u-q), n*k
+    """Check (a + sum b_i sqrt(s_i))/d for both eventually periodic arms."""
+    a,*terms,d = cfg["algebraic"]
+    assert d > 0 and len(terms) in (2,4)
+    assert all(type(n) is int for n in cfg["algebraic"])
+    fields = {s:F(b,d) for b,s in zip(terms[::2],terms[1::2])}
+    assert 2*len(fields) == len(terms)
+    assert all(s>1 and isqrt(s)**2<s and b for s,b in fields.items())
+    rational = F(3)
+    coefficients = dict.fromkeys(fields,F(0))
+    for w,period in zip(cfg["stems"],periods(cfg)):
+        p,u,q,v = cf_matrix(digits(period))
+        # v*x*x + (q-u)*x - p = 0 has just one positive zero.
+        disc = (q-u)**2 + 4*v*p
+        (s,k), = [(s,isqrt(disc//s)) for s in fields if isqrt(disc//s)**2*s == disc]
+        assert v and k>0
+        h,j,m,n = cf_matrix(digits(w))
+        x,y = 2*v*h + j*(u-q),j*k
+        z,t = 2*v*m + n*(u-q),n*k
         norm = z*z-s*t*t
-        total = (total[0]+F(x*z-s*y*t, norm), total[1]+F(y*z-x*t, norm))
-    assert total == (F(a,d), F(b,d))
-    return [a,b,s,d]
+        rational += F(x*z-s*y*t,norm)
+        coefficients[s] += F(y*z-x*t,norm)
+    assert rational == F(a,d) and coefficients == fields
+    return cfg["algebraic"]
 
 
 def periodic(c, cfg):
     """Bracket the sharp background and check the continuing greedy choices."""
-    period = cfg["period"]
+    cycles = periods(cfg)
     m = max(map(len, c.bans))-1
     r = cfg["radius"]
-    assert r >= m and period and len(period)%2 == 0
+    assert r >= m
     stems = cfg["stems"]
     assert len(stems) == 2
-    samples = [w+period*80 for w in stems]
-    assert all(len(w)+len(period)+m+r < len(t) for w,t in zip(stems,samples))
+    samples = [w+cycle*80 for w,cycle in zip(stems,cycles)]
+    assert all(len(w)+len(p)+m+r < len(t) for w,t,p in zip(stems,samples,cycles))
     assert c.lg.scan(digits(samples[0][::-1]+"3"+samples[1])) is not None
     # From the retained radius, match through a full eventual cycle and
     # repeated state. The first mismatch in a finite inward arm is bounded
     # using raw legality even if that finite string has no infinite sequel.
-    for w, t in zip(stems, samples):
+    for w,t,period in zip(stems,samples,cycles):
         j = max(r,len(w)+m)
         for k in range(r, j+len(period)):
             available = [d for d in "123" if not any((t[:k]+d).endswith(b) for b in c.bans)]
@@ -217,7 +232,7 @@ def main():
     if not __debug__:
         raise SystemExit("Enable Python assertions")
     p = argparse.ArgumentParser()
-    p.add_argument("names", nargs="*", default=["nine", "short", "trim", "five", "spur"])
+    p.add_argument("names", nargs="*", default=["nine", "short", "trim", "five", "spur", "mix"])
     args = p.parse_args()
     with TemporaryDirectory() as tmp:
         tmp = Path(tmp)

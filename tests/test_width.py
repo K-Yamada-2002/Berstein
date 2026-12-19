@@ -13,7 +13,7 @@ import unittest
 HERE = Path(__file__).resolve().parents[1] / "research" / "2026-12-20-width"
 sys.path.insert(0, str(HERE))
 from chart import Chart, UNIT, digits, ratio_cuts
-from verify import Binding, periodic
+from verify import Binding, background, periodic, periods
 
 
 def examples():
@@ -68,6 +68,18 @@ class WidthTest(unittest.TestCase):
             for pair in cfg["roots"]:
                 for w in pair:
                     self.assertTrue(all(w[::-1] not in arm for arm in arms))
+
+    def test_mixed_periods(self):
+        data = dict(period=["1323", "1113"], stems=["11231323", "121113"],
+                    algebraic=[1041, -28, 10, -13, 165, 182])
+        self.assertEqual(background(data), data["algebraic"])
+        self.assertEqual(periods({"period": "1323"}), ["1323", "1323"])
+        for cycles in (["1323"], ["1323", "111"], ["1323", "1214"]):
+            with self.assertRaises(AssertionError):
+                periods({"period": cycles})
+        for wrong in ([1041, -28, 10, -14, 165, 182], [1041, -28, 10, -13, 10, 182]):
+            with self.assertRaises(AssertionError):
+                background(dict(data, algebraic=wrong))
 
     def test_entry_rejects_false_claim(self):
         c = Chart(("131",), 3, 8, "2.765")
