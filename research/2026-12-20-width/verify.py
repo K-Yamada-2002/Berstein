@@ -217,7 +217,7 @@ def main():
     if not __debug__:
         raise SystemExit("Enable Python assertions")
     p = argparse.ArgumentParser()
-    p.add_argument("names", nargs="*", default=["nine", "short", "trim"])
+    p.add_argument("names", nargs="*", default=["nine", "short", "trim", "five"])
     args = p.parse_args()
     with TemporaryDirectory() as tmp:
         tmp = Path(tmp)
