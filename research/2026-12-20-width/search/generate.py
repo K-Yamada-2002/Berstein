@@ -29,7 +29,7 @@ RECIPES = {
 }
 
 
-def input_file(name, path, precision=None):
+def input_file(name, path, precision=None, ordinary=False):
     cfg = json.loads((BASE / (name+".json")).read_text())
     # The first three exploratory runs used a finer axis grid.
     original = chart.UNIT
@@ -37,7 +37,7 @@ def input_file(name, path, precision=None):
         chart.UNIT = 1 << (precision or RECIPES[name][0])
         c = chart.Chart(tuple(cfg["bans"]), cfg["width"], cfg["grid"], cfg["scale"],
                         split=tuple(cfg.get("split", ())), memory=cfg.get("memory", 2),
-                        group=cfg.get("group", ""))
+                        group="" if ordinary else cfg.get("group", ""))
         with path.open("w") as out:
             print(c.n, chart.UNIT, file=out)
             for i, (row, r, ends) in enumerate(zip(c.edges, c.shapes, c.ends)):

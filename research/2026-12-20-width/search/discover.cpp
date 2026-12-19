@@ -211,7 +211,7 @@ struct Box {
         return out;
     }
 };
-void sample(int rounds) {
+void sample(int rounds, int fixed_states) {
     double c = clock();
     int steady = 0;
     for (int it = 0; it < rounds; it++) {
@@ -232,6 +232,8 @@ void sample(int rounds) {
         for (int i = 0; i < n; i++)
             for (int j = 0; j < n; j++)
                 for (int sg = 0; sg < 2; sg++) {
+                    if (i < fixed_states && j < fixed_states)
+                        continue;
                     auto &a = axes[i][aa].a;
                     auto &b = axes[j][bb].a;
                     Box z{i, j, 0, sg, a, b, 0, 0, {}, 0, 0};
@@ -689,8 +691,20 @@ int refine(const char *initial, const char *result, int rounds) {
     return 2;
 }
 
+void save_masks(const char *path) {
+    ofstream out(path);
+    for (const auto &row : table) {
+        for (auto [a, b] : row)
+            out << a << " " << b << " ";
+        out << "\n";
+    }
+    out.close();
+    assert(out);
+}
+
 int main(int argc, char **argv) {
-    assert(argc == 14 || argc == 16);
+    bool stage = argc == 17 && string(argv[14]) == "stage";
+    assert(argc == 14 || argc == 16 || stage);
     ifstream in(argv[1]);
     in >> n >> U;
     assert(in && n >= 1 && n < MAX);
@@ -716,21 +730,46 @@ int main(int argc, char **argv) {
     assert(1 <= W && W <= 600 && 1 <= D && D < 1024 && lp > 0);
     assert(1 <= S && S <= 16 && 1 <= T && T <= 128 && 1 <= limit && limit <= 2000);
     assert(1 <= seed_depth && seed_depth <= 8 && 1 <= depth && depth <= 8);
-    assert(1 <= seed_steps && seed_steps <= 80 && 1 <= rounds && rounds <= 100);
+    assert((stage ? 0 : 1) <= seed_steps && seed_steps <= 80);
+    assert((stage ? 0 : 1) <= rounds && rounds <= 100 && seed_steps + rounds > 0);
     slots = argc == 16 ? atoi(argv[14]) : 1;
     assert(1 <= slots && slots <= 32 && T % slots == 0);
     stride = T / slots;
     int final_depth = depth;
     depth = seed_depth;
     table.resize(2 * n * n * W, Set{{0, D}});
-    if (slots == 1) {
+    int prior = stage ? atoi(argv[15]) : 0;
+    if (prior) {
+        assert(1 <= prior && prior <= n);
+        ifstream f(argv[16]);
+        string line;
+        for (int i = 0; i < prior; i++)
+            for (int j = 0; j < prior; j++)
+                for (int k = 0; k < 2*W; k++) {
+                    assert(getline(f, line));
+                    istringstream data(line);
+                    auto &row = table[2*W*(i*n+j)+k];
+                    row.clear();
+                    int a,b;
+                    while (data >> a >> b) {
+                        assert(0 <= a && a < b && b <= D);
+                        row.push_back({a,b});
+                    }
+                }
+        assert(f.peek() == EOF);
+    }
+    if (slots == 1 && seed_steps) {
         for (int i = 0; i < n; i++) {
             axes[i].resize(2);
             for (int j = 0; j < 2; j++)
                 axes[i][j].init(i, s[i].r[j]);
         }
         cout << "samples: pass fraction runs max_runs changed visits CPU_seconds" << endl;
-        sample(seed_steps);
+        sample(seed_steps, prior);
+        if (rounds == 0) {
+            save_masks(argv[13]);
+            return 0;
+        }
         for (int i = 0; i < n; i++)
             axes[i].clear();
     }
@@ -775,14 +814,7 @@ int main(int argc, char **argv) {
              << " " << runs << " " << miss << " " << holes << " " << deps << " " << capped << " "
              << (clock() - start) / double(CLOCKS_PER_SEC) << endl;
         if (!chg || r == rounds) {
-            ofstream out(argv[13]);
-            for (const auto &row : table) {
-                for (auto [a, b] : row)
-                    out << a << " " << b << " ";
-                out << "\n";
-            }
-            out.close();
-            assert(out);
+            save_masks(argv[13]);
             return chg ? 2 : 0;
         }
     }
