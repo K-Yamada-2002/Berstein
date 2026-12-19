@@ -8,6 +8,12 @@ The component endpoint remains open. A [single local certificate](../research/20
 now covers the full range from 4.311899782449943136 to 4.52. On overlaps, the
 green bar takes precedence. The original upstream record remains listed below.
 
+The 18-place registry rounds inward. The [bounded departure proof](../research/2026-12-20-width/departure.md)
+gives the stronger inclusion $[B-2\cdot 10^{-40},4.52005]\subset L_3\cap M_3$
+for $B=(13369-452\sqrt{10})/2769$, with a uniform margin at all noncentral positions.
+[Level sets with prescribed left and right limsups](../research/2026-12-20-levels/README.md)
+are treated separately.
+
 ### Right of 4.52
 
 ![The verified interval from 4.52 to the exact endpoint α, then two open gaps shown on separate linear zoom levels. Gray regions are not classified by this figure.](right-end.svg)

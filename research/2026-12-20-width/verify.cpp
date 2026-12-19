@@ -280,6 +280,10 @@ void erase_part(Pieces& left,Int a,Int b) {
     }
 }
 
+#ifdef WIDTH_ESCAPE
+const Row& escape_row(int id,int bin,const Axis& x,const Axis& y);
+#endif
+
 struct Query {
     int i,j,sign;
     Box box;
@@ -315,7 +319,12 @@ struct Query {
             if (k>last) { donor(a,b); return; }
             int id=lookup(k), next=k+1;
             while (next<=last && (next<0)==(k<0) && lookup(next)==id) next++;
+#ifdef WIDTH_ESCAPE
+            const auto& available=escape_row(id,k,x,y);
+            for (auto [l,h]:available) {
+#else
             for (auto [l,h]:table[id]) {
+#endif
                 if (flip(k)) { int tmp=l; l=D-h; h=D-tmp; }
                 int start=max(l,a), end=min(h,b);
                 if (start<end) self(self,next,start,end);

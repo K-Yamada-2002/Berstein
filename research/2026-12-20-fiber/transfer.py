@@ -21,7 +21,7 @@ def exp_neg(x):
 
 def power(h, alpha):
     """Enclose UNIT*(2/h)^alpha using log via atanh and reciprocal exp."""
-    assert h in (3,5,7) and 0 < alpha < 1
+    assert h in (3,5,7) and 0 < alpha < 2
     t = F(h-2,h+2)
     n = 120
     y = sum(2*t**(2*k+1)/(2*k+1) for k in range(n))
@@ -29,8 +29,9 @@ def power(h, alpha):
     fac = 10**54
     lo = F(floor(alpha*y*fac),fac)
     hi = F(-floor(-alpha*high*fac),fac)
-    a = floor(UNIT*exp_neg(hi)[0])
-    b = -floor(-UNIT*exp_neg(lo)[1])
+    k = 1 if hi < 1 else 4
+    a = floor(UNIT*exp_neg(hi/k)[0]**k)
+    b = -floor(-UNIT*exp_neg(lo/k)[1]**k)
     assert 0 < a < b <= a+2
     return a,b
 
@@ -50,8 +51,8 @@ def expansion(h, alpha, m):
             l,r = l*f//d,(r*f+d-1)//d
         # r bounds the absolute coefficient at R+1. Sum on |x|<=1.
         num = h*(R+2)
-        assert num > R+2+j
-        tail = 1+r*num//(num-R-2-j)
+        assert num > R+3+j
+        tail = 1+r*num//(num-R-2-j-(alpha>1))
         table.append((terms,tail))
         a,b = a*4//h,(b*4+h-1)//h
     return table
