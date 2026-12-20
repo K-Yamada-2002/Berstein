@@ -1,0 +1,354 @@
+[
+  {
+    "window": [
+      "4.3000103698434578",
+      "4.3000114139460964"
+    ],
+    "checks": {
+      "11211/12113": {
+        "visited": 85,
+        "disjoint": 46,
+        "illegal": 11,
+        "maxDepth": 18
+      },
+      "11211/12112": {
+        "visited": 85,
+        "disjoint": 47,
+        "illegal": 10,
+        "maxDepth": 22
+      },
+      "11211/1211111": {
+        "visited": 1,
+        "disjoint": 1,
+        "illegal": 0,
+        "maxDepth": 12
+      },
+      "1231/11112": {
+        "visited": 1,
+        "disjoint": 1,
+        "illegal": 0,
+        "maxDepth": 9
+      },
+      "1233/11112": {
+        "visited": 1,
+        "disjoint": 1,
+        "illegal": 0,
+        "maxDepth": 9
+      },
+      "11211/12121": {
+        "visited": 1,
+        "disjoint": 1,
+        "illegal": 0,
+        "maxDepth": 10
+      }
+    }
+  },
+  {
+    "window": [
+      "4.3041998674561209",
+      "4.3042057775109949"
+    ],
+    "checks": {
+      "11211/12113": {
+        "visited": 1,
+        "disjoint": 1,
+        "illegal": 0,
+        "maxDepth": 10
+      },
+      "11211/12112": {
+        "visited": 4,
+        "disjoint": 3,
+        "illegal": 0,
+        "maxDepth": 11
+      },
+      "11211/1211111": {
+        "visited": 76,
+        "disjoint": 40,
+        "illegal": 11,
+        "maxDepth": 22
+      },
+      "1231/11112": {
+        "visited": 7,
+        "disjoint": 5,
+        "illegal": 0,
+        "maxDepth": 11
+      },
+      "1233/11112": {
+        "visited": 1,
+        "disjoint": 1,
+        "illegal": 0,
+        "maxDepth": 9
+      },
+      "11211/12121": {
+        "visited": 1,
+        "disjoint": 1,
+        "illegal": 0,
+        "maxDepth": 10
+      }
+    }
+  },
+  {
+    "window": [
+      "4.3042960245912520",
+      "4.3043691803563956"
+    ],
+    "checks": {
+      "11211/12113": {
+        "visited": 1,
+        "disjoint": 1,
+        "illegal": 0,
+        "maxDepth": 10
+      },
+      "11211/12112": {
+        "visited": 4,
+        "disjoint": 3,
+        "illegal": 0,
+        "maxDepth": 11
+      },
+      "11211/1211111": {
+        "visited": 43,
+        "disjoint": 27,
+        "illegal": 2,
+        "maxDepth": 19
+      },
+      "1231/11112": {
+        "visited": 7,
+        "disjoint": 5,
+        "illegal": 0,
+        "maxDepth": 11
+      },
+      "1233/11112": {
+        "visited": 1,
+        "disjoint": 1,
+        "illegal": 0,
+        "maxDepth": 9
+      },
+      "11211/12121": {
+        "visited": 1,
+        "disjoint": 1,
+        "illegal": 0,
+        "maxDepth": 10
+      }
+    }
+  },
+  {
+    "window": [
+      "4.3055614194015202",
+      "4.3055625739887915"
+    ],
+    "checks": {
+      "11211/12113": {
+        "visited": 1,
+        "disjoint": 1,
+        "illegal": 0,
+        "maxDepth": 10
+      },
+      "11211/12112": {
+        "visited": 1,
+        "disjoint": 1,
+        "illegal": 0,
+        "maxDepth": 10
+      },
+      "11211/1211111": {
+        "visited": 70,
+        "disjoint": 36,
+        "illegal": 11,
+        "maxDepth": 22
+      },
+      "1231/11112": {
+        "visited": 40,
+        "disjoint": 23,
+        "illegal": 4,
+        "maxDepth": 16
+      },
+      "1233/11112": {
+        "visited": 1,
+        "disjoint": 1,
+        "illegal": 0,
+        "maxDepth": 9
+      },
+      "11211/12121": {
+        "visited": 1,
+        "disjoint": 1,
+        "illegal": 0,
+        "maxDepth": 10
+      }
+    }
+  },
+  {
+    "window": [
+      "4.3056714081959699",
+      "4.3056948870779889"
+    ],
+    "checks": {
+      "11211/12113": {
+        "visited": 1,
+        "disjoint": 1,
+        "illegal": 0,
+        "maxDepth": 10
+      },
+      "11211/12112": {
+        "visited": 1,
+        "disjoint": 1,
+        "illegal": 0,
+        "maxDepth": 10
+      },
+      "11211/1211111": {
+        "visited": 13,
+        "disjoint": 8,
+        "illegal": 1,
+        "maxDepth": 16
+      },
+      "1231/11112": {
+        "visited": 55,
+        "disjoint": 33,
+        "illegal": 4,
+        "maxDepth": 16
+      },
+      "1233/11112": {
+        "visited": 1,
+        "disjoint": 1,
+        "illegal": 0,
+        "maxDepth": 9
+      },
+      "11211/12121": {
+        "visited": 1,
+        "disjoint": 1,
+        "illegal": 0,
+        "maxDepth": 10
+      }
+    }
+  },
+  {
+    "window": [
+      "4.3059706604579301",
+      "4.3059708628539236"
+    ],
+    "checks": {
+      "11211/12113": {
+        "visited": 1,
+        "disjoint": 1,
+        "illegal": 0,
+        "maxDepth": 10
+      },
+      "11211/12112": {
+        "visited": 1,
+        "disjoint": 1,
+        "illegal": 0,
+        "maxDepth": 10
+      },
+      "11211/1211111": {
+        "visited": 4,
+        "disjoint": 3,
+        "illegal": 0,
+        "maxDepth": 13
+      },
+      "1231/11112": {
+        "visited": 142,
+        "disjoint": 81,
+        "illegal": 14,
+        "maxDepth": 23
+      },
+      "1233/11112": {
+        "visited": 1,
+        "disjoint": 1,
+        "illegal": 0,
+        "maxDepth": 9
+      },
+      "11211/12121": {
+        "visited": 1,
+        "disjoint": 1,
+        "illegal": 0,
+        "maxDepth": 10
+      }
+    }
+  },
+  {
+    "window": [
+      "4.3102414964513189",
+      "4.3103113033201622"
+    ],
+    "checks": {
+      "11211/12113": {
+        "visited": 1,
+        "disjoint": 1,
+        "illegal": 0,
+        "maxDepth": 10
+      },
+      "11211/12112": {
+        "visited": 1,
+        "disjoint": 1,
+        "illegal": 0,
+        "maxDepth": 10
+      },
+      "11211/1211111": {
+        "visited": 1,
+        "disjoint": 1,
+        "illegal": 0,
+        "maxDepth": 12
+      },
+      "1231/11112": {
+        "visited": 4,
+        "disjoint": 3,
+        "illegal": 0,
+        "maxDepth": 10
+      },
+      "1233/11112": {
+        "visited": 34,
+        "disjoint": 23,
+        "illegal": 0,
+        "maxDepth": 14
+      },
+      "11211/12121": {
+        "visited": 10,
+        "disjoint": 7,
+        "illegal": 0,
+        "maxDepth": 13
+      }
+    }
+  },
+  {
+    "window": [
+      "4.3104142133752045",
+      "4.3104171794597186"
+    ],
+    "checks": {
+      "11211/12113": {
+        "visited": 1,
+        "disjoint": 1,
+        "illegal": 0,
+        "maxDepth": 10
+      },
+      "11211/12112": {
+        "visited": 1,
+        "disjoint": 1,
+        "illegal": 0,
+        "maxDepth": 10
+      },
+      "11211/1211111": {
+        "visited": 1,
+        "disjoint": 1,
+        "illegal": 0,
+        "maxDepth": 12
+      },
+      "1231/11112": {
+        "visited": 4,
+        "disjoint": 3,
+        "illegal": 0,
+        "maxDepth": 10
+      },
+      "1233/11112": {
+        "visited": 88,
+        "disjoint": 56,
+        "illegal": 3,
+        "maxDepth": 19
+      },
+      "11211/12121": {
+        "visited": 13,
+        "disjoint": 9,
+        "illegal": 0,
+        "maxDepth": 14
+      }
+    }
+  }
+]

@@ -82,18 +82,31 @@ def leaves(root):
         else:q.extend((u,v+(d,)) for d in lg.digits)
     return r,j
 
-x,y=[],[]
-for root in ROOTS:
-    a,b=leaves(root);x.extend(a);y.extend(b)
-left=max(x,key=lambda p:bracket(p[0])[0])
-right=min(y,key=lambda p:bracket(p[0])[1])
-assert all(p[0]==left[0] or bracket(p[0])[1]<bracket(left[0])[0] for p in x)
-assert all(p[0]==right[0] or bracket(p[0])[0]>bracket(right[0])[1] for p in y)
-assert bracket(left[0])[1]<A<B<bracket(right[0])[0]
 def display(a):
     lo,hi=bracket(a[0]); u=10**24
     def fmt(p):
         q=int(p*u);return f'{q//u}.{q%u:024d}'
     return dict(radical=[str(a[0][0]),[[d,str(c)] for d,c in a[0][1]]],
                 display_truncated=fmt(lo),witness=a[1])
-print(json.dumps(dict(leaves=[len(x),len(y)],left=display(left),right=display(right)),indent=2))
+
+def solve(lo,hi):
+    global A,B
+    A,B=F(lo),F(hi)
+    x,y=[],[]
+    for root in ROOTS:
+        a,b=leaves(root);x.extend(a);y.extend(b)
+    left=max(x,key=lambda p:bracket(p[0])[0])
+    right=min(y,key=lambda p:bracket(p[0])[1])
+    assert all(p[0]==left[0] or bracket(p[0])[1]<bracket(left[0])[0] for p in x)
+    assert all(p[0]==right[0] or bracket(p[0])[0]>bracket(right[0])[1] for p in y)
+    assert bracket(left[0])[1]<A<B<bracket(right[0])[0]
+
+    return dict(window=[lo,hi],leaves=[len(x),len(y)],left=display(left),right=display(right))
+
+if __name__=='__main__':
+    if len(sys.argv)>1:
+        print(json.dumps([solve(*win) for win in json.load(open(sys.argv[1]))],indent=2))
+    else:
+        data=solve("4.300010","4.3000118")
+        del data["window"]
+        print(json.dumps(data,indent=2))
