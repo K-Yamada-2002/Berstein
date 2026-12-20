@@ -637,3 +637,7 @@ mix に `211312111` とその反転を加え、普通位置の最大値を $(133
 ### 親子の中央部分を入れ子にした分岐と、中央を離れる時期
 
 2026-12-21。cp35 の各円筒で同じ割合の中央部分を保持すると、親子の保持部分の幅の比は元の幅の比に等しい。これを使って分岐と全段の高さ制限を同時に保証した。左右合計 6 桁・実幅比 2 倍以内で、上記の 284 個の各開区間に無限経路が届く最小半幅は、最初の 3 手を中央に固定した場合 0.150274244050、2 手なら 0.04265231（各表示桁の刻み）。各区間内の実現集合の次元下界は順に $11/16$、$25/64$。小区間全体の無限被覆は未決。[証明と範囲](../research/2026-12-21-transfer/closure/excursions/retention/README.md)・[入口の検査](../research/2026-12-21-transfer/closure/excursions/retention/threshold.py)・[分岐](../research/2026-12-21-transfer/closure/excursions/retention/stay.cpp)・[有限被覆](../research/2026-12-21-transfer/closure/excursions/retention/cover.py)。
+
+### 同じ終端語に対する手の切り直しと中央離脱の頻度
+
+2026-12-21。cp35 の通常状態で左右合計 6 桁以内、実幅比 2 倍以内とする。終端の語対を固定して、各手を先頭から辞書順に長くする。次の手の一部を前の手に移しても高さと比の条件が保たれる場合を除き、子の幅比区分を追跡した。毎手中央 $[0.474,0.526]$ に戻る高さは Hausdorff 次元 $1999/2000$ 以下。中央を離れる下極限頻度が $1/100000$ 未満で済む高さも $9999/10000$ 以下。高さの格子を任意に細かくしても両者の長さはゼロである。一方、従来の入口の中で毎手中央へ戻る集合と、284 個の各開区間でやがて毎手中央に戻る集合は、ともに次元が $11/32$ 以上ある。離脱を自由に許す閉被覆は未決。[証明](../research/2026-12-21-transfer/closure/excursions/retention/overlap/README.md)・[上界の検査](../research/2026-12-21-transfer/closure/excursions/retention/overlap/ratio.cpp)・[上下界の再現](../research/2026-12-21-transfer/closure/excursions/retention/overlap/verify.py)。
