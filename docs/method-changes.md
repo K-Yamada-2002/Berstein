@@ -641,3 +641,7 @@ mix に `211312111` とその反転を加え、普通位置の最大値を $(133
 ### 同じ終端語に対する手の切り直しと中央離脱の頻度
 
 2026-12-21。cp35 の通常状態で左右合計 6 桁以内、実幅比 2 倍以内とする。終端の語対を固定して、各手を先頭から辞書順に長くする。次の手の一部を前の手に移しても高さと比の条件が保たれる場合を除き、子の幅比区分を追跡した。毎手中央 $[0.474,0.526]$ に戻る高さは Hausdorff 次元 $1999/2000$ 以下。中央を離れる下極限頻度が $1/100000$ 未満で済む高さも $9999/10000$ 以下。高さの格子を任意に細かくしても両者の長さはゼロである。一方、従来の入口の中で毎手中央へ戻る集合と、284 個の各開区間でやがて毎手中央に戻る集合は、ともに次元が $11/32$ 以上ある。離脱を自由に許す閉被覆は未決。[証明](../research/2026-12-21-transfer/closure/excursions/retention/overlap/README.md)・[上界の検査](../research/2026-12-21-transfer/closure/excursions/retention/overlap/ratio.cpp)・[上下界の再現](../research/2026-12-21-transfer/closure/excursions/retention/overlap/verify.py)。
+
+### 高さの成分を追跡する手の切り直しと 3 周期の排除
+
+2026-12-21。cp35、各手合計 6 桁以内、実幅比 2 倍以内。子の右端から保持しない幅を引き、左右交換後の反転に応じて高さの成分番号を更新する。半幅 0.045 に留まる高さの次元は $1997/2000$ 以下。半幅 0.06 を中心からの距離 0.020 と 0.045 で分けた。3 帯をそろえる互いに重ならない部分の本数と、連続 3 時刻に同じ帯が重複する回数の下極限頻度が、それぞれ $1/30000$、$1/1000$ を下回る経路の高さは、どちらも次元 $9999/10000$ 以下。284 個の各開区間で 19 手のブロックごとに中央の連続 2 回と残り 2 帯を訪れる集合の次元は $9/16$ 以上。半幅 0.06 の区間被覆は未決。[証明と範囲](../research/2026-12-21-transfer/closure/excursions/retention/overlap/split/README.md)・[上界](../research/2026-12-21-transfer/closure/excursions/retention/overlap/split/omit.cpp)・[分岐](../research/2026-12-21-transfer/closure/excursions/retention/overlap/split/visit.cpp)・[再現](../research/2026-12-21-transfer/closure/excursions/retention/overlap/split/verify.py)。
