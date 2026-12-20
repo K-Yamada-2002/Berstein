@@ -633,3 +633,7 @@ mix に `211312111` とその反転を加え、普通位置の最大値を $(133
 ### 中央を 2 手続けて外れる必要性と再帰する高さの次元
 
 2026-12-21。cp35、各手の両側合計 6 桁以内、実幅比 2 倍以内で、中央に 3 回戻る小区間を調べた。4 手目も中央に戻すと外側の囲いに 284 個の隙間が残る。全ての隙間で、4 手目に中央を離れる実際の高さの集合が次元 $29/32$ 以上ある。さらに 4 手目と 5 手目の両方で離脱を要し 6 手目に戻れる例を確認した。状態対ごとに互いに離れた子区間の幅のべき乗和を最大化し、38 手ごとに中央と外側の両方を訪問させた。共通区間の存在は未決。[証明](../research/2026-12-21-transfer/closure/excursions/README.md)・[入口](../research/2026-12-21-transfer/closure/excursions/replay.py)・[分岐検査](../research/2026-12-21-transfer/closure/excursions/branch.cpp)。
+
+### 親子の中央部分を入れ子にした分岐と、中央を離れる時期
+
+2026-12-21。cp35 の各円筒で同じ割合の中央部分を保持すると、親子の保持部分の幅の比は元の幅の比に等しい。これを使って分岐と全段の高さ制限を同時に保証した。左右合計 6 桁・実幅比 2 倍以内で、上記の 284 個の各開区間に無限経路が届く最小半幅は、最初の 3 手を中央に固定した場合 0.150274244050、2 手なら 0.04265231（各表示桁の刻み）。各区間内の実現集合の次元下界は順に $11/16$、$25/64$。小区間全体の無限被覆は未決。[証明と範囲](../research/2026-12-21-transfer/closure/excursions/retention/README.md)・[入口の検査](../research/2026-12-21-transfer/closure/excursions/retention/threshold.py)・[分岐](../research/2026-12-21-transfer/closure/excursions/retention/stay.cpp)・[有限被覆](../research/2026-12-21-transfer/closure/excursions/retention/cover.py)。
