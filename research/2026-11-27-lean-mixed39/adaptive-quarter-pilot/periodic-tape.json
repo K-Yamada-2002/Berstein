@@ -1,0 +1,18 @@
+{
+  "hazel_center_box": [
+    "65782071294439971733/15255936968243680676",
+    "44745541598716100729/10377222072933359490"
+  ],
+  "hazel_noncentral_windows": 74,
+  "good_center_box": [
+    "2875842099604721/657547018039602",
+    "7919572754485373/1810770991069085"
+  ],
+  "good_noncentral_windows": 68,
+  "bad_near_windows_passing": 63,
+  "bad_far_windows_checked": 65,
+  "bad_far_failing_positions": [
+    55
+  ],
+  "bad_far_lower": "586971273/129092113"
+}

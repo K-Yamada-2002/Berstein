@@ -184,3 +184,10 @@ See [more-rows.md](more-rows.md) for the two-way forbidden-word binding,
 nonempty g517 equal-anchor step, g175 spine admission, and conditional
 actual cylinder contraction. The full repeated table and spectral
 conclusion are not covered yet.
+
+## Dec 20: independent periodic tails and a Hazel witness
+
+[All-position periodic tape replay](periodic-tape.md) checks one phase
+cycle per side, proves rejection of a high mark outside the central
+strip, and proves that the exact Hazel background is a Markov value.
+This checks one witness, not the Hazel table or any new interval.
