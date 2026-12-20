@@ -1,0 +1,38 @@
+{
+  "name": "bud",
+  "lower": "4.377195833022159576",
+  "upper": "4.52",
+  "algebraic": [
+    0,
+    6,
+    1495,
+    53
+  ],
+  "initial_upper": "4.37739",
+  "initial_count": 1,
+  "closure": {
+    "cells": 7200,
+    "intervals": 14939,
+    "atoms": 224217,
+    "boxes": 22226,
+    "nodes": 780059,
+    "donors": 503736,
+    "max_depth": 12,
+    "failures": 0
+  },
+  "rows_sha256": "cfb543cb728aacae1c6bda499b8ee18ee99cd20d0711a572f31bee4376d909dc",
+  "pairs_sha256": "0614d5ab8dc3c5b81bff3f62f755ffac0bb79af718821065c25d70b2592321b0",
+  "continuation": {
+    "count": 197,
+    "distinct": 196,
+    "radius": 24,
+    "near_positions_per_check": 9456,
+    "visits": [
+      86603,
+      86810
+    ],
+    "entry_sha256": "c8ca35d91489d2c1fc3840abef9ce87dfb24413e8c8be6ba4690d9ff7414e460",
+    "min_overlap_and_advance": "0.000000062530025463180246",
+    "last_bound": "4.520044277528237109875386"
+  }
+}

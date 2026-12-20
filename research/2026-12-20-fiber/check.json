@@ -1,0 +1,79 @@
+{
+  "fiber": {
+    "chart": {
+      "rules": 39,
+      "chart": 1210,
+      "live": 936,
+      "edges": 1392,
+      "max_coeff": 30
+    },
+    "local": {
+      "bulk_windows_per_side": 1605,
+      "accepted": 202,
+      "rejected": 4,
+      "unknown": 0
+    },
+    "escape": {
+      "ban_margin": "8344459/652091608110",
+      "missing": 1544,
+      "boxes": 4862,
+      "max_digits": 21,
+      "residual": "7046434/6054266551745"
+    },
+    "splice": {
+      "rejected_margin": "471636849/465203573950",
+      "joins": 40804,
+      "risky": 0,
+      "splice_radius": "869/1000000"
+    },
+    "max_run": [
+      2,
+      2
+    ],
+    "projection": {
+      "subsets": 878,
+      "max_size": 4,
+      "classes": 179,
+      "binary14": 113,
+      "max_to_binary": 10,
+      "core": 144,
+      "outside": 35,
+      "core_edges": 199
+    },
+    "loops": {
+      "211221222112": 23990400,
+      "212331222112": 171662400
+    },
+    "lower": {
+      "bound": "24449384479379/100000000000000",
+      "worst_vertex": 128,
+      "minimum_margin_times_10_22": 7797071
+    },
+    "upper": {
+      "bound": "1222469223969/5000000000000",
+      "worst_vertex": 63,
+      "minimum_margin_times_10_22": 2186475
+    },
+    "hole_exponent_upper": "3777530776031/2555061552062"
+  },
+  "bin4": {
+    "words": [
+      "12221",
+      "1221122",
+      "122111112",
+      "122111212"
+    ],
+    "states": 13,
+    "lower": {
+      "bound": "14333466819377/100000000000000",
+      "worst_vertex": 12,
+      "minimum_margin_times_10_22": 2349384
+    },
+    "upper": {
+      "bound": "7166733409689/50000000000000",
+      "worst_vertex": 7,
+      "minimum_margin_times_10_22": 7787174
+    },
+    "hole_exponent_upper": "42833266590311/35666533180622"
+  }
+}

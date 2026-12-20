@@ -1,0 +1,38 @@
+{
+  "name": "petal",
+  "lower": "4.377195833022159576",
+  "upper": "4.52",
+  "algebraic": [
+    0,
+    6,
+    1495,
+    53
+  ],
+  "initial_upper": "4.37739",
+  "initial_count": 1,
+  "closure": {
+    "cells": 6400,
+    "intervals": 14117,
+    "atoms": 197370,
+    "boxes": 22426,
+    "nodes": 1362045,
+    "donors": 872794,
+    "max_depth": 12,
+    "failures": 0
+  },
+  "rows_sha256": "34457006cd9da583b699760f794e1d7201e693af33856e0fc6968ad9935f9e66",
+  "pairs_sha256": "ae9299965d089e3b0beed5782a58ec9e27a8c1c870b8f4bf2a6547d5a51ba911",
+  "continuation": {
+    "count": 197,
+    "distinct": 196,
+    "radius": 24,
+    "near_positions_per_check": 9456,
+    "visits": [
+      87726,
+      87903
+    ],
+    "entry_sha256": "fe60362bcb525ae3cb6cc76fe48ab720d9590e3463ad7899a8e56d071125be2f",
+    "min_overlap_and_advance": "0.000000142897224561083111",
+    "last_bound": "4.520044277528237109875386"
+  }
+}

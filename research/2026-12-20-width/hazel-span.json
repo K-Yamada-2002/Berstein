@@ -1,0 +1,38 @@
+{
+  "name": "hazel",
+  "lower": "4.311899782449943136",
+  "upper": "4.52",
+  "algebraic": [
+    13369,
+    -452,
+    10,
+    2769
+  ],
+  "initial_upper": "4.31576",
+  "initial_count": 3,
+  "closure": {
+    "cells": 1478232,
+    "intervals": 9517118,
+    "atoms": 268541842,
+    "boxes": 6668284,
+    "nodes": 617323516,
+    "donors": 1894203058,
+    "max_depth": 13,
+    "failures": 0
+  },
+  "rows_sha256": "97828b0f11b1209d6d0a7ffa5136442d3b136cfb56a0014da17242367651b3f0",
+  "pairs_sha256": "5404a6944202e9cde39a287b6f410bff83246b3df33a4ea75d4f0657a993a42b",
+  "continuation": {
+    "count": 807,
+    "distinct": 792,
+    "radius": 24,
+    "near_positions_per_check": 38736,
+    "visits": [
+      333046,
+      351323
+    ],
+    "entry_sha256": "6765e41b60bb88eb7519ab1a4e4f5cfd809260c82715637c2b0f2b7448a72306",
+    "min_overlap_and_advance": "0.000000000942652102935377",
+    "last_bound": "4.520057951421112828345815"
+  }
+}

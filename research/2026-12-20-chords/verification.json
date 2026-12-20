@@ -1,0 +1,82 @@
+{
+  "plum": {
+    "lower": "4.377195833022159576",
+    "initial_upper": "4.377415",
+    "upper": "4.52",
+    "algebraic": [
+      0,
+      6,
+      1495,
+      53
+    ],
+    "bans": [
+      "1313",
+      "3131",
+      "21312"
+    ],
+    "states": 13,
+    "chart_sha256": "1c1de1e1d9383ee6ca17c2063aa032e409c09ba9f330e10e327238afc0198947",
+    "rows_sha256": "6ce4e2b4c3d442a89aa7da56a7e52ec382f184f6176db599369adbb41758a0fd",
+    "closure": {
+      "cells": 35828,
+      "intervals": 111426,
+      "boxes": 632307,
+      "nodes": 22081511,
+      "donors": 38482994,
+      "retries": 277784,
+      "max_level": 14,
+      "failures": 0
+    },
+    "entries": [
+      {
+        "pair": [
+          "1111321",
+          "13321"
+        ],
+        "cell": 17888,
+        "bin": -26,
+        "run": [
+          [
+            1,
+            1
+          ],
+          [
+            383,
+            383
+          ]
+        ],
+        "guaranteed": [
+          "4.3771903984195145281258175975637",
+          "4.3774198646976599348944293856141"
+        ]
+      }
+    ],
+    "guards": [
+      {
+        "root": "1111321/13321",
+        "near": 14,
+        "ordinary": 66,
+        "finite_radius": 24,
+        "visits": [
+          184,
+          182
+        ],
+        "joins": 121
+      }
+    ],
+    "pairs_sha256": "0a42dc6065bac1e6308ffc210094d40fb604800e101a735484061152ce45d035",
+    "continuation": {
+      "count": 172,
+      "distinct": 172,
+      "radius": 24,
+      "near_positions_per_check": 8256,
+      "visits": [
+        73477,
+        73499
+      ],
+      "entry_sha256": "671d22e7c3f2cde18438c7f70b57ce5e4c718eff6abe9ad97c6a605842318a61",
+      "min_overlap_and_advance": "0.000000490943936666610833",
+      "last_bound": "4.520058562100059272074679"
+    }
+  }
+}

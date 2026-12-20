@@ -1,0 +1,61 @@
+{
+  "bud": {
+    "lower": "4.377195833022159576",
+    "upper": "4.37739",
+    "algebraic": [
+      0,
+      6,
+      1495,
+      53
+    ],
+    "bans": [
+      "1313",
+      "3131",
+      "21312"
+    ],
+    "states": 15,
+    "chart_sha256": "4484f60cd7d2f8dc9247668c0a6ac3cf57d5eb5d10d6aec2d8170bb33d1c963b",
+    "rows_sha256": "cfb543cb728aacae1c6bda499b8ee18ee99cd20d0711a572f31bee4376d909dc",
+    "closure": {
+      "cells": 7200,
+      "intervals": 14939,
+      "atoms": 224217,
+      "boxes": 22226,
+      "nodes": 780059,
+      "donors": 503736,
+      "max_depth": 12,
+      "failures": 0
+    },
+    "entries": [
+      {
+        "pair": [
+          "111132",
+          "13321"
+        ],
+        "cell": 1593,
+        "bin": -7,
+        "run": [
+          2,
+          33
+        ],
+        "guaranteed": [
+          "4.3770837540144373313795572035562",
+          "4.3773907528493030316270861694811"
+        ]
+      }
+    ],
+    "guards": [
+      {
+        "root": "111132/13321",
+        "near": 14,
+        "ordinary": 66,
+        "finite_radius": 24,
+        "visits": [
+          184,
+          182
+        ],
+        "joins": 121
+      }
+    ]
+  }
+}

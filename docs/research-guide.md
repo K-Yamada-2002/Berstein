@@ -1,5 +1,33 @@
 # Research guide and provenance
 
+## Recorded interval
+
+The connected interval within the target has a certified lower reach of
+[4.311899782449943136](../research/2026-12-20-width/README.md) in both the Lagrange and Markov spectra.
+The component endpoint remains open. A [single local certificate](../research/2026-12-20-width/span.md)
+now covers the full range from 4.311899782449943136 to 4.52. On overlaps, the
+green bar takes precedence. The original upstream record remains listed below.
+
+The 18-place registry rounds inward. The [bounded departure proof](../research/2026-12-20-width/departure.md)
+gives the stronger inclusion $[B-2\cdot 10^{-40},4.52005]\subset L_3\cap M_3$
+for $B=(13369-452\sqrt{10})/2769$, with a uniform margin at all noncentral positions.
+[Level sets with prescribed left and right limsups](../research/2026-12-20-levels/README.md)
+are treated separately.
+
+### Right of 4.52
+
+![The verified interval from 4.52 to the exact endpoint α, then two open gaps shown on separate linear zoom levels. Gray regions are not classified by this figure.](right-end.svg)
+
+The two gaps are maximal in both the Lagrange and Markov spectra. See the
+[exact endpoints and proofs](../research/2026-11-23-right-of-452/README.md).
+Regenerate the figure with `python3 scripts/render_right_end.py`.
+
+### Below 4.1
+
+[Exact endpoints of a maximal gap just above 4.0805](../research/2026-11-30-gap-4080500/README.md), outside Berstein’s target interval.
+
+[Five more maximal gaps near 4.0805–4.0806, with exact endpoints](../research/2026-12-09-gap-40806-five/README.md).
+
 ## Initial interval record
 
 The initial record is **[4.51104888, 4.52] ⊂ M**, with forbidden words **{31313, 13131}**. It lies at the **right-hand end** of the target interval [4.1, 4.52].

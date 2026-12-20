@@ -1,0 +1,147 @@
+{
+  "strategy": {
+    "active": {
+      "17": 3,
+      "30": 1,
+      "32": 3,
+      "33": 2,
+      "36": 3,
+      "41": 3
+    },
+    "weighted": 1,
+    "rows": 422352,
+    "atoms": 76932800,
+    "layers": [
+      {
+        "layer": 1,
+        "digits": 4,
+        "boxes": 422352,
+        "missing": 4267991,
+        "incomplete": 418022
+      },
+      {
+        "layer": 2,
+        "digits": 5,
+        "boxes": 418022,
+        "missing": 1700536,
+        "incomplete": 395255
+      },
+      {
+        "layer": 3,
+        "digits": 6,
+        "boxes": 1227734,
+        "missing": 773837,
+        "incomplete": 332527
+      },
+      {
+        "layer": 4,
+        "digits": 7,
+        "boxes": 1994067,
+        "missing": 387568,
+        "incomplete": 231006
+      },
+      {
+        "layer": 5,
+        "digits": 8,
+        "boxes": 2533061,
+        "missing": 194078,
+        "incomplete": 136067
+      },
+      {
+        "layer": 6,
+        "digits": 8,
+        "boxes": 3321030,
+        "missing": 79820,
+        "incomplete": 65049
+      },
+      {
+        "layer": 7,
+        "digits": 8,
+        "boxes": 2651492,
+        "missing": 27103,
+        "incomplete": 25172
+      },
+      {
+        "layer": 8,
+        "digits": 8,
+        "boxes": 538559,
+        "missing": 9399,
+        "incomplete": 9077
+      },
+      {
+        "layer": 9,
+        "digits": 8,
+        "boxes": 128736,
+        "missing": 2918,
+        "incomplete": 2855
+      },
+      {
+        "layer": 10,
+        "digits": 8,
+        "boxes": 38952,
+        "missing": 834,
+        "incomplete": 825
+      },
+      {
+        "layer": 11,
+        "digits": 8,
+        "boxes": 20524,
+        "missing": 363,
+        "incomplete": 361
+      },
+      {
+        "layer": 12,
+        "digits": 8,
+        "boxes": 3712,
+        "missing": 98,
+        "incomplete": 97
+      },
+      {
+        "layer": 13,
+        "digits": 8,
+        "boxes": 1296,
+        "missing": 14,
+        "incomplete": 13
+      },
+      {
+        "layer": 14,
+        "digits": 8,
+        "boxes": 363,
+        "missing": 2,
+        "incomplete": 2
+      },
+      {
+        "layer": 15,
+        "digits": 8,
+        "boxes": 2,
+        "missing": 0,
+        "incomplete": 0
+      }
+    ]
+  },
+  "bounds": {
+    "turn_budget": 32,
+    "total_budget": 72,
+    "matched": 44,
+    "entry_suffix": 3,
+    "arm": 49,
+    "after_two": 43,
+    "from_23": 44
+  },
+  "loss": {
+    "roots": 3,
+    "joins": 1369,
+    "pad": 2,
+    "between_marks": 49,
+    "common_prefix": 48,
+    "epsilon_power": 40
+  },
+  "extension": {
+    "count": 807,
+    "max_prefix": 13,
+    "visits": 333046,
+    "margin": "1/1000000000000",
+    "top": "4.52005",
+    "last_bound": "4.520057951421112828345815"
+  }
+}

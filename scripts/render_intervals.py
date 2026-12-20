@@ -89,7 +89,9 @@ def render(data):
             p=x(tick)
             parts.append(f'<line x1="{p:.3f}" y1="140" x2="{p:.3f}" y2="164" stroke="#56687c"/>')
             text(f'{p-17:.3f}',190,f'{float(tick):g}',16)
-    for row in rows:
+    # A verified inclusion can cover a prior upstream-only segment.
+    # Keep the full provenance list below in its usual endpoint order.
+    for row in sorted(rows, key=lambda r: r['status']=='verified'):
         a,b=map(number,(row['lower'],row['upper']))
         color=STATUSES[row['status']]
         parts.append(f'<line x1="{x(a):.6f}" y1="150" x2="{x(b):.6f}" y2="150" stroke="{color}" stroke-width="12"><title>{escape(row["id"])}</title></line>')

@@ -1,0 +1,38 @@
+{
+  "name": "petal",
+  "bans": [
+    "1313",
+    "3131",
+    "21312"
+  ],
+  "width": 8,
+  "grid": 36,
+  "scale": "0.75",
+  "ratio_parts": 48,
+  "shape_parts": 16,
+  "depth": 5,
+  "lower": "4.377195833022159576",
+  "upper": "4.37739",
+  "roots": [
+    [
+      "111132",
+      "13321"
+    ]
+  ],
+  "stems": [
+    "11131213",
+    "1213"
+  ],
+  "period": "11131213",
+  "radius": 7,
+  "guard_radius": 24,
+  "sha256": "6c117bf4e233ac53f2cb1864948364f5a309609be20f4d995aa2c615edc57cd7",
+  "algebraic": [
+    0,
+    6,
+    1495,
+    53
+  ],
+  "memory": 1,
+  "group": "23+12"
+}

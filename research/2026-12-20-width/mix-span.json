@@ -1,0 +1,40 @@
+{
+  "name": "mix",
+  "lower": "4.315759351607904953",
+  "upper": "4.52",
+  "algebraic": [
+    1041,
+    -28,
+    10,
+    -13,
+    165,
+    182
+  ],
+  "initial_upper": "4.32273",
+  "initial_count": 4,
+  "closure": {
+    "cells": 659456,
+    "intervals": 3773155,
+    "atoms": 90785841,
+    "boxes": 3534742,
+    "nodes": 214121729,
+    "donors": 649560356,
+    "max_depth": 13,
+    "failures": 0
+  },
+  "rows_sha256": "5262ff9ed34141f62fc6661629c7da2b32bfc3ae5d7110d9bf6cbd6df1b46e38",
+  "pairs_sha256": "266ce2a5f4c6a77ba6d9f0730689457a696ba1a629936472e7d257a42256c301",
+  "continuation": {
+    "count": 774,
+    "distinct": 765,
+    "radius": 24,
+    "near_positions_per_check": 37152,
+    "visits": [
+      318108,
+      334553
+    ],
+    "entry_sha256": "f963016078ae055d9b295a6da843be3b97ecc545bddb501278f423f34a60fc9e",
+    "min_overlap_and_advance": "0.000000000012350920388965",
+    "last_bound": "4.520057951421112828345815"
+  }
+}

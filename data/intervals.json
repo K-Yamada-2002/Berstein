@@ -1267,6 +1267,228 @@
         "date": "2026-12-15",
         "code_commit": "a3e21eb85c9bdf6e3bdbe7406a6e0672faff0d5f"
       }
+    },
+    {
+      "id": "width-nine-20261220",
+      "lower": "4.342383107517043346",
+      "upper": "4.3438983",
+      "date": "2026-12-20",
+      "date_kind": "verification",
+      "status": "verified",
+      "forbidden_words": [
+        "1113121",
+        "1213111",
+        "1313",
+        "211131223",
+        "21312",
+        "22131113",
+        "31113122",
+        "3131",
+        "322131112"
+      ],
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/2bfbde2dcc6c2e468dbf0c20985fea71f47963c3/research/2026-12-20-width/README.md",
+      "source_commit": "2bfbde2dcc6c2e468dbf0c20985fea71f47963c3",
+      "proof_path": "research/2026-12-20-width/README.md",
+      "notes": "Both ternary spectra. Inward rounding of (60915331871890-780831572*sqrt(10))/14027519257849. Physical hull-width closure on 546,840 nonempty cells, 2 entries, periodic noncentral bound and 2,025 joins.",
+      "verification": {
+        "report_path": "research/2026-12-20-width/verification.json",
+        "command": "python3 -B -S research/2026-12-20-width/verify.py nine",
+        "date": "2026-12-20",
+        "code_commit": "2bfbde2dcc6c2e468dbf0c20985fea71f47963c3"
+      }
+    },
+    {
+      "id": "width-short-20261220",
+      "lower": "4.338752988693660750",
+      "upper": "4.3437",
+      "date": "2026-12-20",
+      "date_kind": "verification",
+      "status": "verified",
+      "forbidden_words": [
+        "1113121",
+        "1213111",
+        "1313",
+        "21113122",
+        "21312",
+        "22131112",
+        "22131113",
+        "31113122",
+        "3131"
+      ],
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/2bfbde2dcc6c2e468dbf0c20985fea71f47963c3/research/2026-12-20-width/README.md",
+      "source_commit": "2bfbde2dcc6c2e468dbf0c20985fea71f47963c3",
+      "proof_path": "research/2026-12-20-width/README.md",
+      "notes": "Both ternary spectra. Inward rounding of (11412006-30325*sqrt(10))/2608148. Physical hull-width closure on 334,800 nonempty cells, 2 entries, periodic noncentral bound and 1,369 joins.",
+      "verification": {
+        "report_path": "research/2026-12-20-width/verification.json",
+        "command": "python3 -B -S research/2026-12-20-width/verify.py short",
+        "date": "2026-12-20",
+        "code_commit": "2bfbde2dcc6c2e468dbf0c20985fea71f47963c3"
+      }
+    },
+    {
+      "id": "width-trim-20261220",
+      "lower": "4.330825728519732045",
+      "upper": "4.33876",
+      "date": "2026-12-20",
+      "date_kind": "verification",
+      "status": "verified",
+      "forbidden_words": [
+        "1113121",
+        "1213111",
+        "1313",
+        "2111312",
+        "2131112",
+        "2131113",
+        "21312",
+        "3111312",
+        "3131"
+      ],
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/2bfbde2dcc6c2e468dbf0c20985fea71f47963c3/research/2026-12-20-width/README.md",
+      "source_commit": "2bfbde2dcc6c2e468dbf0c20985fea71f47963c3",
+      "proof_path": "research/2026-12-20-width/README.md",
+      "notes": "Both ternary spectra. Inward rounding of (16810-821*sqrt(10))/3282. Physical hull-width closure on 310,960 nonempty cells, 3 entries, periodic noncentral bound and 961 joins.",
+      "verification": {
+        "report_path": "research/2026-12-20-width/verification.json",
+        "command": "python3 -B -S research/2026-12-20-width/verify.py trim",
+        "date": "2026-12-20",
+        "code_commit": "2bfbde2dcc6c2e468dbf0c20985fea71f47963c3"
+      }
+    },
+    {
+      "id": "width-five-20261220",
+      "lower": "4.326019289446612320",
+      "upper": "4.33086",
+      "date": "2026-12-20",
+      "date_kind": "verification",
+      "status": "verified",
+      "forbidden_words": [
+        "1313",
+        "3131",
+        "21312",
+        "111312",
+        "213111"
+      ],
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/c89535c18bd418cc895e521a2129999797634c37/research/2026-12-20-width/README.md",
+      "source_commit": "c89535c18bd418cc895e521a2129999797634c37",
+      "proof_path": "research/2026-12-20-width/README.md",
+      "notes": "Both ternary spectra. Inward rounding of (23092-740*sqrt(10))/4797. Physical hull-width closure on 316,800 nonempty cells, 4 entries, periodic noncentral bound and 256 joins.",
+      "verification": {
+        "report_path": "research/2026-12-20-width/verification.json",
+        "command": "python3 -B -S research/2026-12-20-width/verify.py five",
+        "date": "2026-12-20",
+        "code_commit": "c89535c18bd418cc895e521a2129999797634c37"
+      }
+    },
+    {
+      "id": "width-spur-20261220",
+      "lower": "4.322724241060530742",
+      "upper": "4.32603",
+      "date": "2026-12-20",
+      "date_kind": "verification",
+      "status": "verified",
+      "forbidden_words": [
+        "111312",
+        "1313",
+        "21131213",
+        "213111",
+        "21312",
+        "31213112",
+        "3131"
+      ],
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/485d3cccd7c086936732534c52209df50a81f1b0/research/2026-12-20-width/README.md",
+      "source_commit": "485d3cccd7c086936732534c52209df50a81f1b0",
+      "proof_path": "research/2026-12-20-width/README.md",
+      "notes": "Both ternary spectra. Inward rounding of (2094085-67001*sqrt(10))/435422. Physical hull-width closure on 598,016 nonempty cells, 3 entries, periodic noncentral bound and 676 joins.",
+      "verification": {
+        "report_path": "research/2026-12-20-width/verification.json",
+        "command": "python3 -B -S research/2026-12-20-width/verify.py spur",
+        "date": "2026-12-20",
+        "code_commit": "485d3cccd7c086936732534c52209df50a81f1b0"
+      }
+    },
+    {
+      "id": "width-mix-20261220",
+      "lower": "4.315759351607904953",
+      "upper": "4.52",
+      "date": "2026-12-20",
+      "date_kind": "verification",
+      "status": "verified",
+      "forbidden_words": [
+        "111312",
+        "1313",
+        "21131212",
+        "21131213",
+        "21213112",
+        "213111",
+        "21312",
+        "31213112",
+        "3131"
+      ],
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/32027aad932a39bef0e5b5ee35372cd89aa51776/research/2026-12-20-width/span.md",
+      "source_commit": "32027aad932a39bef0e5b5ee35372cd89aa51776",
+      "proof_path": "research/2026-12-20-width/span.md",
+      "notes": "Both ternary spectra. Inward rounding of (1041-28*sqrt(10)-13*sqrt(165))/182. Physical hull-width closure on 659,456 nonempty cells, 4 initial entries, periodic noncentral bound and 961 joins. Another 774 entries with individual noncentral bounds reach 4.52 directly.",
+      "verification": {
+        "report_path": "research/2026-12-20-width/mix-span.json",
+        "command": "python3 -B -S research/2026-12-20-width/span.py",
+        "date": "2026-12-20",
+        "code_commit": "32027aad932a39bef0e5b5ee35372cd89aa51776"
+      }
+    },
+    {
+      "id": "chords-plum-20261220",
+      "lower": "4.377195833022159576",
+      "upper": "4.52",
+      "date": "2026-12-20",
+      "date_kind": "verification",
+      "status": "verified",
+      "forbidden_words": [
+        "1313",
+        "3131",
+        "21312"
+      ],
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/15e176da20d0fc075db6aee5259617017a8187f2/research/2026-12-20-chords/README.md",
+      "source_commit": "15e176da20d0fc075db6aee5259617017a8187f2",
+      "proof_path": "research/2026-12-20-chords/README.md",
+      "notes": "Both ternary spectra. Inward rounding of 6*sqrt(1495)/53. Moving endpoints on 35,828 cells, one sharp entry, 121 joins and 172 additional entries to 4.52.",
+      "verification": {
+        "report_path": "research/2026-12-20-chords/verification.json",
+        "command": "python3 -B -S research/2026-12-20-chords/check.py",
+        "date": "2026-12-20",
+        "code_commit": "15e176da20d0fc075db6aee5259617017a8187f2"
+      }
+    },
+    {
+      "id": "width-hazel-20261220",
+      "lower": "4.311899782449943136",
+      "upper": "4.31576",
+      "date": "2026-12-20",
+      "date_kind": "verification",
+      "status": "verified",
+      "forbidden_words": [
+        "111213112",
+        "111312",
+        "1313",
+        "211312111",
+        "21131212",
+        "21131213",
+        "21213112",
+        "213111",
+        "21312",
+        "31213112",
+        "3131"
+      ],
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/d599a27dcd1dbb0a082476956c4f9b968ec8ec57/research/2026-12-20-width/README.md",
+      "source_commit": "d599a27dcd1dbb0a082476956c4f9b968ec8ec57",
+      "proof_path": "research/2026-12-20-width/README.md",
+      "notes": "Both ternary spectra. Inward rounding of (13369-452*sqrt(10))/2769. Physical hull-width closure on 1,478,232 nonempty cells, 3 entries, periodic noncentral bound and 1,369 joins.",
+      "verification": {
+        "report_path": "research/2026-12-20-width/verification.json",
+        "command": "python3 -B -S research/2026-12-20-width/verify.py hazel",
+        "date": "2026-12-20",
+        "code_commit": "d599a27dcd1dbb0a082476956c4f9b968ec8ec57"
+      }
     }
   ]
 }
