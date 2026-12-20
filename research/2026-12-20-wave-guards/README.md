@@ -13,3 +13,5 @@ python3 -B -S "$p/wave_physical.py" | diff -u "$p/wave-physical.json" -
 実測69秒、ユーザCPU約69秒。図・台帳は変更しない。
 
 [全6入口の共通ガード](common-guard.md) · [継ぎ目の厳密な排除と別入口の証人](seam-diagnostic/README.md)
+
+[8個の制限付きの穴、追加入口数の下限、候補表と厳密な後続検査](fit-diagnostic/README.md)。新区間は未証明。
