@@ -1,0 +1,13 @@
+{
+  "sha256": "41c30349a49a9335d9e60b69784059ddaf921f04d5431494b61bf641b368d26a",
+  "counts": [
+    6054,
+    130
+  ],
+  "negative": 3036,
+  "binary41": [
+    0,
+    1
+  ],
+  "mutationRejected": true
+}
