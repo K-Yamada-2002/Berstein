@@ -84,6 +84,6 @@ The renderer uses only the Python standard library. Output is deterministic, and
 
 ## Changes and recurring research
 
-Follow [AGENTS.md](../AGENTS.md) for the scope of direct commits, draft PRs and research logging. The root dot manages recurring runs. This repository includes no automatically billed or unbounded GitHub Actions workflow.
+Outside contributions are welcome; see [CONTRIBUTING.md](../CONTRIBUTING.md) for what to submit and how proposals are verified. [AGENTS.md](../AGENTS.md) covers the recurring AI-assisted research workflow, direct commits, draft PRs, and research logging. The scheduled research is run separately from GitHub; opening a PR does not trigger execution of its code.
 
 Upstream is MIT-licensed; [LICENSE](../LICENSE) retains the original text.
