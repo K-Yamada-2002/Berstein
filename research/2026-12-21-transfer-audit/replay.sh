@@ -17,6 +17,7 @@ for name in short13 short17; do
     python3 -B -S "$here/raw_guard.py" "$name" 4.09999 | diff -u "$here/$name-guard.json" -
 done
 python3 -B -S "$here/short-check.py"
+python3 -B -S "$here/compare-short.py" | diff -u "$here/compare-short.json" -
 c++ -std=c++17 -O3 -Wall -Wextra "$here/exact-scale.cpp" -o "$tmp/scale"
 {
     echo 'A B baseline'
