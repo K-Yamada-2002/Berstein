@@ -1,0 +1,24 @@
+{
+  "source_sha256": "1180ad9f864277c10ce69d16c8a9353ccd4d833d78d2850d276d251176862c57",
+  "table_sha256": "cfb543cb728aacae1c6bda499b8ee18ee99cd20d0711a572f31bee4376d909dc",
+  "original": {
+    "cells": 7200,
+    "intervals": 14939,
+    "atoms": 224217,
+    "boxes": 22226,
+    "nodes": 780059,
+    "donors": 503736,
+    "max_depth": 12,
+    "failures": 0
+  },
+  "positive_digits_only": {
+    "cells": 7200,
+    "intervals": 14939,
+    "atoms": 224217,
+    "boxes": 24336,
+    "nodes": 1050604,
+    "donors": 626167,
+    "max_depth": 13,
+    "failures": 0
+  }
+}

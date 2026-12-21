@@ -22,9 +22,10 @@ cp "$here"/Adaptive*.lean "$tmp"
 node "$here/replay-chart.mjs" --check
 python3 -B "$here/audit-window-tape.py" | diff -u "$here/window-tape.json" -
 python3 -B "$here/audit-periodic-tape.py" | diff -u "$here/periodic-tape.json" -
+python3 -B "$here/audit-hazel-sparse.py" | diff -u "$here/hazel-sparse.txt" -
 python3 "$here/refine-grid-sample.py" "$here/AdaptiveSampleData.lean" > "$tmp/AdaptiveGridSample.lean"
 cd "$tmp"
-path=$(printf '%s:' "$cache"/.lake/packages/*/.lake/build/lib/lean)
+path=$(printf '%s:' "$cache"/.lake/packages/*/.lake/build/lib/lean "$cache"/.lake/packages/mathlib/.lake/packages/*/.lake/build/lib/lean)
 export LEAN_PATH=".:${path%:}"
 "$lean" -o Berstein/IntervalArithmetic.olean Berstein/IntervalArithmetic.lean
 "$lean" -o Berstein/FractionalLinear.olean Berstein/FractionalLinear.lean
@@ -34,3 +35,20 @@ export LEAN_PATH=".:${path%:}"
 for name in AdaptiveQuarter AdaptiveSampleData AdaptiveSample AdaptiveTransport AdaptiveTransportData AdaptiveState0 AdaptiveGrid AdaptiveGridSample AdaptiveChart AdaptiveChartLabels AdaptiveTailPrefix AdaptiveDerivative AdaptivePhysicalSample AdaptiveInfiniteTails AdaptiveLiteralPath AdaptiveConcreteRow AdaptiveAnchors AdaptiveRealizedHop AdaptiveMaskData AdaptivePackedMasks AdaptiveGreedy AdaptiveExtrema AdaptiveCylinderExtrema AdaptiveVerifiedRow AdaptiveLanguage AdaptiveLanguageBinding AdaptiveMoreRows AdaptiveProgress AdaptiveLiteralRows AdaptiveLiteralSteps AdaptiveWindowGuard AdaptiveWindowMarkov AdaptiveWindowTape AdaptivePeriodicTape AdaptiveHazelPeriodic; do
   "$lean" -o "$name.olean" "$name.lean"
 done
+
+# Dependencies of the one-sided Perron argument, not of the table replay.
+draft=$(dirname "$here")
+for module in Berstein/CFInvariant Berstein/CFPrefixBounds Berstein/CylinderBound HallRay/ContinuedFraction/Mobius; do
+  git -C "$upstream" show "HEAD:Lean/$module.lean" > "$tmp/$module.lean"
+done
+for name in FiniteGuardTree GuardPad20 GuardSplice20 GuardSpliceRealization20 UnrestrictedTail; do
+  cp "$draft/$name.lean" "$tmp"
+done
+for name in PerronArithmetic PerronClassical; do
+  cp "$draft/lean-r7/$name.lean" "$tmp"
+done
+for name in HallRay/ContinuedFraction/Mobius Berstein/CylinderBound Berstein/CFInvariant Berstein/CFPrefixBounds UnrestrictedTail FiniteGuardTree GuardSplice20 GuardPad20 GuardSpliceRealization20 PerronArithmetic PerronClassical AdaptiveHazelLagrange; do
+  "$lean" -o "$name.olean" "$name.lean"
+done
+
+"$lean" -o AdaptiveWidthProjection.olean AdaptiveWidthProjection.lean

@@ -191,3 +191,14 @@ conclusion are not covered yet.
 cycle per side, proves rejection of a high mark outside the central
 strip, and proves that the exact Hazel background is a Markov value.
 This checks one witness, not the Hazel table or any new interval.
+
+## Dec 21: exact Hazel point in L and a smaller Bud target
+
+[The sparse Hazel witness](hazel-sparse.md) now proves membership in
+the ternary Perron set and in the classical Lagrange spectrum, in
+addition to the previous Markov proof. It is still one point.
+
+[The Bud replay without zero-digit moves](bud-positive-steps.md)
+reduces the next closure task to steps that always grow the total
+number of digits. The Lean corner lemma checks the inward weighted
+projection in isolation, not the fixed table.
