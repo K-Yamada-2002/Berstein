@@ -1,0 +1,21 @@
+Last completed pass before bound or deliberate stop; not a global elimination.
+
+layers-6-8-8-1.log
+36 roots 4 checked 1222531 reached 6579041 pending 0 bad 5179 boxes 16728726 nodes 210277311 donors 279766383
+37 roots 4 checked 1124703 reached 6155474 pending 0 bad 3640 boxes 17884059 nodes 223581511 donors 297293446
+
+slim-7-45-46.log
+13 roots 1 checked 327095 reached 1701043 pending 0 bad 2415 boxes 1638729 nodes 20632619 donors 29596635
+14 roots 1 checked 360072 reached 1925693 pending 0 bad 2237 boxes 2016112 nodes 25220869 donors 36089136
+
+hybrid-200-8-2-1.log
+checked 2000000 rechecked 268480 keys 5614965 watchers 69130201 pending 3883445 removed 87428 live roots 4
+checked 2250000 rechecked 321354 keys 6067926 watchers 79578342 pending 4139289 removed 100333 live roots 4
+
+hybrid-200-8-4-1.log
+checked 1750000 rechecked 145579 keys 6000977 watchers 51512047 pending 4396560 removed 57089 live roots 4
+checked 2000000 rechecked 172079 keys 6608902 watchers 60315434 pending 4780981 removed 65705 live roots 4
+
+greedy-6-4-4-1.log
+19 roots 4 checked 151603 reached 914842 pending 0 bad 926 boxes 2826410 nodes 61305536 donors 4526969
+20 roots 4 checked 252803 reached 1488279 pending 0 bad 1752 boxes 3101495 nodes 66796367 donors 4955683
