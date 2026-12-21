@@ -1,0 +1,47 @@
+{
+  "cp35": {
+    "graph": {
+      "states": 128,
+      "hub": 75,
+      "from_hub": 11,
+      "to_hub": 6
+    },
+    "upper": "4.099988667188838809910956"
+  },
+  "hazel": {
+    "graph": {
+      "states": 35,
+      "hub": 11,
+      "from_hub": 8,
+      "to_hub": 3
+    },
+    "chart_state": 16,
+    "row": 576962,
+    "shape": [
+      450339268264,
+      466006597045,
+      1099511627776
+    ],
+    "band": [
+      25,
+      189,
+      208
+    ],
+    "rows_sha256": "97828b0f11b1209d6d0a7ffa5136442d3b136cfb56a0014da17242367651b3f0"
+  },
+  "returns": {
+    "sha256": "41c30349a49a9335d9e60b69784059ddaf921f04d5431494b61bf641b368d26a",
+    "checked": 6184,
+    "by_composition": [
+      6054,
+      130
+    ],
+    "swapped": 3036,
+    "min_abs_form": "5367096/361",
+    "binary_41": {
+      "composition": 0,
+      "swapped": false,
+      "min_abs_form": "184327916/361"
+    }
+  }
+}
