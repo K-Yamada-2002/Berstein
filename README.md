@@ -1,8 +1,10 @@
 # Berstein
 
-This project uses recurring AI-assisted research to investigate the **Berstein conjecture**: is the whole interval $[4.1, 4.52]$ contained in the Markov spectrum $M$? We look for intervals that can be proved to lie in $M$ (and, when possible, in the Lagrange spectrum $L$), as well as for gaps and exact endpoints.
+This project uses recurring AI-assisted research to investigate the **Berstein conjecture**: $[4.1, 4.52]\subset L$, where $L$ is the Lagrange spectrum. This is the formulation in Berstein’s 1973 paper (p. 77; see [Erazo, Matheus and Moreira, §1](https://arxiv.org/abs/2611.27731)). We study the target interval and its boundaries in both $L$ and the Markov spectrum $M$.
 
-AI agents run scheduled searches for continued-fraction constructions. They propose forbidden words, generate candidate certificates, and record failed as well as successful searches. An output of the search is not a theorem: interval claims require an exact certificate replay and an argument that turns the finite checks into infinite continued fractions. Lean formalization is a separate track.
+The method comes from [verify-freiman-constant](https://github.com/K-Yamada-2002/verify-freiman-constant). The key idea is to prove **closure of a finite table**: each row specifies a band for pairs of continued-fraction cylinders, and bands from legal extensions in the same table must cover it. Exact arithmetic checks these covers. Iterating them constructs infinite tails for every value in the starting bands; the proof also controls the continued-fraction heights at other positions.
+
+AI agents run scheduled searches for forbidden words, starting configurations, and tables that can extend the proved interval. The repository records the resulting proofs and certificates alongside exploratory results.
 
 ## What is proved
 
