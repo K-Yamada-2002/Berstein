@@ -1,0 +1,14 @@
+epoch 1 bad box 90325:1:2:3:32 path 491:1:7:1:46 54957:0:2:2:64 26027:5:1:2:77 55424:0:6:4:21 55991:1:1:7:45
+1 roots 2 checked 6715 reached 31690 pending 0 bad 138 boxes 7623 nodes 181447 donors 265972
+epoch 2 bad box 78658:2:7:5:8 path 491:1:7:0:45 54957:0:2:2:65 26027:5:1:2:78 55424:1:6:4:21 55991:1:1:7:45
+2 roots 2 checked 8218 reached 38970 pending 0 bad 81 boxes 16615 nodes 324455 donors 467527
+epoch 3 bad box 3468:2:0:4:3 path 491:1:7:0:45 54957:0:2:2:65 26027:5:1:2:78 55424:1:6:4:21 55991:1:1:7:45
+3 roots 2 checked 8848 reached 44264 pending 0 bad 30 boxes 25839 nodes 451628 donors 630214
+epoch 4 bad box 75865:5:0:7:94 path 491:1:7:0:45 54957:0:2:2:65 26027:5:1:2:78 55424:1:6:4:21 55991:1:1:7:45
+4 roots 2 checked 9669 reached 51825 pending 0 bad 9 boxes 35647 nodes 566879 donors 766196
+epoch 5 bad box 7480:5:0:0:40 path 490:1:7:7:45 54957:0:2:3:65 26027:5:1:1:78 55424:1:6:4:21 55991:1:1:7:45
+5 roots 2 checked 9852 reached 50770 pending 0 bad 7 boxes 45611 nodes 677613 donors 894913
+epoch 6 bad box 65005:7:5:2:62 path 491:1:7:1:45 54957:0:2:2:65 26027:5:1:2:78 55424:1:6:4:21 55991:1:1:7:45
+6 roots 2 checked 9740 reached 48109 pending 0 bad 2 boxes 55439 nodes 783307 donors 1015773
+7 roots 2 checked 9708 reached 47861 pending 0 bad 0 boxes 65213 nodes 886070 donors 1131749
+finite layers accepted; this is not closure

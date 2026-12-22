@@ -1,0 +1,18 @@
+FAILPATH 65557 92 93 105 107 -407 -405 53 5 
+FAILPATH 491 38 39 108 110 -514 -511 46 4 
+FAILPATH 54957 19 20 38 39 -110 -108 64 3 
+FAILPATH 26027 95 96 19 20 -510 -508 77 2 
+FAILPATH 55424 15 16 96 112 -620 -615 21 1 
+FAILPATH 55991 16 32 16 32 -5 0 45 0 
+checked 134887 reached 488365 pending 0 boxes 136739 tested 1229366 donors 1603143
+depth 0 checked 1 rejected 0
+depth 1 checked 36 rejected 0
+depth 2 checked 316 rejected 0
+depth 3 checked 1098 rejected 0
+depth 4 checked 3123 rejected 0
+depth 5 checked 14132 rejected 85
+depth 6 checked 116181 rejected 893
+
+real	0m2.461s
+user	0m2.147s
+sys	0m0.302s

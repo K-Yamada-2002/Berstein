@@ -1,0 +1,24 @@
+research/2026-12-20-width/chart.py: OK
+research/2026-12-20-width/verify.cpp: OK
+research/2026-12-20-width/search/discover.cpp: OK
+research/2026-12-19-kf-obstructions/language.py: OK
+research/2026-12-21-transfer-audit/dim-short.json: OK
+research/2026-12-21-transfer-audit/hub-pilot.py: OK
+inputs/short13/chart: OK
+inputs/short13/rows: OK
+epoch 1 bad box 67303:5:5:1:89 path 54957:0:2:2:33 26027:5:1:2:60 55424:0:6:4:27 55991:1:1:7:48
+epoch 2 bad box 2940:5:0:2:89 path 54957:0:2:1:33 26027:5:1:2:60 55424:0:6:4:27 55991:1:1:7:48
+epoch 3 bad box 74952:6:5:2:1 path 54957:0:2:2:33 26027:5:1:2:60 55424:0:6:4:27 55991:1:1:7:48
+epoch 4 bad box 108800:2:6:0:89 path 54957:0:2:2:33 26027:5:1:2:60 55424:0:6:4:27 55991:1:1:7:48
+epoch 5 bad box 101303:2:6:6:1 path 54957:0:2:3:33 26027:5:1:1:60 55424:0:6:4:27 55991:1:1:7:48
+epoch 6 bad box 75337:2:0:7:41 path 54957:0:2:3:33 26027:5:1:1:60 55424:0:6:4:27 55991:1:1:7:48
+finite layers accepted; this is not closure
+layers.atoms: OK
+epoch 1 bad box 90325:1:2:3:32 path 491:1:7:1:46 54957:0:2:2:64 26027:5:1:2:77 55424:0:6:4:21 55991:1:1:7:45
+epoch 2 bad box 78658:2:7:5:8 path 491:1:7:0:45 54957:0:2:2:65 26027:5:1:2:78 55424:1:6:4:21 55991:1:1:7:45
+epoch 3 bad box 3468:2:0:4:3 path 491:1:7:0:45 54957:0:2:2:65 26027:5:1:2:78 55424:1:6:4:21 55991:1:1:7:45
+epoch 4 bad box 75865:5:0:7:94 path 491:1:7:0:45 54957:0:2:2:65 26027:5:1:2:78 55424:1:6:4:21 55991:1:1:7:45
+epoch 5 bad box 7480:5:0:0:40 path 490:1:7:7:45 54957:0:2:3:65 26027:5:1:1:78 55424:1:6:4:21 55991:1:1:7:45
+epoch 6 bad box 65005:7:5:2:62 path 491:1:7:1:45 54957:0:2:2:65 26027:5:1:2:78 55424:1:6:4:21 55991:1:1:7:45
+finite layers accepted; this is not closure
+slim.atoms: OK

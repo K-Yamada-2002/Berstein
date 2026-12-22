@@ -1,0 +1,15 @@
+remaining 1 verified 24138
+remaining 2 verified 9007
+remaining 3 verified 2532
+remaining 4 verified 740
+remaining 5 verified 380
+remaining 6 verified 86
+remaining 7 verified 38
+remaining 8 verified 54
+remaining 9 verified 24
+remaining 10 verified 1
+finite table accepted 37000 keys; no infinite closure
+
+real	0m1.270s
+user	0m0.850s
+sys	0m0.421s
