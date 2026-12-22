@@ -108,19 +108,15 @@ theorem legal_no_ban_subword {i j : Nat} {w b : List Nat} (hi : i < 15)
       have hn : walk j b = none := by cases h : walk j b <;> simp_all
       simp [hu,walk_append,hn] at H
 
-theorem accumulated_legal {rows : Array (List (Nat × Nat))} {seq : Nat → Node} {w : Nat → PairWords}
-    (hId : (seq 0).id=1593) (h0 : w 0=⟨leftRoot,rightRoot⟩)
+theorem accumulated_legal_from {rows : Array (List (Nat × Nat))} {seq : Nat → Node} {w : Nat → PairWords}
+    (h0 : legal 0 (w 0).left (canonicalRow rows (seq 0).id).i = true ∧
+      legal 0 (w 0).right (canonicalRow rows (seq 0).id).j = true)
     (hp : ∀ n, PairRel rows (seq n) (seq (n+1)) (w n) (w (n+1))) :
     ∀ n, legal 0 (w n).left (canonicalRow rows (seq n).id).i = true ∧
       legal 0 (w n).right (canonicalRow rows (seq n).id).j = true := by
   intro n
   induction n with
-  | zero =>
-    rw [hId,h0]
-    have hI : (canonicalRow rows 1593).i=3 := by norm_num [canonicalRow]
-    have hJ : (canonicalRow rows 1593).j=4 := by norm_num [canonicalRow]
-    rw [hI,hJ]
-    decide +kernel
+  | zero => exact h0
   | succ n ih =>
     have h := hp n
     let row := canonicalRow rows (seq n).id
@@ -144,6 +140,18 @@ theorem accumulated_legal {rows : Array (List (Nat × Nat))} {seq : Nat → Node
     by_cases hk : k<0
     · exact ⟨by simpa [hk] using hLL,by simpa [hk] using hRR⟩
     · exact ⟨by simpa [hk] using hRR,by simpa [hk] using hLL⟩
+
+theorem accumulated_legal {rows : Array (List (Nat × Nat))} {seq : Nat → Node} {w : Nat → PairWords}
+    (hId : (seq 0).id=1593) (h0 : w 0=⟨leftRoot,rightRoot⟩)
+    (hp : ∀ n, PairRel rows (seq n) (seq (n+1)) (w n) (w (n+1))) :
+    ∀ n, legal 0 (w n).left (canonicalRow rows (seq n).id).i = true ∧
+      legal 0 (w n).right (canonicalRow rows (seq n).id).j = true := by
+  apply accumulated_legal_from _ hp
+  rw [hId,h0]
+  have hI : (canonicalRow rows 1593).i=3 := by norm_num [canonicalRow]
+  have hJ : (canonicalRow rows 1593).j=4 := by norm_num [canonicalRow]
+  rw [hI,hJ]
+  decide +kernel
 
 theorem GrowingWord.no_banned_stream (g : GrowingWord)
     (hban : ∀ n b, b∈bans → ¬b <:+: g.words n) :

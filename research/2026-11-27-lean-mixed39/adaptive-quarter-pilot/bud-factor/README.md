@@ -162,12 +162,35 @@ theorem below is a separate, kernel-checked result.
   executable-checker trust boundary; the 41 guard trees themselves are
   checked by the kernel.
 
+* The generalizations `sum_realized_from_entry`, `spectra_of_entry`
+  and `spectra_from_band` no longer hard-code the root words or
+  the root row. `AdaptiveBudEntryArithmetic.lean` proves the
+  executable exact-rational checks for the root legality, shape,
+  parity, ratio (including the equal-width case), and inward height
+  endpoints are sound. These are reusable for the remaining entrances;
+  the guard and interval chain are handled by the next module.
+* `AdaptiveBudSpan.lean`: `Entry.sound`, `chain_sound`, and
+  `bud_span_spectra` connect all 197 continuation entries, including
+  their fixed row identities, legality, width ratios and shape bounds,
+  inner height endpoints, 8,077 noncentral guard cases and overlap
+  inequalities. The full executable Lean span checker accepted all
+  197 entries, ending at 4.5200442775182 (exact rational
+  22600221387591/5000000000000). All six changed-input controls
+  were rejected. The theorems establish, conditional on the concrete
+  table and manifest checks,
+  **[4.377195833024, 4.52] ⊂ L ∩ M** (classical spectrum).
+  In particular, the whole Bud continuation, not just one entrance,
+  is now covered. The original algebraic lower endpoint lies about
+  1.84e-12 below this inward bound and is not claimed here.
+  The manifest is checked by Lean execution, as is the 7,200-row
+  table; the proof that acceptance entails inclusion is kernel-checked.
+
 All reported theorems use only propext, Classical.choice, Quot.sound.
 No `sorryAx` or native-decide claims. This is a **sound finite successor/closure checker, full executable Lean
 replay of 7200 rows, and a sound certificate-to-spectral-membership theorem**.
 The actual fixed data acceptance uses the executed checker and the
 file/parser/toolchain boundary, not kernel reduction of all trace bytes.
-The inward pilot interval is now established by the sound certificate
+The inward Bud interval [4.377195833024, 4.52] is now established by the sound certificate
 checker and the kernel-checked all-position and Perron proofs. It lies
 inside the previously verified interval; this is not a left-endpoint
 extension. No interval ledger or main changes.
@@ -196,8 +219,13 @@ reduction of the exact 41 guard trees. The guard trees were generated
 using the existing `guard-tree-reference.cjs` with the Bud profile
 (`111132`, `13321`, `1313 3131 21312`, scaled cap `4377195833024n`).
 The generation is not trusted: the independently kernel-checked
-encoded trees suffice.
+encoded pilot trees suffice. For the larger continuation manifest,
+the generator regenerates all original entry pairs, canonical widths,
+rational inward endpoints (a 1e-11 inward adjustment to the chain
+boundaries), and radius-20 trees; the script compares the stored manifest,
+runs the Lean span checker, and rejects six mutations. No requirement
+on the searcher's correctness appears in the soundness theorems.
 
-Next: generalize the root-specific entry and guard proof to additional
-Bud entrances, then port the adaptive machinery to other certificates
-(including Hazel). The pilot does not formalize all adaptive intervals.
+Next: port the adaptive machinery to other certificates (including
+Hazel); the Bud certificate is verified up to the stated inward bound.
+The current overall Lean interval coverage remains unchanged.

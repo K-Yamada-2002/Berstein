@@ -89,7 +89,17 @@ root_source=$(find "$research" -name PrefixSpectra.lean)
   echo 'end Berstein.PrefixPath'
 } > AdaptiveBudGuardRooted.lean
 cmp "$here/AdaptiveBudGuardRooted.lean" AdaptiveBudGuardRooted.lean
-cp "$here"/{AdaptiveBudGuardCases,AdaptiveBudSpectra}.lean .
-for mod in AdaptiveBudGuardRooted AdaptiveBudGuardCases AdaptiveBudSpectra; do
+cp "$here"/{AdaptiveBudGuardCases,AdaptiveBudSpectra,AdaptiveBudEntryBand,AdaptiveBudEntryArithmetic}.lean .
+for mod in AdaptiveBudGuardRooted AdaptiveBudGuardCases AdaptiveBudSpectra AdaptiveBudEntryBand AdaptiveBudEntryArithmetic; do
   "$lean" -o "$mod.olean" "$mod.lean"
 done
+
+cp "$here"/{AdaptiveBudSpan,AdaptiveBudSpanReplay}.lean .
+python3 -B "$here/build-span-manifest.py" "$main" "$research/guard-tree-reference.cjs" > entry-manifest.txt
+cmp "$here/entry-manifest.txt" entry-manifest.txt
+sha256sum --check <<'DIGEST'
+c12c337026078df5109982e7d034390f83166c20ce20770ce20550fb2ad8be68  entry-manifest.txt
+DIGEST
+"$lean" -o AdaptiveBudSpan.olean AdaptiveBudSpan.lean
+"$lean" AdaptiveBudSpanReplay.lean | diff -u "$here/span-receipt.txt" -
+python3 -B "$here/mutate-span.py" "$lean" | diff -u "$here/span-mutations.txt" -

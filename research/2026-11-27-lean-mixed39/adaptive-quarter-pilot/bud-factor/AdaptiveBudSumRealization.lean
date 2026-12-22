@@ -62,19 +62,26 @@ theorem GrowingWord.ternary (g : GrowingWord) (k : Nat) : (g.stream k).val ≤ 3
 ternary continued fractions, with the designated root prefixes.
 This theorem alone DOES NOT assert any Markov or Lagrange membership:
 all-position bounds and insertion/splice arguments are still separate. -/
-theorem bud_sum_realized {rows : Array (List (Nat × Nat))} {certs : Array (CoverTree TraceDonor)}
-    (hc : checkAll rows certs = true) (hroot : rootRowCheck rows = true)
-    {y : ℝ} (h1 : 4377195833022159576/1000000000000000000 ≤ y)
-    (h2 : y ≤ 437739/100000) :
+theorem sum_realized_from_entry {rows : Array (List (Nat × Nat))} {certs : Array (CoverTree TraceDonor)}
+    (hc : checkAll rows certs = true) (n : Node) (w0 : PairWords)
+    (hn : Admissible rows n) (hInv : PairInv rows n w0)
+    (hLegal : legal 0 w0.left (canonicalRow rows n.id).i = true ∧
+      legal 0 w0.right (canonicalRow rows n.id).j = true)
+    {y : ℝ} (hy : physicalHeight rows n w0 = y) :
     ∃ u v : Nat → PartialQuotient,
       (∀ k, (u k).val ≤ 3) ∧ (∀ k, (v k).val ≤ 3) ∧
       (∀ k b, b ∈ bans → ((List.range b.length).map (fun j => (u (k+j)).val)) ≠ b) ∧
       (∀ k b, b ∈ bans → ((List.range b.length).map (fun j => (v (k+j)).val)) ≠ b) ∧
-      ((List.range leftRoot.length).map (fun k => (u k).val)) = leftRoot ∧
-      ((List.range rightRoot.length).map (fun k => (v k).val)) = rightRoot ∧
+      ((List.range w0.left.length).map (fun k => (u k).val)) = w0.left ∧
+      ((List.range w0.right.length).map (fun k => (v k).val)) = w0.right ∧
       3+value 0 u+value 0 v = y := by
-  obtain ⟨seq,w,hId,hs,hw,hpair,h0,hheight,hl,hr⟩ :=
-    bud_root_height_preserved hc hroot h1 h2
+  obtain ⟨seq,hseq,hs,hrel⟩ := infinite_rows hc hn
+  have hInv' : PairInv rows (seq 0) w0 := by rwa [hseq]
+  obtain ⟨w,h0,hw,hpair,hl,hr⟩ := physical_growth hs hrel hInv'
+  have hheight (k : Nat) : physicalHeight rows (seq k) (w k) = y := by
+    induction k with
+    | zero => rwa [hseq,h0]
+    | succ k ih => rw [← physical_step_height (hs k) (hw k) (hpair k),ih]
   have hp := aligned_prefix (fun n => pairRel_prefix (hpair n))
   have hg := aligned_digits (fun n => ⟨(hw n).1,(hw n).2.1⟩)
   obtain ⟨hal,har⟩ := aligned_lengths hl hr
@@ -82,8 +89,8 @@ theorem bud_sum_realized {rows : Array (List (Nat × Nat))} {certs : Array (Cove
   let gr : GrowingWord := ⟨fun n => (alignPair w n).right,fun n => (hg n).2,fun n => (hp n).2,har⟩
   let a := value 0 gl.stream
   let b := value 0 gr.stream
-  have gp1 : gl.words 0 = leftRoot := by simp [gl,alignPair,h0]
-  have gp2 : gr.words 0 = rightRoot := by simp [gr,alignPair,h0]
+  have gp1 : gl.words 0 = w0.left := by simp [gl,alignPair,h0]
+  have gp2 : gr.words 0 = w0.right := by simp [gr,alignPair,h0]
   have H (n : Nat) : |y-(3+a+b)| ≤ 1/4^((gl.words n).length/2)+1/4^((gr.words n).length/2) := by
     let row := canonicalRow rows (seq n).id
     have hI := (canonical_states (rows := rows) (hs n).1).1
@@ -157,7 +164,7 @@ theorem bud_sum_realized {rows : Array (List (Nat × Nat))} {certs : Array (Cove
     · intro i h1 h2
       simp only [List.getElem_map,List.getElem_range]
       exact g.stream_prefix 0 i h2
-  have hlegal := accumulated_legal hId h0 hpair
+  have hlegal := accumulated_legal_from (by rwa [hseq,h0]) hpair
   have avoid (n : Nat) (b : List Nat) (hb : b ∈ bans) :
       ¬b <:+: gl.words n ∧ ¬b <:+: gr.words n := by
     have hL := legal_no_ban_subword (by decide : 0<15) (hlegal n).1 hb
@@ -170,6 +177,30 @@ theorem bud_sum_realized {rows : Array (List (Nat × Nat))} {certs : Array (Cove
     gr.no_banned_stream (fun n b hb => (avoid n b hb).2),
     pref gl _ gp1,pref gr _ gp2,hyEq.symm⟩
 
+theorem bud_sum_realized {rows : Array (List (Nat × Nat))} {certs : Array (CoverTree TraceDonor)}
+    (hc : checkAll rows certs = true) (hroot : rootRowCheck rows = true)
+    {y : ℝ} (h1 : 4377195833022159576/1000000000000000000 ≤ y)
+    (h2 : y ≤ 437739/100000) :
+    ∃ u v : Nat → PartialQuotient,
+      (∀ k, (u k).val ≤ 3) ∧ (∀ k, (v k).val ≤ 3) ∧
+      (∀ k b, b ∈ bans → ((List.range b.length).map (fun j => (u (k+j)).val)) ≠ b) ∧
+      (∀ k b, b ∈ bans → ((List.range b.length).map (fun j => (v (k+j)).val)) ≠ b) ∧
+      ((List.range leftRoot.length).map (fun k => (u k).val)) = leftRoot ∧
+      ((List.range rightRoot.length).map (fun k => (v k).val)) = rightRoot ∧
+      3+value 0 u+value 0 v = y := by
+  obtain ⟨x,hx,seq,hseq,hs,hrel⟩ := bud_root_infinite_rows hc hroot h1 h2
+  let n : Node := ⟨1593,18/41,30/43,rootRatio,x⟩
+  have hn : Admissible rows n := by simpa only [hseq,n] using hs 0
+  have hL : legal 0 leftRoot (canonicalRow rows n.id).i = true := by
+    rw [show (canonicalRow rows n.id).i = 3 by norm_num [canonicalRow,n]]
+    decide +kernel
+  have hR : legal 0 rightRoot (canonicalRow rows n.id).j = true := by
+    rw [show (canonicalRow rows n.id).j = 4 by norm_num [canonicalRow,n]]
+    decide +kernel
+  exact sum_realized_from_entry hc n ⟨leftRoot,rightRoot⟩ hn (root_pair_inv rows x)
+    ⟨hL,hR⟩ (by change physicalHeight rows _ _ = y; rw [root_physical_height,hx])
+
+#print axioms sum_realized_from_entry
 #print axioms oriented_error
 #print axioms bud_sum_realized
 end Berstein.AdaptiveBudTraceCheck
