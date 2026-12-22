@@ -1,0 +1,7 @@
+{
+  "bad_root_need": "rejected: residual mismatch",
+  "false_projection": "rejected: projection",
+  "false_ratio": "rejected: ratio enclosure",
+  "illegal_digit": "rejected: bad digit",
+  "invalid_box": "rejected: box domain"
+}
