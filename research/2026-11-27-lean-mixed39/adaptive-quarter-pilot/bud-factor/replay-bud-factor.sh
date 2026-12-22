@@ -65,3 +65,31 @@ for mod in HallRay/Basic HallRay/ContinuedFraction/Basic AdaptiveBudBellman Adap
 done
 "$lean" --run AdaptiveBudTraceCheck.lean rows chart bud-factor.trace | diff -u "$here/lean-trace-receipt.txt" -
 python3 -B mutate-factor-trace.py bud-factor.trace "$lean" | diff -u "$here/lean-trace-mutations2.json" -
+
+# The physical realization is connected to actual Markov membership and
+# classical rational-approximation Lagrange membership by the existing
+# noncentral guard, padding, splice and Perron proofs.
+for mod in Berstein/IntervalArithmetic Berstein/FractionalLinear Berstein/Markov Berstein/CFInvariant HallRay/ContinuedFraction/Mobius Berstein/CylinderBound Berstein/CFPrefixBounds; do
+  mkdir -p "$(dirname "$mod")"
+  git -C "$upstream" show HEAD:Lean/"$mod".lean > "$mod.lean"
+  "$lean" -o "$mod.olean" "$mod.lean"
+done
+research=$(realpath "$here/../..")
+for mod in UnrestrictedTail FiniteGuardTree GuardPad20 GuardSplice20 GuardSpliceRealization20 PerronArithmetic PerronClassical; do
+  src=$(find "$research" -name "$mod.lean")
+  test "$(printf '%s\n' "$src" | wc -l)" -eq 1
+  cp "$src" .
+  "$lean" -o "$mod.olean" "$mod.lean"
+done
+# Reuse exactly the root-only portion of the existing generic theorem file.
+root_source=$(find "$research" -name PrefixSpectra.lean)
+{
+  printf 'import GuardSpliceRealization20\nimport Berstein.Markov\n'
+  sed -n '/^namespace Berstein.PrefixPath/,/^\/-- The final analytic bridge/{ /^\/-- The final analytic bridge/d; p; }' "$root_source"
+  echo 'end Berstein.PrefixPath'
+} > AdaptiveBudGuardRooted.lean
+cmp "$here/AdaptiveBudGuardRooted.lean" AdaptiveBudGuardRooted.lean
+cp "$here"/{AdaptiveBudGuardCases,AdaptiveBudSpectra}.lean .
+for mod in AdaptiveBudGuardRooted AdaptiveBudGuardCases AdaptiveBudSpectra; do
+  "$lean" -o "$mod.olean" "$mod.lean"
+done

@@ -146,14 +146,31 @@ theorem below is a separate, kernel-checked result.
   [4.377195833022159576, 4.37739] is exactly 3 plus the values of the two
   infinite ternary continued fractions, with the prescribed roots and
   forbidden-word avoidance.
+* `AdaptiveBudGuardCases.lean` instantiates the previously proved
+  radius-20 noncentral guard and padding lemmas with the Bud root and
+  cap 4.377195833024. All 41 guard cases (2,819 tree symbols total),
+  and the pad table, are accepted by kernel reduction.
+  `AdaptiveBudGuardRooted.lean` copies the generic rooted-sequence lemmas
+  from the existing `PrefixSpectra.lean`, omitting the unrelated prefix
+  path construction.
+* `AdaptiveBudSpectra.lean`: `bud_interval_spectra` combines the
+  verified physical sum construction, the guard, and the existing
+  Perron splice and classical approximation proofs. From
+  `checkAll rows certs = true` and `rootRowCheck rows = true`, it proves
+  every t in [4.377195833024, 4.37739] belongs to both the Markov spectrum
+  and the classical Lagrange spectrum. The large table is the
+  executable-checker trust boundary; the 41 guard trees themselves are
+  checked by the kernel.
 
 All reported theorems use only propext, Classical.choice, Quot.sound.
 No `sorryAx` or native-decide claims. This is a **sound finite successor/closure checker, full executable Lean
-replay of 7200 rows, and an exact infinite continued-fraction sum realization theorem**.
+replay of 7200 rows, and a sound certificate-to-spectral-membership theorem**.
 The actual fixed data acceptance uses the executed checker and the
 file/parser/toolchain boundary, not kernel reduction of all trace bytes.
-It is **not yet an interval in L or M established by Lean**: the all-position height guards and Perron splice construction remain. No interval
-ledger or main changes.
+The inward pilot interval is now established by the sound certificate
+checker and the kernel-checked all-position and Perron proofs. It lies
+inside the previously verified interval; this is not a left-endpoint
+extension. No interval ledger or main changes.
 
 ## Reproduction
 
@@ -173,7 +190,14 @@ the Lean trace checker over all 7200 rows (with five rejected controls). The exi
 No data are read from main by Lean at runtime: the exact source comparison
 binds the literal packet to the pinned certificate.
 
-Next: connect the infinite-word sum theorem to the existing all-position
-height guards and Perron splice construction. The existing root height
-bound is an entrance certificate, not that final guard proof. This pilot
-entrance is within the previously verified interval, not an extension.
+The script then compiles the existing generic guard/Perron modules and
+the three Bud-specific final bridge modules, including the kernel
+reduction of the exact 41 guard trees. The guard trees were generated
+using the existing `guard-tree-reference.cjs` with the Bud profile
+(`111132`, `13321`, `1313 3131 21312`, scaled cap `4377195833024n`).
+The generation is not trusted: the independently kernel-checked
+encoded trees suffice.
+
+Next: generalize the root-specific entry and guard proof to additional
+Bud entrances, then port the adaptive machinery to other certificates
+(including Hazel). The pilot does not formalize all adaptive intervals.
