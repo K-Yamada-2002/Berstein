@@ -1,0 +1,2 @@
+bad 124172 32 ancestry 124172:32 152173:54 72873:60 72023:45
+seed 4 processed 373 discovered 2433 outstanding 2060 fail 1 boxes 411 nodes 3549 donors 7070

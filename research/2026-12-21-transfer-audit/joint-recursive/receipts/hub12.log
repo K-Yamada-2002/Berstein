@@ -1,0 +1,18 @@
+budget exhausted
+accepted 0 checked 1500000 cached 1499989 hits 3402099 dominance 1014561 boxes 1776627 tested 47773952 donors 75072435
+remaining 1 passed 1266274 rejected 68637
+remaining 2 passed 133953 rejected 19821
+remaining 3 passed 9021 rejected 1257
+remaining 4 passed 635 rejected 0
+remaining 5 passed 264 rejected 0
+remaining 6 passed 102 rejected 0
+remaining 7 passed 19 rejected 0
+remaining 8 passed 5 rejected 0
+remaining 9 passed 1 rejected 0
+remaining 10 passed 0 rejected 0
+remaining 11 passed 0 rejected 0
+remaining 12 passed 0 rejected 0
+
+real	0m26.200s
+user	0m24.934s
+sys	0m1.223s

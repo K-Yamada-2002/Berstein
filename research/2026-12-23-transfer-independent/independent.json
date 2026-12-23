@@ -1,0 +1,167 @@
+{
+  "cp33": {
+    "count": 13,
+    "length": 8,
+    "states": 38,
+    "strongly_connected": true,
+    "to_hub": 5,
+    "guard": {
+      "nodes": 58,
+      "largest_upper": "55213/13468",
+      "depth": 8
+    },
+    "admitted_foreign_bans": {
+      "cp35": [],
+      "short17": [],
+      "short13": [],
+      "relaxed": []
+    }
+  },
+  "cp35": {
+    "count": 41,
+    "length": 10,
+    "states": 128,
+    "strongly_connected": true,
+    "to_hub": 6,
+    "guard": {
+      "nodes": 160,
+      "largest_upper": "11312506/2759155",
+      "depth": 16
+    },
+    "admitted_foreign_bans": {
+      "cp33": [
+        "1123121",
+        "1213211",
+        "212132",
+        "231212"
+      ],
+      "short17": [
+        "1123121",
+        "1213211",
+        "12312122",
+        "22121321"
+      ],
+      "short13": [
+        "1123121",
+        "1213211",
+        "21213212",
+        "21231212"
+      ],
+      "relaxed": []
+    }
+  },
+  "short17": {
+    "count": 17,
+    "length": 10,
+    "states": 61,
+    "strongly_connected": true,
+    "to_hub": 5,
+    "guard": {
+      "nodes": 102,
+      "largest_upper": "4013987/979024",
+      "depth": 14
+    },
+    "admitted_foreign_bans": {
+      "cp33": [
+        "212132",
+        "231212"
+      ],
+      "cp35": [],
+      "short13": [
+        "21213212",
+        "21231212"
+      ],
+      "relaxed": []
+    }
+  },
+  "short13": {
+    "count": 13,
+    "length": 8,
+    "states": 38,
+    "strongly_connected": true,
+    "to_hub": 5,
+    "guard": {
+      "nodes": 246,
+      "largest_upper": "167523473227952327/40865690705683624",
+      "depth": 46
+    },
+    "admitted_foreign_bans": {
+      "cp33": [
+        "212132",
+        "231212"
+      ],
+      "cp35": [
+        "112212132",
+        "2212212132",
+        "22212132",
+        "231212211",
+        "2312122122",
+        "2312122123",
+        "23121222",
+        "23121223",
+        "3212212132",
+        "32212132"
+      ],
+      "short17": [
+        "12312122",
+        "22121321"
+      ],
+      "relaxed": []
+    }
+  },
+  "relaxed": {
+    "count": 29,
+    "length": 10,
+    "states": 91,
+    "strongly_connected": true,
+    "to_hub": 5,
+    "guard": {
+      "nodes": 214,
+      "largest_upper": "6075722885879/1481724469285",
+      "depth": 32
+    },
+    "admitted_foreign_bans": {
+      "cp33": [
+        "1123121",
+        "1213211",
+        "212132",
+        "231212"
+      ],
+      "cp35": [
+        "112212132",
+        "1123121122",
+        "2211213211",
+        "2212212132",
+        "22212132",
+        "231212211",
+        "2312122122",
+        "2312122123",
+        "23121222",
+        "23121223",
+        "3212212132",
+        "32212132"
+      ],
+      "short17": [
+        "1123121",
+        "1213211",
+        "12312122",
+        "22121321"
+      ],
+      "short13": [
+        "1123121",
+        "1213211",
+        "21213212",
+        "21231212"
+      ]
+    }
+  },
+  "deletion_witnesses": {
+    "redundant-bans.json": 21,
+    "thin-second.json": 15
+  },
+  "rationals": {
+    "count": 6184,
+    "first": "41/10",
+    "next": "898/219"
+  }
+}

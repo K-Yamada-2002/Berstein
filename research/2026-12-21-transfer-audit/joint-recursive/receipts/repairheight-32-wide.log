@@ -1,0 +1,438 @@
+FAILPATH 11 27 28 9 10 -520 -515 1520 1536 6 
+FAILPATH 25005 27 28 27 28 -100 -95 512 528 5 
+FAILPATH 491 9 10 28 30 -515 -510 944 960 4 
+FAILPATH 54957 3 4 9 10 -110 -105 896 912 3 
+FAILPATH 26027 23 24 4 5 -510 -505 1168 1184 2 
+FAILPATH 55424 3 4 24 28 -620 -615 352 368 1 
+FAILPATH 55991 4 8 4 8 -5 0 720 736 0 
+epoch 1 checked 15817 reached 67201 pending 0 boxes 16058 tested 147429 donors 150532
+depth 0 checked 1 rejected 0
+depth 1 checked 36 rejected 0
+depth 2 checked 224 rejected 0
+depth 3 checked 242 rejected 0
+depth 4 checked 861 rejected 0
+depth 5 checked 4390 rejected 0
+depth 6 checked 10063 rejected 88
+FAILPATH 2940 3 4 10 11 -475 -470 1424 1440 6 
+FAILPATH 25005 27 28 27 28 -100 -95 536 544 5 
+FAILPATH 491 9 10 28 30 -520 -515 963 975 4 
+FAILPATH 54957 3 4 9 10 -110 -105 890 896 3 
+FAILPATH 26027 23 24 4 5 -510 -505 1166 1168 2 
+FAILPATH 55424 3 4 24 28 -620 -615 352 368 1 
+FAILPATH 55991 4 8 4 8 -5 0 720 736 0 
+epoch 2 checked 15212 reached 60167 pending 0 boxes 31445 tested 281288 donors 282986
+depth 0 checked 1 rejected 0
+depth 1 checked 36 rejected 0
+depth 2 checked 224 rejected 0
+depth 3 checked 242 rejected 0
+depth 4 checked 861 rejected 0
+depth 5 checked 4390 rejected 0
+depth 6 checked 9458 rejected 63
+FAILPATH 25005 27 28 27 28 -110 -105 562 576 5 
+FAILPATH 491 9 10 28 30 -510 -505 976 992 4 
+FAILPATH 54957 3 4 9 10 -115 -110 880 896 3 
+FAILPATH 26027 23 24 4 5 -510 -505 1152 1168 2 
+FAILPATH 55424 3 4 24 28 -620 -615 368 376 1 
+FAILPATH 55991 4 8 4 8 -5 0 720 736 0 
+epoch 3 checked 14264 reached 58470 pending 0 boxes 45925 tested 422540 donors 426350
+depth 0 checked 1 rejected 0
+depth 1 checked 36 rejected 0
+depth 2 checked 224 rejected 0
+depth 3 checked 242 rejected 0
+depth 4 checked 861 rejected 0
+depth 5 checked 4390 rejected 24
+depth 6 checked 8510 rejected 49
+FAILPATH 26922 27 28 27 28 -235 -230 624 629 5 
+FAILPATH 491 9 10 28 30 -510 -505 976 992 4 
+FAILPATH 54957 3 4 9 10 -115 -110 880 896 3 
+FAILPATH 26027 23 24 4 5 -510 -505 1152 1168 2 
+FAILPATH 55424 3 4 24 28 -620 -615 368 376 1 
+FAILPATH 55991 4 8 4 8 -5 0 720 736 0 
+epoch 4 checked 17084 reached 74254 pending 0 boxes 63315 tested 591453 donors 612795
+depth 0 checked 1 rejected 0
+depth 1 checked 36 rejected 0
+depth 2 checked 224 rejected 0
+depth 3 checked 242 rejected 0
+depth 4 checked 861 rejected 0
+depth 5 checked 4544 rejected 40
+depth 6 checked 11176 rejected 61
+FAILPATH 2111 27 28 10 12 -20 -15 1056 1061 5 
+FAILPATH 491 9 10 28 30 -510 -505 976 992 4 
+FAILPATH 54957 3 4 9 10 -115 -110 880 896 3 
+FAILPATH 26027 23 24 4 5 -510 -505 1152 1168 2 
+FAILPATH 55424 3 4 24 28 -620 -615 368 376 1 
+FAILPATH 55991 4 8 4 8 -5 0 720 736 0 
+epoch 5 checked 17414 reached 80080 pending 0 boxes 80931 tested 740952 donors 766726
+depth 0 checked 1 rejected 0
+depth 1 checked 36 rejected 0
+depth 2 checked 224 rejected 0
+depth 3 checked 242 rejected 0
+depth 4 checked 861 rejected 0
+depth 5 checked 4556 rejected 16
+depth 6 checked 11494 rejected 27
+FAILPATH 109293 10 12 27 28 -110 -105 521 528 5 
+FAILPATH 491 9 10 28 30 -510 -505 976 992 4 
+FAILPATH 54957 3 4 9 10 -115 -110 880 896 3 
+FAILPATH 26027 23 24 4 5 -510 -505 1152 1168 2 
+FAILPATH 55424 3 4 24 28 -620 -615 368 376 1 
+FAILPATH 55991 4 8 4 8 -5 0 720 736 0 
+epoch 6 checked 17155 reached 77369 pending 0 boxes 98203 tested 879226 donors 903939
+depth 0 checked 1 rejected 0
+depth 1 checked 36 rejected 0
+depth 2 checked 224 rejected 0
+depth 3 checked 242 rejected 0
+depth 4 checked 861 rejected 0
+depth 5 checked 4556 rejected 16
+depth 6 checked 11235 rejected 2
+FAILPATH 491 9 10 28 30 -505 -500 976 992 4 
+FAILPATH 54957 3 4 9 10 -120 -115 880 896 3 
+FAILPATH 26027 23 24 4 5 -505 -500 1152 1168 2 
+FAILPATH 55424 3 4 24 28 -625 -620 368 376 1 
+FAILPATH 55991 4 8 4 8 -5 0 720 736 0 
+epoch 7 checked 16293 reached 70569 pending 0 boxes 114526 tested 1010239 donors 1029828
+depth 0 checked 1 rejected 0
+depth 1 checked 36 rejected 0
+depth 2 checked 224 rejected 0
+depth 3 checked 242 rejected 0
+depth 4 checked 861 rejected 3
+depth 5 checked 4524 rejected 0
+depth 6 checked 10405 rejected 0
+FAILPATH 2072 9 10 10 11 -620 -615 944 960 4 
+FAILPATH 54957 3 4 9 10 -120 -115 880 896 3 
+FAILPATH 26027 23 24 4 5 -505 -500 1152 1168 2 
+FAILPATH 55424 3 4 24 28 -625 -620 368 376 1 
+FAILPATH 55991 4 8 4 8 -5 0 720 736 0 
+epoch 8 checked 16273 reached 71010 pending 0 boxes 130928 tested 1154881 donors 1180243
+depth 0 checked 1 rejected 0
+depth 1 checked 36 rejected 0
+depth 2 checked 224 rejected 0
+depth 3 checked 242 rejected 0
+depth 4 checked 853 rejected 2
+depth 5 checked 4490 rejected 0
+depth 6 checked 10427 rejected 34
+FAILPATH 100334 9 10 28 30 -380 -375 897 912 4 
+FAILPATH 54957 3 4 9 10 -120 -115 880 896 3 
+FAILPATH 26027 23 24 4 5 -505 -500 1152 1168 2 
+FAILPATH 55424 3 4 24 28 -625 -620 368 376 1 
+FAILPATH 55991 4 8 4 8 -5 0 720 736 0 
+epoch 9 checked 17855 reached 83518 pending 0 boxes 148906 tested 1305553 donors 1339138
+depth 0 checked 1 rejected 0
+depth 1 checked 36 rejected 0
+depth 2 checked 224 rejected 0
+depth 3 checked 242 rejected 0
+depth 4 checked 865 rejected 6
+depth 5 checked 4608 rejected 0
+depth 6 checked 11879 rejected 24
+FAILPATH 101915 9 10 10 11 -500 -495 864 875 4 
+FAILPATH 54957 3 4 9 10 -120 -115 880 896 3 
+FAILPATH 26027 23 24 4 5 -505 -500 1152 1168 2 
+FAILPATH 55424 3 4 24 28 -625 -620 368 376 1 
+FAILPATH 55991 4 8 4 8 -5 0 720 736 0 
+epoch 10 checked 17782 reached 85847 pending 0 boxes 167069 tested 1483776 donors 1549184
+depth 0 checked 1 rejected 0
+depth 1 checked 36 rejected 0
+depth 2 checked 224 rejected 0
+depth 3 checked 242 rejected 0
+depth 4 checked 861 rejected 2
+depth 5 checked 4588 rejected 0
+depth 6 checked 11830 rejected 99
+FAILPATH 1928 27 28 9 10 -635 -630 1421 1424 5 
+FAILPATH 2111 27 28 10 11 -10 -5 1044 1056 4 
+FAILPATH 54957 3 4 9 10 -120 -115 880 896 3 
+FAILPATH 26027 23 24 4 5 -505 -500 1152 1168 2 
+FAILPATH 55424 3 4 24 28 -625 -620 368 376 1 
+FAILPATH 55991 4 8 4 8 -5 0 720 736 0 
+epoch 11 checked 33476 reached 205220 pending 0 boxes 202306 tested 1963838 donors 2201508
+depth 0 checked 1 rejected 0
+depth 1 checked 36 rejected 0
+depth 2 checked 224 rejected 0
+depth 3 checked 242 rejected 0
+depth 4 checked 961 rejected 0
+depth 5 checked 6188 rejected 30
+depth 6 checked 25824 rejected 461
+FAILPATH 2111 27 28 10 11 -10 -5 1044 1056 4 
+FAILPATH 54957 3 4 9 10 -120 -115 880 896 3 
+FAILPATH 26027 23 24 4 5 -505 -500 1152 1168 2 
+FAILPATH 55424 3 4 24 28 -625 -620 368 376 1 
+FAILPATH 55991 4 8 4 8 -5 0 720 736 0 
+epoch 12 checked 32703 reached 181710 pending 0 boxes 236503 tested 2416022 donors 2822842
+depth 0 checked 1 rejected 0
+depth 1 checked 36 rejected 0
+depth 2 checked 224 rejected 0
+depth 3 checked 242 rejected 0
+depth 4 checked 961 rejected 4
+depth 5 checked 6174 rejected 55
+depth 6 checked 25065 rejected 341
+FAILPATH 101915 9 10 10 11 -505 -500 857 861 4 
+FAILPATH 54957 4 5 9 10 -120 -115 891 896 3 
+FAILPATH 26027 23 24 4 5 -505 -500 1166 1168 2 
+FAILPATH 55424 3 4 24 28 -625 -620 352 368 1 
+FAILPATH 55991 4 8 4 8 -5 0 720 736 0 
+epoch 13 checked 93959 reached 559657 pending 0 boxes 333408 tested 3452962 donors 4212204
+depth 0 checked 1 rejected 0
+depth 1 checked 36 rejected 0
+depth 2 checked 224 rejected 0
+depth 3 checked 242 rejected 0
+depth 4 checked 1203 rejected 4
+depth 5 checked 12225 rejected 148
+depth 6 checked 80028 rejected 800
+FAILPATH 1967 21 22 9 10 -10 -5 136 144 5 
+FAILPATH 26922 28 30 27 28 -240 -235 613 624 4 
+FAILPATH 54957 3 4 9 10 -120 -115 880 896 3 
+FAILPATH 26027 23 24 4 5 -505 -500 1152 1168 2 
+FAILPATH 55424 3 4 24 28 -625 -620 368 376 1 
+FAILPATH 55991 4 8 4 8 -5 0 720 736 0 
+epoch 14 checked 111584 reached 635017 pending 0 boxes 447098 tested 4455818 donors 5460934
+depth 0 checked 1 rejected 0
+depth 1 checked 36 rejected 0
+depth 2 checked 224 rejected 0
+depth 3 checked 242 rejected 0
+depth 4 checked 1242 rejected 0
+depth 5 checked 14165 rejected 92
+depth 6 checked 95674 rejected 527
+FAILPATH 25005 27 28 27 28 -105 -100 580 591 5 
+FAILPATH 491 9 10 28 30 -515 -510 987 992 4 
+FAILPATH 54957 3 4 9 10 -110 -105 865 880 3 
+FAILPATH 26027 23 24 4 5 -510 -505 1152 1168 2 
+FAILPATH 55424 3 4 24 28 -620 -615 368 376 1 
+FAILPATH 55991 4 8 4 8 -5 0 720 736 0 
+epoch 15 checked 135944 reached 809004 pending 0 boxes 584737 tested 5589633 donors 6823711
+depth 0 checked 1 rejected 0
+depth 1 checked 36 rejected 0
+depth 2 checked 224 rejected 0
+depth 3 checked 242 rejected 0
+depth 4 checked 1242 rejected 0
+depth 5 checked 16802 rejected 57
+depth 6 checked 117397 rejected 422
+FAILPATH 26922 27 28 27 28 -230 -225 631 640 5 
+FAILPATH 491 9 10 28 30 -515 -510 987 992 4 
+FAILPATH 54957 3 4 9 10 -110 -105 865 880 3 
+FAILPATH 26027 23 24 4 5 -510 -505 1152 1168 2 
+FAILPATH 55424 3 4 24 28 -620 -615 368 376 1 
+FAILPATH 55991 4 8 4 8 -5 0 720 736 0 
+epoch 16 checked 142854 reached 870092 pending 0 boxes 728985 tested 6762241 donors 8233672
+depth 0 checked 1 rejected 0
+depth 1 checked 36 rejected 0
+depth 2 checked 224 rejected 0
+depth 3 checked 242 rejected 0
+depth 4 checked 1242 rejected 0
+depth 5 checked 17135 rejected 55
+depth 6 checked 123974 rejected 330
+FAILPATH 491 9 10 28 30 -510 -505 976 992 4 
+FAILPATH 54957 3 4 9 10 -115 -110 880 896 3 
+FAILPATH 26027 23 24 4 5 -510 -505 1152 1168 2 
+FAILPATH 55424 3 4 24 28 -620 -615 368 376 1 
+FAILPATH 55991 4 8 4 8 -5 0 720 736 0 
+epoch 17 checked 136705 reached 817447 pending 0 boxes 866820 tested 7830076 donors 9470799
+depth 0 checked 1 rejected 0
+depth 1 checked 36 rejected 0
+depth 2 checked 224 rejected 0
+depth 3 checked 242 rejected 0
+depth 4 checked 1242 rejected 3
+depth 5 checked 16580 rejected 84
+depth 6 checked 118380 rejected 189
+FAILPATH 491 9 10 28 30 -515 -510 976 990 4 
+FAILPATH 54957 3 4 9 10 -110 -105 880 896 3 
+FAILPATH 26027 23 24 4 5 -510 -505 1152 1168 2 
+FAILPATH 55424 3 4 24 28 -620 -615 368 376 1 
+FAILPATH 55991 4 8 4 8 -5 0 720 736 0 
+epoch 18 checked 185375 reached 1033417 pending 0 boxes 1053933 tested 9340608 donors 11283202
+depth 0 checked 1 rejected 0
+depth 1 checked 36 rejected 0
+depth 2 checked 224 rejected 0
+depth 3 checked 242 rejected 0
+depth 4 checked 2350 rejected 3
+depth 5 checked 27054 rejected 133
+depth 6 checked 155468 rejected 355
+FAILPATH 2072 9 10 10 11 -630 -625 957 960 4 
+FAILPATH 54957 3 4 9 10 -110 -105 865 880 3 
+FAILPATH 26027 23 24 4 5 -510 -505 1152 1168 2 
+FAILPATH 55424 3 4 24 28 -620 -615 368 376 1 
+FAILPATH 55991 4 8 4 8 -5 0 720 736 0 
+epoch 19 checked 187832 reached 1044910 pending 0 boxes 1243265 tested 10808483 donors 13016320
+depth 0 checked 1 rejected 0
+depth 1 checked 36 rejected 0
+depth 2 checked 224 rejected 0
+depth 3 checked 242 rejected 0
+depth 4 checked 2553 rejected 10
+depth 5 checked 28295 rejected 72
+depth 6 checked 156481 rejected 331
+FAILPATH 101915 9 10 10 11 -510 -505 873 879 4 
+FAILPATH 54957 3 4 9 10 -110 -105 865 880 3 
+FAILPATH 26027 23 24 4 5 -510 -505 1152 1168 2 
+FAILPATH 55424 3 4 24 28 -620 -615 368 376 1 
+FAILPATH 55991 4 8 4 8 -5 0 720 736 0 
+epoch 20 checked 216120 reached 1154808 pending 0 boxes 1460748 tested 12416356 donors 14886512
+depth 0 checked 1 rejected 0
+depth 1 checked 36 rejected 0
+depth 2 checked 224 rejected 0
+depth 3 checked 242 rejected 0
+depth 4 checked 2936 rejected 13
+depth 5 checked 32596 rejected 44
+depth 6 checked 180085 rejected 257
+FAILPATH 104315 10 11 3 4 -515 -510 1392 1408 4 
+FAILPATH 54957 3 4 9 10 -110 -105 865 880 3 
+FAILPATH 26027 23 24 4 5 -510 -505 1152 1168 2 
+FAILPATH 55424 3 4 24 28 -620 -615 368 376 1 
+FAILPATH 55991 4 8 4 8 -5 0 720 736 0 
+epoch 21 checked 250387 reached 1354351 pending 0 boxes 1712987 tested 14329350 donors 17132788
+depth 0 checked 1 rejected 0
+depth 1 checked 36 rejected 0
+depth 2 checked 224 rejected 0
+depth 3 checked 242 rejected 0
+depth 4 checked 2970 rejected 9
+depth 5 checked 35105 rejected 134
+depth 6 checked 211809 rejected 318
+FAILPATH 51522 2 4 28 29 -215 -210 880 896 4 
+FAILPATH 54957 3 4 9 10 -110 -105 865 880 3 
+FAILPATH 26027 23 24 4 5 -510 -505 1152 1168 2 
+FAILPATH 55424 3 4 24 28 -620 -615 368 376 1 
+FAILPATH 55991 4 8 4 8 -5 0 720 736 0 
+epoch 22 checked 244208 reached 1343671 pending 0 boxes 1958542 tested 16120558 donors 19220567
+depth 0 checked 1 rejected 0
+depth 1 checked 36 rejected 0
+depth 2 checked 224 rejected 0
+depth 3 checked 242 rejected 0
+depth 4 checked 2582 rejected 9
+depth 5 checked 32050 rejected 33
+depth 6 checked 209073 rejected 183
+FAILPATH 100334 9 10 28 30 -395 -390 912 918 4 
+FAILPATH 54957 3 4 9 10 -105 -100 864 880 3 
+FAILPATH 26027 23 24 4 5 -515 -510 1152 1168 2 
+FAILPATH 55424 3 4 24 28 -620 -615 368 376 1 
+FAILPATH 55991 4 8 4 8 -5 0 720 736 0 
+epoch 23 checked 257850 reached 1367309 pending 0 boxes 2218145 tested 18130046 donors 21593950
+depth 0 checked 1 rejected 0
+depth 1 checked 36 rejected 0
+depth 2 checked 224 rejected 0
+depth 3 checked 242 rejected 0
+depth 4 checked 3581 rejected 13
+depth 5 checked 38321 rejected 78
+depth 6 checked 215445 rejected 277
+FAILPATH 76951 28 29 22 23 -660 -655 256 272 4 
+FAILPATH 54957 3 4 9 10 -110 -105 880 896 3 
+FAILPATH 26027 23 24 4 5 -510 -505 1152 1168 2 
+FAILPATH 55424 3 4 24 28 -620 -615 368 376 1 
+FAILPATH 55991 4 8 4 8 -5 0 720 736 0 
+epoch 24 checked 260445 reached 1356381 pending 0 boxes 2480524 tested 20177004 donors 23949632
+depth 0 checked 1 rejected 0
+depth 1 checked 36 rejected 0
+depth 2 checked 224 rejected 0
+depth 3 checked 242 rejected 0
+depth 4 checked 3743 rejected 6
+depth 5 checked 38599 rejected 70
+depth 6 checked 217600 rejected 287
+FAILPATH 76331 20 22 28 29 -515 -510 656 672 4 
+FAILPATH 54957 3 4 9 10 -110 -105 880 896 3 
+FAILPATH 26027 23 24 4 5 -510 -505 1152 1168 2 
+FAILPATH 55424 3 4 24 28 -620 -615 368 376 1 
+FAILPATH 55991 4 8 4 8 -5 0 720 736 0 
+epoch 25 checked 254606 reached 1337480 pending 0 boxes 2736486 tested 22102463 donors 26157942
+depth 0 checked 1 rejected 0
+depth 1 checked 36 rejected 0
+depth 2 checked 224 rejected 0
+depth 3 checked 242 rejected 0
+depth 4 checked 3415 rejected 2
+depth 5 checked 35634 rejected 40
+depth 6 checked 215054 rejected 145
+FAILPATH 1992 5 6 20 21 -930 -925 240 256 5 
+FAILPATH 28480 7 8 28 30 -320 -315 656 672 4 
+FAILPATH 54957 3 4 9 10 -115 -110 880 896 3 
+FAILPATH 26027 23 24 4 5 -510 -505 1152 1168 2 
+FAILPATH 55424 3 4 24 28 -620 -615 368 376 1 
+FAILPATH 55991 4 8 4 8 -5 0 720 736 0 
+epoch 26 checked 254998 reached 1353728 pending 0 boxes 2992682 tested 24020044 donors 28361912
+depth 0 checked 1 rejected 0
+depth 1 checked 36 rejected 0
+depth 2 checked 224 rejected 0
+depth 3 checked 242 rejected 0
+depth 4 checked 3464 rejected 0
+depth 5 checked 35745 rejected 25
+depth 6 checked 215286 rejected 149
+FAILPATH 75225 27 28 28 30 -585 -580 128 144 5 
+FAILPATH 51522 2 4 28 29 -230 -225 816 832 4 
+FAILPATH 54957 3 4 9 10 -115 -110 880 896 3 
+FAILPATH 26027 23 24 4 5 -510 -505 1152 1168 2 
+FAILPATH 55424 3 4 24 28 -620 -615 368 376 1 
+FAILPATH 55991 4 8 4 8 -5 0 720 736 0 
+epoch 27 checked 255020 reached 1340334 pending 0 boxes 3248711 tested 25900552 donors 30497920
+depth 0 checked 1 rejected 0
+depth 1 checked 36 rejected 0
+depth 2 checked 224 rejected 0
+depth 3 checked 242 rejected 0
+depth 4 checked 3464 rejected 0
+depth 5 checked 35827 rejected 33
+depth 6 checked 215226 rejected 76
+FAILPATH 99854 21 22 28 29 -400 -395 37 48 5 
+FAILPATH 25005 28 30 27 28 -95 -90 562 576 4 
+FAILPATH 54957 3 4 9 10 -105 -100 880 894 3 
+FAILPATH 26027 23 24 4 5 -515 -510 1152 1168 2 
+FAILPATH 55424 3 4 24 28 -620 -615 368 376 1 
+FAILPATH 55991 4 8 4 8 -5 0 720 736 0 
+epoch 28 checked 258147 reached 1360043 pending 0 boxes 3507802 tested 27807358 donors 32656023
+depth 0 checked 1 rejected 0
+depth 1 checked 36 rejected 0
+depth 2 checked 224 rejected 0
+depth 3 checked 242 rejected 0
+depth 4 checked 3604 rejected 0
+depth 5 checked 38378 rejected 16
+depth 6 checked 215662 rejected 65
+FAILPATH 51522 2 4 28 29 -215 -210 1312 1328 4 
+FAILPATH 54957 3 4 9 10 -105 -100 880 894 3 
+FAILPATH 26027 23 24 4 5 -515 -510 1152 1168 2 
+FAILPATH 55424 3 4 24 28 -620 -615 368 376 1 
+FAILPATH 55991 4 8 4 8 -5 0 720 736 0 
+epoch 29 checked 257071 reached 1356634 pending 0 boxes 3765776 tested 29685481 donors 34758509
+depth 0 checked 1 rejected 0
+depth 1 checked 36 rejected 0
+depth 2 checked 224 rejected 0
+depth 3 checked 242 rejected 0
+depth 4 checked 3604 rejected 7
+depth 5 checked 38261 rejected 7
+depth 6 checked 214703 rejected 56
+FAILPATH 2111 27 28 10 11 -30 -25 1066 1072 5 
+FAILPATH 101915 9 10 10 11 -520 -515 857 864 4 
+FAILPATH 54957 3 4 9 10 -105 -100 880 894 3 
+FAILPATH 26027 23 24 4 5 -515 -510 1152 1168 2 
+FAILPATH 55424 3 4 24 28 -620 -615 368 376 1 
+FAILPATH 55991 4 8 4 8 -5 0 720 736 0 
+epoch 30 checked 250644 reached 1346268 pending 0 boxes 4017179 tested 31499044 donors 36765022
+depth 0 checked 1 rejected 0
+depth 1 checked 36 rejected 0
+depth 2 checked 224 rejected 0
+depth 3 checked 242 rejected 0
+depth 4 checked 3475 rejected 0
+depth 5 checked 36685 rejected 6
+depth 6 checked 209981 rejected 27
+FAILPATH 12938 21 22 3 4 -880 -875 592 608 5 
+FAILPATH 25005 28 30 27 28 -95 -90 562 576 4 
+FAILPATH 54957 3 4 9 10 -105 -100 880 894 3 
+FAILPATH 26027 23 24 4 5 -515 -510 1152 1168 2 
+FAILPATH 55424 3 4 24 28 -620 -615 368 376 1 
+FAILPATH 55991 4 8 4 8 -5 0 720 736 0 
+epoch 31 checked 250205 reached 1337568 pending 0 boxes 4268104 tested 33297593 donors 38747521
+depth 0 checked 1 rejected 0
+depth 1 checked 36 rejected 0
+depth 2 checked 224 rejected 0
+depth 3 checked 242 rejected 0
+depth 4 checked 3478 rejected 0
+depth 5 checked 36647 rejected 5
+depth 6 checked 209577 rejected 13
+FAILPATH 97802 3 4 2 3 -850 -845 1504 1520 5 
+FAILPATH 13453 28 29 2 4 -440 -435 656 672 4 
+FAILPATH 54957 3 4 9 10 -115 -110 880 896 3 
+FAILPATH 26027 23 24 4 5 -510 -505 1152 1168 2 
+FAILPATH 55424 3 4 24 28 -620 -615 368 376 1 
+FAILPATH 55991 4 8 4 8 -5 0 720 736 0 
+epoch 32 checked 250283 reached 1335739 pending 0 boxes 4519105 tested 35092843 donors 40727072
+depth 0 checked 1 rejected 0
+depth 1 checked 36 rejected 0
+depth 2 checked 224 rejected 0
+depth 3 checked 242 rejected 0
+depth 4 checked 3478 rejected 0
+depth 5 checked 36641 rejected 3
+depth 6 checked 209661 rejected 15
+
+real	0m37.452s
+user	0m36.372s
+sys	0m1.021s

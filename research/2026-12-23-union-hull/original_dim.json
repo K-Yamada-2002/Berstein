@@ -1,0 +1,26 @@
+{
+  "mix1317": {
+    "lower": {
+      "bound": "6506991541/10000000000",
+      "worst_vertex": 11,
+      "minimum_margin_times_10_22": 44661014108
+    },
+    "upper": {
+      "bound": "16267478853/25000000000",
+      "worst_vertex": 11,
+      "minimum_margin_times_10_22": 45157800747
+    }
+  },
+  "mix13cp35": {
+    "lower": {
+      "bound": "13014937239/20000000000",
+      "worst_vertex": 30,
+      "minimum_margin_times_10_22": 44249664892
+    },
+    "upper": {
+      "bound": "65074686197/100000000000",
+      "worst_vertex": 30,
+      "minimum_margin_times_10_22": 45570586116
+    }
+  }
+}

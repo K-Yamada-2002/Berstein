@@ -1,0 +1,16 @@
+accepted 1 checked 129958 cached 129958 hits 188796 dominance 40076 boxes 144675 tested 2940455 donors 4469116
+remaining 1 passed 111108 rejected 4331
+remaining 2 passed 11641 rejected 428
+remaining 3 passed 1354 rejected 0
+remaining 4 passed 661 rejected 0
+remaining 5 passed 306 rejected 0
+remaining 6 passed 75 rejected 0
+remaining 7 passed 35 rejected 0
+remaining 8 passed 13 rejected 0
+remaining 9 passed 3 rejected 0
+remaining 10 passed 2 rejected 0
+remaining 11 passed 1 rejected 0
+
+real	0m4.557s
+user	0m3.605s
+sys	0m0.939s
