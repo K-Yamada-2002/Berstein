@@ -1,0 +1,114 @@
+--- verify.cpp
++++ verify_conditioned.cpp
+@@ -259,7 +259,11 @@
+ };
+ struct Box { Param x,y,k; };
+ using Pieces=vector<Range>;
++#ifdef WIDTH_ESCAPE
++#error "Conditioned donor not yet combined with rank-dependent escape rows"
++#endif
+ Int calls=0, tested=0, offered=0, peak=0;
++Int conditioned_calls=0,conditioned_bands=0,conditioned_nontrivial=0;
+ 
+ // Remove a closed donor from the requested intervals. Keep endpoints of
+ // remaining pieces, so a successful cover needs no topological convention.
+@@ -332,6 +336,71 @@
+         };
+         intersect_rows(intersect_rows,first,0,D);
+     }
++
++    // Stronger safe alternative to intersection of normalized child runs:
++    // condition the parent ratio on the child width-ratio bin, then intersect
++    // the guaranteed parent-space unions. Shape bounds remain conservative.
++    void donate_conditioned(int first,int last,const Axis& x,const Axis& y,
++                Segment x0,Segment x1,Segment y0,Segment y1, Range w, Range t) {
++        if (first==last || need.empty() || !(w.lo>0 && t.lo>0)) return;
++        conditioned_calls++;
++        int parity=sign^((x.length+y.length)&1);
++        auto project_on=[&](Int a,Int b,Int lo,Int hi,bool upper) {
++            Int r=(upper==(b>a))?hi:lo;
++            Wide z=Wide(Q)*a+Wide(r)*b;
++            return upper?ceil_q(z,Q+r):floor_q(z,Q+r);
++        };
++        Pieces common{{0,Int(D)*Q}};
++        bool some=false;
++        for (int k=first;k<=last;k++) {
++            Wide ln,ld,hn,hd;
++            if (k<0) {
++                ln=Wide(cut(k*(T/F)))*w.lo; ld=t.hi;
++                hn=Wide(cut((k+1)*(T/F)))*w.hi; hd=t.lo;
++            } else {
++                ln=Wide(Q)*Q*w.lo; ld=Wide(cut(-k*(T/F)))*t.hi;
++                hn=Wide(Q)*Q*w.hi; hd=Wide(cut(-(k+1)*(T/F)))*t.lo;
++            }
++            Wide rawlo=ln/ld, rawhi=(hn+hd-1)/hd;
++            if (rawlo>high || rawhi<low) continue;
++            Int lo=Int(max(Wide(low),rawlo)), hi=Int(min(Wide(high),rawhi));
++            check(lo<=hi,"empty conditioned parent ratio");
++            some=true;
++            int ab=k<0 ? x.state*N+y.state : y.state*N+x.state;
++            int id=owner[(2*ab+parity+1)*W*F+(k<0?k:-1-k)];
++            bool flip=bool((x.length%2)^(parity && k>=0));
++            Pieces bins;
++            for (auto [a,b]:table[id]) {
++                if(flip) {int tmp=a;a=D-b;b=D-tmp;}
++                Int left=project_on(knot(x1,a,true),knot(y1,a,true),lo,hi,true);
++                Int right=project_on(knot(x0,b,false),knot(y0,b,false),lo,hi,false);
++                if(left<right)bins.push_back({left,right});
++            }
++            sort(bins.begin(),bins.end(),[](Range a,Range b){return a.lo<b.lo;});
++            Pieces joined;
++            for(auto v:bins) {
++                if(!joined.empty() && v.lo<=joined.back().hi)joined.back().hi=max(joined.back().hi,v.hi);
++                else joined.push_back(v);
++            }
++            Pieces next;
++            size_t i=0,j=0;
++            while(i<common.size()&&j<joined.size()) {
++                Int a=max(common[i].lo,joined[j].lo), b=min(common[i].hi,joined[j].hi);
++                if(a<b)next.push_back({a,b});
++                if(common[i].hi<=joined[j].hi)i++;else j++;
++            }
++            common.swap(next);
++            if(common.empty())return;
++        }
++        if(!some)return; // unreachable in valid bounds, but cannot prove vacuously
++        for(auto p:common) {
++            bool useful=any_of(need.begin(),need.end(),[&](Range q){return q.hi>p.lo && q.lo<p.hi;});
++            if(useful)conditioned_nontrivial++;
++            conditioned_bands++;
++            erase_part(need,p.lo,p.hi);
++        }
++    }
++
+     // Traversal and early returns only omit possible moves.
+     void visit(int u,int v) {
+         if (need.empty()) return;
+@@ -358,6 +427,7 @@
+         int last=locate(high,w.lo,t.hi,true);
+         if ((u||v) && -W*F<=first && first<=last && last<W*F && last-first<256) {
+             donate(first,last,x,y,x0,x1,z0,z1);
++            donate_conditioned(first,last,x,y,x0,x1,z0,z1,w,t);
+             if (!relevant()) return;
+         }
+         auto restricted=[&](const Axis& a,const Axis& b) {
+@@ -373,8 +443,10 @@
+             Range t=span(r0,r1,shape(sides[j],box.y.b)-shape(sides[j],box.y.a));
+             int start=locate(low,w.hi,t.lo,false);
+             int end=locate(high,w.lo,t.hi,true);
+-            if (-W*F<=start && start<=end && end<W*F && end-start<256)
++            if (-W*F<=start && start<=end && end<W*F && end-start<256) {
+                 donate(start,end,a,b,l0,l1,v0,v1);
++                donate_conditioned(start,end,a,b,l0,l1,v0,v1,w,t);
++            }
+         };
+         if (x.partial>=0) restricted(tree[i][x.partial],y);
+         if (y.partial>=0) restricted(x,tree[j][y.partial]);
+@@ -450,6 +522,7 @@
+     cout<<"{\"cells\":"<<cells<<",\"intervals\":"<<intervals
+         <<",\"atoms\":"<<atoms<<",\"boxes\":"<<calls<<",\"nodes\":"<<tested
+         <<",\"donors\":"<<offered<<",\"max_depth\":"<<peak
++        <<",\"conditioned_calls\":"<<conditioned_calls<<",\"conditioned_bands\":"<<conditioned_bands<<",\"conditioned_nontrivial\":"<<conditioned_nontrivial
+         <<",\"failures\":"<<failed<<"}"<<endl;
+     return failed||!cells ? 2 : 0;
+ } catch (const exception& e) {

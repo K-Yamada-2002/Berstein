@@ -1,0 +1,36 @@
+failed 32637:7
+failed 67843:50
+failed 34228:5
+failed 67732:61
+failed 1261:5
+progress epoch 0 rows 1000 atoms 37595 pending 10097 bad 1049 tests 9346 cache 0
+progress epoch 0 rows 2000 atoms 78707 pending 12418 bad 2395 tests 21032 cache 0
+epoch 0 rows 2000 atoms 78707 pending 12418 bad 2395 removed 2395 tests 21032 cache 0
+failed 32636:7
+failed 67844:49
+failed 1373:31
+failed 1373:32
+failed 1374:31
+progress epoch 1 rows 1000 atoms 36985 pending 9924 bad 930 tests 29016 cache 1258
+progress epoch 1 rows 2000 atoms 75343 pending 12541 bad 2202 tests 39427 cache 2117
+... retained tail ...
+failed 1373:32
+failed 1374:31
+progress epoch 1 rows 1000 atoms 36985 pending 9924 bad 930 tests 29016 cache 1258
+progress epoch 1 rows 2000 atoms 75343 pending 12541 bad 2202 tests 39427 cache 2117
+epoch 1 rows 2000 atoms 75343 pending 12541 bad 2202 removed 4597 tests 39427 cache 2117
+failed 29988:11
+failed 29987:10
+failed 1335:55
+failed 1335:59
+failed 1336:54
+progress epoch 2 rows 1000 atoms 35065 pending 9859 bad 743 tests 45707 cache 4129
+progress epoch 2 rows 2000 atoms 73980 pending 12352 bad 1815 tests 54479 cache 6028
+epoch 2 rows 2000 atoms 73980 pending 12352 bad 1815 removed 6412 tests 54479 cache 6028
+failed 34228:38
+failed 34227:2
+failed 30953:55
+failed 30953:56
+failed 30952:53
+epoch 3 rows 961 atoms 31744 pending 9643 bad 526 removed 6938 tests 58867 cache 8688
+time limit removed 6938 tests 58867 cache 8688

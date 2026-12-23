@@ -1,0 +1,54 @@
+
+### lazy-delete.log
+attempt 4996 local 97 verified 1621 delete 59430 count 1 total 21325 checks 15201803 sec 215.756
+attempt 4997 local 432 verified 16708 delete 59429 count 1 total 21326 checks 15202272 sec 215.774
+attempt 4998 local 462 verified 18827 delete 59430 count 1 total 21327 checks 15202769 sec 215.788
+attempt 4999 local 465 verified 18870 delete 27097 count 1 total 21328 checks 15203260 sec 215.798
+CAPPED attempts 5000 checks 15203260 deletions 21328 elapsed 215.798
+
+### lazy-cached.log
+attempt 6514 local 5915 verified 309596 delete 94094 count 4 total 21670 checks 35976788 hits 35605612 misses 371176 sec 373.075
+attempt 6515 local 5916 verified 309592 delete 94095 count 2 total 21672 checks 35982706 hits 35611526 misses 371180 sec 373.215
+attempt 6516 local 5918 verified 309828 delete 710856 count 2 total 21674 checks 35988626 hits 35617441 misses 371185 sec 373.278
+attempt 6517 local 5204 verified 270034 delete 126240 count 1 total 21675 checks 35993833 hits 35622643 misses 371190 sec 373.354
+attempt 6518 local 5891 verified 308260 delete 119214 count 2 total 21677 checks 35999727 hits 35628531 misses 371196 sec 373.434
+
+### lazy-incremental.log
+pops 262144 checks 3036690 removed 374259 active atoms 9032089 pending 54656 blocks 2601816 invalidations 106206 elapsed 93.28
+pops 266240 checks 3102550 removed 380577 active atoms 9123302 pending 55151 blocks 2659926 invalidations 108893 elapsed 95.6843
+pops 270336 checks 3167696 removed 388826 active atoms 9208969 pending 55472 blocks 2715266 invalidations 111844 elapsed 97.808
+pops 274432 checks 3225748 removed 396280 active atoms 9279532 pending 55660 blocks 2764470 invalidations 114466 elapsed 99.9279
+pops 278528 checks 3296852 removed 405702 active atoms 9365497 pending 55843 blocks 2824667 invalidations 117546 elapsed 102.731
+
+### lazy-shape.log
+pops 376832 checks 4759328 removed 638467 active atoms 11527992 pending 65928 blocks 4016809 invalidations 198072 elapsed 117.096
+pops 380928 checks 4819394 removed 645783 active atoms 11588804 pending 66339 blocks 4067886 invalidations 202170 elapsed 119.025
+pops 385024 checks 4872067 removed 652031 active atoms 11678113 pending 66653 blocks 4112932 invalidations 205147 elapsed 120.333
+pops 389120 checks 4934013 removed 659196 active atoms 11754040 pending 67192 blocks 4166104 invalidations 208742 elapsed 122.16
+pops 393216 checks 4994529 removed 667602 active atoms 11847957 pending 67821 blocks 4216647 invalidations 211552 elapsed 124.821
+
+### lazy-shape-split.log
+pops 479232 checks 2249110 removed 403213 active atoms 10714605 pending 113050 blocks 960958 invalidations 259761 elapsed 948.001
+pops 483328 checks 2274148 removed 408185 active atoms 10768111 pending 113643 blocks 970553 invalidations 263188 elapsed 967.525
+pops 487424 checks 2297798 removed 412517 active atoms 10806003 pending 114043 blocks 980094 invalidations 266540 elapsed 982.77
+pops 491520 checks 2321552 removed 417460 active atoms 10859014 pending 114549 blocks 989076 invalidations 269460 elapsed 998.979
+CAPPED pops 491733 checks 2322961 removed 417694 active atoms 10858907 pending 114580 blocks 989653 invalidations 269660 elapsed 1000
+
+### cp26-local.log
+pops 598016 checks 3013770 removed 753045 active atoms 6434136 pending 55706 blocks 1052848 invalidations 362250 elapsed 386.603
+pops 602112 checks 3034258 removed 757326 active atoms 6449519 pending 55939 blocks 1060859 invalidations 365599 elapsed 406.328
+pops 606208 checks 3057128 removed 762825 active atoms 6468556 pending 56094 blocks 1068843 invalidations 368760 elapsed 426.343
+pops 610304 checks 3078794 removed 767703 active atoms 6492684 pending 56282 blocks 1076846 invalidations 371931 elapsed 444.141
+pops 614400 checks 3100162 removed 772512 active atoms 6503458 pending 56681 blocks 1084769 invalidations 375367 elapsed 460.71
+
+### cp26-seed-repair.log
+pops 98304 checks 308176 removed 25008 active atoms 1888479 pending 88673 blocks 178232 invalidations 37703 elapsed 555.966
+pops 102400 checks 323098 removed 26319 active atoms 1950442 pending 90061 blocks 186430 invalidations 39791 elapsed 569.991
+pops 106496 checks 337882 removed 27581 active atoms 2015581 pending 91090 blocks 194608 invalidations 41756 elapsed 581.359
+pops 110592 checks 352866 removed 28912 active atoms 2073955 pending 92723 blocks 202817 invalidations 44008 elapsed 595.732
+CAPPED pops 111573 checks 356299 removed 29207 active atoms 2090719 pending 92983 blocks 204729 invalidations 44439 elapsed 600.686
+
+### hazel-seed-lazy.log
+restored verified 0 pending rows 1
+failed local demand 677342
+result 0 checks 10 verified 56 pending 19 preferred 0/0 boxes 46 donors 7034 elapsed 0.0228414

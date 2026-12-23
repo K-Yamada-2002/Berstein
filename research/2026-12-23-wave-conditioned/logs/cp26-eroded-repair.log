@@ -1,0 +1,15 @@
+failed 62527:26
+failed 62527:27
+failed 68927:26
+failed 68927:27
+failed 62526:26
+epoch 0 rows 970 atoms 30017 pending 9733 bad 918 removed 918 tests 7756 cache 0
+time limit removed 918 tests 7756 cache 0
+... retained tail ...
+failed 62527:26
+failed 62527:27
+failed 68927:26
+failed 68927:27
+failed 62526:26
+epoch 0 rows 970 atoms 30017 pending 9733 bad 918 removed 918 tests 7756 cache 0
+time limit removed 918 tests 7756 cache 0

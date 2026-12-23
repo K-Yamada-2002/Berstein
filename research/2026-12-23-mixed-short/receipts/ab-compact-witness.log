@@ -1,0 +1,2 @@
+{"key": [0, 42, 1, 2, 4, 12], "depth": 3, "accepted": false, "donors": 41, "uncovered_parts": 1, "witness": {"point": ["-193/100000", "603037/1000000", "-54511/200000"], "within_grid_moves": 16, "serving_moves": 0, "depth": 3}, "elapsed": 17.115}
+{"key": [0, 42, 1, 2, 4, 12], "depth": 4, "accepted": false, "donors": 42, "uncovered_parts": 2, "witness": {"point": ["-329/250000", "301809/500000", "-271363/1000000"], "within_grid_moves": 29, "serving_moves": 0, "depth": 4}, "elapsed": 22.163}

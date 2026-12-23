@@ -1,0 +1,10 @@
+rect exact 9664 nonrect 336 CPU 7.09656
+rect exact 19133 nonrect 867 CPU 19.3636
+rect exact 28604 nonrect 1396 CPU 28.684
+rect exact 38032 nonrect 1968 CPU 37.5507
+rect exact 47170 nonrect 2830 CPU 52.8271
+rect exact 56469 nonrect 3531 CPU 66.658
+rect exact 65791 nonrect 4209 CPU 81.1081
+rect exact 74942 nonrect 5058 CPU 96.9059
+rect exact 78432 nonrect 5417 CPU 102.776
+records_identical

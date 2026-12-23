@@ -1,0 +1,124 @@
+--- verify_shape_adaptive.cpp
++++ verify_variant.cpp
+@@ -294,6 +294,31 @@
+ #error "Conditioned donor not yet combined with rank-dependent escape rows"
+ #endif
+ Int calls=0, tested=0, offered=0, peak=0;
++
++vector<vector<int>> landing_families;
++void load_variant_map(){
++ landing_families.resize(N);
++ const char* path=getenv("VARIANT_MAP");
++ if(!path){for(int i=0;i<N;i++)landing_families[i].push_back(i);return;}
++ ifstream in(path);int n;in>>n;check(in&&n==N,"variant mapping size");
++ for(int i=0;i<N;i++){
++   int count;in>>count;check(in&&1<=count&&count<=N,"variant count");
++   while(count--){
++     int j;in>>j;check(in&&0<=j&&j<N,"variant id");
++     const auto&a=sides[i];const auto&b=sides[j];
++     check(a.next==b.next&&a.m.lo==b.m.lo&&a.m.hi==b.m.hi&&a.M.lo==b.M.lo&&a.M.hi==b.M.hi&&
++       a.partial==b.partial&&a.second==b.second,"variant changes continuation");
++     landing_families[i].push_back(j);
++   }
++ }
++ check((in>>ws).eof(),"variant trailing");
++ // Every digit image of a declared shape box fits the ordinary target;
++ // independent graph-generation audit must also bind symbolic extrema.
++ for(int i=0;i<N;i++)for(int d=1;d<=3;d++)if(sides[i].next[d-1]>=0){
++   auto a=sides[i].shape,b=sides[sides[i].next[d-1]].shape;
++   check(Wide(b.lo)*(Int(d)*Q+a.hi)<=Wide(Q)*Q&&Wide(Q)*Q<=Wide(b.hi)*(Int(d)*Q+a.lo),"variant transition shape");
++ }
++}
+ vector<vector<int>> shape_support;
+ Int skipped_shape_boxes=0;
+ void load_shape_mask() {
+@@ -367,10 +392,10 @@
+     }
+     // One row for each child bin. Intersect before using a run.
+     void donate(int first,int last,const Axis& x,const Axis& y,
+-                Segment x0,Segment x1,Segment y0,Segment y1) {
++                Segment x0,Segment x1,Segment y0,Segment y1,int vx,int vy) {
+         int parity=sign^((x.length+y.length)&1);
+         auto lookup=[&](int k) {
+-            int ab=k<0 ? x.state*N+y.state : y.state*N+x.state;
++            int ab=k<0 ? vx*N+vy : vy*N+vx;
+             return owner[(2*ab+parity+1)*W*F+(k<0?k:-1-k)];
+         };
+         auto flip=[&](int k) {return bool((x.length%2)^(parity && k>=0));};
+@@ -403,7 +428,7 @@
+     // condition the parent ratio on the child width-ratio bin, then intersect
+     // the guaranteed parent-space unions. Shape bounds remain conservative.
+     void donate_conditioned(int first,int last,const Axis& x,const Axis& y,
+-                Segment x0,Segment x1,Segment y0,Segment y1, Range w, Range t) {
++                Segment x0,Segment x1,Segment y0,Segment y1, Range w, Range t,int vx,int vy) {
+         if (first==last || need.empty() || !(w.lo>0 && t.lo>0)) return;
+         conditioned_calls++;
+         int parity=sign^((x.length+y.length)&1);
+@@ -428,7 +453,7 @@
+             Int lo=Int(max(Wide(low),rawlo)), hi=Int(min(Wide(high),rawhi));
+             check(lo<=hi,"empty conditioned parent ratio");
+             some=true;
+-            int ab=k<0 ? x.state*N+y.state : y.state*N+x.state;
++            int ab=k<0 ? vx*N+vy : vy*N+vx;
+             int id=owner[(2*ab+parity+1)*W*F+(k<0?k:-1-k)];
+             bool flip=bool((x.length%2)^(parity && k>=0));
+             Pieces bins;
+@@ -463,6 +488,29 @@
+         }
+     }
+ 
++
++    Range after_shape(int i,const Axis& a,Param p) const {
++        auto f=a.f;
++        auto eval=[&](int knot,bool upper){
++            Int r=shape(sides[i],knot);
++            Int num=f.a*r+f.c*Q,den=f.b*r+f.d*Q;
++            return upper?ceil_q(Wide(num)*Q,den):floor_q(Wide(num)*Q,den);
++        };
++        return {min(eval(p.a,false),eval(p.b,false)),max(eval(p.a,true),eval(p.b,true))};
++    }
++    void donate_choices(int first,int last,const Axis&x,const Axis&y,
++                        Segment x0,Segment x1,Segment y0,Segment y1,Range w,Range t) {
++        Range rx=after_shape(i,x,box.x),ry=after_shape(j,y,box.y);
++        for(int vx:landing_families[x.state]){
++            if(sides[vx].shape.lo>rx.lo||rx.hi>sides[vx].shape.hi)continue;
++            for(int vy:landing_families[y.state]){
++                if(sides[vy].shape.lo>ry.lo||ry.hi>sides[vy].shape.hi)continue;
++                donate(first,last,x,y,x0,x1,y0,y1,vx,vy);
++                donate_conditioned(first,last,x,y,x0,x1,y0,y1,w,t,vx,vy);
++                if(need.empty())return;
++            }
++        }
++    }
+     // Traversal and early returns only omit possible moves.
+     void visit(int u,int v) {
+         if (need.empty()) return;
+@@ -488,8 +536,7 @@
+         int first=locate(low,w.hi,t.lo,false);
+         int last=locate(high,w.lo,t.hi,true);
+         if ((u||v) && -W*F<=first && first<=last && last<W*F && last-first<256) {
+-            donate(first,last,x,y,x0,x1,z0,z1);
+-            donate_conditioned(first,last,x,y,x0,x1,z0,z1,w,t);
++            donate_choices(first,last,x,y,x0,x1,z0,z1,w,t);
+             if (!relevant()) return;
+         }
+         auto restricted=[&](const Axis& a,const Axis& b) {
+@@ -506,8 +553,7 @@
+             int start=locate(low,w.hi,t.lo,false);
+             int end=locate(high,w.lo,t.hi,true);
+             if (-W*F<=start && start<=end && end<W*F && end-start<256) {
+-                donate(start,end,a,b,l0,l1,v0,v1);
+-                donate_conditioned(start,end,a,b,l0,l1,v0,v1,w,t);
++                donate_choices(start,end,a,b,l0,l1,v0,v1,w,t);
+             }
+         };
+         if (x.partial>=0) restricted(tree[i][x.partial],y);
+@@ -566,7 +612,7 @@
+     S=stoi(argv[3]); depth=stoi(argv[4]);
+     check(1<=S && S<=128 && 1<=depth && depth<=8,"bad refinement");
+     load(argv[1],argv[2]);
+-    load_shape_mask();
++    load_shape_mask();load_variant_map();
+     tree.resize(N);
+     for (int i=0;i<N;i++) make_tree(i);
+     Int failed=0, cells=0, intervals=0, atoms=0;

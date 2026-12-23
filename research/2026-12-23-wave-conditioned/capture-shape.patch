@@ -1,0 +1,58 @@
+--- verify_hub_capture.cpp
++++ verify_shape_capture.cpp
+@@ -292,6 +292,28 @@
+ #error "Conditioned donor not yet combined with rank-dependent escape rows"
+ #endif
+ Int calls=0, tested=0, offered=0, peak=0;
++vector<vector<int>> shape_support;
++Int skipped_shape_boxes=0;
++void load_shape_mask() {
++    const char* path=getenv("WAVE_SHAPE_MASK");
++    if(!path)return;
++    ifstream in(path);int n,s;in>>n>>s;
++    check(in&&n==N&&s==S,"shape-mask dimensions");
++    shape_support.assign(N,vector<int>(S+1));
++    for(int i=0;i<N;i++){
++       string w;in>>w;check(in&&int(w.size())==S,"shape-mask row");
++       for(int k=0;k<S;k++){
++          check(w[k]=='0'||w[k]=='1',"shape-mask bit");
++          shape_support[i][k+1]=shape_support[i][k]+(w[k]=='1');
++       }
++       check(shape_support[i][S]>0,"empty shape state");
++    }
++    check((in>>ws).eof(),"shape-mask trailing data");
++}
++bool supported_shape(int i,int a,int b){
++    return shape_support.empty()||shape_support[i][b]>shape_support[i][a];
++}
++
+ Int conditioned_calls=0,conditioned_bands=0,conditioned_nontrivial=0;
+ 
+ // Remove a closed donor from the requested intervals. Keep endpoints of
+@@ -542,6 +564,10 @@
+         }
+     }
+     bool proof(int level) {
++        if(!supported_shape(i,box.x.a,box.x.b)||!supported_shape(j,box.y.a,box.y.b)) {
++            skipped_shape_boxes++;
++            return true;
++        }
+         calls++;
+         peak=max(peak,Int(level));
+         low=cut(box.k.a); high=cut(box.k.b);
+@@ -572,6 +598,7 @@
+     S=stoi(argv[3]); depth=stoi(argv[4]);
+     check(1<=S && S<=128 && 1<=depth && depth<=8,"bad refinement");
+     load(argv[1],argv[2]);
++    load_shape_mask();
+     tree.resize(N);
+     for (int i=0;i<N;i++) make_tree(i);
+     Int failed=0, cells=0, intervals=0, atoms=0;
+@@ -595,6 +622,7 @@
+         <<",\"atoms\":"<<atoms<<",\"boxes\":"<<calls<<",\"nodes\":"<<tested
+         <<",\"donors\":"<<offered<<",\"max_depth\":"<<peak
+         <<",\"conditioned_calls\":"<<conditioned_calls<<",\"conditioned_bands\":"<<conditioned_bands<<",\"conditioned_nontrivial\":"<<conditioned_nontrivial
++        <<",\"skipped_shape_boxes\":"<<skipped_shape_boxes
+         <<",\"failures\":"<<failed<<"}"<<endl;
+     return failed||!cells ? 2 : 0;
+ } catch (const exception& e) {

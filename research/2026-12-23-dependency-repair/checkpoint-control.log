@@ -1,0 +1,4 @@
+samples: pass fraction runs max_runs changed visits CPU_seconds
+1 0.992697 8214 3 987 29475 0.002658
+boxes: pass fraction runs changed boxes visits accepted failed holes dependencies capped CPU_seconds
+1 0.976277 10547 2735 31566 231679 59395 3100 4276 82160 0 0.044789

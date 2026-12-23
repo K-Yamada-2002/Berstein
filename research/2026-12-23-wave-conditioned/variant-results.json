@@ -1,0 +1,23 @@
+{
+  "sample": {
+    "rows": 46464,
+    "base_atoms": 2487125,
+    "variant_atoms": 2492327,
+    "gained": 5202,
+    "lost": 0,
+    "changed_rows": 4838
+  },
+  "box2": {
+    "rows": 46464,
+    "base_atoms": 2440495,
+    "variant_atoms": 2456405,
+    "gained": 15910,
+    "lost": 0,
+    "changed_rows": 12530
+  },
+  "one_step": {
+    "old_pass": 0,
+    "new_pass": 272,
+    "strict_rescue": 272
+  }
+}

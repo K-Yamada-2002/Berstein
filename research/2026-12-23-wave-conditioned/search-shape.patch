@@ -1,0 +1,43 @@
+--- discover_conditioned_fast.cpp
++++ discover_shape.cpp
+@@ -298,6 +298,24 @@
+     int edge[2], bottom[2], k[2];
+ };
+ int S, T, limit;
++vector<vector<int>> shape_support;
++long long shape_skips=0;
++void load_shape_mask() {
++ const char* path=getenv("WAVE_SHAPE_MASK");if(!path)return;
++ ifstream in(path);int nn,ss;in>>nn>>ss;assert(in&&nn==n&&ss==S);
++ shape_support.assign(n,vector<int>(S+1));
++ for(int i=0;i<n;i++){string w;in>>w;assert(in&&int(w.size())==S);for(int k=0;k<S;k++){assert(w[k]=='0'||w[k]=='1');shape_support[i][k+1]=shape_support[i][k]+(w[k]=='1');}assert(shape_support[i][S]);}
++ assert((in>>ws).eof());
++}
++bool trim_shape(int i,int& a,int& b) {
++ if(shape_support.empty())return true;
++ auto& p=shape_support[i];
++ if(p[a]==p[b])return false;
++ while(p[a]==p[a+1])a++;
++ while(p[b]==p[b-1])b--;
++ return true;
++}
++
+ int slots = 1, stride;
+ vector<int> owner;
+ struct Loss {
+@@ -633,6 +651,7 @@
+     // A failure at the subdivision cap costs a whole atom, regardless
+     // of whether the uncovered part is a real projection gap.
+     void rec(Node box, int lev) {
++        if(!trim_shape(i,box.edge[0],box.edge[1])||!trim_shape(j,box.bottom[0],box.bottom[1])){shape_skips++;return;}
+         calls++;
+         seen++;
+         Part p(this, box, lev);
+@@ -880,6 +899,7 @@
+             axes[i].clear();
+     }
+     depth = final_depth;
++    load_shape_mask();
+     for (int i = 0; i < n; i++) {
+         axes[i].resize(S + 1);
+         for (int j = 0; j <= S; j++)

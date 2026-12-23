@@ -1,0 +1,16 @@
+{
+  "A": {
+    "raw": 568,
+    "ordinary": 22,
+    "partial": 0,
+    "language_classes": 22,
+    "rounds": 5
+  },
+  "B": {
+    "raw": 564,
+    "ordinary": 23,
+    "partial": 0,
+    "language_classes": 23,
+    "rounds": 5
+  }
+}

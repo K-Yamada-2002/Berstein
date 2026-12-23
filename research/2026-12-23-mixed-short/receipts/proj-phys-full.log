@@ -1,0 +1,22 @@
+N 1 count 32768 options 546 hub 0:0
+sample 1 live 5552 hub 5552 drop 6 CPU 0.001283
+sample 2 live 5539 hub 5539 drop 13 CPU 0.002381
+sample 3 live 5517 hub 5517 drop 22 CPU 0.003446
+sample 4 live 5505 hub 5505 drop 12 CPU 0.004402
+sample 5 live 5487 hub 5487 drop 18 CPU 0.005493
+sample 6 live 5478 hub 5478 drop 9 CPU 0.006712
+sample 7 live 5467 hub 5467 drop 11 CPU 0.007804
+sample 8 live 5458 hub 5458 drop 9 CPU 0.00865
+sample 9 live 5446 hub 5446 drop 12 CPU 0.009701
+sample 10 live 5442 hub 5442 drop 4 CPU 0.010527
+sample 11 live 5438 hub 5438 drop 4 CPU 0.011951
+sample 12 live 5435 hub 5435 drop 3 CPU 0.012627
+sample 13 live 5432 hub 5432 drop 3 CPU 0.013299
+sample 14 live 5431 hub 5431 drop 1 CPU 0.013949
+sample 15 live 5428 hub 5428 drop 3 CPU 0.014597
+sample 16 live 5427 hub 5427 drop 1 CPU 0.015236
+box 1 live 5213 hub 5213 drop 214 CPU 0.372514
+box 2 live 3951 hub 3951 drop 1262 CPU 2.34895
+box 3 live 856 hub 856 drop 3095 CPU 5.84292
+box 4 live 8 hub 8 drop 848 CPU 6.65768
+box 5 live 0 hub 0 drop 8 CPU 6.6667

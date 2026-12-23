@@ -1,0 +1,22 @@
+{
+  "mixed-residual-before-latecap.rows": {
+    "bytes": 4023188,
+    "sha256": "ffee089fc30667f21f98e265416698d67fca0e52185be522fe60d89d15f80db6"
+  },
+  "mixed-residual-latecap.rows": {
+    "bytes": 4125867,
+    "sha256": "1ab78f6bfcf1e82d7f6708d3a3a10666046aa48e79b18c3bb95fe28a19eb396b"
+  },
+  "tiny-eroded-residual.rows": {
+    "bytes": 1054981,
+    "sha256": "0bfd6116a0f85b5c6d7fa394f9a3de171d0c60b986e2b345b8b0880e7d678509"
+  },
+  "cp26-eroded-residual.rows": {
+    "bytes": 351671,
+    "sha256": "fe715d94839f7a05b0dda1997a653699981b14a702fd7333ea0db8c552038685"
+  },
+  "variant-local-residual.rows": {
+    "bytes": 2126497,
+    "sha256": "48b702c49eb7c662c841bcc668a38cf36cc1ec9166427bba2a914780590c1de0"
+  }
+}

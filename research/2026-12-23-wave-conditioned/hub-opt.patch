@@ -1,0 +1,78 @@
+--- hub.cpp
++++ hub_opt.cpp
+@@ -25,6 +25,7 @@
+ } s[MAX];
+ int n, W, D, depth, tick;
+ int axis_depth=8;
++vector<int> hubdist;vector<bool> hubactive;
+ constexpr int drop = 1, period = 8;
+ bool extreme;
+ double lp, U;
+@@ -156,12 +157,14 @@
+             return;
+         const auto &a = A[u];
+         const auto &b = B[v];
++        if(a.len+b.len+hubdist[a.to]+hubdist[b.to]>depth || a.len+hubdist[a.to]>axis_depth || b.len+hubdist[b.to]>axis_depth)return;
+         double l = p * a.l + q * (sg ? 1 - b.h : b.l), w = p * a.w + q * b.w;
+         if (!useful(l, l + w))
+             return;
+         visits++;
+         double ratio = kk + b.scale - a.scale;
+         auto donate = [&](const Axis &a, const Axis &b) {
++            if(!hubactive[a.to]||!hubactive[b.to])return;
+             double l = p * a.l + q * (sg ? 1 - b.h : b.l), w = p * a.w + q * b.w;
+             if (!useful(l, l + w))
+                 return;
+@@ -495,6 +498,7 @@
+             auto &y = (*b[0])[v];
+             auto &X = (*a[1])[u];
+             auto &Y = (*b[1])[v];
++            if(x.len+y.len+hubdist[x.to]+hubdist[y.to]>depth || x.len+hubdist[x.to]>axis_depth || y.len+hubdist[y.to]>axis_depth)return;
+             double p0 = x.l, p1 = X.l, q0 = g ? 1 - y.h : y.l, q1 = g ? 1 - Y.h : Y.l;
+             double low = project(p1, q1, 1), high = project(x.h, g ? 1 - y.l : y.h, 0);
+             if (!useful(low, high))
+@@ -503,6 +507,7 @@
+             int lo = int(floor(slots * (k0 + min(y.scale, Y.scale) - max(x.scale, X.scale)) + 1e-9));
+             int hi = int(ceil(slots * (k1 + max(y.scale, Y.scale) - min(x.scale, X.scale)) - 1e-9)) - 1;
+             auto donate = [&](const Axis &x, const Axis &X, const Axis &y, const Axis &Y) {
++                if(!hubactive[x.to]||!hubactive[y.to])return;
+                 double p0 = x.l, p1 = X.l, q0 = g ? 1 - y.h : y.l, q1 = g ? 1 - Y.h : Y.l;
+                 if (!useful(project(p1,q1,1), project(x.h,g ? 1-y.l : y.h,0)))
+                     return;
+@@ -780,10 +785,15 @@
+     int final_depth = depth;
+     depth = seed_depth;
+     table.resize(2 * n * n * W, Set{{0, D}});
++    hubactive.assign(n,true);
+     if (const char* hubs=getenv("WAVE_HUBS")) {
+-        string h(hubs);replace(h.begin(),h.end(),',',' ');istringstream f(h);vector<bool> active(n);int a;while(f>>a){assert(0<=a && a<n);active[a]=true;}
+-        for(int i=0;i<n;i++)for(int j=0;j<n;j++)if(!active[i]||!active[j])for(int k=0;k<2*W;k++)table[(i*n+j)*2*W+k].clear();
+-    }
++        hubactive.assign(n,false);
++        string h(hubs);replace(h.begin(),h.end(),',',' ');istringstream f(h);int a;while(f>>a){assert(0<=a && a<n);hubactive[a]=true;}
++        for(int i=0;i<n;i++)for(int j=0;j<n;j++)if(!hubactive[i]||!hubactive[j])for(int k=0;k<2*W;k++)table[(i*n+j)*2*W+k].clear();
++    }
++    hubdist.assign(n,1000);
++    for(int i=0;i<n;i++)if(hubactive[i]||(s[i].partial>=0&&hubactive[s[i].partial])||(s[i].second>=0&&hubactive[s[i].second]))hubdist[i]=0;
++    for(int r=0;r<n;r++)for(int i=0;i<n;i++)for(int j:s[i].tr)if(j>=0)hubdist[i]=min(hubdist[i],1+hubdist[j]);
+     int prior = stage ? atoi(argv[15]) : 0;
+     if (prior) {
+         assert(1 <= prior && prior <= n);
+@@ -808,7 +818,7 @@
+         for (int i = 0; i < n; i++) {
+             axes[i].resize(2);
+             for (int j = 0; j < 2; j++)
+-                axes[i][j].init(i, s[i].r[j]);
++                if(hubactive[i])axes[i][j].init(i, s[i].r[j]);
+         }
+         cout << "samples: pass fraction runs max_runs changed visits CPU_seconds" << endl;
+         sample(seed_steps, prior);
+@@ -823,7 +833,7 @@
+     for (int i = 0; i < n; i++) {
+         axes[i].resize(S + 1);
+         for (int j = 0; j <= S; j++)
+-            axes[i][j].init(i, s[i].r[0] + (s[i].r[1] - s[i].r[0]) * j / S);
++            if(hubactive[i])axes[i][j].init(i, s[i].r[0] + (s[i].r[1] - s[i].r[0]) * j / S);
+     }
+     for (int d = -W * T; d <= 0; d++) {
+         double q = exp(lp * d / T);
