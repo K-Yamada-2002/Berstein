@@ -28,6 +28,8 @@ The figure shows the record **inside the target**: green denotes intervals verif
 
 ## Lean verification
 
+**[Main theorem declarations and verification guide](docs/lean-guide.md)**: direct links to the Lean source, mathematical statements, and replay instructions.
+
 The ongoing [Lean formalization](research/2026-11-27-lean-mixed39/README.md) uses the same certificate philosophy as `verify-freiman-constant`. The mathematical soundness implications are checked by Lean's kernel; large finite certificates are checked by executing the verified checkers on hash-pinned input files (not by reducing every input byte in the kernel). The source and replay instructions are included, and the numerical interval registry is unchanged.
 
 - **Completed replay:** the connected interval from the exact lower bound $g\approx4.373473241262008879$ to the exact upper bound $\alpha\approx4.520794225892001378$ is verified in $L\cap M$ with the [left-spine replay](research/2026-11-27-lean-mixed39/ternary-annulus/spine-452/b19-replay/README.md) and [exact right attachment](research/2026-11-27-lean-mixed39/ternary-annulus/spine-452/alpha-pilot/exact-limit/README.md). The [right-adjacent gap](research/2026-11-27-lean-mixed39/right-gap-kernel/README.md) has a separate kernel-checked exclusion proof.
