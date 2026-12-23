@@ -1,0 +1,7 @@
+cp31 replayed complement 217
+raw states 71 checked chart-state pairs 67 leaves 6544761 maxspan 11529214178 limit 11529215046 cover 4830741104302688830 elapsed 6.79899
+
+cp34 replayed complement 1036
+raw states 111 checked chart-state pairs 105 leaves 4302916 maxspan 11529210237 limit 11529215046 cover 4830741104302688830 elapsed 4.28998
+
+Verified combined mesh [4.1699999,4.19] to 1e-8.

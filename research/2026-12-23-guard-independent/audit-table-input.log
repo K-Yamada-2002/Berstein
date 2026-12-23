@@ -1,0 +1,6 @@
+raw fixed table 1478232 1478232 9517118 268541842 protected 392184 71423449
+all possible abstract rank paths CacheInfo(hits=2923, misses=129, maxsize=None, currsize=129) worst 19
+
+real	0m17.278s
+user	0m11.280s
+sys	0m0.058s

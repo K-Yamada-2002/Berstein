@@ -1,0 +1,45 @@
+extension 0 raw states 26 checked chart-state pairs 23 leaves 439263 maxspan 11529172979 limit 11529215046 cover 4924509287074439569 elapsed 4.7226
+extension 1 raw states 26 checked chart-state pairs 23 leaves 651458 maxspan 11529137322 limit 11529215046 cover 4926783203611401647 elapsed 4.1621
+extension 2 raw states 26 checked chart-state pairs 23 leaves 223212 maxspan 11529117506 limit 11529215046 cover 4927555313389570065 elapsed 1.33234
+extension 3 raw states 26 checked chart-state pairs 23 leaves 776072 maxspan 11529212732 limit 11529215046 cover 4930270338234995613 elapsed 4.86265
+extension 4 raw states 26 checked chart-state pairs 23 leaves 646995 maxspan 11529204861 limit 11529215046 cover 4932529422675259679 elapsed 7.85031
+extension 5 raw states 26 checked chart-state pairs 23 leaves 214501 maxspan 11529137836 limit 11529215046 cover 4933280404848004206 elapsed 1.18716
+extension 6 raw states 26 checked chart-state pairs 23 leaves 134813 maxspan 11529155894 limit 11529215046 cover 4933747897308970268 elapsed 0.712862
+extension 7 raw states 26 checked chart-state pairs 23 leaves 135814 maxspan 11529213821 limit 11529215046 cover 4934219574993506855 elapsed 1.02035
+extension 8 raw states 26 checked chart-state pairs 23 leaves 950169 maxspan 11529203715 limit 11529215046 cover 4937529743218529927 elapsed 9.9506
+extension 9 raw states 26 checked chart-state pairs 23 leaves 1334059 maxspan 11529212515 limit 11529215046 cover 4942179044600745054 elapsed 6.33347
+extension 10 raw states 26 checked chart-state pairs 23 leaves 910365 maxspan 11529183013 limit 11529215046 cover 4945331863613274013 elapsed 11.5569
+extension 11 raw states 26 checked chart-state pairs 23 leaves 869870 maxspan 11529203094 limit 11529215046 cover 4948351919542159156 elapsed 4.00334
+extension 12 raw states 26 checked chart-state pairs 23 leaves 655359 maxspan 11529186903 limit 11529215046 cover 4950613291138373404 elapsed 2.91555
+extension 13 raw states 26 checked chart-state pairs 23 leaves 912058 maxspan 11529127190 limit 11529215046 cover 4953775395256720700 elapsed 4.01089
+extension 14 raw states 26 checked chart-state pairs 23 leaves 3200238 maxspan 11529209749 limit 11529215046 cover 4964958931642250874 elapsed 14.8847
+extension 15 raw states 26 checked chart-state pairs 23 leaves 1849082 maxspan 11529213679 limit 11529215046 cover 4971397527864724161 elapsed 7.1226
+extension fill 0 raw states 26 checked chart-state pairs 23 leaves 1 maxspan 8150736572 limit 11529215046 cover 4924242373902886808 elapsed 3.2398e-05
+extension fill 1 raw states 26 checked chart-state pairs 23 leaves 3 maxspan 8663846119 limit 11529215046 cover 4933276529975719898 elapsed 3.7832e-05
+extension fill 2 raw states 26 checked chart-state pairs 23 leaves 1 maxspan 6405590457 limit 11529215046 cover 4933276532097365250 elapsed 0.000183293
+extension fill 3 raw states 26 checked chart-state pairs 23 leaves 2 maxspan 8644821110 limit 11529215046 cover 4933276602813769161 elapsed 5.5363e-05
+extension fill 4 raw states 26 checked chart-state pairs 23 leaves 1 maxspan 7989480106 limit 11529215046 cover 4933400524139184413 elapsed 8.5696e-05
+extension fill 5 raw states 26 checked chart-state pairs 23 leaves 1 maxspan 3815953909 limit 11529215046 cover 4933400533235991033 elapsed 3.3177e-05
+extension fill 6 raw states 26 checked chart-state pairs 23 leaves 3 maxspan 5039631095 limit 11529215046 cover 4933400553739430626 elapsed 3.6567e-05
+extension fill 7 raw states 26 checked chart-state pairs 23 leaves 1 maxspan 7080205382 limit 11529215046 cover 4933944073969171615 elapsed 0.000154681
+extension fill 8 raw states 26 checked chart-state pairs 23 leaves 50 maxspan 11411984268 limit 11529215046 cover 4933944262301574170 elapsed 0.000110732
+extension fill 9 raw states 26 checked chart-state pairs 23 leaves 1 maxspan 5667063483 limit 11529215046 cover 4933944273911740447 elapsed 3.1724e-05
+extension fill 10 raw states 26 checked chart-state pairs 23 leaves 4 maxspan 10933562556 limit 11529215046 cover 4933944642295999292 elapsed 3.5889e-05
+extension fill 11 raw states 26 checked chart-state pairs 23 leaves 5 maxspan 11273928167 limit 11529215046 cover 4933944661425257909 elapsed 6.3118e-05
+extension fill 12 raw states 26 checked chart-state pairs 23 leaves 11 maxspan 11314219005 limit 11529215046 cover 4934228254294055043 elapsed 3.3207e-05
+extension fill 13 raw states 26 checked chart-state pairs 23 leaves 3 maxspan 10986319112 limit 11529215046 cover 4934229967045104502 elapsed 3.8116e-05
+extension fill 14 raw states 26 checked chart-state pairs 23 leaves 2 maxspan 10986319112 limit 11529215046 cover 4934229974810771011 elapsed 5.8351e-05
+extension fill 15 raw states 26 checked chart-state pairs 23 leaves 1 maxspan 9965874504 limit 11529215046 cover 4934229990395275616 elapsed 3.0123e-05
+extension fill 16 raw states 26 checked chart-state pairs 23 leaves 1 maxspan 8033382604 limit 11529215046 cover 4934230137951332558 elapsed 3.0569e-05
+extension fill 17 raw states 26 checked chart-state pairs 23 leaves 18 maxspan 11167016481 limit 11529215046 cover 4934230187515564086 elapsed 0.0118822
+extension fill 18 raw states 26 checked chart-state pairs 23 leaves 12 maxspan 11444429725 limit 11529215046 cover 4934230255819420949 elapsed 5.7784e-05
+extension fill 19 raw states 26 checked chart-state pairs 23 leaves 1 maxspan 10799115667 limit 11529215046 cover 4934230351859296069 elapsed 3.678e-05
+extension fill 20 raw states 26 checked chart-state pairs 23 leaves 1 maxspan 8296324858 limit 11529215046 cover 4937879345953168948 elapsed 3.446e-05
+extension fill 21 raw states 26 checked chart-state pairs 23 leaves 1 maxspan 9656496608 limit 11529215046 cover 4941563160077436577 elapsed 7.5276e-05
+extension fill 22 raw states 26 checked chart-state pairs 23 leaves 1 maxspan 11073393474 limit 11529215046 cover 4941929205011951829 elapsed 4.0968e-05
+extension fill 23 raw states 26 checked chart-state pairs 23 leaves 1 maxspan 10230974997 limit 11529215046 cover 4965107810197186308 elapsed 3.0666e-05
+extension fill 24 raw states 26 checked chart-state pairs 23 leaves 34 maxspan 11261122305 limit 11529215046 cover 4965107949610510304 elapsed 8.7528e-05
+extension fill 25 raw states 26 checked chart-state pairs 23 leaves 1 maxspan 7642946974 limit 11529215046 cover 4965107961220676581 elapsed 3.1841e-05
+extension fill 26 raw states 26 checked chart-state pairs 23 leaves 3 maxspan 10434470351 limit 11529215046 cover 4965780494637389042 elapsed 3.8028e-05
+extension fill 27 raw states 26 checked chart-state pairs 23 leaves 1 maxspan 6819059734 limit 11529215046 cover 4965780500174943663 elapsed 3.277e-05
+16 entries, 28 complementary windows covered to 1e-8.

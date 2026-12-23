@@ -1,0 +1,33 @@
+{
+  "scope": [
+    "4.1",
+    "4.1699999"
+  ],
+  "eps": "0.00000001",
+  "entries": [
+    "certificates/00.json",
+    "certificates/01.json",
+    "certificates/02.json",
+    "certificates/03.json",
+    "certificates/04.json",
+    "certificates/05.json",
+    "certificates/06.json",
+    "certificates/07.json",
+    "certificates/08.json",
+    "certificates/09.json",
+    "certificates/10.json",
+    "certificates/11.json",
+    "certificates/12.json",
+    "certificates/13.json"
+  ],
+  "remaining": [
+    [
+      4726978168888072601,
+      4727035814963302943
+    ],
+    [
+      4798241312501156700,
+      4798241312581416253
+    ]
+  ]
+}

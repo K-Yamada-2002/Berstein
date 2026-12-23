@@ -1,0 +1,780 @@
+{
+  "threshold": "4175457/1000000",
+  "radius": 24,
+  "root": [
+    "22",
+    "133"
+  ],
+  "bans": [
+    "111123121",
+    "111213211",
+    "112212132",
+    "112312111",
+    "112312112",
+    "11231212",
+    "11231213",
+    "1212132",
+    "121321111",
+    "121321112",
+    "12132112",
+    "12132113",
+    "131",
+    "211123121",
+    "211213211",
+    "21123121",
+    "21213211",
+    "212132123",
+    "212212132",
+    "21231213",
+    "21322",
+    "21323",
+    "22212132",
+    "22312",
+    "2312121",
+    "231212211",
+    "231212212",
+    "23121222",
+    "23121223",
+    "2313",
+    "31123121",
+    "31213211",
+    "31213212",
+    "3132",
+    "321231212",
+    "32212132",
+    "32312"
+  ],
+  "bulk": {
+    "position": null,
+    "passed": true,
+    "cases": 15,
+    "leaves": 8,
+    "max_needed_radii": [
+      2,
+      2
+    ],
+    "max_accepted": "1804/437",
+    "unresolved": [],
+    "unresolved_count": 0
+  },
+  "near": [
+    {
+      "position": -24,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": -23,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": -22,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": -21,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": -20,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": -19,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": -18,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": -17,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": -16,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": -15,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": -14,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": -13,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": -12,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": -11,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": -10,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": -9,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": -8,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": -7,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": -6,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": -5,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": -4,
+      "passed": true,
+      "cases": 13,
+      "leaves": 6,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": -3,
+      "passed": true,
+      "cases": 8,
+      "leaves": 3,
+      "max_needed_radii": [
+        2,
+        1
+      ],
+      "max_accepted": "267/65",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": -2,
+      "cases": 0,
+      "passed": true
+    },
+    {
+      "position": -1,
+      "cases": 0,
+      "passed": true
+    },
+    {
+      "position": 1,
+      "cases": 0,
+      "passed": true
+    },
+    {
+      "position": 2,
+      "passed": true,
+      "cases": 3,
+      "leaves": 1,
+      "max_needed_radii": [
+        1,
+        1
+      ],
+      "max_accepted": "267/65",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": 3,
+      "passed": true,
+      "cases": 2,
+      "leaves": 1,
+      "max_needed_radii": [
+        1,
+        0
+      ],
+      "max_accepted": "267/65",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": 4,
+      "passed": true,
+      "cases": 2,
+      "leaves": 1,
+      "max_needed_radii": [
+        1,
+        0
+      ],
+      "max_accepted": "267/65",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": 5,
+      "passed": true,
+      "cases": 11,
+      "leaves": 5,
+      "max_needed_radii": [
+        1,
+        2
+      ],
+      "max_accepted": "267/65",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": 6,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": 7,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": 8,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": 9,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": 10,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": 11,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": 12,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": 13,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": 14,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": 15,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": 16,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": 17,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": 18,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": 19,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": 20,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": 21,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": 22,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": 23,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    },
+    {
+      "position": 24,
+      "passed": true,
+      "cases": 15,
+      "leaves": 8,
+      "max_needed_radii": [
+        2,
+        2
+      ],
+      "max_accepted": "1804/437",
+      "unresolved": [],
+      "unresolved_count": 0
+    }
+  ],
+  "padding": {
+    "pairs": 12321,
+    "separator": 9,
+    "pads": {
+      "": "",
+      "1": "",
+      "11": "",
+      "111": "",
+      "1111": "",
+      "11112": "",
+      "111123": "",
+      "1111231": "",
+      "11112312": "",
+      "1112": "",
+      "11121": "",
+      "111213": "3",
+      "1112132": "1",
+      "11121321": "",
+      "112": "",
+      "1122": "",
+      "11221": "",
+      "112212": "",
+      "1122121": "",
+      "11221213": "3",
+      "1123": "",
+      "11231": "",
+      "112312": "",
+      "1123121": "13",
+      "11231211": "3",
+      "12": "",
+      "121": "",
+      "1212": "",
+      "12121": "",
+      "121213": "3",
+      "1213": "3",
+      "12132": "1",
+      "121321": "",
+      "1213211": "13",
+      "12132111": "3",
+      "13": "",
+      "2": "",
+      "21": "",
+      "211": "",
+      "2111": "",
+      "21112": "",
+      "211123": "",
+      "2111231": "",
+      "21112312": "",
+      "2112": "",
+      "21121": "",
+      "211213": "3",
+      "2112132": "1",
+      "21121321": "",
+      "21123": "",
+      "211231": "",
+      "2112312": "",
+      "212": "",
+      "2121": "",
+      "21213": "3",
+      "212132": "1",
+      "2121321": "",
+      "21213212": "",
+      "2122": "",
+      "21221": "",
+      "212212": "",
+      "2122121": "",
+      "21221213": "3",
+      "2123": "",
+      "21231": "",
+      "212312": "",
+      "2123121": "1",
+      "213": "3",
+      "2132": "1",
+      "22": "",
+      "222": "",
+      "2221": "",
+      "22212": "",
+      "222121": "",
+      "2221213": "3",
+      "223": "",
+      "2231": "1",
+      "23": "",
+      "231": "",
+      "2312": "",
+      "23121": "1",
+      "231212": "3",
+      "2312122": "133",
+      "23121221": "33",
+      "3": "",
+      "31": "",
+      "311": "",
+      "3112": "",
+      "31123": "",
+      "311231": "",
+      "3112312": "",
+      "312": "",
+      "3121": "",
+      "31213": "3",
+      "312132": "133",
+      "3121321": "33",
+      "313": "3",
+      "32": "",
+      "321": "",
+      "3212": "",
+      "32123": "",
+      "321231": "",
+      "3212312": "",
+      "32123121": "1",
+      "322": "",
+      "3221": "",
+      "32212": "",
+      "322121": "",
+      "3221213": "3",
+      "323": "",
+      "3231": "1"
+    }
+  },
+  "passed": true
+}
