@@ -229,3 +229,13 @@ on the searcher's correctness appears in the soundness theorems.
 Next: port the adaptive machinery to other certificates (including
 Hazel); the Bud certificate is verified up to the stated inward bound.
 The current overall Lean interval coverage remains unchanged.
+
+## Hazel continuation (2026-12-23)
+
+The generalization now gives the full conditional Hazel
+certificate-to-classical-spectrum theorem and checks all 810 entry
+profiles. New certified quadratic chart data, the Bernstein common-shape
+width bound, exact endpoint-width intersection, and a proof-carrying
+cached streaming verifier are recorded in
+[the Hazel port report](hazel-port-2026-12-23.md). Full actual table
+replay is still pending.

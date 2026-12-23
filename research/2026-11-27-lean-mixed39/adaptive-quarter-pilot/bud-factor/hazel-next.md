@@ -46,3 +46,11 @@ Preserve distinction between chart closure, entrance arithmetic,
 guard receipts, one-sided construction, and the final classical L
 theorem. The new proof pipeline is ready on Bud; Hazel's major
 remaining bottleneck is the much larger closed-cover verification.
+
+## 2026-12-23 follow-up
+
+The full **conditional** Hazel certificate-to-spectrum theorem, 810
+actual entrance/guard checks, 788 actual entrance row proofs, and the
+streaming batch acceptance theorem are now built. The full large
+table remains a runtime obligation. See
+[the port and exact replay record](hazel-port-2026-12-23.md).

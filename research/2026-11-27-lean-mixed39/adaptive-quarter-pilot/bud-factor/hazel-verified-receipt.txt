@@ -1,0 +1,22 @@
+Source main 3dc70f67542719cef9f9ceff07a284e932ac3c45
+Lean 4.32.1 f054605aea4b840552cca2e725580bffd1e1b704
+Mathlib 520045ab14e26149ee970e2e617ca04b09bde5d6
+SHA256:
+8ebf9c3df98756f5f58741be21344aa61a2c9217ef153b046f2f0f9d34a775fd hazel-chart
+97828b0f11b1209d6d0a7ffa5136442d3b136cfb56a0014da17242367651b3f0 hazel-rows
+f3c4095ae0df9907fd1f49f7086b13ae29f8cc9180131a3dfb7ac7c9a668a32e hazel-guard-manifest.txt
+3fc8143cccc067b57ec0cc8ef56b6f1b954117b03d11b5355fb1e930bd2f16f7 entry-row-ids.txt
+97502da57999bbdaf0a1b5c2c8feb2778b2322b7b40c438067f8e86da62ad6a1 entry.trace
+
+Actual executable Lean results:
+accepted 810 entries, 33210 guard cases; final height 45200579514111/10000000000000
+accepted 810 entrance bindings, exact shape/ratio/height checks and guard chain
+four geometry mutation controls rejected
+selected-cached: { rows := 788, boxes := 2502, donors := 75311, leaves := 1645, splits := 857 }
+selected: { rows := 788, boxes := 2502, donors := 75311, leaves := 1645, splits := 857 }
+selected-cached: { rows := 219, boxes := 1107, donors := 17962, leaves := 663, splits := 444 }
+
+Eight guard mutations: truncated-tree, extra-tree-symbol, fake-leaf,
+lowered-cap, altered-root, broken-overlap, shortened-final, missing-entry rejected.
+Four chart mutations: bad endpoint, choice, edge, shape rejected in kernel.
+Full concrete table replay NOT performed. All theorem axiom lists are standard.
