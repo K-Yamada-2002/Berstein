@@ -1,0 +1,106 @@
+{
+  "head": "db6a38607f59f5368e3af58b59e71c3bc8cf9677",
+  "upstream": "3d149dc34f94e67fee0bd2a9a51642a9ba8fd537",
+  "primary": {
+    "exit": 0,
+    "elapsed_real_seconds": 387.124,
+    "cpu_user_seconds": 330.694,
+    "cpu_sys_seconds": 1.912,
+    "one_arm_cylinders": 133891,
+    "swept_pairs": 756243178,
+    "gap_count": 0,
+    "last_end": 1004000001981814
+  },
+  "transported_joint": {
+    "exit": 0,
+    "frozen_levels": {
+      "wide": 5,
+      "narrow": 6
+    },
+    "dead_atoms_removed": 267,
+    "frozen_keys": {
+      "dom7.tsv": 132331,
+      "dom11-724.tsv": 186920,
+      "hub11.tsv": 125199
+    },
+    "frozen_sha256": {
+      "dom11-724.tsv": "93132cec2e7ff6473460795dd8514522468cf33530d9910fb3b1588c52423131",
+      "dom7.tsv": "27935aa4062a330404d2a5612d872d14efe54d19afc42f2f4d158a815c6aa19a",
+      "hub11.tsv": "8737883168968b5e462df41d217ddd84810e5b43d8956f81d50861bd002e4436"
+    },
+    "inverse_enclosures": 34911,
+    "missing_root_rejected": true,
+    "missing_leaves_rejected": true
+  },
+  "ordinary_short13": {
+    "exit": 0,
+    "counts": [
+      980845,
+      934992,
+      896865,
+      854552,
+      823233,
+      795814,
+      759974,
+      734061,
+      686454,
+      650080,
+      603797,
+      559018,
+      493010,
+      419085,
+      310768,
+      195520,
+      86043,
+      25454,
+      6337,
+      1032,
+      148,
+      13,
+      0
+    ]
+  },
+  "regression": {
+    "passed": 64,
+    "exit": 0,
+    "interval_plot_check": true,
+    "right_end_plot_check": true,
+    "upstream_clean_complete": true
+  },
+  "ordinary_cp35": {
+    "exit": 0,
+    "counts": [
+      6652923,
+      6279977,
+      5959720,
+      5644787,
+      5411893,
+      5214885,
+      4962738,
+      4774710,
+      4474913,
+      4259884,
+      3984583,
+      3748259,
+      3436561,
+      3102549,
+      2640228,
+      2146370,
+      1542345,
+      805439,
+      304487,
+      84132,
+      16850,
+      2427,
+      251,
+      11,
+      0
+    ]
+  },
+  "extra_finite8": {
+    "keys": 3760,
+    "frozen_replay_exit": 0,
+    "sha256": "3a621c75886f9feb47e734a363e27196ca26d9b77095059891be0b3f7c3a505a",
+    "cyclic_elimination_not_in_this_receipt": true
+  }
+}

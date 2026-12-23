@@ -1,0 +1,1 @@
+ratio slots 4320 ordinary arcs 113 two-choice restrictions 30

@@ -1,0 +1,41 @@
+{
+  "cp21": {
+    "bans": 23,
+    "maximum_upper": "4.289923111279265272198332",
+    "graph": {
+      "states": 59,
+      "hub": 41,
+      "from_hub": 9,
+      "to_hub": 5
+    },
+    "eligible": 3386,
+    "first": "725/169",
+    "eligible_left": 326
+  },
+  "cp28": {
+    "bans": 27,
+    "maximum_upper": "4.206972711108312234226140",
+    "graph": {
+      "states": 73,
+      "hub": 36,
+      "from_hub": 8,
+      "to_hub": 4
+    },
+    "eligible": 4609,
+    "first": "833/198",
+    "eligible_left": 1549
+  },
+  "cp35": {
+    "bans": 41,
+    "maximum_upper": "4.099988667188838809910956",
+    "graph": {
+      "states": 128,
+      "hub": 75,
+      "from_hub": 11,
+      "to_hub": 6
+    },
+    "eligible": 6184,
+    "first": "41/10",
+    "eligible_left": 3124
+  }
+}

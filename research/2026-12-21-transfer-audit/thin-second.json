@@ -1,0 +1,167 @@
+{
+  "131": {
+    "result": "unsafe",
+    "prefix": [
+      "133",
+      "133"
+    ],
+    "lower": "77/17",
+    "visited": 333
+  },
+  "2313": {
+    "result": "unsafe",
+    "prefix": [
+      "23",
+      "13"
+    ],
+    "lower": "117/28",
+    "visited": 32
+  },
+  "21322": {
+    "result": "unsafe",
+    "prefix": [
+      "223",
+      "123"
+    ],
+    "lower": "1173/286",
+    "visited": 73
+  },
+  "21323": {
+    "result": "unsafe",
+    "prefix": [
+      "233",
+      "123"
+    ],
+    "lower": "1609/390",
+    "visited": 31
+  },
+  "11231212": {
+    "result": "unsafe",
+    "prefix": [
+      "21113",
+      "12123"
+    ],
+    "lower": "7295/1776",
+    "visited": 149
+  },
+  "11231213": {
+    "result": "unsafe",
+    "prefix": [
+      "21113",
+      "12133"
+    ],
+    "lower": "9739/2368",
+    "visited": 149
+  },
+  "12132112": {
+    "result": "unsafe",
+    "prefix": [
+      "21123",
+      "12113"
+    ],
+    "lower": "7487/1824",
+    "visited": 149
+  },
+  "12132113": {
+    "result": "unsafe",
+    "prefix": [
+      "21133",
+      "12113"
+    ],
+    "lower": "10123/2464",
+    "visited": 149
+  },
+  "21231213": {
+    "result": "unsafe",
+    "prefix": [
+      "21233",
+      "12133"
+    ],
+    "lower": "7619/1856",
+    "visited": 93
+  },
+  "22212132": {
+    "result": "safe",
+    "visited": 262,
+    "leaves": 155
+  },
+  "23121223": {
+    "result": "safe",
+    "visited": 290,
+    "leaves": 167
+  },
+  "111123121": {
+    "result": "unsafe",
+    "prefix": [
+      "211113",
+      "12113"
+    ],
+    "lower": "6169/1504",
+    "visited": 157
+  },
+  "111213211": {
+    "result": "unsafe",
+    "prefix": [
+      "21113",
+      "12111"
+    ],
+    "lower": "2731/666",
+    "visited": 155
+  },
+  "112212132": {
+    "result": "safe",
+    "visited": 255,
+    "leaves": 149
+  },
+  "121321112": {
+    "result": "unsafe",
+    "prefix": [
+      "21112333",
+      "12112133"
+    ],
+    "lower": "963639/234992",
+    "visited": 166
+  },
+  "212132123": {
+    "result": "unsafe",
+    "prefix": [
+      "21233333",
+      "12122133"
+    ],
+    "lower": "5891569/1436736",
+    "visited": 112
+  },
+  "1123121122": {
+    "result": "safe",
+    "visited": 260,
+    "leaves": 153
+  },
+  "1123121123": {
+    "result": "unsafe",
+    "prefix": [
+      "2111333333",
+      "1211231223"
+    ],
+    "lower": "41050067/10011120",
+    "visited": 163
+  },
+  "1212132122": {
+    "result": "unsafe",
+    "prefix": [
+      "2122333",
+      "1212133"
+    ],
+    "lower": "902792/220119",
+    "visited": 101
+  },
+  "2212212132": {
+    "result": "safe",
+    "visited": 255,
+    "leaves": 149
+  },
+  "2312122123": {
+    "result": "safe",
+    "visited": 255,
+    "leaves": 149
+  }
+}

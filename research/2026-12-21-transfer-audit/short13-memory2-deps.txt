@@ -1,0 +1,2 @@
+bad 27035 10 ancestry 27035:10 61544:60 60743:45
+seed 4 processed 365 discovered 2194 outstanding 1829 fail 1 boxes 422 nodes 4359 donors 8631

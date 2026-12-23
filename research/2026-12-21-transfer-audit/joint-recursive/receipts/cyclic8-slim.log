@@ -1,0 +1,8 @@
+epoch 1 inspected 3760 removed 3086 remaining 674 root 1 lookups 6916084 dominance 2130
+epoch 2 inspected 674 removed 512 remaining 162 root 1 lookups 7752833 dominance 3018
+epoch 3 inspected 162 removed 122 remaining 40 root 1 lookups 7899292 dominance 3094
+epoch 4 inspected 40 removed 40 remaining 0 root 0 lookups 7976380 dominance 3094
+
+real	0m9.123s
+user	0m8.831s
+sys	0m0.291s

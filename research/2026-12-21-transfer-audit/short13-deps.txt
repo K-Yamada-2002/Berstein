@@ -1,0 +1,3 @@
+bad 26831 7 ancestry 26831:7 56744:60 55991:45
+seed 4 processed 304 discovered 1958 outstanding 1654 fail 1 boxes 350 nodes 3576 donors 6833
+status:0
