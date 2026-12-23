@@ -1,0 +1,7 @@
+entries: 14
+net intervals: 9539
+uncovered net intervals: [(4726978168888072601, 4727035814963302943), (4798241312501156700, 4798241312581416253)]
+witnesses: 3339 other digit 3 checks: 10424
+min strict margin lower bound: 8.13031072908331497e-07
+tape length range: 14 41
+Exact rational sweep, including outward tick endpoints, PASS.

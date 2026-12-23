@@ -1,0 +1,6 @@
+12 ['1121', '1121'] raw states 179 checked chart-state pairs 168 leaves 1 maxspan 4938580954 limit 11529215046 cover 4798241312501156700 elapsed 9.5711e-05
+actual wall 12 4.167076090999672
+5 ['22', '121'] raw states 72 checked chart-state pairs 65 leaves 2117201 maxspan 11529209088 limit 11529215046 cover 4783778909718934360 elapsed 9.56723
+actual wall 5 27.173875896000027
+2 ['11', '11'] raw states 165 checked chart-state pairs 155 leaves 4247806 maxspan 11529206526 limit 11529215046 cover 4784624244118414951 elapsed 11.7027
+actual wall 2 21.510982585999955
