@@ -1,0 +1,36 @@
+progress epoch 0 rows 1000 atoms 20215 pending 4291 bad 0 tests 1000 cache 0
+progress epoch 0 rows 2000 atoms 40801 pending 7853 bad 0 tests 2000 cache 0
+progress epoch 0 rows 3000 atoms 62481 pending 11167 bad 0 tests 3000 cache 0
+failed 403467:58
+failed 42225:60
+failed 43864:33
+failed 43864:59
+failed 43865:33
+progress epoch 0 rows 4000 atoms 86486 pending 13981 bad 5 tests 4042 cache 0
+progress epoch 0 rows 5000 atoms 109052 pending 16537 bad 6 tests 5044 cache 0
+progress epoch 0 rows 6000 atoms 134264 pending 19254 bad 7 tests 6056 cache 0
+progress epoch 0 rows 7000 atoms 158107 pending 21043 bad 73 tests 7548 cache 0
+progress epoch 0 rows 8000 atoms 183262 pending 23036 bad 190 tests 9496 cache 0
+progress epoch 0 rows 9000 atoms 204484 pending 24658 bad 298 tests 11240 cache 0
+progress epoch 0 rows 10000 atoms 228290 pending 26443 bad 430 tests 13208 cache 0
+... retained tail ...
+progress epoch 894 rows 11000 atoms 260620 pending 34280 bad 5 tests 472807 cache 34899909
+progress epoch 894 rows 12000 atoms 287240 pending 35782 bad 5 tests 472810 cache 34903287
+epoch 894 rows 12401 atoms 297545 pending 36393 bad 5 removed 43635 tests 472811 cache 34904487
+progress epoch 895 rows 1000 atoms 18408 pending 5860 bad 0 tests 472813 cache 34907485
+progress epoch 895 rows 2000 atoms 39635 pending 10668 bad 0 tests 472813 cache 34910899
+progress epoch 895 rows 3000 atoms 62793 pending 14336 bad 0 tests 472815 cache 34914462
+progress epoch 895 rows 4000 atoms 85303 pending 17719 bad 0 tests 472815 cache 34918088
+failed 231284:23
+progress epoch 895 rows 5000 atoms 110344 pending 20493 bad 1 tests 472830 cache 34922003
+progress epoch 895 rows 6000 atoms 134184 pending 23016 bad 1 tests 472830 cache 34925523
+progress epoch 895 rows 7000 atoms 159135 pending 25593 bad 1 tests 472830 cache 34928775
+progress epoch 895 rows 8000 atoms 185048 pending 28336 bad 1 tests 472830 cache 34932794
+progress epoch 895 rows 9000 atoms 210099 pending 30492 bad 1 tests 472830 cache 34936315
+progress epoch 895 rows 10000 atoms 235904 pending 32453 bad 1 tests 472831 cache 34939814
+progress epoch 895 rows 11000 atoms 260715 pending 34290 bad 1 tests 472832 cache 34943462
+progress epoch 895 rows 12000 atoms 287377 pending 35796 bad 1 tests 472833 cache 34946853
+failed 34752:26
+failed 34753:26
+epoch 895 rows 12429 atoms 298465 pending 36510 bad 3 removed 43638 tests 472845 cache 34948129
+time limit removed 43638 tests 472845 cache 34948129

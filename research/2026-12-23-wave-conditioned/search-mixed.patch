@@ -1,0 +1,10 @@
+--- discover_conditioned_fast.cpp
++++ mixed.cpp
+@@ -844,6 +844,7 @@
+     int final_depth = depth;
+     depth = seed_depth;
+     table.resize(2 * n * n * W, Set{{0, D}});
++    if(const char* e=getenv("MIX_SPLIT")) {int split=atoi(e);assert(0<split&&split<n);for(int i=0;i<n;i++)for(int j=0;j<n;j++)if((i<split)==(j<split))for(int k=0;k<2*W;k++)table[(i*n+j)*2*W+k].clear();}
+     int prior = stage ? atoi(argv[15]) : 0;
+     if (prior) {
+         assert(1 <= prior && prior <= n);

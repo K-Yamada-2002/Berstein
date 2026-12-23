@@ -1,0 +1,93 @@
+--- verify_tight.cpp
++++ verify_hub_capture.cpp
+@@ -174,7 +174,7 @@
+         const auto f=nodes[u].f;
+         const bool odd=(n%2)!=0;
+         const Side& h=sides[t];
+-        if (n==depth) continue;
++        if (n==min(depth,8)) continue;
+         int first=1,last=3;
+         while (h.next[first-1]<0) first++;
+         while (h.next[last-1]<0) last--;
+@@ -317,6 +317,9 @@
+ const Row& escape_row(int id,int bin,const Axis& x,const Axis& y);
+ #endif
+ 
++struct Capture { int row, lo, hi; };
++vector<Capture> used_rows;
++bool capture=false;
+ struct Query {
+     int i,j,sign;
+     Box box;
+@@ -344,6 +347,23 @@
+         auto donor=[&](int a,int b){
+             Int l=project(knot(x1,a,true),knot(y1,a,true),true);
+             Int h=project(knot(x0,b,false),knot(y0,b,false),false);
++            if (capture && l<h && any_of(need.begin(),need.end(),
++                  [&](Range r){return r.lo<h && l<r.hi;})) {
++                Int pmin=h,pmax=l;
++                for(auto z:need) if(z.lo<h && l<z.hi) {
++                    pmin=min(pmin,max(l,z.lo));pmax=max(pmax,min(h,z.hi));
++                }
++                auto Plo=[&](int n){return project(knot(x1,n,true),knot(y1,n,true),true);};
++                auto Phi=[&](int n){return project(knot(x0,n,false),knot(y0,n,false),false);};
++                int al=a,ah=b,bl=a,bh=b;
++                while(al+1<ah) {int m=(al+ah)/2; if(Plo(m)<=pmin)al=m; else ah=m;}
++                while(bl+1<bh) {int m=(bl+bh)/2; if(Phi(m)>=pmax)bh=m; else bl=m;}
++                check(a<=al && al<bh && bh<=b && Plo(al)<=pmin && pmax<=Phi(bh),"unsound narrowing");
++                for(int k=first;k<=last;k++){
++                    int id=lookup(k);bool rev=flip(k);
++                    used_rows.push_back({id,rev?D-bh:al,rev?D-al:bh});
++                }
++            }
+             erase_part(need,l,h);
+             offered++;
+         };
+@@ -380,6 +400,8 @@
+             return upper?ceil_q(z,Q+r):floor_q(z,Q+r);
+         };
+         Pieces common{{0,Int(D)*Q}};
++        struct Proj { int id,a,b;bool flip;Int pl,ph,lo,hi; };
++        vector<Proj> projection;
+         bool some=false;
+         for (int k=first;k<=last;k++) {
+             Wide ln,ld,hn,hd;
+@@ -403,7 +425,10 @@
+                 if(flip) {int tmp=a;a=D-b;b=D-tmp;}
+                 Int left=project_on(knot(x1,a,true),knot(y1,a,true),lo,hi,true);
+                 Int right=project_on(knot(x0,b,false),knot(y0,b,false),lo,hi,false);
+-                if(left<right)bins.push_back({left,right});
++                if(left<right) {
++                    bins.push_back({left,right});
++                    if(capture)projection.push_back({id,a,b,flip,left,right,lo,hi});
++                }
+             }
+             sort(bins.begin(),bins.end(),[](Range a,Range b){return a.lo<b.lo;});
+             Pieces joined;
+@@ -424,7 +449,25 @@
+         if(!some)return; // unreachable in valid bounds, but cannot prove vacuously
+         for(auto p:common) {
+             bool useful=any_of(need.begin(),need.end(),[&](Range q){return q.hi>p.lo && q.lo<p.hi;});
+-            if(useful)conditioned_nontrivial++;
++            if(useful) {
++                conditioned_nontrivial++;
++                if(capture)for(auto z:projection) {
++                    Int lo=max(p.lo,z.pl),hi=min(p.hi,z.ph);
++                    if(lo>=hi)continue;
++                    Int pmin=hi,pmax=lo;
++                    for(auto q:need)if(q.lo<hi&&lo<q.hi) {
++                        pmin=min(pmin,max(lo,q.lo));pmax=max(pmax,min(hi,q.hi));
++                    }
++                    if(pmin>=pmax)continue;
++                    auto Plo=[&](int n){return project_on(knot(x1,n,true),knot(y1,n,true),z.lo,z.hi,true);};
++                    auto Phi=[&](int n){return project_on(knot(x0,n,false),knot(y0,n,false),z.lo,z.hi,false);};
++                    int al=z.a,ah=z.b,bl=z.a,bh=z.b;
++                    while(al+1<ah){int m=(al+ah)/2;if(Plo(m)<=pmin)al=m;else ah=m;}
++                    while(bl+1<bh){int m=(bl+bh)/2;if(Phi(m)>=pmax)bh=m;else bl=m;}
++                    check(z.a<=al&&al<bh&&bh<=z.b&&Plo(al)<=pmin&&pmax<=Phi(bh),"conditioned narrowing");
++                    used_rows.push_back({z.id,z.flip?D-bh:al,z.flip?D-al:bh});
++                }
++            }
+             conditioned_bands++;
+             erase_part(need,p.lo,p.hi);
+         }

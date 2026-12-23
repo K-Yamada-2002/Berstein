@@ -1,0 +1,45 @@
+--- verify_shape_capture.cpp
++++ verify_shape_capture_adaptive.cpp
+@@ -26,6 +26,7 @@
+     array<int,3> next;
+     Range shape, m, M;
+     int partial=-1, second=-1;
++    vector<Int> knots;
+ };
+ struct Band { int a, b; };
+ using Row = vector<Band>;
+@@ -39,6 +40,7 @@
+ vector<Int> cuts;
+ Int cut(int k) { return cuts[W*T+k]; }  // k in [-WT,0]
+ Int shape(const Side& s, int i) {
++    if(!s.knots.empty())return s.knots.at(i);
+     return s.shape.lo + (s.shape.hi-s.shape.lo)*i/S;
+ }
+ 
+@@ -297,8 +299,11 @@
+ void load_shape_mask() {
+     const char* path=getenv("WAVE_SHAPE_MASK");
+     if(!path)return;
+-    ifstream in(path);int n,s;in>>n>>s;
+-    check(in&&n==N&&s==S,"shape-mask dimensions");
++    ifstream in(path);int n,s;string header,tag;
++    getline(in,header);istringstream hs(header);hs>>n>>s;
++    check(hs&&n==N&&s==S,"shape-mask dimensions");
++    bool adaptive=bool(hs>>tag);
++    check(!adaptive||tag=="adaptive","shape-mask format");
+     shape_support.assign(N,vector<int>(S+1));
+     for(int i=0;i<N;i++){
+        string w;in>>w;check(in&&int(w.size())==S,"shape-mask row");
+@@ -307,6 +312,12 @@
+           shape_support[i][k+1]=shape_support[i][k]+(w[k]=='1');
+        }
+        check(shape_support[i][S]>0,"empty shape state");
++       if(adaptive){
++           auto& k=sides[i].knots;k.resize(S+1);
++           for(Int& a:k){in>>a;check(bool(in),"missing shape knot");}
++           check(k.front()==sides[i].shape.lo&&k.back()==sides[i].shape.hi,"shape knot hull");
++           for(int j=1;j<=S;j++)check(k[j-1]<k[j],"shape knots not strict");
++       }
+     }
+     check((in>>ws).eof(),"shape-mask trailing data");
+ }

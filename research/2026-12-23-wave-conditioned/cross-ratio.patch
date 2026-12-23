@@ -1,0 +1,37 @@
+--- verify_conditioned_span.cpp
++++ verify_tight.cpp
+@@ -3,6 +3,7 @@
+ #include <algorithm>
+ #include <array>
+ #include <cstdint>
++#include <cmath>
+ #include <fstream>
+ #include <iostream>
+ #include <sstream>
+@@ -239,6 +240,26 @@
+         Wide den=den0-Wide(delta)*delta;
+         check(den>0 && high>0,"invalid multiplicative span");
+         high=min(Q,Int((Wide(high)*den0+den-1)/den));
++        // The odds cross-ratio of the two normalized child endpoints is
++        // invariant under the logistic shape transform. For any shape
++        // the width is bounded by the positive square-root expression.
++        auto sqrt_lower=[](Wide z) {
++            Int r=Int(sqrtl((long double)z));
++            while(Wide(r)*r>z)--r;
++            while(Wide(r+1)*(r+1)<=z)++r;
++            return r;
++        };
++        auto cross_bound=[&](Segment v) {
++            Int p=v.left.lo,q=v.right.hi;
++            if(p<=0||q>=Q||q<=p)return Q;
++            Wide A=Wide(q)*(Q-p),B=Wide(p)*(Q-q);
++            // A/B is an upper bound on the true invariant odds ratio.
++            // sqrt_lower(A)*sqrt_lower(B) <= sqrt(A*B).
++            Wide den=A+B+2*Wide(sqrt_lower(A))*sqrt_lower(B);
++            return Int((Wide(Q)*(A-B)+den-1)/den);
++        };
++        high=min({high,cross_bound(x),cross_bound(y)});
++
+     }
+     return {low,high};
+ }

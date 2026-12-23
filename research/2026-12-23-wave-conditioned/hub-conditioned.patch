@@ -1,0 +1,40 @@
+--- discover_conditioned.cpp
++++ hub_conditioned.cpp
+@@ -24,6 +24,7 @@
+     int partial, second = -1;
+ } s[MAX];
+ int n, W, D, depth, tick;
++int axis_depth=8;
+ constexpr int drop = 1, period = 8;
+ bool extreme;
+ double lp, U;
+@@ -95,7 +96,7 @@
+         for (int j = 0; j < int(a.size()); j++) {
+             auto [p, q, c, d] = f[j];
+             a[j].son = a.size();
+-            if (a[j].len < depth)
++            if (a[j].len < min(depth,axis_depth))
+                 for (int e = 1; e <= 3; e++) {
+                     int t = s[a[j].to].tr[e - 1];
+                     if (t < 0)
+@@ -835,7 +836,7 @@
+     extreme = atoi(argv[12]) != 0;
+     assert(1 <= W && W <= 600 && 1 <= D && D < 1024 && lp > 0);
+     assert(1 <= S && S <= 32 && 1 <= T && T <= 192 && 1 <= limit && limit <= 8192);
+-    assert(1 <= seed_depth && seed_depth <= 8 && 1 <= depth && depth <= 8);
++    assert(1 <= seed_depth && seed_depth <= 16 && 1 <= depth && depth <= 16);
+     assert((stage ? 0 : 1) <= seed_steps && seed_steps <= 80);
+     assert((stage ? 0 : 1) <= rounds && rounds <= 100 && seed_steps + rounds > 0);
+     slots = argc == 16 ? atoi(argv[14]) : 1;
+@@ -844,6 +845,11 @@
+     int final_depth = depth;
+     depth = seed_depth;
+     table.resize(2 * n * n * W, Set{{0, D}});
++    if (const char* hubs=getenv("WAVE_HUBS")) {
++        string h(hubs);replace(h.begin(),h.end(),',',' ');istringstream f(h);vector<bool> active(n);int a;while(f>>a){assert(0<=a && a<n);active[a]=true;}
++        for(int i=0;i<n;i++)for(int j=0;j<n;j++)if(!active[i]||!active[j])for(int k=0;k<2*W;k++)table[(i*n+j)*2*W+k].clear();
++    }
++    
+     int prior = stage ? atoi(argv[15]) : 0;
+     if (prior) {
+         assert(1 <= prior && prior <= n);

@@ -1,0 +1,247 @@
+{
+  "span": {
+    "petal": {
+      "cells": 6400,
+      "intervals": 14117,
+      "atoms": 197370,
+      "boxes": 22426,
+      "nodes": 1362045,
+      "donors": 872794,
+      "max_depth": 12,
+      "failures": 0
+    }
+  },
+  "conditioned_span": {
+    "petal": {
+      "cells": 6400,
+      "intervals": 14117,
+      "atoms": 197370,
+      "boxes": 20682,
+      "nodes": 1251165,
+      "donors": 802410,
+      "max_depth": 12,
+      "conditioned_calls": 179040,
+      "conditioned_bands": 323612,
+      "conditioned_nontrivial": 20501,
+      "failures": 0
+    }
+  },
+  "tight": {
+    "petal": {
+      "cells": 6400,
+      "intervals": 14117,
+      "atoms": 197370,
+      "boxes": 20682,
+      "nodes": 1251165,
+      "donors": 802410,
+      "max_depth": 12,
+      "conditioned_calls": 179040,
+      "conditioned_bands": 323612,
+      "conditioned_nontrivial": 20501,
+      "failures": 0
+    },
+    "petal_coarse_failed": 553,
+    "excluded_atoms": {
+      "spur": [
+        579456,
+        52,
+        53,
+        0,
+        23,
+        717,
+        1566,
+        14,
+        67,
+        237,
+        3
+      ],
+      "mix": [
+        519777,
+        95,
+        96,
+        0,
+        19,
+        967,
+        2528,
+        14,
+        109,
+        459,
+        6
+      ],
+      "hazel": [
+        688012,
+        29,
+        30,
+        0,
+        21,
+        1943,
+        5394,
+        14,
+        304,
+        1440,
+        4
+      ]
+    },
+    "wave_failed": 56
+  },
+  "old": {
+    "petal_coarse_failed": 611,
+    "excluded_atoms": {
+      "spur": [
+        579456,
+        52,
+        53,
+        0,
+        23,
+        737,
+        1664,
+        14
+      ],
+      "mix": [
+        519777,
+        95,
+        96,
+        0,
+        19,
+        967,
+        2528,
+        14
+      ],
+      "hazel": [
+        688012,
+        29,
+        30,
+        0,
+        21,
+        2023,
+        5754,
+        14
+      ]
+    },
+    "wave_failed": 56
+  },
+  "new": {
+    "petal_coarse_failed": 553,
+    "excluded_atoms": {
+      "spur": [
+        579456,
+        52,
+        53,
+        0,
+        23,
+        717,
+        1566,
+        14,
+        67,
+        237,
+        3
+      ],
+      "mix": [
+        519777,
+        95,
+        96,
+        0,
+        19,
+        967,
+        2528,
+        14,
+        109,
+        459,
+        6
+      ],
+      "hazel": [
+        688012,
+        29,
+        30,
+        0,
+        21,
+        1943,
+        5394,
+        14,
+        304,
+        1440,
+        4
+      ]
+    },
+    "wave_failed": 56
+  },
+  "span_only": {
+    "petal_coarse_failed": 611,
+    "excluded_atoms": {
+      "spur": [
+        579456,
+        52,
+        53,
+        0,
+        23,
+        737,
+        1664,
+        14
+      ],
+      "mix": [
+        519777,
+        95,
+        96,
+        0,
+        19,
+        967,
+        2528,
+        14
+      ],
+      "hazel": [
+        688012,
+        29,
+        30,
+        0,
+        21,
+        2023,
+        5754,
+        14
+      ]
+    }
+  },
+  "combined": {
+    "petal_coarse_failed": 553,
+    "excluded_atoms": {
+      "spur": [
+        579456,
+        52,
+        53,
+        0,
+        23,
+        717,
+        1566,
+        14,
+        67,
+        237,
+        3
+      ],
+      "mix": [
+        519777,
+        95,
+        96,
+        0,
+        19,
+        967,
+        2528,
+        14,
+        109,
+        459,
+        6
+      ],
+      "hazel": [
+        688012,
+        29,
+        30,
+        0,
+        21,
+        1943,
+        5394,
+        14,
+        304,
+        1440,
+        4
+      ]
+    }
+  }
+}

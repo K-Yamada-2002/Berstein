@@ -1,0 +1,45 @@
+--- discover_conditioned.cpp
++++ discover_conditioned_fast.cpp
+@@ -493,7 +493,7 @@
+                     double a0,double a1,double b0,double b1,
+                     double delta_min,double delta_max) {
+             if(r>=s || want.empty() || s-r>63)return false;
+-            vector<Continuous> common{{0,1}};
++            vector<Continuous> common=want;
+             vector<uint64_t> refs;
+             bool some=false;
+             for(int k=r;k<=s;k++) {
+@@ -511,21 +511,21 @@
+                 int id=(2*ab+sign+1)*W*slots+(k<0?k:-1-k);
+                 if(slots>1)id=owner[id];
+                 bool reverse=flip^(k>=0&&sign);
+-                vector<Continuous> bands;
+-                for(auto [a,b]:table[id]) {
++                vector<Continuous> joined;
++                const auto& row=table[id];
++                size_t at=0;
++                for(size_t n=0;n<row.size();n++) {
++                    auto [a,b]=row[reverse?row.size()-1-n:n];
+                     int l=reverse?D-b:a,h=reverse?D-a:b;
+                     double z=project_on(p1+a1*l/D,q1+b1*l/D,true);
+                     double w=project_on(p0+a0*h/D,q0+b0*h/D,false);
+-                    if(z<w) {
+-                        bands.push_back({z,w});
+-                        refs.push_back((uint64_t(id)<<20)|(a<<10)|b);
+-                    }
+-                }
+-                sort(bands.begin(),bands.end(),[](Continuous a,Continuous b){return a.l<b.l;});
+-                vector<Continuous> joined;
+-                for(auto a:bands) {
+-                    if(!joined.empty()&&a.l<=joined.back().h)joined.back().h=max(joined.back().h,a.h);
+-                    else joined.push_back(a);
++                    if(z>=w)continue;
++                    while(at<common.size()&&common[at].h<=z)at++;
++                    if(at==common.size())break;
++                    if(common[at].l>=w)continue;
++                    if(!joined.empty()&&z<=joined.back().h)joined.back().h=max(joined.back().h,w);
++                    else joined.push_back({z,w});
++                    refs.push_back((uint64_t(id)<<20)|(a<<10)|b);
+                 }
+                 vector<Continuous> next;
+                 int i=0,j=0;

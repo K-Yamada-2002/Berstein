@@ -1,0 +1,21 @@
+--- verify.cpp
++++ verify_span.cpp
+@@ -230,8 +230,16 @@
+ Range span(Segment x,Segment y,Int delta) {
+     Range p=x.width(), q=y.width();
+     Int low=min(p.lo,q.lo),high=max(p.hi,q.hi);
+-    if (x.left.lo+x.right.lo<Q && y.left.hi+y.right.hi>Q)
+-        high=min(Q,high+ceil_q(Wide(delta)*delta,16*Q));
++    if (x.left.lo+x.right.lo<Q && y.left.hi+y.right.hi>Q) {
++        // log(width) has second derivative >= -1/2 in the logistic
++        // shape coordinate theta; |theta(r1)-theta(r0)| <= delta/Q.
++        // Thus max width <= max endpoint width * exp(delta^2/(16 Q^2))
++        // <= max endpoint width /(1-delta^2/(16 Q^2)).
++        Wide den0=16*Wide(Q)*Q;
++        Wide den=den0-Wide(delta)*delta;
++        check(den>0 && high>0,"invalid multiplicative span");
++        high=min(Q,Int((Wide(high)*den0+den-1)/den));
++    }
+     return {low,high};
+ }
+ 

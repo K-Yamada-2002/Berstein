@@ -1,0 +1,87 @@
+--- discover.cpp
++++ discover_conditioned.cpp
+@@ -487,6 +487,65 @@
+             }
+             return used;
+         }
++
++        bool tryConditioned(int r,int s,int x,int y,int sign,int flip,
++                    double p0,double p1,double q0,double q1,
++                    double a0,double a1,double b0,double b1,
++                    double delta_min,double delta_max) {
++            if(r>=s || want.empty() || s-r>63)return false;
++            vector<Continuous> common{{0,1}};
++            vector<uint64_t> refs;
++            bool some=false;
++            for(int k=r;k<=s;k++) {
++                double lo=max(k0,k/double(slots)-delta_max-1e-12);
++                double hi=min(k1,(k+1)/double(slots)-delta_min+1e-12);
++                if(lo>hi)continue;
++                some=true;
++                double qlo=exp(lp*lo),qhi=exp(lp*hi);
++                qlo=qlo/(1+qlo);qhi=qhi/(1+qhi);
++                auto project_on=[&](double a,double b,bool upper) {
++                    double m=(upper==(b>a))?qhi:qlo;
++                    return a+m*(b-a);
++                };
++                int ab=k<0?x*n+y:y*n+x;
++                int id=(2*ab+sign+1)*W*slots+(k<0?k:-1-k);
++                if(slots>1)id=owner[id];
++                bool reverse=flip^(k>=0&&sign);
++                vector<Continuous> bands;
++                for(auto [a,b]:table[id]) {
++                    int l=reverse?D-b:a,h=reverse?D-a:b;
++                    double z=project_on(p1+a1*l/D,q1+b1*l/D,true);
++                    double w=project_on(p0+a0*h/D,q0+b0*h/D,false);
++                    if(z<w) {
++                        bands.push_back({z,w});
++                        refs.push_back((uint64_t(id)<<20)|(a<<10)|b);
++                    }
++                }
++                sort(bands.begin(),bands.end(),[](Continuous a,Continuous b){return a.l<b.l;});
++                vector<Continuous> joined;
++                for(auto a:bands) {
++                    if(!joined.empty()&&a.l<=joined.back().h)joined.back().h=max(joined.back().h,a.h);
++                    else joined.push_back(a);
++                }
++                vector<Continuous> next;
++                int i=0,j=0;
++                while(i<int(common.size())&&j<int(joined.size())){
++                    double l=max(common[i].l,joined[j].l),h=min(common[i].h,joined[j].h);
++                    if(l<h)next.push_back({l,h});
++                    if(common[i].h<=joined[j].h)i++;else j++;
++                }
++                common.swap(next);
++                if(common.empty())return false;
++            }
++            if(!some)return false;
++            bool used=false;
++            for(auto a:common)used|=apply(a.l,a.h);
++            if(used) {
++                sort(refs.begin(),refs.end());refs.erase(unique(refs.begin(),refs.end()),refs.end());
++                t->cache.children.insert(t->cache.children.end(),refs.begin(),refs.end());
++            }
++            return used;
++        }
+         void visit(int u, int v) {
+             if (want.empty())
+                 return;
+@@ -508,9 +567,15 @@
+                 int lo = int(floor(slots*(k0 + min(y.scale,Y.scale) - max(x.scale,X.scale)) + 1e-9));
+                 int hi = int(ceil(slots*(k1 + max(y.scale,Y.scale) - min(x.scale,X.scale)) - 1e-9))-1;
+                 int sign = g ^ ((x.len + y.len) & 1);
+-                if (lo >= -W*slots && hi < W*slots && lo <= hi &&
+-                    tryRange(lo,hi,x.to,y.to,sign,x.len & 1,p0,p1,q0,q1,x.w,X.w,y.w,Y.w))
+-                    runs++;
++                if (lo >= -W*slots && hi < W*slots && lo <= hi) {
++                    if(tryRange(lo,hi,x.to,y.to,sign,x.len & 1,p0,p1,q0,q1,x.w,X.w,y.w,Y.w))
++                        runs++;
++                    if(useful(project(p1,q1,1),project(x.h,g ? 1-y.l : y.h,0)) &&
++                       tryConditioned(lo,hi,x.to,y.to,sign,x.len & 1,p0,p1,q0,q1,x.w,X.w,y.w,Y.w,
++                                      min(y.scale,Y.scale)-max(x.scale,X.scale),
++                                      max(y.scale,Y.scale)-min(x.scale,X.scale)))
++                        runs++;
++                }
+             };
+             if (u || v)
+                 donate(x,X,y,Y);

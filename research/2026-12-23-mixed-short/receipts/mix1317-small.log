@@ -1,0 +1,13 @@
+N 54 count 10077696 options 135 hub 28:28
+sample 1 live 4878350 hub 1718 drop 160498 CPU 4.04171
+sample 2 live 4685515 hub 1691 drop 192835 CPU 9.45616
+sample 3 live 4522829 hub 1670 drop 162686 CPU 13.4937
+sample 4 live 4358365 hub 1642 drop 164464 CPU 18.2329
+sample 5 live 4149218 hub 1587 drop 209147 CPU 22.9067
+sample 6 live 3991540 hub 1550 drop 157678 CPU 27.7381
+sample 7 live 3846823 hub 1522 drop 144717 CPU 32.4417
+sample 8 live 3704199 hub 1490 drop 142624 CPU 37.1827
+sample 9 live 3534192 hub 1445 drop 170007 CPU 41.9122
+sample 10 live 3398607 hub 1411 drop 135585 CPU 46.7182
+sample 11 live 3277274 hub 1373 drop 121333 CPU 50.9718
+sample 12 live 3150392 hub 1332 drop 126882 CPU 55.9461

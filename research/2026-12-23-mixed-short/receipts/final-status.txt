@@ -1,0 +1,19 @@
+2026-12-23 JST
+Start: approximately 15:01; principal results and artifacts finished at 15:54.
+Exact mathematical results: ternary arbitrary-subset thickness <0.9 (<0.884 sharper);
+A/B arbitrary-subset <0.806 and full tails <0.072; actual A/B m8 mixed hull
+equals short13; m10 has two additional nonoccurring blocks.
+No new L/M interval or true spectral gap.
+Projective formulation: exactly covers known petal recurrent family
+(225872 rational corners, all 6400 rows). Verified physical open box by
+inverse parameters and replayed original petal integer certificate.
+New candidate full ternary: 83849 boxes floating fixed point; 78432 exact
+single-move rectangle bounds, 5417 require other donors. Full exact rectangular
+replay identical at 71 CPU sec and 102.776 CPU sec. Rectangular-only kernel empty.
+Hybrid dependency checkpoint: 2424 accepted (2274 rect,150 poly), 11054 queued,
+no completed closure. Earlier exact full partial root trace capped at 300
+checked, minimal-dependency trace failed after 250 checked.
+A/B and mix1317 exact local roots 1/3 passed, same first dependent failure
+after 3 boxes. Exact uncovered rational points for fixed candidate, depth3/4;
+depth5 dependent box also failed, repairs budget-limited.
+No additional paid computation, no upstream/main/figure changes by this worker.
