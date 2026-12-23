@@ -1,0 +1,9 @@
+'Berstein.MemoReplay.checkGeometryCached_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.R46Guard.noncentral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.R46Guard.sharp_realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.R46Guard.sharp_both_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Berstein.R46Guard.sharp_both_sound (I : Berstein.GraphCertificate.Input) (D : Berstein.SemanticAtlas.Atlas)
+  (alive : ByteArray) (cells : ℕ → List Berstein.GraphCertificate.Cell)
+  (ok : Berstein.R46Guard.acceptSharp I D alive cells = true) :
+  Set.Icc ↑Berstein.R46Guard.profile.cap ↑Berstein.R46Guard.sharpSpan.hi ⊆
+    Berstein.TernaryMarkovReceipt.ternaryMarkovSpectrum ∩ Berstein.Perron.classicalSpectrum

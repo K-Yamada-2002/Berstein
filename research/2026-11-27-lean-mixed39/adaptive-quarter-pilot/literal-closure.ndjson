@@ -1,0 +1,8 @@
+{"root":[9,-155,21],"cap":256,"trim":false,"checked":256,"discovered":1496,"geometries_checked":4,"chains":256,"hops":256,"spines":0,"split":0,"retries":0,"closed":false}
+{"root":[175,-43,2],"cap":256,"trim":false,"checked":256,"discovered":2712,"geometries_checked":4,"chains":256,"hops":257,"spines":1,"split":0,"retries":0,"closed":false}
+{"root":[9,-155,21],"cap":256,"trim":true,"checked":256,"discovered":1444,"geometries_checked":5,"chains":256,"hops":256,"spines":0,"split":0,"retries":0,"closed":false}
+{"root":[175,-43,2],"cap":256,"trim":true,"checked":256,"discovered":2364,"geometries_checked":6,"chains":256,"hops":257,"spines":1,"split":0,"retries":0,"closed":false}
+{"root":[9,-155,21],"cap":2048,"trim":false,"checked":2048,"discovered":13517,"geometries_checked":16,"chains":2048,"hops":2063,"spines":0,"split":0,"retries":0,"closed":false}
+{"root":[175,-43,2],"cap":2048,"trim":false,"checked":2048,"discovered":14683,"geometries_checked":16,"chains":2051,"hops":2071,"spines":1,"split":1,"retries":0,"closed":false}
+{"root":[9,-155,21],"cap":2048,"trim":true,"checked":2048,"discovered":11050,"geometries_checked":15,"chains":2048,"hops":2057,"spines":0,"split":0,"retries":0,"closed":false}
+{"root":[175,-43,2],"cap":2048,"trim":true,"checked":2048,"discovered":14161,"geometries_checked":17,"chains":2048,"hops":2066,"spines":1,"split":0,"retries":0,"closed":false}

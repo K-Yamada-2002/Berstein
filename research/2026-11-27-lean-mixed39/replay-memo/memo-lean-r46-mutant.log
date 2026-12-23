@@ -1,0 +1,3 @@
+accepted through 1352: 281 cells, 6831 adopted rows, elapsed_ms=2329; mode=memo
+uncaught exception: rejected geometry 1352
+memo rejected independently necessary child at (1355,4,1)

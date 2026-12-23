@@ -1,0 +1,3 @@
+fixed windows (mark, patch nonmark, background): [24, 1627, 1225]
+largest tested rational nonmark upper bound < 4.22: True
+96 growing windows pass; phase and separation mutations distinguished

@@ -1,0 +1,3 @@
+lane 0 ready states=30 bins=281 types=32 bytes=8092800 startup_ms=12939
+lane 0: accepted through 71: 3372 cells, 82366 adopted rows, elapsed_ms=8872; grouped=true; memo=true
+{"full_successor_replay": false, "geometry_count": 12, "scope": 900, "adopted_rows_accepted": 82366, "adopted_rows_total": 5851660, "full_kernel_reduction": false}

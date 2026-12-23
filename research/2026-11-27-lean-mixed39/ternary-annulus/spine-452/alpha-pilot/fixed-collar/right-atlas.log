@@ -1,0 +1,2 @@
+'Berstein.FixedExceptionSuffix.numerical_atlas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.FixedExceptionSuffix.atlas_step_cut' depends on axioms: [propext, Classical.choice, Quot.sound]

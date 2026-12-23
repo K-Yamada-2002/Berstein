@@ -26,6 +26,15 @@ The figure shows the record **inside the target**: green denotes intervals verif
 - [Research guide](docs/research-guide.md) · [interval registry](data/intervals.json) · [method changes](docs/method-changes.md).
 - For a citation, use a commit permalink to the proof and its verification record rather than the moving `main` branch.
 
+## Lean verification
+
+The ongoing [Lean formalization](research/2026-11-27-lean-mixed39/README.md) uses the same certificate philosophy as `verify-freiman-constant`. The mathematical soundness implications are checked by Lean's kernel; large finite certificates are checked by executing the verified checkers on hash-pinned input files (not by reducing every input byte in the kernel). The source and replay instructions are included, and the numerical interval registry is unchanged.
+
+- **Completed replay:** the connected interval from the exact lower bound $g\approx4.373473241262008879$ to the exact upper bound $\alpha\approx4.520794225892001378$ is verified in $L\cap M$ with the [left-spine replay](research/2026-11-27-lean-mixed39/ternary-annulus/spine-452/b19-replay/README.md) and [exact right attachment](research/2026-11-27-lean-mixed39/ternary-annulus/spine-452/alpha-pilot/exact-limit/README.md). The [right-adjacent gap](research/2026-11-27-lean-mixed39/right-gap-kernel/README.md) has a separate kernel-checked exclusion proof.
+- **Work in progress:** the [Hazel port](research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/hazel-port-2026-12-23.md) proves the soundness theorem for $[4.311899782451,4.52]$ given acceptance of its entire fixed table and entry manifest. As of 23 December, all 810 entrances and 33,210 noncentral guards and 26,803 of the 1,478,232 table rows were accepted. The remaining rows, including zero-digit restriction moves, still need complete replay. This is not yet a Lean verification of that full interval.
+
+Use the replay README for each stage and its exact numerical and toolchain pins. Some replays intentionally require a separate checkout of the older numerical commit rather than the moving `main` branch.
+
 ## Contribute
 
 **Outside pull requests are welcome**, in English or Japanese. Useful contributions include simpler constructions, new intervals or gap certificates, independent replays, Lean proofs, and reproducible negative results. If you have an idea but no certificate yet, an issue or a draft pull request is a good place to start.

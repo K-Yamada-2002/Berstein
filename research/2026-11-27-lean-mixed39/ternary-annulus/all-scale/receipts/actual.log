@@ -1,0 +1,1 @@
+'Berstein.TernaryAnnulus.Bands.actual_row_at_scale' depends on axioms: [propext, Classical.choice, Quot.sound]

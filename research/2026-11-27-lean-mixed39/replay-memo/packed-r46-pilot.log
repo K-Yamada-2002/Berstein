@@ -1,0 +1,7 @@
+ready
+{"geometry_finished":1352,"rows":6831,"vertices":942915,"pair_tests":26212629,"failures":0,"seconds":1.19355}
+{"passed":true,"geometry_range":[1352,1353],"adopted_rows":6831,"adopted_cells":281,"child_vertices":942915,"endpoint_tests":48626866,"pair_tests":26212629,"certified_unions":133071,"failed_cells":0}
+{"geometry_finished":1352,"rows":6831,"vertices":942915,"pair_tests":26212629,"failures":0,"seconds":1.09742}
+{"passed":true,"geometry_range":[1352,1353],"adopted_rows":6831,"adopted_cells":281,"child_vertices":942915,"endpoint_tests":48626866,"pair_tests":26212629,"certified_unions":133071,"failed_cells":0}
+ready states=60 bins=281 types=32 bytes=32371200
+accepted through 1352: 281 cells, 6831 adopted rows, elapsed_ms=1481; grouped=true; memo=true

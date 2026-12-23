@@ -1,0 +1,27 @@
+Lean (version 4.32.1, x86_64-unknown-linux-gnu, commit f054605aea4b840552cca2e725580bffd1e1b704, Release)
+BUILD B19GuardBase
+BUILD B19GuardPart00
+BUILD B19GuardPart01
+BUILD B19GuardPart02
+BUILD B19GuardPart03
+BUILD B19GuardPart04
+BUILD B19GuardPart05
+BUILD B19GuardPart06
+BUILD B19GuardPart07
+BUILD B19GuardPart08
+BUILD B19GuardPart09
+BUILD B19GuardPart10
+BUILD B19Guard
+'Berstein.B19Guard.all_other_positions' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD B19Controls
+'Berstein.B19Guard.tighter_bound_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.B19Guard.short_radius_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD B19Bracket
+'Berstein.B19Guard.reported_sharp_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD B19Pad
+'Berstein.B19Guard.pad_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.B19Guard.ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD B19Conditional
+'Berstein.B19Guard.overlaps53' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.B19Guard.rational_band_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+BUILD AnnulusAtlasParser

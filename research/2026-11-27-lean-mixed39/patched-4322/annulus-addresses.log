@@ -1,0 +1,2 @@
+'Berstein.AnnulusAddresses.address_constructs_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+accepted 19 actual seed addresses and band knots; rejected all single-bit erasures

@@ -1,0 +1,36 @@
+Lean (version 4.32.1, x86_64-unknown-linux-gnu, commit f054605aea4b840552cca2e725580bffd1e1b704, Release)
+candidate.dat: OK
+candidate.json: OK
+adopted.bin: OK
+atlas.dat: OK
+max near 208 far 208 208
+{"bound":3723,"exception":9,"mismatch":193,"illegal":997,"pointed":64,"bulk":2}
+building B19SharpBase
+'Berstein.B19Sharp.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+building B19SharpArmsGen
+'Berstein.B19Sharp.bound_pos_inward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.B19Sharp.bound_neg_inward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.B19Sharp.bound_pos_outward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.B19Sharp.bound_neg_outward' depends on axioms: [propext, Classical.choice, Quot.sound]
+building B19SharpValue
+'Berstein.B19Sharp.peak_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.B19Sharp.test_le_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+building B19SharpBulk
+building B19SharpReject
+'Berstein.B19Sharp.omitted_exact_branch_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+building B19SharpUpperGen
+'Berstein.B19Sharp.noncentral' depends on axioms: [propext, Classical.choice, Quot.sound]
+building B19GuardInputs
+'Berstein.B19Sharp.checkInputs_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+building B19PointedData
+building B19Exact
+'Berstein.B19Sharp.exact_band_of_accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.B19Sharp.exact_left_link' depends on axioms: [propext, Classical.choice, Quot.sound]
+building B19Release
+'Berstein.B19Sharp.linked_exact_of_checks' depends on axioms: [propext, Classical.choice, Quot.sound]
+building B19KernelGreedy
+'Berstein.B19Sharp.inwardOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.B19Sharp.outwardOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+B19: 64 marked-position checks and both periodic greedy checks accepted
+B19 sharp guard controls reject missing and truncated pointed trees
+B19 exact-proof physical entry accepted; erasure rejected (index 76337486); full atlas executed=true

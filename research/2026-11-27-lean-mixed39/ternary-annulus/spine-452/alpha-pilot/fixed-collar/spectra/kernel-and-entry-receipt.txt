@@ -1,0 +1,58 @@
+Compiler: Lean (version 4.32.1, x86_64-unknown-linux-gnu, commit f054605aea4b840552cca2e725580bffd1e1b704, Release)
+Mathlib: 520045ab14e26149ee970e2e617ca04b09bde5d6
+'Berstein.RightSpliceBulk.center_three_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightSpliceBulk.center_small_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightSpliceBulk.sharp_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightSpliceBulk.forbidden_control' does not depend on any axioms
+'Berstein.RightSpliceBulk.radius_two_insufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.ProtectedRightGuard.not_pruned' depends on axioms: [propext, Quot.sound]
+'Berstein.ProtectedRightGuard.window_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.ProtectedRightGuard.bulk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.ProtectedRightGuard.all_noncentral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.ProtectedRightGuard.rooted_fixed' depends on axioms: [propext, Classical.choice]
+'Berstein.ProtectedRightGuard.from_arm_collars' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.ProtectedRightGuard.out_left' depends on axioms: [propext, Quot.sound]
+'Berstein.ProtectedRightGuard.out_right' depends on axioms: [propext, Quot.sound]
+'Berstein.ProtectedRightGuard.padAt_legal' depends on axioms: [propext, Quot.sound]
+'Berstein.ProtectedRightGuard.FixedData.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.ProtectedRightGuard.fixed_not_pruned' depends on axioms: [propext, Quot.sound]
+'Berstein.ProtectedRightGuard.append_pruned' depends on axioms: [propext, Quot.sound]
+'Berstein.ProtectedRightGuard.marked_not_pruned' depends on axioms: [propext, Quot.sound]
+'Berstein.ProtectedRightGuard.shift_tree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightProtectedSplice.near_ref' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightProtectedSplice.matches_ref' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightProtectedSplice.matches_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightProtectedSplice.both_of_collar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightFixedJoined.span_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+all 93 checked entry roots linked to kernel-checked noncentral guards
+93 physical roots, 186 collars, 2449 selected type instances, and finite entry cover accepted
+entry row 920612 erasure and wrong collar rejected
+'Berstein.ProtectedRightGuard.FixedData.missingPosition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.ProtectedRightGuard.FixedData.lowButAboveBulkRejected' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+Inputs and generated evidence:
+1e9754a42688757425710710e62e9432df6fa610fc77fba6f99ea8ea4fd4dda7  guards.json
+314dda6432aa141b3b0744302b775930e2fb033916dc346d6d378cbca23c95e3  fixed-prefix-bridge.mjs
+994ba43fc330fd5e64354c4b3ff241c2e07b8d5099972d83bf482f445fbfa86c  exact-annulus.mjs
+e04ef560bc3146c423ab55188ce318bf8167b3840eda1526fe8a8c6dcfa0006c  candidate.dat
+a95fb166338bf5e16679f1baeaf968ca199dad21a83e5441139b8f9b3c0ea102  candidate.meta.json
+d941b01198df9309b40c824ad67a9736825576cae3387e680b3769aa7243a644  adopted.bin
+c6669468a3c445632d717a713327550990dd4b103c7427f647fc44ece1936289  atlas.dat
+2882223433723818a6acde7ae317244609cd535416ca1e85d4ae65581c15454c  FixedExceptionTraced.lean
+c0481c9ab8e08f6122881d3eb9dd2f8c1f59c4735485d652e37427cc9bca5d4f  PathWithPrefixes.lean
+a6b4b1f2c9d13c635581ffc311951cb4670cd8b5ac7e7b209b29861a9638e349  FixedExceptionAddressed.lean
+37300207d225c6acd28b9eac1fc6a1f11643f32efaa34fd16d29526b87669190  RightGraftCollars.lean
+5c9d4e86380c1629dbc974e166ac57df486e4ed7eb29fd03f3e78940a73c03a4  RightFixedEntries.lean
+
+Narrow working overlay (no change to retained statements):
+f70bea020922ddc28ee0c5c5a14119cb606587ddc879df36542b6d8ae4c4741b  TernaryAnnulusWide.lean
+063929d73dcef3920db89418093ff505e3a3242a187aaff2b4a23be6b5a33668  narrow/TernaryAnnulusWide.lean
+a6b4b1f2c9d13c635581ffc311951cb4670cd8b5ac7e7b209b29861a9638e349  FixedExceptionAddressed.lean
+e9950a783b44b3e2dd343ba256b1c3b7be67547421aa930155a66868291314be  narrow/FixedExceptionAddressed.lean
+2a8a3947f062f9e84530b673dc11ab523f3fd112c8c794a7feba991c3fb6a4ff  AnnulusAtlasParser.lean
+419e30491a8ef61d1685d0731a6bd85e50e1125f1923931d983a48db35048602  narrow/AnnulusAtlasParser.lean
+
+Next-step prototype only:
+225 exact tree proposals, max accepted side depth 24; 315 finite transport comparisons against n=5, 2077 annotated reference shapes summed over roots

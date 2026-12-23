@@ -1,0 +1,2 @@
+'Berstein.SevenGuard.chart_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.SevenGuard.mixed_and_seven_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

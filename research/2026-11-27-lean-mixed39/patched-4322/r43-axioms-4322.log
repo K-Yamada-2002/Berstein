@@ -1,0 +1,19 @@
+'Berstein.MemoReplay.checkGeometryCached_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.R46Guard.sharp_both_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.R43Guard.actual_chart_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.R43Guard.five_releases_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Berstein.R46Guard.sharp_both_sound (I : Berstein.GraphCertificate.Input) (D : Berstein.SemanticAtlas.Atlas)
+  (alive : ByteArray) (cells : ℕ → List Berstein.GraphCertificate.Cell)
+  (ok : Berstein.R46Guard.acceptSharp I D alive cells = true) :
+  Set.Icc ↑Berstein.R46Guard.profile.cap ↑Berstein.R46Guard.sharpSpan.hi ⊆
+    Berstein.TernaryMarkovReceipt.ternaryMarkovSpectrum ∩ Berstein.Perron.classicalSpectrum
+Berstein.R43Guard.five_releases_sound (I₀ I₁ I₂ I₃ I₄ : Berstein.GraphCertificate.Input)
+  (D₀ D₁ D₂ D₃ D₄ : Berstein.SemanticAtlas.Atlas) (A₀ A₁ A₂ A₃ A₄ : ByteArray)
+  (C₀ C₁ C₂ C₃ C₄ : ℕ → List Berstein.GraphCertificate.Cell)
+  (ok₀ : Berstein.OutwardGuard.acceptSharp I₀ D₀ A₀ C₀ = true) (ok₁ : Berstein.R7Receipt.accept I₁ D₁ A₁ C₁ = true)
+  (ok₂ : Berstein.W13Receipt.accept I₂ D₂ A₂ C₂ = true) (ok₃ : Berstein.R46Guard.acceptSharp I₃ D₃ A₃ C₃ = true)
+  (ok₄ :
+    Berstein.GuardedFamily.accept I₄ D₄ A₄ Berstein.R43Guard.p0 Berstein.R43Guard.span Berstein.R43Guard.roots C₄ =
+      true) :
+  Set.Icc Berstein.OutwardGuard.largerException ↑Berstein.R43Guard.span.hi ⊆
+    Berstein.TernaryMarkovReceipt.ternaryMarkovSpectrum ∩ Berstein.Perron.classicalSpectrum

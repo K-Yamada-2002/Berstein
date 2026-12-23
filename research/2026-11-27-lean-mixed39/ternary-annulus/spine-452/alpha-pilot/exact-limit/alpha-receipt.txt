@@ -1,0 +1,44 @@
+Lean (version 4.32.1, x86_64-unknown-linux-gnu, commit f054605aea4b840552cca2e725580bffd1e1b704, Release)
+building RightSpliceGeometry
+'Berstein.RightProtectedSplice.near_ref' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightProtectedSplice.matches_ref' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightProtectedSplice.matches_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+building RightFixedSpectra
+'Berstein.RightProtectedSplice.both_of_padding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightProtectedSplice.both_of_guard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightProtectedSplice.both_of_collar' depends on axioms: [propext, Classical.choice, Quot.sound]
+building RightFixedJoined
+'Berstein.RightFixedJoined.span_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+building AnnulusTemplate
+'Berstein.RightAnnulusWindow.template_collar_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+building AnnulusFamilySpectra
+'Berstein.RightAnnulusWindow.reference_collar_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulusWindow.template_height_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+building AnnulusSeedTemplate
+'Berstein.RightAnnulus.seed_template' depends on axioms: [propext, Classical.choice, Quot.sound]
+building RightAnnulusRelease
+'Berstein.RightAnnulus.certified_seed_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.open_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.fixed_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.closed_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+building RightAlphaWindows
+'Berstein.RightAnnulus.wrong_cut_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.phases_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.phase_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+building RightAlphaPeak
+'Berstein.RightAnnulus.far_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.near_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+building RightAlphaEndpoint
+'Berstein.RightAnnulus.alpha_member' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.right_with_exact_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+building RightFullyJoined
+'Berstein.RightAnnulus.fully_joined_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+candidate.dat: OK
+candidate.meta.json: OK
+adopted.bin: OK
+atlas.dat: OK
+all 93 checked entry roots linked to kernel-checked noncentral guards
+93 physical roots, 186 collars, 2449 selected type instances, and finite entry cover accepted
+entry row 920612 erasure and wrong collar rejected
+joint all-scale data accepted: 45 exact physical seed families, 225 reference roots and 44 joins
+missing reference and distant join rejected

@@ -1,0 +1,3 @@
+old real/user/sys: 46.510 42.787 0.469
+new real/user/sys: 22.329 21.701 0.371
+{"passed":true,"geometry_range":[1352,1358],"adopted_rows":41499,"adopted_cells":1686,"child_vertices":5853419,"endpoint_tests":206373418,"pair_tests":98261823,"certified_unions":658771,"failed_cells":0}

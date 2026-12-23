@@ -1,0 +1,1 @@
+accepted 197 entries with 8077 guard cases; final lower bound 22600221387591/5000000000000

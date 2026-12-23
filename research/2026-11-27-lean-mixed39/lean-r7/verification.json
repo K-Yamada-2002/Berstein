@@ -1,0 +1,818 @@
+{
+  "status": "all R7 components accepted by Lean (large table by compiled execution)",
+  "date": "2026-12-05",
+  "released_main": "7b76e815972c9a1eca45f0bbe38c8147dcb451f1",
+  "pinned_upstream": "3d149dc34f94e67fee0bd2a9a51642a9ba8fd537",
+  "lean": "4.32.1 f054605aea4b840552cca2e725580bffd1e1b704",
+  "mathlib": "520045ab14e26149ee970e2e617ca04b09bde5d6",
+  "sha256": {
+    "candidate.dat": "90c3277d97cdf043a5e19eb5ce07f8355cda4671456d3de26d5737abfcd35e6e",
+    "candidate.json": "022f540fda32a51b310d6f461bbfd5830493c1da7ceb9cafd5ff4a5f41f0bdf9",
+    "adopted.bin": "83cc1146dab7d0804b6614a05f18d0bc4724a1bcc2d18ab54df69960f1753b7b",
+    "atlas.dat": "7bfc9aa78d8379b08e7e8e8d4152e30ca6b6399baf891eaca4306e374963fba5",
+    "geometry_2067.bin": "ee137bb00d2b67b6835558f86f0c1bc8c18c650232f810a06323e457822dbf58"
+  },
+  "kernel": {
+    "r7_guard_cases": 41,
+    "exactPoint": "3 + [0;11133(2)\u221e] + [0;12132(2)\u221e]",
+    "r7_first_step": {
+      "geometry": 2067,
+      "relative_bin_index": 137,
+      "types": [
+        2,
+        27
+      ],
+      "covers_all_26": true
+    },
+    "strongest_interval_statement": "Berstein.TernaryMarkovReceipt.r7_sound; accepted inputs imply the R7 interval in the ternary Markov and one-sided ternary Perron spectra",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "exact_radical": "(148667 + 294 sqrt(2))/34087",
+    "crossing_control": "Berstein.R7CrossingWitness.witness and corrected_bound_on_witness"
+  },
+  "compiled_execution": {
+    "atlas_and_entry": true,
+    "periodic_label_count": 604,
+    "state_count": 62,
+    "extension_count": 511,
+    "active_single_side_moves": 21604,
+    "root_controls_rejected": [
+      "changed transition word",
+      "changed common derivative tag",
+      "cleared entry bit",
+      "cleared child admission bit"
+    ],
+    "strictly_completed_geometry_shards": [
+      {
+        "geometry_range": [
+          0,
+          64
+        ],
+        "adopted_rows": 69683,
+        "cells": 7540,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 483042,
+        "mode": "ungrouped",
+        "transcript_sha256": "975f641d7102f0f4659165080425199c3efe4ca173286087cbb0d462c308e841"
+      },
+      {
+        "geometry_range": [
+          64,
+          128
+        ],
+        "adopted_rows": 90245,
+        "cells": 9107,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 708002,
+        "mode": "ungrouped",
+        "transcript_sha256": "ae992a2452d2326a8550887eed90abb09677a165c1bf1650165d086cee836a34"
+      },
+      {
+        "geometry_range": [
+          128,
+          192
+        ],
+        "adopted_rows": 81804,
+        "cells": 6364,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 607326,
+        "mode": "ungrouped",
+        "transcript_sha256": "e8576a8456418844f0bc3a34a4b65b0b9c51edbac34bdd4ca571754d16b91e42"
+      },
+      {
+        "geometry_range": [
+          192,
+          256
+        ],
+        "adopted_rows": 61725,
+        "cells": 5463,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 514904,
+        "mode": "ungrouped",
+        "transcript_sha256": "45ab8658bbbbea745e1408d243eb3153151e18d2a1c77edf1186e50c0bde2d28"
+      },
+      {
+        "geometry_range": [
+          256,
+          320
+        ],
+        "adopted_rows": 36787,
+        "cells": 3593,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 281982,
+        "mode": "ungrouped",
+        "transcript_sha256": "0668ea33e131fbc844d61327bc8b8598d239fc6a00a84fecd6aca8c91a58e318"
+      },
+      {
+        "geometry_range": [
+          320,
+          384
+        ],
+        "adopted_rows": 38337,
+        "cells": 3985,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 83955,
+        "mode": "grouped",
+        "transcript_sha256": "1795f3bf3255e6447f00c29d508e937c0b590a613739b5ede1c6e6995a263621"
+      },
+      {
+        "geometry_range": [
+          384,
+          448
+        ],
+        "adopted_rows": 30444,
+        "cells": 3108,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 52718,
+        "mode": "grouped",
+        "transcript_sha256": "a5779e2fc92d84ae8ef1fb6b401f3c1e4c1300121443521f894d7711237587d9"
+      },
+      {
+        "geometry_range": [
+          448,
+          512
+        ],
+        "adopted_rows": 26396,
+        "cells": 3195,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 48660,
+        "mode": "grouped",
+        "transcript_sha256": "ff5efb35a260a76efddbd64cac4e73a5d137a2d40b19e5afe479dfcdd1bcb0f9"
+      },
+      {
+        "geometry_range": [
+          512,
+          576
+        ],
+        "adopted_rows": 20212,
+        "cells": 2915,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 68989,
+        "mode": "grouped",
+        "transcript_sha256": "34e98eac58106b6821511b90eb2fbdd007ad7acf6c9aeb24348fd001e7dc2267"
+      },
+      {
+        "geometry_range": [
+          576,
+          640
+        ],
+        "adopted_rows": 22311,
+        "cells": 2904,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 60878,
+        "mode": "grouped",
+        "transcript_sha256": "29da2d3ed7221120097b3f7cedc2eac9ffd9433db970cb0886a34c2c367e5440"
+      },
+      {
+        "geometry_range": [
+          640,
+          704
+        ],
+        "adopted_rows": 23561,
+        "cells": 2694,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 86453,
+        "mode": "grouped",
+        "transcript_sha256": "a549c963230c5ba2e9be2167aa4a0e18261a609940149ab11cf0c7d1645f8fcf"
+      },
+      {
+        "geometry_range": [
+          704,
+          768
+        ],
+        "adopted_rows": 16182,
+        "cells": 2187,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 41598,
+        "mode": "grouped",
+        "transcript_sha256": "0a31ca3db1b219156f69e34f64d2653685645b28a545a73bb08b5936b76dbb0e"
+      },
+      {
+        "geometry_range": [
+          768,
+          832
+        ],
+        "adopted_rows": 6764,
+        "cells": 1290,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 21646,
+        "mode": "grouped",
+        "transcript_sha256": "2b5f187b1a889ea684cdb0198d7fdc8eee90800c0e6bdcaf5ddfe9d4cd694c33"
+      },
+      {
+        "geometry_range": [
+          832,
+          896
+        ],
+        "adopted_rows": 59018,
+        "cells": 4793,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 99656,
+        "mode": "grouped",
+        "transcript_sha256": "dba405da9ab2ab67a6d91d52077f91d0be540ecd55acf2bc036d0df08705eace"
+      },
+      {
+        "geometry_range": [
+          896,
+          960
+        ],
+        "adopted_rows": 67619,
+        "cells": 6408,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 135269,
+        "mode": "grouped",
+        "transcript_sha256": "0eedc3c9fe57baa1bcc78fc979bbe45b446d40a8accb1307c1452a5db15b725d"
+      },
+      {
+        "geometry_range": [
+          960,
+          1024
+        ],
+        "adopted_rows": 57612,
+        "cells": 5103,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 85809,
+        "mode": "grouped",
+        "transcript_sha256": "b00a95e0d558001276fab5a08ea1e059ac709404d83e613dad88cdccb18f1904"
+      },
+      {
+        "geometry_range": [
+          1024,
+          1088
+        ],
+        "adopted_rows": 72194,
+        "cells": 6476,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 97779,
+        "mode": "grouped",
+        "transcript_sha256": "54ce5644cbb6433518f1ffb5c30dda5434404db672a9bd1202b2f2a6f08674e0"
+      },
+      {
+        "geometry_range": [
+          1088,
+          1152
+        ],
+        "adopted_rows": 87298,
+        "cells": 7709,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 130061,
+        "mode": "grouped",
+        "transcript_sha256": "9bafe3dfd739a605efa82b6fc154658cb1218fc1a3f7f40a980f2fe886e17db9"
+      },
+      {
+        "geometry_range": [
+          1152,
+          1216
+        ],
+        "adopted_rows": 57822,
+        "cells": 6246,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 111517,
+        "mode": "grouped",
+        "transcript_sha256": "d50573bf864ea8d7cfb1b978551c9bfff2d3c8d3965910ae9272860c24621436"
+      },
+      {
+        "geometry_range": [
+          1216,
+          1280
+        ],
+        "adopted_rows": 76563,
+        "cells": 6854,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 100514,
+        "mode": "grouped",
+        "transcript_sha256": "4474a394dc1b46cb51458ad10e606b95b4008a4e93e65e7257fdba4d1533dca0"
+      },
+      {
+        "geometry_range": [
+          1280,
+          1344
+        ],
+        "adopted_rows": 79677,
+        "cells": 7270,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 109253,
+        "mode": "grouped",
+        "transcript_sha256": "9443ef6f55fe133999b1d9907fede87f199e95fff640415f0abb75dfb43cc4a2"
+      },
+      {
+        "geometry_range": [
+          1344,
+          1408
+        ],
+        "adopted_rows": 62935,
+        "cells": 6486,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 90692,
+        "mode": "grouped",
+        "transcript_sha256": "3a0be27ca58186c7fc1ef28e601e1c6362e34135e592ba3440a3c380025898ae"
+      },
+      {
+        "geometry_range": [
+          1408,
+          1472
+        ],
+        "adopted_rows": 16407,
+        "cells": 2963,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 38020,
+        "mode": "grouped",
+        "transcript_sha256": "a8160cf0b97101e216e2309f0d453e24f425b4357e979649dad901b8e190807d"
+      },
+      {
+        "geometry_range": [
+          1472,
+          1536
+        ],
+        "adopted_rows": 71168,
+        "cells": 6974,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 106302,
+        "mode": "grouped",
+        "transcript_sha256": "af709c620b671efd0dd30e29be15a7d415ccb5e95d4edf514f2682cb1e8e4254"
+      },
+      {
+        "geometry_range": [
+          1536,
+          1600
+        ],
+        "adopted_rows": 21284,
+        "cells": 3438,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 48136,
+        "mode": "grouped",
+        "transcript_sha256": "f6c2edc2edf2a0ae030b780c26bc098068e9c537547bcef47d5d8922cf339756"
+      },
+      {
+        "geometry_range": [
+          1600,
+          1664
+        ],
+        "adopted_rows": 55568,
+        "cells": 4414,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 65797,
+        "mode": "grouped",
+        "transcript_sha256": "f98f04ddcd5ca92ceb6d5f1c7e88d0a13c40c4cea57fa77896765435c795fa3d"
+      },
+      {
+        "geometry_range": [
+          1664,
+          1728
+        ],
+        "adopted_rows": 53436,
+        "cells": 4464,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 66467,
+        "mode": "grouped",
+        "transcript_sha256": "ec1b780702848905510efbb5527633d07c740cbce6ffa9c9d4ef9cd1e501717b"
+      },
+      {
+        "geometry_range": [
+          1728,
+          1792
+        ],
+        "adopted_rows": 29028,
+        "cells": 2360,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 29283,
+        "mode": "grouped",
+        "transcript_sha256": "8e8a2b18012fc84e106ea7cc3af8e99c0864fbbc29bfa45a067770ae39a97db6"
+      },
+      {
+        "geometry_range": [
+          1792,
+          1856
+        ],
+        "adopted_rows": 30175,
+        "cells": 2452,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 30928,
+        "mode": "grouped",
+        "transcript_sha256": "acd6f96037542d999f40ff759402a03fe0b0131ce80599d843c24860d50d7821"
+      },
+      {
+        "geometry_range": [
+          1856,
+          1920
+        ],
+        "adopted_rows": 73866,
+        "cells": 5898,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 86859,
+        "mode": "grouped",
+        "transcript_sha256": "e3e9161aae100220df916b0a4da0cd90388735206a95f80ea216a51ae23d9222"
+      },
+      {
+        "geometry_range": [
+          1920,
+          1984
+        ],
+        "adopted_rows": 56718,
+        "cells": 4619,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 61605,
+        "mode": "grouped",
+        "transcript_sha256": "baf7178eabbd08034876761d00f1a234f68bffcfd2db031d622ca6d8cf303eb4"
+      },
+      {
+        "geometry_range": [
+          1984,
+          2048
+        ],
+        "adopted_rows": 89319,
+        "cells": 7119,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 93166,
+        "mode": "grouped",
+        "transcript_sha256": "4265825aafa9add7ed3e08b48d563e3c9c6bb83e0d460d0b768d31b59442aedd"
+      },
+      {
+        "geometry_range": [
+          2048,
+          2112
+        ],
+        "adopted_rows": 61286,
+        "cells": 5261,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 77770,
+        "mode": "grouped",
+        "transcript_sha256": "443ca1e3387df7bc9ca1e9586e30367e1f7dce69b8c304bdb538bcc5d27a8ff8"
+      },
+      {
+        "geometry_range": [
+          2112,
+          2176
+        ],
+        "adopted_rows": 51255,
+        "cells": 4986,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 79837,
+        "mode": "grouped",
+        "transcript_sha256": "a9546bea720592253230e82d4644ebdf8e48a56c3d45395d0363c61c86c8552c"
+      },
+      {
+        "geometry_range": [
+          2176,
+          2240
+        ],
+        "adopted_rows": 49767,
+        "cells": 5464,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 79608,
+        "mode": "grouped",
+        "transcript_sha256": "6ac596182003b9f500264feab14f2edf8a416796dfa2181c80da5aac439ea35c"
+      },
+      {
+        "geometry_range": [
+          2240,
+          2304
+        ],
+        "adopted_rows": 42414,
+        "cells": 4994,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 77379,
+        "mode": "grouped",
+        "transcript_sha256": "2c6613558cec51673fcb493784712ad9995f0f190c2cc32df819e86e89068cc8"
+      },
+      {
+        "geometry_range": [
+          2304,
+          2368
+        ],
+        "adopted_rows": 43566,
+        "cells": 5460,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 78803,
+        "mode": "grouped",
+        "transcript_sha256": "7d03f391a3662f3e648eb4f6335503caf5b389c9d0927003faed1dfd6fca9066"
+      },
+      {
+        "geometry_range": [
+          2368,
+          2432
+        ],
+        "adopted_rows": 28245,
+        "cells": 4057,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 56979,
+        "mode": "grouped",
+        "transcript_sha256": "44b9afea37397d265bd81c8e7254a8db251eec4850441ed389aa94ef0eb04832"
+      },
+      {
+        "geometry_range": [
+          2432,
+          2496
+        ],
+        "adopted_rows": 39584,
+        "cells": 4530,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 69258,
+        "mode": "grouped",
+        "transcript_sha256": "4b4b0148787c794d7d630876a345e102e7467a59f9c906e3cf9368a50fc4c2f8"
+      },
+      {
+        "geometry_range": [
+          2496,
+          2560
+        ],
+        "adopted_rows": 40307,
+        "cells": 3787,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 61874,
+        "mode": "grouped",
+        "transcript_sha256": "b85b5987f7b818b99f7d5cfd539ee5c2d47120053de8c3f9b08cd2ea23d6bab0"
+      },
+      {
+        "geometry_range": [
+          2560,
+          2624
+        ],
+        "adopted_rows": 37249,
+        "cells": 3807,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 62379,
+        "mode": "grouped",
+        "transcript_sha256": "c9cc5b871fd450349588aac40c83ed6945b36f3e2e3b2c09bbac2d81cbdfb9f8"
+      },
+      {
+        "geometry_range": [
+          2624,
+          2688
+        ],
+        "adopted_rows": 22973,
+        "cells": 2691,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 43756,
+        "mode": "grouped",
+        "transcript_sha256": "b8304cb52d244b080d3e53d0ad4382e07eacfd37fda4120051370db7adac7f68"
+      },
+      {
+        "geometry_range": [
+          2688,
+          2752
+        ],
+        "adopted_rows": 21496,
+        "cells": 2542,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 45240,
+        "mode": "grouped",
+        "transcript_sha256": "4142b9c6c5d3cd52ace901d6c571e74e49b9f2b9701c7231c9be7b0ba6155350"
+      },
+      {
+        "geometry_range": [
+          2752,
+          2816
+        ],
+        "adopted_rows": 18339,
+        "cells": 2215,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 37273,
+        "mode": "grouped",
+        "transcript_sha256": "59ed91cc0f971533e0c742a6c6b600326c3bf0cc896097a0fdf71182a991dfcb"
+      },
+      {
+        "geometry_range": [
+          2816,
+          2880
+        ],
+        "adopted_rows": 12586,
+        "cells": 1726,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 28722,
+        "mode": "grouped",
+        "transcript_sha256": "02536c38e5d1235a367fc85361f4eb5806aeb9a2484644e8a4c7ede1cd09b1a7"
+      },
+      {
+        "geometry_range": [
+          2880,
+          2944
+        ],
+        "adopted_rows": 9113,
+        "cells": 1414,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 24014,
+        "mode": "grouped",
+        "transcript_sha256": "dbae3df48f510725285232359b9f5cdd2f3badf3bb8634e4957c20f28e2292e0"
+      },
+      {
+        "geometry_range": [
+          2944,
+          3008
+        ],
+        "adopted_rows": 33409,
+        "cells": 3200,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 52719,
+        "mode": "grouped",
+        "transcript_sha256": "41bbe6d393249f5f273acc970bbc95aeb8f9fb27962e6e63c21d6b0e0d809835"
+      },
+      {
+        "geometry_range": [
+          3008,
+          3072
+        ],
+        "adopted_rows": 47455,
+        "cells": 4878,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 78872,
+        "mode": "grouped",
+        "transcript_sha256": "ac02638f083bbb6a48bffe055ec8dff930b3751c791a1804ec8b8ef65e3cf8d5"
+      },
+      {
+        "geometry_range": [
+          3072,
+          3136
+        ],
+        "adopted_rows": 32900,
+        "cells": 4194,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 70890,
+        "mode": "grouped",
+        "transcript_sha256": "34d89960fe280c86f7869954a16707f542c1cbe7926331ee5b98c36c0af6f61e"
+      },
+      {
+        "geometry_range": [
+          3136,
+          3200
+        ],
+        "adopted_rows": 34054,
+        "cells": 4290,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 77923,
+        "mode": "grouped",
+        "transcript_sha256": "7c0d67e8abd9298360f25b5ac12ca91b32712bceeb5de2fac89cb9218ca8d7d2"
+      },
+      {
+        "geometry_range": [
+          3200,
+          3264
+        ],
+        "adopted_rows": 29943,
+        "cells": 3186,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 50304,
+        "mode": "grouped",
+        "transcript_sha256": "965f93a9d0d2e3719adcb42b5f17838b87857f492ef8458d357bc4eac48ef212"
+      },
+      {
+        "geometry_range": [
+          3264,
+          3328
+        ],
+        "adopted_rows": 29035,
+        "cells": 2901,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 66901,
+        "mode": "grouped",
+        "transcript_sha256": "d74d3b937a93c0d3bda1360ca31c3823ecb06bcc3d0182b7d160a4f4fad142ab"
+      },
+      {
+        "geometry_range": [
+          3328,
+          3392
+        ],
+        "adopted_rows": 20736,
+        "cells": 1840,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 31854,
+        "mode": "grouped",
+        "transcript_sha256": "bb5383a5c972d700aed88bc4b6c4354258591efce03d39596cef88deb9ff0042"
+      },
+      {
+        "geometry_range": [
+          3392,
+          3456
+        ],
+        "adopted_rows": 22270,
+        "cells": 1816,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 30661,
+        "mode": "grouped",
+        "transcript_sha256": "b3b12b896d325b21f8725c328e64626618347e1b5153a3a45beeb095870ec700"
+      },
+      {
+        "geometry_range": [
+          3456,
+          3520
+        ],
+        "adopted_rows": 6262,
+        "cells": 1349,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 54339,
+        "mode": "grouped",
+        "transcript_sha256": "c23cbd9d9adacde19b84ae8d7383f074763c50a8430a4d6a8aa109f40703002b"
+      },
+      {
+        "geometry_range": [
+          3520,
+          3584
+        ],
+        "adopted_rows": 4876,
+        "cells": 1295,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 50781,
+        "mode": "grouped",
+        "transcript_sha256": "8718272279a1d308a03df1abea64fa1e12da13c1f2054ef323d883f7307ec00a"
+      },
+      {
+        "geometry_range": [
+          3584,
+          3648
+        ],
+        "adopted_rows": 2642,
+        "cells": 559,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 8508,
+        "mode": "grouped",
+        "transcript_sha256": "d12c46c743d5ce4c548ea65be6871f4dd5c2b5a68c5306260594184df8173596"
+      },
+      {
+        "geometry_range": [
+          3648,
+          3712
+        ],
+        "adopted_rows": 4611,
+        "cells": 839,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 13054,
+        "mode": "grouped",
+        "transcript_sha256": "250e464c89c321139ff703df1ad3a674e0b3211026266f1994e618dd61a4c606"
+      },
+      {
+        "geometry_range": [
+          3712,
+          3776
+        ],
+        "adopted_rows": 19561,
+        "cells": 1654,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 20090,
+        "mode": "grouped",
+        "transcript_sha256": "2a8b6ff8a4ec1dfb4768ff96b82e23a2732abf10ad4dab33fad96d8885791873"
+      },
+      {
+        "geometry_range": [
+          3776,
+          3840
+        ],
+        "adopted_rows": 20029,
+        "cells": 1731,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 23883,
+        "mode": "grouped",
+        "transcript_sha256": "84a89e5c94e8750febd6c9b519840c651c750da5ac061fa6738ba681dd184027"
+      },
+      {
+        "geometry_range": [
+          3840,
+          3844
+        ],
+        "adopted_rows": 20,
+        "cells": 4,
+        "input_exporter_seconds": null,
+        "lean_elapsed_ms": 41,
+        "mode": "grouped",
+        "transcript_sha256": "213cebc123385154b351d9dd15d0c89c609c20e6a9c4ae5c123fa1af30b14415"
+      }
+    ],
+    "full_graph_geometry_count": 3844,
+    "full_graph_adopted_rows": 2428141,
+    "full_graph_replay_completed": true,
+    "verified_geometries": 3844,
+    "verified_adopted_rows": 2428141,
+    "verified_active_bins": 243061,
+    "missing": [],
+    "tape_manifest_sha256": "ca772efaabb3bb32e93e3dba5d363725627f9890b7dd91c930b6da0899a10d24",
+    "fresh_source_build_and_atlas_replays_passed": true,
+    "fresh_source_build_transcript_sha256": "6047dc5a06eb584dee1a8f51a33e80c05617a0a3c5f7db4687558aa716c988c2",
+    "ratio_cache_replays": {
+      "R7": {
+        "states": 62,
+        "transcript_sha256": "e98669936db1fb0e5512bb166cd2af4c7478bb214f4b5ebd5426ddf60c8b4719"
+      },
+      "W13": {
+        "states": 80,
+        "transcript_sha256": "d45247d6e8f21a008809d60ee9e8cbf4a53c70b0f3d7abe7f6fa0c1f3782c0b7"
+      }
+    },
+    "frozen_inputs_sha256": {
+      "R7": {
+        "candidate.dat": "90c3277d97cdf043a5e19eb5ce07f8355cda4671456d3de26d5737abfcd35e6e",
+        "atlas.dat": "7bfc9aa78d8379b08e7e8e8d4152e30ca6b6399baf891eaca4306e374963fba5",
+        "adopted.bin": "83cc1146dab7d0804b6614a05f18d0bc4724a1bcc2d18ab54df69960f1753b7b"
+      },
+      "W13": {
+        "candidate.dat": "1167c35b12823060c4d7a7e9612911ec5a8f25ed372f113c13226bc3d5a9c709",
+        "atlas.dat": "a7af07d4b7d71a91f3aa1741c4ea0245fec0476a595754dc0e0dfbba730907bc",
+        "adopted.bin": "6c36231f7f01e474cd3e3d5e3af2b0416ce18b7b97365d8c1fbcd76a3e1edcf9"
+      }
+    }
+  },
+  "proof_statement": "Berstein.TernaryMarkovReceipt.r7_sound; accepted inputs imply the R7 interval in the ternary Markov and one-sided ternary Perron spectra",
+  "recorded_utc": "2026-12-05T11:18:34+00:00",
+  "classification": "Kernel-proved verifier soundness, including actual R7/W13 guards; separately report execution on the large file, not a kernel reduction of that file."
+}

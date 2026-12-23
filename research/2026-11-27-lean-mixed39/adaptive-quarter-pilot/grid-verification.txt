@@ -1,0 +1,40 @@
+upstream 3d149dc34f94e67fee0bd2a9a51642a9ba8fd537
+Mathlib 520045ab14e26149ee970e2e617ca04b09bde5d6
+3822a2d91e7828cd630658a24bba34a2bff640a4da5fb6bbb0e96b426fa342e6  AdaptiveGrid.lean
+494b3fa4e62feb04034d46ac97ca2ba66632f071ad4c008dd01b222f397e59c3  refine-grid-sample.py
+73f20054e388d1d25cf0b4785fff9b939ef0ac3252be3c8da5e9ad6998bcb340  AdaptiveGridSample.lean
+Lean (version 4.32.1, x86_64-unknown-linux-gnu, commit f054605aea4b840552cca2e725580bffd1e1b704, Release)
+'Berstein.AdaptiveQuarter.sample0_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveQuarter.sample_conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveQuarter.cut_shift_reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+AdaptiveTransportData.lean:83:21: warning: 'norm_num' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+AdaptiveTransportData.lean:83:21: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+AdaptiveTransportData.lean:253:22: warning: 'norm_num' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+AdaptiveTransportData.lean:253:22: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Berstein.AdaptiveQuarter.sampleState0_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveQuarter.sample_state0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveGrid.wrong_geometry_reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveGrid.row8_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveGrid.row16_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveGrid.row8_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveGrid.row16_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveGrid.originalEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveGrid.row_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveGrid.row8_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveGrid.row16_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveGrid.bad_mask_reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveGrid.cut_inward_reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveGrid.repeated_piece_reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveGrid.sameMultiplier_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m35.327s
+user	0m39.340s
+sys	0m4.643s
