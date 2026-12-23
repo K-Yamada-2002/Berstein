@@ -1,0 +1,13 @@
+# Evening research run — 2026-12-23
+Scheduled 21:58:54 JST; independent numerical research started about 22:00, stopped after the last bounded exact search at 22:58 JST (approximately 59 minutes of parallel research wall time, not a claim that every solver used a CPU for all 59 minutes). User's Lean integration request was handled concurrently; main PR #113, numeric structural classifications PR #112. No new non-degenerate spectral interval or endpoint was proved.
+
+## Actual final search outcomes
+- A7 original full-mask 1,786,018 pops, 4,613,868 exact checks, 2,866,431 candidate deletions, 11,351,332 local atoms, 157,114 pending, 1050 s cap, no closure.
+- B13 root 21822:[113,114]/192, original 1081 s + HINT2 GC resume 510 s. Final 2,408,410 cumulative pops, 5,129,023 checks, 2,769,021 cumulative candidate deletions, 6,434,877 local atoms, 91,913 pending. No closure.
+- Mixed A/B root 691948:[120,121]/192, original 841 s + HINT2 GC resume 840 s. Final 2,761,770 cumulative pops, 5,976,694 checks, 3,260,854 candidate deletions, 6,994,585 local atoms, 117,281 pending. No closure. Earlier exact greatest recorded closed subgraph was empty.
+- Hazel frontier root 73299:[90,91]/208, final hint run 1033 s (CPU ~998 s), 241,209 pops, 399,649 checks, 79,779 new deletions, 28,323,076 locally active, 138,160 pending; root not removed. The earlier frozen matching proof-block checkpoint was successfully restored independently, so resume is practical. No closure.
+- Island S6/S8 and low Short13 ended with the exact structural and diagnostic results of their bundled reports but no interval. Final island recorded core empty in both candidates. Both low-transfer exact replays (positive controls and specified chart failure tests) completed.
+- All reported timings are measured program or wall caps. Cumulative counts after resuming are not fresh-work counts. Local accepted atoms with unresolved dependencies are not a certificate.
+
+## What to pursue next
+The two rigorously classified Wave maximal backgrounds and the disjoint mixed-tail guarded entrance are genuinely new search choices. The reachable Hazel descendant hole filled by a different explicit common point calls for branch switching, and the low one-state short return words preserve dimension >1/2 without establishing a uniform interval. Resume the frozen active states and use exact fixed table replay if one closes. The current interval registry, figures, and upstream pin remain unchanged.
