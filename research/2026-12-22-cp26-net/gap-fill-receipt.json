@@ -1,0 +1,629 @@
+[
+  {
+    "gap": 0,
+    "choice": 1,
+    "pair": [
+      "1132",
+      "1232"
+    ],
+    "state": [
+      7,
+      7
+    ],
+    "lo": "4.259908555504832",
+    "hi": "4.259908555513396",
+    "guard": "47962305332109975735501/11258999068426240000000",
+    "sha256": "b9dac2b0a52dc57137e68b6d091c4b7b541d017f73f7472f22a868b1a2a7bd4b",
+    "search": "complete 1 covered 1 visited 40 leaves 1 pruned 21 maxleaf 6140160077 limit 11529215046 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 0.000193282",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 1 maxspan 6140160077 limit 11529215046 cover 4911340181877009456 elapsed 3.1227e-05",
+    "passed": true
+  },
+  {
+    "gap": 1,
+    "choice": 1,
+    "pair": [
+      "1132",
+      "1232"
+    ],
+    "state": [
+      7,
+      7
+    ],
+    "lo": "4.259909229682028",
+    "hi": "4.259909229887561",
+    "guard": "383698503381363140337133/90071992547409920000000",
+    "sha256": "398843bf51a430a2a25c46d17031e371e43a428d8008ff86054d24ac4cf4ad44",
+    "search": "complete 1 covered 1 visited 44 leaves 2 pruned 24 maxleaf 6039287893 limit 11529215046 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 0.000769132",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 2 maxspan 6039287893 limit 11529215046 cover 4911340960450883587 elapsed 3.336e-05",
+    "passed": true
+  },
+  {
+    "gap": 2,
+    "choice": 1,
+    "pair": [
+      "1132",
+      "1232"
+    ],
+    "state": [
+      7,
+      7
+    ],
+    "lo": "4.259909265178089",
+    "hi": "4.259909265949346",
+    "guard": "95924626644641019361627/22517998136852480000000",
+    "sha256": "87e7958d8ecdad00ef1209ab70f455884eaad61ce315eb17cc7c09f96f191b3a",
+    "search": "complete 1 covered 1 visited 37 leaves 2 pruned 19 maxleaf 9170879321 limit 11529215046 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 0.000148054",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 2 maxspan 9170879321 limit 11529215046 cover 4911341003079854666 elapsed 2.663e-05",
+    "passed": true
+  },
+  {
+    "gap": 3,
+    "choice": 1,
+    "pair": [
+      "1132",
+      "1232"
+    ],
+    "state": [
+      7,
+      7
+    ],
+    "lo": "4.259909276570095",
+    "hi": "4.259909278914363",
+    "guard": "383698507604664739712133/90071992547409920000000",
+    "sha256": "2df7c37714efcf0a66c7a63ec09a6681b42f505be9ddc7c244667aae92d5420e",
+    "search": "complete 1 covered 1 visited 36 leaves 1 pruned 20 maxleaf 9056633895 limit 11529215046 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 0.000151449",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 1 maxspan 9056633895 limit 11529215046 cover 4911341015814591543 elapsed 3.9319e-05",
+    "passed": true
+  },
+  {
+    "gap": 4,
+    "choice": 1,
+    "pair": [
+      "1132",
+      "1232"
+    ],
+    "state": [
+      7,
+      7
+    ],
+    "lo": "4.260219959060535",
+    "hi": "4.260219959682217",
+    "guard": "23982905712226766344313/5629499534213120000000",
+    "sha256": "123e585e1247c1bb42d80671d3fc565dd7cce6155de2916e2a86c58147916a5a",
+    "search": "complete 1 covered 1 visited 34 leaves 1 pruned 18 maxleaf 10206057933 limit 11529215046 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 0.000123867",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 1 maxspan 10206057933 limit 11529215046 cover 4911699206161196396 elapsed 3.332e-05",
+    "passed": true
+  },
+  {
+    "gap": 5,
+    "choice": 1,
+    "pair": [
+      "1132",
+      "1232"
+    ],
+    "state": [
+      7,
+      7
+    ],
+    "lo": "4.260220856631974",
+    "hi": "4.260220956628294",
+    "guard": "383726572241676260962133/90071992547409920000000",
+    "sha256": "f0908fcaa5696d439b43b0cf463de3166057f6a40a1fdcdc9b94b4dc5f5a202a",
+    "search": "complete 1 covered 1 visited 143 leaves 34 pruned 57 maxleaf 11404978344 limit 11529215046 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 0.000186541",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 34 maxspan 11404978344 limit 11529215046 cover 4911700356905791027 elapsed 5.8638e-05",
+    "passed": true
+  },
+  {
+    "gap": 6,
+    "choice": 1,
+    "pair": [
+      "1132",
+      "1232"
+    ],
+    "state": [
+      7,
+      7
+    ],
+    "lo": "4.260220968603436",
+    "hi": "4.260220971343044",
+    "guard": "383726582327168991118383/90071992547409920000000",
+    "sha256": "7dbed1a2025e7820742c5880542b19472beedd1a96542bc5192d79198312daa9",
+    "search": "complete 1 covered 1 visited 43 leaves 3 pruned 21 maxleaf 10713138611 limit 11529215046 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 0.000127273",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 3 maxspan 10713138611 limit 11529215046 cover 4911700375825303731 elapsed 3.7917e-05",
+    "passed": true
+  },
+  {
+    "gap": 7,
+    "choice": 2,
+    "pair": [
+      "1133",
+      "1232"
+    ],
+    "state": [
+      8,
+      7
+    ],
+    "lo": "4.262190293249774",
+    "hi": "4.262190294350347",
+    "guard": "95975990830509339830377/22517998136852480000000",
+    "sha256": "6adc70b752af33e82672bff67784dda314a541c78139bb1f27901632755e77c0",
+    "search": "complete 1 covered 1 visited 31 leaves 1 pruned 14 maxleaf 7688142211 limit 11529215046 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 0.000141544",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 1 maxspan 7688142211 limit 11529215046 cover 4913970849848061178 elapsed 2.6851e-05",
+    "passed": true
+  },
+  {
+    "gap": 8,
+    "choice": 2,
+    "pair": [
+      "1133",
+      "1232"
+    ],
+    "state": [
+      8,
+      7
+    ],
+    "lo": "4.262190295912578",
+    "hi": "4.262191066920429",
+    "guard": "191951981780940717238879/45035996273704960000000",
+    "sha256": "5ed9fb4d2424b8e50557c371eb82e306731b13e681223d2f6249f36d4fec47cc",
+    "search": "complete 1 covered 1 visited 736 leaves 253 pruned 228 maxleaf 11527170533 limit 11529215046 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 0.00375265",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 253 maxspan 11527170533 limit 11529215046 cover 4913971737815626886 elapsed 0.000240463",
+    "passed": true
+  },
+  {
+    "gap": 9,
+    "choice": 2,
+    "pair": [
+      "1133",
+      "1232"
+    ],
+    "state": [
+      8,
+      7
+    ],
+    "lo": "4.262191081840611",
+    "hi": "4.262191084180909",
+    "guard": "191952017175992671926379/45035996273704960000000",
+    "sha256": "e370fa030e8c47bff15c21e7fc1a810d1ededf74def8cd56f21a6a42de534961",
+    "search": "complete 1 covered 1 visited 32 leaves 2 pruned 14 maxleaf 10087295396 limit 11529215046 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 0.000140913",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 2 maxspan 10087295396 limit 11529215046 cover 4913971760236343340 elapsed 4.3285e-05",
+    "passed": true
+  },
+  {
+    "gap": 10,
+    "choice": 2,
+    "pair": [
+      "1132",
+      "1221"
+    ],
+    "state": [
+      7,
+      9
+    ],
+    "lo": "4.266980837225592",
+    "hi": "4.266980837675672",
+    "guard": "384335457163325289243383/90071992547409920000000",
+    "sha256": "186b1cdfa5d2a5982f07dd40983a9cf7bca1ccac844e3d7d54f943ebe703b91a",
+    "search": "complete 1 covered 1 visited 52 leaves 1 pruned 30 maxleaf 6340745644 limit 11529215046 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 0.000118009",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 1 maxspan 6340745644 limit 11529215046 cover 4919493971848319494 elapsed 2.8142e-05",
+    "passed": true
+  },
+  {
+    "gap": 11,
+    "choice": 2,
+    "pair": [
+      "1132",
+      "1221"
+    ],
+    "state": [
+      7,
+      9
+    ],
+    "lo": "4.266981977387571",
+    "hi": "4.266981978082080",
+    "guard": "384335559859986485493383/90071992547409920000000",
+    "sha256": "9b07e31d300392d87910181ce1d449213d09a6bd2c27196c15da31573a61d656",
+    "search": "complete 1 covered 1 visited 46 leaves 1 pruned 26 maxleaf 9066830789 limit 11529215046 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 0.000186943",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 1 maxspan 9066830789 limit 11529215046 cover 4919495283378052796 elapsed 3.8348e-05",
+    "passed": true
+  },
+  {
+    "gap": 12,
+    "choice": 2,
+    "pair": [
+      "1132",
+      "1221"
+    ],
+    "state": [
+      7,
+      9
+    ],
+    "lo": "4.266981980545500",
+    "hi": "4.266981996556438",
+    "guard": "384335560144427495649633/90071992547409920000000",
+    "sha256": "5e96aa6f8ab2c280b15c7b5886c989450b23526fd6bc7e8ede8c3ffec047fbac",
+    "search": "complete 1 covered 1 visited 47 leaves 5 pruned 23 maxleaf 9551208479 limit 11529215046 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 0.000109335",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 5 maxspan 9551208479 limit 11529215046 cover 4919495304280456544 elapsed 3.2139e-05",
+    "passed": true
+  },
+  {
+    "gap": 13,
+    "choice": 2,
+    "pair": [
+      "1132",
+      "1221"
+    ],
+    "state": [
+      7,
+      9
+    ],
+    "lo": "4.266982064846995",
+    "hi": "4.266982065492563",
+    "guard": "192167783868815555988879/45035996273704960000000",
+    "sha256": "3dae9a70e32fbb57b414ccff7a3228ddff19546badb3e8645d2c4df18da39087",
+    "search": "complete 1 covered 1 visited 51 leaves 1 pruned 28 maxleaf 4256175394 limit 11529215046 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 0.000108163",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 1 maxspan 4256175394 limit 11529215046 cover 4919495384037588430 elapsed 3.6275e-05",
+    "passed": true
+  },
+  {
+    "gap": 14,
+    "choice": 2,
+    "pair": [
+      "1132",
+      "1221"
+    ],
+    "state": [
+      7,
+      9
+    ],
+    "lo": "4.266982067509799",
+    "hi": "4.266982666783980",
+    "guard": "48041945997184398391751/11258999068426240000000",
+    "sha256": "d786e4edb734be93ee8507a8225021d0740c535e951d931b968062b001c47bb7",
+    "search": "complete 1 covered 1 visited 609 leaves 205 pruned 190 maxleaf 11389974647 limit 11529215046 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 0.000350639",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 205 maxspan 11389974647 limit 11529215046 cover 4919496076391198028 elapsed 0.000461798",
+    "passed": true
+  },
+  {
+    "gap": 15,
+    "choice": 2,
+    "pair": [
+      "1132",
+      "1221"
+    ],
+    "state": [
+      7,
+      9
+    ],
+    "lo": "4.266982672005281",
+    "hi": "4.266982674319837",
+    "guard": "48041952803198465423001/11258999068426240000000",
+    "sha256": "0f72bf27bce0dc86ecba1d996c140a80ee7aee272b56a3a6467be80ea8ab2e1a",
+    "search": "complete 1 covered 1 visited 52 leaves 3 pruned 27 maxleaf 10736606156 limit 11529215046 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 0.000148013",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 3 maxspan 10736606156 limit 11529215046 cover 4919496088859422504 elapsed 5.8358e-05",
+    "passed": true
+  },
+  {
+    "gap": 16,
+    "choice": 2,
+    "pair": [
+      "1132",
+      "1221"
+    ],
+    "state": [
+      7,
+      9
+    ],
+    "lo": "4.266988114274698",
+    "hi": "4.266988121810645",
+    "guard": "192168056310819066301379/45035996273704960000000",
+    "sha256": "3d65434884a69b0d008c980d1c855fc782fd6f05d588985d70e72b3182c41a28",
+    "search": "complete 1 covered 1 visited 51 leaves 3 pruned 27 maxleaf 10505705204 limit 11529215046 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 0.000615109",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 3 maxspan 10505705204 limit 11529215046 cover 4919502367028402448 elapsed 3.1177e-05",
+    "passed": true
+  },
+  {
+    "gap": 17,
+    "choice": 2,
+    "pair": [
+      "1132",
+      "1221"
+    ],
+    "state": [
+      7,
+      9
+    ],
+    "lo": "4.267039985000373",
+    "hi": "4.267039989395406",
+    "guard": "384340784721254483774633/90071992547409920000000",
+    "sha256": "d58ac61167dac1b5a6c46fbbc20be518f1beaffaad04e003f9c1a68b5ccb71b5",
+    "search": "complete 1 covered 1 visited 52 leaves 3 pruned 26 maxleaf 10511448079 limit 11529215046 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 0.000105209",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 3 maxspan 10511448079 limit 11529215046 cover 4919562168195094291 elapsed 2.6981e-05",
+    "passed": true
+  },
+  {
+    "gap": 18,
+    "choice": 2,
+    "pair": [
+      "1132",
+      "1221"
+    ],
+    "state": [
+      7,
+      9
+    ],
+    "lo": "4.267040158300977",
+    "hi": "4.267040165776939",
+    "guard": "24021300020674078531813/5629499534213120000000",
+    "sha256": "a96199a6a52487f437a1985195373d8018fcccc7c1e3e05c797a5a47d86f6f74",
+    "search": "complete 1 covered 1 visited 51 leaves 3 pruned 25 maxleaf 9245917583 limit 11529215046 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 0.000123597",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 3 maxspan 9245917583 limit 11529215046 cover 4919562369595391999 elapsed 3.4132e-05",
+    "passed": true
+  },
+  {
+    "gap": 19,
+    "choice": 2,
+    "pair": [
+      "1132",
+      "1221"
+    ],
+    "state": [
+      7,
+      9
+    ],
+    "lo": "4.267040207800319",
+    "hi": "4.267041060391368",
+    "guard": "384340804789289619712133/90071992547409920000000",
+    "sha256": "b9a4e968c488ac8ea1ee0db7ae29b6712dfe0568b7a0bcaadcbdb730155a60a8",
+    "search": "complete 1 covered 1 visited 768 leaves 279 pruned 226 maxleaf 11462012399 limit 11529215046 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 0.00178132",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 279 maxspan 11462012399 limit 11529215046 cover 4919563404678858646 elapsed 0.000358903",
+    "passed": true
+  },
+  {
+    "gap": 20,
+    "choice": 2,
+    "pair": [
+      "1132",
+      "1221"
+    ],
+    "state": [
+      7,
+      9
+    ],
+    "lo": "4.267041065502108",
+    "hi": "4.267041066097942",
+    "guard": "384340882044198746587133/90071992547409920000000",
+    "sha256": "d4a72e7e9bca7d3e13fa5158978d90cc4fc117a30e3439cdcdfac73125a52156",
+    "search": "complete 1 covered 1 visited 38 leaves 2 pruned 18 maxleaf 7303166007 limit 11529215046 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 0.000106441",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 2 maxspan 7303166007 limit 11529215046 cover 4919563408823382171 elapsed 2.8192e-05",
+    "passed": true
+  },
+  {
+    "gap": 21,
+    "choice": 2,
+    "pair": [
+      "1132",
+      "1221"
+    ],
+    "state": [
+      7,
+      9
+    ],
+    "lo": "4.267041709301428",
+    "hi": "4.267041711147614",
+    "guard": "96085235008121570611627/22517998136852480000000",
+    "sha256": "6beadc2f55fc204a52aa4d78b8147fe8006d0bd632524659472fbfcb34c264c1",
+    "search": "complete 1 covered 1 visited 60 leaves 3 pruned 30 maxleaf 10749349235 limit 11529215046 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 0.00010624",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 3 maxspan 10749349235 limit 11529215046 cover 4919564152759775933 elapsed 3.0186e-05",
+    "passed": true
+  },
+  {
+    "gap": 22,
+    "choice": 2,
+    "pair": [
+      "1132",
+      "1221"
+    ],
+    "state": [
+      7,
+      9
+    ],
+    "lo": "4.267045525915113",
+    "hi": "4.267045527017903",
+    "guard": "96085320950621421236627/22517998136852480000000",
+    "sha256": "f880468744cf1b1c86ef1fd677781122123b74a403e154d0b7f9cd01a2028146",
+    "search": "complete 1 covered 1 visited 39 leaves 1 pruned 20 maxleaf 5636846458 limit 11529215046 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 0.000107522",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 1 maxspan 5636846458 limit 11529215046 cover 4919568549470322366 elapsed 3.0866e-05",
+    "passed": true
+  },
+  {
+    "gap": 23,
+    "choice": 2,
+    "pair": [
+      "1132",
+      "1221"
+    ],
+    "state": [
+      7,
+      9
+    ],
+    "lo": "4.267045531579485",
+    "hi": "4.267045631200095",
+    "guard": "384341284312686987524633/90071992547409920000000",
+    "sha256": "ba9e0435e2e61c3642f95850408056794115385871d4f1e35d4c30b872b35894",
+    "search": "complete 1 covered 1 visited 101 leaves 29 pruned 34 maxleaf 11195852735 limit 11529215046 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 0.00013883",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 29 maxspan 11195852735 limit 11529215046 cover 4919568670108921510 elapsed 5.5644e-05",
+    "passed": true
+  },
+  {
+    "gap": 24,
+    "choice": 2,
+    "pair": [
+      "1132",
+      "1221"
+    ],
+    "state": [
+      7,
+      9
+    ],
+    "lo": "4.267117075127605",
+    "hi": "4.267117078020897",
+    "guard": "384347728382620027680883/90071992547409920000000",
+    "sha256": "cabdd2f2780bae9edda59b937403426951e18fd97db7d143914f7612016bc16b",
+    "search": "complete 1 covered 1 visited 46 leaves 1 pruned 25 maxleaf 8846300295 limit 11529215046 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 0.000102625",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 1 maxspan 8846300295 limit 11529215046 cover 4919651043570676867 elapsed 1.979e-05",
+    "passed": true
+  },
+  {
+    "gap": 25,
+    "choice": 2,
+    "pair": [
+      "1132",
+      "1221"
+    ],
+    "state": [
+      7,
+      9
+    ],
+    "lo": "4.267117130147044",
+    "hi": "4.267117311192674",
+    "guard": "384347733338330582993383/90071992547409920000000",
+    "sha256": "b36b288c58cc97d3c36d69133b3989d27e32cb491833788ef3de7f925d4fb91d",
+    "search": "complete 1 covered 1 visited 222 leaves 58 pruned 82 maxleaf 11467441635 limit 11529215046 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 0.000154443",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 58 maxspan 11467441635 limit 11529215046 cover 4919651316055924288 elapsed 7.4412e-05",
+    "passed": true
+  },
+  {
+    "gap": 26,
+    "choice": 2,
+    "pair": [
+      "1132",
+      "1221"
+    ],
+    "state": [
+      7,
+      9
+    ],
+    "lo": "4.267117329383717",
+    "hi": "4.267117332486193",
+    "guard": "192173875641987356613879/45035996273704960000000",
+    "sha256": "9b7726f8a473df9100371a86161d7d9896404578d421afd17fe2884844c85905",
+    "search": "complete 1 covered 1 visited 38 leaves 1 pruned 19 maxleaf 10828326909 limit 11529215046 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 0.000101414",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 1 maxspan 10828326909 limit 11529215046 cover 4919651335509021520 elapsed 2.9886e-05",
+    "passed": true
+  },
+  {
+    "gap": 27,
+    "choice": 0,
+    "pair": [
+      "1132",
+      "1221"
+    ],
+    "state": [
+      7,
+      9
+    ],
+    "lo": "4.267536639371068",
+    "hi": "4.267536712613855",
+    "guard": "384385519370030399555883/90071992547409920000000",
+    "sha256": "d9c1fb09f5923ce5fb5e50ea48be685d5645a40e80634ffa60ac78233965854a",
+    "search": "complete 1 covered 1 visited 116 leaves 26 pruned 46 maxleaf 11415856209 limit 11529215046 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 0.00013869",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 26 maxspan 11415856209 limit 11529215046 cover 4920134851814553847 elapsed 8.0442e-05",
+    "passed": true
+  },
+  {
+    "gap": 28,
+    "choice": 0,
+    "pair": [
+      "1132",
+      "1221"
+    ],
+    "state": [
+      7,
+      9
+    ],
+    "lo": "4.267879785728684",
+    "hi": "4.267879786874612",
+    "guard": "384416427246196279555883/90071992547409920000000",
+    "sha256": "4ec5107e6345c97a2034f9bf8fac50d1291de4ed41d3138acaeed6056003ea39",
+    "search": "complete 1 covered 1 visited 38 leaves 1 pruned 20 maxleaf 7663644463 limit 11529215046 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 0.000124088",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 1 maxspan 7663644463 limit 11529215046 cover 4920530385399293157 elapsed 2.7031e-05",
+    "passed": true
+  },
+  {
+    "gap": 29,
+    "choice": 0,
+    "pair": [
+      "1132",
+      "1221"
+    ],
+    "state": [
+      7,
+      9
+    ],
+    "lo": "4.267879791965972",
+    "hi": "4.267879835058568",
+    "guard": "384416427808001187837133/90071992547409920000000",
+    "sha256": "d762075f2f7f2652460c308f509b26872e5ded9be48a7d959caddb2af3167f42",
+    "search": "complete 1 covered 1 visited 78 leaves 14 pruned 34 maxleaf 10976071428 limit 11529215046 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 0.000104949",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 14 maxspan 10976071428 limit 11529215046 cover 4920530441810828306 elapsed 3.1167e-05",
+    "passed": true
+  },
+  {
+    "gap": 30,
+    "choice": 0,
+    "pair": [
+      "1132",
+      "1221"
+    ],
+    "state": [
+      7,
+      9
+    ],
+    "lo": "4.267880227730059",
+    "hi": "4.267880228322336",
+    "guard": "384416467058140783618383/90071992547409920000000",
+    "sha256": "3930b349fa8bc89e520707d40b4f964446545e40916bb301eff8022fbbe153a1",
+    "search": "complete 1 covered 1 visited 43 leaves 1 pruned 23 maxleaf 5688586022 limit 11529215046 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 0.000112079",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 1 maxspan 5688586022 limit 11529215046 cover 4920530895141217866 elapsed 3.2479e-05",
+    "passed": true
+  },
+  {
+    "gap": 31,
+    "choice": 0,
+    "pair": [
+      "1132",
+      "1221"
+    ],
+    "state": [
+      7,
+      9
+    ],
+    "lo": "4.267883961722156",
+    "hi": "4.267884023065921",
+    "guard": "384416803386249172212133/90071992547409920000000",
+    "sha256": "c262566bdf555b1556faca8ac6722c02f98ca31f192aea6dd9e32a2f57388a2e",
+    "search": "complete 1 covered 1 visited 95 leaves 22 pruned 37 maxleaf 11038875747 limit 11529215046 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 0.000241114",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 22 maxspan 11038875747 limit 11529215046 cover 4920535271981266364 elapsed 8.4988e-05",
+    "passed": true
+  },
+  {
+    "gap": 32,
+    "choice": 0,
+    "pair": [
+      "1132",
+      "1221"
+    ],
+    "state": [
+      7,
+      9
+    ],
+    "lo": "4.267889515343173",
+    "hi": "4.267889529463454",
+    "guard": "384417303611960024555883/90071992547409920000000",
+    "sha256": "b3e3aac8049aff413a7707d1e707b2f68e51dff317395112c63419ae7dc6c5fc",
+    "search": "complete 1 covered 1 visited 55 leaves 6 pruned 26 maxleaf 11344260530 limit 11529215046 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 0.000109225",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 6 maxspan 11344260530 limit 11529215046 cover 4920541618512619568 elapsed 4.5489e-05",
+    "passed": true
+  }
+]

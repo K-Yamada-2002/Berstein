@@ -1,0 +1,2 @@
+Fresh clean replay of coarse result: exit 0, 10 chain entries, 33 complement nets, 33 excluded central subgaps and guarded witnesses.
+Fresh clean --fine replay: exit 0, 10 chain entries, 78 complement nets, 78 excluded central subgaps and guarded witnesses.
