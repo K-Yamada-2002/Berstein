@@ -1,0 +1,84 @@
+{
+  "total_masks": 4096,
+  "unsafe_masks": 1724,
+  "safe_masks": 2372,
+  "safe_minimal_masks": [
+    1,
+    14,
+    122,
+    902,
+    1010
+  ],
+  "results": [
+    {
+      "mask": 1,
+      "states": 1891,
+      "winners": [
+        [
+          "1112132",
+          "1112132"
+        ]
+      ],
+      "maximum": "(80-sqrt(10))/18",
+      "actual_words": 5493,
+      "additional_words": 22,
+      "strict_witness": "1131113"
+    },
+    {
+      "mask": 14,
+      "states": 1884,
+      "winners": [
+        [
+          "1112132",
+          "1112132"
+        ]
+      ],
+      "maximum": "(80-sqrt(10))/18",
+      "actual_words": 5471,
+      "additional_words": 0,
+      "strict_witness": null
+    },
+    {
+      "mask": 122,
+      "states": 1884,
+      "winners": [
+        [
+          "1112132",
+          "1112132"
+        ]
+      ],
+      "maximum": "(80-sqrt(10))/18",
+      "actual_words": 5471,
+      "additional_words": 0,
+      "strict_witness": null
+    },
+    {
+      "mask": 902,
+      "states": 1884,
+      "winners": [
+        [
+          "1112132",
+          "1112132"
+        ]
+      ],
+      "maximum": "(80-sqrt(10))/18",
+      "actual_words": 5471,
+      "additional_words": 0,
+      "strict_witness": null
+    },
+    {
+      "mask": 1010,
+      "states": 1884,
+      "winners": [
+        [
+          "1112132",
+          "1112132"
+        ]
+      ],
+      "maximum": "(80-sqrt(10))/18",
+      "actual_words": 5471,
+      "additional_words": 0,
+      "strict_witness": null
+    }
+  ]
+}
