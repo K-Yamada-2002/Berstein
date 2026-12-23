@@ -1,0 +1,29 @@
+pass 1 rows 100000 CPU 66.6368
+pass 1 rows 200000 CPU 98.5245
+pass 1 rows 300000 CPU 113.367
+layer 1 CPU seconds 126.809
+pass 2 rows 100000 CPU 140.132
+pass 2 rows 200000 CPU 152.478
+pass 2 rows 300000 CPU 164.285
+layer 2 CPU seconds 176.516
+pass 3 rows 100000 CPU 207.243
+pass 3 rows 200000 CPU 233.41
+pass 3 rows 300000 CPU 260.67
+layer 3 CPU seconds 274.651
+pass 4 rows 100000 CPU 322.873
+pass 4 rows 200000 CPU 365.342
+layer 4 CPU seconds 398.369
+pass 5 rows 100000 CPU 488.635
+layer 5 CPU seconds 558.176
+layer 6 CPU seconds 776.993
+layer 7 CPU seconds 989.516
+layer 8 CPU seconds 1006.56
+layer 9 CPU seconds 1009.67
+layer 10 CPU seconds 1010.53
+layer 11 CPU seconds 1010.82
+layer 12 CPU seconds 1010.99
+layer 13 CPU seconds 1011.04
+
+real	41m37.974s
+user	25m51.062s
+sys	0m16.340s

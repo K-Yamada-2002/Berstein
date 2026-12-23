@@ -1489,6 +1489,37 @@
         "date": "2026-12-20",
         "code_commit": "d599a27dcd1dbb0a082476956c4f9b968ec8ec57"
       }
+    },
+    {
+      "id": "width-hazel-simultaneous-20261223",
+      "lower": "4.311899782449943131",
+      "upper": "4.312",
+      "date": "2026-12-23",
+      "date_kind": "verification",
+      "status": "verified",
+      "forbidden_words": [
+        "111213112",
+        "111312",
+        "1313",
+        "211312111",
+        "21131212",
+        "21131213",
+        "21213112",
+        "213111",
+        "21312",
+        "31213112",
+        "3131"
+      ],
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/4b16f1e5327b89052453dd2f50f82b3b879ad1e4/research/2026-12-23-guard/README.md",
+      "source_commit": "4b16f1e5327b89052453dd2f50f82b3b879ad1e4",
+      "proof_path": "research/2026-12-23-guard/README.md",
+      "notes": "Both ternary spectra. Inward rounding of 4.3118997824499431300111733. 392,184 tracked rows; simultaneous departure from the extremal cycle forces agreement at most 19 digits, with exact noncentral bounds and compatible splice. Overlaps the previously established Hazel interval.",
+      "verification": {
+        "report_path": "research/2026-12-23-guard/verification.json",
+        "command": "python3 -B -S research/2026-12-23-guard/verify_guard.py",
+        "date": "2026-12-23",
+        "code_commit": "4b16f1e5327b89052453dd2f50f82b3b879ad1e4"
+      }
     }
   ]
 }

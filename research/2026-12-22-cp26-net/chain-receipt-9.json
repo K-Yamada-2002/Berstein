@@ -1,0 +1,90 @@
+[
+  {
+    "entry": 0,
+    "sha256": "dddd4e07703c8d135dc7d1fa1dd2b1ea675ab02df8f87f72acb286b5feb9ca3f",
+    "size": 1011025838,
+    "search": "complete 1 covered 1 visited 36864543 leaves 13794263 pruned 10495757 maxleaf 1152921485 limit 1152921504 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 12.5312",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 13794263 maxspan 1152921485 limit 1152921504 cover 4896206193897240757 elapsed 16.6421",
+    "status": 0,
+    "error": ""
+  },
+  {
+    "entry": 1,
+    "sha256": "ce45f0f191fb8d9d081b77ae3f4c6e2f208d0267e5edd683ae951dedfa78aade",
+    "size": 1349038092,
+    "search": "complete 1 covered 1 visited 48482469 leaves 18119234 pruned 13815580 maxleaf 1152921359 limit 1152921504 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 13.8997",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 18119234 maxspan 1152921359 limit 1152921504 cover 4902480668493888595 elapsed 22.4435",
+    "status": 0,
+    "error": ""
+  },
+  {
+    "entry": 2,
+    "sha256": "522cbb3608b6d0f753d2de9f70e9ce38af547516087d7187ff73754248d07a22",
+    "size": 514041874,
+    "search": "complete 1 covered 1 visited 18506526 leaves 6927794 pruned 5267074 maxleaf 1152921464 limit 1152921504 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 5.32401",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 6927794 maxspan 1152921464 limit 1152921504 cover 4904875799736460721 elapsed 8.6938",
+    "status": 0,
+    "error": ""
+  },
+  {
+    "entry": 3,
+    "sha256": "1da9a5416da0aec47b6824c9805ef22b7db6038030de5aa61fd581d86c75f69d",
+    "size": 34022362,
+    "search": "complete 1 covered 1 visited 1252910 leaves 468793 pruned 356789 maxleaf 1152921475 limit 1152921504 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 0.314822",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 468793 maxspan 1152921475 limit 1152921504 cover 4905037738027313508 elapsed 0.526429",
+    "status": 0,
+    "error": ""
+  },
+  {
+    "entry": 4,
+    "sha256": "f00f4dc58ad5581f6464659c4dfbaaf6a122ba2e24dc1ff3c1ba27735491be26",
+    "size": 532869542,
+    "search": "complete 1 covered 1 visited 19830435 leaves 7431691 pruned 5639587 maxleaf 1152921413 limit 1152921504 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 5.34782",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 7431691 maxspan 1152921413 limit 1152921504 cover 4907606246285040251 elapsed 9.25349",
+    "status": 0,
+    "error": ""
+  },
+  {
+    "entry": 5,
+    "sha256": "6269a2967df4e8319f1d7dd4f71406dc8ff864b50074fa8eb4f61bc496cf8206",
+    "size": 358660400,
+    "search": "complete 1 covered 1 visited 13406575 leaves 5003485 pruned 3833150 maxleaf 1152921335 limit 1152921504 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 3.94922",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 5003485 maxspan 1152921335 limit 1152921504 cover 4909344381726637261 elapsed 6.31462",
+    "status": 0,
+    "error": ""
+  },
+  {
+    "entry": 6,
+    "sha256": "ae7124caa0fd769c87e525022f93a99f90af7cd375bdcc0b8094704b80254fe8",
+    "size": 275406281,
+    "search": "complete 1 covered 1 visited 10351101 leaves 3870358 pruned 2950925 maxleaf 1152921019 limit 1152921504 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 2.75352",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 3870358 maxspan 1152921019 limit 1152921504 cover 4910685337526486182 elapsed 4.7294",
+    "status": 0,
+    "error": ""
+  },
+  {
+    "entry": 7,
+    "status": 2,
+    "sha256": "7a55f1a9b22bc5d50fe713f9a7eccc25237d544a89be1178b38316ef056b7b56",
+    "search": "complete 1 covered 0 visited 76458464 leaves 28615109 pruned 21758469 maxleaf 1152921475 limit 1152921504 remaining 78 total_missing_ticks 3299662580261 max_missing_ticks 982970553220 elapsed 21.7961",
+    "replay": "replayed complement 78\nraw states 26 checked chart-state pairs 23 leaves 28615109 maxspan 1152921475 limit 1152921504 cover 4920582011235548988 elapsed 33.3873\n"
+  },
+  {
+    "entry": 8,
+    "sha256": "fc122cbd23df93cd45f189a8a1d0a56b0439a4cffb5ebc568a77b0ec2ce8df8e",
+    "size": 343035182,
+    "search": "complete 1 covered 1 visited 12869277 leaves 4803507 pruned 3678783 maxleaf 1152921456 limit 1152921504 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 3.33898",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 4803507 maxspan 1152921456 limit 1152921504 cover 4922248100774826324 elapsed 5.45352",
+    "status": 0,
+    "error": ""
+  },
+  {
+    "entry": 9,
+    "sha256": "0fc929634c88161e0cdf21fa7129ad69490090b002845c64a690a08a1868e4fc",
+    "size": 149243310,
+    "search": "complete 1 covered 1 visited 5602460 leaves 2086566 pruned 1606554 maxleaf 1152921110 limit 1152921504 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 1.68903",
+    "replay": "raw states 26 checked chart-state pairs 23 leaves 2086566 maxspan 1152921110 limit 1152921504 cover 4922974824702949797 elapsed 2.73359",
+    "status": 0,
+    "error": ""
+  }
+]

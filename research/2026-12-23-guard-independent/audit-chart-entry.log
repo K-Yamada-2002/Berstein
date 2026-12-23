@@ -1,0 +1,11 @@
+raw legal contexts 5803 checked 17409 transitions
+raw greedy 84 endpoint enclosures checked
+independent entry 62405 covering (4.310830494284981, 4.313587746375257)
+algebraic improvement bracket (5.3e-18,5.4e-18)
+actual stored pads and cut restriction 5803 4987
+uniform guard obstruction exact comparison, margin <1.1e-25
+shape propagation 103 edges; short root continuations 120
+
+real	0m3.779s
+user	0m1.157s
+sys	0m0.492s

@@ -1,0 +1,4 @@
+steps 5120 checks 5120 pending 845 verified 107837 removed 0 invalidated 0 preferred 2628 batches 5120 dep_ranges 167694 elapsed 9.43768
+steps 5632 checks 5632 pending 362 verified 115771 removed 0 invalidated 0 preferred 3129 batches 5632 dep_ranges 183047 elapsed 9.48834
+closed batches 6011 atoms 120572
+result 1 steps 6011 checks 6011 pending 0 verified 120572 removed 0 invalidated 0 preferred 3505 batches 6011 dep_ranges 192527 rootdead 0 elapsed 9.58853

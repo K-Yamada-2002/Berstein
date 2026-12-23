@@ -1,0 +1,82 @@
+[
+  {
+    "entry": 0,
+    "status": 2,
+    "sha256": "392ab05c3c53b4cdbf57c96b4b73d931253225327ab708c849c34849860acd11"
+  },
+  {
+    "entry": 1,
+    "status": 0,
+    "sha256": "484b0720743fb3775c29657ec9dd37a3898632ecf39e9acbba03ab6098f4cfbf"
+  },
+  {
+    "entry": 2,
+    "status": 0,
+    "sha256": "b91d14816e8d8b769fcda2d1fc1600bfed810669e20bca58451a899091408f2f"
+  },
+  {
+    "entry": 3,
+    "status": 0,
+    "sha256": "3af66cb0f780e53178d1329ba638dc2a56b27cf6ba0bbb4fc0e6217a385ba63e"
+  },
+  {
+    "entry": 4,
+    "status": 0,
+    "sha256": "8b86dba0f303237add8d84444e26be6dd306c00655f4e1e4d17fb0879dbfb52c"
+  },
+  {
+    "entry": 5,
+    "status": 2,
+    "sha256": "edba3fd57c3c58cc9a35d5090b8f1487bcbe9a184577ce3f59440943b6c6b8d5"
+  },
+  {
+    "entry": 6,
+    "status": 2,
+    "sha256": "c4a3464527a3772a0b0d59353087f2b3bc1e3589759886d6542679fa64515cf3"
+  },
+  {
+    "entry": 7,
+    "status": 2,
+    "sha256": "faa906441b8621fa028c1c245b196e2b794461cd9cf678ae67e30047141ae2ba"
+  },
+  {
+    "entry": 8,
+    "status": 2,
+    "sha256": "cc2a5f8ff61f626732f0ae7cad42c5c4c8113eb943f2943df67e1df99b9850c2"
+  },
+  {
+    "entry": 9,
+    "status": 2,
+    "sha256": "b887ccc76e4d7f0e6166db0f2c50143e6ec4754c80fb9e8c068ac54cdea50d48"
+  },
+  {
+    "entry": 10,
+    "status": 0,
+    "sha256": "9991530dee97f56a4d69331534170193d881592fabfca76093989e5fcbd47366"
+  },
+  {
+    "entry": 11,
+    "status": 0,
+    "sha256": "3ce197dc489f54ed2991f36e9d7d947dd28702e779a1cacc765fd24e7be87c7e"
+  },
+  {
+    "entry": 12,
+    "status": 0,
+    "sha256": "8ce64cc4f2458d767f9ef97a30f7381a97e91470e6f4f9443c2775cf2986942d"
+  },
+  {
+    "entry": 13,
+    "status": 0,
+    "sha256": "e4e18894dfd2c42b923309fec7c48116acd8e2aa50f229980209f0bbb67206e7"
+  },
+  {
+    "entry": 14,
+    "status": 0,
+    "sha256": "3f8399c4446fe2750a6fd09c48fa0f841f8d602db2cef6c65dbc8e67abd08b72"
+  },
+  {
+    "entry": 15,
+    "status": 2,
+    "sha256": "8f5a8f46de86e203bfb0275b7269969543eb0cfedf4f1c25aa0f2d9f09ff8ed1"
+  }
+]
