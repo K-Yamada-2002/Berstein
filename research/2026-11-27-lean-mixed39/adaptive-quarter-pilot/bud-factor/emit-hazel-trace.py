@@ -3,7 +3,7 @@
 The factor mode reuses the Bud exporter. The Bernstein mode retains the
 common shape parameter using three quadratic Bernstein coefficients,
 with outward integer rounding. Lean independently checks every donor.
-Usage: emit-hazel-trace.py verify.cpp ids.txt|--runtime-ids [factor|bernstein|bernstein-tight|original]
+Usage: emit-hazel-trace.py verify.cpp ids.txt|--runtime-ids [factor|bernstein|bernstein-tight|original|original-zero]
 """
 from pathlib import Path
 import subprocess
@@ -17,12 +17,13 @@ if not runtime:
     ids=sorted(set(map(int,Path(sys.argv[2]).read_text().split())))
     assert ids and all(0<=i<1478232 for i in ids)
 mode=sys.argv[3] if len(sys.argv)>3 else "factor"
-assert mode in ("factor","bernstein","bernstein-tight","original")
-if mode=="original":
+assert mode in ("factor","bernstein","bernstein-tight","original","original-zero")
+if mode in ("original","original-zero"):
     s=src.read_text()
     opening="                Segment x0,Segment x1,Segment y0,Segment y1) {\n        int parity="
     assert s.count(opening)==1
-    s=s.replace(opening,opening.replace("        int parity=","        if (x.length+y.length == 0) return;\n        int parity="))
+    if mode=="original":
+        s=s.replace(opening,opening.replace("        int parity=","        if (x.length+y.length == 0) return;\n        int parity="))
 else:
     s=subprocess.check_output([sys.executable,str(here/"factor-verifier.py"),str(src)],text=True)
 if mode in ("bernstein","bernstein-tight"):

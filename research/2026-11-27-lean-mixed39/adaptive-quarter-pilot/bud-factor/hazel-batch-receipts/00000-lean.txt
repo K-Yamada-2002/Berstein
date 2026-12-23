@@ -1,0 +1,5 @@
+'Berstein.AdaptiveHazelTraceCheck.checked_rows_to_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveHazelTraceCheck.checked_nonempty_to_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveHazelTraceCheck.hazel_span_from_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveHazelTraceCheck.partition_to_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+selected-cached: { rows := 4096, boxes := 14196, donors := 336725, leaves := 9146, splits := 5050 }

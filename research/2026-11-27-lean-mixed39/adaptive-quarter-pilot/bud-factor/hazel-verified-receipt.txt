@@ -20,3 +20,70 @@ Eight guard mutations: truncated-tree, extra-tree-symbol, fake-leaf,
 lowered-cap, altered-root, broken-overlap, shortened-final, missing-entry rejected.
 Four chart mutations: bad endpoint, choice, edge, shape rejected in kernel.
 Full concrete table replay NOT performed. All theorem axiom lists are standard.
+
+Further actual Lean replay (endpoint width intersection and same parsed array):
+combined span accepted 810 entries from the same table array
+selected-cached: { rows := 788, boxes := 2502, donors := 75311, leaves := 1645, splits := 857 }
+selected-cached: { rows := 22, boxes := 22, donors := 572, leaves := 22, splits := 0 }
+selected-cached: { rows := 13781, boxes := 83563, donors := 1049740, leaves := 48672, splits := 34891 }
+Old factor/Bernstein pre-intersection replay:
+selected-cached: { rows := 13759, boxes := 85225, donors := 1057210, leaves := 49492, splits := 35733 }
+The final 788 and 13,781 row sets intersect in 32 ids: 14,537 distinct verified rows, not a closed table.
+Additional SHA256:
+e1389e3bc2cc5803e5d35b5d760a40e85729aaf7bd8d4319f3f18a603087405a root-first-dependency-ids.txt
+efbe53c543413e96b7a9e00d8622bf19b3bdb54cf66e5d8a93e4bf99bbc9083f hazel-root-deps.trace
+b72ab4b947f2755782a919533133c00c1a0ddfc7ca584d817d340083990acbc2 root-second-dependency-ids.txt
+96b5e5f46e41018a33a7d7b2e227176f94c7104f54584aebee651fb3e0a9dd50 hazel-root-second-tight-all.trace
+da12b9ca1d08e0da7006c67adabc143be8f257b628194acc7ccb86c4ef6c111c root-second-failed.ids
+dbf7e82e2afe15e02431f7595c2cec6c8fa96592719b1382159c3dab8f955062 hazel-root-second-tight.trace
+
+First deterministic batch (row ids 0–4095) actual Lean:
+selected-cached: { rows := 4096, boxes := 14196, donors := 336725, leaves := 9146, splits := 5050 }
+2cf645aec1ff09ceac94895976db7d23ae80271c8af1e11cf353f416f09ad77e requested.ids
+e5d66907fb569454ca5b6c087f02519a5e001f4082c5bb2b34d5553b22369918 trace
+d1f80be81999fd0d8b053c6020f3dfb6a7ab166ba8d6cfeb7acf322c122cb167 lean-receipt.txt
+18,613 distinct accepted ids after union; archive
+87f46406251836f34b47582d9765509391f75d528faf6ce5a87c1f76a5f9b7fb hazel-accepted-2026-12-23.ids.xz
+05f448fc8755e45a71b50ba4cb5046b484980e65663acf522605918d7c912b4e uncompressed ids
+An initial shell wrapper was interrupted after the successful Lean run at
+the post-run receipt step (editing the script during its execution).
+No scientific rejection occurred; the exact accepted stdout is above.
+
+First deterministic batch rerun of final wrapper: exit 0, matching trace hash
+and Lean receipt, 160.257 wall seconds. JSON/build manifest archived in
+hazel-batch-receipts/00000.json and 00000-build-inputs.sha256.
+Candidate third-hop dependency expansion: 286791 ids,
+SHA256 11ef51633e9c46f64059b1602493753d87b3796750c73c2a3a462002542c49a8 (candidate ids only, not verified).
+
+Resumed deterministic batch of previously unchecked rows (4096–8206):
+selected-cached: { rows := 4096, boxes := 14668, donors := 363590, leaves := 9382, splits := 5286 }
+b584dc82347a8b661066628ebbef1abdba82ba49989760fc59a6b1bf81307c48 requested.ids
+9d0d51e3d00d1c9d874fbbfafd0a889e15384d3dba57ea22b103a489166593c3 trace
+83e0b39a069d7a07299164052423cd355c47f3e37d0bc297c196d84bba0470c1 lean-receipt.txt
+Wrapper exit 0, 170.102s. Resume union 22,709 distinct verified rows.
+3fe1f76f5d471245a02cf3b1e66abb5106e54a732234d7dacecada4b5e72a761 hazel-accepted-2026-12-23.ids.xz
+3906be1f1973458a133cb99fc82732ca69e8dba05c12fda153b2e168bc5b7a3d uncompressed ids
+Six actual trace negative controls: wrong-row, invalid-band, inflated-cover,
+truncated, extra-row, selected-as-full all rejected.
+
+Zero-digit restriction obstruction: positive-consumption generator
+failed ids 12275 and 12276. Original generator with zero allowed
+accepted both at one box each, 74 search nodes, 237 offered donors;
+four useful donors have empty left and right appended words.
+e60a9e14a60196ce5914d2c1e73c5ec7c4585442d9082332ecf1291c91258f2a hazel-zero-allowed.trace
+b1b748c03255836489dc03da682884825c2da428f23d4c2e293eae72bd73453d resume-00001-bad.ids
+Kernel-checked zero-growth potential lemmas: zero_pair_decreases,
+weighted_growth, total_tendsto (only standard axioms).
+Those two rows are NOT credited as actual Lean acceptance.
+
+Third resumed batch, complete positive subtrace actual acceptance:
+selected-cached: { rows := 4094, boxes := 9508, donors := 280120, leaves := 6801, splits := 2707 }
+612637d187c353833381cd05e36d526c1a4842f1ec3b642d3a640050a3072429 requested.ids
+79492417cdbb5779c02c95c6d5bb0b6979eb3f2c6ad8193a4b68cd4b5a9573b3 trace
+96b9e74382811ee89a583a37bea4ea2fbaf0e4ad6b07fd51cbb4705d5a7198c8 lean-receipt.txt
+The two incomplete rows 12275 and 12276 are excluded.
+Final resume union 26,803 distinct verified rows, 1,451,429 remain:
+d2c421528b0d03e1ded6a6e1f39350975354bf5e0e5e9710205718e6e0f10115 hazel-accepted-2026-12-23.ids.xz
+53defc8f7c1c2620eae9156f473fd48945dd3dfedf345d28138d384d751fcae0 uncompressed ids
+Fresh-directory proof modules compiled; fixed SHA256 chart/data/manifest/entry trace
+agreed; clean combined entry/guard, 788-row and 219-row replay accepted.

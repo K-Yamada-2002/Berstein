@@ -65,10 +65,11 @@ def nonemptyIds (rows : Array (List (Nat × Nat))) : List Nat :=
   (List.range rows.size).filter (fun id => !(rows[id]?.getD []).isEmpty)
 
 /-- A deterministic batch schedule may be resumed across runs. Concatenating
-the accepted id lists must reproduce the entire nonempty row list exactly,
-with no omissions, duplicates, or reordered rows. -/
+the accepted id lists and sorting must reproduce the entire nonempty
+row list exactly, with no omissions or duplicates. The order in which
+independent batches completed does not matter. -/
 def partitionCheck (rows : Array (List (Nat × Nat))) (batches : List (List Nat)) : Bool :=
-  batches.flatten == nonemptyIds rows
+  batches.flatten.mergeSort == nonemptyIds rows
 
 theorem partition_to_all {rows : Array (List (Nat × Nat))}
     (hs : rows.size = 1478232) (hv : validRows rows = true)
@@ -77,12 +78,13 @@ theorem partition_to_all {rows : Array (List (Nat × Nat))}
     ∃ certs : Array (CoverTree TraceDonor), checkAll rows certs = true := by
   apply checked_nonempty_to_all hs hv
   intro id hi he
-  have H : batches.flatten = nonemptyIds rows := by simpa [partitionCheck] using hp
+  have H : batches.flatten.mergeSort = nonemptyIds rows := by simpa [partitionCheck] using hp
   have hm : id ∈ nonemptyIds rows := by
     unfold nonemptyIds
     exact List.mem_filter.mpr ⟨List.mem_range.mpr hi,by simp [he]⟩
   rw [← H] at hm
-  obtain ⟨ids,hids,hid⟩ := List.mem_flatten.mp hm
+  have hflat : id ∈ batches.flatten := List.mem_mergeSort.mp hm
+  obtain ⟨ids,hids,hid⟩ := List.mem_flatten.mp hflat
   exact ha ids hids id hid
 
 def strictlyIncreasing : List Nat → Bool
@@ -153,8 +155,9 @@ def streamReplay (parts : Nat) (rows : Array (List (Nat × Nat))) (cuts : Array 
   pure totals
 
 def runStream (args : List String) : IO Unit := do
-  let [r,c,t,idPath,partsText,mode] := args |
-    throw (IO.userError "usage: rows chart trace ids shape_parts full|selected|full-cached|selected-cached")
+  let (base,manifest) := if args.length == 7 then (args.take 6,args[6]?) else (args,none)
+  let [r,c,t,idPath,partsText,mode] := base |
+    throw (IO.userError "usage: rows chart trace ids shape_parts full|selected|full-cached|selected-cached [entry-manifest]")
   let liftE {α} (x : Except String α) : IO α := match x with
     | .ok a => pure a
     | .error e => throw (IO.userError e)
@@ -162,6 +165,13 @@ def runStream (args : List String) : IO Unit := do
   unless 1 ≤ parts && parts ≤ 128 do throw (IO.userError "shape parts")
   let rows ← liftE (parseRows (← IO.FS.readFile r))
   let cuts ← liftE (readCutData (← IO.FS.readFile c))
+  -- In a combined run the span and table check use exactly the SAME
+  -- parsed array, not two independently implemented file readers.
+  if let some path := manifest then
+    let es ← liftE (Berstein.HazelGuardSpan.parseEntries (← IO.FS.readFile path))
+    unless Berstein.HazelEntryGeometry.spanCheck (fun id => (rows[id]?.getD [])) es do
+      throw (IO.userError "combined entrance/guard span rejected")
+    IO.println s!"combined span accepted {es.length} entries from the same table array"
   let ids ← liftE (parseIds (← IO.FS.readFile idPath))
   unless !ids.isEmpty && strictlyIncreasing ids do throw (IO.userError "ids must be nonempty, sorted and unique")
   let cached := mode == "full-cached" || mode == "selected-cached"

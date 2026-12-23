@@ -1,0 +1,9 @@
+checked prefix: 1000 demanded rows; last id 9208
+checked prefix: 2000 demanded rows; last id 10220
+checked prefix: 3000 demanded rows; last id 11233
+checked prefix: 4000 demanded rows; last id 12235
+'Berstein.AdaptiveHazelTraceCheck.checked_rows_to_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveHazelTraceCheck.checked_nonempty_to_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveHazelTraceCheck.hazel_span_from_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveHazelTraceCheck.partition_to_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+selected-cached: { rows := 4094, boxes := 9508, donors := 280120, leaves := 6801, splits := 2707 }
