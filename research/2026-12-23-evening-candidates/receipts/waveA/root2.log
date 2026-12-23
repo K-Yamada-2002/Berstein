@@ -1,0 +1,30 @@
+pops 114688 checks 206994 removed 15373 active atoms 941455 pending 39504 blocks 145468 invalidations 61679 elapsed 432.585
+hybrid 594457 1167930 340071
+pops 118784 checks 214662 removed 16101 active atoms 969959 pending 39528 blocks 150622 invalidations 64034 elapsed 441.461
+hybrid 620914 1219652 350638
+pops 122880 checks 222594 removed 16877 active atoms 992112 pending 39521 blocks 155860 invalidations 66438 elapsed 456.211
+hybrid 649679 1278114 361310
+pops 126976 checks 231088 removed 17739 active atoms 994973 pending 40085 blocks 161293 invalidations 69704 elapsed 476.171
+hybrid 673229 1326866 371194
+pops 131072 checks 238904 removed 18529 active atoms 1014026 pending 40208 blocks 166459 invalidations 72363 elapsed 494.922
+hybrid 694424 1372955 379725
+pops 135168 checks 246616 removed 19289 active atoms 1051080 pending 39718 blocks 171603 invalidations 74222 elapsed 528.935
+hybrid 717910 1425031 389361
+pops 139264 checks 254830 removed 20113 active atoms 1078830 pending 39563 blocks 176934 invalidations 76778 elapsed 547.047
+hybrid 742523 1474824 398079
+pops 143360 checks 262706 removed 20876 active atoms 1102071 pending 39754 blocks 182157 invalidations 79334 elapsed 562.851
+hybrid 768648 1529008 406791
+pops 147456 checks 271104 removed 21688 active atoms 1130293 pending 39515 blocks 187592 invalidations 81969 elapsed 580.186
+hybrid 802186 1589382 416411
+pops 151552 checks 279400 removed 22497 active atoms 1125015 pending 40308 blocks 192979 invalidations 85927 elapsed 598.703
+hybrid 829286 1648617 427335
+pops 155648 checks 288082 removed 23433 active atoms 1137650 pending 40315 blocks 198432 invalidations 88795 elapsed 619.085
+hybrid 855292 1701957 436555
+pops 159744 checks 296294 removed 24300 active atoms 1138666 pending 40877 blocks 203719 invalidations 92277 elapsed 638.454
+hybrid 883872 1758766 446035
+pops 163840 checks 304580 removed 25219 active atoms 1163927 pending 40658 blocks 208991 invalidations 94789 elapsed 655.254
+hybrid 913369 1816109 456272
+pops 167936 checks 313010 removed 26160 active atoms 1172084 pending 41065 blocks 214313 invalidations 98112 elapsed 672.355
+hybrid 938578 1870078 465793
+pops 172032 checks 321200 removed 27098 active atoms 1184218 pending 41038 blocks 219518 invalidations 100764 elapsed 692.832
+CAPPED pops 175894 checks 329130 removed 28002 active atoms 1201917 pending 40845 blocks 224510 invalidations 103065 elapsed 720.135

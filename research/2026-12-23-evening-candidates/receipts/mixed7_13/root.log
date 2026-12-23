@@ -1,0 +1,30 @@
+pops 1736704 checks 4790606 removed 3084210 active atoms 14948460 pending 177004 blocks 1062579 invalidations 646984 elapsed 785.707
+hybrid 2859548 0 47723183 hint 3060128 0 3060128
+pops 1740800 checks 4800928 removed 3090559 active atoms 14941799 pending 177268 blocks 1064567 invalidations 648663 elapsed 789.596
+hybrid 2870189 0 47820234 hint 3064446 0 3064446
+pops 1744896 checks 4809342 removed 3094995 active atoms 14956512 pending 177558 blocks 1066733 invalidations 650506 elapsed 794.116
+hybrid 2879993 0 47922671 hint 3069299 0 3069299
+pops 1748992 checks 4818291 removed 3099941 active atoms 14921077 pending 178205 blocks 1068770 invalidations 652811 elapsed 797.745
+hybrid 2888094 0 48020858 hint 3073006 0 3073006
+pops 1753088 checks 4826094 removed 3103737 active atoms 14912855 pending 178581 blocks 1070999 invalidations 654807 elapsed 802.408
+hybrid 2896857 0 48127973 hint 3077766 0 3077766
+pops 1757184 checks 4834950 removed 3108610 active atoms 14895255 pending 178888 blocks 1073059 invalidations 656690 elapsed 805.552
+hybrid 2908303 0 48226631 hint 3082176 0 3082176
+pops 1761280 checks 4843456 removed 3113138 active atoms 14866058 pending 179276 blocks 1075063 invalidations 658693 elapsed 811.167
+hybrid 2917632 0 48324156 hint 3086649 0 3086649
+pops 1765376 checks 4852025 removed 3117720 active atoms 14880241 pending 179540 blocks 1077274 invalidations 660540 elapsed 814.482
+hybrid 2925751 0 48434540 hint 3091255 0 3091255
+pops 1769472 checks 4860727 removed 3122432 active atoms 14894690 pending 179725 blocks 1079493 invalidations 662211 elapsed 818.465
+active checkpoint 1769472 417282 blocks
+hybrid 2934995 0 48527264 hint 3095381 0 3095381
+pops 1773568 checks 4868949 removed 3126690 active atoms 14865934 pending 180054 blocks 1081625 invalidations 664284 elapsed 825.075
+hybrid 2943402 0 48628929 hint 3100351 0 3100351
+pops 1777664 checks 4878015 removed 3131745 active atoms 14881030 pending 180136 blocks 1083723 invalidations 665681 elapsed 828.604
+hybrid 2953765 0 48730099 hint 3104404 0 3104404
+pops 1781760 checks 4886164 removed 3135909 active atoms 14882593 pending 180409 blocks 1085938 invalidations 667427 elapsed 832.045
+hybrid 2964140 0 48828402 hint 3109272 0 3109272
+pops 1785856 checks 4895128 removed 3140879 active atoms 14822469 pending 181148 blocks 1087927 invalidations 669739 elapsed 835.502
+hybrid 2972067 0 48925834 hint 3114272 0 3114272
+pops 1789952 checks 4904224 removed 3145979 active atoms 14829534 pending 181241 blocks 1089978 invalidations 671462 elapsed 838.89
+active checkpoint 1790744 418677 blocks
+CAPPED pops 1790744 checks 4905792 removed 3146786 active atoms 14832023 pending 181232 blocks 1090397 invalidations 671720 elapsed 841.353

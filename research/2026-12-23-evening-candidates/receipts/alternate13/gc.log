@@ -1,0 +1,30 @@
+hybrid 1002592 0 43960004 hint 2640403 0 2640403
+pops 2162688 checks 4803091 removed 2684433 active atoms 2852593 pending 71750 blocks 71280 invalidations 809707 elapsed 340.559
+GC pops 2162688 wanted 6017619 -> 5402922 proved 2852593 -> 2785857 pending 71750 -> 61426 blocks 71280 -> 61341
+active checkpoint 2162688 61341 blocks
+hybrid 1008441 0 44237245 hint 2641386 0 2641386
+pops 2166784 checks 4808170 removed 2685465 active atoms 2890923 pending 64324 blocks 64809 invalidations 810717 elapsed 343.691
+hybrid 1015382 0 44534947 hint 2642395 0 2642395
+pops 2170880 checks 4813275 removed 2686504 active atoms 2992796 pending 67034 blocks 68209 invalidations 811677 elapsed 346.097
+hybrid 1021475 0 44797203 hint 2643661 0 2643661
+pops 2174976 checks 4818637 removed 2687814 active atoms 3095558 pending 69307 blocks 71613 invalidations 812667 elapsed 349.411
+hybrid 1027738 0 45041444 hint 2644722 0 2644722
+pops 2179072 checks 4823794 removed 2688928 active atoms 3202490 pending 71785 blocks 75043 invalidations 813559 elapsed 351.484
+hybrid 1036326 0 45350299 hint 2645772 0 2645772
+pops 2183168 checks 4828940 removed 2690015 active atoms 3306282 pending 73972 blocks 78404 invalidations 814501 elapsed 354.298
+hybrid 1043113 0 45592128 hint 2646946 0 2646946
+pops 2187264 checks 4834210 removed 2691232 active atoms 3394271 pending 75805 blocks 81689 invalidations 815594 elapsed 356.391
+hybrid 1050037 0 45831025 hint 2648113 0 2648113
+pops 2191360 checks 4839473 removed 2692467 active atoms 3466804 pending 77518 blocks 84955 invalidations 816792 elapsed 358.292
+hybrid 1057775 0 46076378 hint 2649321 0 2649321
+pops 2195456 checks 4844777 removed 2693731 active atoms 3548974 pending 79743 blocks 88208 invalidations 817980 elapsed 360.436
+GC pops 2195456 wanted 7142988 -> 6490638 proved 3548974 -> 3477959 pending 79743 -> 68325 blocks 88208 -> 76810
+active checkpoint 2195456 76810 blocks
+hybrid 1062831 0 46327525 hint 2650425 0 2650425
+pops 2199552 checks 4849977 removed 2694898 active atoms 3549994 pending 70859 blocks 80152 invalidations 819040 elapsed 363.448
+hybrid 1070422 0 46587775 hint 2651320 0 2651320
+pops 2203648 checks 4854968 removed 2695840 active atoms 3644681 pending 72861 blocks 83543 invalidations 820066 elapsed 365.085
+hybrid 1078029 0 46864062 hint 2652469 0 2652469
+pops 2207744 checks 4860213 removed 2697047 active atoms 3726820 pending 74707 blocks 86882 invalidations 821135 elapsed 367.317
+hybrid 1084760 0 47101487 hint 2653433 0 2653433
+pops 2211840 checks 4865273 removed 2698074 active atoms 3835996 pending 76586 blocks 90265 invalidations 822104 elapsed 369.304
