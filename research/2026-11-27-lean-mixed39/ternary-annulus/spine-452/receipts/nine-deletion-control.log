@@ -1,0 +1,4 @@
+ready states=30 bins=281 types=32 bytes=8092800
+accepted through 0: 281 cells, 7381 adopted rows, elapsed_ms=838; grouped=true; memo=true
+uncaught exception: rejected geometry 0
+nine unchanged tape accepted on frozen input, rejected after erasing the first required adopted row of geometry 0.

@@ -1,0 +1,30 @@
+{
+  "full_successor_replay": false,
+  "geometry_count": 24,
+  "scope": 3600,
+  "adopted_rows_accepted": 169060,
+  "adopted_rows_total": 23754172,
+  "full_kernel_reduction": false,
+  "shards": [
+    {
+      "geometry_range": [
+        1200,
+        1212
+      ],
+      "rows": 84434,
+      "cells": 3372,
+      "lean_ms": 14432,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        1260,
+        1272
+      ],
+      "rows": 84626,
+      "cells": 3372,
+      "lean_ms": 14153,
+      "memo_replay": true
+    }
+  ]
+}

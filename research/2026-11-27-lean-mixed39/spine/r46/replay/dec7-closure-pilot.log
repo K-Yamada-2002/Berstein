@@ -1,0 +1,10 @@
+explored=2000 rows=42961 selected=179505 pending=137995
+explored=4000 rows=84176 selected=322346 pending=240861
+explored=6000 rows=124588 selected=462016 pending=342185
+explored=8000 rows=164969 selected=588215 pending=429758
+explored=10000 rows=206239 selected=703822 pending=506327
+explored=12000 rows=247163 selected=812006 pending=576402
+explored=14000 rows=287122 selected=925454 pending=651885
+explored=16000 rows=326689 selected=1017478 pending=706339
+explored=18000 rows=367251 selected=1114862 pending=765324
+partial explored=18000 rows=367251 selected=1114862 pending=765295

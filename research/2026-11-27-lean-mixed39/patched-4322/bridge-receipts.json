@@ -1,0 +1,192 @@
+{
+  "checked_utc": "2026-12-08T11:43:43.309632+00:00",
+  "note": "Artifact receipts, not theorems that reduce the entire input inside the kernel.",
+  "cases": {
+    "r46": {
+      "source_main": "77c1b1c93f2b108e6c8313b3725375c72d24fec3",
+      "interval": [
+        "4.373676788060",
+        "4.37373"
+      ],
+      "lean": "4.32.2",
+      "lean_revision": "f3b06c705e6c85f5314019d5d3baab0fec5b580c",
+      "mathlib_revision": "905b95818eb32af7874a58b427f50c1711a5e96c",
+      "artifact_sha256": {
+        "candidate.dat": "1a459cbde6d2024db89516701a149f84f1a98c68e85ccebe5c90f98e0b3b8562",
+        "candidate.json": "bcd646174f5b1a7018329fa7d9593838b1caa3fabb42686744790a918b656fc0",
+        "adopted.bin": "fa8261bc0b8f3a305010db584f4acea02e12716bbc811fd9fb264985a837a63f",
+        "atlas.dat": "027f12f85f974bfd31dec52bb5421d2b29099290fe170cd1a2408617dace9462"
+      },
+      "full_successor_replay": true,
+      "geometry_count": 3600,
+      "scope": 3600,
+      "adopted_rows_accepted": 23754172,
+      "adopted_rows_total": 23754172,
+      "full_kernel_reduction": false,
+      "shards": 300,
+      "detailed_receipt_sha256": "9b629f0eef1b4031d9b600671d571e1da7211a23dc36df517bd7edabb7839583",
+      "semantics_and_entrance": true,
+      "semantics_log_sha256": "477247c531929030b620f5eee1c27d7397a0f656932d875ba81a9a6cf47025d1"
+    },
+    "r43": {
+      "source_main": "ecf294ef83f85b3e87e6bd2cbea2376ed1a0aa48",
+      "interval": [
+        "4.373729",
+        "4.37719584"
+      ],
+      "lean": "4.32.2",
+      "lean_revision": "f3b06c705e6c85f5314019d5d3baab0fec5b580c",
+      "mathlib_revision": "905b95818eb32af7874a58b427f50c1711a5e96c",
+      "artifact_sha256": {
+        "candidate.dat": "08e5d17013fcb9b6ddf398952111551b08db2ea2cf2af212ab43471c7efd8f82",
+        "candidate.json": "2406e69c281a346ba3e03557341eb20df9565a9055652a11fe4f9b7a1a9b05b5",
+        "adopted.bin": "c186ca5a33c9b58b852fb73a748dd5c94a4e7efc35d4b76f7705951c24ae71e4",
+        "atlas.dat": "a9ee67d9d885fade996aa62652603808d96b11602687b73b1768c185a33676fe"
+      },
+      "full_successor_replay": true,
+      "geometry_count": 2500,
+      "scope": 2500,
+      "adopted_rows_accepted": 16725724,
+      "adopted_rows_total": 16725724,
+      "full_kernel_reduction": false,
+      "shards": 209,
+      "detailed_receipt_sha256": "cd5870ba1554d50a279b1409de0842e84aad53293a2f4df5ce23f74bb14c4ba9",
+      "semantics_and_entrance": true,
+      "semantics_log_sha256": "e121fda97257ebf31fb29a0331e9bd716eca8521133ff87f691775d54c89b13c"
+    },
+    "r39": {
+      "source_main": "151f69e78305a7528d915d42071ff997962fb290",
+      "interval": [
+        "4.377195839",
+        "4.44537"
+      ],
+      "lean": "4.32.2",
+      "lean_revision": "f3b06c705e6c85f5314019d5d3baab0fec5b580c",
+      "mathlib_revision": "905b95818eb32af7874a58b427f50c1711a5e96c",
+      "artifact_sha256": {
+        "candidate.dat": "30c9ab07fc65114f4291227fa6fa4351ff5aee9263e9c2df3d7fcf8fdc426bf2",
+        "candidate.json": "9c4e7c417dc4f2d4e0d9cb9fa1f071dc5f380d0fbb4a60b15354210e588c2a26",
+        "atlas.dat": "d1cb921b18d913e51e864a2567c886828923625ed0e2c649f8ff4309081378db",
+        "adopted.bin": "0f86154d2aa6a1986dc32e637b53506e845aac1bcba2aecdafe90aefacd33d93"
+      },
+      "full_successor_replay": true,
+      "geometry_count": 676,
+      "scope": 676,
+      "adopted_rows_accepted": 4644327,
+      "adopted_rows_total": 4644327,
+      "full_kernel_reduction": false,
+      "shards": 57,
+      "detailed_receipt_sha256": "9e9639acaaa2a8867205625d3d3703e44bb823ec833d3872d0443eb80d24e806",
+      "semantics_and_entrance": true,
+      "semantics_log_sha256": "ec6c866ed3dd9218a6c9614141ebcc57761bd2a934290209d30a01cbdddf4ca5"
+    },
+    "seven": {
+      "source_main": "fec2b8188cc7519ef13bb2f0608110b20151586f",
+      "interval": [
+        "4.44537",
+        "4.46467619"
+      ],
+      "lean": "4.32.2",
+      "lean_revision": "f3b06c705e6c85f5314019d5d3baab0fec5b580c",
+      "mathlib_revision": "905b95818eb32af7874a58b427f50c1711a5e96c",
+      "artifact_sha256": {
+        "candidate.dat": "31aa0d48770d96f62f8f31056da05a07e4d4b2b04af28e5af7e6e7ecd2922a90",
+        "candidate.json": "04c098823586fb3921d2e554cf0c3991ac0979588895d50e8cc5dbed0340eb0f",
+        "atlas.dat": "52889bccf022434da1093fbf636319b0ac159451edfc9c0ef7399c256ef04fd5",
+        "adopted.bin": "ed9ae6692951a6a04f3c2c55e0a396cfcd406575b1a47e60bd8702bb8c75ce91"
+      },
+      "full_successor_replay": true,
+      "geometry_count": 676,
+      "scope": 676,
+      "adopted_rows_accepted": 4670534,
+      "adopted_rows_total": 4670534,
+      "full_kernel_reduction": false,
+      "shards": 57,
+      "detailed_receipt_sha256": "3007c4586116cdf44ae0b11415cadc04a14fc1ac7db2efe40d5cb965603ec7c3",
+      "semantics_and_entrance": true,
+      "semantics_log_sha256": "8aa0c8fc75b29f019e8c5b122a7ed478226d8569706c6d8e48f02abb9e33b3c3"
+    },
+    "five": {
+      "source_main": "301bcc4f7de26cf6006383f3b9373735c6e20cc4",
+      "interval": [
+        "4.46467619",
+        "4.468395306"
+      ],
+      "lean": "4.32.2",
+      "lean_revision": "f3b06c705e6c85f5314019d5d3baab0fec5b580c",
+      "mathlib_revision": "905b95818eb32af7874a58b427f50c1711a5e96c",
+      "artifact_sha256": {
+        "candidate.dat": "b144804dc5a12358a691232df770e7856831a931d80947fbe70724267ec78920",
+        "candidate.json": "6ed705e8d6e3095a2819d958f68b3ebe3bba6696f848306fff8736be6f2bf818",
+        "adopted.bin": "aed65dcb1b694fd7fab78da642207473898bcd78685585fa8d2806e16099b58c",
+        "atlas.dat": "2042b84affef78bd7a2703d2861e7b4bef33c5016a5eb2f3bebd1c1617759719"
+      },
+      "full_successor_replay": true,
+      "geometry_count": 484,
+      "scope": 484,
+      "adopted_rows_accepted": 3485816,
+      "adopted_rows_total": 3485816,
+      "full_kernel_reduction": false,
+      "shards": 41,
+      "detailed_receipt_sha256": "95e0ff15a5d5db8858a3f585cfb6d3c147af35e119bf1046f6492254c416e54d",
+      "semantics_and_entrance": true,
+      "semantics_log_sha256": "d5ce36850c4fb2a96cecb7bc9631205befc7639a39abfe3888feec5cc43366fe"
+    },
+    "short313": {
+      "source_main": "2f4ba0f8ad33b3463cd51121d727cbe4fdb68f7c",
+      "interval": [
+        "sqrt(20)",
+        "4.50929088"
+      ],
+      "lean": "4.32.2",
+      "lean_revision": "f3b06c705e6c85f5314019d5d3baab0fec5b580c",
+      "mathlib_revision": "905b95818eb32af7874a58b427f50c1711a5e96c",
+      "artifact_sha256": {
+        "candidate.dat": "cf476b7ccfb4ab2b7d83c5f07d4bfe918c5332498b8c60cf4ce93c4f277febf1",
+        "candidate.json": "f579852e09e9079f2d0bc3abc470026e8eab5731491fe886ac36cdd0fd50eef1",
+        "adopted.bin": "ad37228981e9a6c8ef275255224df159ad3538007fb5b970b5353e01bcc3207d"
+      },
+      "full_successor_replay": true,
+      "geometry_count": 324,
+      "scope": 324,
+      "adopted_rows_accepted": 2131652,
+      "adopted_rows_total": 2131652,
+      "full_kernel_reduction": false,
+      "shards": 27,
+      "detailed_receipt_sha256": "d3dfcebd3651c2dd53d7ca51f1106b69399b5fafee3ed1a7804e8eb384e40810",
+      "semantics_and_entrance": false,
+      "semantic_atlas_pass": true,
+      "wide_physical_grafts_pass": true,
+      "wide_physical_graft_count": 126,
+      "rational_entrance_span": [
+        "4.47213595499959",
+        "4.50929088"
+      ],
+      "global_guard_and_irrational_floor_in_joint_theorem": false,
+      "atlas_sha256": "b0e6d2061ebf171f72d2c61540b0049796ab66986953001e701e4f2f8e91225c",
+      "wide_graft_log_sha256": "b0272f4a46410e80d72bd14e9d443810affce71db4a05baa63a023ce089cd7b0"
+    }
+  },
+  "joints": [
+    {
+      "lower_segment": "r46",
+      "higher_segment": "r43",
+      "overlap_width": "1/1000000"
+    },
+    {
+      "lower_segment": "r43",
+      "higher_segment": "r39",
+      "overlap_width": "1/1000000000"
+    },
+    {
+      "lower_segment": "r39",
+      "higher_segment": "seven",
+      "overlap_width": "0"
+    },
+    {
+      "lower_segment": "seven",
+      "higher_segment": "five",
+      "overlap_width": "0"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+Lean (version 4.32.1, x86_64-unknown-linux-gnu, commit f054605aea4b840552cca2e725580bffd1e1b704, Release)
+'Berstein.RightAnnulus.cfM_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.period_word_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.period_word_displacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.period_ratio_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.scale_ratio_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.exact_address' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.tail_period_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.mix_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.positive_stack_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.terminal_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.period_terminal_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.all_scale_arm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.realize_scale_address' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.den_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.scale_ratio_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.end_box_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.total_offset_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.actual_height_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.cap_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.neighbors_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.scale_link_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.first_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.seed_template' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.certified_seed_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.open_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.fixed_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.closed_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+90 exact ratio endpoint boxes, 45 height gates, 44 neighboring links, all-level link and finite-to-periodic link accepted
+45 actual seeded addresses, 90 side shape/parity/collar gates, 1188 selected types linked to ordered templates
+required type erasure rejected at index 2791715
+joint all-scale data accepted: 45 exact physical seed families, 225 reference roots and 44 joins
+missing reference and distant join rejected

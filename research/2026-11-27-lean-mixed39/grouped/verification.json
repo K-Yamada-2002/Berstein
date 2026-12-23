@@ -1,0 +1,62 @@
+{
+  "pilot": {
+    "geometry": 0,
+    "bin": 139,
+    "old_paths": 27,
+    "grouped_paths": 3,
+    "grouped_vertices": 8,
+    "raw_mask_rows": 17,
+    "raw_mask_bytes": 544,
+    "absolute_corrupt_offsets": [
+      4449,
+      27137
+    ],
+    "kernel": "actual_grouped_successor, under raw row agreement",
+    "main_result": "single actual successor step"
+  },
+  "pinned_upstream": "3d149dc34f94e67fee0bd2a9a51642a9ba8fd537",
+  "lean": "4.32.1 (f054605aea4b840552cca2e725580bffd1e1b704)",
+  "mathlib": "520045ab14e26149ee970e2e617ca04b09bde5d6",
+  "source_dat_sha256": "30c9ab07fc65114f4291227fa6fa4351ff5aee9263e9c2df3d7fcf8fdc426bf2",
+  "source_mask_sha256": "0f86154d2aa6a1986dc32e637b53506e845aac1bcba2aecdafe90aefacd33d93",
+  "tape_geometry0_sha256": "d75cb2d3db9431213711c28da153a907bac193295e81db5e883aeaa80c66d670",
+  "pilot_raw_slice_sha256": "24a9a9729377f77c298e9ddf5bbbdb33672b9548b2a35894860de64fdfb755f1",
+  "replay_script_sha256": "23a9464adf613f5b84db4af4c9874b68ea102e360628f05bc1e5bdef5cb8b40c",
+  "fresh_replay_sha256": "7bd16b4bc2c040443bb301f587aa9ed00e53f451d8c6c5b652c3a5d7d752dcf8",
+  "replay_exit_code": 0,
+  "executed_slice": {
+    "geometry_range": [
+      0,
+      4
+    ],
+    "original": {
+      "cells": 1124,
+      "parents": 28124,
+      "paths": 28124,
+      "path_nodes": 58397,
+      "construct_ms": 0,
+      "checks_ms": 49526,
+      "elapsed_ms": 51134
+    },
+    "grouped": {
+      "cells": 1124,
+      "parents": 28124,
+      "paths": 3084,
+      "path_nodes": 7235,
+      "construct_ms": 4,
+      "checks_ms": 6751,
+      "elapsed_ms": 8141
+    }
+  },
+  "pilot_path_only_kernel_wall_seconds": {
+    "original": [
+      8.709,
+      8.16
+    ],
+    "grouped": [
+      5.098,
+      4.848
+    ]
+  },
+  "trust_boundary": "Whole original source readback/bitmap binding and multi-geometry check are executable; representative raw slice and physical successor implications checked in the kernel. No full table closure or spectral membership."
+}

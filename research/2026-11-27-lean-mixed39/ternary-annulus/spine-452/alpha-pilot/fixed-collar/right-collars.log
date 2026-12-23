@@ -1,0 +1,2 @@
+'Berstein.RightGraftCollars.archive_legal' depends on axioms: [propext, Quot.sound]
+'Berstein.RightGraftCollars.crossing_rejected' depends on axioms: [propext, Quot.sound]

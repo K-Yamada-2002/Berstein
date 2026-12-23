@@ -1,0 +1,7 @@
+candidate.dat: OK
+candidate.json: OK
+adopted.bin: OK
+atlas.dat: OK
+checked all 22 ratio caches from the graph input
+all 7 exact physical entrances accepted
+five-palindrome atlas and physical grafts accepted, labels=270 states=22 extensions=229 elapsed_ms=1032; mutated word, common tag and cleared root atom rejected

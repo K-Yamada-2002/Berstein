@@ -1,0 +1,6 @@
+candidate.dat: OK
+candidate.json: OK
+adopted.bin: OK
+checked all 18 ratio caches from the graph input
+all 126 physical grafts accepted and cover the full rational span; erased floor atom rejected
+single-313 semantic atlas accepted: labels=234 states=18 extensions=193, elapsed_ms=550; mutated word and tag rejected

@@ -1,0 +1,23 @@
+{
+  "source_main": "083669d57547acfb40c0aeb1a02b257acd90ace1",
+  "interval": [
+    "4.373473241263",
+    "4.37347684"
+  ],
+  "lean": "4.32.2",
+  "lean_revision": "f3b06c705e6c85f5314019d5d3baab0fec5b580c",
+  "mathlib_revision": "905b95818eb32af7874a58b427f50c1711a5e96c",
+  "artifact_sha256": {
+    "candidate.dat": "125e80b29a628c959d4e56aa92c75c4e80287be4507473308590866fa653468e",
+    "candidate.json": "47321dead41496f06a3cc9ec7845938cf609987bf79a97e1564bb4cdd4d10050",
+    "adopted.bin": "61ad26283a7f1775b4dbc34a7577a47509134e0335e5aa5e669b19b7803e961f"
+  },
+  "full_successor_replay": true,
+  "geometry_count": 16900,
+  "scope": 16900,
+  "adopted_rows_accepted": 10360706,
+  "adopted_rows_total": 10360706,
+  "full_kernel_reduction": false,
+  "scope_count": 265,
+  "selected_cells": 1075847
+}

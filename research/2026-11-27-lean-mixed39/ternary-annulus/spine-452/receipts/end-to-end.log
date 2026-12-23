@@ -1,0 +1,3 @@
+'Berstein.Release452.to452' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.Release452.rational_to452' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.Release452.exact53_to452' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'Berstein.RightAnnulus.alpha_mark_bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.repeated_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.alpha_mark_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.period_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAnnulus.lambda_period' depends on axioms: [propext, Classical.choice, Quot.sound]

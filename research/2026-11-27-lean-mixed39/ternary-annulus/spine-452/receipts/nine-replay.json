@@ -1,0 +1,760 @@
+{
+  "full_successor_replay": true,
+  "geometry_count": 900,
+  "scope": 900,
+  "adopted_rows_accepted": 6545435,
+  "adopted_rows_total": 6545435,
+  "full_kernel_reduction": false,
+  "shards": [
+    {
+      "geometry_range": [
+        0,
+        12
+      ],
+      "rows": 88450,
+      "cells": 3372,
+      "lean_ms": 11271,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        108,
+        120
+      ],
+      "rows": 88327,
+      "cells": 3372,
+      "lean_ms": 12835,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        12,
+        24
+      ],
+      "rows": 87461,
+      "cells": 3372,
+      "lean_ms": 10992,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        120,
+        132
+      ],
+      "rows": 89311,
+      "cells": 3372,
+      "lean_ms": 11586,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        132,
+        144
+      ],
+      "rows": 88385,
+      "cells": 3372,
+      "lean_ms": 11498,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        144,
+        156
+      ],
+      "rows": 87917,
+      "cells": 3372,
+      "lean_ms": 18659,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        156,
+        168
+      ],
+      "rows": 87291,
+      "cells": 3372,
+      "lean_ms": 11858,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        168,
+        180
+      ],
+      "rows": 86869,
+      "cells": 3372,
+      "lean_ms": 12124,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        180,
+        192
+      ],
+      "rows": 88951,
+      "cells": 3372,
+      "lean_ms": 15901,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        192,
+        204
+      ],
+      "rows": 87995,
+      "cells": 3372,
+      "lean_ms": 16186,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        204,
+        216
+      ],
+      "rows": 87820,
+      "cells": 3372,
+      "lean_ms": 11758,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        216,
+        228
+      ],
+      "rows": 87863,
+      "cells": 3372,
+      "lean_ms": 13470,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        228,
+        240
+      ],
+      "rows": 87379,
+      "cells": 3372,
+      "lean_ms": 11164,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        24,
+        36
+      ],
+      "rows": 88227,
+      "cells": 3372,
+      "lean_ms": 13108,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        240,
+        252
+      ],
+      "rows": 89204,
+      "cells": 3372,
+      "lean_ms": 15347,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        252,
+        264
+      ],
+      "rows": 88176,
+      "cells": 3372,
+      "lean_ms": 84513,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        264,
+        276
+      ],
+      "rows": 88230,
+      "cells": 3372,
+      "lean_ms": 16253,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        276,
+        288
+      ],
+      "rows": 88420,
+      "cells": 3372,
+      "lean_ms": 13532,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        288,
+        300
+      ],
+      "rows": 88116,
+      "cells": 3372,
+      "lean_ms": 12681,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        300,
+        312
+      ],
+      "rows": 87238,
+      "cells": 3372,
+      "lean_ms": 11485,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        312,
+        324
+      ],
+      "rows": 86283,
+      "cells": 3372,
+      "lean_ms": 12790,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        324,
+        336
+      ],
+      "rows": 86665,
+      "cells": 3372,
+      "lean_ms": 12555,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        336,
+        348
+      ],
+      "rows": 86406,
+      "cells": 3372,
+      "lean_ms": 14503,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        348,
+        360
+      ],
+      "rows": 86316,
+      "cells": 3372,
+      "lean_ms": 11993,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        36,
+        48
+      ],
+      "rows": 88197,
+      "cells": 3372,
+      "lean_ms": 17979,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        360,
+        372
+      ],
+      "rows": 87358,
+      "cells": 3372,
+      "lean_ms": 15189,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        372,
+        384
+      ],
+      "rows": 86413,
+      "cells": 3372,
+      "lean_ms": 12573,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        384,
+        396
+      ],
+      "rows": 86350,
+      "cells": 3372,
+      "lean_ms": 11689,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        396,
+        408
+      ],
+      "rows": 86307,
+      "cells": 3372,
+      "lean_ms": 14615,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        408,
+        420
+      ],
+      "rows": 85913,
+      "cells": 3372,
+      "lean_ms": 15721,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        420,
+        432
+      ],
+      "rows": 86942,
+      "cells": 3372,
+      "lean_ms": 13893,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        432,
+        444
+      ],
+      "rows": 86454,
+      "cells": 3372,
+      "lean_ms": 12782,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        444,
+        456
+      ],
+      "rows": 86194,
+      "cells": 3372,
+      "lean_ms": 14675,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        456,
+        468
+      ],
+      "rows": 86479,
+      "cells": 3372,
+      "lean_ms": 14298,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        468,
+        480
+      ],
+      "rows": 86109,
+      "cells": 3372,
+      "lean_ms": 12576,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        48,
+        60
+      ],
+      "rows": 88225,
+      "cells": 3372,
+      "lean_ms": 16068,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        480,
+        492
+      ],
+      "rows": 86297,
+      "cells": 3372,
+      "lean_ms": 11368,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        492,
+        504
+      ],
+      "rows": 86100,
+      "cells": 3372,
+      "lean_ms": 12294,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        504,
+        516
+      ],
+      "rows": 86835,
+      "cells": 3372,
+      "lean_ms": 10623,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        516,
+        528
+      ],
+      "rows": 87135,
+      "cells": 3372,
+      "lean_ms": 11145,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        528,
+        540
+      ],
+      "rows": 86977,
+      "cells": 3372,
+      "lean_ms": 12738,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        540,
+        552
+      ],
+      "rows": 89496,
+      "cells": 3372,
+      "lean_ms": 12843,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        552,
+        564
+      ],
+      "rows": 88525,
+      "cells": 3372,
+      "lean_ms": 12520,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        564,
+        576
+      ],
+      "rows": 88461,
+      "cells": 3372,
+      "lean_ms": 11423,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        576,
+        588
+      ],
+      "rows": 88154,
+      "cells": 3372,
+      "lean_ms": 72105,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        588,
+        600
+      ],
+      "rows": 88033,
+      "cells": 3372,
+      "lean_ms": 16992,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        60,
+        72
+      ],
+      "rows": 88916,
+      "cells": 3372,
+      "lean_ms": 15976,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        600,
+        612
+      ],
+      "rows": 88721,
+      "cells": 3372,
+      "lean_ms": 15254,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        612,
+        624
+      ],
+      "rows": 88249,
+      "cells": 3372,
+      "lean_ms": 15951,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        624,
+        636
+      ],
+      "rows": 88298,
+      "cells": 3372,
+      "lean_ms": 13515,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        636,
+        648
+      ],
+      "rows": 88400,
+      "cells": 3372,
+      "lean_ms": 13116,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        648,
+        660
+      ],
+      "rows": 87893,
+      "cells": 3372,
+      "lean_ms": 15666,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        660,
+        672
+      ],
+      "rows": 86925,
+      "cells": 3372,
+      "lean_ms": 12221,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        672,
+        684
+      ],
+      "rows": 85938,
+      "cells": 3372,
+      "lean_ms": 15451,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        684,
+        696
+      ],
+      "rows": 86018,
+      "cells": 3372,
+      "lean_ms": 14346,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        696,
+        708
+      ],
+      "rows": 85878,
+      "cells": 3372,
+      "lean_ms": 13489,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        708,
+        720
+      ],
+      "rows": 85745,
+      "cells": 3372,
+      "lean_ms": 14244,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        72,
+        84
+      ],
+      "rows": 87980,
+      "cells": 3372,
+      "lean_ms": 15108,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        720,
+        732
+      ],
+      "rows": 85159,
+      "cells": 3372,
+      "lean_ms": 13323,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        732,
+        744
+      ],
+      "rows": 84854,
+      "cells": 3372,
+      "lean_ms": 12539,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        744,
+        756
+      ],
+      "rows": 85979,
+      "cells": 3372,
+      "lean_ms": 12264,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        756,
+        768
+      ],
+      "rows": 85980,
+      "cells": 3372,
+      "lean_ms": 14575,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        768,
+        780
+      ],
+      "rows": 85941,
+      "cells": 3372,
+      "lean_ms": 12210,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        780,
+        792
+      ],
+      "rows": 87363,
+      "cells": 3372,
+      "lean_ms": 15214,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        792,
+        804
+      ],
+      "rows": 86413,
+      "cells": 3372,
+      "lean_ms": 13281,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        804,
+        816
+      ],
+      "rows": 86541,
+      "cells": 3372,
+      "lean_ms": 12296,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        816,
+        828
+      ],
+      "rows": 86356,
+      "cells": 3372,
+      "lean_ms": 14131,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        828,
+        840
+      ],
+      "rows": 86316,
+      "cells": 3372,
+      "lean_ms": 12038,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        84,
+        96
+      ],
+      "rows": 88533,
+      "cells": 3372,
+      "lean_ms": 11732,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        840,
+        852
+      ],
+      "rows": 86605,
+      "cells": 3372,
+      "lean_ms": 13452,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        852,
+        864
+      ],
+      "rows": 86125,
+      "cells": 3372,
+      "lean_ms": 12793,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        864,
+        876
+      ],
+      "rows": 87206,
+      "cells": 3372,
+      "lean_ms": 10359,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        876,
+        888
+      ],
+      "rows": 87338,
+      "cells": 3372,
+      "lean_ms": 11754,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        888,
+        900
+      ],
+      "rows": 87200,
+      "cells": 3372,
+      "lean_ms": 10915,
+      "memo_replay": true
+    },
+    {
+      "geometry_range": [
+        96,
+        108
+      ],
+      "rows": 88311,
+      "cells": 3372,
+      "lean_ms": 14242,
+      "memo_replay": true
+    }
+  ]
+}

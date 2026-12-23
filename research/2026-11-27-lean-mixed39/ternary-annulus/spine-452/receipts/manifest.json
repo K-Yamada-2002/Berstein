@@ -1,0 +1,71 @@
+{
+  "lean_version": "4.32.1",
+  "lean_revision": "f054605aea4b840552cca2e725580bffd1e1b704",
+  "mathlib_revision": "520045ab14e26149ee970e2e617ca04b09bde5d6",
+  "full_kernel_reduction": false,
+  "fresh_cases": {
+    "annulus": {
+      "geometry": 900,
+      "adopted_rows": 5851660,
+      "scope_complete": true,
+      "input_sha256": {
+        "candidate.dat": "e04ef560bc3146c423ab55188ce318bf8167b3840eda1526fe8a8c6dcfa0006c",
+        "atlas.dat": "c6669468a3c445632d717a713327550990dd4b103c7427f647fc44ece1936289",
+        "adopted.bin": "d941b01198df9309b40c824ad67a9736825576cae3387e680b3769aa7243a644"
+      },
+      "replay_sha256": "65a1c2d8ce2035d76937590d26fb988b4a7e2c3eb6178a42b964477c0fafdb9d",
+      "entry_sha256": "be064470cddb42bb51d95e51f7616d85d64c943432353c8404462c61b5d7c304"
+    },
+    "nine": {
+      "geometry": 900,
+      "adopted_rows": 6545435,
+      "scope_complete": true,
+      "input_sha256": {
+        "candidate.dat": "944dea7b67cc989cf7884a56826ede15f3339ae0167bad50cd5579c0b3344bcb",
+        "atlas.dat": "83258e59070b2b76f9df5e0107d7bbd682917011b0b324c6733fa07c8b1aaa4e",
+        "adopted.bin": "c937277b8bb7b18ab4f26ef05d9c06b609939799de9ae4b3612144f6c741738d"
+      },
+      "replay_sha256": "9aa34152f5f4e0fce22a1f66f12d368c75641d4fdc10b213a005fe1ea622e104",
+      "entry_sha256": "470c70c85d88f82ecaa3f88e8a6ae7007c0427db623827231fe520a7df150501"
+    },
+    "atomic": {
+      "geometry": 1156,
+      "adopted_rows": 7890579,
+      "scope_complete": true,
+      "input_sha256": {
+        "candidate.dat": "8beb661b678ad2d1a08be9a541a5127cf03b9541bd30665414c67d7ba04f2b80",
+        "atlas.dat": "826f942e0cc6543a03764ff427a58a3c2e7a481b61b95df8bb7458e498d328ec",
+        "adopted.bin": "a0e5ff07122e273c5a6b838f144e1d56556c581234e0296a3ecd277a959bb976"
+      },
+      "replay_sha256": "f461c7a0fa5e71ed54ed453c6330b2b7c67ba2ce39ad9f8598714d07902dbb1f",
+      "entry_sha256": "8cb1c8f817eb56cae587426e90913b7eadaf963746aa7d13639a21d7b7e42191"
+    },
+    "short": {
+      "geometry": 324,
+      "adopted_rows": 2131652,
+      "scope_complete": true,
+      "input_sha256": {
+        "candidate.dat": "cf476b7ccfb4ab2b7d83c5f07d4bfe918c5332498b8c60cf4ce93c4f277febf1",
+        "atlas.dat": "b0e6d2061ebf171f72d2c61540b0049796ab66986953001e701e4f2f8e91225c",
+        "adopted.bin": "ad37228981e9a6c8ef275255224df159ad3538007fb5b970b5353e01bcc3207d"
+      },
+      "replay_sha256": "79d9d648b49afde64dc906dc3c32cb23d25e04638db6b7a2b686e610d2640663",
+      "entry_sha256": "c7ff1c25bbfd3b7adb8c2b3b4cf4036bef23470e0ce2ab733a09147dc5d985c5"
+    },
+    "upper": {
+      "geometry": 676,
+      "adopted_rows": 4260954,
+      "scope_complete": true,
+      "input_sha256": {
+        "candidate.dat": "fa15c5419869b3c2410034f8d82a8c3a8dde93fb7f3c7513b56fdf77276b3d7b",
+        "atlas.dat": "273b7e914a83d931c11e801f9cc6aba97b61dae6f4920111e3e5afb72abcabc6",
+        "adopted.bin": "99a9cc4b10f8b0876a2918b1f082cf58efccd3c75cba0597314a6ea94db64ba1"
+      },
+      "replay_sha256": "42ba1bf5b3f0f16b916ea49fad4679629dfc6ec66a3fb6dd72acec57822cbc79",
+      "entry_sha256": "cd9b11f80b05b5b729fc16a2a8919f88485292221547ab31b50059c70625f48e"
+    }
+  },
+  "total_fresh_rows": 26680280,
+  "upper": "4.52074679392250",
+  "lower": "exact floor from PR #53"
+}

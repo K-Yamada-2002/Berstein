@@ -1,0 +1,4 @@
+accepted through 291: 1124 cells, 28501 adopted rows, elapsed_ms=14104; mode=old
+accepted through 291: 1124 cells, 28501 adopted rows, elapsed_ms=5145; mode=memo
+accepted through 291: 1124 cells, 28501 adopted rows, elapsed_ms=6154; mode=memo
+accepted through 291: 1124 cells, 28501 adopted rows, elapsed_ms=16087; mode=old

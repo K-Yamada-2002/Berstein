@@ -1,0 +1,146 @@
+Lean (version 4.32.1, x86_64-unknown-linux-gnu, commit f054605aea4b840552cca2e725580bffd1e1b704, Release)
+Building Short313Roots
+Building Short313Guard
+'Berstein.Short313Guard.readyOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Short313GuardCases
+Building Short313GuardProof00
+Building Short313GuardProof01
+Building Short313GuardProof02
+Building Short313GuardProof03
+Building Short313GuardProof04
+Building Short313GuardProof05
+Building Short313GuardProof06
+Building Short313GuardProof07
+Building Short313GuardProof08
+Building Short313GuardProof09
+Building Short313GuardProof10
+Building Short313GuardData
+'Berstein.Short313Release.guardReady' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Short313Release
+'Berstein.Short313Release.capped_short313_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.Short313Release.joined_bands' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building FixedFloorGuard
+'Berstein.FixedFloorGuard.readyOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building FloorNineData
+Building FloorNineProof0
+Building FloorNineProof1
+Building FloorNineProof2
+Building FloorNineProof3
+Building FloorNineProof4
+Building FloorNineProof5
+Building FloorNineProof6
+Building FloorNineProof7
+Building FloorNine
+'Berstein.FloorNine.guardChecks' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building FloorAtomicData
+Building FloorAtomicProof0
+Building FloorAtomicProof1
+Building FloorAtomicProof2
+Building FloorAtomicProof3
+Building FloorAtomic
+'Berstein.FloorAtomic.guardChecks' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building FixedFloorRelease
+'Berstein.FixedFloorGuard.nine_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.FixedFloorGuard.atomic_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.FixedFloorGuard.joined_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building UpperGuard
+/tmp/ber-dec9-lean/spine-stage/UpperGuard.lean:128:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/tmp/ber-dec9-lean/spine-stage/UpperGuard.lean:129:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/tmp/ber-dec9-lean/spine-stage/UpperGuard.lean:130:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Berstein.UpperGuard.readyOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building UpperGuardCases
+Building UpperGuardProof0
+Building UpperGuardProof1
+Building UpperGuardProof2
+Building UpperGuardData
+Building UpperRoots
+Building UpperRelease
+'Berstein.UpperRelease.upper_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.UpperRelease.join_to452' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building RightAttachGuard
+/tmp/ber-dec9-lean/spine-stage/RightAttachGuard.lean:128:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/tmp/ber-dec9-lean/spine-stage/RightAttachGuard.lean:129:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/tmp/ber-dec9-lean/spine-stage/RightAttachGuard.lean:130:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Berstein.RightAttachGuard.readyOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building RightAttachGuardCases
+Building RightAttachGuardProof0
+Building RightAttachGuardProof1
+Building RightAttachGuardProof2
+Building RightAttachGuardProof3
+Building RightAttachGuardProof4
+Building RightAttachGuardData
+Building RightAttachRoots
+Building RightAttachRelease
+'Berstein.RightAttach.attachment_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightAttach.join_attachment' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building RightBridgeGuard
+/tmp/ber-dec9-lean/spine-stage/RightBridgeGuard.lean:12:9: warning: Variable name `choose` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/tmp/ber-dec9-lean/spine-stage/RightBridgeGuard.lean:128:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/tmp/ber-dec9-lean/spine-stage/RightBridgeGuard.lean:129:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/tmp/ber-dec9-lean/spine-stage/RightBridgeGuard.lean:130:37: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Berstein.RightBridgeGuard.readyOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building RightBridgeGuardData
+Building RightBridgeRoots
+Building RightBridgeRelease
+'Berstein.RightBridge.bridge_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RightBridge.join_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Berstein452
+'Berstein.Release452.to452' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.Release452.rational_to452' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.Release452.exact53_to452' depends on axioms: [propext, Classical.choice, Quot.sound]
+Building Beyond452
+'Berstein.Release452.beyond452' depends on axioms: [propext, Classical.choice, Quot.sound]
+candidate.dat: OK
+candidate.json: OK
+adopted.bin: OK
+atlas.dat: OK
+candidate.dat: OK
+candidate.json: OK
+adopted.bin: OK
+atlas.dat: OK
+candidate.dat: OK
+candidate.json: OK
+adopted.bin: OK
+atlas.dat: OK
+candidate.dat: OK
+candidate.meta.json: OK
+adopted.bin: OK
+atlas.dat: OK
+candidate.dat: OK
+candidate.meta.json: OK
+atlas.dat: OK
+adopted.bin: OK
+all 30 ratio caches, 8 ordered guard profiles/atlas checks and 8 grafts passed
+erasing one mandatory root bit rejected
+all 34 ratio caches, 4 ordered guard profiles/atlas checks and 7 grafts passed
+erasing one mandatory root bit rejected
+all 18 ratio caches, 41 ordered guard profiles, and 126 actual short-313 grafts accepted
+erasing actual floor row rejected
+all 26 ratio caches, 3 guard profiles/atlas checks and 3 grafts cover up to 4.52
+erasing one mandatory root bit rejected
+all 26 ratio caches, 5 guard profiles/atlas checks and 5 grafts cover [4.52,4.52074150]
+erasing one mandatory root bit rejected
+all 30 ratio caches, 2 ancestor guard profiles/atlas checks and 9 grafts cover [4.52074150,4.52074679392250]
+erasing one mandatory root bit rejected

@@ -1,0 +1,2 @@
+'Berstein.TernaryGraphLift.scale_ratio_from_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.TernaryGraphLift.rowFromNormalized' depends on axioms: [propext, Classical.choice, Quot.sound]

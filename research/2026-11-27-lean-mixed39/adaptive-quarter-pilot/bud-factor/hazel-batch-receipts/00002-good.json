@@ -1,0 +1,15 @@
+{
+  "status": "accepted-selected",
+  "rows_sha256": "97828b0f11b1209d6d0a7ffa5136442d3b136cfb56a0014da17242367651b3f0",
+  "chart_sha256": "8ebf9c3df98756f5f58741be21344aa61a2c9217ef153b046f2f0f9d34a775fd",
+  "ids_sha256": "612637d187c353833381cd05e36d526c1a4842f1ec3b642d3a640050a3072429",
+  "trace_sha256": "79492417cdbb5779c02c95c6d5bb0b6979eb3f2c6ad8193a4b68cd4b5a9573b3",
+  "checker_build_manifest_sha256": "db8ca6b74c168e3be010204651d7e0e3f48ff8893ad9f4313871048a28f5ac77",
+  "shape_parts": 16,
+  "count": 4094,
+  "first": 8207,
+  "last": 12331,
+  "boxes": 9508,
+  "donors": 280120,
+  "receipt_sha256": "96b9e74382811ee89a583a37bea4ea2fbaf0e4ad6b07fd51cbb4705d5a7198c8"
+}

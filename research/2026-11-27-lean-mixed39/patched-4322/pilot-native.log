@@ -1,0 +1,4 @@
+ready states=60 bins=281 types=32 bytes=32371200
+accepted through 1352: 281 cells, 6831 adopted rows, elapsed_ms=440; grouped=true; memo=true
+uncaught exception: rejected geometry 1352
+native pilot passed

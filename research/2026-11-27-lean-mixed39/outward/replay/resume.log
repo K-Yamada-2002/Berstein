@@ -1,0 +1,105 @@
+export 3968 4032
+export 6656 6720
+export 960 1024
+export 4864 4928
+replay 6656 6720
+replay 4864 4928
+replay 960 1024
+replay 3968 4032
+accepted through 6719: 1958 cells, 22555 adopted rows, elapsed_ms=27299; grouped=true
+export 4992 5056
+accepted through 4927: 2797 cells, 22892 adopted rows, elapsed_ms=46559; grouped=true
+export 2688 2752
+replay 4992 5056
+accepted through 1023: 2714 cells, 23343 adopted rows, elapsed_ms=52990; grouped=true
+export 4800 4864
+accepted through 4031: 3491 cells, 23490 adopted rows, elapsed_ms=53009; grouped=true
+export 5184 5248
+replay 2688 2752
+replay 4800 4864
+replay 5184 5248
+accepted through 5055: 2621 cells, 22054 adopted rows, elapsed_ms=50597; grouped=true
+export 6080 6144
+replay 6080 6144
+accepted through 2751: 3799 cells, 22024 adopted rows, elapsed_ms=54677; grouped=true
+export 4608 4672
+accepted through 4863: 2634 cells, 21993 adopted rows, elapsed_ms=49242; grouped=true
+export 6016 6080
+replay 6016 6080
+replay 4608 4672
+accepted through 5247: 2613 cells, 21882 adopted rows, elapsed_ms=50184; grouped=true
+export 1024 1088
+accepted through 6143: 1895 cells, 21813 adopted rows, elapsed_ms=35478; grouped=true
+export 704 768
+replay 1024 1088
+accepted through 6079: 2181 cells, 20959 adopted rows, elapsed_ms=40345; grouped=true
+export 2432 2496
+replay 704 768
+accepted through 4671: 2623 cells, 21727 adopted rows, elapsed_ms=52180; grouped=true
+export 4928 4992
+replay 2432 2496
+replay 4928 4992
+accepted through 1087: 2397 cells, 19966 adopted rows, elapsed_ms=57821; grouped=true
+export 640 704
+replay 640 704
+accepted through 4991: 2240 cells, 18614 adopted rows, elapsed_ms=55784; grouped=true
+export 768 832
+accepted through 703: 2776 cells, 18361 adopted rows, elapsed_ms=55508; grouped=true
+export 6528 6592
+accepted through 767: 2745 cells, 19330 adopted rows, elapsed_ms=60968; grouped=true
+export 5056 5120
+replay 6528 6592
+accepted through 2495: 3392 cells, 19071 adopted rows, elapsed_ms=59186; grouped=true
+export 6592 6656
+replay 6592 6656
+replay 5056 5120
+replay 768 832
+accepted through 6591: 1468 cells, 17779 adopted rows, elapsed_ms=22228; grouped=true
+export 5120 5184
+accepted through 6655: 1410 cells, 15190 adopted rows, elapsed_ms=21759; grouped=true
+export 5504 5568
+replay 5120 5184
+accepted through 5119: 2145 cells, 17707 adopted rows, elapsed_ms=47374; grouped=true
+export 5248 5312
+replay 5504 5568
+replay 5248 5312
+accepted through 5567: 1607 cells, 10607 adopted rows, elapsed_ms=41692; grouped=true
+export 5376 5440
+accepted through 5183: 1772 cells, 14966 adopted rows, elapsed_ms=43800; grouped=true
+export 5440 5504
+accepted through 831: 2621 cells, 18318 adopted rows, elapsed_ms=58699; grouped=true
+export 5312 5376
+replay 5440 5504
+replay 5376 5440
+replay 5312 5376
+accepted through 5311: 1651 cells, 9521 adopted rows, elapsed_ms=30408; grouped=true
+export 1408 1472
+replay 1408 1472
+accepted through 5503: 1416 cells, 8598 adopted rows, elapsed_ms=25112; grouped=true
+export 6208 6272
+accepted through 5439: 1390 cells, 9074 adopted rows, elapsed_ms=26864; grouped=true
+export 1280 1344
+accepted through 5375: 1417 cells, 8094 adopted rows, elapsed_ms=22550; grouped=true
+export 6464 6528
+replay 1280 1344
+replay 6464 6528
+replay 6208 6272
+accepted through 1471: 1435 cells, 7626 adopted rows, elapsed_ms=22897; grouped=true
+export 1344 1408
+replay 1344 1408
+accepted through 1343: 1278 cells, 6344 adopted rows, elapsed_ms=20303; grouped=true
+export 6336 6400
+accepted through 6527: 1146 cells, 6315 adopted rows, elapsed_ms=18527; grouped=true
+export 6272 6336
+accepted through 6271: 1443 cells, 6961 adopted rows, elapsed_ms=25502; grouped=true
+export 6400 6464
+replay 6400 6464
+replay 6272 6336
+replay 6336 6400
+accepted through 1407: 1117 cells, 5837 adopted rows, elapsed_ms=23546; grouped=true
+export 6720 6724
+replay 6720 6724
+accepted through 6463: 629 cells, 2877 adopted rows, elapsed_ms=8888; grouped=true
+accepted through 6335: 1025 cells, 3780 adopted rows, elapsed_ms=15567; grouped=true
+accepted through 6723: 4 cells, 20 adopted rows, elapsed_ms=110; grouped=true
+accepted through 6399: 1322 cells, 5005 adopted rows, elapsed_ms=20747; grouped=true
