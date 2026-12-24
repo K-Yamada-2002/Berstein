@@ -795,3 +795,7 @@ S6で禁止語・尾の極値・高さ/幅比格子を変えず、shapeの記憶
 ### 2026-12-24: synchronized paired excursions in Wave backgrounds
 
 Rather than only tuning widths or increasing depth, retain the original recurrent graph and add paired directed all-2-hub return excursions together with reversals. Take a short symmetric finite-type envelope by excluding only words absent in both orientations, then certify the envelope again. The two independently audited 19-ban envelopes strictly contain the previous 13-ban nine-local language: variant 33 has maximum word length 9 and exact cap `(1402196390−269621√10)/325041723`; variant 72 has maximum length 10 and retains the exact previous cap `(38327−1241√10)/7982`. Product-graph language inclusion and independent raw-context rational DP are verified, as are six physical entrance bindings and finite guards. Neither a closed successor table nor a new spectral interval is claimed. See [reproduction and receipts](../research/2026-12-24-wave-excursions/README.md).
+
+### 2026-12-24: 局所証明の依存先を既証明領域へ付け替える
+
+局所証明の対象原子集合を変えず、既に局所証明されたdonorだけを使う別の被覆を探索し、成功時のみ元の依存先を置換する。到達不要になった依存を除去して閉表探索を続ける。同一checkpointから再開するBud/Petalの6組の対照で、5組の最終証明表が縮小（Petal 3,000 popsで63,881→58,407原子、約8.6%）。1組は微増。全12表を従来の独立検査器で受理、根区間も全件確認。新区間・普遍的高速化の主張なし。[再現コードと検算](../research/2026-12-24-donor-rewire/README.md)。
