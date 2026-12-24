@@ -1,0 +1,8 @@
+1 {'queries': 2253, 'accepted': 0, 'failed': 2253, 'sha256': '246f90477f89558f6365215256f042f46fed55a810684fc45866fc040b52eb44'}
+2 {'queries': 4506, 'accepted': 2053, 'failed': 2453, 'sha256': 'e9c41b9248e9042eba3059614453cb033858fb4cc2427bc03521f2687e6047b6'}
+4 {'queries': 4906, 'accepted': 2034, 'failed': 2872, 'sha256': '16123ce7919d49cfff684b9c03d8e16e4eb0ad835e2ed92fe06a060e5f3a95cc'}
+8 {'queries': 5744, 'accepted': 2046, 'failed': 3698, 'sha256': 'd1bd4572b1f92e481d51825b3e2ccdc08bb7d3935e6a1794ba563d49a475332c'}
+16 {'queries': 7396, 'accepted': 2086, 'failed': 5310, 'sha256': 'e7240e2437fabfe5c7dbc753ce9ed2792479511ff5d544cb10636d1b7de5d16e'}
+16d10 {'queries': 5310, 'accepted': 680, 'failed': 4630, 'sha256': 'c4cba75ca2ac054b6a9236f1de3d5a3b40a6a082ba6a1c7cf573d68626ca5cc3'}
+16d12 {'queries': 4630, 'accepted': 97, 'failed': 4533, 'sha256': 'ca50032dd8dba32dfaacf9fd40b769792de0fe1105becfc6cc3f0396386ace5c'}
+All query IDs and acceptance flags match the unreduced frozen-mask run.

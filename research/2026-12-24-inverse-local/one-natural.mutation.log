@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "inverse_compact_audit.py", line 62, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "inverse_compact_audit.py", line 42, in main
+    result=row(c,target,P);assert not a.mutate
+           ^^^^^^^^^^^^^^^
+  File "inverse_fragment_check.py", line 94, in row
+    assert cover(T,regions)[0]==[],('uncovered parent union',k,pi,ti,ps)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('uncovered parent union', 73133651975, 0, 0, 1)
