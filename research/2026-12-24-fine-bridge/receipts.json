@@ -1,0 +1,27 @@
+{
+  "P": {
+    "rows": 5310,
+    "accepted": 0,
+    "sha256": "34e7a86eef0aa683205e359e5895b6f92e6c0724df1923f84f7578c2f0c407b5"
+  },
+  "X-old": {
+    "rows": 5310,
+    "accepted": 3,
+    "sha256": "7c23bebbe037f722e19fc10b09c77d80aa5f630b48c6ec045c3e4a844c450dd8"
+  },
+  "X-new": {
+    "rows": 5310,
+    "accepted": 292,
+    "sha256": "7ce99e39678134ada302ccfec58db1c9ef5c3bc32ffc8342338123c43eaaee2d"
+  },
+  "Y-old": {
+    "rows": 5310,
+    "accepted": 321,
+    "sha256": "f566db09dc0f9f73fa77fe5db196528a1789e8c04636a516f7ab26179551857b"
+  },
+  "Y-new": {
+    "rows": 5310,
+    "accepted": 991,
+    "sha256": "2cfe7d2ca0e5e1f39a06f4a71056f27270cd30819d4a56770bbcad548f923ea7"
+  }
+}

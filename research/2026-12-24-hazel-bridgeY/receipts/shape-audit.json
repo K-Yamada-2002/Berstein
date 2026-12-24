@@ -1,0 +1,13 @@
+{
+  "states": 58,
+  "ordinary": 42,
+  "edges": 141,
+  "K": 6,
+  "S": 16,
+  "length_K_paths": 28578,
+  "early_entry_paths": 638,
+  "root_states": [
+    1,
+    34
+  ]
+}
