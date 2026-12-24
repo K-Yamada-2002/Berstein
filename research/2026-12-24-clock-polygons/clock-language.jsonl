@@ -1,0 +1,6 @@
+{"graph": "base18.graph", "ordinary_states": 13, "raw_return_words": 18, "reachable_rawprefix_pairs": 29, "recognizes_entire_return_ifs": true, "shortest_block_checks": 46}
+{"graph": "raw18.graph", "ordinary_states": 29, "raw_return_words": 18, "reachable_rawprefix_pairs": 29, "recognizes_entire_return_ifs": true, "shortest_block_checks": 46}
+{"graph": "bcap18.graph", "ordinary_states": 9, "raw_return_words": 18, "reachable_rawprefix_pairs": 9, "recognizes_entire_return_ifs": true, "shortest_block_checks": 26}
+{"graph": "bcap40.graph", "ordinary_states": 19, "raw_return_words": 40, "reachable_rawprefix_pairs": 24, "recognizes_entire_return_ifs": true, "shortest_block_checks": 63}
+{"graph": "bcap80.graph", "ordinary_states": 36, "raw_return_words": 80, "reachable_rawprefix_pairs": 49, "recognizes_entire_return_ifs": true, "shortest_block_checks": 128}
+{"graph": "bcap225.graph", "ordinary_states": 66, "raw_return_words": 225, "reachable_rawprefix_pairs": 133, "recognizes_entire_return_ifs": true, "shortest_block_checks": 357}

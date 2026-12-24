@@ -1,0 +1,79 @@
+{
+  "memory": 1,
+  "split": [
+    "1",
+    "2"
+  ],
+  "preserve_menu_shape": false,
+  "old_states": 22,
+  "new_states": 25,
+  "old_ordinary": 11,
+  "new_ordinary": 14,
+  "mapping": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    5,
+    5,
+    6,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+  ],
+  "old_rows": 77440,
+  "new_rows": 100000,
+  "old_atoms": 19725297,
+  "new_atoms": 25478367,
+  "root": {
+    "row": 21796,
+    "atom": [
+      225,
+      226
+    ],
+    "D": 320,
+    "pair": [
+      "112",
+      "123"
+    ],
+    "bin": -44,
+    "band": [
+      "4.275314063869266268930905",
+      "4.275370040332306642921450"
+    ]
+  },
+  "entrance_shape_expansions": [
+    {
+      "word": "112",
+      "state": 5,
+      "old": [
+        396241571639,
+        429418135755
+      ],
+      "expanded": [
+        396241571639,
+        439804651111
+      ]
+    }
+  ],
+  "propagation_iterations": 0,
+  "expanded_state_count": 1,
+  "old_width_sum": 969690644128,
+  "new_width_sum": 888755116140,
+  "refined_average_mapped_width_ratio": "444377558070/627210709459"
+}

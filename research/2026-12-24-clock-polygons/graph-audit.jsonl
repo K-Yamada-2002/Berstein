@@ -1,0 +1,6 @@
+{"edges": 1101, "graph": "base18.graph", "invariant_bounds": true, "raw_context_pairs": 42, "raw_path_checks": 1606, "states": 29, "strict_realizable_root_shape": true, "zero_digit_acyclic": true}
+{"edges": 1569, "graph": "raw18.graph", "invariant_bounds": true, "raw_context_pairs": 52, "raw_path_checks": 1896, "states": 45, "strict_realizable_root_shape": true, "zero_digit_acyclic": true}
+{"edges": 648, "graph": "bcap18.graph", "invariant_bounds": true, "raw_context_pairs": 30, "raw_path_checks": 844, "states": 23, "strict_realizable_root_shape": true, "zero_digit_acyclic": true}
+{"edges": 1044, "graph": "bcap40.graph", "invariant_bounds": true, "raw_context_pairs": 53, "raw_path_checks": 1380, "states": 41, "strict_realizable_root_shape": true, "zero_digit_acyclic": true}
+{"edges": 1819, "graph": "bcap80.graph", "invariant_bounds": true, "raw_context_pairs": 85, "raw_path_checks": 2180, "states": 71, "strict_realizable_root_shape": true, "zero_digit_acyclic": true}
+{"edges": 3644, "graph": "bcap225.graph", "invariant_bounds": true, "raw_context_pairs": 177, "raw_path_checks": 4656, "states": 139, "strict_realizable_root_shape": true, "zero_digit_acyclic": true}

@@ -1,0 +1,12 @@
+CLOSED atoms 164617 pops 9354 checks 9354 removed 0 blocks 9354 invalidations 0 elapsed 0.257826
+{"cells":6290,"intervals":10229,"atoms":164617,"boxes":17632,"nodes":584209,"donors":339465,"max_depth":12,"failures":0}
+CLOSED atoms 76690 pops 6744 checks 6744 removed 0 blocks 6744 invalidations 0 elapsed 0.296075
+{"cells":4856,"intervals":7670,"atoms":76690,"boxes":10982,"nodes":557068,"donors":268583,"max_depth":12,"failures":0}
+CLOSED atoms 76690 pops 6744 checks 6744 removed 0 blocks 6744 invalidations 0 elapsed 0.371736
+{"cells":4856,"intervals":7670,"atoms":76690,"boxes":10982,"nodes":557068,"donors":268583,"max_depth":12,"failures":0}
+CLOSED atoms 139407 pops 9157 checks 9157 removed 0 blocks 9157 invalidations 0 elapsed 0.322838
+{"cells":5627,"intervals":10096,"atoms":139407,"boxes":17195,"nodes":994526,"donors":574812,"max_depth":12,"failures":0}
+CLOSED atoms 50692 pops 5386 checks 5386 removed 0 blocks 5386 invalidations 0 elapsed 0.521549
+{"cells":3866,"intervals":5869,"atoms":50692,"boxes":10446,"nodes":775801,"donors":323416,"max_depth":12,"failures":0}
+CLOSED atoms 50692 pops 5386 checks 5386 removed 0 blocks 5386 invalidations 0 elapsed 1.08483
+{"cells":3866,"intervals":5869,"atoms":50692,"boxes":10446,"nodes":775801,"donors":323416,"max_depth":12,"failures":0}
