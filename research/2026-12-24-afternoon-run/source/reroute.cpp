@@ -1,0 +1,464 @@
+// Exploratory reverse-dependency repair for a fixed physical root.
+// A failed sufficient inner-check deletes candidate atoms; this is not
+// a necessary exclusion. Only an independently replayed positive closure
+// supports the final interval.
+#define WIDTH_AS_LIBRARY
+#include "reroute_verify.cpp"
+#include <chrono>
+#include <deque>
+#include <cstdint>
+#include <numeric>
+#include <functional>
+using Mask=vector<uint64_t>;
+Mask wanted,proven;
+vector<unsigned char> queued;
+deque<int> pending;
+int stride;
+struct Block {int row; Row target; vector<Capture> deps; bool live;};
+vector<Block> blocks;
+vector<vector<int>> reverse_deps,owned;
+long long checks=0,invalidations=0,removed=0,proved_atoms=0;
+bool bit(const Mask& v,int row,int a){return (v[size_t(row)*stride+a/64]>>(a%64))&1;}
+void setbit(Mask& v,int row,int a){v[size_t(row)*stride+a/64]|=uint64_t(1)<<(a%64);}
+void clearbit(Mask& v,int row,int a){v[size_t(row)*stride+a/64]&=~(uint64_t(1)<<(a%64));}
+bool present(const Row& r,int a){return any_of(r.begin(),r.end(),[&](Band b){return b.a<=a&&a<b.b;});}
+void enqueue(int id){if(!queued[id]){queued[id]=1;pending.push_back(id);}}
+Row bits_row(const Mask& bits,int id,bool need=false){
+ Row out;for(int a=0;a<D;a++)if(bit(bits,id,a)&&present(table[id],a)&&(!need||!bit(proven,id,a))){
+ if(!out.empty()&&out.back().b==a)out.back().b++;else out.push_back({a,a+1});}
+ return out;
+}
+bool prove_raw(int id,const Row& bands){
+ used_rows.clear();failure_need.clear();checks++;
+ int g=id/W,k=id%W-W;Query q{g/2/N,g/2%N,g%2,{{0,S},{0,S},{k*T,(k+1)*T}},0,0,{}};
+ for(auto [a,b]:bands)q.need.push_back({a*Q,b*Q});
+ return q.proof(0);
+}
+
+vector<unsigned char> preference_failed;
+long long preferred_tries=0,preferred_success=0,hint_splits=0;
+void load_preferred(const char* path){
+ if(!path||!*path)return;
+ check(F==1,"preferred mask F");ifstream f(path);check(bool(f),"preferred mask open");
+ preferred.resize(table.size());preference_failed.resize(table.size());
+ string line;
+ for(int id=0;id<int(table.size());id++){
+  check(bool(getline(f,line)),"preferred row count");
+  istringstream p(line);int a,b,last=-1;
+  while(!(p>>ws).eof()){
+   p>>a>>b;check(p && 0<=a&&a<b&&b<=D&&a>last,"preferred run");last=b;
+   for(auto [l,h]:table[id]){
+    int u=max(a,l),v=min(b,h);
+    if(u<v)preferred[id].push_back({u,v});
+   }
+  }
+  check(p.eof(),"preferred parse");
+ }
+ check(f.peek()==EOF,"preferred trailing");
+}
+bool prove(int id,const Row& bands){
+ if(tiered)return prove_raw(id,bands);
+ prefer=false;
+ if(!preferred.empty()&&!preference_failed[id]){
+  bool present_all=true;
+  for(auto [a,b]:bands){
+   bool found=false;for(auto [l,h]:preferred[id])if(l<=a&&b<=h){found=true;break;}
+   if(!found){present_all=false;break;}
+  }
+  if(present_all){
+   prefer=true;preferred_tries++;
+   if(prove_raw(id,bands)){preferred_success++;return true;}
+   preference_failed[id]=1;prefer=false;
+  }
+ }
+ return prove_raw(id,bands);
+}
+void remove_preferred(int row,int a){
+ if(preferred.empty())return;
+ Row out;
+ for(auto [l,h]:preferred[row]){
+  if(a<l||a>=h)out.push_back({l,h});
+  else{if(l<a)out.push_back({l,a});if(a+1<h)out.push_back({a+1,h});}
+ }
+ preferred[row]=move(out);
+}
+void remove_atom(int row,int a){
+ Row out;
+ for(auto [l,h]:table[row]){
+  if(a<l||a>=h)out.push_back({l,h});
+  else{if(l<a)out.push_back({l,a});if(a+1<h)out.push_back({a+1,h});}}
+ table[row]=move(out);remove_preferred(row,a);
+}
+void refresh_proved(int row){
+ if(!tiered)return;
+ Row v;
+ for(int w=0;w<stride;w++){
+  uint64_t z=proven[size_t(row)*stride+w];
+  while(z){
+   int b=__builtin_ctzll(z)+64*w;
+   check(b<D,"proved view atom");
+   if(!v.empty()&&v.back().b==b)v.back().b++;
+   else v.push_back({b,b+1});
+   z&=z-1;
+  }
+ }
+ proved_view[row]=move(v);
+}
+void register_block(int row,const Row& target){
+ // Collapse captured donor intervals before building the reverse graph.
+ sort(used_rows.begin(),used_rows.end(),[](const Capture& a,const Capture& b){
+  if(a.row!=b.row)return a.row<b.row;if(a.lo!=b.lo)return a.lo<b.lo;return a.hi<b.hi;});
+ vector<Capture> deps;
+ for(auto z:used_rows){
+  if(!deps.empty()&&deps.back().row==z.row&&z.lo<=deps.back().hi)deps.back().hi=max(deps.back().hi,z.hi);
+  else deps.push_back(z);}
+ int index=blocks.size();blocks.push_back({row,target,move(deps),true});
+ reverse_deps[row].push_back(index);owned[row].push_back(index);
+ for(auto [l,h]:target)for(int a=l;a<h;a++){
+  check(bit(wanted,row,a)&&present(table[row],a)&&!bit(proven,row,a),"target invariant");
+  setbit(proven,row,a);proved_atoms++;}
+ refresh_proved(row);
+ int last=-1;
+ for(auto z:blocks.back().deps){
+  if(z.row!=last&&z.row!=row)reverse_deps[z.row].push_back(index);
+  last=z.row;
+  bool change=false;
+  for(int a=z.lo;a<z.hi;a++){
+   check(present(table[z.row],a),"donor absent");
+   if(!bit(wanted,z.row,a)){setbit(wanted,z.row,a);change=true;}}
+  if(change)enqueue(z.row);}
+}
+void invalidate(int row,int atom){
+ for(int bid:reverse_deps[row]){
+  auto &b=blocks[bid];if(!b.live)continue;
+  bool bad=b.row==row&&present(b.target,atom);
+  if(!bad)for(auto z:b.deps)if(z.row==row&&z.lo<=atom&&atom<z.hi){bad=true;break;}
+  if(!bad)continue;
+  b.live=false;invalidations++;
+  for(auto [l,h]:b.target)for(int a=l;a<h;a++){
+   check(bit(proven,b.row,a),"live block invariant");
+   clearbit(proven,b.row,a);proved_atoms--;}
+  refresh_proved(b.row);
+  enqueue(b.row);
+  Row().swap(b.target);vector<Capture>().swap(b.deps);
+ }
+}
+
+// Garbage-collect proof blocks not transitively demanded by a root.
+// A block is retained whole if it proves even one wanted atom.
+void collect(const vector<pair<int,int>>& roots) {
+ Mask reachable(wanted.size(),0);
+ vector<unsigned char> visited(blocks.size()),inq(table.size());
+ deque<int> todo;
+ auto request=[&](int r,int a,int b){
+   bool changed=false;
+   for(int i=a;i<b;i++)if(!bit(reachable,r,i)){
+    setbit(reachable,r,i);changed=true;
+   }
+   if(changed&&!inq[r]){inq[r]=1;todo.push_back(r);}
+ };
+ for(auto [r,a]:roots)request(r,a,a+1);
+ while(!todo.empty()){
+   int r=todo.front();todo.pop_front();inq[r]=0;
+   for(int bi:owned[r]){
+    auto &b=blocks[bi];
+    if(!b.live||visited[bi]||b.row!=r)continue;
+    bool useful=false;
+    for(auto [l,h]:b.target)for(int a=l;a<h;a++)if(bit(reachable,r,a))useful=true;
+    if(!useful)continue;
+    visited[bi]=1;
+    for(auto [l,h]:b.target)request(r,l,h);
+    for(auto z:b.deps)request(z.row,z.lo,z.hi);
+   }
+ }
+ long long pruned=0,atoms=0;
+ for(size_t j=0;j<blocks.size();j++){
+  auto &b=blocks[j]; if(!b.live||visited[j])continue;
+  b.live=false;pruned++;
+  for(auto [l,h]:b.target)for(int a=l;a<h;a++){
+   check(bit(proven,b.row,a),"gc invariant");clearbit(proven,b.row,a);proved_atoms--;atoms++;
+  }
+  refresh_proved(b.row);
+  Row().swap(b.target);vector<Capture>().swap(b.deps);
+ }
+ wanted.swap(reachable);
+ size_t live=0;for(auto &b:blocks)if(b.live)live++;
+ bool compact=blocks.size()>live+max(size_t(100000),live/3);
+ if(compact){
+   size_t j=0;
+   for(size_t i=0;i<blocks.size();i++)if(blocks[i].live){
+    if(j!=i)blocks[j]=move(blocks[i]);j++;
+   }
+   check(j==live,"compact size");blocks.resize(j);
+   for(auto &v:reverse_deps)v.clear();for(auto &v:owned)v.clear();
+   for(int i=0;i<int(blocks.size());i++){
+    auto &b=blocks[i];reverse_deps[b.row].push_back(i);owned[b.row].push_back(i);
+    int last=-1;for(auto z:b.deps)if(z.row!=last){if(z.row!=b.row)reverse_deps[z.row].push_back(i);last=z.row;}
+   }
+   cout<<"COMPACT "<<live<<" live blocks"<<endl;
+ }
+ deque<int> old_pending;old_pending.swap(pending);fill(queued.begin(),queued.end(),0);
+ auto needs=[&](int i){
+   for(int j=0;j<stride;j++)if(wanted[size_t(i)*stride+j]&~proven[size_t(i)*stride+j])return true;
+   return false;
+ };
+ // Preserve FIFO fairness across collection rather than repeatedly
+ // sorting a large pending frontier by row number.
+ for(int i:old_pending)if(needs(i))enqueue(i);
+ for(int i=0;i<int(table.size());i++){
+  auto &deps=reverse_deps[i];
+  if(!compact){
+   deps.erase(remove_if(deps.begin(),deps.end(),[&](int j){return !blocks[j].live;}),deps.end());
+   auto &v=owned[i];v.erase(remove_if(v.begin(),v.end(),[&](int j){return !blocks[j].live;}),v.end());
+  }
+  if(needs(i))enqueue(i);
+ }
+ cout<<"GC pruned "<<pruned<<" blocks, "<<atoms<<" atoms; remain "<<proved_atoms
+     <<" pending "<<pending.size()<<endl;
+}
+
+// Rewire an already locally accepted block to a proof which uses only
+// currently proved target atoms. This is discovery, not acceptance:
+// all new captures are rechecked via the ordinary fixed-table verifier.
+// A failed rewiring does NOT delete an atom or invalidate its old proof.
+void reroute(const vector<pair<int,int>>& roots,double cap,int quota){
+ if(!tiered||cap<=0||quota<=0)return;
+ auto t0=chrono::steady_clock::now();
+ auto elapsed=[&](){return chrono::duration<double>(chrono::steady_clock::now()-t0).count();};
+ vector<pair<int,int>> score;
+ const int end=int(blocks.size());
+ for(int bi=0;bi<end;bi++){
+  const auto&b=blocks[bi];if(!b.live)continue;
+  int miss=0;
+  for(auto z:b.deps)for(int a=z.lo;a<z.hi;a++)if(!bit(proven,z.row,a))miss++;
+  if(miss)score.emplace_back(-miss,bi);
+ }
+ sort(score.begin(),score.end());
+ long long tried=0,success=0,rewired=0;
+ long long oldproved=proved_atoms,oldpending=pending.size();
+ proved_only=true;
+ for(auto [negative,bi]:score){
+  if(tried>=quota||elapsed()>=cap)break;
+  if(!blocks[bi].live)continue;
+  bool missing=false;
+  for(auto z:blocks[bi].deps){for(int a=z.lo;a<z.hi;a++)if(!bit(proven,z.row,a)){missing=true;break;}if(missing)break;}
+  if(!missing)continue;
+  int row=blocks[bi].row;Row target=blocks[bi].target;tried++;
+  if(!prove_raw(row,target))continue;
+  // The captured proof was checked in the old live mask. Replacing the
+  // owner of these same target atoms preserves that mask.
+  blocks[bi].live=false;
+  for(auto [l,h]:target)for(int a=l;a<h;a++){
+   check(bit(proven,row,a),"reroute ownership");
+   clearbit(proven,row,a);proved_atoms--;rewired++;
+  }
+  Row().swap(blocks[bi].target);vector<Capture>().swap(blocks[bi].deps);
+  register_block(row,target);success++;
+ }
+ proved_only=false;
+ check(proved_atoms==oldproved,"reroute changed proved mask");
+ collect(roots);
+ cout<<"REROUTE tries "<<tried<<" success "<<success<<" atoms "<<rewired
+     <<" pending "<<oldpending<<" -> "<<pending.size()<<" seconds "<<elapsed()<<endl;
+}
+
+// Extract any already closed root suffix, without requiring unrelated demands.
+// Each requested atom must already be proven and every live block's entire
+// donor list is transitively requested. The resulting table is separately replayed.
+bool extract(const vector<pair<int,int>>& roots,const string& path) {
+ Mask reached(wanted.size(),0);
+ vector<unsigned char> seen(blocks.size()),inq(table.size());
+ deque<int> todo;bool all=true;
+ auto request=[&](int r,int a,int b){
+   bool changed=false;
+   for(int i=a;i<b;i++){
+    if(!bit(proven,r,i)||!present(table[r],i)){all=false;return;}
+    if(!bit(reached,r,i)){setbit(reached,r,i);changed=true;}
+   }
+   if(changed&&!inq[r]){inq[r]=1;todo.push_back(r);}
+ };
+ for(auto [r,a]:roots)request(r,a,a+1);
+ while(all&&!todo.empty()){
+  int r=todo.front();todo.pop_front();inq[r]=0;
+  for(int bi:owned[r]){
+   auto &b=blocks[bi];
+   if(!b.live||seen[bi]||b.row!=r)continue;
+   bool used=false;
+   for(auto [l,h]:b.target)for(int a=l;a<h;a++)if(bit(reached,r,a))used=true;
+   if(!used)continue;
+   seen[bi]=1;
+   for(auto [l,h]:b.target)request(r,l,h);
+   for(auto z:b.deps)request(z.row,z.lo,z.hi);
+   if(!all)return false;
+  }
+ }
+ if(!all)return false;
+ ofstream out(path);long long atoms=0;
+ for(int id=0;id<int(table.size());id++){
+  for(auto [l,h]:bits_row(reached,id)){out<<l<<" "<<h<<" ";atoms+=h-l;}
+  out<<"\n";
+ }
+ check(bool(out),"partial write");
+ cout<<"PARTIAL CLOSED root "<<roots.front().first<<" "<<roots.front().second<<" "
+     <<roots.back().second+1<<" atoms "<<atoms<<endl;
+ return true;
+}
+void partial(const vector<pair<int,int>>& roots,const string& output) {
+ for(size_t k=0;k<roots.size();k++){
+  vector<pair<int,int>> suffix(roots.begin()+k,roots.end());
+  if(extract(suffix,output+".partial.rows")){
+    ofstream f(output+".partial.meta");
+    f<<suffix.front().first<<" "<<suffix.front().second<<" "<<suffix.back().second+1<<"\n";
+    break;
+  }
+ }
+}
+
+// A live-block checkpoint is *exploratory state*, not proof evidence.
+// Resume reconstructs reverse indices and root reachability, and later
+// accepts a result only via independent fixed-table replay.
+void save_checkpoint(const char* path) {
+ if(!path||!*path)return;
+ string tmp=string(path)+".tmp";
+ ofstream out(tmp,ios::binary);check(bool(out),"checkpoint open");
+ auto put=[&](uint32_t v){out.write(reinterpret_cast<const char*>(&v),4);};
+ put(0x48475a31);put(N);put(W);put(D);put(S);put(depth);
+ uint32_t live=0;for(auto&b:blocks)if(b.live)live++;put(live);
+ for(auto &b:blocks)if(b.live){
+  put(b.row);put(b.target.size());put(b.deps.size());
+  for(auto [l,h]:b.target){put(l);put(h);}
+  for(auto z:b.deps){put(z.row);put(z.lo);put(z.hi);}
+ }
+ out.close();check(bool(out),"checkpoint write");
+ check(rename(tmp.c_str(),path)==0,"checkpoint rename");
+ cout<<"CHECKPOINT "<<live<<" live blocks"<<endl;
+}
+void restore_checkpoint(const char* path,const vector<pair<int,int>>& roots) {
+ if(!path||!*path)return;
+ ifstream in(path,ios::binary);check(bool(in),"checkpoint read");
+ auto get=[&](){uint32_t v;in.read(reinterpret_cast<char*>(&v),4);check(bool(in),"checkpoint truncation");return v;};
+ check(get()==0x48475a31&&get()==uint32_t(N)&&get()==uint32_t(W)&&get()==uint32_t(D)&&get()==uint32_t(S)&&get()==uint32_t(depth),"checkpoint binding");
+ uint32_t count=get(),accepted=0;check(uint64_t(count)<=uint64_t(table.size())*D,"checkpoint count");
+ for(uint32_t k=0;k<count;k++){
+  int row=get(),nt=get(),nd=get();
+  check(0<=row&&row<int(table.size())&&1<=nt&&nt<=D&&0<=nd&&nd<=1000000,"checkpoint block");
+  Row target;vector<Capture> deps;bool valid=true;
+  for(int j=0;j<nt;j++){
+   int l=get(),h=get();check(0<=l&&l<h&&h<=D&&(target.empty()||target.back().b<l),"checkpoint target");
+   target.push_back({l,h});
+   for(int a=l;a<h;a++)if(!present(table[row],a)||bit(proven,row,a))valid=false;
+  }
+  for(int j=0;j<nd;j++){
+   int r=get(),l=get(),h=get();
+   check(0<=r&&r<int(table.size())&&0<=l&&l<h&&h<=D,"checkpoint donor");
+   deps.push_back({r,l,h});
+   for(int a=l;a<h;a++)if(!present(table[r],a))valid=false;
+  }
+  if(!valid)continue;
+  for(auto [l,h]:target)for(int a=l;a<h;a++)setbit(wanted,row,a);
+  used_rows=move(deps);register_block(row,target);accepted++;
+ }
+ check(in.peek()==EOF,"checkpoint trailing data");
+ collect(roots);
+ cout<<"RESTORE "<<accepted<<"/"<<count<<" live blocks, "<<proved_atoms<<" retained atoms"<<endl;
+}
+int main(int argc,char**argv)try{
+ check(argc==7||argc==8,"chart rows S depth seconds output [previous-deletions]");
+ S=stoi(argv[3]);depth=stoi(argv[4]);double seconds=stod(argv[5]);
+ load(argv[1],argv[2]);load_shape_mask();
+ if(argc==8){ifstream f(argv[7]);check(bool(f),"resume deletions");int r,u;long long n=0;
+  while(f>>r>>u){check(0<=r&&r<int(table.size())&&0<=u&&u<D,"resume atom");if(present(table[r],u)){remove_atom(r,u);n++;}}
+  check(f.eof(),"resume format");cout<<"resumed "<<n<<" deleted atoms"<<endl;}
+ load_preferred(getenv("HAZEL_PREFERRED"));
+ stride=(D+63)/64;wanted.resize(table.size()*stride);proven.resize(wanted.size());
+ queued.resize(table.size());reverse_deps.resize(table.size());owned.resize(table.size());
+ tiered=getenv("HAZEL_TIERED")!=nullptr;
+ frontier_tier=getenv("HAZEL_NO_FRONTIER_TIER")==nullptr;
+ if(tiered)proved_view.resize(table.size());
+ vector<pair<int,int>> roots;int row,a,b;
+ while(cin>>row>>a>>b){check(0<=row&&row<int(table.size())&&0<=a&&a<b&&b<=D,"root");
+ for(int i=a;i<b;i++)roots.push_back({row,i});}
+ check(!roots.empty(),"root empty");
+ for(size_t z=1;z<roots.size();z++)check(roots[z].first==roots[0].first&&roots[z].second==roots[z-1].second+1,"single ascending root band");
+ int missing=-1;for(auto [r,a]:roots)if(!present(table[r],a))missing=max(missing,a);
+ if(missing>=0){roots.erase(remove_if(roots.begin(),roots.end(),[&](auto z){return z.second<=missing;}),roots.end());cout<<"resume drops root prefix through "<<missing<<endl;}
+ if(roots.empty())return 2;
+ for(auto [r,a]:roots){setbit(wanted,r,a);enqueue(r);}
+ tree.resize(N);for(int i=0;i<N;i++)make_tree(i);capture=true;
+ restore_checkpoint(getenv("HAZEL_RESTART"),roots);
+ if(getenv("HAZEL_REROUTE"))reroute(roots,120,20000);
+ auto start=chrono::steady_clock::now();auto elapsed=[&](){return chrono::duration<double>(chrono::steady_clock::now()-start).count();};
+ ofstream log(string(argv[6])+".deletions");check(bool(log),"deletion log");
+ long long pops=0;
+ while(!pending.empty()&&elapsed()<seconds){
+  // Fair dependency-priority scheduling: alternate strict FIFO
+  // with choosing a more widely shared dependency among the next
+  // at most 48 rows. Reverse-list size is a cheap priority heuristic;
+  // stale edges may affect order but not any geometric test.
+  int id=pending.front();
+  if(getenv("HAZEL_PRIORITY") && (pops&1) && pending.size()>1){
+   auto best=pending.begin();size_t score=reverse_deps[*best].size();
+   for(auto q=pending.begin();q!=pending.end()&&q-pending.begin()<48;q++){
+    size_t z=reverse_deps[*q].size();if(z>score){score=z;best=q;}
+   }
+   id=*best;pending.erase(best);
+  }else pending.pop_front();
+  queued[id]=0;
+  Row need=bits_row(wanted,id,true);if(need.empty())continue;pops++;
+  bool root_removed=false;int removed_root=-1;
+  function<void(Row)> repair=[&](Row ask){
+   if(root_removed)return;
+   Row current;vector<int> atoms;
+   for(auto [l,h]:ask)for(int i=l;i<h;i++)
+    if(present(table[id],i)&&!bit(proven,id,i)){
+     atoms.push_back(i);
+     if(!current.empty()&&current.back().b==i)current.back().b++;
+     else current.push_back({i,i+1});}
+   if(atoms.empty())return;
+   if(prove(id,current)){register_block(id,current);return;}
+   if(atoms.size()==1){
+    int i=atoms[0];remove_atom(id,i);invalidate(id,i);removed++;log<<id<<" "<<i<<"\n";log.flush();
+    for(auto [r,u]:roots)if(r==id&&u==i){root_removed=true;removed_root=i;}
+    return;
+   }
+   Row halves[2];auto append=[](Row& v,int i){
+    if(!v.empty()&&v.back().b==i)v.back().b++;else v.push_back({i,i+1});};
+   for(int i:atoms){
+    bool suspect=any_of(failure_need.begin(),failure_need.end(),[&](Range r){
+     return r.lo<(i+1)*Q&&i*Q<r.hi;});
+    append(halves[!suspect],i);
+   }
+   if(halves[0].empty()||halves[1].empty()){
+    halves[0].clear();halves[1].clear();
+    for(size_t k=0;k<atoms.size();k++)append(halves[k>=atoms.size()/2],atoms[k]);
+   }else hint_splits++;
+   repair(halves[0]);repair(halves[1]);
+  };
+  repair(need);
+  if(root_removed){
+   cout<<"root atom removed "<<id<<" "<<removed_root<<" pops "<<pops<<" checks "<<checks<<" hints "<<hint_splits<<" pref "<<preferred_success<<"/"<<preferred_tries<<" elapsed "<<elapsed()<<endl;
+   roots.erase(remove_if(roots.begin(),roots.end(),[&](pair<int,int> r){return r.first==id&&r.second<=removed_root;}),roots.end());
+   if(roots.empty())return 2;
+   collect(roots);continue;
+  }
+  if(pops%65536==0){
+   collect(roots);
+   if(getenv("HAZEL_REROUTE"))reroute(roots,60,10000);
+  }
+  if(pops%262144==0)partial(roots,argv[6]);
+  if(pops%65536==0)save_checkpoint(getenv("HAZEL_CHECKPOINT"));
+  if(pops%4096==0)cout<<"pops "<<pops<<" checks "<<checks<<" removed "<<removed<<" active atoms "<<proved_atoms<<" pending "<<pending.size()<<" blocks "<<blocks.size()<<" invalidations "<<invalidations<<" hints "<<hint_splits<<" pref "<<preferred_success<<"/"<<preferred_tries<<" elapsed "<<elapsed()<<endl;
+ }
+ log.flush();
+ collect(roots);
+ if(!pending.empty()){partial(roots,argv[6]);save_checkpoint(getenv("HAZEL_CHECKPOINT"));cout<<"CAPPED pops "<<pops<<" checks "<<checks<<" removed "<<removed<<" active atoms "<<proved_atoms<<" pending "<<pending.size()<<" blocks "<<blocks.size()<<" invalidations "<<invalidations<<" hints "<<hint_splits<<" pref "<<preferred_success<<"/"<<preferred_tries<<" elapsed "<<elapsed()<<endl;return 2;}
+ for(int i=0;i<int(table.size());i++)for(int a=0;a<D;a++)if(bit(wanted,i,a)&&present(table[i],a))check(bit(proven,i,a),"unproved final atom");
+ // Final check of each retained dependency, prior to whole-table replay.
+ for(auto &b:blocks)if(b.live)for(auto z:b.deps)for(int a=z.lo;a<z.hi;a++)check(bit(proven,z.row,a)&&present(table[z.row],a),"unproved final donor");
+ ofstream out(argv[6]);for(int id=0;id<int(table.size());id++){for(auto [l,h]:bits_row(proven,id))out<<l<<" "<<h<<" ";out<<"\n";}
+ check(bool(out),"write");
+ save_checkpoint(getenv("HAZEL_CHECKPOINT"));
+ cout<<"ROOT RUN "<<roots.front().first<<" "<<roots.front().second<<" "<<roots.back().second+1<<endl;
+ cout<<"CLOSED atoms "<<proved_atoms<<" pops "<<pops<<" checks "<<checks<<" removed "<<removed<<" blocks "<<blocks.size()<<" invalidations "<<invalidations<<" hints "<<hint_splits<<" pref "<<preferred_success<<"/"<<preferred_tries<<" elapsed "<<elapsed()<<endl;
+ return 0;
+}catch(exception&e){cerr<<e.what()<<endl;return 1;}

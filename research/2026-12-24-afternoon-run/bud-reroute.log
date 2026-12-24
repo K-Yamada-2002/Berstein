@@ -1,0 +1,10 @@
+resumed 0 deleted atoms
+GC pruned 0 blocks, 0 atoms; remain 4721 pending 1172
+RESTORE 261/261 live blocks, 4721 retained atoms
+GC pruned 0 blocks, 0 atoms; remain 4721 pending 1168
+REROUTE tries 202 success 4 atoms 35 pending 1172 -> 1168 seconds 0.687888
+pops 4096 checks 4298 removed 0 active atoms 72618 pending 1801 blocks 4361 invalidations 0 hints 0 pref 0/0 elapsed 0.87856
+GC pruned 0 blocks, 0 atoms; remain 89848 pending 0
+CHECKPOINT 7099 live blocks
+ROOT RUN 1593 2 3
+CLOSED atoms 89848 pops 6838 checks 7040 removed 0 blocks 7103 invalidations 0 hints 0 pref 0/0 elapsed 1.09417

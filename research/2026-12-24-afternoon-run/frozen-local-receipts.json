@@ -1,0 +1,35 @@
+{
+  "residual-16-10.txt": {
+    "sha256": "5304492344d639191f08cc0b68ba793577d9d28d5a4897676f33dfa210b56cc8",
+    "rows": 5031,
+    "pass": 532
+  },
+  "residual-16-9.txt": {
+    "sha256": "aa1b6d87364362eed367f5346505258b8b669c07a689fea8b14ab6f64dc8e392",
+    "rows": 5031,
+    "pass": 397
+  },
+  "residual-32-8.txt": {
+    "sha256": "74d707182434bf4a894057b3899b86f83a8822528fb7e603671f42d7af2aa80f",
+    "rows": 5031,
+    "pass": 48
+  },
+  "residual-32-9.txt": {
+    "sha256": "a457f8db3ee556076eaa35035a7c74472a6323ade95d9eaf7eec1170dffddc4a",
+    "rows": 5031,
+    "pass": 446
+  },
+  "residual-64-8.txt": {
+    "sha256": "e3a5e74c906bedc319be3d92866f584672ff57d192ce42b0586bfeaa1476dafa",
+    "rows": 5031,
+    "pass": 73
+  },
+  "remaining-original.flags": {
+    "sha256": "b0611e71ff841787c21d3a4ccadcee837c63d8313d57a1382dc9edd3e8f4f52e",
+    "rows": 5553
+  },
+  "remaining-wanted.flags": {
+    "sha256": "b0611e71ff841787c21d3a4ccadcee837c63d8313d57a1382dc9edd3e8f4f52e",
+    "rows": 5553
+  }
+}

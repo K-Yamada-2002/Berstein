@@ -1,0 +1,20 @@
+Thu Dec 24 06:39:06 UTC 2026
+resumed 18387310 deleted atoms
+GC pruned 0 blocks, 0 atoms; remain 0 pending 1
+REROUTE tries 0 success 0 atoms 0 pending 1 -> 1 seconds 0.278712
+pops 4096 checks 6306 removed 1199 active atoms 91341 pending 6531 blocks 4002 invalidations 1042 hints 998 pref 0/0 elapsed 33.4102
+pops 8192 checks 12862 removed 2525 active atoms 182663 pending 10925 blocks 8002 invalidations 2487 hints 2100 pref 0/0 elapsed 73.0252
+pops 12288 checks 19598 removed 3990 active atoms 250818 pending 14676 blocks 11953 invalidations 4099 hints 3273 pref 0/0 elapsed 109.304
+pops 16384 checks 26624 removed 5612 active atoms 321458 pending 17928 blocks 15892 invalidations 5862 hints 4557 pref 0/0 elapsed 147.056
+pops 20480 checks 33440 removed 7112 active atoms 415059 pending 20901 blocks 19848 invalidations 7440 hints 5744 pref 0/0 elapsed 189.8
+pops 24576 checks 40408 removed 8696 active atoms 483512 pending 23506 blocks 23796 invalidations 9380 hints 6995 pref 0/0 elapsed 229.399
+pops 28672 checks 47446 removed 10327 active atoms 537242 pending 25813 blocks 27732 invalidations 11449 hints 8260 pref 0/0 elapsed 268.671
+pops 32768 checks 54450 removed 11911 active atoms 626641 pending 27864 blocks 31698 invalidations 13362 hints 9524 pref 0/0 elapsed 308.809
+pops 36864 checks 61666 removed 13599 active atoms 640138 pending 30566 blocks 35666 invalidations 15719 hints 10878 pref 0/0 elapsed 349.113
+pops 40960 checks 68790 removed 15228 active atoms 718124 pending 32885 blocks 39647 invalidations 17988 hints 12182 pref 0/0 elapsed 396.974
+pops 45056 checks 75964 removed 16913 active atoms 805017 pending 34755 blocks 43597 invalidations 19968 hints 13496 pref 0/0 elapsed 439.164
+GC pruned 2065 blocks, 21347 atoms; remain 851765 pending 29142
+CHECKPOINT 23142 live blocks
+CAPPED pops 48145 checks 81411 removed 18191 active atoms 851765 pending 29142 blocks 46587 invalidations 21380 hints 14511 pref 0/0 elapsed 481.198
+rc=2
+Thu Dec 24 06:47:15 UTC 2026
