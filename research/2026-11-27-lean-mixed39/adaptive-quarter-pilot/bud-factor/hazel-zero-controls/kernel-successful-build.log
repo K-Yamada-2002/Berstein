@@ -1,0 +1,420 @@
+Lean (version 4.32.1, x86_64-unknown-linux-gnu, commit f054605aea4b840552cca2e725580bffd1e1b704, Release)
+hazel-chart: OK
+hazel-rows: OK
+hazel-guard-manifest.txt: OK
+compile HallRay/Basic
+compile HallRay/ContinuedFraction/Basic
+compile Berstein/IntervalArithmetic
+compile Berstein/FractionalLinear
+compile Berstein/Markov
+compile Berstein/CFInvariant
+compile HallRay/ContinuedFraction/Mobius
+compile Berstein/CylinderBound
+compile Berstein/CFPrefixBounds
+compile UnrestrictedTail
+'Berstein.UnrestrictedTail.checkBox_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.UnrestrictedTail.r7_example_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.UnrestrictedTail.r7_example_rejects_too_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.UnrestrictedTail.twoObservedWindows_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.UnrestrictedTail.observedWindow_release_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.UnrestrictedTail.r7_crossing_exceeds_old' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile FiniteGuardTree
+'Berstein.GuardTree.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.GuardCases.crossMarkArtificialCapRejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.GuardCases.replay_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.GuardCases.impossible_near_false' depends on axioms: [propext, Quot.sound]
+'Berstein.GuardCases.near_of_stream_window' depends on axioms: [propext, Quot.sound]
+'Berstein.GuardCases.all_noncentral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.GuardCases.near_replay_on_stream' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.GuardCases.r7_bulk_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.GuardCases.r7_m4_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+41 accepted cases; truncated and extra input rejected
+41 accepted cases; truncated and extra input rejected
+compile GuardPad20
+'Berstein.Pad20.legal_row' depends on axioms: [propext, Quot.sound]
+'Berstein.Pad20.r7_pads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.Pad20.w13_pads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.Pad20.w13_mutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.Pad20.one_side_of_longest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.Pad20.r7_one_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.Pad20.w13_one_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.Pad20.r7_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.Pad20.w13_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile GuardSplice20
+'Berstein.Splice20.oneSidedHeight_le_of_receipt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.Splice20.limsup_of_guard_receipts' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile GuardSpliceRealization20
+'Berstein.Splice20.splice_matches_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.Splice20.splice_matches_near_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.Splice20.legal_away' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.Splice20.splice_realizes_from_rooted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.Splice20.perron_of_rooted' depends on axioms: [propext, Classical.choice, Quot.sound]
+true
+true
+'Berstein.Splice20.receipts_of_totalReplay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.Splice20.r7_perron_of_rooted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.Splice20.w13_perron_of_rooted' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile PerronArithmetic
+'Berstein.Perron.coeffs_coprime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.Perron.normalized_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile PerronClassical
+'Berstein.Perron.real_convergent_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.Perron.perron_classical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.Perron.perron_gt_two_subset_classical' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile AdaptiveBudGuardRooted
+compile GuardSpliceParam
+'Berstein.SpliceParam.splice_matches_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.SpliceParam.splice_matches_near_mark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.SpliceParam.legal_away' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.SpliceParam.splice_realizes_from_rooted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.SpliceParam.perron_of_rooted' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile HazelPadPilot
+HazelPadPilot.lean:69:4: warning: 'change _ ∈ cs' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Berstein.HazelPad.checked_pads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelPad.checked_pad_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelPad.context_longest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelPad.seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile HazelGuardSpan
+'Berstein.HazelGuardSpan.Entry.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelGuardSpan.chain_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelGuardSpan.guarded_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile ExactTailChart
+'Berstein.ExactTailChart.Quad.sqrtBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.ExactTailChart.Quad.encl_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.ExactTailChart.Quad.step_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.ExactTailChart.infinite_path_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile ExactTailChartSemantics
+'Berstein.ExactTailChart.chart_extrema_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.ExactTailChart.paths_avoid_bans' depends on axioms: [propext, Quot.sound]
+compile ExactTailChartShape
+'Berstein.ExactTailChart.shape_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.ExactTailChart.restriction_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile HazelChart
+'Berstein.HazelChart.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile HazelChartSemantics
+'Berstein.HazelChart.checked_shapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelChart.checked_language' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelChart.actual_extrema' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelChart.actual_language' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelChart.bad_endpoint_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelChart.bad_choice_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelChart.bad_edge_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelChart.bad_shape_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile AdaptiveWidthGeometry
+AdaptiveWidthGeometry.lean:20:35: warning: Variable name `ha` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+AdaptiveWidthGeometry.lean:29:39: warning: Variable name `ha` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+AdaptiveWidthGeometry.lean:54:24: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+AdaptiveWidthGeometry.lean:54:50: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+AdaptiveWidthGeometry.lean:251:53: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+AdaptiveWidthGeometry.lean:252:55: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Berstein.AdaptiveWidthGeometry.normalized_mobius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveWidthGeometry.coord_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveWidthGeometry.imageBox_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveWidthGeometry.width_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveWidthGeometry.factor_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveWidthGeometry.coord_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveWidthGeometry.coord_shape_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveWidthGeometry.coord_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveWidthGeometry.width_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile AdaptiveWidthProjection
+'Berstein.AdaptiveWidth.inward_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile AdaptiveBudPacket
+'Berstein.AdaptiveBudPacket.fourDonorsChecked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudPacket.chainChecked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudPacket.brokenDonorRejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile AdaptiveBudSound
+'Berstein.AdaptiveBudPacket.axis_meaning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudPacket.actual_child_encl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudPacket.axes_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudPacket.rootBandCovered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudPacket.bud1593_geometric_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudPacket.actual_donor_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudPacket.check_facts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudPacket.checked_donor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudPacket.donor_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudPacket.ratio_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudPacket.ends_encl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudPacket.coord_encl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudPacket.width_encl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudPacket.image_encl' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile AdaptiveBudExtrema
+AdaptiveBudExtrema.lean:71:56: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Berstein.AdaptiveBudPacket.bud1593_exact_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudPacket.actual_hulls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudPacket.exact_data_enclosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile AdaptiveBudShape
+'Berstein.AdaptiveBudPacket.all_shapes_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudPacket.shape_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudPacket.shape_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile AdaptiveBudBellman
+'Berstein.AdaptiveBudPacket.step_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudPacket.edge_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile AdaptiveBudTailSemantics
+AdaptiveBudTailSemantics.lean:26:5: warning: Variable name `hi` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Berstein.AdaptiveBudPacket.chart_extrema_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudPacket.infinite_path_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile AdaptiveBudLanguage
+'Berstein.AdaptiveBudPacket.paths_avoid_bans' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile AdaptiveBudRoot
+'Berstein.AdaptiveBudPacket.bud_root_one_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudPacket.root_height_param' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudPacket.root_shapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudPacket.root_ratio_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudPacket.root_height_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile AdaptiveBudTransfer
+AdaptiveBudTransfer.lean:64:28: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+AdaptiveBudTransfer.lean:77:28: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+AdaptiveBudTransfer.lean:165:41: warning: Variable name `hd` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+AdaptiveBudTransfer.lean:166:5: warning: Variable name `hc` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Berstein.AdaptiveBudPacket.bud_root_lands_in_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudPacket.row_check_semantic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudPacket.checked_bin_landing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudPacket.actual_donor_width_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudPacket.bud_root_child_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudPacket.inverse_child_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudPacket.child_mix_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudPacket.mix_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudPacket.mix_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile AdaptiveBudLandingShape
+'Berstein.AdaptiveBudPacket.legal_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudPacket.actual_root_landing_shapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile AdaptiveBudExactAnchors
+AdaptiveBudExactAnchors.lean:46:32: warning: This simp argument is unused:
+  Int.natCast_nonneg
+
+Hint: Omit it from the simp argument list.
+  simp only [Int.toNat_natCast, I̵n̵t̵.̵n̵a̵t̵C̵a̵s̵t̵_̵n̵o̵n̵n̵e̵g̵,̵ ̵not_lt, if_false] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+AdaptiveBudExactAnchors.lean:46:52: warning: This simp argument is unused:
+  not_lt
+
+Hint: Omit it from the simp argument list.
+  simp only [Int.toNat_natCast, Int.natCast_nonneg, n̵o̵t̵_̵l̵t̵,̵ ̵if_false] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+AdaptiveBudExactAnchors.lean:46:60: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [Int.toNat_natCast, Int.natCast_nonneg, not_lt,̵ ̵i̵f̵_̵f̵a̵l̵s̵e̵] at hh
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Berstein.AdaptiveBudPacket.restricted_greedy_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile AdaptiveBudCoverTree
+AdaptiveBudCoverTree.lean:30:8: warning: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+'Berstein.AdaptiveBudCoverTree.eraseOne_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudCoverTree.residual_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudCoverTree.splitBox_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveBudCoverTree.check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile HazelEntryGeometry
+'Berstein.HazelEntryGeometry.entry_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelEntryGeometry.entry_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelEntryGeometry.geometry_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile HazelEntryReplay
+'Berstein.HazelEntryGeometry.span_from_closure' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile WidthBernstein
+WidthBernstein.lean:35:5: warning: Variable name `hm` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+WidthBernstein.lean:35:18: warning: Variable name `hM` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+WidthBernstein.lean:98:33: warning: Variable name `hvM` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Berstein.WidthBernstein.ratio_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.WidthBernstein.width_bernstein' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile HazelWordGeometry
+HazelWordGeometry.lean:377:28: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+HazelWordGeometry.lean:390:28: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Berstein.AdaptiveHazelPacket.inverse_child_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveHazelPacket.legal_word_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveHazelPacket.legal_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveHazelPacket.restricted_greedy_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveHazelPacket.donor_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile HazelZeroGrowthPilot
+'Berstein.HazelZeroGrowthPilot.zero_pair_decreases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelZeroGrowthPilot.weighted_growth' depends on axioms: [propext, Quot.sound]
+'Berstein.HazelZeroGrowthPilot.total_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile HazelTraceCheck
+'Berstein.AdaptiveHazelTraceCheck.checkDonor_noop_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile HazelTraceSound
+'Berstein.AdaptiveHazelTraceCheck.checkAll_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveHazelTraceCheck.validRows_sound' depends on axioms: [propext, Quot.sound]
+'Berstein.AdaptiveHazelTraceCheck.accepted_row_successor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveHazelTraceCheck.trace_tree_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveHazelTraceCheck.table_check_semantic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveHazelTraceCheck.checkDonor_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveHazelTraceCheck.extremeFlag_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveHazelTraceCheck.axisAt_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveHazelTraceCheck.tight_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile HazelCanonicalLanding
+HazelCanonicalLanding.lean:24:25: warning: This simp argument is unused:
+  Int.toNat_natCast
+
+Hint: Omit it from the simp argument list.
+  simp only [̵h̵,̵i̵f̵_̵t̵r̵u̵e̵,̵I̵n̵t̵.̵t̵o̵N̵a̵t̵_̵n̵a̵t̵C̵a̵s̵t̵]̵[̲h̲,̲ ̲i̲f̲_̲t̲r̲u̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+HazelCanonicalLanding.lean:26:26: warning: This simp argument is unused:
+  Int.toNat_natCast
+
+Hint: Omit it from the simp argument list.
+  simp only [̵h̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵I̵n̵t̵.̵t̵o̵N̵a̵t̵_̵n̵a̵t̵C̵a̵s̵t̵]̵[̲h̲,̲ ̲i̲f̲_̲f̲a̲l̲s̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Berstein.AdaptiveHazelTraceCheck.next_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveHazelTraceCheck.infinite_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveHazelTraceCheck.rowId_structure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveHazelTraceCheck.child_canonical_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile HazelBalancedGrowth
+'Berstein.AdaptiveHazelTraceCheck.widthOf_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveHazelTraceCheck.balanced_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile HazelPhysicalWords
+HazelPhysicalWords.lean:63:38: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+HazelPhysicalWords.lean:81:38: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Berstein.AdaptiveHazelTraceCheck.normalized_width_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveHazelTraceCheck.word_width_update' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveHazelTraceCheck.mat_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveHazelTraceCheck.normalized_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile HazelPhysicalGrowth
+HazelPhysicalGrowth.lean:114:30: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+HazelPhysicalGrowth.lean:114:30: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Berstein.AdaptiveHazelTraceCheck.physical_grow_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveHazelTraceCheck.physical_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile HazelOrientation
+'Berstein.AdaptiveHazelTraceCheck.orientation_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile HazelHeightInvariant
+HazelHeightInvariant.lean:60:30: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+HazelHeightInvariant.lean:63:30: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+HazelHeightInvariant.lean:60:30: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+HazelHeightInvariant.lean:63:30: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+HazelHeightInvariant.lean:83:13: warning: This simp argument is unused:
+  ho
+
+Hint: Omit it from the simp argument list.
+  simp [he,̵h̵o̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+HazelHeightInvariant.lean:88:10: warning: This simp argument is unused:
+  he
+
+Hint: Omit it from the simp argument list.
+  simp [he̵,̵h̵o]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+HazelHeightInvariant.lean:97:10: warning: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  simp [h,̵h̵l, ̲hr, ̲Bool.xor]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+HazelHeightInvariant.lean:104:29: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Berstein.AdaptiveHazelTraceCheck.physical_step_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile HazelInfiniteWords
+'Berstein.AdaptiveHazelTraceCheck.aligned_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveHazelTraceCheck.GrowingWord.approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile HazelLanguageConcat
+'Berstein.AdaptiveHazelTraceCheck.accumulated_legal_from' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveHazelTraceCheck.GrowingWord.no_banned_stream' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berstein.AdaptiveHazelTraceCheck.legal_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveHazelTraceCheck.legal_no_ban_subword' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile HazelSumRealization
+HazelSumRealization.lean:126:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+HazelSumRealization.lean:141:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Berstein.AdaptiveHazelTraceCheck.sum_realized_from_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile HazelComplete
+HazelComplete.lean:58:4: warning: 'change Contains (cut ((e.row % 419 : Int) - 419), cut ((e.row % 419 : Int) - 419 + 1)) _' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+HazelComplete.lean:80:19: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Berstein.HazelComplete.closure_premise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelComplete.hazel_span_spectra' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile HazelCachedCheck
+'Berstein.AdaptiveHazelTraceCheck.checkCachedDonor_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveHazelTraceCheck.checkCachedTree_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+compile HazelStreamReplay
+'Berstein.AdaptiveHazelTraceCheck.checked_rows_to_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveHazelTraceCheck.checked_nonempty_to_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveHazelTraceCheck.hazel_span_from_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveHazelTraceCheck.partition_to_all' depends on axioms: [propext, Classical.choice, Quot.sound]

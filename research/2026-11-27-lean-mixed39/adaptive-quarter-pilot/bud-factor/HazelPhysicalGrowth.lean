@@ -1,10 +1,12 @@
 import HazelPhysicalWords
+import HazelZeroGrowthPilot
 
 namespace Berstein.AdaptiveHazelTraceCheck
 open Berstein.AdaptiveHazelPacket
 open Berstein.AdaptiveBudCoverTree
 open Berstein.AdaptiveWidthGeometry
 open Filter
+open Berstein.HazelZeroGrowthPilot
 
 structure PairWords where
   left : List Nat
@@ -34,6 +36,17 @@ theorem widthOf_pos {w : List Nat} {i : Nat} (hw : goodDigits w) (hi : i < 42) :
     0 < widthOf w i :=
   (show 0 < (1/100:ℝ)/16^w.length by positivity).trans_le (widthOf_bounds hw hi).1
 
+/-- The number of arms that still admit an empty-word restriction.
+Canonical swapping preserves this rank. -/
+def nodeRank (rows : Array (List (Nat × Nat))) (n : Node) : Nat :=
+  potential (canonicalRow rows n.id).i + potential (canonicalRow rows n.id).j
+
+theorem nodeRank_le (rows : Array (List (Nat × Nat))) (n : Node) :
+    nodeRank rows n ≤ 2 :=
+  Nat.add_le_add (potential_le _) (potential_le _)
+
+def totalLength (w : PairWords) : Nat := w.left.length+w.right.length
+
 def PairRel (rows : Array (List (Nat × Nat))) (n m : Node) (w v : PairWords) : Prop :=
   let row := canonicalRow rows n.id
   ∃ d : TraceDonor, ∃ q : ℝ, ∃ k : Int,
@@ -42,7 +55,7 @@ def PairRel (rows : Array (List (Nat × Nat))) (n m : Node) (w v : PairWords) : 
     let y := if row.sign then (1-t.2,1-t.1) else t
     d.i < 42 ∧ d.j < 42 ∧ -419 ≤ k ∧ k < 419 ∧
     legal row.i d.left d.i = true ∧ legal row.j d.right d.j = true ∧
-    0 < d.left.length+d.right.length ∧
+    (0 < d.left.length+d.right.length ∨ d.i ≠ row.i ∨ d.j ≠ row.j) ∧
     m.id = childId row d k ∧
     m.a = nextShapeL d n.a n.b k ∧ m.b = nextShapeR d n.a n.b k ∧
     m.ratio = (if k<0 then n.ratio*(t.2-t.1)/(l.2-l.1) else 1/(n.ratio*(t.2-t.1)/(l.2-l.1))) ∧
@@ -53,7 +66,8 @@ def PairRel (rows : Array (List (Nat × Nat))) (n m : Node) (w v : PairWords) : 
 theorem physical_grow_step {rows : Array (List (Nat × Nat))} {n m : Node} {w : PairWords}
     (hn : Admissible rows n) (h : Rel rows n m) (hw : PairInv rows n w) :
     ∃ v : PairWords, PairInv rows m v ∧ PairRel rows n m w v ∧
-      w.left.length+w.right.length+1 ≤ v.left.length+v.right.length := by
+      totalLength w ≤ totalLength v ∧
+      (totalLength w < totalLength v ∨ nodeRank rows m < nodeRank rows n) := by
   let row := canonicalRow rows n.id
   obtain ⟨ri,rj⟩ := canonical_states (rows := rows) hn.1
   obtain ⟨hl,hr,ha,hb,hRatio,hSign⟩ := hw
@@ -121,7 +135,26 @@ theorem physical_grow_step {rows : Array (List (Nat × Nat))} {n m : Node} {w : 
       rw [if_neg h,hratio'] at hmR
       simpa only [one_div,inv_div] using hmR
   · exact ⟨d,q,k,hdi,hdj,hk1,hk2,hL,hR,hgrow,hmID,hmA,hmB,hmR,hmX,hAffine,rfl⟩
-  · by_cases h : k<0 <;> by_cases hh : (w.left.length+w.right.length)%2=1 <;> simp [v,h,hh,wl,wr,List.length_append] <;> omega
+  · have hlen : totalLength v = totalLength w + d.left.length+d.right.length := by
+      by_cases h : k<0 <;> simp [totalLength,v,h,wl,wr] <;> omega
+    refine ⟨by omega,?_⟩
+    by_cases hg : 0 < d.left.length+d.right.length
+    · exact Or.inl (by omega)
+    · right
+      have hdl : d.left = [] := List.length_eq_zero_iff.mp (by omega)
+      have hdr : d.right = [] := List.length_eq_zero_iff.mp (by omega)
+      have hL' : legal row.i [] d.i = true := by simpa only [hdl] using hL
+      have hR' : legal row.j [] d.j = true := by simpa only [hdr] using hR
+      have H := zero_pair_decreases ri rj hL' hR' (hgrow.resolve_left hg)
+      unfold nodeRank
+      rw [hI,hJ]
+      change _ < potential row.i+potential row.j
+      by_cases h : k<0
+      · simpa only [h,if_true] using H
+      · simp only [h,if_false]
+        calc
+          potential d.j + potential d.i = potential d.i + potential d.j := Nat.add_comm _ _
+          _ < potential row.i + potential row.j := H
 
 theorem ratio_uniform {rows : Array (List (Nat × Nat))} {n : Node} (hn : Admissible rows n) :
     (1/12:ℝ) ≤ n.ratio ∧ n.ratio ≤ 1 := by
@@ -155,13 +188,13 @@ theorem physical_growth {rows : Array (List (Nat × Nat))}
   let f : (n : Nat) → {w : PairWords // PairInv rows (seq n) w} :=
     Nat.rec ⟨w0,h0⟩ next
   let w : Nat → PairWords := fun n => (f n).val
-  have htotal (n : Nat) : n ≤ (w n).left.length+(w n).right.length := by
-    induction n with
-    | zero => omega
-    | succ n ih =>
-      have h := (Classical.choose_spec (physical_grow_step (hseq n) (hstep n) (f n).property)).2.2
-      change (w n).left.length+(w n).right.length+1 ≤ (w (n+1)).left.length+(w (n+1)).right.length at h
-      omega
+  have hsteps (n : Nat) : totalLength (w n) ≤ totalLength (w (n+1)) ∧
+      (totalLength (w n) < totalLength (w (n+1)) ∨
+        nodeRank rows (seq (n+1)) < nodeRank rows (seq n)) :=
+    (Classical.choose_spec (physical_grow_step (hseq n) (hstep n) (f n).property)).2.2
+  have htotal : Tendsto (fun n => totalLength (w n)) atTop atTop :=
+    total_tendsto (fun n => totalLength (w n)) (fun n => nodeRank rows (seq n))
+      (fun n => nodeRank_le rows (seq n)) hsteps
   have H (n : Nat) : PairInv rows (seq n) (w n) := (f n).property
   have hi (n:Nat) := (canonical_states (rows := rows) (hseq n).1).1
   have hj (n:Nat) := (canonical_states (rows := rows) (hseq n).1).2

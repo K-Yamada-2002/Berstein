@@ -1,10 +1,9 @@
 import HazelWordGeometry
 
-/-! Preparatory lemma for the full release's zero-digit restriction
-moves. The current replay requires positive digit consumption at every
-step. The two numerically closed rows 12275 and 12276 need zero-digit
+/-! Potential lemma for the full release's zero-digit restriction moves.
+The two numerically closed rows 12275 and 12276 need zero-digit
 restrictions; this potential proof permits them without allowing a
-zero-growth infinite path. It is not yet wired into the full replay. -/
+zero-growth infinite path. -/
 namespace Berstein.HazelZeroGrowthPilot
 open Berstein.AdaptiveHazelPacket Filter
 

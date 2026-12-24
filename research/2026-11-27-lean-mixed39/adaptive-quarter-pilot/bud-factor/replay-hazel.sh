@@ -9,7 +9,7 @@ lean=$(realpath "$3")
 upstream=$(realpath "$4")
 out=$(realpath -m "$5")
 mode=${6:-selected}
-test "$mode" = selected || test "$mode" = second || test "$mode" = full
+test "$mode" = selected || test "$mode" = second || test "$mode" = full || test "$mode" = build
 test "$(git -C "$main" rev-parse HEAD)" = 3dc70f67542719cef9f9ceff07a284e932ac3c45
 test "$(git -C "$mathlib" rev-parse HEAD)" = 520045ab14e26149ee970e2e617ca04b09bde5d6
 "$lean" --version | grep 'commit f054605aea4b840552cca2e725580bffd1e1b704'
@@ -47,6 +47,7 @@ for mod in HallRay/Basic HallRay/ContinuedFraction/Basic Berstein/IntervalArithm
   echo "compile $mod"
   "$lean" -o "$mod.olean" "$mod.lean"
 done
+if test "$mode" = build; then exit 0; fi
 "$lean" --run HazelGuardSpanReplay.lean hazel-guard-manifest.txt
 python3 -B "$here/mutate-hazel-guard.py" hazel-guard-manifest.txt "$lean" HazelGuardSpanReplay.lean
 "$lean" --run HazelEntryReplayMain.lean hazel-guard-manifest.txt hazel-rows

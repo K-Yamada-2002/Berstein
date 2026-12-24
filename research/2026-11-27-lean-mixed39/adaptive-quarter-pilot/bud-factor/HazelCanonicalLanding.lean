@@ -119,7 +119,7 @@ def Rel (rows : Array (List (Nat × Nat))) (n m : Node) : Prop :=
     let y := if row.sign then (1-t.2,1-t.1) else t
     d.i < 42 ∧ d.j < 42 ∧ -419 ≤ k ∧ k < 419 ∧
     legal row.i d.left d.i = true ∧ legal row.j d.right d.j = true ∧
-    0 < d.left.length+d.right.length ∧
+    (0 < d.left.length+d.right.length ∨ d.i ≠ row.i ∨ d.j ≠ row.j) ∧
     m.id = childId row d k ∧
     m.a = nextShapeL d n.a n.b k ∧ m.b = nextShapeR d n.a n.b k ∧
     m.ratio = (if k<0 then n.ratio*(t.2-t.1)/(l.2-l.1) else 1/(n.ratio*(t.2-t.1)/(l.2-l.1))) ∧
@@ -155,7 +155,8 @@ theorem next_admissible {rows : Array (List (Nat × Nat))} {certs : Array (Cover
   exact ⟨m, ⟨hb.1,hb.2,hmem⟩, ⟨d,q,k,hi,hj,hk1,hk2,hL,hR,hg,rfl,rfl,rfl,rfl,rfl,he⟩⟩
 
 /-- A certificate accepted by the complete table checker sustains an
-infinite path of admissible parameter rows, each consuming a digit.
+infinite path of admissible parameter rows, each consuming digits or
+making a nontrivial empty-word restriction.
 This is not yet the identification of the limiting two arms with the
 target Perron value or a bound at every noncentral position. -/
 theorem infinite_rows {rows : Array (List (Nat × Nat))} {certs : Array (CoverTree TraceDonor)}

@@ -157,7 +157,7 @@ def streamReplay (parts : Nat) (rows : Array (List (Nat × Nat))) (cuts : Array 
 def runStream (args : List String) : IO Unit := do
   let (base,manifest) := if args.length == 7 then (args.take 6,args[6]?) else (args,none)
   let [r,c,t,idPath,partsText,mode] := base |
-    throw (IO.userError "usage: rows chart trace ids shape_parts full|selected|full-cached|selected-cached [entry-manifest]")
+    throw (IO.userError "usage: rows chart trace ids shape_parts full|selected|full-cached|selected-cached|partition-only [entry-manifest]")
   let liftE {α} (x : Except String α) : IO α := match x with
     | .ok a => pure a
     | .error e => throw (IO.userError e)
@@ -174,6 +174,14 @@ def runStream (args : List String) : IO Unit := do
     IO.println s!"combined span accepted {es.length} entries from the same table array"
   let ids ← liftE (parseIds (← IO.FS.readFile idPath))
   unless !ids.isEmpty && strictlyIncreasing ids do throw (IO.userError "ids must be nonempty, sorted and unique")
+  -- This mode checks only the exhaustive ID partition. It does NOT
+  -- certify any rows; their independent accepted replay receipts are
+  -- required to instantiate partition_to_all.
+  if mode == "partition-only" then
+    unless partitionCheck rows [ids] do
+      throw (IO.userError "partition requires every nonempty row exactly once")
+    IO.println s!"partition-only: {ids.length} unique nonempty row ids; no row certificates checked"
+    return
   let cached := mode == "full-cached" || mode == "selected-cached"
   if mode == "full" || mode == "full-cached" then
     unless ids == nonemptyIds rows do throw (IO.userError "full mode requires every nonempty row")
