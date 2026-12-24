@@ -1,0 +1,2 @@
+{"local_one_step": [{"parent": [0, 0, 1, 7, 54, 0], "intersected_child_triangles": 10}, {"parent": [0, 0, 1, 7, 54, 1], "intersected_child_triangles": 10}], "closed_table": false}
+{"mutation_rejected_child": [0, 0, 0, 2, 78, 1], "error": "('missing_child', (0, 0, 0, 2, 78, 1), 0, 0, 1, 18, 3)"}

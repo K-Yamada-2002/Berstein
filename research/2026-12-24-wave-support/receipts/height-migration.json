@@ -1,0 +1,1 @@
+{"N": 15, "W": 16, "oldD": 36, "newD": 72, "T": 48, "S": 16, "depth": 5, "oldroot": [[1593, 15]], "newroot": [1593, 30], "pops": 1024, "candidate_atoms": 448434, "reopened_fine_atoms": 0, "stale_demands_cleared": 0, "live_blocks": 1023, "dropped_root_blocks": 1, "proved_atoms": 36088, "wanted": 82876, "pending": 1931}

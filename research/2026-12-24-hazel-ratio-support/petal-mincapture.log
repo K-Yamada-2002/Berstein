@@ -1,0 +1,4 @@
+pops 4096 checks 4096 removed 0 active atoms 54225 pending 1268 blocks 4096 invalidations 0 hints 0 pref 0/0 elapsed 0.884714
+GC pruned 0 blocks, 0 atoms; remain 64169 pending 0
+ROOT RUN 1036 2 33
+CLOSED atoms 64169 pops 6126 checks 6126 removed 0 blocks 6126 invalidations 0 hints 0 pref 0/0 elapsed 1.06259

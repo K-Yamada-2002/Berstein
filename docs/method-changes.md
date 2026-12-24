@@ -751,3 +751,30 @@ Wave の背景を含む反転対称・強連結・最長7桁の背景で、高�
 ### Lean formalization integrated into the public repository (2026-12-23)
 
 The research subtree from PR #40, `3feaa17abfe6b20bf9c7fcbbd7128a457bbe6144`, is incorporated without changing the fixed numerical table, figures or interval registry. It records complete checker execution on the earlier connected span from exact $g\approx4.373473241262008879$ to $\alpha\approx4.520794225892001378$, along with the independent right-gap kernel proof. For the ordinary Hazel table, Lean now checks a data-driven quadratic-extrema chart, canonical transport and balanced-growth invariant, tightened Bernstein common-shape width bound, exact endpoint-width intersection, and the conditional certificate-to-classical-$L\cap M$ soundness theorem. Full concrete replay is unfinished (810 entries, 33,210 guards and 26,803 distinct rows accepted; zero-digit restriction support pending). See [Lean research](../research/2026-11-27-lean-mixed39/README.md) and [Hazel proof boundary and receipts](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/hazel-port-2026-12-23.md). The verifier's soundness theorem is kernel checked; concrete bulk data acceptance remains an executable replay obligation under the pinned file/parser/toolchain boundary.
+
+## 2026-12-24：連続的な幅比の必要条件と閉被覆探索の依存先縮小
+
+| 工夫 | 元の証明から何を変えたか | 検証・適用条件 |
+| --- | --- | --- |
+| **比率ビン内の全比率に対する必要条件** | 固定した形状で有限円筒を外側から包み、標的の高さ点が左右円筒の和に入る条件を、共通の物理幅比を変数とする二つの一次不等式にする。可解な比率区間の和から外れる有理比率を証人として保存する。比率の端や中点だけでなく連続した全範囲を扱う。 | 新13語を旧Hazelの座標に移した固定表候補の427,530,055原子から8,042,263原子を除外。各証人を別の直接有理比較で全件再検算（2,583,756,846円筒対）。粗い一様表に対する必要条件で、実スペクトルのギャップではない。抽出前のBud既知表では除外0。 |
+| **既に局所検査を通った供給区間を先に使う** | 後続の幾何と比率を検査する式は変えず、局所受理済みの被覆、以前の候補、現在の広い候補の順に未被覆部分を埋める。比率条件付きの供給は子ビンごとに必要部だけをつなぎ、離れた要求の凸包全体を依存先にしない。 | 同一Bud入口の固定閉表を165,160→90,395原子、Petalを141,160→64,169原子に縮小。元の固定表検査器ですべて失敗0。小さい対照では時短を保証しない。局所受理の集合は閉表と区別し、新13語の新区間は別途全表受理を必要とする。 |
+
+[証明・ソース・全件再現](../research/2026-12-24-hazel-ratio-support/README.md)。形状マスクについても独立した有理検査で全131遷移、長さ6の26,707経路、入口からの短い638経路を確認。実入口形状 $8/13$ を含む形状セルの消去対照を拒否。
+
+### 2026-12-24：4.27近傍の安全な短語背景を9/10桁まで分類
+
+S8⊆Y⊆F4 に限定した反転対称な短語SFTで、9/10桁・背景最大<4.275 の極大な実出現言語を各2種類に厳密分類。10桁の低い閾値4.269では唯一、4.268763では2種類で、後者は旧S8と同一の最大 (80−√10)/18 を保ちながら実出現10語を28/30増やす。反転軌道22個の全候補マスク4,194,304は具体的周期超過証人（最大1,048件）による分岐完全性と生DFAの独立極値計算で分類。構文的マスクと実出現言語、背景最大と新区間包含を区別する。[定理・証人・独立再現](../research/2026-12-24-short-background-10/README.md)。
+
+### 同日：零桁メニュー制限で過去の形状の細分を失わない
+
+S6で禁止語・尾の極値・高さ/幅比格子を変えず、shapeの記憶だけ細分。有限の物理入口112/123の実分母比を新shape箱へ追加し全合法遷移で閉じることも確認。旧22状態→memory2の26状態、メニュー12/23の零桁制限時にも親shapeを保持する版39状態。固定供給候補を同一状態写像で転送し、旧粗判定に255失敗した標本を原整数検査器で再検査。39状態版で144個が少なくとも一部、31個が全細分状態で一段被覆成功。shape混合が一因と判明、閉性/新区間は未証明。[固定候補の独立再現](../research/2026-12-24-shape-memory/README.md)。
+
+### 同日：帰還語途中の分岐点と比率・高さの相関を活かす
+
+- **帰還語の途中の分岐点を使う閉被覆グラフ**：Short13 の同一初帰還語族を、全帰還ごとでなく proper-prefix trie の分岐点で止め、強制一桁鎖をブロック化。実現する過去形の凸包が広がる同値状態の併合を避け、形の近い同一後続状態だけ再併合した。18/40/80/225帰還語で普通9/19/36/66状態、部分状態込み23/41/71/139。18語の普通状態の最大形幅は従来未来同値併合0.157994269753から0.029557078096へ縮小。元の帰還IFSを一切落としていないこと、禁止語・全遷移の行列/尾凸包/形包含を別生DFAで検証。次元下界はそれぞれ >.5, >.53, >.56, >.58。区間・(H) は未証明。
+- **比率・高さを斜めの帯/三角形で同時に追う**：双線形形式の正分母を払うと、親(q,z)は同時アフィン、形2変数は各アフィン。形箱4頂点×親多角形頂点の子像の凸包が全像を含むことを証明し、格子三角形の合併包含を厳密に検査。固定未閉18帰還語候補で q∈[177/400,1/2], z∈[99/800,231/1600], 符号−全形箱が右に2を追加する一手で子の斜め帯に入ることを独立16頂点有理検算。一方同じ箱内(q,z)=(1243/2500,1409/10000)は同一固定候補・全360手・全格子整合長方形・全形箱一括条件で供給なしを独立確認。形細分化や別表、スペクトルの穴は否定しない。三角形全閉性の別実装は旧アフィン対照20三角形を全件受理し破損対照2種を拒否。Short13の全閉性は未証明。[定理と条件、実データ監査](../research/2026-12-24-clock-polygons/README.md)。
+
+### 同日：別の短語背景の必須条件、依存先を全移動で再利用する方式
+
+- **有限外包の独立全件監査**：Alternate13で6,715,921/66,539,520原子、A/B混合で9,857,410/98,058,240原子を除外し、別のGMP有理実装と全数一致。混合根から4依存辺の925794:188は6+6桁の201,122円筒対を別のFraction実装で全て調べ、固定した箱内パラメータで高さ2055459/2097152が外側和にも入らないことを確認。一様チャートの区画に関する排除であり、L/Mの穴ではない。
+- **必要済みの供給を全移動で優先し、残差だけ候補全部を使う**：行ごとに最初の供給候補を採るのではなく、パラメータ箱の全移動を先に現在の要求集合で走査し、未被覆部分のみ候補全体に戻す。同じ入口・固定表のBudで依存原子164,617→76,690、Petalで139,407→50,692、全て旧固定検査器で再生合格。供給の依存を親高さの小区画ごとに分ける方式と旧探索状態の形/比率/高さ細分への移行も既知表で独立再生。高速化や未解決根の閉性を保証しない。[証明と再現](../research/2026-12-24-wave-support/README.md)。

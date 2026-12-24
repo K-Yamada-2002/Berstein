@@ -1,0 +1,41 @@
+{
+  "root": [
+    1,
+    7,
+    54,
+    1
+  ],
+  "sloped_library": true,
+  "span": 6,
+  "shape_subdivision": 1,
+  "covered": true,
+  "parts": [
+    {
+      "shape_split": [
+        0,
+        0
+      ],
+      "library_sizes": [
+        720,
+        624
+      ],
+      "striptests": 319,
+      "nondegenerate_donors": 105,
+      "covered": true,
+      "remaining_area": "0",
+      "selected": [
+        [
+          "-",
+          "2",
+          0,
+          2,
+          7,
+          1,
+          59,
+          1,
+          81
+        ]
+      ]
+    }
+  ]
+}
