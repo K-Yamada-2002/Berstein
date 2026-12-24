@@ -1,0 +1,1 @@
+{"old_states": 57, "new_states": 58, "new_node": {"state": 57, "word": "3", "geometry": 30, "shape": [324514585334, 324515087979], "edges": [-1, 37, 33]}, "old_root": 76651, "new_root": 77489, "old_root_states": [1, 34], "Y_bans_absent": true, "strict_witness": "13121123"}

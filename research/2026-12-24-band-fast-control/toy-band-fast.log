@@ -1,0 +1,3 @@
+ROUND 0 remain 40 drop 40 reused 0 searched 4 cachedTests 8 passes 8 CPU 6e-05
+ROUND 1 remain 40 drop 0 reused 2 searched 0 cachedTests 8 passes 8 CPU 0.000183
+FLOAT SYMMETRIC BAND FIXED POINT 40
