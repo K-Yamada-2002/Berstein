@@ -1,0 +1,18 @@
+{
+  "oldonly": {
+    "tests": 3542,
+    "accepted_Y58": 492,
+    "Y70_all_clones": 495,
+    "Y70_any_clone": 514,
+    "old_pass_lost": 0,
+    "old_fails_recovered_all": 3
+  },
+  "withnew": {
+    "tests": 3542,
+    "accepted_Y58": 729,
+    "Y70_all_clones": 729,
+    "Y70_any_clone": 730,
+    "old_pass_lost": 0,
+    "old_fails_recovered_all": 0
+  }
+}

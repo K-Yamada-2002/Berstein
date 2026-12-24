@@ -1,0 +1,846 @@
+[
+  {
+    "base": 0,
+    "contexts": [
+      "1"
+    ],
+    "edges": [
+      3,
+      19,
+      13
+    ],
+    "partial": 42
+  },
+  {
+    "base": 1,
+    "contexts": [
+      "1"
+    ],
+    "edges": [
+      1,
+      4,
+      11
+    ],
+    "partial": 43
+  },
+  {
+    "base": 2,
+    "contexts": [
+      "1"
+    ],
+    "edges": [
+      1,
+      4,
+      11
+    ],
+    "partial": 43
+  },
+  {
+    "base": 3,
+    "contexts": [
+      "1"
+    ],
+    "edges": [
+      1,
+      4,
+      11
+    ],
+    "partial": 43
+  },
+  {
+    "base": 4,
+    "contexts": [
+      ""
+    ],
+    "edges": [
+      7,
+      20,
+      32
+    ],
+    "partial": 44
+  },
+  {
+    "base": 5,
+    "contexts": [
+      ""
+    ],
+    "edges": [
+      7,
+      20,
+      32
+    ],
+    "partial": 44
+  },
+  {
+    "base": 6,
+    "contexts": [
+      ""
+    ],
+    "edges": [
+      7,
+      20,
+      32
+    ],
+    "partial": 44
+  },
+  {
+    "base": 7,
+    "contexts": [
+      "1"
+    ],
+    "edges": [
+      23,
+      5,
+      8
+    ],
+    "partial": 45
+  },
+  {
+    "base": 8,
+    "contexts": [
+      "13"
+    ],
+    "edges": [
+      9,
+      64,
+      33
+    ],
+    "partial": 67
+  },
+  {
+    "base": 9,
+    "contexts": [
+      "1"
+    ],
+    "edges": [
+      10,
+      -1,
+      -1
+    ],
+    "partial": -1
+  },
+  {
+    "base": 10,
+    "contexts": [
+      "1"
+    ],
+    "edges": [
+      -1,
+      -1,
+      13
+    ],
+    "partial": -1
+  },
+  {
+    "base": 11,
+    "contexts": [
+      "13"
+    ],
+    "edges": [
+      12,
+      64,
+      33
+    ],
+    "partial": 67
+  },
+  {
+    "base": 12,
+    "contexts": [
+      "1"
+    ],
+    "edges": [
+      0,
+      -1,
+      -1
+    ],
+    "partial": -1
+  },
+  {
+    "base": 13,
+    "contexts": [
+      "13"
+    ],
+    "edges": [
+      14,
+      64,
+      33
+    ],
+    "partial": 67
+  },
+  {
+    "base": 14,
+    "contexts": [
+      "1"
+    ],
+    "edges": [
+      0,
+      15,
+      -1
+    ],
+    "partial": -1
+  },
+  {
+    "base": 15,
+    "contexts": [
+      ""
+    ],
+    "edges": [
+      16,
+      20,
+      32
+    ],
+    "partial": 44
+  },
+  {
+    "base": 16,
+    "contexts": [
+      "1"
+    ],
+    "edges": [
+      17,
+      5,
+      8
+    ],
+    "partial": 45
+  },
+  {
+    "base": 17,
+    "contexts": [
+      "1"
+    ],
+    "edges": [
+      2,
+      18,
+      24
+    ],
+    "partial": 47
+  },
+  {
+    "base": 18,
+    "contexts": [
+      ""
+    ],
+    "edges": [
+      21,
+      20,
+      57
+    ],
+    "partial": -1
+  },
+  {
+    "base": 19,
+    "contexts": [
+      ""
+    ],
+    "edges": [
+      21,
+      20,
+      32
+    ],
+    "partial": 44
+  },
+  {
+    "base": 20,
+    "contexts": [
+      ""
+    ],
+    "edges": [
+      22,
+      20,
+      32
+    ],
+    "partial": 44
+  },
+  {
+    "base": 21,
+    "contexts": [
+      "1"
+    ],
+    "edges": [
+      23,
+      5,
+      29
+    ],
+    "partial": 48
+  },
+  {
+    "base": 22,
+    "contexts": [
+      "1"
+    ],
+    "edges": [
+      23,
+      5,
+      29
+    ],
+    "partial": 48
+  },
+  {
+    "base": 23,
+    "contexts": [
+      "1"
+    ],
+    "edges": [
+      2,
+      19,
+      24
+    ],
+    "partial": 49
+  },
+  {
+    "base": 24,
+    "contexts": [
+      "13"
+    ],
+    "edges": [
+      25,
+      64,
+      33
+    ],
+    "partial": 67
+  },
+  {
+    "base": 25,
+    "contexts": [
+      "1"
+    ],
+    "edges": [
+      0,
+      26,
+      -1
+    ],
+    "partial": -1
+  },
+  {
+    "base": 26,
+    "contexts": [
+      ""
+    ],
+    "edges": [
+      27,
+      20,
+      32
+    ],
+    "partial": 44
+  },
+  {
+    "base": 27,
+    "contexts": [
+      "1"
+    ],
+    "edges": [
+      28,
+      -1,
+      -1
+    ],
+    "partial": -1
+  },
+  {
+    "base": 28,
+    "contexts": [
+      "1"
+    ],
+    "edges": [
+      -1,
+      18,
+      24
+    ],
+    "partial": -1
+  },
+  {
+    "base": 29,
+    "contexts": [
+      "13"
+    ],
+    "edges": [
+      30,
+      64,
+      33
+    ],
+    "partial": 67
+  },
+  {
+    "base": 30,
+    "contexts": [
+      "1"
+    ],
+    "edges": [
+      31,
+      -1,
+      -1
+    ],
+    "partial": -1
+  },
+  {
+    "base": 31,
+    "contexts": [
+      "1"
+    ],
+    "edges": [
+      -1,
+      19,
+      13
+    ],
+    "partial": -1
+  },
+  {
+    "base": 32,
+    "contexts": [
+      ""
+    ],
+    "edges": [
+      34,
+      37,
+      33
+    ],
+    "partial": 46
+  },
+  {
+    "base": 33,
+    "contexts": [
+      ""
+    ],
+    "edges": [
+      34,
+      37,
+      33
+    ],
+    "partial": 46
+  },
+  {
+    "base": 34,
+    "contexts": [
+      "1"
+    ],
+    "edges": [
+      0,
+      6,
+      36
+    ],
+    "partial": 50
+  },
+  {
+    "base": 35,
+    "contexts": [
+      "13"
+    ],
+    "edges": [
+      53,
+      64,
+      33
+    ],
+    "partial": -1
+  },
+  {
+    "base": 36,
+    "contexts": [
+      "13"
+    ],
+    "edges": [
+      -1,
+      64,
+      33
+    ],
+    "partial": -1
+  },
+  {
+    "base": 37,
+    "contexts": [
+      ""
+    ],
+    "edges": [
+      38,
+      20,
+      32
+    ],
+    "partial": 44
+  },
+  {
+    "base": 38,
+    "contexts": [
+      "1"
+    ],
+    "edges": [
+      39,
+      5,
+      29
+    ],
+    "partial": 48
+  },
+  {
+    "base": 39,
+    "contexts": [
+      "1"
+    ],
+    "edges": [
+      2,
+      40,
+      24
+    ],
+    "partial": 51
+  },
+  {
+    "base": 40,
+    "contexts": [
+      ""
+    ],
+    "edges": [
+      41,
+      20,
+      32
+    ],
+    "partial": 44
+  },
+  {
+    "base": 41,
+    "contexts": [
+      "1"
+    ],
+    "edges": [
+      23,
+      5,
+      35
+    ],
+    "partial": 52
+  },
+  {
+    "base": 42,
+    "contexts": [
+      "1"
+    ],
+    "edges": [
+      -1,
+      19,
+      13
+    ],
+    "partial": -1
+  },
+  {
+    "base": 43,
+    "contexts": [
+      "1"
+    ],
+    "edges": [
+      -1,
+      4,
+      11
+    ],
+    "partial": -1
+  },
+  {
+    "base": 44,
+    "contexts": [
+      "",
+      "132",
+      "13211312"
+    ],
+    "edges": [
+      -1,
+      20,
+      32
+    ],
+    "partial": -1
+  },
+  {
+    "base": 45,
+    "contexts": [
+      "1"
+    ],
+    "edges": [
+      -1,
+      5,
+      8
+    ],
+    "partial": -1
+  },
+  {
+    "base": 46,
+    "contexts": [
+      ""
+    ],
+    "edges": [
+      -1,
+      37,
+      33
+    ],
+    "partial": -1
+  },
+  {
+    "base": 47,
+    "contexts": [
+      "1"
+    ],
+    "edges": [
+      -1,
+      18,
+      24
+    ],
+    "partial": -1
+  },
+  {
+    "base": 48,
+    "contexts": [
+      "1",
+      "1321"
+    ],
+    "edges": [
+      -1,
+      5,
+      29
+    ],
+    "partial": -1
+  },
+  {
+    "base": 49,
+    "contexts": [
+      "1"
+    ],
+    "edges": [
+      -1,
+      19,
+      24
+    ],
+    "partial": -1
+  },
+  {
+    "base": 50,
+    "contexts": [
+      "1"
+    ],
+    "edges": [
+      -1,
+      6,
+      36
+    ],
+    "partial": -1
+  },
+  {
+    "base": 51,
+    "contexts": [
+      "1"
+    ],
+    "edges": [
+      -1,
+      40,
+      24
+    ],
+    "partial": -1
+  },
+  {
+    "base": 52,
+    "contexts": [
+      "1"
+    ],
+    "edges": [
+      -1,
+      5,
+      35
+    ],
+    "partial": -1
+  },
+  {
+    "base": 53,
+    "contexts": [
+      "1"
+    ],
+    "edges": [
+      54,
+      -1,
+      -1
+    ],
+    "partial": -1
+  },
+  {
+    "base": 54,
+    "contexts": [
+      "1"
+    ],
+    "edges": [
+      -1,
+      55,
+      56
+    ],
+    "partial": -1
+  },
+  {
+    "base": 55,
+    "contexts": [
+      ""
+    ],
+    "edges": [
+      -1,
+      20,
+      -1
+    ],
+    "partial": -1
+  },
+  {
+    "base": 56,
+    "contexts": [
+      "13"
+    ],
+    "edges": [
+      -1,
+      64,
+      33
+    ],
+    "partial": -1
+  },
+  {
+    "base": 57,
+    "contexts": [
+      ""
+    ],
+    "edges": [
+      34,
+      37,
+      33
+    ],
+    "partial": -1
+  },
+  {
+    "base": 18,
+    "contexts": [
+      "13211312112"
+    ],
+    "edges": [
+      21,
+      20,
+      69
+    ],
+    "partial": -1
+  },
+  {
+    "base": 24,
+    "contexts": [
+      "132113"
+    ],
+    "edges": [
+      60,
+      64,
+      33
+    ],
+    "partial": 67
+  },
+  {
+    "base": 25,
+    "contexts": [
+      "1321131"
+    ],
+    "edges": [
+      0,
+      61,
+      -1
+    ],
+    "partial": -1
+  },
+  {
+    "base": 26,
+    "contexts": [
+      "13211312"
+    ],
+    "edges": [
+      62,
+      20,
+      32
+    ],
+    "partial": 44
+  },
+  {
+    "base": 27,
+    "contexts": [
+      "132113121"
+    ],
+    "edges": [
+      63,
+      -1,
+      -1
+    ],
+    "partial": -1
+  },
+  {
+    "base": 28,
+    "contexts": [
+      "1321131211"
+    ],
+    "edges": [
+      -1,
+      58,
+      24
+    ],
+    "partial": -1
+  },
+  {
+    "base": 37,
+    "contexts": [
+      "132"
+    ],
+    "edges": [
+      65,
+      20,
+      32
+    ],
+    "partial": 44
+  },
+  {
+    "base": 38,
+    "contexts": [
+      "1321"
+    ],
+    "edges": [
+      66,
+      5,
+      29
+    ],
+    "partial": 48
+  },
+  {
+    "base": 39,
+    "contexts": [
+      "13211"
+    ],
+    "edges": [
+      2,
+      40,
+      59
+    ],
+    "partial": 68
+  },
+  {
+    "base": 46,
+    "contexts": [
+      "13",
+      "132113"
+    ],
+    "edges": [
+      -1,
+      64,
+      33
+    ],
+    "partial": -1
+  },
+  {
+    "base": 51,
+    "contexts": [
+      "13211"
+    ],
+    "edges": [
+      -1,
+      40,
+      59
+    ],
+    "partial": -1
+  },
+  {
+    "base": 57,
+    "contexts": [
+      "132113121123"
+    ],
+    "edges": [
+      -1,
+      37,
+      33
+    ],
+    "partial": -1
+  }
+]
