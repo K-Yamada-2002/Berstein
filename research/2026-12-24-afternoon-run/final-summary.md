@@ -1,0 +1,9 @@
+# End of 24 December afternoon research
+
+No new interval was established. The connected interval in both spectra remains [4.311899782449943131, 4.52]. Verified structural results and matched positive controls have been merged separately in #114–117.
+
+Hazel: the next plausible physical root remains 73299:90 with the guarded candidate band [4.3118897775739005337…, 4.3119053552693258174…]. The exploratory broad snapshot at 370,541 pops had 514,785 distinct missing donor atoms across 13,054 rows. The extended restart added larger-budget rewires, ending at 131,072 pops and 7,708 pending rows. A saturation pass against already locally proved donors then added 409,056 atoms, followed by 52, and rewiring brought the number of pending rows to 1,929. Ordinary fallback sometimes causes large dependency invalidation cascades; the subsequent 32,768-pop experiment capped with 4,476 missing distinct atoms and 3,982 pending rows. The earlier stronger saturated state was reproduced separately without fallback and is preserved for restart.
+
+At this reproduced state: 42,229,825 locally proved atoms, 42,232,078 distinct wanted atoms, 2,253 missing atoms across 1,929 rows, 2,888 blocks directly missing donors, 6,166 missing donor incidences. The conservative recorded dependency kernel extraction still leaves zero surviving blocks (1,424,080 blocks, 42,823,441 edges). Thus the reduction in unresolved demands is a finite diagnostic, **not** an estimate of proof distance or a proof of an interval. The current certificate has not closed. The exact numerical record and figures are unchanged.
+
+The next research can concentrate on these actual hard pending atoms and alternate donor constructions rather than indiscriminately increasing depth. The safe-language switching and individual common-spectrum point inside the restricted 4.27-family hole in #115 are independent structural successes.

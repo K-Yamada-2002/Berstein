@@ -1,0 +1,15 @@
+resumed 1532942 deleted atoms
+GC pruned 0 blocks, 0 atoms; remain 41821619 pending 7708
+RESTORE 1410809/1410809 live blocks, 41821619 retained atoms
+GC pruned 0 blocks, 0 atoms; remain 42230675 pending 2423
+SATURATE pass 0 attempts 24806 added atoms 409056 pending 7708 -> 2423 seconds 28.648
+GC pruned 0 blocks, 0 atoms; remain 42230727 pending 2389
+SATURATE pass 1 attempts 3171 added atoms 52 pending 2423 -> 2389 seconds 39.028
+GC pruned 0 blocks, 0 atoms; remain 42230727 pending 2389
+SATURATE pass 2 attempts 3107 added atoms 0 pending 2389 -> 2389 seconds 49.3571
+GC pruned 235 blocks, 902 atoms; remain 42229825 pending 1929
+REROUTE tries 9489 success 6599 atoms 451887 pending 2389 -> 1929 seconds 23.4891
+GC pruned 0 blocks, 0 atoms; remain 42229825 pending 1929
+CHECKPOINT 1424080 live blocks
+CAPPED pops 0 checks 40573 removed 0 active atoms 42229825 pending 1929 blocks 1430914 invalidations 0 hints 0 pref 0/0 elapsed 11.7486
+Thu Dec 24 07:10:38 UTC 2026
