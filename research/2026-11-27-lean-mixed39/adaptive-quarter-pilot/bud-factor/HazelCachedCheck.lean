@@ -58,7 +58,8 @@ def checkDonorWith (row : RowData) (box : Box) (don : Donated TraceDonor)
   0 ≤ box.left.1 && box.left.1 ≤ box.left.2 &&
   0 ≤ box.right.1 && box.right.1 ≤ box.right.2 &&
   0 ≤ box.ratio.1 && box.ratio.1 ≤ box.ratio.2 &&
-  0 < d.left.length+d.right.length && d.left.length+d.right.length ≤ 8 &&
+  decide (0 < d.left.length+d.right.length ∨ d.i ≠ row.i ∨ d.j ≠ row.j) &&
+  d.left.length+d.right.length ≤ 8 &&
   0 ≤ d.band.1 && d.band.1 < d.band.2 && d.band.2 ≤ 208 &&
   0 < w.1 && w.1 ≤ w.2 && 0 < t.1 && t.1 ≤ t.2 &&
   -419 ≤ d.first && d.first ≤ d.last && d.last < 419 &&

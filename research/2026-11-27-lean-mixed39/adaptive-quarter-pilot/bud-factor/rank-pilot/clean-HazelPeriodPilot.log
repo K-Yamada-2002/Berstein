@@ -1,0 +1,7 @@
+'Berstein.HazelPeriodPilot.steps_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelPeriodPilot.monitored_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelPeriodPilot.monitored_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelPeriodPilot.greedy_monitored' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelPeriodPilot.restrict_next_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelPeriodPilot.extremeFlag_iff_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelPeriodPilot.extremeFlag_monitored_landing' depends on axioms: [propext, Classical.choice, Quot.sound]

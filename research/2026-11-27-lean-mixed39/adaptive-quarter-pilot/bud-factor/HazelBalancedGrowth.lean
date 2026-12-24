@@ -91,13 +91,13 @@ theorem widthOf_bounds {w : List Nat} {i : Nat} (hw : goodDigits w) (hi : i < 42
   exact ⟨(div_le_div_of_nonneg_right (uniform_state_gap i hi) (by positivity)).trans H,
     word_width_upper hw hhi hlo⟩
 
-/-- On a balanced two-arm construction with at least one appended digit
-per step, neither side can stop growing. This reuses the original
+/-- On a balanced two-arm construction whose total length tends to infinity,
+neither side can stop growing. This reuses the original
 common-prefix estimate and an elementary lower width bound. -/
 theorem balanced_lengths (l r : Nat → List Nat) (i j : Nat → Nat)
     (hl : ∀ n, goodDigits (l n)) (hr : ∀ n, goodDigits (r n))
     (hi : ∀ n, i n < 42) (hj : ∀ n, j n < 42)
-    (hg : ∀ n, n ≤ (l n).length+(r n).length)
+    (hg : Tendsto (fun n => (l n).length+(r n).length) atTop atTop)
     {K : ℝ} (hK : 1 ≤ K)
     (hL : ∀ n, widthOf (l n) (i n) ≤ K*widthOf (r n) (j n))
     (hR : ∀ n, widthOf (r n) (j n) ≤ K*widthOf (l n) (i n)) :
@@ -111,10 +111,11 @@ theorem balanced_lengths (l r : Nat → List Nat) (i j : Nat → Nat)
     let δ := (1/100:ℝ)/(16:ℝ)^J
     have hδ : 0 < δ := by unfold δ; positivity
     obtain ⟨A,hA⟩ := eventually_atTop.1 (hz.eventually_lt_const hδ)
-    refine ⟨4*A,?_⟩
+    obtain ⟨N,hN⟩ := eventually_atTop.1 (tendsto_atTop.1 hg (4*A))
+    refine ⟨N,?_⟩
     intro n hn
     have hlen : 2*A ≤ (l n).length ∨ 2*A ≤ (r n).length := by
-      have h := hg n
+      have h := hN n hn
       omega
     have bl := widthOf_bounds (hl n) (hi n)
     have br := widthOf_bounds (hr n) (hj n)

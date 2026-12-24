@@ -1,0 +1,93 @@
+[
+  {
+    "layer": 1,
+    "new_atoms": 67105199,
+    "rows_with_new_bands": 392184,
+    "remaining_atoms": 4318250,
+    "remaining_rows": 388513
+  },
+  {
+    "layer": 2,
+    "new_atoms": 3289837,
+    "rows_with_new_bands": 366605,
+    "remaining_atoms": 1028413,
+    "remaining_rows": 350089
+  },
+  {
+    "layer": 3,
+    "new_atoms": 575324,
+    "rows_with_new_bands": 282850,
+    "remaining_atoms": 453089,
+    "remaining_rows": 256160
+  },
+  {
+    "layer": 4,
+    "new_atoms": 219656,
+    "rows_with_new_bands": 161044,
+    "remaining_atoms": 233433,
+    "remaining_rows": 163085
+  },
+  {
+    "layer": 5,
+    "new_atoms": 111457,
+    "rows_with_new_bands": 92611,
+    "remaining_atoms": 121976,
+    "remaining_rows": 92170
+  },
+  {
+    "layer": 6,
+    "new_atoms": 73306,
+    "rows_with_new_bands": 60250,
+    "remaining_atoms": 48670,
+    "remaining_rows": 40893
+  },
+  {
+    "layer": 7,
+    "new_atoms": 34344,
+    "rows_with_new_bands": 29093,
+    "remaining_atoms": 14326,
+    "remaining_rows": 13586
+  },
+  {
+    "layer": 8,
+    "new_atoms": 10230,
+    "rows_with_new_bands": 9661,
+    "remaining_atoms": 4096,
+    "remaining_rows": 4040
+  },
+  {
+    "layer": 9,
+    "new_atoms": 3005,
+    "rows_with_new_bands": 2962,
+    "remaining_atoms": 1091,
+    "remaining_rows": 1084
+  },
+  {
+    "layer": 10,
+    "new_atoms": 809,
+    "rows_with_new_bands": 803,
+    "remaining_atoms": 282,
+    "remaining_rows": 281
+  },
+  {
+    "layer": 11,
+    "new_atoms": 240,
+    "rows_with_new_bands": 240,
+    "remaining_atoms": 42,
+    "remaining_rows": 41
+  },
+  {
+    "layer": 12,
+    "new_atoms": 37,
+    "rows_with_new_bands": 36,
+    "remaining_atoms": 5,
+    "remaining_rows": 5
+  },
+  {
+    "layer": 13,
+    "new_atoms": 5,
+    "rows_with_new_bands": 5,
+    "remaining_atoms": 0,
+    "remaining_rows": 0
+  }
+]

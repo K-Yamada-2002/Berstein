@@ -1,0 +1,93 @@
+[
+  {
+    "file": "receipts-00.jsonl.xz",
+    "records": 15,
+    "rows": 122880,
+    "sha256": "c9d64dcb4e0f92005483477cafc988cce1d814f1678e8da2a8a3283064b24622",
+    "raw_sha256": "8806f4bf2ffba47a9bc80230889d3568dc81e0d09b71110870ca896503280790"
+  },
+  {
+    "file": "receipts-01.jsonl.xz",
+    "records": 15,
+    "rows": 122880,
+    "sha256": "4e174d005399a3a1bcd0677869b73a3952c1c7bd15a710467e9bd09a3d22dbbf",
+    "raw_sha256": "831abbe99ce3f13724cd038149da0ad2f14950355bfe6db727723675a39caf79"
+  },
+  {
+    "file": "receipts-02.jsonl.xz",
+    "records": 15,
+    "rows": 122880,
+    "sha256": "ab494d2f1fe35523de229c7a7c6a8d8e1ffb23c2e410a3a4a437569fe3a1bcc0",
+    "raw_sha256": "9f3ce93bc76dfc44a7802998dce01766673a2f6faa1651f5b570f4ce53368130"
+  },
+  {
+    "file": "receipts-03.jsonl.xz",
+    "records": 15,
+    "rows": 122880,
+    "sha256": "489c5079f8767f444bbf9beea53e2c1771c43fc31f6bb89679c327d8c4caf5c8",
+    "raw_sha256": "317ecc547fe932c206710611f8bcbd1ab11b0b052b4e9bef9b95407718c46a7c"
+  },
+  {
+    "file": "receipts-04.jsonl.xz",
+    "records": 15,
+    "rows": 122880,
+    "sha256": "ceea93f5f54322761e16e295ef46c59ffb464f60da42c4a98cf3b9399e0448dc",
+    "raw_sha256": "6495cfea6e89e3eea508402b57f9bb19e6ec6d3ebb7884264f8c6ac20836aa20"
+  },
+  {
+    "file": "receipts-05.jsonl.xz",
+    "records": 15,
+    "rows": 122880,
+    "sha256": "0bd0fa79e6c2dd6a901387b2b954fe3529ee58a2fb21784e1ab2d94df351c452",
+    "raw_sha256": "eea411be4e10321c2cd88ebc3f2b0d02b9c397df30403d2a2d760119928c0b65"
+  },
+  {
+    "file": "receipts-06.jsonl.xz",
+    "records": 15,
+    "rows": 122880,
+    "sha256": "c82cc030a2dca4cd25a03f9b2394368ec546e2bb0a7cc64bce7531a09a531590",
+    "raw_sha256": "373a85bb5d3975eeee58ed34db3d3432e67db7794b57e256863f61d0732e6beb"
+  },
+  {
+    "file": "receipts-07.jsonl.xz",
+    "records": 15,
+    "rows": 122880,
+    "sha256": "9cf6db30bd8ecfba1e322267a610b64fb4a4ba46c64f11964f46156122d0bc5c",
+    "raw_sha256": "96de50c086eb25b950629e8a2ac3aafa383678b603a90fda2d4f4cdd380c7404"
+  },
+  {
+    "file": "receipts-08.jsonl.xz",
+    "records": 15,
+    "rows": 122880,
+    "sha256": "7c9cfc1b3ffb6bfeb90c14b9969b9a734edec7dad13bce781c8c7bf882308682",
+    "raw_sha256": "4ce779b45671405468e4f4dde63de16cee94f7eb3331ae75578f5b3bb3754ea6"
+  },
+  {
+    "file": "receipts-09.jsonl.xz",
+    "records": 15,
+    "rows": 122880,
+    "sha256": "94b98fbede211995017026bc45bc733d0869d57027ef2b18fe6fbe48d7910afa",
+    "raw_sha256": "3ba082fddb5382acfa4a11ffe4846400795d9aa43077fe6e2a34cfb9bf0a737d"
+  },
+  {
+    "file": "receipts-10.jsonl.xz",
+    "records": 15,
+    "rows": 122880,
+    "sha256": "00a3819d5487c24ea8a6820ec17b24c83714f8f6beea2758eceadd22a4b1839f",
+    "raw_sha256": "c4d6c72b3b8c2f82a20f38c02c4dce28c20e9358fb06ebe532bcc9851c5ec9a1"
+  },
+  {
+    "file": "receipts-11.jsonl.xz",
+    "records": 15,
+    "rows": 122880,
+    "sha256": "dd358aa5a21e283dfbe106ae7fa419ca83ac0df5b00596d11fb9532a8dab33b0",
+    "raw_sha256": "12ab165cab6ae98c0f16619ed97b6db267237965f039bc41dcbfcb54bfefba35"
+  },
+  {
+    "file": "receipts-12.jsonl.xz",
+    "records": 1,
+    "rows": 3672,
+    "sha256": "953453b248963f984dbb107dbda14a494a4f31d4d4ab812b17731e0d21faf0e4",
+    "raw_sha256": "8455cd4b1e6f3ca8567969292aaf3feb3626b62121f0dfccfe930f14099472d2"
+  }
+]

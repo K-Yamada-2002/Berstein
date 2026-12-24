@@ -130,7 +130,7 @@ def Good (row : RowData) (a b r x : ℝ) : Prop :=
     let y := if row.sign then (1-t.2,1-t.1) else t
     d.i < 42 ∧ d.j < 42 ∧ -419 ≤ k ∧ k < 419 ∧
     legal row.i d.left d.i = true ∧ legal row.j d.right d.j = true ∧
-    0 < d.left.length+d.right.length ∧
+    (0 < d.left.length+d.right.length ∨ d.i ≠ row.i ∨ d.j ≠ row.j) ∧
     Encl sides[d.i]!.shape (wordImage d.left.reverse a) ∧
     Encl sides[d.j]!.shape (wordImage d.right.reverse b) ∧
     (cut k : ℝ) ≤ r*(t.2-t.1)/(l.2-l.1) ∧ r*(t.2-t.1)/(l.2-l.1) ≤ (cut (k+1):ℝ) ∧
@@ -156,7 +156,7 @@ theorem checkDonor_sound {row : RowData} {box : Box} {don : Donated TraceDonor}
       legal row.i d.left d.i = true ∧ legal row.j d.right d.j = true ∧
       axisCheck row.i d.left d.i = true ∧ axisCheck row.j d.right d.j = true ∧
       0 ≤ box.left.1 ∧ 0 ≤ box.right.1 ∧ 0 ≤ box.ratio.1 ∧
-      0 < d.left.length+d.right.length ∧ d.band.1 ≤ 208 ∧ d.band.2 ≤ 208 ∧
+      (0 < d.left.length+d.right.length ∨ d.i ≠ row.i ∨ d.j ≠ row.j) ∧ d.band.1 ≤ 208 ∧ d.band.2 ≤ 208 ∧
       0 < p.2.2.1 ∧ 0 < q.2.2.1 ∧ -419 ≤ d.first ∧ d.first ≤ d.last ∧ d.last < 419 ∧
       cut d.first ≤ box.ratio.1*q.2.2.1/p.2.2.2 ∧
       box.ratio.2*q.2.2.2/p.2.2.1 ≤ cut (d.last+1) ∧
@@ -280,7 +280,7 @@ theorem accepted_row_successor {row : RowData} {box : Box} {need : List Band}
       let t := actualAxis row.j d.right d.j b
       let y := if row.sign then (1-t.2,1-t.1) else t
       legal row.i d.left d.i = true ∧ legal row.j d.right d.j = true ∧
-      0 < d.left.length+d.right.length ∧
+      (0 < d.left.length+d.right.length ∨ d.i ≠ row.i ∨ d.j ≠ row.j) ∧
       Encl sides[d.i]!.shape (wordImage d.left.reverse a) ∧
       Encl sides[d.j]!.shape (wordImage d.right.reverse b) ∧
       (cut k : ℝ) ≤ r*(t.2-t.1)/(l.2-l.1) ∧ r*(t.2-t.1)/(l.2-l.1) ≤ (cut (k+1):ℝ) ∧

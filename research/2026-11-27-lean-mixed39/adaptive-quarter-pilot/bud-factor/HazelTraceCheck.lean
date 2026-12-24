@@ -47,7 +47,8 @@ def checkDonor (row : RowData) (box : Box) (don : Donated TraceDonor) : Bool :=
   0 ≤ box.left.1 && box.left.1 ≤ box.left.2 &&
   0 ≤ box.right.1 && box.right.1 ≤ box.right.2 &&
   0 ≤ box.ratio.1 && box.ratio.1 ≤ box.ratio.2 &&
-  0 < d.left.length+d.right.length && d.left.length+d.right.length ≤ 8 &&
+  decide (0 < d.left.length+d.right.length ∨ d.i ≠ row.i ∨ d.j ≠ row.j) &&
+  d.left.length+d.right.length ≤ 8 &&
   0 ≤ d.band.1 && d.band.1 < d.band.2 && d.band.2 ≤ 208 &&
   0 < w.1 && w.1 ≤ w.2 && 0 < t.1 && t.1 ≤ t.2 &&
   -419 ≤ d.first && d.first ≤ d.last && d.last < 419 &&
@@ -56,6 +57,18 @@ def checkDonor (row : RowData) (box : Box) (don : Donated TraceDonor) : Bool :=
   mix a b box.ratio.1 ≤ don.band.1 && mix a b box.ratio.2 ≤ don.band.1 &&
   don.band.2 ≤ mix c e box.ratio.1 && don.band.2 ≤ mix c e box.ratio.2 &&
   don.band.1 < don.band.2
+
+/-- Empty words with unchanged states cannot be used as a free loop,
+regardless of the proposed numerical bounds. -/
+theorem checkDonor_noop_rejected {row : RowData} {box : Box}
+    {don : Donated TraceDonor}
+    (hl : don.certificate.left = []) (hr : don.certificate.right = [])
+    (hi : don.certificate.i = row.i) (hj : don.certificate.j = row.j) :
+    checkDonor row box don = false := by
+  unfold checkDonor
+  simp [hl,hr,hi,hj]
+
+#print axioms checkDonor_noop_rejected
 
 -- No native-decide claim: this is an executable arithmetic check.
 -- The separate HazelTraceSound gives its real semantics.

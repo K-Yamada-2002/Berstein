@@ -1,0 +1,13 @@
+'Berstein.AdaptiveHazelTraceCheck.parseRows_implies_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.AdaptiveHazelTraceCheck.checkedRowCached_implies_accepted' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berstein.AdaptiveHazelTraceCheck.checked_cached_partition_to_all' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berstein.AdaptiveHazelTraceCheck.hazel_span_of_cached_partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berstein.AdaptiveHazelTraceCheck.hazel_span_of_parsed_cached_partition' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

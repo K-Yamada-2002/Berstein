@@ -3,7 +3,7 @@
 The factor mode reuses the Bud exporter. The Bernstein mode retains the
 common shape parameter using three quadratic Bernstein coefficients,
 with outward integer rounding. Lean independently checks every donor.
-Usage: emit-hazel-trace.py verify.cpp ids.txt|--runtime-ids [factor|bernstein|bernstein-tight|original|original-zero]
+Usage: emit-hazel-trace.py verify.cpp ids.txt|--runtime-ids [factor|bernstein|bernstein-tight|bernstein-tight-zero|original|original-zero]
 """
 from pathlib import Path
 import subprocess
@@ -17,7 +17,7 @@ if not runtime:
     ids=sorted(set(map(int,Path(sys.argv[2]).read_text().split())))
     assert ids and all(0<=i<1478232 for i in ids)
 mode=sys.argv[3] if len(sys.argv)>3 else "factor"
-assert mode in ("factor","bernstein","bernstein-tight","original","original-zero")
+assert mode in ("factor","bernstein","bernstein-tight","bernstein-tight-zero","original","original-zero")
 if mode in ("original","original-zero"):
     s=src.read_text()
     opening="                Segment x0,Segment x1,Segment y0,Segment y1) {\n        int parity="
@@ -26,7 +26,11 @@ if mode in ("original","original-zero"):
         s=s.replace(opening,opening.replace("        int parity=","        if (x.length+y.length == 0) return;\n        int parity="))
 else:
     s=subprocess.check_output([sys.executable,str(here/"factor-verifier.py"),str(src)],text=True)
-if mode in ("bernstein","bernstein-tight"):
+if mode=="bernstein-tight-zero":
+    old="        if (x.length+y.length == 0) return;"
+    assert s.count(old)==1
+    s=s.replace(old,"        if (x.length+y.length == 0 && x.state==i && y.state==j) return;")
+if mode in ("bernstein","bernstein-tight","bernstein-tight-zero"):
     # Add tighter bounds to the existing conservative factor result.
     marker='Range factor_span(const Side& parent,const Axis& ax,int left,int right){'
     assert s.count(marker)==1
@@ -54,7 +58,7 @@ Range bern_ratio(Range m,Range M,Range u,Range v,Int a,Int b){
     old='    return {lo.lo,min(Q,hi.hi)};'
     new='''    auto z=prod(k,bern_ratio(parent.m,parent.M,u,v,a,b));
     return {max(lo.lo,z.lo),min({Q,hi.hi,z.hi})};'''
-    if mode=="bernstein-tight":
+    if mode in ("bernstein-tight","bernstein-tight-zero"):
         new="""    auto z=prod(k,bern_ratio(parent.m,parent.M,u,v,a,b));
     auto x=ax.segments[left], y=ax.segments[right];
     return {max({lo.lo,z.lo,x.right.lo-y.left.hi}),
