@@ -1,0 +1,2 @@
+{"kind": "switch", "K": 1, "states": 37622, "central3_edges": 37121, "bounds": ["4274001566078370685444659/1000000000000000000000000", "4274001566078370685444661/1000000000000000000000000"], "safe": false, "unsafe": true, "sharp": false, "candidates": 0, "winning_types": []}
+{"kind": "switch", "K": 2, "states": 33890, "central3_edges": 33437, "bounds": ["85375247044257356297779/20000000000000000000000", "533595294026608476861119/125000000000000000000000"], "safe": true, "unsafe": false, "sharp": false, "candidates": 0, "winning_types": []}

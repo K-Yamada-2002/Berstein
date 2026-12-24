@@ -1,0 +1,277 @@
+{
+  "root": [
+    "112",
+    "12111"
+  ],
+  "radius": 24,
+  "bans": [
+    "1313",
+    "3131",
+    "21312",
+    "111312",
+    "213111",
+    "21131212",
+    "21131213",
+    "21213112",
+    "31213112",
+    "111213112",
+    "211312111",
+    "1211213112",
+    "1211312112",
+    "2112131121",
+    "2112131123",
+    "2113121121",
+    "2113121123",
+    "3211213112",
+    "3211312112"
+  ],
+  "threshold": "43101/10000",
+  "bulk": {
+    "position": null,
+    "visits": 63,
+    "ok": 33
+  },
+  "near": [
+    {
+      "position": -24,
+      "visits": 63,
+      "ok": 33
+    },
+    {
+      "position": -23,
+      "visits": 63,
+      "ok": 33
+    },
+    {
+      "position": -22,
+      "visits": 63,
+      "ok": 33
+    },
+    {
+      "position": -21,
+      "visits": 63,
+      "ok": 33
+    },
+    {
+      "position": -20,
+      "visits": 63,
+      "ok": 33
+    },
+    {
+      "position": -19,
+      "visits": 63,
+      "ok": 33
+    },
+    {
+      "position": -18,
+      "visits": 63,
+      "ok": 33
+    },
+    {
+      "position": -17,
+      "visits": 63,
+      "ok": 33
+    },
+    {
+      "position": -16,
+      "visits": 63,
+      "ok": 33
+    },
+    {
+      "position": -15,
+      "visits": 63,
+      "ok": 33
+    },
+    {
+      "position": -14,
+      "visits": 63,
+      "ok": 33
+    },
+    {
+      "position": -13,
+      "visits": 63,
+      "ok": 33
+    },
+    {
+      "position": -12,
+      "visits": 63,
+      "ok": 33
+    },
+    {
+      "position": -11,
+      "visits": 63,
+      "ok": 33
+    },
+    {
+      "position": -10,
+      "visits": 63,
+      "ok": 33
+    },
+    {
+      "position": -9,
+      "visits": 63,
+      "ok": 33
+    },
+    {
+      "position": -8,
+      "visits": 49,
+      "ok": 21
+    },
+    {
+      "position": -7,
+      "visits": 33,
+      "ok": 15
+    },
+    {
+      "position": -6,
+      "visits": 23,
+      "ok": 10
+    },
+    {
+      "position": -5,
+      "visits": 34,
+      "ok": 14
+    },
+    {
+      "position": -4,
+      "visits": 5,
+      "ok": 3
+    },
+    {
+      "position": -3,
+      "visits": 0,
+      "ok": 0
+    },
+    {
+      "position": -2,
+      "visits": 0,
+      "ok": 0
+    },
+    {
+      "position": -1,
+      "visits": 0,
+      "ok": 0
+    },
+    {
+      "position": 1,
+      "visits": 0,
+      "ok": 0
+    },
+    {
+      "position": 2,
+      "visits": 0,
+      "ok": 0
+    },
+    {
+      "position": 3,
+      "visits": 0,
+      "ok": 0
+    },
+    {
+      "position": 4,
+      "visits": 0,
+      "ok": 0
+    },
+    {
+      "position": 5,
+      "visits": 0,
+      "ok": 0
+    },
+    {
+      "position": 6,
+      "visits": 8,
+      "ok": 3
+    },
+    {
+      "position": 7,
+      "visits": 10,
+      "ok": 5
+    },
+    {
+      "position": 8,
+      "visits": 19,
+      "ok": 7
+    },
+    {
+      "position": 9,
+      "visits": 32,
+      "ok": 15
+    },
+    {
+      "position": 10,
+      "visits": 42,
+      "ok": 18
+    },
+    {
+      "position": 11,
+      "visits": 59,
+      "ok": 29
+    },
+    {
+      "position": 12,
+      "visits": 63,
+      "ok": 33
+    },
+    {
+      "position": 13,
+      "visits": 63,
+      "ok": 33
+    },
+    {
+      "position": 14,
+      "visits": 63,
+      "ok": 33
+    },
+    {
+      "position": 15,
+      "visits": 63,
+      "ok": 33
+    },
+    {
+      "position": 16,
+      "visits": 63,
+      "ok": 33
+    },
+    {
+      "position": 17,
+      "visits": 63,
+      "ok": 33
+    },
+    {
+      "position": 18,
+      "visits": 63,
+      "ok": 33
+    },
+    {
+      "position": 19,
+      "visits": 63,
+      "ok": 33
+    },
+    {
+      "position": 20,
+      "visits": 63,
+      "ok": 33
+    },
+    {
+      "position": 21,
+      "visits": 63,
+      "ok": 33
+    },
+    {
+      "position": 22,
+      "visits": 63,
+      "ok": 33
+    },
+    {
+      "position": 23,
+      "visits": 63,
+      "ok": 33
+    },
+    {
+      "position": 24,
+      "visits": 63,
+      "ok": 33
+    }
+  ],
+  "passed": true
+}

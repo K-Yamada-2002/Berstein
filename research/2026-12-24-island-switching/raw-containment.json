@@ -1,0 +1,9 @@
+{
+  "A_states": 15967,
+  "B_states": 15967,
+  "switch_states": 33890,
+  "absent_bans": 15,
+  "reversal": true,
+  "strict_word": "111311132212311131112",
+  "switch_contains_both_by_optional_mode": true
+}

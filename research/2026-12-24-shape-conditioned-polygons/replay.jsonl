@@ -1,0 +1,14 @@
+{"adaptive_quarter_triangles": 28, "closed_table": false, "coarse_donors": 10, "exact_intersections": 50, "partial_coarse_donors": 8, "quarter_triangles_if_coarse": 40, "short13_actual_local_donor": true, "source_parent_triangles": 2, "whole_only_coarsening_rejected": true}
+{"K": 4, "closed_table": false, "conditioned_counts": {"(0, 0)": 66, "(1, 0)": 62, "(2, 0)": 62, "(3, 0)": 61}, "conditioned_total_leaves": 251, "parent_pieces": 8, "shape_conditioned_actual_short13": true, "shape_preimage_pairs": 4, "strictly_smaller": true, "triangle_depth": 2, "uniform_leaf_count_per_shape_pair": 66, "uniform_total_leaves": 264}
+{"K": 8, "closed_table": false, "conditioned_counts": {"(0, 0)": 488, "(0, 1)": 461, "(1, 0)": 482, "(1, 1)": 467, "(2, 0)": 478, "(2, 1)": 470, "(3, 0)": 484, "(3, 1)": 464, "(4, 0)": 486, "(4, 1)": 460, "(5, 0)": 480, "(5, 1)": 463, "(6, 0)": 480, "(6, 1)": 466, "(7, 0)": 478, "(7, 1)": 465}, "conditioned_total_leaves": 7572, "parent_pieces": 32, "shape_conditioned_actual_short13": true, "shape_preimage_pairs": 16, "strictly_smaller": true, "triangle_depth": 4, "uniform_leaf_count_per_shape_pair": 529, "uniform_total_leaves": 8464}
+{"checked_shape_pieces": 32, "closed_table": false, "conditioned_child_leaves": 251, "exact_intersections": 1608, "mutation_rejected": true, "parent_shape_triangle_rows": 32, "shape_conditioned_checker_local_acceptance": true}
+{"K": 1, "closed_table": false, "coarse": 10, "conditional_total": 28, "conditioned_counts": {"(0, 0)": 28}, "depth": 1, "independent_polygon_clipping": true, "uniform_leaves": 28, "uniform_total": 28}
+{"K": 4, "closed_table": false, "coarse": 10, "conditional_total": 251, "conditioned_counts": {"(0, 0)": 66, "(1, 0)": 62, "(2, 0)": 62, "(3, 0)": 61}, "depth": 2, "independent_polygon_clipping": true, "uniform_leaves": 66, "uniform_total": 264}
+{"K": 8, "closed_table": false, "coarse": 10, "conditional_total": 7572, "conditioned_counts": {"(0, 0)": 488, "(0, 1)": 461, "(1, 0)": 482, "(1, 1)": 467, "(2, 0)": 478, "(2, 1)": 470, "(3, 0)": 484, "(3, 1)": 464, "(4, 0)": 486, "(4, 1)": 460, "(5, 0)": 480, "(5, 1)": 463, "(6, 0)": 480, "(6, 1)": 466, "(7, 0)": 478, "(7, 1)": 465}, "depth": 4, "independent_polygon_clipping": true, "uniform_leaves": 529, "uniform_total": 8464}
+{"complete_adaptive_mask_verified": true, "intersected_child_triangles": 486, "leaf_images": 80, "max_triangle_subdivision_depth": 0, "refined_ancestors": 20, "triangles": 80}
+{"complete_adaptive_mask_verified": true, "intersected_child_triangles": 486, "leaf_images": 80, "max_triangle_subdivision_depth": 0, "refined_ancestors": 20, "triangles": 80}
+{"child_shape_pieces": 80}
+{"complete_adaptive_mask_verified": true, "intersected_child_triangles": 13295, "leaf_images": 1145, "max_triangle_subdivision_depth": 0, "refined_ancestors": 0, "triangles": 1145}
+{"child_shape_pieces": 1818}
+adaptive mutation: rejected
+conditioned mutation: rejected

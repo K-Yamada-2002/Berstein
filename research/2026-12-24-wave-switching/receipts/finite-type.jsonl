@@ -1,0 +1,9 @@
+{"containment": {"A_in_switch": [true, [], 87], "B_in_switch": [true, [], 94], "strict_union": [[1, 2, 1, 3, 1, 1, 2, 2, 1, 2, 1, 3, 1], 178]}}
+{"n": 5, "bans": 3, "words": 232, "new_bans": ["21312"], "equal": false, "counterexample": "111312", "product_states": 57}
+{"n": 6, "bans": 5, "words": 679, "new_bans": ["111312", "213111"], "equal": false, "counterexample": "21131212", "product_states": 81}
+{"n": 7, "bans": 5, "words": 1986, "new_bans": [], "equal": false, "counterexample": "21131212", "product_states": 81}
+{"n": 8, "bans": 9, "words": 5803, "new_bans": ["21131212", "21131213", "21213112", "31213112"], "equal": false, "counterexample": "111213112", "product_states": 92}
+{"n": 9, "bans": 13, "words": 16954, "new_bans": ["111213112", "211213112", "211312111", "211312112"], "equal": false, "counterexample": "121311212131", "product_states": 139}
+{"n": 10, "bans": 13, "words": 49535, "new_bans": [], "equal": false, "counterexample": "121311212131", "product_states": 139}
+{"n": 11, "bans": 13, "words": 144724, "new_bans": [], "equal": false, "counterexample": "121311212131", "product_states": 139}
+{"n": 12, "bans": 15, "words": 422838, "new_bans": ["121311212131", "131212113121"], "equal": false, "counterexample": "1213112112131", "product_states": 173}
