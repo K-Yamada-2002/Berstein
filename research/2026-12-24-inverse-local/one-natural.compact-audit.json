@@ -1,0 +1,33 @@
+{
+  "parent": 73133651975,
+  "polygons": 10,
+  "constraints": 47,
+  "deps": 21,
+  "parts": 1,
+  "exact_old_leaf_fail": true,
+  "old_leaf_counts": {
+    "outside_or_nonpositive": 453,
+    "missing_child": 46
+  },
+  "moves": 499,
+  "move_menu_sizes": [
+    25,
+    20
+  ],
+  "decoded_parent": [
+    9,
+    17,
+    0,
+    16,
+    215,
+    1
+  ],
+  "old_shape_subrectangle": [
+    0,
+    0,
+    2
+  ],
+  "old_leaf_node": 1636,
+  "old_depth": 5,
+  "scope": "actual extracted local mask only; not closed"
+}

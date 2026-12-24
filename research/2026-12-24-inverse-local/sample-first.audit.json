@@ -1,0 +1,110 @@
+[
+  {
+    "parent": 10386503681,
+    "polygons": 20,
+    "constraints": 170,
+    "deps": 339,
+    "parts": 1,
+    "shape_pieces": 20,
+    "accepted": true
+  },
+  {
+    "parent": 73133651975,
+    "polygons": 10,
+    "constraints": 47,
+    "deps": 21,
+    "parts": 1,
+    "shape_pieces": 10,
+    "accepted": true
+  },
+  {
+    "parent": 70875140097,
+    "polygons": 63,
+    "constraints": 472,
+    "deps": 690,
+    "parts": 4,
+    "shape_pieces": 80,
+    "accepted": true
+  },
+  {
+    "parent": 14406383617,
+    "polygons": 7,
+    "constraints": 42,
+    "deps": 27,
+    "parts": 1,
+    "shape_pieces": 7,
+    "accepted": true
+  },
+  {
+    "parent": 120927215617,
+    "polygons": 15,
+    "constraints": 184,
+    "deps": 346,
+    "parts": 1,
+    "shape_pieces": 20,
+    "accepted": true
+  },
+  {
+    "parent": 118271742977,
+    "polygons": 10,
+    "constraints": 63,
+    "deps": 300,
+    "parts": 1,
+    "shape_pieces": 20,
+    "accepted": true
+  },
+  {
+    "parent": 25931954177,
+    "polygons": 15,
+    "constraints": 108,
+    "deps": 60,
+    "parts": 1,
+    "shape_pieces": 15,
+    "accepted": true
+  },
+  {
+    "parent": 124250575879,
+    "polygons": 16,
+    "constraints": 131,
+    "deps": 153,
+    "parts": 1,
+    "shape_pieces": 24,
+    "accepted": true
+  },
+  {
+    "parent": 76640423937,
+    "polygons": 12,
+    "constraints": 73,
+    "deps": 137,
+    "parts": 1,
+    "shape_pieces": 21,
+    "accepted": true
+  },
+  {
+    "parent": 87612107777,
+    "polygons": 9,
+    "constraints": 19,
+    "deps": 65,
+    "parts": 1,
+    "shape_pieces": 9,
+    "accepted": true
+  },
+  {
+    "parent": 101303437313,
+    "polygons": 18,
+    "constraints": 173,
+    "deps": 156,
+    "parts": 1,
+    "shape_pieces": 18,
+    "accepted": true
+  },
+  {
+    "parent": 96987262977,
+    "polygons": 13,
+    "constraints": 206,
+    "deps": 429,
+    "parts": 1,
+    "shape_pieces": 18,
+    "accepted": true
+  }
+]

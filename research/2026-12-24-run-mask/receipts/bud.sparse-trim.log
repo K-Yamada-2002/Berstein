@@ -1,0 +1,25 @@
+resumed 0 deleted atoms
+GC pruned 0 blocks, 0 atoms; remain 18977 pending 2434 trimmed 0 trimmed atoms 0
+RESTORE 1000/1000 live blocks, 18977 retained atoms
+GC pruned 0 blocks, 0 atoms; remain 18977 pending 2434 trimmed 0 trimmed atoms 0
+TRIM_RECAPTURE tries 0 success 0 donor width 0 -> 0 pending 2434 -> 2434 seconds 0.00139683
+GC pruned 0 blocks, 0 atoms; remain 31819 pending 2163 trimmed 0 trimmed atoms 0
+SATURATE pass 0 attempts 49328 added atoms 12842 pending 2434 -> 2163 seconds 18.5302
+GC pruned 0 blocks, 0 atoms; remain 32498 pending 2144 trimmed 0 trimmed atoms 0
+SATURATE pass 1 attempts 38739 added atoms 679 pending 2163 -> 2144 seconds 33.0428
+GC pruned 0 blocks, 0 atoms; remain 32539 pending 2143 trimmed 0 trimmed atoms 0
+SATURATE pass 2 attempts 37502 added atoms 41 pending 2144 -> 2143 seconds 45.9826
+GC pruned 0 blocks, 0 atoms; remain 32540 pending 2143 trimmed 0 trimmed atoms 0
+SATURATE pass 3 attempts 37421 added atoms 1 pending 2143 -> 2143 seconds 61.262
+GC pruned 0 blocks, 0 atoms; remain 32540 pending 2143 trimmed 0 trimmed atoms 0
+SATURATE pass 4 attempts 37419 added atoms 0 pending 2143 -> 2143 seconds 79.9106
+GC pruned 3 blocks, 3 atoms; remain 32533 pending 2125 trimmed 4 trimmed atoms 4
+REROUTE tries 722 success 42 atoms 548 pending 2143 -> 2125 seconds 1.83237
+GC pruned 241 blocks, 404 atoms; remain 31959 pending 1947 trimmed 88 trimmed atoms 170
+PARTIAL_REROUTE tries 13812 replaced 619 split 615 new-residual 619 inherited-residual 0 pending 2125 -> 1947 seconds 6.1507
+GC pruned 1 blocks, 1 atoms; remain 31956 pending 1947 trimmed 2 trimmed atoms 2
+TRIM_RECAPTURE tries 92 success 88 donor width 9837 -> 6717 pending 1947 -> 1947 seconds 0.0125784
+pops 4096 checks 219135 removed 0 active atoms 77767 pending 1230 blocks 13909 invalidations 0 hints 0 pref 0/0 deep 0/0 elapsed 0.67015
+GC pruned 0 blocks, 0 atoms; remain 86526 pending 0 trimmed 0 trimmed atoms 0
+ROOT RUN 1593 2 3
+CLOSED atoms 86526 pops 6041 checks 221080 removed 0 blocks 15854 invalidations 0 hints 0 pref 0/0 deep 0/0 elapsed 0.887481

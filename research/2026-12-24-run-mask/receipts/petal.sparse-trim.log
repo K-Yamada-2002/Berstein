@@ -1,0 +1,25 @@
+resumed 0 deleted atoms
+GC pruned 0 blocks, 0 atoms; remain 16175 pending 2124 trimmed 0 trimmed atoms 0
+RESTORE 1000/1000 live blocks, 16175 retained atoms
+GC pruned 0 blocks, 0 atoms; remain 16175 pending 2124 trimmed 0 trimmed atoms 0
+TRIM_RECAPTURE tries 0 success 0 donor width 0 -> 0 pending 2124 -> 2124 seconds 0.00135825
+GC pruned 0 blocks, 0 atoms; remain 30491 pending 1552 trimmed 0 trimmed atoms 0
+SATURATE pass 0 attempts 27120 added atoms 14316 pending 2124 -> 1552 seconds 15.4536
+GC pruned 0 blocks, 0 atoms; remain 31589 pending 1496 trimmed 0 trimmed atoms 0
+SATURATE pass 1 attempts 16812 added atoms 1098 pending 1552 -> 1496 seconds 25.0632
+GC pruned 0 blocks, 0 atoms; remain 31765 pending 1484 trimmed 0 trimmed atoms 0
+SATURATE pass 2 attempts 14938 added atoms 176 pending 1496 -> 1484 seconds 36.1396
+GC pruned 0 blocks, 0 atoms; remain 31777 pending 1484 trimmed 0 trimmed atoms 0
+SATURATE pass 3 attempts 14612 added atoms 12 pending 1484 -> 1484 seconds 45.9562
+GC pruned 0 blocks, 0 atoms; remain 31777 pending 1484 trimmed 0 trimmed atoms 0
+SATURATE pass 4 attempts 14588 added atoms 0 pending 1484 -> 1484 seconds 59.2267
+GC pruned 87 blocks, 131 atoms; remain 31579 pending 1371 trimmed 33 trimmed atoms 67
+REROUTE tries 651 success 156 atoms 2576 pending 1484 -> 1371 seconds 0.517949
+GC pruned 248 blocks, 355 atoms; remain 31092 pending 1088 trimmed 82 trimmed atoms 132
+PARTIAL_REROUTE tries 7820 replaced 483 split 483 new-residual 483 inherited-residual 0 pending 1371 -> 1088 seconds 3.53222
+GC pruned 3 blocks, 10 atoms; remain 31080 pending 1088 trimmed 1 trimmed atoms 2
+TRIM_RECAPTURE tries 109 success 101 donor width 13748 -> 8636 pending 1088 -> 1088 seconds 0.0182418
+pops 4096 checks 100749 removed 0 active atoms 56496 pending 95 blocks 14012 invalidations 0 hints 0 pref 0/0 deep 0/0 elapsed 0.399896
+GC pruned 0 blocks, 0 atoms; remain 57044 pending 0 trimmed 0 trimmed atoms 0
+ROOT RUN 1036 2 33
+CLOSED atoms 57044 pops 4302 checks 100955 removed 0 blocks 14218 invalidations 0 hints 0 pref 0/0 deep 0/0 elapsed 0.427192

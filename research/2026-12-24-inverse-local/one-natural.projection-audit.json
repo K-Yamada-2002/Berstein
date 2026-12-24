@@ -1,0 +1,1 @@
+{"base_queries": 67, "constraints": 47, "dead_queries": 21, "deps": 21, "exact_projected_full_mask_comparison": true, "old_leaf_counts": {"missing_child": 46, "outside_or_nonpositive": 453}, "parent": 73133651975, "polygons": 10, "source_state_sha256": "c2a46ae15c8e9e53bc0f62bcec4c5b19c0a773ab10fddcf8080d5f55b04b6d67", "split_queries": 68}
