@@ -1,0 +1,449 @@
+{
+  "bans": [
+    "23132112131123132",
+    "23132113121123132"
+  ],
+  "state_count": 42,
+  "context_pairs": 81,
+  "edges": 231,
+  "affected_states": 15,
+  "unrealized_universal_states": [],
+  "records": [
+    {
+      "state": 0,
+      "contexts": 1,
+      "distinct_bad": 1,
+      "ordinary_words": 8421,
+      "union_bad": 0,
+      "realizes_universal": [
+        ""
+      ]
+    },
+    {
+      "state": 1,
+      "contexts": 1,
+      "distinct_bad": 1,
+      "ordinary_words": 8063,
+      "union_bad": 0,
+      "realizes_universal": [
+        ""
+      ]
+    },
+    {
+      "state": 2,
+      "contexts": 1,
+      "distinct_bad": 1,
+      "ordinary_words": 8063,
+      "union_bad": 0,
+      "realizes_universal": [
+        ""
+      ]
+    },
+    {
+      "state": 3,
+      "contexts": 1,
+      "distinct_bad": 1,
+      "ordinary_words": 8063,
+      "union_bad": 0,
+      "realizes_universal": [
+        ""
+      ]
+    },
+    {
+      "state": 4,
+      "contexts": 1,
+      "distinct_bad": 1,
+      "ordinary_words": 8610,
+      "union_bad": 0,
+      "realizes_universal": [
+        "2"
+      ]
+    },
+    {
+      "state": 5,
+      "contexts": 1,
+      "distinct_bad": 1,
+      "ordinary_words": 8610,
+      "union_bad": 0,
+      "realizes_universal": [
+        "2"
+      ]
+    },
+    {
+      "state": 6,
+      "contexts": 1,
+      "distinct_bad": 1,
+      "ordinary_words": 8610,
+      "union_bad": 0,
+      "realizes_universal": [
+        "2"
+      ]
+    },
+    {
+      "state": 7,
+      "contexts": 1,
+      "distinct_bad": 1,
+      "ordinary_words": 7928,
+      "union_bad": 0,
+      "realizes_universal": [
+        ""
+      ]
+    },
+    {
+      "state": 8,
+      "contexts": 1,
+      "distinct_bad": 1,
+      "ordinary_words": 6213,
+      "union_bad": 0,
+      "realizes_universal": [
+        ""
+      ]
+    },
+    {
+      "state": 9,
+      "contexts": 1,
+      "distinct_bad": 1,
+      "ordinary_words": 925,
+      "union_bad": 0,
+      "realizes_universal": [
+        ""
+      ]
+    },
+    {
+      "state": 10,
+      "contexts": 1,
+      "distinct_bad": 1,
+      "ordinary_words": 2701,
+      "union_bad": 0,
+      "realizes_universal": [
+        ""
+      ]
+    },
+    {
+      "state": 11,
+      "contexts": 1,
+      "distinct_bad": 1,
+      "ordinary_words": 6883,
+      "union_bad": 0,
+      "realizes_universal": [
+        ""
+      ]
+    },
+    {
+      "state": 12,
+      "contexts": 1,
+      "distinct_bad": 1,
+      "ordinary_words": 2883,
+      "union_bad": 0,
+      "realizes_universal": [
+        ""
+      ]
+    },
+    {
+      "state": 13,
+      "contexts": 1,
+      "distinct_bad": 1,
+      "ordinary_words": 7892,
+      "union_bad": 0,
+      "realizes_universal": [
+        ""
+      ]
+    },
+    {
+      "state": 14,
+      "contexts": 1,
+      "distinct_bad": 1,
+      "ordinary_words": 5830,
+      "union_bad": 0,
+      "realizes_universal": [
+        ""
+      ]
+    },
+    {
+      "state": 15,
+      "contexts": 4,
+      "distinct_bad": 2,
+      "ordinary_words": 8650,
+      "union_bad": 118,
+      "realizes_universal": [
+        "2313211213112",
+        "2313211312112"
+      ]
+    },
+    {
+      "state": 16,
+      "contexts": 1,
+      "distinct_bad": 1,
+      "ordinary_words": 8650,
+      "union_bad": 0,
+      "realizes_universal": [
+        "2"
+      ]
+    },
+    {
+      "state": 17,
+      "contexts": 2,
+      "distinct_bad": 1,
+      "ordinary_words": 8650,
+      "union_bad": 0,
+      "realizes_universal": [
+        "2",
+        "23132"
+      ]
+    },
+    {
+      "state": 18,
+      "contexts": 2,
+      "distinct_bad": 2,
+      "ordinary_words": 8046,
+      "union_bad": 1,
+      "realizes_universal": [
+        "231321121"
+      ]
+    },
+    {
+      "state": 19,
+      "contexts": 1,
+      "distinct_bad": 1,
+      "ordinary_words": 8046,
+      "union_bad": 0,
+      "realizes_universal": [
+        ""
+      ]
+    },
+    {
+      "state": 20,
+      "contexts": 2,
+      "distinct_bad": 1,
+      "ordinary_words": 8046,
+      "union_bad": 0,
+      "realizes_universal": [
+        "",
+        "231321"
+      ]
+    },
+    {
+      "state": 21,
+      "contexts": 2,
+      "distinct_bad": 1,
+      "ordinary_words": 8338,
+      "union_bad": 0,
+      "realizes_universal": [
+        "",
+        "2313211"
+      ]
+    },
+    {
+      "state": 22,
+      "contexts": 2,
+      "distinct_bad": 1,
+      "ordinary_words": 7650,
+      "union_bad": 0,
+      "realizes_universal": [
+        "",
+        "23132113"
+      ]
+    },
+    {
+      "state": 23,
+      "contexts": 2,
+      "distinct_bad": 2,
+      "ordinary_words": 5125,
+      "union_bad": 1,
+      "realizes_universal": [
+        "231321131"
+      ]
+    },
+    {
+      "state": 24,
+      "contexts": 2,
+      "distinct_bad": 2,
+      "ordinary_words": 6550,
+      "union_bad": 4,
+      "realizes_universal": [
+        "2313211312"
+      ]
+    },
+    {
+      "state": 25,
+      "contexts": 2,
+      "distinct_bad": 2,
+      "ordinary_words": 1910,
+      "union_bad": 13,
+      "realizes_universal": [
+        "23132113121"
+      ]
+    },
+    {
+      "state": 26,
+      "contexts": 2,
+      "distinct_bad": 2,
+      "ordinary_words": 5578,
+      "union_bad": 40,
+      "realizes_universal": [
+        "231321131211"
+      ]
+    },
+    {
+      "state": 27,
+      "contexts": 2,
+      "distinct_bad": 2,
+      "ordinary_words": 6559,
+      "union_bad": 4,
+      "realizes_universal": [
+        "2313211213"
+      ]
+    },
+    {
+      "state": 28,
+      "contexts": 2,
+      "distinct_bad": 2,
+      "ordinary_words": 1938,
+      "union_bad": 13,
+      "realizes_universal": [
+        "23132112131"
+      ]
+    },
+    {
+      "state": 29,
+      "contexts": 2,
+      "distinct_bad": 2,
+      "ordinary_words": 5661,
+      "union_bad": 40,
+      "realizes_universal": [
+        "231321121311"
+      ]
+    },
+    {
+      "state": 30,
+      "contexts": 3,
+      "distinct_bad": 2,
+      "ordinary_words": 8581,
+      "union_bad": 346,
+      "realizes_universal": [
+        "23132112131123",
+        "23132113121123"
+      ]
+    },
+    {
+      "state": 31,
+      "contexts": 1,
+      "distinct_bad": 1,
+      "ordinary_words": 8581,
+      "union_bad": 0,
+      "realizes_universal": [
+        ""
+      ]
+    },
+    {
+      "state": 32,
+      "contexts": 4,
+      "distinct_bad": 2,
+      "ordinary_words": 7847,
+      "union_bad": 1013,
+      "realizes_universal": [
+        "231321121311231",
+        "231321131211231"
+      ]
+    },
+    {
+      "state": 33,
+      "contexts": 4,
+      "distinct_bad": 2,
+      "ordinary_words": 5896,
+      "union_bad": 2960,
+      "realizes_universal": [
+        "2313211213112313",
+        "2313211312112313"
+      ]
+    },
+    {
+      "state": 34,
+      "contexts": 1,
+      "distinct_bad": 1,
+      "ordinary_words": 5661,
+      "union_bad": 0,
+      "realizes_universal": [
+        ""
+      ]
+    },
+    {
+      "state": 35,
+      "contexts": 1,
+      "distinct_bad": 1,
+      "ordinary_words": 5303,
+      "union_bad": 0,
+      "realizes_universal": [
+        ""
+      ]
+    },
+    {
+      "state": 36,
+      "contexts": 6,
+      "distinct_bad": 2,
+      "ordinary_words": 5896,
+      "union_bad": 118,
+      "realizes_universal": [
+        "2313211213112",
+        "2313211312112"
+      ]
+    },
+    {
+      "state": 37,
+      "contexts": 1,
+      "distinct_bad": 1,
+      "ordinary_words": 5074,
+      "union_bad": 0,
+      "realizes_universal": [
+        ""
+      ]
+    },
+    {
+      "state": 38,
+      "contexts": 6,
+      "distinct_bad": 1,
+      "ordinary_words": 5896,
+      "union_bad": 0,
+      "realizes_universal": [
+        "",
+        "23",
+        "2313211213",
+        "23132112131123",
+        "23132113",
+        "23132113121123"
+      ]
+    },
+    {
+      "state": 39,
+      "contexts": 3,
+      "distinct_bad": 2,
+      "ordinary_words": 5192,
+      "union_bad": 1,
+      "realizes_universal": [
+        "231321121"
+      ]
+    },
+    {
+      "state": 40,
+      "contexts": 2,
+      "distinct_bad": 1,
+      "ordinary_words": 5578,
+      "union_bad": 0,
+      "realizes_universal": [
+        "",
+        "2313211"
+      ]
+    },
+    {
+      "state": 41,
+      "contexts": 4,
+      "distinct_bad": 2,
+      "ordinary_words": 4965,
+      "union_bad": 1013,
+      "realizes_universal": [
+        "231321121311231",
+        "231321131211231"
+      ]
+    }
+  ]
+}

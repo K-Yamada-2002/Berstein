@@ -1,0 +1,11 @@
+{
+  "states": 86,
+  "reachable_raw": 98,
+  "transition_checks": 392,
+  "shape_paths": 43134,
+  "early": 638,
+  "candidate_rows": 6197848,
+  "chart_sha256": "04880950e8bea374ea7bcb541fae78f432c6e83b24e527d0aa9d61e82a97d883",
+  "shape_sha256": "20e91c305638ec0c246dfd0f993481192526ea44b09c59d7055967a812ab1a78",
+  "rows_sha256": "b4493cf516340d56c12d1b2e426c613e71cd9df01b361cde60c379508cb512e2"
+}

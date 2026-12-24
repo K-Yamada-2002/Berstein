@@ -1,0 +1,13 @@
+e830bf4b499123d9f927096276d5d39462a7048330b8e89bf3e1dfc6bd3448e4  ./README.md
+38c261bad4cc3b38f89c6f4f181f39e6b5f86645226c3a4c7b08153f13cd8075  ./receipts/chain-independent.jsonl
+aae744a2b2bfbc70714ed495cea1500c2ddd52e6adf31fd9aab5309f52618923  ./receipts/chain.jsonl
+994aa4c7f5be0961f5251119f908bfb4bc730148c1e042759041e2fe1d92b1f3  ./receipts/deeper.jsonl
+5ae9c3b331133b6c50fb9fbcbfc8a6b098f88fb00b2f9e1df8e453e8e7b3499d  ./receipts/formula.json
+b19fafc12bb0e3da894f7d1030c98d67ef2ff5befccd97377fa90fbe1f89abfd  ./receipts/hazel-cap.json
+a21a52c781049a56725049e4480aa76a5563ad1ea0e05f0c288319f4c5ecaf95  ./receipts/scan.jsonl
+1b96393da2690fd04eba98bd139aa901e39c7f98cedf9898d63909879bac5ae8  ./replay.sh
+0d3a770f3b214601beb66683f9b1a01c6a768a004368d090de4f5899e852af6c  ./source/chain-independent.py
+f3a53dcac3a3a87723b31225dc03b8efb631b8fa4aafee5d536059c857d64c14  ./source/chain.py
+c02ac5586ceec389770db0b74b2dee7e9be8023588a20b41ccbdc9dfd9c95a89  ./source/exact-result.py
+54cde01db91fd35faaca698445ac43ae6b12ad0b98578d7eebc3fcfc7f834105  ./source/formula.py
+c6f366110d3bfffe92aa5bb2419b5db81b022288c6cb1060ce6c50745b4a71b2  ./source/scan.py

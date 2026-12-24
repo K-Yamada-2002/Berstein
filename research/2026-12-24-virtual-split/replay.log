@@ -1,0 +1,26 @@
+{"complete_canonical_mask_verified": true, "canonical_rows": 20, "expanded_rows": 40, "ordinary_rows": 20, "explicit_mirrored_ordinary_rows": 20, "inverse_rows": 0, "inverse_polygons": 0, "inverse_constraints": 0, "child_shape_pieces": 40, "child_intersections": 226, "affine_toy": true}
+{"parent": 53017927681, "kind": "ordinary", "canonical_and_mirror": true, "pieces": 2, "hits": 40}
+{"parent": 90313105412, "kind": "ordinary", "canonical_and_mirror": true, "pieces": 2, "hits": 68}
+{"parent": 12739368966, "kind": "ordinary", "canonical_and_mirror": true, "pieces": 2, "hits": 12}
+{"parent": 8627063809, "kind": "ordinary", "canonical_and_mirror": true, "pieces": 2, "hits": 98}
+{"parent": 29728374785, "kind": "ordinary", "canonical_and_mirror": true, "pieces": 2, "hits": 16}
+{"parent": 5640070145, "kind": "ordinary", "canonical_and_mirror": true, "pieces": 2, "hits": 28}
+{"parent": 56188782593, "kind": "ordinary", "canonical_and_mirror": true, "pieces": 2, "hits": 38}
+{"parent": 26478842885, "kind": "ordinary", "canonical_and_mirror": true, "pieces": 2, "hits": 24}
+{"parent": 34605685764, "kind": "ordinary", "canonical_and_mirror": true, "pieces": 2, "hits": 56}
+{"parent": 51204374529, "kind": "ordinary", "canonical_and_mirror": true, "pieces": 2, "hits": 28}
+{"parent": 68718864391, "kind": "ordinary", "canonical_and_mirror": true, "pieces": 2, "hits": 8}
+{"parent": 38829513729, "kind": "ordinary", "canonical_and_mirror": true, "pieces": 2, "hits": 14}
+{"parent": 25536652295, "kind": "inverse", "canonical_and_mirror": true, "pieces": 10, "hits": 128}
+{"parent": 12900780033, "kind": "inverse", "canonical_and_mirror": true, "pieces": 10, "hits": 52}
+{"parent": 68933851137, "kind": "inverse", "canonical_and_mirror": true, "pieces": 16, "hits": 252}
+{"parent": 14478225409, "kind": "inverse", "canonical_and_mirror": true, "pieces": 16, "hits": 40}
+{"parent": 74425330693, "kind": "inverse", "canonical_and_mirror": true, "pieces": 10, "hits": 120}
+{"parent": 23651205121, "kind": "inverse", "canonical_and_mirror": true, "pieces": 18, "hits": 350}
+{"parent": 8772409345, "kind": "inverse", "canonical_and_mirror": true, "pieces": 10, "hits": 202}
+{"parent": 5739505668, "kind": "inverse", "canonical_and_mirror": true, "pieces": 16, "hits": 80}
+{"parent": 29654706177, "kind": "inverse", "canonical_and_mirror": true, "pieces": 12, "hits": 78}
+{"parent": 54231638017, "kind": "inverse", "canonical_and_mirror": true, "pieces": 6, "hits": 88}
+{"parent": 11458713605, "kind": "inverse", "canonical_and_mirror": true, "pieces": 12, "hits": 82}
+{"parent": 65295858689, "kind": "inverse", "canonical_and_mirror": true, "pieces": 22, "hits": 172}
+{"paired_local_samples": 24, "accepted_pairs": 24, "whole_mask_verified": false}
