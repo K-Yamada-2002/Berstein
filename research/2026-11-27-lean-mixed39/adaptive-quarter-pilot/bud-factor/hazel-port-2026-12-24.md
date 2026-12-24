@@ -93,3 +93,8 @@ certifies an individual row. See subsequent replay receipts for concrete
 full-table status. At this source commit, the full table replay is
 underway; the conditional theorem is not itself evidence that the
 entire table has passed.
+
+**Subsequent replay result:** all 1,478,232 fixed rows have passed.
+See the [complete replay record](hazel-replay-2026-12-24/README.md) and
+[direct acceptance theorem](HazelAcceptanceSound.lean).
+The separate rank pilot remains incomplete.

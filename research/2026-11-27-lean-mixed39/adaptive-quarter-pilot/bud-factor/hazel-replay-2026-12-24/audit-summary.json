@@ -1,0 +1,20 @@
+{
+  "complete": true,
+  "accepted": 1478232,
+  "remaining": 0,
+  "total": 1478232,
+  "receipt_count": 181,
+  "counts": {
+    "rows": 1478232,
+    "boxes": 6668272,
+    "donors": 49770391,
+    "leaves": 4073252,
+    "splits": 2595020
+  },
+  "accepted_sha256": "856cc2d935f5c6979eef4cb54494d09bb0bc52bf1799fb85059db2aa97c45f75",
+  "remaining_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "receipts_sha256": "daed0b6b26042aae2cab9dee5df9f30988475860ab2818cab23005c1c7222a1e",
+  "rows_sha256": "97828b0f11b1209d6d0a7ffa5136442d3b136cfb56a0014da17242367651b3f0",
+  "chart_sha256": "8ebf9c3df98756f5f58741be21344aa61a2c9217ef153b046f2f0f9d34a775fd",
+  "checker_build_manifest_sha256": "5d7c94236453f4901b040b41247ffc222a7b2eb1804a0c44775b57f362dac023"
+}

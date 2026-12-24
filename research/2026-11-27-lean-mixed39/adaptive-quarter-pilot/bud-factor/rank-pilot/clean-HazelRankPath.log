@@ -1,0 +1,9 @@
+proof-extra-clean/HazelRankPath.lean:87:39: warning: Variable name `hv` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Berstein.HazelRankPilot.rankedRel_to_rel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankPilot.ranked_next_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankPilot.infinite_ranked_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankPilot.rankedRel_cost_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
