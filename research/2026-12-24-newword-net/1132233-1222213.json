@@ -1,0 +1,51 @@
+{
+  "root": [
+    "1132233",
+    "1222213"
+  ],
+  "states": [
+    16,
+    5
+  ],
+  "lo": "4.2708936924839572",
+  "hi": "4.2708937086648087",
+  "eps": "0.000000000001",
+  "bans": [
+    "1313",
+    "3131",
+    "12131",
+    "13121",
+    "13122",
+    "21312",
+    "22131",
+    "111312",
+    "131113",
+    "211312",
+    "213111",
+    "213112",
+    "311131"
+  ],
+  "chart_sha256": "263b708b5a205d73e808b9de8458dbd118e37c1554ad8a30805bb2d298f009bf",
+  "trace_sha256": "b68474aebda34a871813ca87c0eca7ec878511a98eaba3cf00e7919cb2fe6761",
+  "leaf_count": 53543,
+  "discovery": "complete 1 covered 1 visited 143122 leaves 53543 pruned 40654 maxleaf 1152893 limit 1152921 remaining 0 total_missing_ticks 0 max_missing_ticks 0 elapsed 0.0986623",
+  "independent": "raw states 31 checked chart-state pairs 28 leaves 53543 maxspan 1152893 limit 1152921 cover 4924005200609748011 elapsed 0.138797",
+  "holes": 0,
+  "root_candidate": {
+    "pair": [
+      "1132233",
+      "1222213"
+    ],
+    "row": 30624,
+    "atom": 207,
+    "target": "42708937/10000000",
+    "band": [
+      "4.2708936924839571377218530319163",
+      "4.2708937086648087142621828932742"
+    ],
+    "width": 1.618085157654033e-08,
+    "ratio": 0.6250581306743899,
+    "newword": false
+  },
+  "guard": "4268763/1000000"
+}

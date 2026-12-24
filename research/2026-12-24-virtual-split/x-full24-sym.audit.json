@@ -1,0 +1,44 @@
+{
+  "state_sha256": "62b09662faf5311ff61bcf1f28503e3016e0aea0a6387a6d9d297bbade548282",
+  "format": "HSYM2",
+  "local_rows": 96499,
+  "inverse_rows": 152,
+  "splits": 824,
+  "dead": 113,
+  "dependency_edges": 1623388,
+  "missing_distinct": 409659,
+  "missing_edges": 1264937,
+  "selected_dependency_core": 0,
+  "local_area_depths": [
+    "192863/4",
+    {
+      "0": 96409,
+      "1": 90
+    }
+  ],
+  "missing_area_depths": [
+    "204564",
+    {
+      "0": 408951,
+      "1": 708
+    }
+  ],
+  "root": 17992705,
+  "reachable_rows": 459328,
+  "reachable_local": 91281,
+  "reachable_missing": 368047,
+  "reachable_area_depths": [
+    "229403",
+    {
+      "0": 458632,
+      "1": 696
+    }
+  ],
+  "reachable_missing_area_depths": [
+    "1470271/8",
+    {
+      "0": 367408,
+      "1": 639
+    }
+  ]
+}

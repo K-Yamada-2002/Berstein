@@ -1,0 +1,139 @@
+{
+  "verified": 22,
+  "visits": 923,
+  "maxdepth": 15,
+  "checks": [
+    {
+      "row": 5027,
+      "atom": 240,
+      "visits": 27,
+      "maxdepth": 8
+    },
+    {
+      "row": 17595,
+      "atom": 292,
+      "visits": 26,
+      "maxdepth": 6
+    },
+    {
+      "row": 17912,
+      "atom": 62,
+      "visits": 65,
+      "maxdepth": 10
+    },
+    {
+      "row": 28078,
+      "atom": 306,
+      "visits": 35,
+      "maxdepth": 10
+    },
+    {
+      "row": 29916,
+      "atom": 318,
+      "visits": 39,
+      "maxdepth": 11
+    },
+    {
+      "row": 31672,
+      "atom": 268,
+      "visits": 40,
+      "maxdepth": 13
+    },
+    {
+      "row": 36756,
+      "atom": 285,
+      "visits": 34,
+      "maxdepth": 12
+    },
+    {
+      "row": 64250,
+      "atom": 66,
+      "visits": 44,
+      "maxdepth": 11
+    },
+    {
+      "row": 91193,
+      "atom": 3,
+      "visits": 49,
+      "maxdepth": 14
+    },
+    {
+      "row": 95447,
+      "atom": 37,
+      "visits": 39,
+      "maxdepth": 12
+    },
+    {
+      "row": 106671,
+      "atom": 27,
+      "visits": 51,
+      "maxdepth": 14
+    },
+    {
+      "row": 118219,
+      "atom": 9,
+      "visits": 47,
+      "maxdepth": 12
+    },
+    {
+      "row": 124619,
+      "atom": 19,
+      "visits": 39,
+      "maxdepth": 8
+    },
+    {
+      "row": 127112,
+      "atom": 11,
+      "visits": 28,
+      "maxdepth": 10
+    },
+    {
+      "row": 127675,
+      "atom": 98,
+      "visits": 48,
+      "maxdepth": 12
+    },
+    {
+      "row": 135036,
+      "atom": 24,
+      "visits": 42,
+      "maxdepth": 8
+    },
+    {
+      "row": 142329,
+      "atom": 313,
+      "visits": 44,
+      "maxdepth": 10
+    },
+    {
+      "row": 143572,
+      "atom": 28,
+      "visits": 55,
+      "maxdepth": 15
+    },
+    {
+      "row": 146449,
+      "atom": 183,
+      "visits": 64,
+      "maxdepth": 12
+    },
+    {
+      "row": 151428,
+      "atom": 261,
+      "visits": 35,
+      "maxdepth": 12
+    },
+    {
+      "row": 156959,
+      "atom": 194,
+      "visits": 35,
+      "maxdepth": 8
+    },
+    {
+      "row": 182657,
+      "atom": 295,
+      "visits": 37,
+      "maxdepth": 11
+    }
+  ]
+}
