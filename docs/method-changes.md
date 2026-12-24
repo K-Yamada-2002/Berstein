@@ -778,3 +778,20 @@ S6で禁止語・尾の極値・高さ/幅比格子を変えず、shapeの記憶
 
 - **有限外包の独立全件監査**：Alternate13で6,715,921/66,539,520原子、A/B混合で9,857,410/98,058,240原子を除外し、別のGMP有理実装と全数一致。混合根から4依存辺の925794:188は6+6桁の201,122円筒対を別のFraction実装で全て調べ、固定した箱内パラメータで高さ2055459/2097152が外側和にも入らないことを確認。一様チャートの区画に関する排除であり、L/Mの穴ではない。
 - **必要済みの供給を全移動で優先し、残差だけ候補全部を使う**：行ごとに最初の供給候補を採るのではなく、パラメータ箱の全移動を先に現在の要求集合で走査し、未被覆部分のみ候補全体に戻す。同じ入口・固定表のBudで依存原子164,617→76,690、Petalで139,407→50,692、全て旧固定検査器で再生合格。供給の依存を親高さの小区画ごとに分ける方式と旧探索状態の形/比率/高さ細分への移行も既知表で独立再生。高速化や未解決根の閉性を保証しない。[証明と再現](../research/2026-12-24-wave-support/README.md)。
+
+## 2026-12-24：安全な背景の切替を同期語で許す
+
+- **Waveの二つの極大7局所背景A/Bを同時に残す**。連続する2を2個読んだ時だけ他方のモードへ切り替える有向ラベルグラフを作り、現れる全語を含む反転対称9局所SFTを得た（13禁止語・40通常DFA状態）。両方の言語を真に含み、中心全辺を有理外包で検査すると背景最大はBと厳密に同じ $(38327-1241\sqrt{10})/7982$。原生接尾グラフの全位置上界と周期尾の等式で別実装確認。2を1個だけで切替えると高すぎる。新SFTの入口候補は旧端点を越えて重なるが、閉被覆未証明。[定理と独立再現](../research/2026-12-24-wave-switching/README.md)。
+- **4.27近傍でも同じ切替法を適用**。先の10局所極大2言語のどちらも含む反転対称11局所SFT（15禁止語、最大長11）を作り、背景最大 $(80-\sqrt{10})/18$ を保つと厳密に証明。生接尾グラフ46,390状態・3中心45,771辺を24桁有理外包で評価し、残る1辺の周期値を厳密式で確認。共通に新しく許す語111311132212311131112を独立検査。先の10局所完全分類からこの範囲で最大長11が必要。別入口のガードを両実装で検算し、固定形状の連続比率必要条件で全199,065,600候補原子のうち18,132,318個の除外証人を独立全件検査。入口候補は残るが、区間包含は未証明。[定理・全件再現](../research/2026-12-24-island-switching/README.md)。
+
+### 同日：同じ固定入口の最大穴と異なる入口からの共通点
+
+4.27近傍の固定入口112/123の尾和集合でS6の最大穴 (a,b6)（幅約1.57707×10⁻⁴）、同じ背景最大値のS9-48拡張で (a,b9)（幅約1.49726×10⁻⁴）を厳密に特定。別の入口1132233/1222213・全2尾から $x=(4412332508-75568\sqrt2)/1033091887$ ≈4.27089370677588003 を作ると両方の穴に厳密に入り、全位置の高さと合法な増大パッドから実際の $L\cap M$ 点になる。固定接頭語の和の穴がスペクトルの穴ではない具体的な反証であり、異なる入口の補完を探索する理由になる。[最大端点・生語の独立監査](../research/2026-12-24-local-gap-427/README.md)。
+
+### 同日：一部の斜め供給と子形状の遷移相関を保持
+
+子のq,z領域を適応的三角形葉として部分採用し、さらにpast shape binを状態に保持して合法遷移の逆像で親形状を分割する。Short13固定局所donorで粗10三角形40葉→28葉、形状別では共通8464→7572葉（−10.54%）を厳密検証。一般有限閉被覆checkerは合成toy1145葉・1818形状逆像片で全件通過（1葉削除拒否）。局所証明と非スペクトルtoyのみ。Short13全閉表・(H)・新スペクトル区間は未証明。[局所厳密検算と別実装](../research/2026-12-24-shape-conditioned-polygons/README.md)。
+
+### 2026-12-24: synchronized paired excursions in Wave backgrounds
+
+Rather than only tuning widths or increasing depth, retain the original recurrent graph and add paired directed all-2-hub return excursions together with reversals. Take a short symmetric finite-type envelope by excluding only words absent in both orientations, then certify the envelope again. The two independently audited 19-ban envelopes strictly contain the previous 13-ban nine-local language: variant 33 has maximum word length 9 and exact cap `(1402196390−269621√10)/325041723`; variant 72 has maximum length 10 and retains the exact previous cap `(38327−1241√10)/7982`. Product-graph language inclusion and independent raw-context rational DP are verified, as are six physical entrance bindings and finite guards. Neither a closed successor table nor a new spectral interval is claimed. See [reproduction and receipts](../research/2026-12-24-wave-excursions/README.md).

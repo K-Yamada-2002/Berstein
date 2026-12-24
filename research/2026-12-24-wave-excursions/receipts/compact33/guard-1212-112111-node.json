@@ -1,0 +1,277 @@
+{
+  "root": [
+    "1212",
+    "112111"
+  ],
+  "radius": 24,
+  "bans": [
+    "1313",
+    "3131",
+    "21312",
+    "111312",
+    "213111",
+    "21131213",
+    "31213112",
+    "111213112",
+    "121213112",
+    "211213112",
+    "211312111",
+    "211312112",
+    "211312121",
+    "211312122",
+    "212131122",
+    "212131123",
+    "221131212",
+    "221213112",
+    "321131212"
+  ],
+  "threshold": "43113/10000",
+  "bulk": {
+    "position": null,
+    "visits": 94,
+    "ok": 51
+  },
+  "near": [
+    {
+      "position": -24,
+      "visits": 94,
+      "ok": 51
+    },
+    {
+      "position": -23,
+      "visits": 94,
+      "ok": 51
+    },
+    {
+      "position": -22,
+      "visits": 94,
+      "ok": 51
+    },
+    {
+      "position": -21,
+      "visits": 94,
+      "ok": 51
+    },
+    {
+      "position": -20,
+      "visits": 94,
+      "ok": 51
+    },
+    {
+      "position": -19,
+      "visits": 94,
+      "ok": 51
+    },
+    {
+      "position": -18,
+      "visits": 94,
+      "ok": 51
+    },
+    {
+      "position": -17,
+      "visits": 94,
+      "ok": 51
+    },
+    {
+      "position": -16,
+      "visits": 94,
+      "ok": 51
+    },
+    {
+      "position": -15,
+      "visits": 94,
+      "ok": 51
+    },
+    {
+      "position": -14,
+      "visits": 94,
+      "ok": 51
+    },
+    {
+      "position": -13,
+      "visits": 94,
+      "ok": 51
+    },
+    {
+      "position": -12,
+      "visits": 93,
+      "ok": 50
+    },
+    {
+      "position": -11,
+      "visits": 83,
+      "ok": 43
+    },
+    {
+      "position": -10,
+      "visits": 69,
+      "ok": 33
+    },
+    {
+      "position": -9,
+      "visits": 52,
+      "ok": 21
+    },
+    {
+      "position": -8,
+      "visits": 37,
+      "ok": 16
+    },
+    {
+      "position": -7,
+      "visits": 27,
+      "ok": 11
+    },
+    {
+      "position": -6,
+      "visits": 20,
+      "ok": 7
+    },
+    {
+      "position": -5,
+      "visits": 5,
+      "ok": 3
+    },
+    {
+      "position": -4,
+      "visits": 0,
+      "ok": 0
+    },
+    {
+      "position": -3,
+      "visits": 0,
+      "ok": 0
+    },
+    {
+      "position": -2,
+      "visits": 0,
+      "ok": 0
+    },
+    {
+      "position": -1,
+      "visits": 0,
+      "ok": 0
+    },
+    {
+      "position": 1,
+      "visits": 0,
+      "ok": 0
+    },
+    {
+      "position": 2,
+      "visits": 0,
+      "ok": 0
+    },
+    {
+      "position": 3,
+      "visits": 0,
+      "ok": 0
+    },
+    {
+      "position": 4,
+      "visits": 0,
+      "ok": 0
+    },
+    {
+      "position": 5,
+      "visits": 0,
+      "ok": 0
+    },
+    {
+      "position": 6,
+      "visits": 0,
+      "ok": 0
+    },
+    {
+      "position": 7,
+      "visits": 8,
+      "ok": 3
+    },
+    {
+      "position": 8,
+      "visits": 10,
+      "ok": 5
+    },
+    {
+      "position": 9,
+      "visits": 19,
+      "ok": 7
+    },
+    {
+      "position": 10,
+      "visits": 36,
+      "ok": 16
+    },
+    {
+      "position": 11,
+      "visits": 46,
+      "ok": 18
+    },
+    {
+      "position": 12,
+      "visits": 62,
+      "ok": 29
+    },
+    {
+      "position": 13,
+      "visits": 85,
+      "ok": 43
+    },
+    {
+      "position": 14,
+      "visits": 89,
+      "ok": 47
+    },
+    {
+      "position": 15,
+      "visits": 94,
+      "ok": 51
+    },
+    {
+      "position": 16,
+      "visits": 94,
+      "ok": 51
+    },
+    {
+      "position": 17,
+      "visits": 94,
+      "ok": 51
+    },
+    {
+      "position": 18,
+      "visits": 94,
+      "ok": 51
+    },
+    {
+      "position": 19,
+      "visits": 94,
+      "ok": 51
+    },
+    {
+      "position": 20,
+      "visits": 94,
+      "ok": 51
+    },
+    {
+      "position": 21,
+      "visits": 94,
+      "ok": 51
+    },
+    {
+      "position": 22,
+      "visits": 94,
+      "ok": 51
+    },
+    {
+      "position": 23,
+      "visits": 94,
+      "ok": 51
+    },
+    {
+      "position": 24,
+      "visits": 94,
+      "ok": 51
+    }
+  ],
+  "passed": true
+}
