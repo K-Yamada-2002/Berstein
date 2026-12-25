@@ -1,6 +1,6 @@
 # Lean theorem and verification guide
 
-Start here to find the main mathematical statements rather than the chronological research notebooks. This is an index of the formalization integrated in [PR #113](https://github.com/K-Yamada-2002/Berstein/pull/113), with replay status as of 24 December 2026.
+Start here to find the main mathematical statements rather than the chronological research notebooks. This is an index of the formalization integrated in [PR #113](https://github.com/K-Yamada-2002/Berstein/pull/113), with replay status as of 25 December 2026.
 
 ## Main theorems
 
@@ -24,6 +24,6 @@ Here $g\approx4.373473241262008879$, $\alpha\approx4.520794225892001378$ and $\b
 
 The interval soundness theorems prove in Lean that if the stated checks accept, then the resulting points belong to the spectra. For large tables, the complete acceptance evidence is obtained by executing the verified checkers on the pinned artifacts; this is not a kernel reduction of every input row. The right-gap theorem has no external table-acceptance premise.
 
-The completed connected span now reaches from 4.311899782451 to $\alpha$. The [numerical proof record](research-guide.md#recorded-interval) reaches approximately $1.06\times10^{-12}$ farther left. The additional simultaneous rank strategy has a [partial Lean port](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/rank-pilot/README.md), not a complete replay of that improvement. The ordinary Hazel replay accepts all 1,478,232 fixed rows, 810 entrances and 33,210 noncentral guards.
+The completed connected span now reaches from 4.311899782451 to $\alpha$. The [numerical proof record](research-guide.md#recorded-interval) reaches approximately $1.06\times10^{-12}$ farther left. The simultaneous rank strategy now has [an end-to-end conditional soundness theorem](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/HazelRankAcceptanceComplete.lean) for the older microscopic extension to 4.3118997824499431300111733. Its [replay record](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/rank-2026-12-25/README.md) distinguishes complete input, reach and height-guard checks from the ongoing full first-rank tree replay. The ordinary Hazel replay accepts all 1,478,232 fixed rows, 810 entrances and 33,210 noncentral guards.
 
 For citations, pin the relevant theorem and replay record to a commit. This index does not change numerical results, proof sources, certificates, or replay paths.

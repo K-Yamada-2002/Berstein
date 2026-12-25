@@ -811,3 +811,25 @@ Rather than only tuning widths or increasing depth, retain the original recurren
 ### 2026-12-25: Lean ranked proof tracks the actual least rank and physical donor
 
 The December 23 simultaneous monitored-period strategy needs the rank-dependent digit cap, least available rank at a landing, and the same chosen donor after a canonical swap. The earlier partial Lean track retained a lower-rank band but not these complete semantic obligations. The [new ranked proof index](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/rank-2026-12-25/README.md) gives kernel proofs of those obligations, the cumulative/first-band closed partition and cached checker soundness. The complete 13-layer partition (1,398,344 first-rank records, 71,423,449 atoms) passed the verified Lean checker in native execution; the rank-1/2/13 row controls are separate. Full first-tree acceptance and the final all-position guard composition are still pending. No numerical interval change or change to the old fixed ordinary replay.
+
+
+### 2026-12-25: ranked Hazel soundness and a simpler infinite splice (Lean)
+
+- For the pre-#127 rank-13 numerical proof, the formalization now
+  distinguishes the first earned bands from cumulative masks, and
+  verifies that each accepted capped donor tree implements the
+  physical append with its actual swap, least landing rank, and
+  monitored arm state. Exact start/exit reach comparisons combine
+  with the 19-digit budget proof to prevent a 20-digit periodic run.
+- The full radius-34 height proof covers the two oriented arms and
+  both sides of the central marker. The Lagrange splice is simpler:
+  all 55 suffix states of the oriented 11-ban language extended by
+  the period-20 ban have a one-digit padding into 70 threes. Thus
+  every sufficiently long prefix admits the splice; no special
+  period-break cutting rule is needed. The kernel proves the
+  resulting unmarked-window alternatives and classical L membership.
+- [Main conditional theorem and replay record](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/rank-2026-12-25/README.md).
+  The geometry/start bounds and full guard manifest passed the Lean
+  checker; the first-rank cover replay is separately accounted
+  for, not inferred from the rank input partition alone. The
+  newer four-word #127 repair has not been formalized here.

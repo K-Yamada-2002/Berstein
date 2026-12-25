@@ -1,0 +1,5 @@
+'Berstein.HazelRankPilot.ControlledArm.no_period20' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankPilot.ControlledArm.legal_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankPilot.ControlledArm.next_cycle_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankPilot.ControlledArm.matched_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankPilot.ControlledArm.final_append_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]

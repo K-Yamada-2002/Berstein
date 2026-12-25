@@ -1,0 +1,6 @@
+all 69 radius-34 cases accepted (bulk + 34 on each side)
+false bulk leaf, missing near guards and malformed trailing tree rejected
+
+real	0m6.627s
+user	0m5.769s
+sys	0m0.910s

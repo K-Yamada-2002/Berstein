@@ -1,0 +1,423 @@
+{
+  "cap": "26949373640312144562569833/6250000000000000000000000",
+  "radius": 34,
+  "cases": 69,
+  "calls": 14568,
+  "leaves": 9735,
+  "per_case": [
+    {
+      "side": "B",
+      "center": 0,
+      "calls": 721,
+      "leaves": 481
+    },
+    {
+      "side": "R",
+      "center": 1,
+      "calls": 1,
+      "leaves": 1
+    },
+    {
+      "side": "R",
+      "center": 2,
+      "calls": 1,
+      "leaves": 1
+    },
+    {
+      "side": "R",
+      "center": 3,
+      "calls": 4,
+      "leaves": 3
+    },
+    {
+      "side": "R",
+      "center": 4,
+      "calls": 1,
+      "leaves": 1
+    },
+    {
+      "side": "R",
+      "center": 5,
+      "calls": 10,
+      "leaves": 7
+    },
+    {
+      "side": "R",
+      "center": 6,
+      "calls": 16,
+      "leaves": 11
+    },
+    {
+      "side": "R",
+      "center": 7,
+      "calls": 28,
+      "leaves": 19
+    },
+    {
+      "side": "R",
+      "center": 8,
+      "calls": 52,
+      "leaves": 35
+    },
+    {
+      "side": "R",
+      "center": 9,
+      "calls": 85,
+      "leaves": 57
+    },
+    {
+      "side": "R",
+      "center": 10,
+      "calls": 85,
+      "leaves": 57
+    },
+    {
+      "side": "R",
+      "center": 11,
+      "calls": 118,
+      "leaves": 79
+    },
+    {
+      "side": "R",
+      "center": 12,
+      "calls": 109,
+      "leaves": 73
+    },
+    {
+      "side": "R",
+      "center": 13,
+      "calls": 151,
+      "leaves": 101
+    },
+    {
+      "side": "R",
+      "center": 14,
+      "calls": 151,
+      "leaves": 101
+    },
+    {
+      "side": "R",
+      "center": 15,
+      "calls": 184,
+      "leaves": 123
+    },
+    {
+      "side": "R",
+      "center": 16,
+      "calls": 175,
+      "leaves": 117
+    },
+    {
+      "side": "R",
+      "center": 17,
+      "calls": 217,
+      "leaves": 145
+    },
+    {
+      "side": "R",
+      "center": 18,
+      "calls": 217,
+      "leaves": 145
+    },
+    {
+      "side": "R",
+      "center": 19,
+      "calls": 250,
+      "leaves": 167
+    },
+    {
+      "side": "R",
+      "center": 20,
+      "calls": 241,
+      "leaves": 161
+    },
+    {
+      "side": "R",
+      "center": 21,
+      "calls": 283,
+      "leaves": 189
+    },
+    {
+      "side": "R",
+      "center": 22,
+      "calls": 283,
+      "leaves": 189
+    },
+    {
+      "side": "R",
+      "center": 23,
+      "calls": 316,
+      "leaves": 211
+    },
+    {
+      "side": "R",
+      "center": 24,
+      "calls": 307,
+      "leaves": 205
+    },
+    {
+      "side": "R",
+      "center": 25,
+      "calls": 343,
+      "leaves": 229
+    },
+    {
+      "side": "R",
+      "center": 26,
+      "calls": 349,
+      "leaves": 233
+    },
+    {
+      "side": "R",
+      "center": 27,
+      "calls": 358,
+      "leaves": 239
+    },
+    {
+      "side": "R",
+      "center": 28,
+      "calls": 367,
+      "leaves": 245
+    },
+    {
+      "side": "R",
+      "center": 29,
+      "calls": 403,
+      "leaves": 269
+    },
+    {
+      "side": "R",
+      "center": 30,
+      "calls": 388,
+      "leaves": 259
+    },
+    {
+      "side": "R",
+      "center": 31,
+      "calls": 424,
+      "leaves": 283
+    },
+    {
+      "side": "R",
+      "center": 32,
+      "calls": 469,
+      "leaves": 313
+    },
+    {
+      "side": "R",
+      "center": 33,
+      "calls": 568,
+      "leaves": 379
+    },
+    {
+      "side": "R",
+      "center": 34,
+      "calls": 601,
+      "leaves": 401
+    },
+    {
+      "side": "L",
+      "center": 1,
+      "calls": 1,
+      "leaves": 1
+    },
+    {
+      "side": "L",
+      "center": 2,
+      "calls": 1,
+      "leaves": 1
+    },
+    {
+      "side": "L",
+      "center": 3,
+      "calls": 1,
+      "leaves": 1
+    },
+    {
+      "side": "L",
+      "center": 4,
+      "calls": 1,
+      "leaves": 1
+    },
+    {
+      "side": "L",
+      "center": 5,
+      "calls": 1,
+      "leaves": 1
+    },
+    {
+      "side": "L",
+      "center": 6,
+      "calls": 1,
+      "leaves": 1
+    },
+    {
+      "side": "L",
+      "center": 7,
+      "calls": 16,
+      "leaves": 11
+    },
+    {
+      "side": "L",
+      "center": 8,
+      "calls": 16,
+      "leaves": 11
+    },
+    {
+      "side": "L",
+      "center": 9,
+      "calls": 37,
+      "leaves": 25
+    },
+    {
+      "side": "L",
+      "center": 10,
+      "calls": 52,
+      "leaves": 35
+    },
+    {
+      "side": "L",
+      "center": 11,
+      "calls": 73,
+      "leaves": 49
+    },
+    {
+      "side": "L",
+      "center": 12,
+      "calls": 85,
+      "leaves": 57
+    },
+    {
+      "side": "L",
+      "center": 13,
+      "calls": 103,
+      "leaves": 69
+    },
+    {
+      "side": "L",
+      "center": 14,
+      "calls": 109,
+      "leaves": 73
+    },
+    {
+      "side": "L",
+      "center": 15,
+      "calls": 139,
+      "leaves": 93
+    },
+    {
+      "side": "L",
+      "center": 16,
+      "calls": 151,
+      "leaves": 101
+    },
+    {
+      "side": "L",
+      "center": 17,
+      "calls": 169,
+      "leaves": 113
+    },
+    {
+      "side": "L",
+      "center": 18,
+      "calls": 175,
+      "leaves": 117
+    },
+    {
+      "side": "L",
+      "center": 19,
+      "calls": 205,
+      "leaves": 137
+    },
+    {
+      "side": "L",
+      "center": 20,
+      "calls": 217,
+      "leaves": 145
+    },
+    {
+      "side": "L",
+      "center": 21,
+      "calls": 235,
+      "leaves": 157
+    },
+    {
+      "side": "L",
+      "center": 22,
+      "calls": 241,
+      "leaves": 161
+    },
+    {
+      "side": "L",
+      "center": 23,
+      "calls": 271,
+      "leaves": 181
+    },
+    {
+      "side": "L",
+      "center": 24,
+      "calls": 283,
+      "leaves": 189
+    },
+    {
+      "side": "L",
+      "center": 25,
+      "calls": 301,
+      "leaves": 201
+    },
+    {
+      "side": "L",
+      "center": 26,
+      "calls": 307,
+      "leaves": 205
+    },
+    {
+      "side": "L",
+      "center": 27,
+      "calls": 337,
+      "leaves": 225
+    },
+    {
+      "side": "L",
+      "center": 28,
+      "calls": 349,
+      "leaves": 233
+    },
+    {
+      "side": "L",
+      "center": 29,
+      "calls": 358,
+      "leaves": 239
+    },
+    {
+      "side": "L",
+      "center": 30,
+      "calls": 367,
+      "leaves": 245
+    },
+    {
+      "side": "L",
+      "center": 31,
+      "calls": 397,
+      "leaves": 265
+    },
+    {
+      "side": "L",
+      "center": 32,
+      "calls": 397,
+      "leaves": 265
+    },
+    {
+      "side": "L",
+      "center": 33,
+      "calls": 424,
+      "leaves": 283
+    },
+    {
+      "side": "L",
+      "center": 34,
+      "calls": 472,
+      "leaves": 315
+    }
+  ]
+}

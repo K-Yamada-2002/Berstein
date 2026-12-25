@@ -1,0 +1,11 @@
+Try this:
+  [apply] ring_nf
+
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+'Berstein.HazelRankMarkov.rooted_positive_no_period' depends on axioms: [propext, Quot.sound]
+'Berstein.HazelRankMarkov.ranked_markov_of_arms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankMarkov.ranked_entry_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankMarkov.ranked_entry_height' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankMarkov.ranked_markov_interval' depends on axioms: [propext, Classical.choice, Quot.sound]

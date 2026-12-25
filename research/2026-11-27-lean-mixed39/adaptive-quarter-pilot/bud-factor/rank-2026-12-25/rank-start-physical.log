@@ -1,0 +1,12 @@
+HazelRankStartPhysical.lean:282:37: warning: 'ring' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+HazelRankStartPhysical.lean:282:37: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'Berstein.HazelRankPilot.focused_landing_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankPilot.bounded_start_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankPilot.actual_width_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankPilot.start_focus_ratio_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankPilot.least_rank_first_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankPilot.focused_landing_left' depends on axioms: [propext, Classical.choice, Quot.sound]

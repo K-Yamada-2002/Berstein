@@ -1,0 +1,6 @@
+'Berstein.HazelRankPilot.start_run_budget' depends on axioms: [propext, Quot.sound]
+'Berstein.HazelRankPilot.exit_run_budget' depends on axioms: [propext, Quot.sound]
+'Berstein.HazelRankPilot.cycleWord_add' depends on axioms: [propext, Quot.sound]
+'Berstein.HazelRankPilot.cycleWord_take' depends on axioms: [propext, Quot.sound]
+'Berstein.HazelRankPilot.cycleWord_drop' depends on axioms: [propext, Quot.sound]
+'Berstein.HazelRankPilot.common_prefix_lower' depends on axioms: [propext, Quot.sound]

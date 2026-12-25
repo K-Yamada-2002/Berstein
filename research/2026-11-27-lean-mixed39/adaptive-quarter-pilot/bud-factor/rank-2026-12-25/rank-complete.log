@@ -1,0 +1,2 @@
+'Berstein.HazelRankComplete.ranked_both_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankComplete.ranked_both_of_partitions' depends on axioms: [propext, Classical.choice, Quot.sound]

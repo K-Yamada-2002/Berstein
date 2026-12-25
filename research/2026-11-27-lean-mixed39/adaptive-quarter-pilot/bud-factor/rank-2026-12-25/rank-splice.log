@@ -1,0 +1,3 @@
+'Berstein.RankSplice34.near_height_from_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RankSplice34.unmarked_height_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.RankSplice34.ranked_lagrange_of_arms' depends on axioms: [propext, Classical.choice, Quot.sound]

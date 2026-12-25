@@ -20,8 +20,30 @@ def startMatch (m : Move) (z : Nat) : Bool :=
 def lowerLandingFor (ms : List ReachMove) (b d : Nat) : Rat :=
   ms.foldl (fun low m => if m.move.dst=b && m.move.word.length≤d then min low m.bounds.1 else low) 2
 
+/-- Filter by landing state once rather than rescan every move
+for each of the nine length budgets. -/
 def landingMinima : Array (Array Rat) :=
-  ((List.range 42).map fun b => ((List.range 9).map (lowerLandingFor reachData b)).toArray).toArray
+  ((List.range 42).map fun b =>
+    let ms := reachData.filter (fun m => m.move.dst = b)
+    ((List.range 9).map (lowerLandingFor ms b)).toArray).toArray
+
+theorem lower_landing_filter_aux (ms : List ReachMove) (b d : Nat) (lo : Rat) :
+    (ms.filter (fun m => m.move.dst = b)).foldl
+      (fun low m => if m.move.dst=b && m.move.word.length≤d then min low m.bounds.1 else low) lo =
+    ms.foldl
+      (fun low m => if m.move.dst=b && m.move.word.length≤d then min low m.bounds.1 else low) lo := by
+  induction ms generalizing lo with
+  | nil => rfl
+  | cons m ms ih =>
+    by_cases h : m.move.dst=b
+    · simp only [List.filter_cons,h,decide_true,if_true,List.foldl_cons,Bool.true_and]
+      exact ih _
+    · simp only [List.filter_cons,h,decide_false,if_false,List.foldl_cons,Bool.false_and]
+      exact ih _
+
+theorem lower_landing_filter (ms : List ReachMove) (b d : Nat) :
+    lowerLandingFor (ms.filter (fun m => m.move.dst=b)) b d = lowerLandingFor ms b d :=
+  lower_landing_filter_aux ms b d 2
 
 def lowerLanding (b d : Nat) : Rat := (landingMinima[b]!)[d]!
 
@@ -53,12 +75,13 @@ theorem lower_landing_eq {b d : Nat} (hb : b<42) (hd : d≤8) :
   have hb' : b < landingMinima.size := by simpa [landingMinima] using hb
   unfold lowerLanding
   rw [getElem!_pos landingMinima b hb']
-  have H : landingMinima[b] = ((List.range 9).map (lowerLandingFor reachData b)).toArray := by
+  have H : landingMinima[b] =
+      ((List.range 9).map (lowerLandingFor (reachData.filter (fun m => m.move.dst=b)) b)).toArray := by
     simp [landingMinima]
   rw [H]
-  have hd' : d < ((List.range 9).map (lowerLandingFor reachData b)).toArray.size := by simp; omega
-  rw [getElem!_pos ((List.range 9).map (lowerLandingFor reachData b)).toArray d hd']
-  simp
+  have hd' : d < ((List.range 9).map (lowerLandingFor (reachData.filter (fun m => m.move.dst=b)) b)).toArray.size := by simp; omega
+  rw [getElem!_pos ((List.range 9).map (lowerLandingFor (reachData.filter (fun m => m.move.dst=b)) b)).toArray d hd']
+  simp [lower_landing_filter]
 
 theorem lower_landing_le {m : Move} (hm : m ∈ reachMoves) (hb : m.dst<42)
     {d : Nat} (hd : d≤8) (hlen : m.word.length≤d) :

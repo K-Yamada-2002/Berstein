@@ -103,9 +103,64 @@ expected IDs for a rank and **does not accept any row certificate**.
 A complete rank requires successful trace replay of every required
 ID with no omission/duplicate, then the pure partition implication.
 
-Remaining: every first-band cover tree (with a complete acceptance
-partition), exact reach computations and composition into the full
-19-digit forbidden periodic match bound, radius-34 noncentral
-height and periodic-break padding/splice. The newer four-word
-monitored landing repair in PR #127 is still a separate numerical
-candidate and needs its own formalization.
+## End-to-end mathematical soundness (25 December follow-up)
+
+The same rank-13 pack now has an end-to-end conditional theorem,
+[ranked_both_interval](../HazelRankComplete.lean), for
+$[4.3118997824499431300111733,4.312]\subset L\cap M$.
+It uses the old ordinary Hazel cover, a partition into *first*
+earned bands and successful first-band tree calls, exact exit and
+start reach checks, and a radius-34 guard manifest. The kernel
+checks the transition from these finite premises to the classical
+spectra; no placeholder axioms are used. The exact lower and upper
+bounds are defined in [HazelRankGuard34](../HazelRankGuard34.lean).
+
+- [HazelRankFirstAcceptance](../HazelRankFirstAcceptance.lean)
+  proves that successful pure parsed-row calls imply the capped
+  donor/tree acceptance predicate, including cached calls.
+  [HazelRankAcceptanceComplete](../HazelRankAcceptanceComplete.lean)
+  assembles the pure first-row receipt theorem with the previously
+  verified ordinary `checkAll` premise.
+- [HazelRankStartPhysical](../HazelRankStartPhysical.lean),
+  [HazelRankRunTrace](../HazelRankRunTrace.lean) and
+  [HazelRankSum](../HazelRankSum.lean)
+  compose the rank-conditioned geometric and symbolic constraints
+  into two actual infinite continued fractions. Their sum has the
+  required value; neither arm contains a forbidden periodic
+  length-20 word.
+- [HazelRankMarkov](../HazelRankMarkov.lean) derives the Markov
+  membership using all 69 radius-34 height guards (including both
+  reflected and non-reflected near cases).
+- [HazelRankSplice](../HazelRankSplice.lean) derives the classical
+  Lagrange membership by inserting increasingly long copies of the
+  arms. A simpler construction suffices: all 55 suffix states of
+  the *extended oriented* language admit one pad digit followed by
+  70 threes, as proved in [HazelRankPad](../HazelRankPad.lean).
+  An unmarked window of radius 34 cannot see both copied sections
+  across that separator; it is a subword of a padded safe arm or
+  its reversal. This avoids choosing special period-break cut
+  points in the two variable arms.
+
+### Additional concrete checks
+
+The full native [reach replay](reach-native-optimized.log) accepted
+531,071 legal move geometries, the exit comparisons, all 17,640
+start upper entries, the global start bound, and the conditioned
+bounds on all 1,398,344 records / 71,423,449 atoms. The only
+optimization prefilters moves once per destination; its equality
+with the original computation is proved in
+[HazelRankStartReach](../HazelRankStartReach.lean).
+
+The [radius-34 manifest](guard34.txt) (14,568 nodes) was accepted by
+the Lean interpreter in all 69 cases. A false bulk leaf, missing
+near guards and malformed trailing data were rejected
+([replay log](lean-replay.log)). The untrusted generator
+`python3 generate-guard34.py /pinned/research/2026-12-20-width/hazel.json`
+is included; its output is checked, not assumed valid.
+
+The root row condition is part of successful ordinary `parseRows`
+and has its own mathematical consequence. The ordinary cached
+partition acceptance remains the completed 24 December replay;
+none of its table bytes are changed. The newer four-word monitored
+landing repair in PR #127 is a separate numerical candidate and
+needs its own formalization.

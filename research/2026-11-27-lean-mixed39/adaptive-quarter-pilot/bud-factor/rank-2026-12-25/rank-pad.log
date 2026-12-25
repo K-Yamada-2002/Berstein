@@ -1,0 +1,6 @@
+HazelRankPad.lean:50:4: warning: 'change _ ∈ cs' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Berstein.HazelRankPad.checked_pads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankPad.one_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankPad.stream_extended' depends on axioms: [propext, Classical.choice, Quot.sound]

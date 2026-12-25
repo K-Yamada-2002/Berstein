@@ -1,3 +1,10 @@
+HazelRankStartReach.lean:41:49: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [List.filter_cons, ̲h, ̲decide_false,i̵f̵_̵f̵a̵l̵s̵e̵,̵ ̲List.foldl_cons, ̲Bool.false_and]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
 'Berstein.HazelRankPilot.lower_landing_le' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berstein.HazelRankPilot.lower_landing_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berstein.HazelRankPilot.start_upper_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

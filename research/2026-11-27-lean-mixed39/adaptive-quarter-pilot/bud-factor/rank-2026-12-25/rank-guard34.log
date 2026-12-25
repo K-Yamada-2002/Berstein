@@ -1,0 +1,16 @@
+HazelRankGuard34.lean:69:5: warning: Variable name `hk` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+HazelRankGuard34.lean:127:17: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [if_f̵a̵l̵s̵e̵,̵i̵f̵_̵pos H]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Berstein.HazelRankGuard34.replay34_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankGuard34.near_outward_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankGuard34.bulk_outward_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankGuard34.positive_guard34' depends on axioms: [propext, Classical.choice, Quot.sound]
