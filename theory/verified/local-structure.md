@@ -1,0 +1,44 @@
+# Local structure and interval criteria
+
+[Theory index](../README.md)
+
+## Quantitative neighborhoods of rational points (computer-assisted)
+
+For each of the 6,184 reduced rationals $q\in[4.1,4.52]$ of denominator
+at most 220, the established return construction gives constants
+$C,\eta,r_0>0$ such that every sufficiently small window centered
+at $q\pm r$ with radius $Cr^{1+\eta}$ contains a bounded-period ternary
+periodic maximum and has Hausdorff dimension one in $L_3\cap M_3$.
+Constants are uniform over the finite list. This bounds the scale of
+individual holes, not their total measure and not the existence of a
+neighborhood entirely included in the spectra.
+
+[Return and quantitative neighborhood proof](../../research/2026-12-20-rational-windows/README.md).
+Earlier [arbitrarily many independent scales at 4.1](../../research/2026-11-26-unbounded-return-scales/README.md)
+give complementary near-point hole-width bounds.
+
+## Stable-band transfer (conditional theorem, exact finite checks)
+
+A nondegenerate stable band in the cp35 background, as precisely
+specified in the transfer proof, would imply that all the above 6,184
+rationals are interior points of both $L_3$ and $M_3$. The finite
+transfer hypotheses have been checked; existence of the required
+cp35 stable band remains open. Even fulfilling this hypothesis would
+not alone guarantee that the neighborhoods connect into one interval.
+
+[Transfer theorem and unreached hypothesis](../../research/2026-12-21-transfer/README.md).
+
+## Interval inclusion and exact gaps
+
+The accepted numerical interval remains indexed in the
+[research guide](../../docs/research-guide.md#recorded-interval) and the
+[main interval registry](../../data/intervals.json). Its certificate
+constructs infinite continued-fraction arms via a closed table and
+controls noncentral heights. Exact maximal right-adjacent gaps and
+the connected component's right endpoint are proved in the
+[right-of-4.52 proof](../../research/2026-11-23-right-of-452/README.md).
+These are distinct from local holes in an arbitrary chosen safe model.
+
+For the algorithmic evolution of the interval method itself, including
+width-ratio and finite-cover tests, see the
+[method changes log](../../docs/method-changes.md).

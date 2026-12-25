@@ -1,0 +1,73 @@
+# Rational heights and equality fibers
+
+[Theory index](../README.md)
+
+For classical bilateral continued-fraction words let $\lambda_i$ denote the
+Perron height and $H=\sup_i\lambda_i$. Write $D_q$ for the left fractional
+tails of all words with $\lambda_0=q=H$. The associated two-arm equality
+fiber can also be studied in a regular outer language without imposing
+every noncentral height constraint. These sets must be distinguished.
+
+## General rational-sum automaton (analytical)
+
+For two finite-state safety languages of bounded positive continued-fraction
+digits and their tail-value sets $K_1,K_2$, rational $s=p/n$ admits an exact
+finite asynchronous digit automaton for
+$G_s=\{(x,y)\in K_1\times K_2:x+y=s\}$. A balanced read policy bounds
+the integral bilinear coefficients by $O(n)$, yielding a polynomial state
+bound (degree at most four, times the language state counts).
+Consequences:
+
+- rational membership in $K_1+K_2$ is decidable by cycle reachability;
+- quadratic irrational pairs are dense in a nonempty fiber;
+- finite recurrent branching determines countability versus positive Hausdorff dimension;
+- a computable constant gives Lipschitz proximity to the exact fiber
+  (or a positive separation bound when it is empty).
+
+[Proof and independent exact examples](../../research/2026-12-25-general-rational-fiber/README.md).
+This concerns sums of regular CF Cantor sets, not unconditional membership in $M$.
+
+## Strict rational generators (analytical)
+
+A rational marked Markov witness whose noncentral heights are uniformly
+strictly lower can be approximated, preserving any prescribed finite
+central word, by a witness with both arms eventually periodic and a
+positive noncentral margin. Rational nonmembership in the classical Markov
+spectrum is semidecidable by refining necessary finite windows and applying
+the rational equality algorithm. Dovetailing decides the promised
+alternatives outside $M$ versus a finite-escape witness, not all rational
+membership in $M$ or $L$.
+
+[Proof](../../research/2026-12-25-strict-rational-certificate/README.md).
+
+## Exact marked spectral fibers (computer-assisted)
+
+For all classical marked witnesses, rather than one entrance or fixed
+background language:
+
+| Level $q$ | Established bounds on $D_q$ | Proof and replay |
+| ---: | --- | --- |
+| 4.1 | $0.244<\dim_H D_q\le\overline{\dim}_B D_q<0.245$ | [4.1](../../research/2026-12-25-fiber-410/README.md) |
+| 4.3 | $0.315<\dim_H D_q\le\overline{\dim}_B D_q<0.317$ | [4.3](../../research/2026-12-25-fiber-430/README.md) |
+| All 25 reduced rationals in $[4.29,4.31189]$ of denominator $\le60$ | $\overline{\dim}_B D_q<0.46$ | [Survey](../../research/2026-12-25-fiber-survey/README.md) |
+
+The upper estimates apply necessary bans to outer equality fibers and
+bound their pressure. The lower estimates use safe inner languages and
+check all noncentral heights; the 4.1 lower construction also allows
+Lagrange realization by padding. Two independent exact graph/pressure
+implementations are recorded. Recombining only arms at the *same exact
+height* has upper box dimension less than one in these cases; this does
+not exclude intervals formed from different representations at nearby
+heights.
+
+## Robustness near a rational height (computer-assisted)
+
+At 4.3 the outer equality fiber for 137 audited necessary bans has an
+explicit Lipschitz proximity constant $C<7.74\times10^9$. All actual
+near-height witnesses under the stated guard have their arms within
+$O(r)$ of that outer fiber, whose upper box dimension is less than
+0.317. This gives a cover of the possible arms by $O(r^{-0.317})$
+intervals of length $O(r)$, not a conclusion about the measure of
+the projected height axis.
+
+[Proximity proof and exact graph replay](../../research/2026-12-25-rational-proximity/README.md).

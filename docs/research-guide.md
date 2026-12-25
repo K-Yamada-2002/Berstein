@@ -1,5 +1,7 @@
 # Research guide and provenance
 
+For structural and analytical results rather than interval-search chronology, see the [theory index](../theory/README.md).
+
 ## Recorded interval
 
 The connected interval within the target has a certified lower reach of

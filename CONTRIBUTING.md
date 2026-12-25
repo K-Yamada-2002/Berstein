@@ -15,3 +15,7 @@ Where possible, proposals are submitted as data that can be checked with an alre
 For interval claims, a finite table passing a check is only one part of the proof. Also show that the entrance bands cover the claimed range, that noncentral positions satisfy the required bounds, and that the infinite construction yields membership in the stated spectrum. Please state separately which of these steps, if any, are formalized in Lean.
 
 See the [research guide](docs/research-guide.md) for the pinned upstream, verification commands, and the interval registry. Do not include credentials, private data, or machine-specific access instructions in a contribution.
+
+### Theoretical contributions
+
+When adding a structural or analytical result, update [the theory index](theory/README.md) with its precise statement, hypotheses, proof and any computational dependencies. Keep unreviewed analytical arguments in the draft index until the proof has been independently reviewed. Put new exploratory methods in the existing method-change record and keep reproducible certificate sources in their original research directories.
