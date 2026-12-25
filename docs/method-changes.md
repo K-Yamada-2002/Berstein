@@ -858,3 +858,9 @@ Rather than only tuning widths or increasing depth, retain the original recurren
 - [密度 1 と有理点への拡張](../research/2026-12-25-revisable/density/README.md)、[切片次元の変化](../research/2026-12-25-revisable/jump/README.md) は滑らかな像の畳み込みの一様な $L^1$ 評価による。$4.1$ の内点性には至らない。[一意表示の無限族](../research/2026-12-25-revisable/family/README.md) と [二段目の拡大](../research/2026-12-25-revisable/mirror/README.md) は真の反例となる空白の十分条件を与える。
 - [有理な二乗座標](../research/2026-12-25-revisable/farey-cells/README.md)で、一つの次数で生き残る候補の射影を平方根の区間として計算する。どこか一つの円筒への先決めをせず、全ての分母制約を極限で使える。
 - [二組の競合の終了](../research/2026-12-25-revisable/farey-cells/three.md)。$[4.1,4.312]$ で Fibonacci 数の各次数における候補が高々二組なら、極限で残るのは明示できる一組の中心族で、全て三数字の Lagrange 値である。有限段の成分数、長さ、距離の漸近評価も得た。三組以上を経る反例は除外していない。
+
+## 2026-12-25　縮尺の同期と過去の選び直しによる帰還の条件
+
+- [共通縮尺の制約](../research/2026-12-25-revisable/scales/README.md) と [任意に長い左右の選び直し](../research/2026-12-25-revisable/deep/README.md)。前者は四禁止語の集合から部分集合を取ることも許す。後者は実際の $4.1$ の右近傍で、指定した接頭語対に固執する選択の限界を示す。初めから別の対を使う構成には否定を与えない。
+- [過去の書き直しを許す帰還](../research/2026-12-25-revisable/bilinear/README.md)、[語順による判定](../research/2026-12-25-revisable/order/README.md)、[極値を使う判定](../research/2026-12-25-revisable/ends/README.md)。最後の判定では、最小値からの距離と正規化高さの下限で、両腕とも短くなりすぎることを防ぐ。非循環性を使い、各手で語長を伸ばす仮定を外せる。4.1 用の帰還領域は未確定である。
+- [独立な辺の変更と厳密な帰還の同値性](../research/2026-12-25-revisable/noise/README.md)、[傾きと有向鎖](../research/2026-12-25-revisable/lipschitz/README.md)、[四点の複比](../research/2026-12-25-revisable/alternation/README.md)で交点の条件を分離した。[折り返しに対する制約](../research/2026-12-25-revisable/turns/README.md)と[分母の予測精度](../research/2026-12-25-revisable/synchronize/README.md)はそれぞれの仮定内での次元上界であり、一般の帰還は未決。

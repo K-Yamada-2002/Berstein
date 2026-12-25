@@ -12,9 +12,14 @@
 * [着地の前後での回避](steer/README.md)で $[4.311892650406071,4.312]\subset S$。入口を含む全行で、危険語を横切る手を入る前に置き換えるか、入った後に残りを同時に避ける。段階的に [一周期](match/README.md)、[分岐する警戒辺](branch/README.md)、[着地の置換](reroute/README.md)を扱った。小数の下端はすべて内側に取った有理数。成分の最小元は求めていない。
 * [密度 1](density/README.md)では、$q=4.1$ の半径 $r$ の近傍から $3+K_2+K_2$ が取りこぼす**全ての長さの和**が $O(r^{1+\eta})$、$\eta>0$。$K_2$ は二数字の小数連分数の集合で、$3+K_2+K_2\subset S$。分母 220 以下の範囲内の既約有理数 6,184 点では $S$ に対して同じ評価。指数は非有効で、内点性は従わない。
 * [厳密解の周りの次元の差](jump/README.md)では、この型の例外集合を除き、**全ての** $4.1$ の解の近くで各高さに次元 $>0.30141020346262$ の解がある。同時に $4.1$ ちょうどの解の次元は $<0.24449384479380$。前者に使った高次元の自然な積測度の高さ分布を有効な解に制限すると、後者のために $4.1$ での平均密度は 0 になる。
+* [共通の縮尺の障害](scales/README.md)では、四禁止語の連分数集合の滑らかな像を使い、任意に部分集合を選んでも両座標で同時に孤立する小さな部分が現れることを示した。全ての組合せを残して分割する方法には限界がある。高さを保つ別の組の選択を許す議論にはこの否定を使えない。
 * [長さに上限のない選び直し](deep/README.md)では、$4.1$ の任意の右近傍で、指定された左右の接頭語の凸包内部に、**両方**の接頭語を任意に長く変更しないと届かない帯を構成した。代替語対を許すと、任意の有限段まで、回収割合の下界が 1 に指数的に近づく。固定した一組でも 40 段、両腕で各 162 桁までの具体例を有理数検査した。危険な対を最初から使わない方法は妨げない。
 * [局所的な空白と強制](farey/README.md)、[一桁の選び直し](redirection/README.md)では、実際に $4.1$ 近傍へ置ける二つの円筒を固定すると、広い重なりがあっても局所的に実現不可能な高さ帯が生じる。一部の例で、直前の数字を一個変えるだけで同じ帯に正測度の実現値を作れる。
 * [非対称な重みを持つ一意な中心の無限族](family/README.md)では、$2+\sqrt5$ に集積する点列の両側の距離を、固定された重み付き和集合からの距離に二次誤差で帰着した。この和集合の所定範囲に穴が一つでも見つかれば真の反例になる。[二段目の拡大](mirror/README.md)では一つの方向の許容表示を 14 組に確定し、距離を三次誤差まで決める。
+* [辺への小さい誤差と厳密な帰還](noise/README.md)。片腕の各辺を独立に有理な 23 通りにずらす全ての場合を通る交点の存在と、有限個の箱の内部への帰還の存在は同値である。[同期した配置への転送](noise/transfer.md)と[循環しない書き直しへの拡張](noise/erase.md)も示した。閉境界だけを許す被覆には同値性を課していない。
+* [傾きの変化を許す判定](lipschitz/README.md)では、任意の小さい Lipschitz 変形での交点の存続が (H) を導く。有限外包の結果は凸・凹の制限によって異なる。[四点の複比による判定](alternation/README.md)は (H) の必要十分条件を与える。安全背景における (H) の成立は未決。
+* [分母の同期の限界](synchronize/README.md)。$4.1$ の厳密解の分母どうしの整合を無限に多くの縮尺で要求すると、有限個の比率への $O(1/R)$ の整合を許しても $[4.1,4.103]$ にある高さの次元は $.981$ 以下。[折り返しを含む木の限界](turns/README.md)では、曲がり方の制約を全ての無向単純路で保つと、片側だけでも区間が不可能になる。
+* [過去を選び直す三次元の帰還定理](bilinear/README.md)では、両腕を前に進めてから部分的に書き直す場合に使える十分条件を証明した。これを $4.1$ の安全背景で満たす領域が一つあれば[転送定理](../2026-12-21-transfer/README.md)が使える。[語の順序](order/README.md)で進行の判定を拡張した。[極端な値から出発する議論](ends/README.md)では、復帰先の正規化高さを制限して語長の増加条件を取り除いた。いずれも十分条件で、4.1 用の帰還領域は未確定。
 
 ## 比較に使った三つの方法
 
@@ -42,17 +47,19 @@ python3 -BS "$d/local/four.py" | diff -u "$d/local/four.json" -
 python3 -BS research/2026-12-20-width/span.py hazel
 ```
 
-他の短い数値検査には次を使う。
+他の短い数値検査には次を使う。[縮尺の障害の二つの実装](scales/README.md)は別に実行できる。
 
 ```sh
 set -eo pipefail
 d=research/2026-12-25-revisable
-for t in farey-cells
+for t in farey-cells turns synchronize noise
 do
   python3 -BS "$d/$t/check.py" | diff -u "$d/$t/results.json" -
 done
 python3 -BS "$d/farey-cells/three.py" | diff -u "$d/farey-cells/three.json" -
+python3 -BS "$d/noise/graph.py" | diff -u "$d/noise/graphs.json" -
 python3 -BS "$d/deep/check.py" | diff -u "$d/deep/verification.json" -
+python3 -BS "$d/ends/four.py" | diff -u "$d/ends/four.json" -
 python3 -BS "$d/redirection/check.py"
 python3 -BS "$d/family/check_family.py"
 python3 -BS "$d/mirror/check.py" | diff -u "$d/mirror/results.json" -
