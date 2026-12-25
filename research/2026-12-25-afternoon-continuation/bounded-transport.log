@@ -1,0 +1,18 @@
+blocks 100000 targets 3400372 donor_runs 4197887 queue 304899
+blocks 200000 targets 6567772 donor_runs 8035751 queue 435822
+blocks 300000 targets 9563059 donor_runs 11717059 queue 511404
+blocks 400000 targets 12356059 donor_runs 15211165 queue 545635
+blocks 500000 targets 15004059 donor_runs 18660244 queue 558482
+blocks 600000 targets 17499398 donor_runs 21987817 queue 548331
+blocks 700000 targets 19989347 donor_runs 25291715 queue 521319
+blocks 800000 targets 22331795 donor_runs 28532966 queue 488183
+blocks 900000 targets 24587946 donor_runs 31754657 queue 437180
+blocks 1000000 targets 26781788 donor_runs 34988317 queue 376227
+blocks 1100000 targets 28877373 donor_runs 38177457 queue 304103
+blocks 1200000 targets 30835165 donor_runs 41293571 queue 213749
+blocks 1300000 targets 32668789 donor_runs 44361259 queue 108914
+RESULT blocks 1385485 old_donors 12272425 new_donors 46915211 wanted 98439102 locally_proved 34060145 pending_rows 961756 unprocessed_queue 0 row_pops 2957612 skipped_expensive 1243896
+
+real	4m6.375s
+user	3m29.922s
+sys	0m7.157s

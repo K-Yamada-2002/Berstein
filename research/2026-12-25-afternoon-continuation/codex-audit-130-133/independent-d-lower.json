@@ -1,0 +1,10 @@
+{
+  "states": 3254,
+  "live": 2302,
+  "edges": 5249,
+  "power": "5/8",
+  "steps": 19,
+  "minimum_slack": "1166793052385533940235901",
+  "minimum_vector": "10903566299524993",
+  "maximum_vector": "1842955169209795827"
+}
