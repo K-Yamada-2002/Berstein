@@ -1520,6 +1520,43 @@
         "date": "2026-12-23",
         "code_commit": "4b16f1e5327b89052453dd2f50f82b3b879ad1e4"
       }
+    },
+    {
+      "id": "hazel-four-word-20261225",
+      "lower": "4.311801590503168319",
+      "upper": "4.312",
+      "date": "2026-12-25",
+      "date_kind": "verification",
+      "status": "verified",
+      "forbidden_words": [
+        "111213112",
+        "111312",
+        "1313",
+        "211312111",
+        "21131212",
+        "21131213",
+        "21213112",
+        "213111",
+        "21312",
+        "231321121311231",
+        "23132113121123",
+        "31213112",
+        "3131",
+        "3211213112313",
+        "3211312112313",
+        "331321121311231",
+        "33132113121123"
+      ],
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/971a7eadc8f2f807ddc4b129a3702bfc1c98f720/research/2026-12-25-revisable/local/README.md",
+      "source_commit": "971a7eadc8f2f807ddc4b129a3702bfc1c98f720",
+      "proof_path": "research/2026-12-25-revisable/local/README.md",
+      "notes": "Both ternary spectra. Inward rounding of 4.31180159050316831821970. Original four state-aware active path bans are equivalent at the fixed physical roots to six extra digit words. Independently replayed all 19 ranked layers, 106158 flags, 964620563 inverse boxes and all six local substitution passes (remaining 401,335,90,21,5,0); original noncentral guard and old upper attachment match, with an additional independent digit-language finite guard and splice proof. Overlaps the earlier certified span.",
+      "verification": {
+        "report_path": "research/2026-12-25-revisable/independent-2026-12-25/four-recomputed.json",
+        "command": "python3 -B -S research/2026-12-25-revisable/local/four.py",
+        "date": "2026-12-25",
+        "code_commit": "971a7eadc8f2f807ddc4b129a3702bfc1c98f720"
+      }
     }
   ]
 }

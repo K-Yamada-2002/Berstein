@@ -8,16 +8,20 @@ The statements are claims of the respective drafts, with their scope
 and outstanding proof obligations. Proof sources are linked at fixed
 commits so that review does not depend on later edits to a branch.
 
-## Numerical companion (not an analytical theorem)
+## Numerical companion (independently verified)
 
 [PR #127](https://github.com/K-Yamada-2002/Berstein/pull/127) reports
 $[4.31180159050316831821970,4.52005]\subset L_3\cap M_3$ via four
 simultaneously avoided active words and localized rerouting.
 [Source and proof](https://github.com/K-Yamada-2002/Berstein/blob/971a7eadc8f2f807ddc4b129a3702bfc1c98f720/research/2026-12-25-revisable/local/README.md#8-四語を併せた追加検算).
-Independent full replay has started; the interval registry has not
-adopted this candidate. The prior author's GCC/Clang agreement and
-recorded 964,620,563 boxes do not replace the independent replay of
-rank layers, localized closure, noncentral bounds and upper attachment.
+Independent full replay completed on 25 December JST: all 19 rank layers,
+the exact early and final rank hashes, all 106,158 flag bindings, all
+964,620,563 inverse boxes and every later closure phase matched. The
+original noncentral checks and upper attachment also matched. The
+numerical result is now accepted in the interval registry.
+[Independent execution record](../../research/2026-12-25-revisable/independent-2026-12-25/README.md).
+This does not independently accept the separately proposed analytical
+proofs below.
 
 ## Analytical research in review
 

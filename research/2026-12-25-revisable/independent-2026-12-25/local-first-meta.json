@@ -1,0 +1,12 @@
+{
+  "pins": {
+    "local-checkpoint-parallel": "733aa3c58d39cce6ee092851b06534ab11968fcf06dac5937ea4b88701f2a41c",
+    "chart": "8ebf9c3df98756f5f58741be21344aa61a2c9217ef153b046f2f0f9d34a775fd",
+    "rows": "97828b0f11b1209d6d0a7ffa5136442d3b136cfb56a0014da17242367651b3f0",
+    "bres": "3f81a05b2bf7be8916d799b8fe843f592fa6e390abbf4ddd9cee9388e85a9935",
+    "lowres": "7f633d103575bce716f580c66daa387e47aba6cc73cea824787d24f62d13c858",
+    "full-flags.txt": "ecae2636fa186bb0ce37c75db2fb705c95a858261b84d8d2fbc1177b00a22eea"
+  },
+  "receipt_sha": "8436d61db198b31d903fe328175dafad3a88af9cdca9d93429b6d12307cd254f",
+  "receipt_json_sha": "b65f5820c3a58ac75ad0b3463749d9dd1d242746a57a682816b191191d570178"
+}

@@ -1,0 +1,526 @@
+{
+  "cap": "107795039762579207955492187/25000000000000000000000000",
+  "bans": [
+    "111213112",
+    "111312",
+    "1313",
+    "211312111",
+    "21131212",
+    "21131213",
+    "21213112",
+    "213111",
+    "21312",
+    "231321121311231",
+    "23132113121123",
+    "31213112",
+    "3131",
+    "3211213112313",
+    "3211312112313",
+    "331321121311231",
+    "33132113121123"
+  ],
+  "radius": 35,
+  "cases": 71,
+  "calls": 16784,
+  "leaves": 11213,
+  "max_depth": 35,
+  "per_case": [
+    {
+      "side": "B",
+      "center": 0,
+      "calls": 598,
+      "leaves": 399,
+      "max_depth": 35
+    },
+    {
+      "side": "R",
+      "center": 1,
+      "calls": 1,
+      "leaves": 1,
+      "max_depth": 0
+    },
+    {
+      "side": "R",
+      "center": 2,
+      "calls": 1,
+      "leaves": 1,
+      "max_depth": 0
+    },
+    {
+      "side": "R",
+      "center": 3,
+      "calls": 4,
+      "leaves": 3,
+      "max_depth": 1
+    },
+    {
+      "side": "R",
+      "center": 4,
+      "calls": 1,
+      "leaves": 1,
+      "max_depth": 0
+    },
+    {
+      "side": "R",
+      "center": 5,
+      "calls": 10,
+      "leaves": 7,
+      "max_depth": 2
+    },
+    {
+      "side": "R",
+      "center": 6,
+      "calls": 16,
+      "leaves": 11,
+      "max_depth": 3
+    },
+    {
+      "side": "R",
+      "center": 7,
+      "calls": 28,
+      "leaves": 19,
+      "max_depth": 4
+    },
+    {
+      "side": "R",
+      "center": 8,
+      "calls": 52,
+      "leaves": 35,
+      "max_depth": 5
+    },
+    {
+      "side": "R",
+      "center": 9,
+      "calls": 79,
+      "leaves": 53,
+      "max_depth": 7
+    },
+    {
+      "side": "R",
+      "center": 10,
+      "calls": 85,
+      "leaves": 57,
+      "max_depth": 6
+    },
+    {
+      "side": "R",
+      "center": 11,
+      "calls": 130,
+      "leaves": 87,
+      "max_depth": 9
+    },
+    {
+      "side": "R",
+      "center": 12,
+      "calls": 115,
+      "leaves": 77,
+      "max_depth": 8
+    },
+    {
+      "side": "R",
+      "center": 13,
+      "calls": 160,
+      "leaves": 107,
+      "max_depth": 11
+    },
+    {
+      "side": "R",
+      "center": 14,
+      "calls": 175,
+      "leaves": 117,
+      "max_depth": 13
+    },
+    {
+      "side": "R",
+      "center": 15,
+      "calls": 181,
+      "leaves": 121,
+      "max_depth": 12
+    },
+    {
+      "side": "R",
+      "center": 16,
+      "calls": 217,
+      "leaves": 145,
+      "max_depth": 14
+    },
+    {
+      "side": "R",
+      "center": 17,
+      "calls": 247,
+      "leaves": 165,
+      "max_depth": 16
+    },
+    {
+      "side": "R",
+      "center": 18,
+      "calls": 253,
+      "leaves": 169,
+      "max_depth": 14
+    },
+    {
+      "side": "R",
+      "center": 19,
+      "calls": 286,
+      "leaves": 191,
+      "max_depth": 18
+    },
+    {
+      "side": "R",
+      "center": 20,
+      "calls": 277,
+      "leaves": 185,
+      "max_depth": 16
+    },
+    {
+      "side": "R",
+      "center": 21,
+      "calls": 319,
+      "leaves": 213,
+      "max_depth": 20
+    },
+    {
+      "side": "R",
+      "center": 22,
+      "calls": 319,
+      "leaves": 213,
+      "max_depth": 18
+    },
+    {
+      "side": "R",
+      "center": 23,
+      "calls": 352,
+      "leaves": 235,
+      "max_depth": 22
+    },
+    {
+      "side": "R",
+      "center": 24,
+      "calls": 343,
+      "leaves": 229,
+      "max_depth": 20
+    },
+    {
+      "side": "R",
+      "center": 25,
+      "calls": 385,
+      "leaves": 257,
+      "max_depth": 24
+    },
+    {
+      "side": "R",
+      "center": 26,
+      "calls": 385,
+      "leaves": 257,
+      "max_depth": 22
+    },
+    {
+      "side": "R",
+      "center": 27,
+      "calls": 418,
+      "leaves": 279,
+      "max_depth": 26
+    },
+    {
+      "side": "R",
+      "center": 28,
+      "calls": 409,
+      "leaves": 273,
+      "max_depth": 24
+    },
+    {
+      "side": "R",
+      "center": 29,
+      "calls": 451,
+      "leaves": 301,
+      "max_depth": 28
+    },
+    {
+      "side": "R",
+      "center": 30,
+      "calls": 451,
+      "leaves": 301,
+      "max_depth": 26
+    },
+    {
+      "side": "R",
+      "center": 31,
+      "calls": 484,
+      "leaves": 323,
+      "max_depth": 30
+    },
+    {
+      "side": "R",
+      "center": 32,
+      "calls": 475,
+      "leaves": 317,
+      "max_depth": 28
+    },
+    {
+      "side": "R",
+      "center": 33,
+      "calls": 517,
+      "leaves": 345,
+      "max_depth": 32
+    },
+    {
+      "side": "R",
+      "center": 34,
+      "calls": 517,
+      "leaves": 345,
+      "max_depth": 30
+    },
+    {
+      "side": "R",
+      "center": 35,
+      "calls": 550,
+      "leaves": 367,
+      "max_depth": 34
+    },
+    {
+      "side": "L",
+      "center": 1,
+      "calls": 1,
+      "leaves": 1,
+      "max_depth": 0
+    },
+    {
+      "side": "L",
+      "center": 2,
+      "calls": 1,
+      "leaves": 1,
+      "max_depth": 0
+    },
+    {
+      "side": "L",
+      "center": 3,
+      "calls": 1,
+      "leaves": 1,
+      "max_depth": 0
+    },
+    {
+      "side": "L",
+      "center": 4,
+      "calls": 1,
+      "leaves": 1,
+      "max_depth": 0
+    },
+    {
+      "side": "L",
+      "center": 5,
+      "calls": 1,
+      "leaves": 1,
+      "max_depth": 0
+    },
+    {
+      "side": "L",
+      "center": 6,
+      "calls": 1,
+      "leaves": 1,
+      "max_depth": 0
+    },
+    {
+      "side": "L",
+      "center": 7,
+      "calls": 16,
+      "leaves": 11,
+      "max_depth": 3
+    },
+    {
+      "side": "L",
+      "center": 8,
+      "calls": 16,
+      "leaves": 11,
+      "max_depth": 3
+    },
+    {
+      "side": "L",
+      "center": 9,
+      "calls": 37,
+      "leaves": 25,
+      "max_depth": 5
+    },
+    {
+      "side": "L",
+      "center": 10,
+      "calls": 52,
+      "leaves": 35,
+      "max_depth": 5
+    },
+    {
+      "side": "L",
+      "center": 11,
+      "calls": 73,
+      "leaves": 49,
+      "max_depth": 6
+    },
+    {
+      "side": "L",
+      "center": 12,
+      "calls": 85,
+      "leaves": 57,
+      "max_depth": 6
+    },
+    {
+      "side": "L",
+      "center": 13,
+      "calls": 115,
+      "leaves": 77,
+      "max_depth": 8
+    },
+    {
+      "side": "L",
+      "center": 14,
+      "calls": 115,
+      "leaves": 77,
+      "max_depth": 8
+    },
+    {
+      "side": "L",
+      "center": 15,
+      "calls": 160,
+      "leaves": 107,
+      "max_depth": 11
+    },
+    {
+      "side": "L",
+      "center": 16,
+      "calls": 160,
+      "leaves": 107,
+      "max_depth": 11
+    },
+    {
+      "side": "L",
+      "center": 17,
+      "calls": 193,
+      "leaves": 129,
+      "max_depth": 13
+    },
+    {
+      "side": "L",
+      "center": 18,
+      "calls": 214,
+      "leaves": 143,
+      "max_depth": 13
+    },
+    {
+      "side": "L",
+      "center": 19,
+      "calls": 235,
+      "leaves": 157,
+      "max_depth": 14
+    },
+    {
+      "side": "L",
+      "center": 20,
+      "calls": 253,
+      "leaves": 169,
+      "max_depth": 14
+    },
+    {
+      "side": "L",
+      "center": 21,
+      "calls": 271,
+      "leaves": 181,
+      "max_depth": 16
+    },
+    {
+      "side": "L",
+      "center": 22,
+      "calls": 277,
+      "leaves": 185,
+      "max_depth": 16
+    },
+    {
+      "side": "L",
+      "center": 23,
+      "calls": 307,
+      "leaves": 205,
+      "max_depth": 18
+    },
+    {
+      "side": "L",
+      "center": 24,
+      "calls": 319,
+      "leaves": 213,
+      "max_depth": 18
+    },
+    {
+      "side": "L",
+      "center": 25,
+      "calls": 337,
+      "leaves": 225,
+      "max_depth": 20
+    },
+    {
+      "side": "L",
+      "center": 26,
+      "calls": 343,
+      "leaves": 229,
+      "max_depth": 20
+    },
+    {
+      "side": "L",
+      "center": 27,
+      "calls": 373,
+      "leaves": 249,
+      "max_depth": 22
+    },
+    {
+      "side": "L",
+      "center": 28,
+      "calls": 385,
+      "leaves": 257,
+      "max_depth": 22
+    },
+    {
+      "side": "L",
+      "center": 29,
+      "calls": 403,
+      "leaves": 269,
+      "max_depth": 24
+    },
+    {
+      "side": "L",
+      "center": 30,
+      "calls": 409,
+      "leaves": 273,
+      "max_depth": 24
+    },
+    {
+      "side": "L",
+      "center": 31,
+      "calls": 439,
+      "leaves": 293,
+      "max_depth": 26
+    },
+    {
+      "side": "L",
+      "center": 32,
+      "calls": 451,
+      "leaves": 301,
+      "max_depth": 26
+    },
+    {
+      "side": "L",
+      "center": 33,
+      "calls": 469,
+      "leaves": 313,
+      "max_depth": 28
+    },
+    {
+      "side": "L",
+      "center": 34,
+      "calls": 475,
+      "leaves": 317,
+      "max_depth": 28
+    },
+    {
+      "side": "L",
+      "center": 35,
+      "calls": 505,
+      "leaves": 337,
+      "max_depth": 30
+    }
+  ]
+}
