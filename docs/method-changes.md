@@ -864,3 +864,10 @@ Rather than only tuning widths or increasing depth, retain the original recurren
 - [共通縮尺の制約](../research/2026-12-25-revisable/scales/README.md) と [任意に長い左右の選び直し](../research/2026-12-25-revisable/deep/README.md)。前者は四禁止語の集合から部分集合を取ることも許す。後者は実際の $4.1$ の右近傍で、指定した接頭語対に固執する選択の限界を示す。初めから別の対を使う構成には否定を与えない。
 - [過去の書き直しを許す帰還](../research/2026-12-25-revisable/bilinear/README.md)、[語順による判定](../research/2026-12-25-revisable/order/README.md)、[極値を使う判定](../research/2026-12-25-revisable/ends/README.md)。最後の判定では、最小値からの距離と正規化高さの下限で、両腕とも短くなりすぎることを防ぐ。非循環性を使い、各手で語長を伸ばす仮定を外せる。4.1 用の帰還領域は未確定である。
 - [独立な辺の変更と厳密な帰還の同値性](../research/2026-12-25-revisable/noise/README.md)、[傾きと有向鎖](../research/2026-12-25-revisable/lipschitz/README.md)、[四点の複比](../research/2026-12-25-revisable/alternation/README.md)で交点の条件を分離した。[折り返しに対する制約](../research/2026-12-25-revisable/turns/README.md)と[分母の予測精度](../research/2026-12-25-revisable/synchronize/README.md)はそれぞれの仮定内での次元上界であり、一般の帰還は未決。
+
+## 2026-12-25　4.1 における片腕次元の変化と短い窓の圧力評価
+
+- [中央の分離に要する距離](../research/2026-12-25-revisable/separate/README.md)。4.1 の厳密解から各腕を両方向に安全に取り替える。中央の近くの別の高い位置は分母の意味で遠いため、各腕の座標の修正は二次で済む。回文で対の距離の下界も与える。中央高さの正確な保存は別問題である。
+- [4.1 をまたぐ切断と接合](../research/2026-12-25-revisable/pressure/README.md)。七語条件と二つの切れ目から高さの比較を変えない接合を行う。等号解の切り替えで高い位置を加除し、上限を $r$ 動かしたときの片腕の次元変化を両側から同じべきで評価した。
+- [共役と周期語の反転](../research/2026-12-25-revisable/trace/README.md)。二つの腕を反転して一周期にまとめ、等号解の行列で $4.1$ との差の分子を制御する。周期の大きさに応じた有理数の個数を評価した。区間を与えるには各小区間での存在証明がさらに必要である。
+- [一桁ずつの写像](../research/2026-12-25-revisable/windows/map.md) で 4.1 の等号経路を両腕の情報を保って 956 状態の拡大写像にした。二つの過去で対数微分の変化を分離し、[Naud の評価](https://numdam.org/item/10.1016/j.ansens.2004.11.002.pdf#page=7) を適用した。[短い窓の定理](../research/2026-12-25-revisable/windows/README.md) は 4.1 から遠い方の端点までの距離を $r$、幅を $w\ge r^{1+\kappa}$ として次元の増加を $w r^{2d-\delta-1}$ と定数倍で比較する。任意の窓への下界はまだ得ていない。

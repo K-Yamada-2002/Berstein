@@ -8,7 +8,11 @@
 
 * [着地前後での被覆](local/README.md#8-四語を併せた追加検算)で **$[4.31180159050316831821970,4.52005]\subset S$**。以前の手が供給する部分のうち代替手で残った高さに限って、着地後も禁止語を避けられるか調べた。四語の印と全ての着地を禁止する 65 区画を含めて閉性を検査した。右側は[従前の包含](../2026-12-20-width/span.md)を使う。
 * [全域からのファレイ判定](farey-cells/README.md)と[二組の競合](farey-cells/three.md)。$[4.1,4.312]$ で、分母上限 $F_{n+1}$ の各段 $n\ge8$ で反転を除き高々二組のセルしか現れない高さは、ちょうど $2+\sqrt5$ と $R_m$（$m\ge4$）である。全て $S$ に属する。第 $n$ 段までこの制限を満たす高さは $n^2/6+O(n)$ 個の区間に分かれ、極限までの Hausdorff 距離は $F_{n+1}^{-4/3}$ と同じ次数。反例があるならどこかの段で三組以上を経由する。
+* [上限を動かしたときの次元変化](pressure/README.md)。$q=4.1$、全位置で高さ $t$ 以下となる列の片腕次元を $d(t)$、中央で $q$ を取る等号解の片腕次元を $\delta$ とする。$|d(q\pm r)-d(q)|\asymp r^{2d(q)-\delta}$ を得た。指数は 1.0569 と 1.0636 の間にあり、両側で変化するが $d'(q)=0$。両側に同じ五桁を置いて接合を制御する。
+* [4.1 を端としない短い窓の定理](windows/README.md)。$r=\max(|b-q|,|a-q|)$、$w=b-a$。ある $\kappa>0$ があり、十分小さい $r$ と $w\ge r^{1+\kappa}$ に対し $d(b)-d(a)\asymp w r^{2d(q)-\delta-1}$。半径 $w$ で区別できる表示の数にも同じ形式の上下界がある。さらに狭い窓の平坦部を除外していない。
+* [周期語と共役を使う有理数](trace/README.md)。周期行列の左下成分 $c\le H$ の構成で、$q$ の両側それぞれ $H^{-\gamma}$ と同程度の任意の固定倍率の範囲に、相異なる $H^{2d(q)(1-\gamma)+\gamma\delta+o(1)}$ 個の値を得た（$0<\gamma<1$）。最小の距離の桁 $1/H$ では $q\pm1/(10c)$ だけで $H^{\delta+o(1)}$ 個となる。どちらも区間性は未決。
 * [長い手の末尾条件](pitch/README.md)で $[4.311892137543856,4.312]\subset S$。[従前の右側](../2026-12-20-width/span.md)と重ねて $[4.311892137543856,4.52005]\subset S$。非中央位置を制御するために使う着地の必要条件を保つ範囲で、一度に付ける左右の桁数を合計 12 まで広げた。置換後の回避まで必要な区画は 103 個。
+* [二次の誤差で中央だけを分離する](separate/README.md)。中央が $q\pm3r$、全ての位置が $q+3r$ 以下、$q=4.1$。左右の小数尾を $O(r^2)$ 動かすと中央を保つ誤差も $O(r^2)$ で、他の**全て**の位置を $q-5r$ 以下にできる。周期列から始めると $S$ の値を得る。対を動かす距離の次数は 2 が最良であり、高さだけの最良次数は未決。
 * [着地の前後での回避](steer/README.md)で $[4.311892650406071,4.312]\subset S$。入口を含む全行で、危険語を横切る手を入る前に置き換えるか、入った後に残りを同時に避ける。段階的に [一周期](match/README.md)、[分岐する警戒辺](branch/README.md)、[着地の置換](reroute/README.md)を扱った。小数の下端はすべて内側に取った有理数。成分の最小元は求めていない。
 * [密度 1](density/README.md)では、$q=4.1$ の半径 $r$ の近傍から $3+K_2+K_2$ が取りこぼす**全ての長さの和**が $O(r^{1+\eta})$、$\eta>0$。$K_2$ は二数字の小数連分数の集合で、$3+K_2+K_2\subset S$。分母 220 以下の範囲内の既約有理数 6,184 点では $S$ に対して同じ評価。指数は非有効で、内点性は従わない。
 * [厳密解の周りの次元の差](jump/README.md)では、この型の例外集合を除き、**全ての** $4.1$ の解の近くで各高さに次元 $>0.30141020346262$ の解がある。同時に $4.1$ ちょうどの解の次元は $<0.24449384479380$。前者に使った高次元の自然な積測度の高さ分布を有効な解に制限すると、後者のために $4.1$ での平均密度は 0 になる。
@@ -52,12 +56,13 @@ python3 -BS research/2026-12-20-width/span.py hazel
 ```sh
 set -eo pipefail
 d=research/2026-12-25-revisable
-for t in farey-cells turns synchronize noise
+for t in farey-cells trace pressure separate turns synchronize noise
 do
   python3 -BS "$d/$t/check.py" | diff -u "$d/$t/results.json" -
 done
 python3 -BS "$d/farey-cells/three.py" | diff -u "$d/farey-cells/three.json" -
 python3 -BS "$d/noise/graph.py" | diff -u "$d/noise/graphs.json" -
+python3 -BS "$d/windows/check.py" | diff -u "$d/windows/result.json" -
 python3 -BS "$d/deep/check.py" | diff -u "$d/deep/verification.json" -
 python3 -BS "$d/ends/four.py" | diff -u "$d/ends/four.json" -
 python3 -BS "$d/redirection/check.py"
