@@ -6,6 +6,19 @@ It does not require its pressure estimates, a new interval, or the
 full replay of PR #127. It establishes a criterion, not a newly found
 gap in the Berstein range.
 
+## Relation to existing literature
+
+The graph distinction itself has a direct precedent in Vincent Delecroix,
+Carlos Matheus and Carlos Gustavo Moreira,
+[*Approximations of the Lagrange and Markov Spectra*](https://arxiv.org/pdf/1908.03773#page=5),
+Sections 4–5 (Figure 3 and Theorems 7–9). Their graph approximation
+uses an edge on a cycle for Lagrange values and an edge on a path
+between cycles for Markov values, with weights bounded by the
+designated edge. The formulation here retains that distinction,
+but uses exact continued-fraction extrema and a rational safety
+threshold to obtain explicit complementary intervals. The graph
+distinction is not claimed as new.
+
 ## Theorem
 
 Let $4<t<4.4$. Take any finite set of ternary forbidden words,
@@ -117,3 +130,98 @@ The proof and regression example are independent of the unreviewed
 density and endpoint-fiber dimension arguments in #131. A future
 sieve implementation should distinguish the all-2 peak, $A$, and
 $B$; no new numerical certificate for $4.1$ is asserted here.
+
+## Return tests for an individual centered witness
+
+A useful refinement is to specify not just a height but the
+bilateral word realizing it. Let $x\in(4,4.4)$, and let a ternary
+bilateral word $y$ satisfy $\lambda_0(y)=x$ and
+$\sup_i\lambda_i(y)=x$. Use the full centered radius-$r$
+de Bruijn graph $G_r(x)$: vertices are length-$2r$ words, and
+edges are length-$2r+1$ words, retained precisely when the
+rational lower bound of their central Perron value is at most
+$x$. The bounds are those of the finite-memory sandwich above;
+write $I_r(e)=[l_r(e),u_r(e)]$ for the rational enclosure
+of an edge and $E_r$ for the common width bound tending to zero.
+
+**Witness-level criterion.** The word $y$ is a subsequential
+forward shift limit of a single orbit with Lagrange value $x$
+if and only if its centered window belongs to a closed walk
+of $G_r(x)$ for every $r$.
+
+For necessity, the positive separation between $x$ and the
+finitely many excluded lower bounds implies a limsup-$x$ orbit
+eventually obeys the graph at each fixed radius. The given
+centered window recurs arbitrarily late along the shifts
+converging to $y$. Two occurrences of its edge give a return.
+
+For sufficiency, for each positive integer $r$ choose one closed
+walk carrying the marked window. Its repeated label sequence
+is periodic, agrees with $y$ on $[-r,r]$ in the marked phase,
+and has all heights at most $x+E_r$. Concatenate segments
+consisting of whole periods of these sequences in order of
+increasing $r$, starting each at its marked phase. Repeat the
+period enough times that the segment has an interior marked
+center at distance at least $r$ from both seams, and length
+greater than $4r+2$. For any fixed observation radius $k$,
+all sufficiently late seams join words agreeing with $y$
+on $[-2k,2k]$ around the shared phase. Thus a radius-$k$
+window crossing such a seam also occurs in an adjacent
+periodic word. Other windows lie entirely within segments.
+Uniform continuity of the Perron height bounds the upper
+limsup by $x$, by first letting the segment index tend to
+infinity and then $k\to\infty$. The designated interior
+centers converge to $y$ and their heights tend to $x$.
+This proves the criterion without requiring an orbit bounded
+by $x$ at every position. In particular, it is not a
+bounded-gap recurrence assertion.
+
+### Exhaust the entire candidate fiber for nonmembership
+
+For each radius form
+$$
+ C_r(x)=\{e\in G_r(x):l_r(e)\le x\le u_r(e)\}.
+$$
+If no edge of $C_r(x)$ belongs to a cyclic SCC (equivalently,
+lies on a closed walk), then $x\notin L$. If no such edge has
+both an infinite past and an infinite future in $G_r(x)$,
+then $x\notin M$. These are finite negative certificates even
+when the exact global peaks $A$ and $B$ of this outer language
+are both at least $x$. Rejecting just the edge of a single
+known representation cannot exclude the height.
+
+For the first assertion, any limsup-$x$ witness has arbitrarily
+late near-maximal centers. For fixed $r$, a recurrent
+central edge along a subsequence of these centers must have
+an enclosure containing $x$ and be cyclic. Conversely,
+a cyclic candidate at arbitrarily large radii produces
+periodic sequences of Markov (hence Lagrange) value between
+$x-E_r$ and $x+E_r$: the marked central height supplies the
+lower bound and the retained edges the common upper bound.
+Closedness of $L$ gives membership. For the Markov test the
+same argument uses bilateral paths with the candidate edge.
+A Markov witness whose supremum is not attained can be
+shifted along a maximizing subsequence and compactness
+gives a centered witness of the same height. If bilateral
+candidate paths exist at arbitrarily large radii, their
+centered subsequential limit realizes the Markov value $x$.
+Thus both tests eventually reject nonmembers, although the
+explicit graph sizes can be prohibitive.
+
+For a designated edge with source $u$ and target $v$, record
+$1+\operatorname{dist}_{G_r(x)}(v,u)$, or infinity if there is
+no return, together with $E_r$. This is the shortest period
+of a closed walk carrying the marked window, not necessarily
+the least period of a particular chosen period word.
+It is a lower bound for the period of any periodic witness
+of height at most $x$ matching the window. If $y$ is
+nonperiodic this profile cannot stay bounded on an
+unbounded set of radii: bounded-period label sequences
+form a finite set, so arbitrarily long matching windows
+would force $y$ periodic. Different centered witnesses of
+the same height can have different profiles. This provides
+a symbolic diagnostic for the generator geometry, without
+identifying it with any particular interval verifier's
+parameters.
+
+No new numerical nonmembership claim is made here.
