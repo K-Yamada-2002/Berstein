@@ -1,0 +1,9 @@
+RESTORED layer 1 incomplete 1072640 missing 102123570
+RESTORED layer 2 incomplete 1071135 missing 46691898
+DONE pass 3 shard 1 rows 178523 boxes 2201413 CPU 401.625
+DONE pass 3 shard 0 rows 178522 boxes 2216935 CPU 421.395
+DONE pass 3 shard 3 rows 178523 boxes 2188566 CPU 437.955
+DONE pass 3 shard 2 rows 178522 boxes 2235107 CPU 481.678
+DONE pass 3 shard 5 rows 178523 boxes 2267990 CPU 514.761
+DONE pass 3 shard 4 rows 178522 boxes 2251805 CPU 527.549
+layer 3 CPU seconds 2.75018

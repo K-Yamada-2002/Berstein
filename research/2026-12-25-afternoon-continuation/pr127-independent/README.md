@@ -35,3 +35,18 @@ PR127-independent-rank-pass2.tar.zst SHA-256
 Remaining: rank layers 3–19, final SHA of lowres and bres, independent
 noncentral graph/guard and flagged local closure, full infinite
 construction, and review. No numerical ledger update or merge of #127.
+
+16:24 update: independently parallel-recomputed complete third rank
+matches all exact counters (6 digits; 13,361,816 boxes; 1,056,442
+unresolved rows; 18,867,418 unresolved atoms). Combined rank1–3
+prefix SHA256 a1ef930e2cde563c0cfe2ddf6e9a45bafeba0fcd2b2d0c38b0dbe1aca801d9a1.
+The original serial pass3 is not complete; final full rank file SHA
+checks are needed. Latest durable archive PR127-independent-rank-pass3.tar.zst
+SHA256 465fc6f29038702cc70065d39ccffb462f0b8622843d0f9cc6302e608152955c.
+At 16:25 original width verify.py hazel also completed, matching the
+full pinned semantic receipt; old-verified.json included here, SHA256
+1533065cb143e363f71bf87288eb2d9cd35487f1593d2706945f9b74f5076fa4.
+The independent finish-127.py recipe assembles actual per-layer outputs
+(no filling missing layers from original receipt) and calls the original
+rank proof and four checker after all 19 passes. Remaining ranks4–19
+and new closure still pending. No ledger update.
