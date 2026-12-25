@@ -1,0 +1,350 @@
+[
+  {
+    "name": "safe-4.249-r3.json",
+    "sha256": "a8add23f1aa008dccbb11ce35ed7cd6de55b5f8441963fc4a996256ccf6ff79a",
+    "safe": {
+      "cap": "4249/1000",
+      "terminal_safe": 8,
+      "upper": "191/45",
+      "depth": 3
+    },
+    "states": 16,
+    "edges": 39,
+    "root": "2",
+    "maximum_connector": 2,
+    "cp26_inside": {
+      "included": false,
+      "forbidden": "1113111",
+      "cycle": "1111111311112",
+      "live_states": 23,
+      "reach_prefix": "1111",
+      "return_suffix": "12"
+    },
+    "inside_cp26": {
+      "included": true,
+      "live_states": 16,
+      "checked_words": 8
+    },
+    "f5_inside": {
+      "included": true,
+      "live_states": 13,
+      "checked_words": 10
+    },
+    "inside_f5": {
+      "included": true,
+      "live_states": 16,
+      "checked_words": 5
+    }
+  },
+  {
+    "name": "safe-4.249-r4.json",
+    "sha256": "2834f0bcd2263159f2d988cf81f761f55e45b65eb2e76c5a5dff608194cb4b2f",
+    "safe": {
+      "cap": "4249/1000",
+      "terminal_safe": 9,
+      "upper": "191/45",
+      "depth": 4
+    },
+    "states": 25,
+    "edges": 59,
+    "root": "2",
+    "maximum_connector": 2,
+    "cp26_inside": {
+      "included": true,
+      "live_states": 23,
+      "checked_words": 17
+    },
+    "inside_cp26": {
+      "included": true,
+      "live_states": 25,
+      "checked_words": 8
+    },
+    "f5_inside": {
+      "included": true,
+      "live_states": 13,
+      "checked_words": 17
+    },
+    "inside_f5": {
+      "included": false,
+      "forbidden": "1113111",
+      "cycle": "1111111311112",
+      "live_states": 25,
+      "reach_prefix": "1111",
+      "return_suffix": "12"
+    }
+  },
+  {
+    "name": "safe-4.249-r5.json",
+    "sha256": "f0a73d5e589d557d590f11d3f048b66e445a53be89223c184ec7a9d39f72e7b4",
+    "safe": {
+      "cap": "4249/1000",
+      "terminal_safe": 17,
+      "upper": "12593/2964",
+      "depth": 5
+    },
+    "states": 67,
+    "edges": 161,
+    "root": "22",
+    "maximum_connector": 3,
+    "cp26_inside": {
+      "included": true,
+      "live_states": 23,
+      "checked_words": 29
+    },
+    "inside_cp26": {
+      "included": false,
+      "forbidden": "11131112",
+      "cycle": "1111131111311122",
+      "live_states": 67,
+      "reach_prefix": "1111131",
+      "return_suffix": "2"
+    },
+    "f5_inside": {
+      "included": true,
+      "live_states": 13,
+      "checked_words": 29
+    },
+    "inside_f5": {
+      "included": false,
+      "forbidden": "1113111",
+      "cycle": "111111113111122",
+      "live_states": 67,
+      "reach_prefix": "11111",
+      "return_suffix": "122"
+    }
+  },
+  {
+    "name": "safe-4.249-r6.json",
+    "sha256": "513426960e5110f65f797f1d25100ee59836f36f141390e61eec4b48993dcb04",
+    "safe": {
+      "cap": "4249/1000",
+      "terminal_safe": 35,
+      "upper": "871694/205153",
+      "depth": 6
+    },
+    "states": 181,
+    "edges": 427,
+    "root": "222",
+    "maximum_connector": 7,
+    "cp26_inside": {
+      "included": true,
+      "live_states": 23,
+      "checked_words": 59
+    },
+    "inside_cp26": {
+      "included": false,
+      "forbidden": "11131112",
+      "cycle": "111111111311123222",
+      "live_states": 181,
+      "reach_prefix": "111111",
+      "return_suffix": "3222"
+    },
+    "f5_inside": {
+      "included": true,
+      "live_states": 13,
+      "checked_words": 59
+    },
+    "inside_f5": {
+      "included": false,
+      "forbidden": "1113111",
+      "cycle": "11111111131111222",
+      "live_states": 181,
+      "reach_prefix": "111111",
+      "return_suffix": "1222"
+    }
+  },
+  {
+    "name": "safe-4.245-r4.json",
+    "sha256": "a8795592da56b44179ea871e1dec587347973f6a36fa9336c4007fdbf8e2660a",
+    "safe": {
+      "cap": "849/200",
+      "terminal_safe": 9,
+      "upper": "191/45",
+      "depth": 4
+    },
+    "states": 23,
+    "edges": 55,
+    "root": "2",
+    "maximum_connector": 2,
+    "cp26_inside": {
+      "included": true,
+      "live_states": 23,
+      "checked_words": 9
+    },
+    "inside_cp26": {
+      "included": true,
+      "live_states": 23,
+      "checked_words": 8
+    },
+    "f5_inside": {
+      "included": true,
+      "live_states": 13,
+      "checked_words": 9
+    },
+    "inside_f5": {
+      "included": false,
+      "forbidden": "1113111",
+      "cycle": "1111111311112",
+      "live_states": 23,
+      "reach_prefix": "1111",
+      "return_suffix": "12"
+    }
+  },
+  {
+    "name": "safe-4.245-r6.json",
+    "sha256": "434a05cde71dc008d756fd2e599922deb11d48e1b1cfecfa12d3b45a36c6104e",
+    "safe": {
+      "cap": "849/200",
+      "terminal_safe": 23,
+      "upper": "6775/1596",
+      "depth": 6
+    },
+    "states": 79,
+    "edges": 188,
+    "root": "22",
+    "maximum_connector": 4,
+    "cp26_inside": {
+      "included": true,
+      "live_states": 23,
+      "checked_words": 19
+    },
+    "inside_cp26": {
+      "included": false,
+      "forbidden": "11131112",
+      "cycle": "1111131111311122",
+      "live_states": 79,
+      "reach_prefix": "1111131",
+      "return_suffix": "2"
+    },
+    "f5_inside": {
+      "included": true,
+      "live_states": 13,
+      "checked_words": 19
+    },
+    "inside_f5": {
+      "included": false,
+      "forbidden": "1113111",
+      "cycle": "311111113111122",
+      "live_states": 79,
+      "reach_prefix": "31111",
+      "return_suffix": "122"
+    }
+  },
+  {
+    "name": "safe-4.235-r4.json",
+    "sha256": "21f11886309db63fca02941e2d552a6faad1a7e8c25ac9b8c8f07f537bea9378",
+    "safe": {
+      "cap": "847/200",
+      "terminal_safe": 18,
+      "upper": "326/77",
+      "depth": 4
+    },
+    "states": 22,
+    "edges": 53,
+    "root": "2",
+    "maximum_connector": 2,
+    "cp26_inside": {
+      "included": false,
+      "forbidden": "111131111",
+      "cycle": "11111111311112",
+      "live_states": 23,
+      "reach_prefix": "1111",
+      "return_suffix": "2"
+    },
+    "inside_cp26": {
+      "included": true,
+      "live_states": 22,
+      "checked_words": 8
+    },
+    "f5_inside": {
+      "included": true,
+      "live_states": 13,
+      "checked_words": 9
+    },
+    "inside_f5": {
+      "included": true,
+      "live_states": 22,
+      "checked_words": 5
+    }
+  },
+  {
+    "name": "safe-4.235-r5.json",
+    "sha256": "4658383521949a1ac62197b9998d3a3664f3f24b316a2b7320ba5a04ea6626cd",
+    "safe": {
+      "cap": "847/200",
+      "terminal_safe": 22,
+      "upper": "326/77",
+      "depth": 5
+    },
+    "states": 35,
+    "edges": 80,
+    "root": "2",
+    "maximum_connector": 3,
+    "cp26_inside": {
+      "included": false,
+      "forbidden": "11111311111",
+      "cycle": "1111111113111112",
+      "live_states": 23,
+      "reach_prefix": "1111",
+      "return_suffix": "2"
+    },
+    "inside_cp26": {
+      "included": true,
+      "live_states": 35,
+      "checked_words": 8
+    },
+    "f5_inside": {
+      "included": true,
+      "live_states": 13,
+      "checked_words": 11
+    },
+    "inside_f5": {
+      "included": false,
+      "forbidden": "1113111",
+      "cycle": "311111113111132",
+      "live_states": 35,
+      "reach_prefix": "31111",
+      "return_suffix": "132"
+    }
+  },
+  {
+    "name": "safe-4.235-r6.json",
+    "sha256": "b5f365fed2ad26bc475a38258ef8988d16a50025e7b087d9765ded124ba5ef62",
+    "safe": {
+      "cap": "847/200",
+      "terminal_safe": 32,
+      "upper": "51722/12213",
+      "depth": 6
+    },
+    "states": 54,
+    "edges": 127,
+    "root": "2",
+    "maximum_connector": 3,
+    "cp26_inside": {
+      "included": false,
+      "forbidden": "111113111112",
+      "cycle": "1111111113111112",
+      "live_states": 23,
+      "reach_prefix": "1111",
+      "return_suffix": ""
+    },
+    "inside_cp26": {
+      "included": true,
+      "live_states": 54,
+      "checked_words": 8
+    },
+    "f5_inside": {
+      "included": true,
+      "live_states": 13,
+      "checked_words": 15
+    },
+    "inside_f5": {
+      "included": false,
+      "forbidden": "1113111",
+      "cycle": "111111111311112",
+      "live_states": 54,
+      "reach_prefix": "111111",
+      "return_suffix": "12"
+    }
+  }
+]

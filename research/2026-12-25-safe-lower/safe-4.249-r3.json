@@ -1,0 +1,39 @@
+{
+  "cap": "4249/1000",
+  "radius": 3,
+  "bans": [
+    "1313",
+    "3131",
+    "21312",
+    "111312",
+    "211312",
+    "213111",
+    "213112",
+    "213113",
+    "311312",
+    "1113111"
+  ],
+  "ban_count": 10,
+  "max_ban": 7,
+  "raw_states": 23,
+  "safe": 8,
+  "ambiguous": 1,
+  "necessary": 4,
+  "checked": 22,
+  "legal_windows": 20,
+  "terminal_safe": 8,
+  "safe_upper": "191/45",
+  "safe_upper_float": 4.2444444444444445,
+  "inclusion_cp26": [
+    false,
+    "1113111"
+  ],
+  "inclusion_f5": [
+    true,
+    21
+  ],
+  "new_vs_cp26": [
+    false,
+    "1312"
+  ]
+}

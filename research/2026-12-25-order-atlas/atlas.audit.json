@@ -1,0 +1,15 @@
+{
+  "N": 30,
+  "parts": 1414,
+  "K": 7,
+  "edges": 67,
+  "paths": 38471,
+  "early_paths": 1930,
+  "final_menu_images": 74680,
+  "marked": 623,
+  "unmarked": 791,
+  "root_states": [
+    10,
+    1
+  ]
+}

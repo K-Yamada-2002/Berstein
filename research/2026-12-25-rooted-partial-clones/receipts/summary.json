@@ -1,0 +1,77 @@
+{
+  "root": 93411,
+  "old_target_count": 1952,
+  "old_counts": [
+    523,
+    524,
+    531,
+    531
+  ],
+  "old_strict_gains": [
+    [
+      [
+        1737368,
+        24
+      ]
+    ],
+    [
+      [
+        522776,
+        4
+      ],
+      [
+        1057935,
+        23
+      ],
+      [
+        1576126,
+        36
+      ],
+      [
+        2147600,
+        163
+      ],
+      [
+        2175757,
+        41
+      ],
+      [
+        2176574,
+        35
+      ],
+      [
+        2514906,
+        3
+      ]
+    ],
+    []
+  ],
+  "clone16": {
+    "all": 530,
+    "any": 696,
+    "individual": 3986,
+    "queries": 7879,
+    "all_gains_old": 7,
+    "all_losses_old": 0,
+    "any_gains_old": 173,
+    "any_losses_old": 0,
+    "all_gains_fine32": 0,
+    "all_losses_fine32": 1,
+    "any_gains_fine32": 166,
+    "any_losses_fine32": 1
+  },
+  "clone32": {
+    "all": 531,
+    "any": 700,
+    "individual": 3992,
+    "queries": 7879,
+    "all_gains_old": 8,
+    "all_losses_old": 0,
+    "any_gains_old": 177,
+    "any_losses_old": 0,
+    "all_gains_fine32": 0,
+    "all_losses_fine32": 0,
+    "any_gains_fine32": 169,
+    "any_losses_fine32": 0
+  }
+}
