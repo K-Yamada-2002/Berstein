@@ -878,3 +878,39 @@ ordinary states. Entry binding at six literal pairs shows concrete
 candidate bands below #127, including two nearly balanced roots.
 [Exact background and conditional entry checks](../research/2026-12-25-short-hazel-guards/README.md).
 No closed cover, interval or gap is implied by these candidate bands.
+
+## 2026-12-25　四つの禁止語を同時に避けて共通区間の左端を 4.3118015905… まで延長
+
+- [分岐する警戒辺の滞在ランク](../research/2026-12-25-revisable/branch/README.md)。hazel の固定表で、手の最初からの連続を数え、次の手に続く場合は付けた桁数と 1 の大きい方だけランクを下げる。途中の切れ目からの語長を着地の幅比と高さでも制限する。19 段で監視対象 194,286,030 区画を獲得した。
+- [着地前後の選び直し](../research/2026-12-25-revisable/steer/README.md)。危険な四語が通る最初の着地点を逆に列挙した。手の末尾の起点と数字を使って発火を限定し、置換だけでは通らない 13 区画で、残りの危険語を二つの腕で同時に避ける。3,643 件の印に対しランクに従う閉被覆、入口、非中央、接続を検査した。従来の右側との合併で $[4.311892650406071,4.52005]$ が両スペクトルに入る。台帳・図はこの研究ブランチで変更しない。
+- [末尾の制限で手の長さを拡張](../research/2026-12-25-revisable/pitch/README.md)。8 桁を超える新手は内部からの連続警戒辺を 2 桁以内に抑える。幅の 2,688 比較により以前の必要条件を保ったまま合計 12 桁の回避を使えた。着地前に置換できる印を優先し、残った 103 区画を全て処理。$[4.311892137543856,4.312]\subset L_3\cap M_3$。
+- [着地前後の被覆](../research/2026-12-25-revisable/local/README.md)。代替手で残る親の高さから旧手で到達し得る子の箱を外包し、その内部に限定して着地後に警戒語を避ける。7 区画の一律禁止を含む 39,817 件の印を検査し、$[4.31183527570757107595519,4.312]\subset L_3\cap M_3$ を得た。
+- [二語とも 11 桁の入力](../research/2026-12-25-revisable/local/README.md#7-二語をともに-11-桁にした場合)。一つ前の手への代替を構成できない場合、さらにその始点への着地を禁止する操作を繰り返した。65 区画の一律禁止と二語の印を同時に検算し、$[4.31180865936069016774082,4.312]$ を三数字の両スペクトルに含めた。
+- [二始点から各二語](../research/2026-12-25-revisable/local/README.md#8-四語を併せた追加検算) を同時に課し、着地で同じ腕に付く複数の指示も一緒に検査した。65 区画の一律禁止を含む 106,158 件と、非中央の上界から $[4.31180159050316831821970,4.312]\subset L_3\cap M_3$ を得た。
+
+### 2026-12-25: ordinary-word reformulation of the four monitored paths
+
+For literal roots 111111/1231, an independent 402-pair reachable-product
+check proves exact language equivalence between the #136 graph (687
+states) and the original eleven plus six ordinary digit bans (63
+ordinary states, 158 edges). A radius-35 untrusted tree generator and
+independent matrix checker verify all 71 noncentral cases (16,784 nodes)
+at rational cap 4.31180159050316831821968748. Every ordinary state
+pads in at most four digits into the all-2 loop; arbitrary growing
+prefixes can be spliced using this finite window guard. This can
+simplify subsequent Lean verification while retaining the substantive
+rank and substitution closure obligations. [Exact equivalence, guard and
+simplified splice](../research/2026-12-25-digit-four-guard/README.md).
+
+- **Independent full replay of the final four-word extension** (25 December JST):
+  all 19 actual rank stages and both rank hashes matched; the 106,158
+  regenerated flags and all 964,620,563 inverse boxes were independently
+  replayed in disjoint processes with exact row/flag binding and matching
+  aggregate counters. All six original later substitution phases passed
+  with 401,335,90,21,5,0 cells left. The exact compact result matches
+  four.json. This accepts the final interval, not every intermediate
+  separate run or the analytical stack #128–134. The parallelism changes
+  search scheduling/caching only, not exact geometric predicates or
+  acceptance; the independently proved digit-language height guard
+  further simplifies the infinite splice.
+  [Complete replay, source pins and receipts](../research/2026-12-25-revisable/independent-2026-12-25/README.md).

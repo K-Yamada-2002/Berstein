@@ -5,8 +5,14 @@ For structural and analytical results rather than interval-search chronology, se
 ## Recorded interval
 
 The connected interval within the target has a certified lower reach of
-[4.311899782449943131](../research/2026-12-23-guard/README.md) in both the Lagrange and Markov spectra.
-The true left endpoint remains open. The [simultaneous-departure proof](../research/2026-12-23-guard/README.md) extends the lower reach to 4.3118997824499431300111733 and overlaps the [previous connected span](../research/2026-12-20-width/span.md) to 4.52. On overlaps, the
+[4.311801590503168319](../research/2026-12-25-revisable/local/README.md)
+in both the Lagrange and Markov spectra, following the independent
+[complete replay of the four-word extension](../research/2026-12-25-revisable/independent-2026-12-25/README.md).
+The true left endpoint remains open. The proof uses an exact lower
+bound 4.31180159050316831821970, rounded inward in the registry, and
+overlaps the [previous connected span](../research/2026-12-20-width/span.md).
+The older [simultaneous-departure proof](../research/2026-12-23-guard/README.md)
+reaches 4.3118997824499431300111733. On overlaps, the
 green bar takes precedence. The original upstream record remains listed below.
 
 The 18-place registry rounds inward. The [bounded departure proof](../research/2026-12-20-width/departure.md)

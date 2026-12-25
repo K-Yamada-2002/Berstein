@@ -66,3 +66,14 @@ below the proposed #127 endpoint are geometrically admissible above
 their guard. [Exact graph and root checks](../../research/2026-12-25-short-hazel-guards/README.md).
 All six require independent closed-table proofs, so no new interval
 or gap is established.
+
+## Ordinary-word version of the four-path guard (2026-12-25)
+
+The original eleven plus six further literal words describe exactly
+the rooted four-path avoidance language of #136; independent finite
+product equality reduces the alphabet to 63 ordinary states.
+A radius-35 guard with 71 cases gives the strict rational height cap
+4.31180159050316831821968748 and supports arbitrary-prefix padding
+into all-2 separators. [Equivalence, finite tree certificate and
+conditional splice lemma](../../research/2026-12-25-digit-four-guard/README.md).
+These statements alone do not prove that an interval can be realized.

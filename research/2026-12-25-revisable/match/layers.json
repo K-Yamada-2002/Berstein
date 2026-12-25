@@ -1,0 +1,14 @@
+{"active":{"17":3,"30":1,"32":3,"33":2,"36":3,"41":3},"weighted":1,"rows":392184,"atoms":71423449,"layers":[
+{"layer":1,"digits":4,"boxes":392184,"missing":21193094,"incomplete":392184}
+,{"layer":2,"digits":5,"boxes":1401296,"missing":6146126,"incomplete":392041}
+,{"layer":3,"digits":6,"boxes":4384342,"missing":1514246,"incomplete":358288}
+,{"layer":4,"digits":7,"boxes":8092832,"missing":557674,"incomplete":275599}
+,{"layer":5,"digits":8,"boxes":6141520,"missing":129134,"incomplete":105140}
+,{"layer":6,"digits":8,"boxes":2109977,"missing":39392,"incomplete":36617}
+,{"layer":7,"digits":8,"boxes":444914,"missing":8096,"incomplete":7876}
+,{"layer":8,"digits":8,"boxes":106629,"missing":1998,"incomplete":1967}
+,{"layer":9,"digits":8,"boxes":25564,"missing":310,"incomplete":307}
+,{"layer":10,"digits":8,"boxes":2760,"missing":46,"incomplete":46}
+,{"layer":11,"digits":8,"boxes":517,"missing":13,"incomplete":13}
+,{"layer":12,"digits":8,"boxes":13,"missing":0,"incomplete":0}
+]}

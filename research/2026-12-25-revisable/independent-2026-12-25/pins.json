@@ -1,0 +1,41 @@
+{
+  "source_commit": "971a7eadc8f2f807ddc4b129a3702bfc1c98f720",
+  "source_tree": "a7252afa8420cf78b08a5fcaa3c547032eb68b84",
+  "sha256": {
+    "branch.cpp": "e77825aa46edb10ccd03f912fc222746b0699ebb671b3f9acbb29a4b6b708f81",
+    "branch-resume.cpp": "f1dca64ebfb801b9b6e9d145b64bf2ed02c7e8f91cedd039140d77886ea757b5",
+    "branch-parallel.cpp": "d891a39095bcef4bca9ca78ad5352573fed407667c5c77d7a7776dff459af735",
+    "local.cpp": "2abb62809d585b02d31c36d2f81ab117b379f9e2d0f2fc72dd6aba83f8bee208",
+    "local-parallel.cpp": "a5d3b15066610f8b407067d44ff559b82b964de94bbc8f240b8c98dd9d40fc03",
+    "local-checkpoint-parallel": "733aa3c58d39cce6ee092851b06534ab11968fcf06dac5937ea4b88701f2a41c",
+    "branch-parallel": "05ea0d9c3e971af0b7af32276548b663de00d2679414ba02cfa93cfc4459243c",
+    "lowres": "7f633d103575bce716f580c66daa387e47aba6cc73cea824787d24f62d13c858",
+    "bres": "3f81a05b2bf7be8916d799b8fe843f592fa6e390abbf4ddd9cee9388e85a9935",
+    "chart": "8ebf9c3df98756f5f58741be21344aa61a2c9217ef153b046f2f0f9d34a775fd",
+    "rows": "97828b0f11b1209d6d0a7ffa5136442d3b136cfb56a0014da17242367651b3f0"
+  },
+  "report_sha256": {
+    "four-recomputed.json": "f534219d0655530a170044c5f8ac45e5084512f40eafb2941842032be49547cf",
+    "final-end": "8eb8b91b7383d3ead5dd44ad525cd6e60b983911098fcff843c6120ad05b9d0e",
+    "ladder.log": "5b3b18193936552f35765d3ecb66a30658984fd4458b2a8a7ebce69b7ab299ff",
+    "final.log": "9510b87ec41278868522eef829ca619731bb65f85a659673972a7d9f0b05d19e",
+    "actual-refused-control.resumed.json": "100f8d8f96a438aa50cf7abe9220c881169d91e04892c7059511cbf5424a92ce",
+    "local-recomputed-raw.json": "97b67eb8d551f54fefb3d9a5493bb6388ec73d7ea1a57e2d4563309a949e8919",
+    "actual-refused-control.serial.json": "100f8d8f96a438aa50cf7abe9220c881169d91e04892c7059511cbf5424a92ce",
+    "make-resume.py": "765cfb83facd98d3d04c632f129cb5d6d32330101c7dafbf82343b8c9114ea8b",
+    "old-verified.json": "1533065cb143e363f71bf87288eb2d9cd35487f1593d2706945f9b74f5076fa4",
+    "make-parallel.py": "69ed768f955d01fadf535c17d2936b7e7422d4198a5e7bacc2c9613b9215c2bf",
+    "rank-reports.json": "231440576c11276e28d44f6ef816ca368c925927f3402225c19cc2b372d5b3d9",
+    "span-recomputed.json": "b27fd5bcf005b19b3d67936bfff23df942e8652142f2503fb8da5d40207fa780",
+    "local-later-native.log": "3bb848e5380980f61a6e50ac00efa44f21718170265f139210e4bd09e81376dc",
+    "local-first-native.log": "7eaebe0957f476c0d6a1c96d920064bb4c3c193721aad94c2416e5ac1625db4b",
+    "local-first-meta.json": "db035cc876409b866f7c592bd0470994c4c58533a4194ad3489b57d9219648ec",
+    "make-local-parallel.py": "98e1a4858687c3a77a26fbbaf235d3c3132f2ded876d58d75f057f4f545b547d",
+    "actual-refused-control.parallel.json": "100f8d8f96a438aa50cf7abe9220c881169d91e04892c7059511cbf5424a92ce",
+    "local-first-receipt.json": "b65f5820c3a58ac75ad0b3463749d9dd1d242746a57a682816b191191d570178",
+    "finish-127-parallel.py": "c2ed29e709b07de7b7eff5c87ae5109c1881c463a0c8d89bc4b72998161a84f9",
+    "README.md": "c64b9859f2abda2d2d51c28ec43350c02bbd4c66c3f28ed4ea9b23eb7605d769",
+    "actual-refused-control.flags.txt": "369c083d84ca14bf51efd19e488332e6df4bccaeda10cc6f3c738953e1c7549f",
+    "branch-proof.json": "b1dc1b53d147bc4d5c8673286c809210ceccc9a72620d1e3e355dc80ec4ff2a8"
+  }
+}

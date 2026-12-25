@@ -1,0 +1,13 @@
+{
+  "cases": 71,
+  "nodes": 16784,
+  "leaves": 11213,
+  "max_depth": 35,
+  "cap": "107795039762579207955492187/25000000000000000000000000",
+  "negative_controls": {
+    "false_bulk": true,
+    "missing_near": true,
+    "trailing_token": true,
+    "cap_too_low": true
+  }
+}
