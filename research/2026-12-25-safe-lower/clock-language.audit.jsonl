@@ -1,0 +1,2 @@
+{"graph": "max235-r5.graph", "live_raw_contexts": 35, "reachable_branch_context_pairs": 29, "shortest_block_checks": 82, "complete_root_future_language": true}
+{"graph": "max249-r5.graph", "live_raw_contexts": 67, "reachable_branch_context_pairs": 53, "shortest_block_checks": 149, "complete_root_future_language": true}

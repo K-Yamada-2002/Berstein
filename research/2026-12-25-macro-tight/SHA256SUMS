@@ -1,0 +1,8 @@
+91de02269a000dd99cf256f62691feff0ea7bfd5fe87db6fda814e1fa5a6c907  ./README.md
+01389b54071f33ba7e37743ff023214c6973730296db48bc53f7ddf2865b9e02  ./compare_tight.py
+eb1d100e107f7948c7caf2246255810fcd623961ab41baa1208728d6fee97506  ./full-local-tight.audit.jsonl
+4a9e9b1ee9f65e551cffa2f00aeb113a595a2297a3b9c1cbc37bae81d3cf4a49  ./full-local-tight.counts.json
+0b9ada653112400c41547db164623de696813b03b0027cea7720a36e9a4ee304  ./full-local-tight.log
+c3967af7e6027fd8a0961c9343934c1cd48337936d10c498d3a5b2c1f8da5c4b  ./full-local-tight.proof
+92b7f33e2b488070220186921d6af88ccf337777e32d268b85f1db28869699b9  ./source/local_scan_tight.cpp
+cadfff7a9b5f6b94051a5b9669d99d997b46bb02f6511ebe9408a4c0fc5a5d99  ./source/macro_tight.cpp

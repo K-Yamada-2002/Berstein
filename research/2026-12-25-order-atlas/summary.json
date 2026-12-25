@@ -1,0 +1,20 @@
+{
+  "targets": 128,
+  "all_four_accept": true,
+  "strict_improvements": 51,
+  "baseline": 832,
+  "best": 615,
+  "order_wins": {
+    "0": 77,
+    "1": 43,
+    "2": 3,
+    "3": 5
+  },
+  "order_volume": {
+    "0": 832,
+    "1": 687,
+    "2": 768,
+    "3": 15918
+  },
+  "independent_projected_checks": 256
+}

@@ -1,0 +1,3 @@
+{"S": 16, "K": 6, "long_paths": 28578, "short_paths": 638, "marked": 638, "old_support": 780, "subset_of_old": true, "exact_mask_equality": true, "all_edges_invariant": true}
+{"S": 32, "K": 8, "long_paths": 244079, "short_paths": 5445, "marked": 1008, "old_support": 780, "subset_of_old": true, "exact_mask_equality": true, "all_edges_invariant": true}
+{"S": 64, "K": 8, "long_paths": 244079, "short_paths": 5445, "marked": 1668, "old_support": 780, "subset_of_old": true, "exact_mask_equality": true, "all_edges_invariant": true}
