@@ -1,0 +1,19 @@
+{
+  "4.11": {
+    "nodes": 43,
+    "depth": 11,
+    "denominator": 19,
+    "overlap_lower": "1716102/1000000"
+  },
+  "4.2361": {
+    "nodes": 123,
+    "depth": 24,
+    "denominator": 217,
+    "overlap_lower": "1721811/1000000"
+  },
+  "4.108": {
+    "nodes": 42,
+    "depth": 11,
+    "denominator": 18
+  }
+}
