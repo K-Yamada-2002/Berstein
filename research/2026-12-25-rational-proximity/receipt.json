@@ -1,0 +1,13 @@
+{
+  "reached": 6413,
+  "live": 4878,
+  "dead": 1535,
+  "max_dead_rank": 20,
+  "equation_failed_children": 9407,
+  "minimum_failed_residual": "5/228",
+  "R": "73383542784/1673",
+  "gradient_K": "26/5",
+  "proximity_C": "246009706315776/31787",
+  "guard_radius_strict": "1/169869680",
+  "proximity_C_decimal": 7739318158.862931
+}

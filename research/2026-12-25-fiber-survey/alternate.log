@@ -1,0 +1,129 @@
+reached 4598
+live 3367 forms 275
+alt history 3602 CacheInfo(hits=3925, misses=542, maxsize=None, currsize=542)
+block iterate 0 sec 0.0
+checked 43/10 33/100
+reached 1843
+live 1720 forms 78
+alt history 1756 CacheInfo(hits=1781, misses=546, maxsize=None, currsize=546)
+block iterate 0 sec 0.0
+checked 56/13 2/5
+reached 2988
+live 2657 forms 43
+alt history 2669 CacheInfo(hits=2644, misses=952, maxsize=None, currsize=952)
+block iterate 0 sec 0.0
+checked 73/17 43/100
+reached 2872
+live 2432 forms 141
+alt history 2547 CacheInfo(hits=2720, misses=536, maxsize=None, currsize=536)
+block iterate 0 sec 0.0
+checked 99/23 39/100
+reached 41604
+live 33269 forms 1856
+alt history 34814 CacheInfo(hits=43699, misses=1048, maxsize=None, currsize=1048)
+block iterate 0 sec 0.05
+checked 103/24 19/50
+reached 58397
+live 46150 forms 1603
+alt history 46721 CacheInfo(hits=59549, misses=1605, maxsize=None, currsize=1605)
+block iterate 0 sec 0.07
+checked 116/27 41/100
+reached 55690
+live 46007 forms 1451
+alt history 46615 CacheInfo(hits=59987, misses=1571, maxsize=None, currsize=1571)
+block iterate 0 sec 0.09
+checked 125/29 21/50
+reached 51731
+live 42351 forms 1706
+alt history 44287 CacheInfo(hits=57026, misses=1238, maxsize=None, currsize=1238)
+block iterate 0 sec 0.12
+checked 133/31 23/50
+reached 49454
+live 38523 forms 2562
+alt history 44645 CacheInfo(hits=57274, misses=647, maxsize=None, currsize=647)
+block iterate 0 sec 0.08
+checked 142/33 2/5
+reached 109922
+live 83513 forms 4071
+alt history 86356 CacheInfo(hits=110579, misses=1106, maxsize=None, currsize=1106)
+block iterate 0 sec 0.13
+checked 155/36 39/100
+reached 72015
+live 58732 forms 2333
+alt history 61445 CacheInfo(hits=80500, misses=1127, maxsize=None, currsize=1127)
+block iterate 0 sec 0.09
+checked 159/37 9/20
+reached 2748
+live 2177 forms 88
+alt history 2185 CacheInfo(hits=2156, misses=651, maxsize=None, currsize=651)
+block iterate 0 sec 0.0
+checked 176/41 37/100
+reached 189350
+live 149059 forms 6574
+alt history 152799 CacheInfo(hits=195439, misses=1471, maxsize=None, currsize=1471)
+block iterate 0 sec 0.25
+checked 181/42 19/50
+reached 59272
+live 48763 forms 3109
+alt history 59098 CacheInfo(hits=77237, misses=626, maxsize=None, currsize=626)
+block iterate 0 sec 0.1
+checked 185/43 11/25
+reached 139369
+live 111143 forms 4908
+alt history 113688 CacheInfo(hits=146728, misses=1378, maxsize=None, currsize=1378)
+block iterate 0 sec 0.18
+checked 189/44 2/5
+reached 154185
+live 121160 forms 5084
+alt history 124968 CacheInfo(hits=160732, misses=1554, maxsize=None, currsize=1554)
+block iterate 0 sec 0.24
+checked 194/45 39/100
+reached 107028
+live 87321 forms 3616
+alt history 90629 CacheInfo(hits=118415, misses=1126, maxsize=None, currsize=1126)
+block iterate 0 sec 0.15
+checked 202/47 43/100
+reached 152056
+live 117008 forms 4397
+alt history 120324 CacheInfo(hits=155733, misses=1466, maxsize=None, currsize=1466)
+block iterate 0 sec 0.19
+checked 211/49 9/20
+reached 85397
+live 68616 forms 4666
+alt history 84539 CacheInfo(hits=109553, misses=662, maxsize=None, currsize=662)
+block iterate 0 sec 0.17
+checked 228/53 41/100
+reached 154460
+live 125056 forms 5964
+alt history 130544 CacheInfo(hits=168564, misses=1174, maxsize=None, currsize=1174)
+block iterate 0 sec 0.3
+checked 236/55 2/5
+reached 159457
+live 128030 forms 6025
+alt history 133816 CacheInfo(hits=173108, misses=1128, maxsize=None, currsize=1128)
+block iterate 0 sec 0.34
+checked 237/55 41/100
+reached 160613
+live 121915 forms 8920
+alt history 142564 CacheInfo(hits=184071, misses=586, maxsize=None, currsize=586)
+block iterate 0 sec 0.39
+checked 241/56 39/100
+reached 192280
+live 154036 forms 7123
+alt history 156405 CacheInfo(hits=202507, misses=1236, maxsize=None, currsize=1236)
+block iterate 0 sec 0.42
+checked 245/57 39/100
+reached 205528
+live 161423 forms 8286
+alt history 167101 CacheInfo(hits=213341, misses=1252, maxsize=None, currsize=1252)
+block iterate 0 sec 0.31
+checked 249/58 39/100
+reached 136036
+live 106944 forms 5724
+alt history 116689 CacheInfo(hits=151867, misses=805, maxsize=None, currsize=805)
+block iterate 0 sec 0.22
+checked 254/59 43/100
+
+real	8m33.326s
+user	8m0.136s
+sys	0m2.998s

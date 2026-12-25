@@ -1,0 +1,24 @@
+{
+  "s": "13/10",
+  "bans": 0,
+  "reached": 279,
+  "live": 275,
+  "empty": false,
+  "components": 4,
+  "recurrent_components": 1,
+  "branch_vertices": 76,
+  "positive_dim": true,
+  "quadratic_witness": {
+    "stems": [
+      "1",
+      "11"
+    ],
+    "returns": [
+      "2113131311",
+      "2112231112"
+    ]
+  },
+  "gradient_K": "4",
+  "R": "912/5",
+  "proximity_C": "445609/18"
+}

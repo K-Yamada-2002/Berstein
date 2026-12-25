@@ -1,0 +1,15 @@
+{
+  "graph": "0f65e4312bb4ef934f81744ca363650363ee6851a6a0c45bc6e3793ffa4e3353",
+  "mask": "06f588e65e4cc004a122ba4bf855c9113a65bef5d28bea57e4e94755c6998aac",
+  "proof": "0ddcba84687c9cf819bf29243fb6cf5374250c4ea4c8ec2ce7d04d3b4073d71f",
+  "states": 16,
+  "q": 16,
+  "z": 65536,
+  "retained": 536854528,
+  "canonical_nonempty_rows": 4096,
+  "canonical_donors": 15361,
+  "boxes": 4096,
+  "raw_pairs": 16,
+  "raw_paths": 320,
+  "exact_edges": 320
+}

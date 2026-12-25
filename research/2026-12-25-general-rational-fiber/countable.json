@@ -1,0 +1,17 @@
+{
+  "s": "1",
+  "bans": 3,
+  "reached": 10,
+  "live": 10,
+  "coefficient_max": [
+    1,
+    2,
+    1,
+    1
+  ],
+  "max_dead_rank": 0,
+  "empty": false,
+  "R": "1152/215",
+  "gradient_K": "3",
+  "proximity_C": "10363/190"
+}

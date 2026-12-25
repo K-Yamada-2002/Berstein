@@ -1,0 +1,432 @@
+{
+  "mode": "alternate",
+  "checked": 25,
+  "max_power": "23/50",
+  "results": [
+    {
+      "q": "43/10",
+      "base": {
+        "reached": 4598,
+        "live": 3367,
+        "forms": 275
+      },
+      "history": 4,
+      "vertices": 3602,
+      "power": "33/100",
+      "pressure": {
+        "steps": 72,
+        "min_gap": "23796643412379705685182",
+        "min_entry": "32026671072342945",
+        "max_entry": "2210974158129444412"
+      }
+    },
+    {
+      "q": "56/13",
+      "base": {
+        "reached": 1843,
+        "live": 1720,
+        "forms": 78
+      },
+      "history": 4,
+      "vertices": 1756,
+      "power": "2/5",
+      "pressure": {
+        "steps": 39,
+        "min_gap": "442103712455288024089115",
+        "min_entry": "239819462690567665",
+        "max_entry": "1362099475009368511"
+      }
+    },
+    {
+      "q": "73/17",
+      "base": {
+        "reached": 2988,
+        "live": 2657,
+        "forms": 43
+      },
+      "history": 4,
+      "vertices": 2669,
+      "power": "43/100",
+      "pressure": {
+        "steps": 32,
+        "min_gap": "59107414780089024288000",
+        "min_entry": "48568642769852589",
+        "max_entry": "1183946643652472743"
+      }
+    },
+    {
+      "q": "99/23",
+      "base": {
+        "reached": 2872,
+        "live": 2432,
+        "forms": 141
+      },
+      "history": 4,
+      "vertices": 2547,
+      "power": "39/100",
+      "pressure": {
+        "steps": 48,
+        "min_gap": "10406797748045400622396",
+        "min_entry": "74287533862049570",
+        "max_entry": "2044590610341519398"
+      }
+    },
+    {
+      "q": "103/24",
+      "base": {
+        "reached": 41604,
+        "live": 33269,
+        "forms": 1856
+      },
+      "history": 4,
+      "vertices": 34814,
+      "power": "19/50",
+      "pressure": {
+        "steps": 68,
+        "min_gap": "32378507051802107966337",
+        "min_entry": "3658654572171073",
+        "max_entry": "2715345396825577574"
+      }
+    },
+    {
+      "q": "116/27",
+      "base": {
+        "reached": 58397,
+        "live": 46150,
+        "forms": 1603
+      },
+      "history": 4,
+      "vertices": 46721,
+      "power": "41/100",
+      "pressure": {
+        "steps": 58,
+        "min_gap": "9018159073406899159546",
+        "min_entry": "4652072304920994",
+        "max_entry": "3187481091000883642"
+      }
+    },
+    {
+      "q": "125/29",
+      "base": {
+        "reached": 55690,
+        "live": 46007,
+        "forms": 1451
+      },
+      "history": 4,
+      "vertices": 46615,
+      "power": "21/50",
+      "pressure": {
+        "steps": 77,
+        "min_gap": "37373644366428564597184",
+        "min_entry": "2719804957194909",
+        "max_entry": "3111734891346571117"
+      }
+    },
+    {
+      "q": "133/31",
+      "base": {
+        "reached": 51731,
+        "live": 42351,
+        "forms": 1706
+      },
+      "history": 4,
+      "vertices": 44287,
+      "power": "23/50",
+      "pressure": {
+        "steps": 56,
+        "min_gap": "103645577803450834661844",
+        "min_entry": "1330063877571954",
+        "max_entry": "2122974989146029302"
+      }
+    },
+    {
+      "q": "142/33",
+      "base": {
+        "reached": 49454,
+        "live": 38523,
+        "forms": 2562
+      },
+      "history": 4,
+      "vertices": 44645,
+      "power": "2/5",
+      "pressure": {
+        "steps": 75,
+        "min_gap": "1933323809299382391064",
+        "min_entry": "2114468518907439",
+        "max_entry": "2931627927632371514"
+      }
+    },
+    {
+      "q": "155/36",
+      "base": {
+        "reached": 109922,
+        "live": 83513,
+        "forms": 4071
+      },
+      "history": 4,
+      "vertices": 86356,
+      "power": "39/100",
+      "pressure": {
+        "steps": 90,
+        "min_gap": "4029898783297982627392",
+        "min_entry": "2305284429599625",
+        "max_entry": "4067378110184322683"
+      }
+    },
+    {
+      "q": "159/37",
+      "base": {
+        "reached": 72015,
+        "live": 58732,
+        "forms": 2333
+      },
+      "history": 4,
+      "vertices": 61445,
+      "power": "9/20",
+      "pressure": {
+        "steps": 57,
+        "min_gap": "10975595929899227365952",
+        "min_entry": "1460340856156195",
+        "max_entry": "2722657508406457833"
+      }
+    },
+    {
+      "q": "176/41",
+      "base": {
+        "reached": 2748,
+        "live": 2177,
+        "forms": 88
+      },
+      "history": 4,
+      "vertices": 2185,
+      "power": "37/100",
+      "pressure": {
+        "steps": 51,
+        "min_gap": "140827389550746706966056",
+        "min_entry": "145318554071578539",
+        "max_entry": "1383689213745593429"
+      }
+    },
+    {
+      "q": "181/42",
+      "base": {
+        "reached": 189350,
+        "live": 149059,
+        "forms": 6574
+      },
+      "history": 4,
+      "vertices": 152799,
+      "power": "19/50",
+      "pressure": {
+        "steps": 78,
+        "min_gap": "11191209094024538218973",
+        "min_entry": "5667288022828229",
+        "max_entry": "3811655548294593604"
+      }
+    },
+    {
+      "q": "185/43",
+      "base": {
+        "reached": 59272,
+        "live": 48763,
+        "forms": 3109
+      },
+      "history": 4,
+      "vertices": 59098,
+      "power": "11/25",
+      "pressure": {
+        "steps": 59,
+        "min_gap": "15709400185868235490450",
+        "min_entry": "864323625881200",
+        "max_entry": "3061589941277907875"
+      }
+    },
+    {
+      "q": "189/44",
+      "base": {
+        "reached": 139369,
+        "live": 111143,
+        "forms": 4908
+      },
+      "history": 4,
+      "vertices": 113688,
+      "power": "2/5",
+      "pressure": {
+        "steps": 70,
+        "min_gap": "13826040646353354627440",
+        "min_entry": "4772652362628452",
+        "max_entry": "3407274206927218754"
+      }
+    },
+    {
+      "q": "194/45",
+      "base": {
+        "reached": 154185,
+        "live": 121160,
+        "forms": 5084
+      },
+      "history": 4,
+      "vertices": 124968,
+      "power": "39/100",
+      "pressure": {
+        "steps": 72,
+        "min_gap": "1185301645914015143679",
+        "min_entry": "8810513951436771",
+        "max_entry": "3861773116352156960"
+      }
+    },
+    {
+      "q": "202/47",
+      "base": {
+        "reached": 107028,
+        "live": 87321,
+        "forms": 3616
+      },
+      "history": 4,
+      "vertices": 90629,
+      "power": "43/100",
+      "pressure": {
+        "steps": 54,
+        "min_gap": "9528772088870173160904",
+        "min_entry": "2366159806808616",
+        "max_entry": "3204363030906577114"
+      }
+    },
+    {
+      "q": "211/49",
+      "base": {
+        "reached": 152056,
+        "live": 117008,
+        "forms": 4397
+      },
+      "history": 4,
+      "vertices": 120324,
+      "power": "9/20",
+      "pressure": {
+        "steps": 68,
+        "min_gap": "12203011237566107699110",
+        "min_entry": "246888402621718",
+        "max_entry": "3387645848490582955"
+      }
+    },
+    {
+      "q": "228/53",
+      "base": {
+        "reached": 85397,
+        "live": 68616,
+        "forms": 4666
+      },
+      "history": 4,
+      "vertices": 84539,
+      "power": "41/100",
+      "pressure": {
+        "steps": 63,
+        "min_gap": "4910902739536379894229",
+        "min_entry": "2736483181447358",
+        "max_entry": "3680087949327193937"
+      }
+    },
+    {
+      "q": "236/55",
+      "base": {
+        "reached": 154460,
+        "live": 125056,
+        "forms": 5964
+      },
+      "history": 4,
+      "vertices": 130544,
+      "power": "2/5",
+      "pressure": {
+        "steps": 69,
+        "min_gap": "18341153891530566157832",
+        "min_entry": "2106729257093125",
+        "max_entry": "4530961528796463627"
+      }
+    },
+    {
+      "q": "237/55",
+      "base": {
+        "reached": 159457,
+        "live": 128030,
+        "forms": 6025
+      },
+      "history": 4,
+      "vertices": 133816,
+      "power": "41/100",
+      "pressure": {
+        "steps": 58,
+        "min_gap": "24736671362717009109230",
+        "min_entry": "3268258610216088",
+        "max_entry": "4122934807135063645"
+      }
+    },
+    {
+      "q": "241/56",
+      "base": {
+        "reached": 160613,
+        "live": 121915,
+        "forms": 8920
+      },
+      "history": 4,
+      "vertices": 142564,
+      "power": "39/100",
+      "pressure": {
+        "steps": 78,
+        "min_gap": "2827911712253051717472",
+        "min_entry": "1544235087669674",
+        "max_entry": "3810885523287680044"
+      }
+    },
+    {
+      "q": "245/57",
+      "base": {
+        "reached": 192280,
+        "live": 154036,
+        "forms": 7123
+      },
+      "history": 4,
+      "vertices": 156405,
+      "power": "39/100",
+      "pressure": {
+        "steps": 71,
+        "min_gap": "1404866849466503500374",
+        "min_entry": "4059107065705958",
+        "max_entry": "3737384420164780074"
+      }
+    },
+    {
+      "q": "249/58",
+      "base": {
+        "reached": 205528,
+        "live": 161423,
+        "forms": 8286
+      },
+      "history": 4,
+      "vertices": 167101,
+      "power": "39/100",
+      "pressure": {
+        "steps": 79,
+        "min_gap": "29760579598213517206",
+        "min_entry": "2661607683605869",
+        "max_entry": "3223572942779132272"
+      }
+    },
+    {
+      "q": "254/59",
+      "base": {
+        "reached": 136036,
+        "live": 106944,
+        "forms": 5724
+      },
+      "history": 4,
+      "vertices": 116689,
+      "power": "43/100",
+      "pressure": {
+        "steps": 62,
+        "min_gap": "7295962457404991129885",
+        "min_entry": "2119576341958101",
+        "max_entry": "3305389895651956486"
+      }
+    }
+  ]
+}

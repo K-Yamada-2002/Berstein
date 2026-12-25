@@ -1,0 +1,16 @@
+{
+  "necessary": 1159,
+  "least_rival_lower": "205591524573/50144274286",
+  "inner": 415,
+  "cap": "409999/100000",
+  "bulk_nodes": 1672,
+  "bulk_pruned": 796,
+  "bulk_accepted": 319,
+  "max_upper": "1930797851/470927455",
+  "max_tested_length": 21,
+  "stems": [
+    "121221122122",
+    "212212211221"
+  ],
+  "near": []
+}

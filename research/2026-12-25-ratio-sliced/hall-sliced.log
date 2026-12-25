@@ -1,0 +1,8 @@
+states 16 q 16 z 128 pairs 402
+0 remain 1032192 drop 16384 pairs 4912992 eval 479184 reusedRows 0 reusedCells 0 trees 4096 donorCells 4054528->3121277 boxes 12288 refined 8192 cpu 0.551559
+1 remain 1032192 drop 0 pairs 210013 eval 202811 reusedRows 0 reusedCells 378810 trees 8180 donorCells 4068792->2567983 boxes 4096 refined 0 cpu 0.931356
+FLOAT ADAPTIVE FIXED POINT 1032192
+
+real	0m1.052s
+user	0m0.918s
+sys	0m0.063s
