@@ -1,0 +1,15 @@
+repair 23431 14302 1219828 112300 pops 4096 checks 49961 removed 11572 active atoms 311899 pending 3974 blocks 18043 invalidations 14156 hints 351 pref 0/0 deep 0/0 elapsed 139.332
+repair 38073 23688 1987669 356612 pops 8192 checks 83299 removed 19116 active atoms 472316 pending 7156 blocks 31281 invalidations 24568 hints 680 pref 0/0 deep 0/0 elapsed 230.509
+repair 54793 35637 3009129 535311 pops 12288 checks 121843 removed 28311 active atoms 701472 pending 10286 blocks 46995 invalidations 37077 hints 1090 pref 0/0 deep 0/0 elapsed 386.923
+GC pruned 689 blocks, 16119 atoms; remain 581786 pending 11167 trimmed 725 trimmed atoms 10818
+repair 72204 47773 4043052 996676 pops 16384 checks 163062 removed 38526 active atoms 581786 pending 11167 blocks 62868 invalidations 52151 hints 1552 pref 0/0 deep 0/0 elapsed 546.156
+repair 85056 56570 4792540 1244321 pops 20480 checks 191406 removed 44479 active atoms 684614 pending 16206 blocks 75506 invalidations 62313 hints 1876 pref 0/0 deep 0/0 elapsed 664.024
+repair 96565 66074 5635198 1380897 pops 24576 checks 221363 removed 51865 active atoms 892965 pending 19645 blocks 88896 invalidations 72708 hints 2294 pref 0/0 deep 0/0 elapsed 796.832
+repair 110891 77118 6582805 1589868 pops 28672 checks 254809 removed 59628 active atoms 1020279 pending 22893 blocks 103785 invalidations 84887 hints 2683 pref 0/0 deep 0/0 elapsed 942.505
+COMPACT 19416 live blocks
+GC pruned 412 blocks, 7526 atoms; remain 989926 pending 21141 trimmed 1682 trimmed atoms 19918
+repair 127592 89233 7593685 1921370 pops 32768 checks 291786 removed 67973 active atoms 989926 pending 21141 blocks 19416 invalidations 99224 hints 3124 pref 0/0 deep 0/0 elapsed 1084.99
+INVALIDATION_REPAIR attempts 127592 success 89233 saved 7593685 lost 1921370
+GC pruned 0 blocks, 0 atoms; remain 989926 pending 21141 trimmed 0 trimmed atoms 0
+CHECKPOINT 19416 live blocks
+CAPPED pops 32768 checks 291786 removed 67973 active atoms 989926 pending 21141 blocks 19416 invalidations 99224 hints 3124 pref 0/0 deep 0/0 elapsed 1085.34

@@ -1,0 +1,7 @@
+rows 128 queries 4272 blocks 932 gain 11957 elapsed 43.6595
+rows 256 queries 9224 blocks 1941 gain 23420 elapsed 100.816
+rows 384 queries 14409 blocks 2976 gain 32930 elapsed 155.997
+rows 512 queries 19531 blocks 3941 gain 41993 elapsed 201.766
+rows 640 queries 24462 blocks 4905 gain 50205 elapsed 266.859
+rows 768 queries 29886 blocks 5827 gain 56555 elapsed 320.483
+FINAL rows 889 queries 34448 blocks 6700 gain 63150 donor atoms 9783099 seconds 360.005

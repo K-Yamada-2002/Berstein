@@ -1,0 +1,22 @@
+GC pruned 0 blocks, 0 atoms; remain 0 pending 1 trimmed 0 trimmed atoms 0
+TRIM_RECAPTURE tries 0 success 0 donor width 0 -> 0 pending 1 -> 1 seconds 0.0791611
+GC pruned 0 blocks, 0 atoms; remain 0 pending 1 trimmed 0 trimmed atoms 0
+TRIM_RECAPTURE tries 0 success 0 donor width 0 -> 0 pending 1 -> 1 seconds 0.130862
+repair 1822 1271 75564 2617 pops 4096 checks 7852 removed 990 active atoms 198974 pending 21157 blocks 5344 invalidations 1170 hints 60 pref 0/0 deep 0/0 elapsed 74.3021
+repair 5695 3837 242680 14861 pops 8192 checks 19323 removed 2777 active atoms 394626 pending 40016 blocks 11970 invalidations 3606 hints 190 pref 0/0 deep 0/0 elapsed 118.88
+repair 7823 5187 331483 15436 pops 12288 checks 27749 removed 3899 active atoms 603283 pending 55282 blocks 17395 invalidations 4797 hints 292 pref 0/0 deep 0/0 elapsed 163.141
+GC pruned 61 blocks, 343 atoms; remain 777574 pending 63951 trimmed 884 trimmed atoms 4763
+GC pruned 6 blocks, 70 atoms; remain 776727 pending 63519 trimmed 122 trimmed atoms 777
+TRIM_RECAPTURE tries 484 success 408 donor width 3935204 -> 2072292 pending 63951 -> 63519 seconds 60.6335
+repair 10290 6759 435876 45794 pops 16384 checks 37436 removed 4993 active atoms 776727 pending 63519 blocks 23461 invalidations 6517 hints 390 pref 0/0 deep 0/0 elapsed 258.16
+repair 13243 8694 558273 54324 pops 20480 checks 46913 removed 6221 active atoms 966183 pending 75743 blocks 29478 invalidations 8343 hints 489 pref 0/0 deep 0/0 elapsed 317.572
+repair 15589 10293 676289 62697 pops 24576 checks 55423 removed 7268 active atoms 1157325 pending 86186 blocks 35160 invalidations 9855 hints 589 pref 0/0 deep 0/0 elapsed 351.524
+repair 18114 12226 838311 99110 pops 28672 checks 64536 removed 8549 active atoms 1306381 pending 96561 blocks 41154 invalidations 12074 hints 716 pref 0/0 deep 0/0 elapsed 397.525
+GC pruned 101 blocks, 626 atoms; remain 1502873 pending 102178 trimmed 1150 trimmed atoms 6609
+GC pruned 18 blocks, 49 atoms; remain 1501451 pending 100961 trimmed 331 trimmed atoms 1373
+TRIM_RECAPTURE tries 1657 success 1340 donor width 8475509 -> 4596080 pending 102178 -> 100961 seconds 50.2365
+repair 20821 13934 954579 108042 pops 32768 checks 76449 removed 9666 active atoms 1501451 pending 100961 blocks 48279 invalidations 13678 hints 824 pref 0/0 deep 0/0 elapsed 489.828
+INVALIDATION_REPAIR attempts 20821 success 13934 saved 954579 lost 108042
+GC pruned 0 blocks, 0 atoms; remain 1501451 pending 100961 trimmed 0 trimmed atoms 0
+CHECKPOINT 32667 live blocks
+CAPPED pops 32768 checks 76449 removed 9666 active atoms 1501451 pending 100961 blocks 48279 invalidations 13678 hints 824 pref 0/0 deep 0/0 elapsed 491.216

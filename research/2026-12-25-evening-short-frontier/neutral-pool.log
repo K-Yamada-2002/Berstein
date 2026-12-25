@@ -1,0 +1,12 @@
+rows 128 queries 1674 blocks 645 gain 22178 elapsed 11.0838
+rows 256 queries 3289 blocks 1407 gain 44250 elapsed 20.2258
+rows 384 queries 6011 blocks 2294 gain 64003 elapsed 40.4426
+rows 512 queries 8993 blocks 3201 gain 82476 elapsed 60.0991
+rows 640 queries 11694 blocks 4060 gain 101702 elapsed 82.4884
+rows 768 queries 15199 blocks 5078 gain 118324 elapsed 109.173
+rows 896 queries 19104 blocks 6115 gain 134602 elapsed 151.919
+rows 1024 queries 24223 blocks 7157 gain 149468 elapsed 205.373
+rows 1152 queries 27870 blocks 8204 gain 165678 elapsed 240.196
+rows 1280 queries 32387 blocks 9172 gain 180478 elapsed 290.048
+rows 1408 queries 36981 blocks 10260 gain 194663 elapsed 340.998
+FINAL rows 1455 queries 38856 blocks 10624 gain 199926 donor atoms 14848475 seconds 360.103
