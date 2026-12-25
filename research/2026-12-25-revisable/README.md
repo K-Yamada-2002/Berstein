@@ -7,6 +7,8 @@
 ここでは $S=L_3\cap M_3$。数字を 1, 2, 3 に限る。いずれも古典的なスペクトルに対しても使える。
 
 * [着地前後での被覆](local/README.md#8-四語を併せた追加検算)で **$[4.31180159050316831821970,4.52005]\subset S$**。以前の手が供給する部分のうち代替手で残った高さに限って、着地後も禁止語を避けられるか調べた。四語の印と全ての着地を禁止する 65 区画を含めて閉性を検査した。右側は[従前の包含](../2026-12-20-width/span.md)を使う。
+* [穴の反例判定](sieve/README.md)。Markov スペクトルの穴の右端 $b$ では、最大位置を原点に固定した全表示の対の上箱次元が 0 になる。さらに $4<b<4.4$ なら $d(b+r)-d(b)\le r^{2d(b)-o(1)}$。両側を 2 にできる言語の最高値を下げる有限手順と、左端での次元増加の両側評価を得た。
+* [短い語の挿入と次元の増加](interpolate/README.md)。$(4.082,4.32)$ では $L$ と $M$ の内部が一致し、両端を 2 で埋めた有限語の最大値が稠密になる開区間、および片腕の次元 $d$ が狭義増加する開区間の和集合と等しい。$4.1$ の右近傍の包含は、そこで全ての短い窓に $d(b)-d(a)\gg(b-a)^4$ が成り立つことと同値。$(4.082,4.116)$ と $(4.217,4.32)$ では、$L'$ も $d$ が局所的に定数でない点全体と一致する。
 * [全域からのファレイ判定](farey-cells/README.md)と[二組の競合](farey-cells/three.md)。$[4.1,4.312]$ で、分母上限 $F_{n+1}$ の各段 $n\ge8$ で反転を除き高々二組のセルしか現れない高さは、ちょうど $2+\sqrt5$ と $R_m$（$m\ge4$）である。全て $S$ に属する。第 $n$ 段までこの制限を満たす高さは $n^2/6+O(n)$ 個の区間に分かれ、極限までの Hausdorff 距離は $F_{n+1}^{-4/3}$ と同じ次数。反例があるならどこかの段で三組以上を経由する。
 * [上限を動かしたときの次元変化](pressure/README.md)。$q=4.1$、全位置で高さ $t$ 以下となる列の片腕次元を $d(t)$、中央で $q$ を取る等号解の片腕次元を $\delta$ とする。$|d(q\pm r)-d(q)|\asymp r^{2d(q)-\delta}$ を得た。指数は 1.0569 と 1.0636 の間にあり、両側で変化するが $d'(q)=0$。両側に同じ五桁を置いて接合を制御する。
 * [4.1 を端としない短い窓の定理](windows/README.md)。$r=\max(|b-q|,|a-q|)$、$w=b-a$。ある $\kappa>0$ があり、十分小さい $r$ と $w\ge r^{1+\kappa}$ に対し $d(b)-d(a)\asymp w r^{2d(q)-\delta-1}$。半径 $w$ で区別できる表示の数にも同じ形式の上下界がある。さらに狭い窓の平坦部を除外していない。
@@ -56,7 +58,7 @@ python3 -BS research/2026-12-20-width/span.py hazel
 ```sh
 set -eo pipefail
 d=research/2026-12-25-revisable
-for t in farey-cells trace pressure separate turns synchronize noise
+for t in interpolate farey-cells trace pressure separate turns synchronize noise
 do
   python3 -BS "$d/$t/check.py" | diff -u "$d/$t/results.json" -
 done
@@ -70,6 +72,7 @@ python3 -BS "$d/family/check_family.py"
 python3 -BS "$d/mirror/check.py" | diff -u "$d/mirror/results.json" -
 python3 -BS "$d/farey/proof.py" | diff -u "$d/farey/results.json" -
 python3 -BS "$d/density/check.py" | diff -u "$d/density/results.json" -
+python3 -BS "$d/sieve/check.py" | diff -u "$d/sieve/results.json" -
 python3 -BS "$d/jump/check.py" | diff -u "$d/jump/results.json" -
 ```
 
