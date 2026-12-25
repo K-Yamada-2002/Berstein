@@ -54,3 +54,15 @@ rank or monitored-run length constraint and its bound plus the
 See [statement, proof, and independently regenerated exact check](../../research/2026-12-25-unranked-four-guard/README.md).
 This is a verified conditional height result, **not** a verification of
 the #127 realizations, rank table, or interval, and not a spectral gap.
+
+## Short Hazel bans and exact lower background caps (2026-12-25)
+
+Adding only `3211`, or adding `21123,31123`, to the original eleven
+Hazel bans gives the same exact rooted background cap
+$6313/1118-2\sqrt{10}/13-5\sqrt{213}/86$, about 4.311667686668.
+Adding all three gives $(2201+65\sqrt{213})/731$, about 4.308678206233.
+The ordinary alphabet still has 34 states; six concrete entry bands
+below the proposed #127 endpoint are geometrically admissible above
+their guard. [Exact graph and root checks](../../research/2026-12-25-short-hazel-guards/README.md).
+All six require independent closed-table proofs, so no new interval
+or gap is established.

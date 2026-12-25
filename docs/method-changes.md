@@ -866,3 +866,15 @@ exact quadratic noncentral maximum; its strict margin survives the
 guard, not a new interval, and does not remove the need for rank and
 local-substitution certificates in constructing arms and finding splice
 cuts. [Proof, checker and exact receipt](../research/2026-12-25-unranked-four-guard/README.md).
+
+### 2026-12-25: target short bans via ordinary-edge background cuts
+
+The same exact relaxed 3-edge maximum gives a compact motivation for
+cutting state 20's digit 1 or state 15's digit 3. For the rooted
+ordinary graph these cuts are exactly the digit-language additions
+3211, or 21123 and 31123; with both cuts the noncentral maximum becomes
+(2201+65 sqrt(213))/731. The independently checked alphabet remains 34
+ordinary states. Entry binding at six literal pairs shows concrete
+candidate bands below #127, including two nearly balanced roots.
+[Exact background and conditional entry checks](../research/2026-12-25-short-hazel-guards/README.md).
+No closed cover, interval or gap is implied by these candidate bands.
