@@ -1,0 +1,6 @@
+'Berstein.HazelRankPilot.least_rank_in_first_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankPilot.runs_cover_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankPilot.step_row_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankPilot.pack_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankPilot.earlier_first_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankPilot.pack_rank_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

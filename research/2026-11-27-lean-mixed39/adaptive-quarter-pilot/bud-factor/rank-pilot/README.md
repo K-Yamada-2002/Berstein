@@ -96,3 +96,7 @@ inputs for the efficient conditional theorem in HazelRankMono.
 
     python3 first-rank.py /path/to/build/hazel-rows /fresh/rank/residual-all.txt /fresh/rank/first-rank.txt /fresh/rank/strategy.json
     python3 audit-first-rank.py /path/to/build/hazel-rows /fresh/rank/first-rank.txt /fresh/rank/strategy.json
+
+## Next proof stage
+
+See [25 December least-rank and exact first-band verification](../rank-2026-12-25/README.md).

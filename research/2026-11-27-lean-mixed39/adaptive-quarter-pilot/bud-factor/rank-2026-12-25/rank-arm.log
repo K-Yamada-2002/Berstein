@@ -1,0 +1,4 @@
+'Berstein.HazelRankPilot.arm_landing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankPilot.physical_cycle_flag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankPilot.physical_keep_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankPilot.kept_segment_budget' depends on axioms: [propext, Quot.sound]

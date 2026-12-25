@@ -1,0 +1,67 @@
+[
+  {
+    "rank": 1,
+    "rows": 392184,
+    "batches": 12
+  },
+  {
+    "rank": 2,
+    "rows": 366605,
+    "batches": 12
+  },
+  {
+    "rank": 3,
+    "rows": 282850,
+    "batches": 9
+  },
+  {
+    "rank": 4,
+    "rows": 161044,
+    "batches": 5
+  },
+  {
+    "rank": 5,
+    "rows": 92611,
+    "batches": 3
+  },
+  {
+    "rank": 6,
+    "rows": 60250,
+    "batches": 2
+  },
+  {
+    "rank": 7,
+    "rows": 29093,
+    "batches": 1
+  },
+  {
+    "rank": 8,
+    "rows": 9661,
+    "batches": 1
+  },
+  {
+    "rank": 9,
+    "rows": 2962,
+    "batches": 1
+  },
+  {
+    "rank": 10,
+    "rows": 803,
+    "batches": 1
+  },
+  {
+    "rank": 11,
+    "rows": 240,
+    "batches": 1
+  },
+  {
+    "rank": 12,
+    "rows": 36,
+    "batches": 1
+  },
+  {
+    "rank": 13,
+    "rows": 5,
+    "batches": 1
+  }
+]

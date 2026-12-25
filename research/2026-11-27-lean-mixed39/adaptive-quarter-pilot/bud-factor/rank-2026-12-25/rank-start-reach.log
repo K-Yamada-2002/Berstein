@@ -1,0 +1,7 @@
+'Berstein.HazelRankPilot.lower_landing_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankPilot.lower_landing_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankPilot.start_upper_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankPilot.global_start_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankPilot.row_start_left_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankPilot.row_start_right_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankPilot.rank_start_at' depends on axioms: [propext, Classical.choice, Quot.sound]

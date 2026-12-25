@@ -1,0 +1,5 @@
+{"cells":64,"intervals":455,"atoms":548,"boxes":64,"nodes":2929,"donors":16106,"max_depth":0,"failures":0}
+
+real	0m4.351s
+user	0m3.434s
+sys	0m0.905s

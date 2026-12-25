@@ -1,0 +1,4 @@
+'Berstein.HazelRankPilot.ratio_floor_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankPilot.bounded_width_feasibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankPilot.bounded_exit_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankPilot.bounded_exit_right' depends on axioms: [propext, Classical.choice, Quot.sound]

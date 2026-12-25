@@ -1,0 +1,4 @@
+'Berstein.HazelRankPilot.reach_moves_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankPilot.move_geometry_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankPilot.lowerAt_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRankPilot.exit_reach_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
