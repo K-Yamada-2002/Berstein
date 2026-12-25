@@ -77,3 +77,10 @@ A radius-35 guard with 71 cases gives the strict rational height cap
 into all-2 separators. [Equivalence, finite tree certificate and
 conditional splice lemma](../../research/2026-12-25-digit-four-guard/README.md).
 These statements alone do not prove that an interval can be realized.
+
+Once the independently replayed #127 closure is used, the exact relaxed
+maximum is itself a proved lower reach: $[B_*,4.312]\subset L_3\cap M_3$,
+where $B_*=(8311159988035657-339714260\sqrt{10})/1927537420105401$.
+The [equality-case corollary](../../research/2026-12-25-digit-four-guard/endpoint-corollary.md)
+uses increasingly long splices, not a fixed strictly lower background
+margin. This is not optimality of the left endpoint.
