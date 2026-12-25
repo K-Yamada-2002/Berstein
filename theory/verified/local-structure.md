@@ -42,3 +42,15 @@ These are distinct from local holes in an arbitrary chosen safe model.
 For the algorithmic evolution of the interval method itself, including
 width-ratio and finite-cover tests, see the
 [method changes log](../../docs/method-changes.md).
+
+## Rank-free four-word height guard (2026-12-25)
+
+For the fixed Hazel chart and four state-aware path exclusions used in
+draft #127, the exact maximum of the relaxed noncentral height model is
+`(8311159988035657 - 339714260 sqrt(10))/1927537420105401`
+≈ 4.3118015905031683182196874739754. The 687-state automaton uses no
+rank or monitored-run length constraint and its bound plus the
+80-digit splice error is strictly below the proposed lower endpoint.
+See [statement, proof, and independently regenerated exact check](../../research/2026-12-25-unranked-four-guard/README.md).
+This is a verified conditional height result, **not** a verification of
+the #127 realizations, rank table, or interval, and not a spectral gap.
