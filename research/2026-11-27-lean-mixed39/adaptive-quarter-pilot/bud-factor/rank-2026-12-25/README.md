@@ -103,9 +103,9 @@ expected IDs for a rank and **does not accept any row certificate**.
 A complete rank requires successful trace replay of every required
 ID with no omission/duplicate, then the pure partition implication.
 
-## End-to-end mathematical soundness (25 December follow-up)
+## Completed rank extension (25 December follow-up)
 
-The same rank-13 pack now has an end-to-end conditional theorem,
+The full rank-13 replay is now complete. The same pack has an end-to-end conditional theorem,
 [ranked_both_interval](../HazelRankComplete.lean), for
 $[4.3118997824499431300111733,4.312]\subset L\cap M$.
 It uses the old ordinary Hazel cover, a partition into *first*
@@ -164,3 +164,73 @@ partition acceptance remains the completed 24 December replay;
 none of its table bytes are changed. The newer four-word monitored
 landing repair in PR #127 is a separate numerical candidate and
 needs its own formalization.
+
+
+### Complete concrete first-band acceptance
+
+All **1,398,344 first-rank row records** (71,423,449 first-band
+atoms) were actually accepted by the native Lean cached checker.
+The 50 disjoint planned batches all passed with the untrusted
+original-zero emitter, as recorded in each receipt. Totals:
+4,184,268 boxes, 43,556,056 donor uses, 2,791,306 leaves, and
+1,392,962 splits. This is the *tree acceptance* result, independent
+of the earlier input partition and reach results. The accepted
+IDs were assembled, audited against the pinned first-band file,
+and then all 13 exact ID partitions passed the separate Lean
+[partition-only check](all-ids-native.log).
+
+The [audit summary](audit-summary.json), [runtime pins](runtime-pins.json),
+and `rank-receipts-*.jsonl` bind every completed batch to its exact
+sorted IDs, emitter log and actual Lean acceptance log. The
+input is the fixed first-rank file with SHA-256
+`63b51e682d7715aae2117ea7d3c8f3637319c5437d586d488ceb74015db21aeb`.
+The [completed build manifest](completed-build-manifest.json) pins
+the numerical checkout, Lean/mathlib, proofs, executed binaries
+and guard manifest. Run the self-contained package audit:
+
+    python3 audit-receipt-package.py /fixed/first-rank.txt
+
+The rank-13 single-row positive control also passed without the
+cache. A missing donor, a wrong row identity, and an incomplete
+partition were rejected (the four control logs and corresponding
+single-row traces are included).
+
+For full re-execution (after the pinned ordinary build and the
+rank input preparation), reproduce the ID plan:
+
+    python3 plan-ids.py /fixed/first-rank.txt /fresh/ids
+
+For each `rankRR-BBB.ids`, regenerate its first-rank trace and
+execute the same selected-cached checker command as above. Each
+batch must pass, including every ID at rank 13. Use the
+[exact partition checker](../HazelRankAllIds.lean) on the sorted
+unions of accepted IDs, named `rankRR-accepted.ids`. The remaining
+check commands (from the prepared Lean module directory) are:
+
+    lean --run HazelRankAllIds.lean /fixed/first-rank.txt /fresh/accepted
+    lean --run HazelRankReachReplay.lean /fixed/hazel-rows /fixed/first-rank.txt
+    lean --run HazelRankGuard34Replay.lean /fixed/guard34.txt
+
+For practical native execution, the four `build-native-*.py`
+scripts document the actual linker inputs and compilation
+procedure used today. They expect a staging root containing
+`restore/lean-core-restart` (the ordinary pinned Lean build,
+its native object manifest and custom objects),
+`restore/rank-restart/proofs` (earlier rank modules),
+`newproof` (this note's new rank modules), and the pinned toolchain
+at `toolchain/lean-4.32.1-linux`. Set LEAN_PATH with the two proof
+directories, the ordinary Lean build and the pinned mathlib
+oleans; build the modules in dependency order. Create the four
+native output directories; build first, reach, ids, and partition
+executables. The native programs take exactly the arguments of the
+Lean `--run` commands. The batch orchestrator and raw receipt audit
+assume the same documented staging layout. They are not trusted
+for the mathematical implications.
+
+Thus the old rank-13 numerical endpoint has a completed executed
+Lean replay with kernel-checked conditional soundness. Joining
+with the completed ordinary Hazel span and the right attachment
+gives the connected span from **4.3118997824499431300111733 to
+the exact right endpoint α**. The much larger #127 candidate
+remains outside this claim. No numerical interval ledger is
+changed in this Lean PR.

@@ -57,4 +57,4 @@ Set LEAN_PATH as in the build script.
     cd /fresh/build
     /fresh/native/hazel-native hazel-rows hazel-chart - /fresh/audit/accepted.ids 16 partition-only hazel-guard-manifest.txt
 
-The ranked endpoint remains a separate [partial formalization](../rank-pilot/README.md).
+The older ranked endpoint has a separate [completed replay and soundness theorem](../rank-2026-12-25/README.md) as of 25 December.

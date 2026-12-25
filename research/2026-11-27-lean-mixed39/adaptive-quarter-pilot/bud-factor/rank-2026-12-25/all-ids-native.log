@@ -1,0 +1,31 @@
+parsed rank 1, earned atoms 67105199, rows 392184
+parsed rank 2, earned atoms 3289837, rows 366605
+parsed rank 3, earned atoms 575324, rows 282850
+parsed rank 4, earned atoms 219656, rows 161044
+parsed rank 5, earned atoms 111457, rows 92611
+parsed rank 6, earned atoms 73306, rows 60250
+parsed rank 7, earned atoms 34344, rows 29093
+parsed rank 8, earned atoms 10230, rows 9661
+parsed rank 9, earned atoms 3005, rows 2962
+parsed rank 10, earned atoms 809, rows 803
+parsed rank 11, earned atoms 240, rows 240
+parsed rank 12, earned atoms 37, rows 36
+parsed rank 13, earned atoms 5, rows 5
+rank 1: exact partition 392184 rows accepted
+rank 2: exact partition 366605 rows accepted
+rank 3: exact partition 282850 rows accepted
+rank 4: exact partition 161044 rows accepted
+rank 5: exact partition 92611 rows accepted
+rank 6: exact partition 60250 rows accepted
+rank 7: exact partition 29093 rows accepted
+rank 8: exact partition 9661 rows accepted
+rank 9: exact partition 2962 rows accepted
+rank 10: exact partition 803 rows accepted
+rank 11: exact partition 240 rows accepted
+rank 12: exact partition 36 rows accepted
+rank 13: exact partition 5 rows accepted
+all 13 exact ID partitions accepted: 1398344 row records; no trees checked
+
+real	0m14.355s
+user	0m13.525s
+sys	0m0.718s

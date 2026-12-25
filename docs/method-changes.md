@@ -831,5 +831,8 @@ The December 23 simultaneous monitored-period strategy needs the rank-dependent 
 - [Main conditional theorem and replay record](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/rank-2026-12-25/README.md).
   The geometry/start bounds and full guard manifest passed the Lean
   checker; the first-rank cover replay is separately accounted
-  for, not inferred from the rank input partition alone. The
-  newer four-word #127 repair has not been formalized here.
+  for, not inferred from the rank input partition alone. All 50
+  batches subsequently completed, accepting all 1,398,344 records
+  (71,423,449 atoms); the 13 exact ID partitions also passed the
+  separate check. The newer four-word #127 repair has not been
+  formalized here.
