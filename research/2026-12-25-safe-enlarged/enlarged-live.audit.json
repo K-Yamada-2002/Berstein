@@ -1,0 +1,162 @@
+[
+  {
+    "name": "safe-4.2369-r5.json",
+    "sha256": "9839d6bea3d29197c85af14248a9a3a6107249adeeefb50f59ca69045056892d",
+    "safe": {
+      "cap": "42369/10000",
+      "terminal_safe": 20,
+      "upper": "305/72",
+      "depth": 5
+    },
+    "states": 29,
+    "edges": 68,
+    "root": "2",
+    "maximum_connector": 2,
+    "cp26_inside": {
+      "included": false,
+      "forbidden": "11111311111",
+      "cycle": "1111111113111112",
+      "live_states": 23,
+      "reach_prefix": "1111",
+      "return_suffix": "2"
+    },
+    "inside_cp26": {
+      "included": true,
+      "live_states": 29,
+      "checked_words": 8
+    },
+    "f5_inside": {
+      "included": true,
+      "live_states": 13,
+      "checked_words": 9
+    },
+    "inside_f5": {
+      "included": false,
+      "forbidden": "1113111",
+      "cycle": "1111111311112",
+      "live_states": 29,
+      "reach_prefix": "1111",
+      "return_suffix": "12"
+    }
+  },
+  {
+    "name": "safe-4.2369-r6.json",
+    "sha256": "4f008772dc973f3fabc35d83eddc824cdec15015d61c3cfcd8ecf5b55df50a2b",
+    "safe": {
+      "cap": "42369/10000",
+      "terminal_safe": 20,
+      "upper": "305/72",
+      "depth": 6
+    },
+    "states": 42,
+    "edges": 97,
+    "root": "2",
+    "maximum_connector": 2,
+    "cp26_inside": {
+      "included": false,
+      "forbidden": "111113111113",
+      "cycle": "11111111131111132",
+      "live_states": 23,
+      "reach_prefix": "1111",
+      "return_suffix": "2"
+    },
+    "inside_cp26": {
+      "included": true,
+      "live_states": 42,
+      "checked_words": 8
+    },
+    "f5_inside": {
+      "included": true,
+      "live_states": 13,
+      "checked_words": 14
+    },
+    "inside_f5": {
+      "included": false,
+      "forbidden": "1113111",
+      "cycle": "111111111311112",
+      "live_states": 42,
+      "reach_prefix": "111111",
+      "return_suffix": "12"
+    }
+  },
+  {
+    "name": "safe-4.2498-r5.json",
+    "sha256": "015f4f6370bf8363c67e55cc3c2ec4fc44bd976d74431bf6f2e47a01c066e114",
+    "safe": {
+      "cap": "21249/5000",
+      "terminal_safe": 19,
+      "upper": "50713/11935",
+      "depth": 5
+    },
+    "states": 70,
+    "edges": 166,
+    "root": "22",
+    "maximum_connector": 4,
+    "cp26_inside": {
+      "included": true,
+      "live_states": 23,
+      "checked_words": 27
+    },
+    "inside_cp26": {
+      "included": false,
+      "forbidden": "11131112",
+      "cycle": "1111131111311122",
+      "live_states": 70,
+      "reach_prefix": "1111131",
+      "return_suffix": "2"
+    },
+    "f5_inside": {
+      "included": true,
+      "live_states": 13,
+      "checked_words": 27
+    },
+    "inside_f5": {
+      "included": false,
+      "forbidden": "1113111",
+      "cycle": "111111113111122",
+      "live_states": 70,
+      "reach_prefix": "11111",
+      "return_suffix": "122"
+    }
+  },
+  {
+    "name": "safe-4.2498-r6.json",
+    "sha256": "d4e39f42d8884fd3db015cbe58c07faad92bb00a4fcad25567f1167698d2a9e5",
+    "safe": {
+      "cap": "21249/5000",
+      "terminal_safe": 39,
+      "upper": "67537/15892",
+      "depth": 6
+    },
+    "states": 172,
+    "edges": 412,
+    "root": "222",
+    "maximum_connector": 5,
+    "cp26_inside": {
+      "included": true,
+      "live_states": 23,
+      "checked_words": 51
+    },
+    "inside_cp26": {
+      "included": false,
+      "forbidden": "11131112",
+      "cycle": "1111111113111222",
+      "live_states": 172,
+      "reach_prefix": "111111",
+      "return_suffix": "22"
+    },
+    "f5_inside": {
+      "included": true,
+      "live_states": 13,
+      "checked_words": 51
+    },
+    "inside_f5": {
+      "included": false,
+      "forbidden": "1113111",
+      "cycle": "1111111113111222",
+      "live_states": 172,
+      "reach_prefix": "111111",
+      "return_suffix": "222"
+    }
+  }
+]

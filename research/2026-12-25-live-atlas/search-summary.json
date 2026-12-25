@@ -1,0 +1,20 @@
+{
+  "seed": [
+    "CAPPED pops 1000 checks 1000 removed 0 active atoms 16178 pending 2114 blocks 1000 invalidations 0 hints 0 pref 0/0 deep 0/0 alt 0/0 saved_missing 0 saved_volume 0"
+  ],
+  "base": [
+    "RESTORE 1000/1000 live blocks, 16178 retained atoms",
+    "ROOT RUN 1036 2 33",
+    "CLOSED atoms 59339 pops 4759 checks 7391 removed 0 blocks 5759 invalidations 0 hints 0 pref 0/0 deep 0/0 alt 678/2632 saved_missing 8816 saved_volume -7874"
+  ],
+  "live": [
+    "RESTORE 1000/1000 live blocks, 16178 retained atoms",
+    "WANTED_RELINK tries 727 success 623 missing 40747 -> 24960 width 273965 -> 277932 pending 2114 -> 1713",
+    "WANTED_RELINK tries 1000 success 856 missing 32324 -> 19428 width 464040 -> 377943 pending 1504 -> 1394",
+    "WANTED_RELINK tries 881 success 630 missing 10198 -> 7084 width 321331 -> 250055 pending 1140 -> 1109",
+    "WANTED_RELINK tries 451 success 249 missing 2666 -> 2168 width 93235 -> 77671 pending 681 -> 664",
+    "WANTED_RELINK tries 57 success 13 missing 102 -> 98 width 3255 -> 2841 pending 81 -> 80",
+    "ROOT RUN 1036 2 33",
+    "CLOSED atoms 45409 pops 4252 checks 13864 removed 0 blocks 7623 invalidations 0 hints 0 pref 0/0 deep 0/0 alt 1702/6496 saved_missing 19316 saved_volume 11882"
+  ]
+}
