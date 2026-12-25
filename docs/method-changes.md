@@ -854,3 +854,15 @@ Rather than only tuning widths or increasing depth, retain the original recurren
 - **低分母有理高さの一括診断**：4.29–4.31189の既約分母≤60の全25点について、必要禁止語と厳密正ベクトル圧力を2形式で再生し、真の高さを実現する腕集合の上box次元<0.46（個別0.33–0.46）。同一高さの腕の再結合に限れば<0.92、但し近傍の別の表現・内点・gapを排除しない。[25点](../research/2026-12-25-fiber-survey/README.md)。
 - **4.1そのものの全実現腕fiberを厳密に挟む**：必要1159禁止語の全古典実現を上から、415禁止語・左右stemと厳密非中央guardの実現部分を下から有限等式グラフと圧力で検査し、$0.244<\dim_H D_{4.1}\le\overline{\dim}_B D_{4.1}<0.245$。4.1の全実現の腕再結合では上box次元<0.49、ただし近傍高さの別実現は排除しない。内側の任意厳密対はall2へ≤4桁のpadでLagrange実現もできる。別に明示2次無理数腕 $(1+\sqrt{185})/20,(21-\sqrt{185})/20$ で4.1∈L∩Mも直接確認（点自体は既知）。guard・2形式の上下圧力・2形式の全帰還graph・二次体恒等式の全8再生を独立確認。[4.1のfiber](../research/2026-12-25-fiber-410/README.md)。
 - **有理なstrict shooting-starの周期腕証明書の完全性**：中央以外との一様正余裕を持つ有理高さの実現は、任意の指定有限中央語を保持して両腕最終周期・半分の余裕を持つ厳密実現へ近似可能。有限窓の厳密内側SFTと上記有理等式graphのcycleを使う。逆に有理tがM外なら全窓外側SFTでの有理等式判定の列が有限半径で停止（コンパクト性）。よってM外か有限逸脱の実現ありというpromiseの下では両探索をdovetail可能。一般有理M所属やL所属の判定、内点性とは別。[周期腕証明書](../research/2026-12-25-strict-rational-certificate/README.md)。
+
+### 2026-12-25: remove rank-conditioned height graph from the four-word guard
+
+Keeping only the ordinary Hazel graph and the four state-aware excluded
+monitored paths from #127, truncate the monitored history after checking
+each newly completed forbidden suffix to at most eleven digits with
+their source states. The resulting 687-state/1,814-edge graph has an
+exact quadratic noncentral maximum; its strict margin survives the
+80-digit splice error. This is an independently checked conditional
+guard, not a new interval, and does not remove the need for rank and
+local-substitution certificates in constructing arms and finding splice
+cuts. [Proof, checker and exact receipt](../research/2026-12-25-unranked-four-guard/README.md).
