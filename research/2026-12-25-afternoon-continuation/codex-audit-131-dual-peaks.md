@@ -101,7 +101,7 @@ these heights.
 ## Completeness in principle
 
 For fixed $t\in(4,4.4)$, use the centered-window outer SFT from
-the [finite-memory sandwich](../2026-12-25-memory-upper/README.md)
+the [finite-memory sandwich](https://github.com/K-Yamada-2002/Berstein/blob/0ccb5a67a7979b150953bb4ceb646a1ef91bfaa6/research/2026-12-25-memory-upper/README.md)
 with error $E_r\to0$; every local ban has lower bound $>t$.
 For each radius both peaks are at most $t+E_r$ and belong
 to their respective classical spectra. If $t$ is in a gap of
