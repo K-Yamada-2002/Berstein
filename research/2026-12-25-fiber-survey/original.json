@@ -1,0 +1,482 @@
+{
+  "mode": "original",
+  "checked": 25,
+  "max_power": "23/50",
+  "results": [
+    {
+      "q": "43/10",
+      "base": {
+        "reached": 4492,
+        "live": 3341,
+        "forms": 267,
+        "gradient_K": "26/5"
+      },
+      "history": 4,
+      "pressure": {
+        "power": "33/100",
+        "upper": true,
+        "vertices": 3575,
+        "steps": 72,
+        "min_slack": "25718279382371236585347",
+        "min_entry": "31929593941008004",
+        "max_entry": "2206578077461951554"
+      }
+    },
+    {
+      "q": "56/13",
+      "base": {
+        "reached": 1727,
+        "live": 1651,
+        "forms": 74,
+        "gradient_K": "53/13"
+      },
+      "history": 4,
+      "pressure": {
+        "power": "2/5",
+        "upper": true,
+        "vertices": 1688,
+        "steps": 40,
+        "min_slack": "438966897690047937297000",
+        "min_entry": "236721352104730415",
+        "max_entry": "1351020054245831805"
+      }
+    },
+    {
+      "q": "73/17",
+      "base": {
+        "reached": 2792,
+        "live": 2573,
+        "forms": 42,
+        "gradient_K": "4"
+      },
+      "history": 4,
+      "pressure": {
+        "power": "43/100",
+        "upper": true,
+        "vertices": 2585,
+        "steps": 30,
+        "min_slack": "6163203895968426079476",
+        "min_entry": "48503742283161646",
+        "max_entry": "1195818292608463646"
+      }
+    },
+    {
+      "q": "99/23",
+      "base": {
+        "reached": 2830,
+        "live": 2419,
+        "forms": 138,
+        "gradient_K": "94/23"
+      },
+      "history": 4,
+      "pressure": {
+        "power": "39/100",
+        "upper": true,
+        "vertices": 2530,
+        "steps": 50,
+        "min_slack": "34320500901999529742026",
+        "min_entry": "73278143070166873",
+        "max_entry": "2019288010779211063"
+      }
+    },
+    {
+      "q": "103/24",
+      "base": {
+        "reached": 40940,
+        "live": 33080,
+        "forms": 1804,
+        "gradient_K": "61/12"
+      },
+      "history": 4,
+      "pressure": {
+        "power": "19/50",
+        "upper": true,
+        "vertices": 34620,
+        "steps": 68,
+        "min_slack": "27232968575055118348442",
+        "min_entry": "3635036476245716",
+        "max_entry": "2708916078480803740"
+      }
+    },
+    {
+      "q": "116/27",
+      "base": {
+        "reached": 57243,
+        "live": 45506,
+        "forms": 1570,
+        "gradient_K": "5"
+      },
+      "history": 4,
+      "pressure": {
+        "power": "41/100",
+        "upper": true,
+        "vertices": 46081,
+        "steps": 59,
+        "min_slack": "43285832170232311231186",
+        "min_entry": "4959895739292091",
+        "max_entry": "3153006196882975510"
+      }
+    },
+    {
+      "q": "125/29",
+      "base": {
+        "reached": 54891,
+        "live": 45721,
+        "forms": 1417,
+        "gradient_K": "5"
+      },
+      "history": 4,
+      "pressure": {
+        "power": "21/50",
+        "upper": true,
+        "vertices": 46343,
+        "steps": 78,
+        "min_slack": "37930654457890128240237",
+        "min_entry": "3037360627326925",
+        "max_entry": "3118528661605932778"
+      }
+    },
+    {
+      "q": "133/31",
+      "base": {
+        "reached": 51188,
+        "live": 41969,
+        "forms": 1671,
+        "gradient_K": "5"
+      },
+      "history": 4,
+      "pressure": {
+        "power": "23/50",
+        "upper": true,
+        "vertices": 43883,
+        "steps": 56,
+        "min_slack": "104997877636814497460500",
+        "min_entry": "1329200806573188",
+        "max_entry": "2134779935881224934"
+      }
+    },
+    {
+      "q": "142/33",
+      "base": {
+        "reached": 48521,
+        "live": 38221,
+        "forms": 2488,
+        "gradient_K": "5"
+      },
+      "history": 4,
+      "pressure": {
+        "power": "2/5",
+        "upper": true,
+        "vertices": 44359,
+        "steps": 75,
+        "min_slack": "2007810810215890873712",
+        "min_entry": "2124591957098477",
+        "max_entry": "2938165099453857371"
+      }
+    },
+    {
+      "q": "155/36",
+      "base": {
+        "reached": 108169,
+        "live": 82864,
+        "forms": 3965,
+        "gradient_K": "95/18"
+      },
+      "history": 4,
+      "pressure": {
+        "power": "39/100",
+        "upper": true,
+        "vertices": 85778,
+        "steps": 90,
+        "min_slack": "7890159098820683041951",
+        "min_entry": "2311837082476928",
+        "max_entry": "4092177054101692572"
+      }
+    },
+    {
+      "q": "159/37",
+      "base": {
+        "reached": 71118,
+        "live": 58426,
+        "forms": 2294,
+        "gradient_K": "5"
+      },
+      "history": 4,
+      "pressure": {
+        "power": "9/20",
+        "upper": true,
+        "vertices": 61178,
+        "steps": 57,
+        "min_slack": "17355441881805330020185",
+        "min_entry": "1578153323694246",
+        "max_entry": "2713415507526412347"
+      }
+    },
+    {
+      "q": "176/41",
+      "base": {
+        "reached": 2619,
+        "live": 2142,
+        "forms": 87,
+        "gradient_K": "4"
+      },
+      "history": 4,
+      "pressure": {
+        "power": "37/100",
+        "upper": true,
+        "vertices": 2152,
+        "steps": 51,
+        "min_slack": "234996906387622387016456",
+        "min_entry": "145343411284851451",
+        "max_entry": "1382099825640046793"
+      }
+    },
+    {
+      "q": "181/42",
+      "base": {
+        "reached": 185961,
+        "live": 147782,
+        "forms": 6406,
+        "gradient_K": "110/21"
+      },
+      "history": 4,
+      "pressure": {
+        "power": "19/50",
+        "upper": true,
+        "vertices": 151494,
+        "steps": 78,
+        "min_slack": "16722721588000624015725",
+        "min_entry": "6046403073295934",
+        "max_entry": "3811666925677938719"
+      }
+    },
+    {
+      "q": "185/43",
+      "base": {
+        "reached": 58197,
+        "live": 48327,
+        "forms": 3026,
+        "gradient_K": "5"
+      },
+      "history": 4,
+      "pressure": {
+        "power": "11/25",
+        "upper": true,
+        "vertices": 58724,
+        "steps": 59,
+        "min_slack": "15635399742735159623661",
+        "min_entry": "862497155243895",
+        "max_entry": "3058721791069392498"
+      }
+    },
+    {
+      "q": "189/44",
+      "base": {
+        "reached": 137519,
+        "live": 110834,
+        "forms": 4795,
+        "gradient_K": "115/22"
+      },
+      "history": 4,
+      "pressure": {
+        "power": "2/5",
+        "upper": true,
+        "vertices": 113370,
+        "steps": 68,
+        "min_slack": "8392310861338697438720",
+        "min_entry": "4969549490736042",
+        "max_entry": "3443439289287332344"
+      }
+    },
+    {
+      "q": "194/45",
+      "base": {
+        "reached": 151364,
+        "live": 119883,
+        "forms": 4966,
+        "gradient_K": "5"
+      },
+      "history": 4,
+      "pressure": {
+        "power": "39/100",
+        "upper": true,
+        "vertices": 123740,
+        "steps": 73,
+        "min_slack": "27107213777164392370557",
+        "min_entry": "8778575823989045",
+        "max_entry": "3843304380210469124"
+      }
+    },
+    {
+      "q": "202/47",
+      "base": {
+        "reached": 105822,
+        "live": 86892,
+        "forms": 3540,
+        "gradient_K": "5"
+      },
+      "history": 4,
+      "pressure": {
+        "power": "43/100",
+        "upper": true,
+        "vertices": 90222,
+        "steps": 54,
+        "min_slack": "11321982414794737350834",
+        "min_entry": "2374310344323577",
+        "max_entry": "3207844799769711247"
+      }
+    },
+    {
+      "q": "211/49",
+      "base": {
+        "reached": 149429,
+        "live": 116004,
+        "forms": 4300,
+        "gradient_K": "5"
+      },
+      "history": 4,
+      "pressure": {
+        "power": "9/20",
+        "upper": true,
+        "vertices": 119297,
+        "steps": 68,
+        "min_slack": "14016587330084113146391",
+        "min_entry": "245929394129907",
+        "max_entry": "3399560297311988635"
+      }
+    },
+    {
+      "q": "228/53",
+      "base": {
+        "reached": 84067,
+        "live": 68065,
+        "forms": 4572,
+        "gradient_K": "267/53"
+      },
+      "history": 4,
+      "pressure": {
+        "power": "41/100",
+        "upper": true,
+        "vertices": 83936,
+        "steps": 62,
+        "min_slack": "6987290510905849247210",
+        "min_entry": "2778220146070358",
+        "max_entry": "3682633788551824886"
+      }
+    },
+    {
+      "q": "236/55",
+      "base": {
+        "reached": 152263,
+        "live": 123987,
+        "forms": 5821,
+        "gradient_K": "5"
+      },
+      "history": 4,
+      "pressure": {
+        "power": "2/5",
+        "upper": true,
+        "vertices": 129501,
+        "steps": 69,
+        "min_slack": "14247605936102759378600",
+        "min_entry": "2125398261878408",
+        "max_entry": "4524154984152193105"
+      }
+    },
+    {
+      "q": "237/55",
+      "base": {
+        "reached": 157075,
+        "live": 126991,
+        "forms": 5879,
+        "gradient_K": "5"
+      },
+      "history": 4,
+      "pressure": {
+        "power": "41/100",
+        "upper": true,
+        "vertices": 132813,
+        "steps": 59,
+        "min_slack": "3126567841065087594004",
+        "min_entry": "3220433695204210",
+        "max_entry": "4098148078871935558"
+      }
+    },
+    {
+      "q": "241/56",
+      "base": {
+        "reached": 157935,
+        "live": 120796,
+        "forms": 8734,
+        "gradient_K": "145/28"
+      },
+      "history": 4,
+      "pressure": {
+        "power": "39/100",
+        "upper": true,
+        "vertices": 141432,
+        "steps": 78,
+        "min_slack": "3328397278927154360903",
+        "min_entry": "1546498270898234",
+        "max_entry": "3823327589319199127"
+      }
+    },
+    {
+      "q": "245/57",
+      "base": {
+        "reached": 189370,
+        "live": 152883,
+        "forms": 6943,
+        "gradient_K": "5"
+      },
+      "history": 4,
+      "pressure": {
+        "power": "39/100",
+        "upper": true,
+        "vertices": 155246,
+        "steps": 71,
+        "min_slack": "3380945522037933989495",
+        "min_entry": "4052138134105017",
+        "max_entry": "3721129287494691069"
+      }
+    },
+    {
+      "q": "249/58",
+      "base": {
+        "reached": 202552,
+        "live": 160487,
+        "forms": 8105,
+        "gradient_K": "153/29"
+      },
+      "history": 4,
+      "pressure": {
+        "power": "39/100",
+        "upper": true,
+        "vertices": 166220,
+        "steps": 80,
+        "min_slack": "1983212866563269964711",
+        "min_entry": "3214980285717531",
+        "max_entry": "3207089939163860570"
+      }
+    },
+    {
+      "q": "254/59",
+      "base": {
+        "reached": 134038,
+        "live": 106114,
+        "forms": 5606,
+        "gradient_K": "5"
+      },
+      "history": 4,
+      "pressure": {
+        "power": "43/100",
+        "upper": true,
+        "vertices": 115836,
+        "steps": 63,
+        "min_slack": "7576702668601606569280",
+        "min_entry": "2101907163975751",
+        "max_entry": "3296050910370735806"
+      }
+    }
+  ]
+}

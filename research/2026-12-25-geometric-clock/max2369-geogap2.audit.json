@@ -1,0 +1,12 @@
+{
+  "old_sha256": "4be68dbb3f776660d030a701abe0bf5036c36dc096456d2ca5ff4b6b6fabc94a",
+  "new_sha256": "68442e499744cf62ab96fdcb5d485a0d6677ffd100aebd643da0f2127f58155a",
+  "new_states": 22,
+  "total_states": 42,
+  "positive_projected_edges": 1841,
+  "full_language_preserved": true,
+  "group_subsets_exact": true,
+  "raw_pairs": 50,
+  "raw_paths": 2206,
+  "exact_edges": 1877
+}

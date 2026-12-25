@@ -1,0 +1,17 @@
+row 31969 old 207 base 180 adapt 181 gain 1
+row 34245 old 238 base 229 adapt 230 gain 1
+row 32125 old 227 base 208 adapt 211 gain 3
+row 19416 old 250 base 239 adapt 241 gain 2
+row 38211 old 219 base 206 adapt 208 gain 2
+row 55264 old 189 base 180 adapt 182 gain 2
+row 11531 old 252 base 249 adapt 252 gain 3
+row 6499 old 249 base 243 adapt 245 gain 2
+row 23675 old 238 base 227 adapt 229 gain 2
+row 61344 old 216 base 188 adapt 197 gain 9
+row 15030 old 256 base 249 adapt 250 gain 1
+row 38836 old 243 base 233 adapt 234 gain 1
+checked 48 examples 12 gains 29
+
+real	0m0.196s
+user	0m0.178s
+sys	0m0.015s

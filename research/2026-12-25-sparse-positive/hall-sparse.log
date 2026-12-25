@@ -1,0 +1,8 @@
+SPARSE graph 16 Q 16 Z 65536 maxrun 32 minrun 4
+0 remain 536854528 drop 16384 runs 8192 rows 8192 root 2097088 pairs 8342708 eval 821640 boxes 26271 cpu 0.292351
+1 remain 536854528 drop 0 runs 8192 rows 8192 root 2097088 pairs 177822 eval 202450 boxes 4096 cpu 0.320287
+FLOAT SPARSE FIXED POINT 536854528
+
+real	0m0.405s
+user	0m0.401s
+sys	0m0.004s
