@@ -923,3 +923,26 @@ simplified splice](../research/2026-12-25-digit-four-guard/README.md).
   extends the exact bound by about 1.25e-23; the inward 18-place
   registry and figure are unchanged. No component-endpoint optimality
   is asserted.
+
+### 2026-12-25: fixed-demand saturation of mutually pending donors
+
+Freeze the whole current demand mask W (including unproved atoms),
+rather than only the proved subset P, and search for exact local
+covers of W minus P using W as donor table. Successful captures add
+no new obligation; a failed query is not a deletion. The local
+capture sample independently verifies all 64 blocks (2,243 pending
+atoms, zero new donor demand), and the first 128 naturally demanded
+rows gain 22,178 atoms with W versus 8,908 with P under the same chart
+and splitting rule. This is conditional local progress rather than
+a closed table or a general performance claim.
+[Method, portable capture and exact sample](../research/2026-12-25-demanded-saturation/README.md).
+
+- Complete measured short3211 neutral pool: all 38,850 local blocks,
+  471,338 distinct pending atoms, passed independent geometry and
+  separate exact bitset checks. The graft uses zero new demanded
+  atoms; 1,444,162 outstanding atoms become 972,824 (−32.6%).
+  The recorded block core is still empty. This makes freezing the
+  full pending demand (rather than only the proved subset) a useful
+  discovery pass even on a substantially unclosed frontier. Full
+  aggregate receipts and compact runnable sample in the preceding
+  method note.

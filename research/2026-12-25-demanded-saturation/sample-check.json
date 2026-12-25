@@ -1,0 +1,8 @@
+{
+  "blocks": 64,
+  "target_atoms": 2243,
+  "projected_rows": 470,
+  "new_donor_atoms": 0,
+  "chart_sha256": "3f4cddecc661cc60fda8aa6449be93a9ed4bd07e31759c851935e687b3bd4c9d",
+  "replay_summary": "PASS 64 total 64 accepted_target_atoms 2243 target_atoms 2243 donor_atoms 53531"
+}
