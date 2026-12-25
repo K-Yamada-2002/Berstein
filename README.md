@@ -26,6 +26,10 @@ The figure shows the record **inside the target**: green denotes intervals verif
 - [Research guide](docs/research-guide.md) · [interval registry](data/intervals.json) · [method changes](docs/method-changes.md).
 - For a citation, use a commit permalink to the proof and its verification record rather than the moving `main` branch.
 
+## Theory
+
+The [theory directory](theory/README.md) organizes structural theorems, analytical proofs and rigorous computational lemmas separately from search logs. It records assumptions, scope, and links to proofs and replayable certificates; ongoing analytical proof proposals have their own review index.
+
 ## Lean verification
 
 **[Main theorem declarations and verification guide](docs/lean-guide.md)**: direct links to the Lean source, mathematical statements, and replay instructions.

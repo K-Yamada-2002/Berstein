@@ -1,0 +1,58 @@
+# Astra Persistent research — 25 December 2026
+
+[Theory index](../README.md)
+
+The following eight draft PRs were submitted as a dependency stack.
+This page is a review roadmap, **not** a list of established theorems.
+The statements are claims of the respective drafts, with their scope
+and outstanding proof obligations. Proof sources are linked at fixed
+commits so that review does not depend on later edits to a branch.
+
+## Numerical companion (not an analytical theorem)
+
+[PR #127](https://github.com/K-Yamada-2002/Berstein/pull/127) reports
+$[4.31180159050316831821970,4.52005]\subset L_3\cap M_3$ via four
+simultaneously avoided active words and localized rerouting.
+[Source and proof](https://github.com/K-Yamada-2002/Berstein/blob/971a7eadc8f2f807ddc4b129a3702bfc1c98f720/research/2026-12-25-revisable/local/README.md#8-四語を併せた追加検算).
+Independent full replay has started; the interval registry has not
+adopted this candidate. The prior author's GCC/Clang agreement and
+recorded 964,620,563 boxes do not replace the independent replay of
+rank layers, localized closure, noncentral bounds and upper attachment.
+
+## Analytical research in review
+
+| PR | Claimed subject, not an accepted theorem | Pinned proof |
+| --- | --- | --- |
+| [#128](https://github.com/K-Yamada-2002/Berstein/pull/128) | Higher-order bound on **total** missed length near 4.1 (and 6,184 rational points); density one, not interiority. Classification restricted to at most two Farey-cell pairs per stage. | [Density](https://github.com/K-Yamada-2002/Berstein/blob/8f4865ca1daf1aeb0302693bf89db178802412c1/research/2026-12-25-revisable/density/README.md), [smoothing](https://github.com/K-Yamada-2002/Berstein/blob/8f4865ca1daf1aeb0302693bf89db178802412c1/research/2026-12-25-revisable/density/smoothing.md), [two-pair classification](https://github.com/K-Yamada-2002/Berstein/blob/8f4865ca1daf1aeb0302693bf89db178802412c1/research/2026-12-25-revisable/farey-cells/three.md) |
+| [#129](https://github.com/K-Yamada-2002/Berstein/pull/129) | Obstructions to particular scale synchronization and sufficient conditions for returning with revisable pasts. | [Scales](https://github.com/K-Yamada-2002/Berstein/blob/38c77d7c4b53edadf7f2d4be3238e7e284e1043b/research/2026-12-25-revisable/scales/README.md), [bilinear return](https://github.com/K-Yamada-2002/Berstein/blob/38c77d7c4b53edadf7f2d4be3238e7e284e1043b/research/2026-12-25-revisable/bilinear/README.md) |
+| [#130](https://github.com/K-Yamada-2002/Berstein/pull/130) | Sharp arm-dimension increment at 4.1, proposed $d'(4.1)=0$, and short-window pressure estimate (with a window-width hypothesis). | [Pressure](https://github.com/K-Yamada-2002/Berstein/blob/4e362ea80c10b2c850c2ea92b5def54c3f4ff8ac/research/2026-12-25-revisable/pressure/README.md), [windows](https://github.com/K-Yamada-2002/Berstein/blob/4e362ea80c10b2c850c2ea92b5def54c3f4ff8ac/research/2026-12-25-revisable/windows/README.md) |
+| [#131](https://github.com/K-Yamada-2002/Berstein/pull/131) | Relating interval inclusion to dimension growth, finite-stage gap detection and claimed zero upper box dimension at certain gap right-end fibers. | [Interpolation](https://github.com/K-Yamada-2002/Berstein/blob/d20e84e6142337f763224248a650604c01435490/research/2026-12-25-revisable/interpolate/README.md), [sieve](https://github.com/K-Yamada-2002/Berstein/blob/d20e84e6142337f763224248a650604c01435490/research/2026-12-25-revisable/sieve/README.md), [grid estimate](https://github.com/K-Yamada-2002/Berstein/blob/d20e84e6142337f763224248a650604c01435490/research/2026-12-25-revisable/sieve/grid.md) |
+| [#132](https://github.com/K-Yamada-2002/Berstein/pull/132) | Proposed local absolute continuity of arm dimension on $(4,4.4)$ using weighted periodic sums. | [Periodic-sum argument](https://github.com/K-Yamada-2002/Berstein/blob/c171e27885395a2f070b958e0f447074af4b316b/research/2026-12-25-revisable/periodic/README.md) |
+| [#133](https://github.com/K-Yamada-2002/Berstein/pull/133) | Proposed equivalence of the arm-dimension Stieltjes measure and Lebesgue measure restricted to the spectrum on $(4.082,4.4)$, and power lower bounds. Does not exclude holes. | [Positive derivative](https://github.com/K-Yamada-2002/Berstein/blob/e0c2633d757ca630529bfbbdbd02fd6ddf4aea9f/research/2026-12-25-revisable/positive/README.md), [powers](https://github.com/K-Yamada-2002/Berstein/blob/e0c2633d757ca630529bfbbdbd02fd6ddf4aea9f/research/2026-12-25-revisable/positive/powers.md) |
+| [#134](https://github.com/K-Yamada-2002/Berstein/pull/134) | **Explicitly unverified** work-in-progress on the rescaled derivative's limiting distribution at 4.1. | [Profile](https://github.com/K-Yamada-2002/Berstein/blob/c44a2df4b09d279c50dedd4b72c3fb8ed66b6523/research/2026-12-25-revisable/profile/README.md) |
+
+## Independent review ledger
+
+As of 25 December, the short density and Farey finite checks in #128 and
+the noise/synchronization finite checks in #129 have been independently
+replayed. The mathematical proofs have additional obligations (renewal
+uniformity, geometric and symbolic assumptions, and the full scope of
+the classification), so these finite outputs do not alone accept either PR.
+
+The #130–133 analytical arguments received an independent technical reading.
+No concrete contradiction has been identified in the main mechanisms,
+but the full uniform normalization, frequency, truncation, and limiting
+estimates have not all been independently established. The exact finite
+binary-tree pressure and coarse lower dimension inputs to the #131 grid
+estimate were independently checked. Combining that estimate with the new
+[4.1 exact outer fiber bound](../verified/rational-fibers.md) gives a
+promising narrower route to $d'(4.1)=0$ with exponent $1.005$, conditional
+on acceptance of the uniform grid estimate. This route does not require
+the entire sharp asymptotic or the local absolute-continuity theorem.
+See the [structural-closure review draft](https://github.com/K-Yamada-2002/Berstein/pull/111)
+for detailed review notes and reproductions.
+
+No claim in this list is promoted to the accepted theorem index merely
+because the source PR is public or a finite diagnostic passed. Once
+independently reviewed, it can be moved to the relevant subject page,
+with the analytic proof and computational dependencies explicitly linked.
