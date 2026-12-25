@@ -1,0 +1,1 @@
+PASS 616 total 616 accepted_target_atoms 4951 target_atoms 4951 donor_atoms 31847

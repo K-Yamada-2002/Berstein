@@ -1,0 +1,42 @@
+{
+  "old": "07899c69bfdb6a30b656465ac221df1280981bea634f022c2bfe0649cf0a0ab7",
+  "new": "9b9a0fdbe1c16482b3d033311685339c279384e55d9bad4e0f0b0a0b0fe5e451",
+  "old_ordinary": 17,
+  "old_states": 40,
+  "hubs": 6,
+  "states": 18,
+  "edges": 2937,
+  "mandatory": 390,
+  "exact_old_block_path_checks": 12384,
+  "max_first_return_digits": 7,
+  "complement_topological_levels": [
+    2,
+    5,
+    3,
+    1
+  ],
+  "first_returns": {
+    "0": 6,
+    "2": 6,
+    "3": 12,
+    "4": 11,
+    "7": 11,
+    "12": 9,
+    "17": 5,
+    "18": 2,
+    "21": 5,
+    "22": 2,
+    "23": 9,
+    "24": 4,
+    "25": 10,
+    "26": 7,
+    "29": 10,
+    "30": 7,
+    "31": 2,
+    "36": 8
+  },
+  "complete_future_language": true,
+  "raw_pairs": 21,
+  "raw_paths": 3455,
+  "exact_edges": 2937
+}

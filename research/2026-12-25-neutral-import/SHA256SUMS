@@ -1,0 +1,13 @@
+5fc2f7ea9d63daf6130edbf6912be1dbe8b4b2e20ee49e9d092e5252e6429931  ./README.md
+225fae7d54e15e9f4079069257830fb7b1c7907e215ffeaca204b3b3de162cd5  ./imports.bin
+7235e03c1d67ec3991c80912959935a282a14966e6d84dbf6f497550f23cead1  ./initial-projected-masks.tsv
+de09e7028ea94005737187ed3485f64ef361f9b52016b82195bfbb6acee4b1b6  ./receipts/check.txt
+e1a54039132f1f99ce4afd29217d42860df96cb55a93eaf1d6ef94c47e009bfc  ./receipts/compact-receipt.txt
+f95a26e15b26fedcc131fb6dc1af28cc648e3bb2067303b4a442b2d301c01310  ./receipts/gain.json
+5ec125de82b630e3c367e4ec0af7db52f8b81492878e3d71fe3fe86bc3af8bb3  ./receipts/projection.txt
+3017f548ab3601826306889f90cdfff832da0ea4b4e77bdbd5b1785d81331b9a  ./replay.sh
+b36d69fa9f4b3c07df1afe85727c236a0db6449f19b0cbc3cc024faff08c2fd8  ./source/audit-gain.py
+51f15fce91544becdba440d39159914af0e8467fdd2e65e44f34ee57bc764528  ./source/bounded-transport.cpp
+2c64e8da7e457a361c4ca98c76c3497d8a3722ca848a575b952b85d9db24cb37  ./source/check-imported.cpp
+8dbb1eaa8758ac66478dec2e53a1886be0b508c7894e2896ee532114d54fdc2a  ./source/neutral-import.cpp
+612a53b2f6747fc3efd2e4d7837944b09c306a2d59992978d37612f5e385cc8b  ./source/project-import.py

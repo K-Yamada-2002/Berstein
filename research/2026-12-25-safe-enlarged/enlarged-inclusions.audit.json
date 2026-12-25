@@ -1,0 +1,67 @@
+[
+  {
+    "old": "4.235-r5",
+    "new": "4.2369-r5",
+    "forward": {
+      "included": true,
+      "live_states": 35,
+      "checked_words": 9
+    },
+    "reverse": {
+      "included": false,
+      "forbidden": "11111311112",
+      "cycle": "111111111311112",
+      "live_states": 29,
+      "reach_prefix": "1111",
+      "return_suffix": ""
+    }
+  },
+  {
+    "old": "4.2369-r5",
+    "new": "4.2369-r6",
+    "forward": {
+      "included": true,
+      "live_states": 29,
+      "checked_words": 14
+    },
+    "reverse": {
+      "included": true,
+      "live_states": 42,
+      "checked_words": 9
+    }
+  },
+  {
+    "old": "4.249-r5",
+    "new": "4.2498-r5",
+    "forward": {
+      "included": true,
+      "live_states": 67,
+      "checked_words": 27
+    },
+    "reverse": {
+      "included": false,
+      "forbidden": "31111311133",
+      "cycle": "111113111131113322",
+      "live_states": 70,
+      "reach_prefix": "11111",
+      "return_suffix": "22"
+    }
+  },
+  {
+    "old": "4.2498-r5",
+    "new": "4.2498-r6",
+    "forward": {
+      "included": true,
+      "live_states": 70,
+      "checked_words": 51
+    },
+    "reverse": {
+      "included": false,
+      "forbidden": "11111311122",
+      "cycle": "111111111113111222",
+      "live_states": 172,
+      "reach_prefix": "111111",
+      "return_suffix": "2"
+    }
+  }
+]

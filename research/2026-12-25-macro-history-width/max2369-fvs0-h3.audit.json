@@ -1,0 +1,19 @@
+{
+  "old_sha256": "4be68dbb3f776660d030a701abe0bf5036c36dc096456d2ca5ff4b6b6fabc94a",
+  "new_sha256": "548669a5a334287ed40ef98da316f6a33bef3f17cac22f8bc0564304a16556ba",
+  "states_old": 20,
+  "states_new": 50,
+  "history_digits": 3,
+  "maximum_mean_old_shape": [
+    "7901130733/250000000000",
+    "23958199367/1250000000000"
+  ],
+  "maximum_mean_new_shape": [
+    "14079488531/1000000000000",
+    "11730773797/3125000000000"
+  ],
+  "complete_suffix_lift": true,
+  "raw_pairs": 51,
+  "raw_paths": 1117,
+  "exact_edges": 1111
+}

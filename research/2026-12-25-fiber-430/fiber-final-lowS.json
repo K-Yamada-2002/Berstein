@@ -1,0 +1,28 @@
+{
+  "q": "43/10",
+  "bans": [
+    "131"
+  ],
+  "arms": [
+    "1",
+    "1"
+  ],
+  "history": 6,
+  "base": {
+    "reached": 439,
+    "live": 293,
+    "forms": 215,
+    "gradient_K": "24/5"
+  },
+  "pressure": [
+    {
+      "power": "7/25",
+      "upper": false,
+      "vertices": 2421,
+      "steps": 77,
+      "min_slack": "57277425869765350669606",
+      "min_entry": "123185167604469265",
+      "max_entry": "3088878025513108828"
+    }
+  ]
+}
