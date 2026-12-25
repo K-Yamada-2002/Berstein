@@ -1550,7 +1550,7 @@
       "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/971a7eadc8f2f807ddc4b129a3702bfc1c98f720/research/2026-12-25-revisable/local/README.md",
       "source_commit": "971a7eadc8f2f807ddc4b129a3702bfc1c98f720",
       "proof_path": "research/2026-12-25-revisable/local/README.md",
-      "notes": "Both ternary spectra. Inward rounding of 4.31180159050316831821970. Original four state-aware active path bans are equivalent at the fixed physical roots to six extra digit words. Independently replayed all 19 ranked layers, 106158 flags, 964620563 inverse boxes and all six local substitution passes (remaining 401,335,90,21,5,0); original noncentral guard and old upper attachment match, with an additional independent digit-language finite guard and splice proof. Overlaps the earlier certified span.",
+      "notes": "Both ternary spectra. Inward rounding of 4.31180159050316831821970. Original four state-aware active path bans are equivalent at the fixed physical roots to six extra digit words. Independently replayed all 19 ranked layers, 106158 flags, 964620563 inverse boxes and all six local substitution passes (remaining 401,335,90,21,5,0); original noncentral guard and old upper attachment match, with an additional independent digit-language finite guard and splice proof. Overlaps the earlier certified span. The exact algebraic lower reach B_*=(8311159988035657-339714260*sqrt(10))/1927537420105401 follows from research/2026-12-25-digit-four-guard/endpoint-corollary.md, with the same inward rounding.",
       "verification": {
         "report_path": "research/2026-12-25-revisable/independent-2026-12-25/four-recomputed.json",
         "command": "python3 -B -S research/2026-12-25-revisable/local/four.py",

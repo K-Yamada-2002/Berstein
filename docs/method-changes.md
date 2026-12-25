@@ -914,3 +914,12 @@ simplified splice](../research/2026-12-25-digit-four-guard/README.md).
   acceptance; the independently proved digit-language height guard
   further simplifies the infinite splice.
   [Complete replay, source pins and receipts](../research/2026-12-25-revisable/independent-2026-12-25/README.md).
+
+- **Exact algebraic lower reach, including equality**: after full #127
+  acceptance, its certified entry band covers the exact rank-free
+  maximum B*. Increasingly long literal-language splices make
+  noncentral limsups at most B*, even without a strict fixed gap for
+  that one target. The [corollary](../research/2026-12-25-digit-four-guard/endpoint-corollary.md)
+  extends the exact bound by about 1.25e-23; the inward 18-place
+  registry and figure are unchanged. No component-endpoint optimality
+  is asserted.
