@@ -1,0 +1,1 @@
+{"file": "hazel-union-r11.neutral-grafted.bin", "blocks": 34936, "grid": 128, "shape_product": 1, "shape": 16, "depth": 8, "proved_atoms": 457149, "wanted_atoms": 1079095, "missing_atoms": 621946, "projected_proved": 457149, "projected_wanted": 1079095, "initial_bad": 26373, "core_atoms": 0, "core_blocks": 0, "root_in_core": false}

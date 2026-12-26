@@ -1,0 +1,1 @@
+{"file": "cap430.midpoint-1.bin", "blocks": 35882, "grid": 128, "shape_product": 1, "shape": 16, "depth": 8, "proved_atoms": 490316, "wanted_atoms": 1112376, "missing_atoms": 622060, "projected_proved": 490316, "projected_wanted": 1112376, "initial_bad": 25457, "core_atoms": 0, "core_blocks": 0, "root_in_core": false}

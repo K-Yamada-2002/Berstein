@@ -1,0 +1,2 @@
+{"file":"snapshot410.bans","bans":31429,"trie":649864,"viable":558213,"quotient":346537,"SCC_vertices":346537,"edges":794840,"SCC_edges":794840,"trie_s":0.179164,"prune_s":0.111302,"quotient_s":1.56475,"SCC_s":0.0810801}
+{"file":"snapshot416.bans","bans":35964,"trie":740336,"viable":653193,"quotient":484940,"SCC_vertices":484940,"edges":1117246,"SCC_edges":1117246,"trie_s":0.0479846,"prune_s":0.0245436,"quotient_s":1.86342,"SCC_s":0.153592}

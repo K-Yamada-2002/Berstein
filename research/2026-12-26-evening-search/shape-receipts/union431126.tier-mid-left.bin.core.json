@@ -1,0 +1,1 @@
+{"file": "union431126.tier-mid-left.bin", "blocks": 7844, "grid": 128, "shape_product": 4, "shape": 16, "depth": 8, "proved_atoms": 97838, "wanted_atoms": 344251, "missing_atoms": 246413, "projected_proved": 41509, "projected_wanted": 113379, "initial_bad": 6696, "core_atoms": 0, "core_blocks": 0, "root_in_core": false}

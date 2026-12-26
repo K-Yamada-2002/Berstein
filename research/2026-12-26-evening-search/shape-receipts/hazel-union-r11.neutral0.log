@@ -1,0 +1,5 @@
+seed blocks 29327 missing 669131 rows 27376
+rows 128 checks 5388 gain 7262 elapsed 61.6213
+rows 256 checks 10751 gain 13043 elapsed 129.214
+rows 384 checks 15960 gain 18398 elapsed 190.161
+FINAL rows 508 checks 20770 blocks 2805 gain 23853 donors 1867640 seconds 240.001

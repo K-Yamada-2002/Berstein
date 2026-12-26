@@ -1,0 +1,16 @@
+layer 1 blocks 41193 atoms 1411524 remain 375892
+layer 2 blocks 11797 atoms 333981 remain 41911
+layer 3 blocks 1788 atoms 38139 remain 3772
+layer 4 blocks 376 atoms 3412 remain 360
+layer 5 blocks 70 atoms 302 remain 58
+layer 6 blocks 18 atoms 57 remain 1
+layer 7 blocks 1 atoms 1 remain 0
+FINAL blocks 55243 removed 55243 atoms 1787416 core 0 layers 7
+mask 0 atoms 1787416
+mask 1 atoms 375892
+mask 2 atoms 41911
+mask 3 atoms 3772
+mask 4 atoms 360
+mask 5 atoms 58
+mask 6 atoms 1
+mask 7 atoms 0

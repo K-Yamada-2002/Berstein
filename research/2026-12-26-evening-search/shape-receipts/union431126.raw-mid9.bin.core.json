@@ -1,0 +1,1 @@
+{"file": "union431126.raw-mid9.bin", "blocks": 37142, "grid": 128, "shape_product": 1, "shape": 16, "depth": 8, "proved_atoms": 456013, "wanted_atoms": 1102980, "missing_atoms": 646967, "projected_proved": 456013, "projected_wanted": 1102980, "initial_bad": 27152, "core_atoms": 0, "core_blocks": 0, "root_in_core": false}

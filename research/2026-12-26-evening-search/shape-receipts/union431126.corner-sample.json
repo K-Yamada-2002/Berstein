@@ -1,0 +1,19 @@
+{
+  "rows": 6466,
+  "tested": 512,
+  "excluded": 381,
+  "unresolved": 131,
+  "by_sample": [
+    358,
+    9,
+    10,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0
+  ],
+  "pairs": 491387,
+  "depth": 3
+}

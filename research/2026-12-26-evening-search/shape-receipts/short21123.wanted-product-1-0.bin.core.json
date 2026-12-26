@@ -1,0 +1,1 @@
+{"file": "short21123.wanted-product-1-0.bin", "blocks": 1093, "grid": 208, "shape_product": 1, "shape": 16, "depth": 8, "proved_atoms": 53824, "wanted_atoms": 343687, "missing_atoms": 289863, "projected_proved": 53824, "projected_wanted": 343687, "initial_bad": 881, "core_atoms": 0, "core_blocks": 0, "root_in_core": false}

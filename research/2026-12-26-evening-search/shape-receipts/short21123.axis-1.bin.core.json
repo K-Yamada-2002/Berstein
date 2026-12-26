@@ -1,0 +1,1 @@
+{"file": "short21123.axis-1.bin", "blocks": 43157, "grid": 208, "shape_product": 4, "shape": 16, "depth": 8, "proved_atoms": 4463163, "wanted_atoms": 10350381, "missing_atoms": 5887218, "projected_proved": 1385473, "projected_wanted": 2860353, "initial_bad": 33916, "core_atoms": 0, "core_blocks": 0, "root_in_core": false}

@@ -1,0 +1,5 @@
+repair 9077 6381 235916 13149 pops 4096 checks 16817 removed 2275 active atoms 112761 pending 5059 blocks 10024 invalidations 5149 hints 1360 pref 0/0 deep 0/0 alt 0/0 saved_missing 0 saved_volume 0 elapsed 263.552
+INVALIDATION_REPAIR attempts 9077 success 6381 saved 235916 lost 13149
+GC pruned 186 blocks, 459 atoms; remain 111693 pending 4029 trimmed 227 trimmed atoms 609
+CHECKPOINT 4689 live blocks
+CAPPED pops 4096 checks 16817 removed 2275 active atoms 111693 pending 4029 blocks 10024 invalidations 5149 hints 1360 pref 0/0 deep 0/0 alt 0/0 saved_missing 0 saved_volume 0 elapsed 264.318

@@ -1,0 +1,5 @@
+LOCAL_BUDGET timeouts 1 deferred terminal atoms 1
+INVALIDATION_REPAIR attempts 0 success 0 saved 0 lost 0
+GC pruned 0 blocks, 0 atoms; remain 0 pending 1 trimmed 0 trimmed atoms 0
+CHECKPOINT 0 live blocks
+CAPPED pops 1 checks 1 removed 0 active atoms 0 pending 1 blocks 0 invalidations 0 hints 0 pref 0/0 deep 0/0 alt 0/0 saved_missing 0 saved_volume 0 elapsed 0.134384

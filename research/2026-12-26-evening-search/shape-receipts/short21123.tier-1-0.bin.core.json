@@ -1,0 +1,1 @@
+{"file": "short21123.tier-1-0.bin", "blocks": 37229, "grid": 208, "shape_product": 1, "shape": 16, "depth": 8, "proved_atoms": 703361, "wanted_atoms": 1818599, "missing_atoms": 1115238, "projected_proved": 703361, "projected_wanted": 1818599, "initial_bad": 35218, "core_atoms": 0, "core_blocks": 0, "root_in_core": false}

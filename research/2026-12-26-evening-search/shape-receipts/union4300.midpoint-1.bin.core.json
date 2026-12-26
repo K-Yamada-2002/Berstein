@@ -1,0 +1,1 @@
+{"file": "union4300.midpoint-1.bin", "blocks": 27720, "grid": 128, "shape_product": 1, "shape": 16, "depth": 8, "proved_atoms": 356498, "wanted_atoms": 847862, "missing_atoms": 491364, "projected_proved": 356498, "projected_wanted": 847862, "initial_bad": 19907, "core_atoms": 0, "core_blocks": 0, "root_in_core": false}

@@ -1,0 +1,1 @@
+{"file": "union4300.neutral-grafted.bin", "blocks": 35746, "grid": 128, "shape_product": 1, "shape": 16, "depth": 8, "proved_atoms": 429519, "wanted_atoms": 847862, "missing_atoms": 418343, "projected_proved": 429519, "projected_wanted": 847862, "initial_bad": 26147, "core_atoms": 0, "core_blocks": 0, "root_in_core": false}

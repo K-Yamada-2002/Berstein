@@ -1,0 +1,7 @@
+GC pruned 0 blocks, 0 atoms; remain 111693 pending 4029 trimmed 0 trimmed atoms 0
+RESTORE 4689/4689 live blocks, 111693 retained atoms
+LOCAL_BUDGET timeouts 299 deferred terminal atoms 67
+INVALIDATION_REPAIR attempts 9265 success 4747 saved 84162 lost 28863
+GC pruned 152 blocks, 540 atoms; remain 89699 pending 3605 trimmed 226 trimmed atoms 820
+CHECKPOINT 5166 live blocks
+CAPPED pops 456 checks 18047 removed 4196 active atoms 89699 pending 3605 blocks 9792 invalidations 4474 hints 430 pref 0/0 deep 0/0 alt 0/0 saved_missing 0 saved_volume 0 elapsed 482.846

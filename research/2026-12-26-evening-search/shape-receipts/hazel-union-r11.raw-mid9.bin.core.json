@@ -1,0 +1,1 @@
+{"file": "hazel-union-r11.raw-mid9.bin", "blocks": 29327, "grid": 128, "shape_product": 1, "shape": 16, "depth": 8, "proved_atoms": 409964, "wanted_atoms": 1079095, "missing_atoms": 669131, "projected_proved": 409964, "projected_wanted": 1079095, "initial_bad": 21959, "core_atoms": 0, "core_blocks": 0, "root_in_core": false}

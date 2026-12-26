@@ -1,0 +1,1 @@
+{"file": "short21123.adaptive-8192.bin", "blocks": 34900, "grid": 208, "shape_product": 4, "shape": 16, "depth": 8, "proved_atoms": 2864981, "wanted_atoms": 6326848, "missing_atoms": 3461867, "projected_proved": 2481780, "projected_wanted": 5155854, "initial_bad": 24316, "core_atoms": 0, "core_blocks": 0, "root_in_core": false}

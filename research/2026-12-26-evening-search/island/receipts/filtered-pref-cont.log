@@ -1,0 +1,18 @@
+resumed 164 deleted atoms
+GC pruned 0 blocks, 0 atoms; remain 71518 pending 26729 trimmed 0 trimmed atoms 0
+RESTORE 4172/4172 live blocks, 71518 retained atoms
+GC pruned 0 blocks, 0 atoms; remain 71518 pending 26729 trimmed 0 trimmed atoms 0
+TRIM_RECAPTURE tries 0 success 0 donor width 0 -> 0 pending 26729 -> 26729 seconds 0.0656941
+GC pruned 0 blocks, 0 atoms; remain 71518 pending 26729 trimmed 0 trimmed atoms 0
+TRIM_RECAPTURE tries 0 success 0 donor width 0 -> 0 pending 26729 -> 26729 seconds 0.0917379
+repair 836 567 11739 68 pops 4096 checks 5462 removed 280 active atoms 132678 pending 42722 blocks 8820 invalidations 424 hints 221 pref 0/0 deep 0/0 alt 0/0 saved_missing 0 saved_volume 0 elapsed 57.2585
+repair 1488 1022 20387 116 pops 8192 checks 10624 removed 489 active atoms 211905 pending 57616 blocks 13369 invalidations 778 hints 395 pref 0/0 deep 0/0 alt 0/0 saved_missing 0 saved_volume 0 elapsed 105.546
+repair 2593 1752 33917 204 pops 12288 checks 16375 removed 768 active atoms 288262 pending 71940 blocks 18191 invalidations 1308 hints 629 pref 0/0 deep 0/0 alt 0/0 saved_missing 0 saved_volume 0 elapsed 165.333
+GC pruned 70 blocks, 265 atoms; remain 358639 pending 81389 trimmed 636 trimmed atoms 1714
+GC pruned 8 blocks, 24 atoms; remain 358254 pending 80586 trimmed 158 trimmed atoms 361
+TRIM_RECAPTURE tries 636 success 567 donor width 1036501 -> 562119 pending 81389 -> 80586 seconds 40.4676
+repair 3613 2412 46079 1307 pops 16384 checks 23114 removed 1002 active atoms 358254 pending 80586 blocks 23512 invalidations 1776 hints 827 pref 0/0 deep 0/0 alt 0/0 saved_missing 0 saved_volume 0 elapsed 275.641
+INVALIDATION_REPAIR attempts 3613 success 2412 saved 46079 lost 1307
+GC pruned 0 blocks, 0 atoms; remain 358254 pending 80586 trimmed 0 trimmed atoms 0
+CHECKPOINT 21091 live blocks
+CAPPED pops 16384 checks 23114 removed 1002 active atoms 358254 pending 80586 blocks 23512 invalidations 1776 hints 827 pref 0/0 deep 0/0 alt 0/0 saved_missing 0 saved_volume 0 elapsed 276.107
