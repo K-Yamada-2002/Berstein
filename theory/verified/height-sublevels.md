@@ -66,3 +66,9 @@ semidecision, not a membership or interval decision algorithm.
 [Analytical proof, executable and separate rational cap verification](2026-12-26-all-path-gap-sieve/README.md).
 The samples test already-known gaps; the executable conservatively
 reports unresolved arithmetic at equality, and no new gap is claimed.
+
+A separately reviewed [finite-rank C++ discovery implementation](../../research/2026-12-26-rank-gap-sieve/README.md)
+uses suffix failure links and alternating prefix rank keys, with GMP
+arithmetic and atomically saved strike sets. Its two known-gap samples
+are independently certified. The discovery program's resource and
+depth limits do not decide membership or establish a new gap.

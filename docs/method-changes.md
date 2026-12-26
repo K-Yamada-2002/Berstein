@@ -968,3 +968,23 @@ a closed table or a general performance claim.
   not a verified returning cell or new interval.
   [Reviewed interpolation/rewrites](../theory/verified/2026-12-26-projective-returns/README.md),
   [finite-defect/return and Baire proof](../theory/verified/finite-defects-and-returns.md).
+
+## 2026-12-26: mixed short arms and finite-rank all-path sieve
+
+- **Change:** give the two outward arms separate short-ban languages
+  (A: `3211`, B: `21123,31123` in addition to Hazel), with tagged
+  disjoint automaton states. **Why:** different arm restrictions can
+  achieve the same noncentral cap without adding every new word to both
+  arms. The fixed central crossing is explicitly audited.
+  **Scope:** both orders have rational noncentral cap
+  <4.311667686668 and exact conditional root bands; no closed table
+  verified. [Geometry, literal-DFA audit and replay](../research/2026-12-26-mixed-short-guards/README.md).
+- **Change:** compute finite alternating-prefix ranks on the
+  all-bi-infinite-path gap graph with suffix failure links; checkpoint
+  exact strict strikes, using arbitrary-precision integer CF matrices.
+  **Why:** avoid solving an eventually periodic tail separately for
+  every vertex during a bounded discovery run. **Scope:** independently
+  audited rank recurrence and two known-gap certificates. A resource
+  cap or failure to find a strike never establishes a gap; a separate
+  finite-radius rational cap checker remains required.
+  [Source, independent audit and replay](../research/2026-12-26-rank-gap-sieve/README.md).
