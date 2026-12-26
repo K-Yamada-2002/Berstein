@@ -1,0 +1,1 @@
+{"file": "fixture.bin", "blocks": 271, "grid": 208, "shape_product": 4, "shape": 16, "depth": 8, "proved_atoms": 4248, "wanted_atoms": 18160, "missing_atoms": 13912, "projected_proved": 1871, "projected_wanted": 6649, "initial_bad": 86, "core_atoms": 0, "core_blocks": 0, "root_in_core": false}

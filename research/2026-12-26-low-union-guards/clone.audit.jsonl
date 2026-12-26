@@ -1,0 +1,2 @@
+{"name": "cap430-clone", "N": 69, "digit_edges": 151, "zero_menu_edges": 40, "projected_deletions": 61939, "expanded_states": {"36": 8, "37": 4}}
+{"name": "cap430-12only", "N": 49, "digit_edges": 111, "zero_menu_edges": 20, "projected_deletions": 161, "expanded_states": {}}

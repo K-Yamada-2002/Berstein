@@ -175,3 +175,26 @@ window in either spectrum. [Proof, external input and exact
 synchronous graph check](short-window-410.md).
 The positive width exponent is existential, not numerically bounded;
 smaller gaps and the 4.1 interior question are still unresolved.
+
+### Shape-dependent refinement of the covering chart
+
+The [shape-product method](../../research/2026-12-26-shape-product/README.md)
+allows past-denominator-shape cells in the row key, optionally on only
+one axis or selected base rows. Exact fractional-linear shape updates
+preserve the earlier descent if the augmented table closes. A rooted
+invariant fine support and independent conditional local replay are
+provided; the frozen local example has empty core, so this is not a
+new interval.
+
+### Strict safe-language enlargements near 4.30 and 4.3113
+
+The [independently checked safe backgrounds](../../research/2026-12-26-low-union-guards/README.md)
+compress two actual finite-type languages to 11 and 13 minimal absent
+words and prove minimal maximum ban lengths 9 and 8. Two strict
+local envelopes of unions enlarge the source languages while keeping
+exact uniform caps approximately 4.300291236519 and 4.311263549480.
+Independent exact guarded root bindings and local outer holes separate
+abstract row obstructions from spectral gaps. Source-specific menu
+splits recover 749 verified local blocks (58 previously excluded
+abstract atoms in some clone), but no closed table. A sharper
+rooted all-2 comparison gives further guarded candidate bands.

@@ -1,0 +1,20 @@
+{
+  "short21123": {
+    "states": 42,
+    "digit_edges": 102,
+    "zero_edges": 23,
+    "grid_images": 19375,
+    "rounded_extra_cells": 0,
+    "grid_endpoint_hits": 864,
+    "composed_endpoint_tests": 4684
+  },
+  "mixedBA": {
+    "states": 84,
+    "digit_edges": 204,
+    "zero_edges": 46,
+    "grid_images": 38750,
+    "rounded_extra_cells": 0,
+    "grid_endpoint_hits": 1728,
+    "composed_endpoint_tests": 9418
+  }
+}
