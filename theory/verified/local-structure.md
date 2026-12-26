@@ -198,3 +198,14 @@ abstract row obstructions from spectral gaps. Source-specific menu
 splits recover 749 verified local blocks (58 previously excluded
 abstract atoms in some clone), but no closed table. A sharper
 rooted all-2 comparison gives further guarded candidate bands.
+
+### Length-eleven symmetric Hazel union envelope
+
+The [exact union envelope](../../research/2026-12-26-hazel-union-r11/README.md)
+strictly contains both short Hazel variants and their reversals.
+With 44 minimal absent words it has certified uniform cap
+$<4.311667731$, only about $4.36\cdot10^{-8}$ above the shared
+source cap. Independent literal language and cap verification,
+the 81-state chart, and 62 guarded physical root bindings provide
+additional candidate entries below the current connected component.
+The recursive table remains unclosed.
