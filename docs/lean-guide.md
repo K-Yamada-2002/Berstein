@@ -26,4 +26,8 @@ The interval soundness theorems prove in Lean that if the stated checks accept, 
 
 The completed connected span is separate from the current [numerical proof record](research-guide.md#recorded-interval), which reaches farther left. For Hazel the kernel-checked soundness theorem is available, but as of the snapshot above only 26,803 of 1,478,232 table rows had been accepted, alongside all 810 entrances and 33,210 noncentral guards. Do not infer a fully Lean-verified interval reaching the numerical lower endpoint from that conditional theorem.
 
+### Newer work in the public draft (26 December 2026)
+
+The [pinned PR #118 guide](https://github.com/K-Yamada-2002/Berstein/blob/6553ff607336182e4f65f3fd908b80cb88aceb2a/docs/lean-guide.md) records completed ordinary Hazel replay (all 1,478,232 rows, 810 entrances, and 33,210 noncentral guards) and the completed rank-13 extension, connecting $[4.3118997824499431300111733,\alpha]\subset L\cap M$. The soundness implications are kernel-checked, with large inputs accepted by running the verified checker. This is newer unmerged draft evidence, not the main-branch release snapshot above. The separate Branch-19/Astra extension has partial concrete acceptance but does not yet extend the Lean-verified interval.
+
 For citations, pin the relevant theorem and replay record to a commit. This index does not change numerical results, proof sources, certificates, or replay paths.
