@@ -1019,3 +1019,34 @@ a closed table or a general performance claim.
   two-sided lower power bound at 4.1, not the sharp #130 exponent,
   interval inclusion, or absolute continuity.
   [Proof and exact return-code check](../theory/verified/marker-pressure-lower.md).
+
+## 2026-12-26 evening: full-fiber markers and recurrent gap search
+
+- **Change:** use the independently reconstructed full exact 4.1
+  marked fiber, rather than the restricted four-return binary model,
+  as a source of independently mixed arms and bounded binary exits.
+  **Why:** the mixed-seam guard and the regular recurrent projection
+  yield readable high markers at the full fiber dimension, so the
+  generic pressure insertion and near-height upper bound give the
+  sharp two-sided exponent. **Scope:** dimension variation at 4.1,
+  not the narrower-window theorem, derivative profile, or interval
+  inclusion. [Proof and independent graph/pressure checks](../theory/verified/sharp-pressure-410.md).
+  [Uniform safe words at geometric scale](../theory/verified/safe-scale-words.md)
+  are available as a separate consequence.
+- **Change:** for the Lagrange right-gap procedure use all cyclic SCC
+  edges; compress deterministic viable graphs by equality of future
+  languages and update them using literal suffix products.
+  **Why:** transitory inter-component maxima can occur in M but do not
+  control recurrent limsups; compression preserves all bi-infinite
+  labels. **Scope:** exact CF rational semidecision and separately
+  tested arithmetic/graph algorithms; the abstract continuous-height
+  variant requires comparison oracles. No new global gap.
+  [Proof and replay](../theory/verified/2026-12-26-recurrent-gap-sieve/README.md).
+- **Change:** close a recurrent extremal centered path into an explicit
+  periodic word and independently check all cyclic positions by
+  unrestricted-tail rational bounds and quadratic fixed-point arithmetic.
+  **Why:** it turns a large necessary-ban search into a small exact
+  membership witness independent of that graph.
+  **Scope:** three periodic common-spectrum points only, one less than
+  $2.3\cdot10^{-10}$ above a fixed-entrance local-hole endpoint.
+  [Words and both exact checkers](../research/2026-12-26-periodic-points/README.md).
