@@ -988,3 +988,34 @@ a closed table or a general performance claim.
   cap or failure to find a strike never establishes a gap; a separate
   finite-radius rational cap checker remains required.
   [Source, independent audit and replay](../research/2026-12-26-rank-gap-sieve/README.md).
+
+## 2026-12-26 evening: genuine gap fibers and a uniform pressure estimate
+
+- **Change:** replace unrestricted height-fiber heuristics by an
+  all-witness near-height count at genuine Markov gap right endpoints;
+  separate finite high-marker witnesses from the general case.
+  **Why:** periodic seam recurrence forces zero entropy off the earlier
+  sublevel, and finite prediction plus balanced-scale stopping bounds
+  the paired fiber's upper box dimension by zero. Finite-marker
+  residual-tail exchange proves eventually periodic arms.
+  **Scope:** actual classical Markov gaps only, not local language holes
+  or a new global gap. [Proof](../theory/verified/gap-endpoint-fibers.md),
+  [finite-marker argument](../theory/verified/right-end-finite-markers.md).
+- **Change:** use uniformly bounded word-pressure sums and a safe
+  four-branch splice to control dimension increments by the near-height
+  fiber's covering number. **Why:** this avoids assuming a global
+  smoothing or renewal estimate from the larger draft stack.
+  **Scope:** compact subintervals of $(4,4.4)$; separate exact arithmetic
+  pressure inputs confirm the two-language threshold and strict 4.1
+  lower bound. Obtains zero derivative at 4.1 and genuine right gap
+  endpoints, but neither a new interval nor the proposed sharp asymptotic.
+  [Proof, code and receipts](../theory/verified/grid-pressure.md).
+- **Change:** insert arbitrary-exterior-safe, uniquely readable marked
+  blocks into the uniformly weighted concatenable backgrounds of the
+  grid theorem. **Why:** marked centers uniquely recover the parsing,
+  so an elementary pressure generating series yields a lower increment
+  without the special-cut renewal estimate.
+  **Scope:** the four exactly checked binary return pairs give a
+  two-sided lower power bound at 4.1, not the sharp #130 exponent,
+  interval inclusion, or absolute continuity.
+  [Proof and exact return-code check](../theory/verified/marker-pressure-lower.md).

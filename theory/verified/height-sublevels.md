@@ -72,3 +72,24 @@ uses suffix failure links and alternating prefix rank keys, with GMP
 arithmetic and atomically saved strike sets. Its two known-gap samples
 are independently certified. The discovery program's resource and
 depth limits do not decide membership or establish a new gap.
+
+## Genuine Markov gap endpoints (independently reviewed, 2026-12-26)
+
+For a bounded complementary component $(a,b)$ of the classical Markov
+spectrum, $X_a$ is an SFT and there are finitely many centered height-$a$
+witnesses, each with eventually periodic arms. At the right endpoint
+the near-height fiber with global height capped at $b+r$ has covering
+number $r^{-o(1)}$ at radius $r$. In particular its exact centered fiber
+has upper box dimension zero. Invariant measures on $X_b$ supported off
+$X_a$ have entropy zero; the geometric pressures and equilibrium sets
+agree around their positive common dimension.
+
+[Analytical proof, including the uniform prediction and two-arm counting
+arguments](gap-endpoint-fibers.md). A right-end witness with finitely many
+high marked windows is eventually periodic on both arms. In particular
+if $b
+otin L$ then every witness at $b$ has this form. Such an endpoint
+has algebraic degree at most four; if a witness attains its maximum twice,
+at most two. [Independent finite-marker proof](right-end-finite-markers.md).
+These are restrictions on endpoints of *genuine* gaps, not an exclusion
+near an unproved candidate or a classification of accumulating gaps.

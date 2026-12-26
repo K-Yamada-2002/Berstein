@@ -118,3 +118,25 @@ the two languages under successors and width-order swaps. Atoms 76--83
 in the central row yield exact conditional bands below the current
 certified interval; actual closed coverage remains unproved.
 [Exact generator, independent literal-DFA proof and audit](../../research/2026-12-26-mixed-short-guards/README.md).
+
+## Uniform sublevel pressure and dimension increments (2026-12-26)
+
+For $4<t<u<4.4$ on compact subintervals, writing $d(t)$ for the arm
+dimension and $w=u-t$, the near-height paired fiber $E_{t,u}$ satisfies
+$d(u)-d(t)\le Cw^{2d(u)}N_w(E_{t,u})\le C'w^{d(u)}$.
+The proof establishes uniform fixed-length and geometric-scale word
+pressure sums by a four-branch safe splice. The two-language pressure
+threshold and 4.1 lower-pressure input are independently checked with
+integer arithmetic. In particular $d'(b)=0$ at every genuine right
+Markov-gap endpoint $4<b<4.4$, and $d'(4.1)=0$ unconditionally with
+the previously verified outer rational-fiber estimate. This is not an
+interiority or a sharp increment-asymptotic result.
+[Proof and two exact finite pressure checks](grid-pressure.md).
+
+A complementary [readable-marker pressure lower bound](marker-pressure-lower.md)
+uses uniform freely concatenable background words and uniquely decoded
+high markers. Four exact synchronized binary return pairs give, for small
+$r>0$, both increments at $q=4.1$ at least $c r^{2d(q)-0.14}$.
+Thus $d$ is strictly varying in every sufficiently small two-sided scale
+at 4.1 despite $d'(4.1)=0$. The exact sharper exponent remains conditional
+on full-dimensional readable-marker supply and near-height regularity.

@@ -72,3 +72,25 @@ proven independently of #131's component and pressure assumptions. The
 full PRs remain in review, especially the dependent uniform estimates
 and the unverified profile. No new interval or gap is established by
 these checks.
+
+### Further reviewed portions, 26 December (evening)
+
+The endpoint and grid-pressure portions of #131 now have separate
+independent proofs on main: [gap endpoint fibers and entropy](../verified/gap-endpoint-fibers.md),
+[finite-marker right endpoints](../verified/right-end-finite-markers.md),
+and [uniform grid-pressure bound](../verified/grid-pressure.md).
+The exact two-language pressure threshold and the strict 415-ban lower
+pressure bound at 4.1 were independently recomputed with different
+meshes and integer arithmetic. The latter yields the narrow unconditional
+conclusion $d'(4.1)=0$ (exponent 1.005); all genuine right Markov-gap
+endpoints in $(4,4.4)$ likewise have zero derivative. The resulting
+theorems do not verify the sharp #130 asymptotic or the dependent
+periodic-sum, positivity, and profile claims in #132--134. No new
+interval or gap is claimed.
+
+A [readable-marker insertion proof](../verified/marker-pressure-lower.md)
+also independently establishes a weaker, two-sided power lower bound
+at 4.1 using an explicit four-pair binary return code. It removes the
+special-cut pressure comparison from the lower-bound argument, but
+the full-dimensional supplied markers and sharp near-height fiber
+regularity needed for the exact #130 exponent remain open in this audit.
