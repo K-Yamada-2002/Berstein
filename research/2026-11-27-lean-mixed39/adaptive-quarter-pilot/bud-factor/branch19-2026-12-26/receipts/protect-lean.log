@@ -1,0 +1,15 @@
+parsed rank 1, earned atoms 92162460, rows 869006
+parsed rank 2, earned atoms 55431672, rows 1008218
+parsed rank 3, earned atoms 27824480, rows 957470
+parsed rank 4, earned atoms 11649448, rows 929167
+parsed rank 5, earned atoms 4524502, rows 766884
+[intermediate progress lines omitted; complete-log SHA256 below]
+job 14316 atom 195 rank 10: { rows := 1, boxes := 1187, donors := 2546, leaves := 594, splits := 593 }; 1 duties cleared
+job 420862 atom 68 rank 8: { rows := 1, boxes := 1, donors := 14, leaves := 1, splits := 0 }; 1 duties cleared
+job 1387718 atom 49 rank 10: { rows := 1, boxes := 243, donors := 511, leaves := 122, splits := 121 }; 1 duties cleared
+3 actual one-step protected jobs accepted; no recursive carry or inverse repair proven
+parsed rank 10, earned atoms 47027, rows 44260
+job 1387718 atom 49 rank 10: { rows := 1, boxes := 243, donors := 511, leaves := 122, splits := 121 }; 1 duties cleared
+3 actual one-step protected jobs accepted; no recursive carry or inverse repair proven
+
+complete-log SHA256 f4eecbf0efec43b67556cdac8e8c0a570a5f815b792669b6db531f548578904c

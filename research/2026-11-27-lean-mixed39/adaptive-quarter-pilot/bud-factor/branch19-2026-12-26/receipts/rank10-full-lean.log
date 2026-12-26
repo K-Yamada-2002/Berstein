@@ -1,0 +1,13 @@
+pack parsed 5901924 records through rank 10; atoms 194240703
+rank 10, checked prefix 1000, last id 90842
+rank 10, checked prefix 2000, last id 163490
+rank 10, checked prefix 3000, last id 235546
+rank 10, checked prefix 4000, last id 305744
+[intermediate progress lines omitted; complete-log SHA256 below]
+pack parsed 5901924 records through rank 10; atoms 194240703
+rank 10 full-cached: { rows := 44260, boxes := 194130, donors := 542083, leaves := 119195, splits := 74935 }
+parsed rank 9, earned atoms 115072, rows 101444
+parsed rank 10, earned atoms 47027, rows 44260
+rank 10 full-cached: { rows := 44260, boxes := 194130, donors := 542083, leaves := 119195, splits := 74935 }
+
+complete-log SHA256 93c38057e52f6df35c9da4582d9c212129d7486a9d6499d946c730410fa17818

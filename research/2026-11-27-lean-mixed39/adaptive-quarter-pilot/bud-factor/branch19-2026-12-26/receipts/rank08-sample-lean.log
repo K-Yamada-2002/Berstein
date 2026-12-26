@@ -1,0 +1,10 @@
+pack parsed 5756220 records through rank 8; atoms 194078604
+parsed rank 1, earned atoms 92162460, rows 869006
+parsed rank 2, earned atoms 55431672, rows 1008218
+parsed rank 3, earned atoms 27824480, rows 957470
+parsed rank 4, earned atoms 11649448, rows 929167
+parsed rank 5, earned atoms 4524502, rows 766884
+parsed rank 6, earned atoms 1622667, rows 616495
+parsed rank 7, earned atoms 608915, rows 403643
+parsed rank 8, earned atoms 254460, rows 205337
+rank 8 selected-cached: { rows := 128, boxes := 1180, donors := 3307, leaves := 654, splits := 526 }

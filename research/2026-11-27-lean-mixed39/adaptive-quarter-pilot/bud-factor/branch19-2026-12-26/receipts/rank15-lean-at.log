@@ -1,0 +1,19 @@
+pack parsed 5944830 records through rank 15; atoms 194285374
+parsed rank 1, earned atoms 92162460, rows 869006
+parsed rank 2, earned atoms 55431672, rows 1008218
+parsed rank 3, earned atoms 27824480, rows 957470
+parsed rank 4, earned atoms 11649448, rows 929167
+parsed rank 5, earned atoms 4524502, rows 766884
+parsed rank 6, earned atoms 1622667, rows 616495
+parsed rank 7, earned atoms 608915, rows 403643
+parsed rank 8, earned atoms 254460, rows 205337
+parsed rank 9, earned atoms 115072, rows 101444
+parsed rank 10, earned atoms 47027, rows 44260
+parsed rank 11, earned atoms 23980, rows 22998
+parsed rank 12, earned atoms 12429, rows 11839
+parsed rank 13, earned atoms 5022, rows 4874
+parsed rank 14, earned atoms 2227, rows 2198
+parsed rank 15, earned atoms 1013, rows 997
+rank 15 selected-cached: { rows := 16, boxes := 16, donors := 97, leaves := 16, splits := 0 }
+
+complete-log SHA256 1e1ed37e143df4f31e48470d1349f246d52695b82d717d19ae00a57760f94342

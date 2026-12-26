@@ -1,0 +1,5 @@
+all legal move geometry accepted
+all short-move necessary width bounds accepted; 7153 input records
+all length-one/two suffixes for long moves accepted
+
+complete-log SHA256 08f03ff64dae61f55cc5a90d9987d6fbbc8cee7a465a9ca8464dcfac791bf04b

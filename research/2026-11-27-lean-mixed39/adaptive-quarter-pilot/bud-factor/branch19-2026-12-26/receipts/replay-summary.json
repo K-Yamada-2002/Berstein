@@ -1,0 +1,142 @@
+{
+  "guard-replay.log": {
+    "last_line": "false bulk leaf, missing near guards and malformed trailing tree rejected",
+    "sha256": "72f0040cae566edfc653a5ff3dc88120c85d304328f0dc69e7d3771c63a4cad1"
+  },
+  "axis-progress-lean.log": {
+    "last_line": "all 531071 distinct legal axes, active prefixes and costs accepted; 599 continued; 25 zero-digit continued",
+    "sha256": "f4a7cda4a13c9a2f3a05d1335b5cd81cf53b0ce5f871c026f0eecde96b3d5e32"
+  },
+  "partition19-lean.log": {
+    "last_line": "accepted all nineteen layer partitions, 5945479 first records, 194286030 atoms; no trees checked",
+    "sha256": "055cb9eb692ab16d2a568685d1a1f1716aea2bc51addcd2999bbdb65598fd97e"
+  },
+  "residual19-lean.log": {
+    "last_line": "all residual complements of levels 5..19 accepted, 2134049 records",
+    "sha256": "c6a7cee5018d4af4092fc9b13a4d735525c5b2799ef01b36a19a11707b56c051"
+  },
+  "branch-width-lean.log": {
+    "last_line": "all length-one/two suffixes for long moves accepted",
+    "sha256": "08f03ff64dae61f55cc5a90d9987d6fbbc8cee7a465a9ca8464dcfac791bf04b"
+  },
+  "flags-lean.log": {
+    "last_line": "complete residual census: 2134049 records, 173405 width-compatible candidate rows, 220215 atoms, 106093 required flags all present; 0 conservative extra marked flags; 65 unconditional",
+    "sha256": "7f090f3ac2e2a2f6bed82a1e85a26da0bb65986aa9ea83085593b9c85a38eab4"
+  },
+  "flags-missing-one.log": {
+    "last_line": "uncaught exception: missing necessary flag: (12601, 35, 1, 3, 17, [1, 1, 2, 1, 3, 1, 1, 2, 3, 1, 3])",
+    "sha256": "fce6a9709412d76eb2cbf7309c6524ae3afd9a676f4388ff3e60e40f899aa70a"
+  },
+  "protect-lean.log": {
+    "last_line": "3 actual one-step protected jobs accepted; no recursive carry or inverse repair proven",
+    "sha256": "f4eecbf0efec43b67556cdac8e8c0a570a5f815b792669b6db531f548578904c"
+  },
+  "protect-recursive-lean.log": {
+    "last_line": "accepted 24 requested protected roots; 268 checked trees, 513925 checked rank discharges, { rows := 268, boxes := 12558, donors := 28449, leaves := 6413, splits := 6145 }; no inverse repair replay",
+    "sha256": "5f9897d52edf9bf757d4a724714997ba52236f3ee0313f1c7d7727262a99e44b"
+  },
+  "protect-phase1-lean.log": {
+    "last_line": "accepted 4176 requested protected roots; 4879 checked trees, 0 explicit rank discharges (others checked on demand), { rows := 4879, boxes := 50959, donors := 148541, leaves := 27919, splits := 23040 }; no inverse repair replay",
+    "sha256": "cb10a46a618c671be1e4afcbf3b9f33fb48b8d4b9e9475a22f6f45164c773d60"
+  },
+  "protect-phase2-lean.log": {
+    "last_line": "accepted 66 requested protected roots; 595 checked trees, 0 explicit rank discharges (others checked on demand), { rows := 595, boxes := 91161, donors := 225888, leaves := 45878, splits := 45283 }; no inverse repair replay",
+    "sha256": "93cbdb6cc41dfa6e4145a63a41c5018e97ce16f023c40b4fd34daaf8fe4559b7"
+  },
+  "protect-phase3-lean.log": {
+    "last_line": "accepted 245 requested protected roots; 10194 checked trees, 0 explicit rank discharges (others checked on demand), { rows := 10194, boxes := 408788, donors := 1330952, leaves := 209491, splits := 199297 }; no inverse repair replay",
+    "sha256": "9376dde7720f54b9cfa36a07ef7070424694b73fbff3a025dc9547046fb06b58"
+  },
+  "arrival-lean.log": {
+    "last_line": "all 692 exact local-arrival height, orientation, ratio and shape exterior-cut receipts accepted; no inverse-cover or child-protection assertion",
+    "sha256": "7f19db0b01e60c3080e569fae11b578986143656bb40e5d3ebb787806608bb30"
+  },
+  "protect-local-lean.log": {
+    "last_line": "every 164 successful arrival-subbox protection and 706 child jobs accepted; local { rows := 164, boxes := 358, donors := 3632, leaves := 261, splits := 97 }, child { rows := 706, boxes := 25952, donors := 87496, leaves := 13329, splits := 12623 }; not the full inverse cover",
+    "sha256": "63ea82c129be32305149e63d530108ffb27eaaae5c5919106b8736233abeae07"
+  },
+  "rank09-full-lean.log": {
+    "last_line": "rank 9 full-cached: { rows := 101444, boxes := 531542, donors := 1519423, leaves := 316493, splits := 215049 }",
+    "sha256": "d52aa18a44fbfecda2794db814b2c18e4374b1b1ba3d95061426dd48438e59a0"
+  },
+  "rank10-full-lean.log": {
+    "last_line": "rank 10 full-cached: { rows := 44260, boxes := 194130, donors := 542083, leaves := 119195, splits := 74935 }",
+    "sha256": "93c38057e52f6df35c9da4582d9c212129d7486a9d6499d946c730410fa17818"
+  },
+  "rank11-full-lean.log": {
+    "last_line": "rank 11 full-cached: { rows := 22998, boxes := 97966, donors := 270652, leaves := 60482, splits := 37484 }",
+    "sha256": "a486ec802977ca4896c7493d403cbaa031c4d72a1f6a10518481a8ce4535d99d"
+  },
+  "rank12-full-lean.log": {
+    "last_line": "rank 12 full-cached: { rows := 11839, boxes := 34977, donors := 104966, leaves := 23408, splits := 11569 }",
+    "sha256": "1d5859b7ab747be64ddcdff6edb59880aa866b699ab1ef14e88820be6dbe6e11"
+  },
+  "rank13-full-lean.log": {
+    "last_line": "rank 13 full-cached: { rows := 4874, boxes := 29710, donors := 84889, leaves := 17292, splits := 12418 }",
+    "sha256": "2b2c46479cf1342251f71ebccddea4e8cde86ecf8187900e43b2e46926b792be"
+  },
+  "rank14-full-lean.log": {
+    "last_line": "rank 14 full-cached: { rows := 2198, boxes := 15646, donors := 45688, leaves := 8922, splits := 6724 }",
+    "sha256": "6394dc371bb718b6d9a99ae4717bf0c9b5253363f4dd8057080420d6c5ca658e"
+  },
+  "rank15-full-lean.log": {
+    "last_line": "rank 15 full-cached: { rows := 997, boxes := 7931, donors := 16870, leaves := 4464, splits := 3467 }",
+    "sha256": "b4158364d99d36dbf6f7aa384c0cf31da712e019d0b66067de2b2171f751bf2e"
+  },
+  "rank16-full-lean.log": {
+    "last_line": "rank 16 full-cached: { rows := 474, boxes := 2388, donors := 7499, leaves := 1431, splits := 957 }",
+    "sha256": "ff54cb3e301108afc67f208b4d3e93c089ff24e33aaad2a70a0f3496ee50a110"
+  },
+  "rank17-full-lean.log": {
+    "last_line": "rank 17 full-cached: { rows := 143, boxes := 257, donors := 1274, leaves := 200, splits := 57 }",
+    "sha256": "c5ce03bd597b1dd6bb1e00ae29784309919f0efabd105e5698e4d0a3ed713c48"
+  },
+  "rank01-lean-at.log": {
+    "last_line": "rank 1 selected-cached: { rows := 128, boxes := 128, donors := 2247, leaves := 128, splits := 0 }",
+    "sha256": "ee88b3286140025d18e10d9ab7d402b200adc41fed0e232607e101b4b894de72"
+  },
+  "rank02-lean-at.log": {
+    "last_line": "rank 2 selected-cached: { rows := 128, boxes := 160, donors := 5480, leaves := 144, splits := 16 }",
+    "sha256": "ff3bd682df066e68e7048d3ee86fc4a907f4600a3959b22ceb5bb97e7174dd0b"
+  },
+  "rank03-lean-at.log": {
+    "last_line": "rank 3 selected-cached: { rows := 128, boxes := 194, donors := 5792, leaves := 161, splits := 33 }",
+    "sha256": "e1fd712047a4d13965c1c141ef1146dd064240ecb5159ff730d086c4295dec8b"
+  },
+  "rank05-lean-at.log": {
+    "last_line": "rank 5 selected-cached: { rows := 96, boxes := 960, donors := 3598, leaves := 528, splits := 432 }",
+    "sha256": "41d8f14a268343e1709f97f620818205ed264ebf71f4f24c8b62cf3c91cf320e"
+  },
+  "rank10-lean-at.log": {
+    "last_line": "rank 10 selected-cached: { rows := 32, boxes := 218, donors := 881, leaves := 125, splits := 93 }",
+    "sha256": "cb3b376ec0e0c38437eab7f0b2d6459f96554779284dce35a72c883a539fbe57"
+  },
+  "rank15-lean-at.log": {
+    "last_line": "rank 15 selected-cached: { rows := 16, boxes := 16, donors := 97, leaves := 16, splits := 0 }",
+    "sha256": "1e1ed37e143df4f31e48470d1349f246d52695b82d717d19ae00a57760f94342"
+  },
+  "rank18-lean-at.log": {
+    "last_line": "rank 18 full-cached: { rows := 26, boxes := 52, donors := 259, leaves := 39, splits := 13 }",
+    "sha256": "858d3e8a02a032f3bfe941650c739f76a0acd4826278bd6f536b605a5cd31ada"
+  },
+  "rank19-lean-at.log": {
+    "last_line": "rank 19 full-cached: { rows := 6, boxes := 6, donors := 8, leaves := 6, splits := 0 }",
+    "sha256": "0e8961b5f58e68553a9b5b612de40d7588374dff83277d563229b80760636659"
+  },
+  "rank04-sample-lean.log": {
+    "last_line": "rank 4 selected-cached: { rows := 128, boxes := 400, donors := 4006, leaves := 264, splits := 136 }",
+    "sha256": "445366fb880fcc6ebe61c1f6c78430e4c8806a888ddd6a2893504a71b317396a"
+  },
+  "rank06-sample-lean.log": {
+    "last_line": "rank 6 selected-cached: { rows := 128, boxes := 868, donors := 3127, leaves := 498, splits := 370 }",
+    "sha256": "5de7aff80bc6c11dda0ea061e91ab4bf11681f8699f8f5e5f6703c741babdcb4"
+  },
+  "rank07-sample-lean.log": {
+    "last_line": "rank 7 selected-cached: { rows := 128, boxes := 588, donors := 1984, leaves := 358, splits := 230 }",
+    "sha256": "ba4fdcaad8e22d312a12c211dc6a45287bc18e927e4dd7fe18ebca6a57ea6667"
+  },
+  "rank08-sample-lean.log": {
+    "last_line": "rank 8 selected-cached: { rows := 128, boxes := 1180, donors := 3307, leaves := 654, splits := 526 }",
+    "sha256": "0742974e76e4d2604a9bda444443dbd1cd4ba6fcdf97d067256f9d24608c7f5e"
+  }
+}

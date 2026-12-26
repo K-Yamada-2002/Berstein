@@ -1,0 +1,14 @@
+rank grid: 5945479 first records, 194286030 distinct atoms
+missing-child negative control rejected
+local receipt 1 accepted; 1 local roots
+local receipt 2 accepted; 2 local roots
+local receipt 3 accepted; 3 local roots
+[intermediate progress lines omitted; complete-log SHA256 below]
+rank grid: 5945479 first records, 194286030 distinct atoms
+missing-child negative control rejected
+every 164 successful arrival-subbox protection and 706 child jobs accepted; local { rows := 164, boxes := 358, donors := 3632, leaves := 261, splits := 97 }, child { rows := 706, boxes := 25952, donors := 87496, leaves := 13329, splits := 12623 }; not the full inverse cover
+local receipt 626 accepted; 163 local roots
+local receipt 692 accepted; 164 local roots
+every 164 successful arrival-subbox protection and 706 child jobs accepted; local { rows := 164, boxes := 358, donors := 3632, leaves := 261, splits := 97 }, child { rows := 706, boxes := 25952, donors := 87496, leaves := 13329, splits := 12623 }; not the full inverse cover
+
+complete-log SHA256 63ea82c129be32305149e63d530108ffb27eaaae5c5919106b8736233abeae07

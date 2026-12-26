@@ -836,3 +836,38 @@ The December 23 simultaneous monitored-period strategy needs the rank-dependent 
   (71,423,449 atoms); the 13 exact ID partitions also passed the
   separate check. The newer four-word #127 repair has not been
   formalized here.
+
+## 2026-12-26: Branch-19 Lean verification (draft)
+
+Preserve the independent ordinary and rank-13 replays. This pass targets
+the later #127/#138 numerical method without conflating it with the
+previous certificate. The formal checker now models the actual branching
+monitor, two-arm costs and per-atom first rank; validates all 19 rank
+partitions and residual complements; recreates all 106,093 necessary
+marked flags from exact geometry and the active run bound; and handles
+the 65 unconditional deletions separately. The four state-aware words
+imply six literal bans via the chart synchronizers, which makes a
+radius-35 finite guard and a direct one-digit pad (1 or 3, then 72 threes)
+possible. Finite chunk chains establish the strict active-run rank
+bound, including zero-digit restrictions. The chosen physical path,
+not a newly selected duplicate path, is used in the classical L/M
+realization theorem.
+
+The long-donor checker permits at most 8 digits per arm and up to 16
+combined; when the total exceeds 8, every internally starting terminal
+active suffix has length at most two. Recursive protection checks
+simultaneous duties and no newly fired flags, and requires a checked
+child at strictly lower rank when carrying a duty. Rank discharge
+requires an actually active word. The local-arrival repair is tested
+via exact strict exterior endpoint comparisons (height, ratio and
+shape), independently of its integer binary searches. This preserves
+closed boundary points under physical-axis exchange and reflection.
+
+Actual native receipt scope: all ranks 9–19 first trees, selected samples
+of earlier ranks, all 4,487 whole-atom protected roots of the first
+three phases, the 692 final-phase arrival exterior-cut receipts and
+all 164 successful final-phase subbox protections. These are separate
+from completeness of the full inverse-parent cover and ranks 1–8.
+The new numerical interval is **not** claimed Lean-verified. All
+sources and reproducible evidence are in
+[branch19-2026-12-26](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/branch19-2026-12-26/README.md).

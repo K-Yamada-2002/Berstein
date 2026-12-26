@@ -1,0 +1,6 @@
+pack parsed 3763861 records through rank 4; atoms 187068060
+parsed rank 1, earned atoms 92162460, rows 869006
+parsed rank 2, earned atoms 55431672, rows 1008218
+parsed rank 3, earned atoms 27824480, rows 957470
+parsed rank 4, earned atoms 11649448, rows 929167
+rank 4 selected-cached: { rows := 128, boxes := 400, donors := 4006, leaves := 264, splits := 136 }

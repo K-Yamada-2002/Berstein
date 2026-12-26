@@ -1,0 +1,135 @@
+[
+  {
+    "level": 1,
+    "first_atoms": 92162460,
+    "first_rows": 869006,
+    "remaining_atoms": 102123570,
+    "remaining_rows": 1072640
+  },
+  {
+    "level": 2,
+    "first_atoms": 55431672,
+    "first_rows": 1008218,
+    "remaining_atoms": 46691898,
+    "remaining_rows": 1071135
+  },
+  {
+    "level": 3,
+    "first_atoms": 27824480,
+    "first_rows": 957470,
+    "remaining_atoms": 18867418,
+    "remaining_rows": 1056442
+  },
+  {
+    "level": 4,
+    "first_atoms": 11649448,
+    "first_rows": 929167,
+    "remaining_atoms": 7217970,
+    "remaining_rows": 984271
+  },
+  {
+    "level": 5,
+    "first_atoms": 4524502,
+    "first_rows": 766884,
+    "remaining_atoms": 2693468,
+    "remaining_rows": 845724
+  },
+  {
+    "level": 6,
+    "first_atoms": 1622667,
+    "first_rows": 616495,
+    "remaining_atoms": 1070801,
+    "remaining_rows": 606094
+  },
+  {
+    "level": 7,
+    "first_atoms": 608915,
+    "first_rows": 403643,
+    "remaining_atoms": 461886,
+    "remaining_rows": 342498
+  },
+  {
+    "level": 8,
+    "first_atoms": 254460,
+    "first_rows": 205337,
+    "remaining_atoms": 207426,
+    "remaining_rows": 176433
+  },
+  {
+    "level": 9,
+    "first_atoms": 115072,
+    "first_rows": 101444,
+    "remaining_atoms": 92354,
+    "remaining_rows": 84979
+  },
+  {
+    "level": 10,
+    "first_atoms": 47027,
+    "first_rows": 44260,
+    "remaining_atoms": 45327,
+    "remaining_rows": 42858
+  },
+  {
+    "level": 11,
+    "first_atoms": 23980,
+    "first_rows": 22998,
+    "remaining_atoms": 21347,
+    "remaining_rows": 20420
+  },
+  {
+    "level": 12,
+    "first_atoms": 12429,
+    "first_rows": 11839,
+    "remaining_atoms": 8918,
+    "remaining_rows": 8699
+  },
+  {
+    "level": 13,
+    "first_atoms": 5022,
+    "first_rows": 4874,
+    "remaining_atoms": 3896,
+    "remaining_rows": 3839
+  },
+  {
+    "level": 14,
+    "first_atoms": 2227,
+    "first_rows": 2198,
+    "remaining_atoms": 1669,
+    "remaining_rows": 1644
+  },
+  {
+    "level": 15,
+    "first_atoms": 1013,
+    "first_rows": 997,
+    "remaining_atoms": 656,
+    "remaining_rows": 648
+  },
+  {
+    "level": 16,
+    "first_atoms": 480,
+    "first_rows": 474,
+    "remaining_atoms": 176,
+    "remaining_rows": 175
+  },
+  {
+    "level": 17,
+    "first_atoms": 144,
+    "first_rows": 143,
+    "remaining_atoms": 32,
+    "remaining_rows": 32
+  },
+  {
+    "level": 18,
+    "first_atoms": 26,
+    "first_rows": 26,
+    "remaining_atoms": 6,
+    "remaining_rows": 6
+  },
+  {
+    "level": 19,
+    "first_atoms": 6,
+    "first_rows": 6,
+    "remaining_atoms": 0,
+    "remaining_rows": 0
+  }
+]

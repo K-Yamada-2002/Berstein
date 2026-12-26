@@ -1,0 +1,7 @@
+pack parsed 2834694 records through rank 3; atoms 175418612
+parsed rank 1, earned atoms 92162460, rows 869006
+parsed rank 2, earned atoms 55431672, rows 1008218
+parsed rank 3, earned atoms 27824480, rows 957470
+rank 3 selected-cached: { rows := 128, boxes := 194, donors := 5792, leaves := 161, splits := 33 }
+
+complete-log SHA256 e1fd712047a4d13965c1c141ef1146dd064240ecb5159ff730d086c4295dec8b

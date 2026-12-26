@@ -1,0 +1,4 @@
+all 71 radius-35 cases accepted (bulk + 35 on each side)
+false bulk leaf, missing near guards and malformed trailing tree rejected
+
+complete-log SHA256 72f0040cae566edfc653a5ff3dc88120c85d304328f0dc69e7d3771c63a4cad1

@@ -28,3 +28,19 @@ The interval soundness theorems prove in Lean that if the stated checks accept, 
 The completed connected span now reaches from **4.3118997824499431300111733 to $\alpha$**. The ordinary Hazel replay accepts all 1,478,232 fixed rows, 810 entrances and 33,210 noncentral guards. The older rank-13 extension additionally accepts all 1,398,344 first-band records, 71,423,449 atoms, all move/reach conditions and 69 radius-34 guards. It is not a verification of the later, much larger #127 candidate. See the [rank replay record](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/rank-2026-12-25/README.md).
 
 For citations, pin the relevant theorem and replay record to a commit. This index does not change numerical results, proof sources, certificates, or replay paths.
+
+### Branch-19 / four-word extension (26 December, draft)
+
+The [Branch-19 progress index](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/branch19-2026-12-26/README.md)
+separates the newer #127/#138 numerical certificate from the completed
+rank-13 Lean range. The main conditional analytic theorem is
+`HazelPath35.both_of_path` in its `source/HazelPath35.lean`.
+It requires a genuine corrected physical path avoiding the seventeen
+literal outward bans, and the actual radius-35 guard receipt. The
+active-run/rank, marked flag, long-move and recursive protection
+theorems are indexed in that directory. All 19 input partitions,
+necessary flags, first trees of ranks 9–19 and the stated actual
+local protection/exterior-cut receipts have been checked. The full
+inverse-parent cover and first-band trees of ranks 1–8 are not yet
+complete in Lean. The numerical endpoint and Lean-verified interval
+on this branch remain unchanged.

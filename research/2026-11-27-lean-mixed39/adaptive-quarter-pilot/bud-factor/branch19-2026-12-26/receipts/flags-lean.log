@@ -1,0 +1,11 @@
+all marked-remainder and four-digit opposing geometry checks accepted, 36 marked cuts
+parsed 106093 marked flags, 65 unconditional deletions
+read 1100000 residuals, required 2673
+read 1200000 residuals, required 3574
+read 1400000 residuals, required 8557
+read 1800000 residuals, required 66833
+read 2000000 residuals, required 93379
+read 2100000 residuals, required 101108
+complete residual census: 2134049 records, 173405 width-compatible candidate rows, 220215 atoms, 106093 required flags all present; 0 conservative extra marked flags; 65 unconditional
+
+complete-log SHA256 7f090f3ac2e2a2f6bed82a1e85a26da0bb65986aa9ea83085593b9c85a38eab4

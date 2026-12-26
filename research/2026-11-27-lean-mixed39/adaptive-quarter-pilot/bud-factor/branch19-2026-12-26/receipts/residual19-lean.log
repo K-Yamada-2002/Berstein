@@ -1,0 +1,18 @@
+rank 5: exact complement 845724 residual rows, 2693468 atoms accepted
+rank 6: exact complement 606094 residual rows, 1070801 atoms accepted
+rank 7: exact complement 342498 residual rows, 461886 atoms accepted
+rank 8: exact complement 176433 residual rows, 207426 atoms accepted
+rank 9: exact complement 84979 residual rows, 92354 atoms accepted
+rank 10: exact complement 42858 residual rows, 45327 atoms accepted
+rank 11: exact complement 20420 residual rows, 21347 atoms accepted
+rank 12: exact complement 8699 residual rows, 8918 atoms accepted
+rank 13: exact complement 3839 residual rows, 3896 atoms accepted
+rank 14: exact complement 1644 residual rows, 1669 atoms accepted
+rank 15: exact complement 648 residual rows, 656 atoms accepted
+rank 16: exact complement 175 residual rows, 176 atoms accepted
+rank 17: exact complement 32 residual rows, 32 atoms accepted
+rank 18: exact complement 6 residual rows, 6 atoms accepted
+rank 19: exact complement 0 residual rows, 0 atoms accepted
+all residual complements of levels 5..19 accepted, 2134049 records
+
+complete-log SHA256 c6a7cee5018d4af4092fc9b13a4d735525c5b2799ef01b36a19a11707b56c051

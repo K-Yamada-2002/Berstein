@@ -1,0 +1,8 @@
+all marked-remainder and four-digit opposing geometry checks accepted, 36 marked cuts
+parsed 106092 marked flags, 65 unconditional deletions
+read 1100000 residuals, required 2673
+read 1200000 residuals, required 3574
+read 1400000 residuals, required 8557
+uncaught exception: missing necessary flag: (12601, 35, 1, 3, 17, [1, 1, 2, 1, 3, 1, 1, 2, 3, 1, 3])
+
+complete-log SHA256 fce6a9709412d76eb2cbf7309c6524ae3afd9a676f4388ff3e60e40f899aa70a

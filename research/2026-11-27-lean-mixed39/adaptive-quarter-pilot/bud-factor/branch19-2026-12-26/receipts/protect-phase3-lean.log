@@ -1,0 +1,14 @@
+rank grid: 5945479 first records, 194286030 distinct atoms
+checked 20 trees and 0 rank discharges
+checked 40 trees and 0 rank discharges
+checked 60 trees and 0 rank discharges
+checked 80 trees and 0 rank discharges
+[intermediate progress lines omitted; complete-log SHA256 below]
+rank grid: 5945479 first records, 194286030 distinct atoms
+missing-child negative control rejected at 1286245 2
+accepted 245 requested protected roots; 10194 checked trees, 0 explicit rank discharges (others checked on demand), { rows := 10194, boxes := 408788, donors := 1330952, leaves := 209491, splits := 199297 }; no inverse repair replay
+checked 10160 trees and 0 rank discharges
+checked 10180 trees and 0 rank discharges
+accepted 245 requested protected roots; 10194 checked trees, 0 explicit rank discharges (others checked on demand), { rows := 10194, boxes := 408788, donors := 1330952, leaves := 209491, splits := 199297 }; no inverse repair replay
+
+complete-log SHA256 9376dde7720f54b9cfa36a07ef7070424694b73fbff3a025dc9547046fb06b58
