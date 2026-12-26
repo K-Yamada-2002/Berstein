@@ -107,3 +107,14 @@ suffix erasure and nonmonotone widths. The latter uses a sum-minimum
 invariant and nonrepeating paths. A returning region for cp35 remains
 unproved; no equivalence to (H) beyond reviewed statements is assumed.
 [Precise proofs, audits and independent Farey sweep](2026-12-26-projective-returns/README.md).
+
+## Mixed short-language arms (conditional, 2026-12-26)
+
+Use the original eleven Hazel bans plus `3211` on one arm and
+plus `21123,31123` on the other. Both orderings independently have
+noncentral cap strictly below 4.311667686668, with a separate check
+for the fixed central entry. The mixed tagged chart preserves
+the two languages under successors and width-order swaps. Atoms 76--83
+in the central row yield exact conditional bands below the current
+certified interval; actual closed coverage remains unproved.
+[Exact generator, independent literal-DFA proof and audit](../../research/2026-12-26-mixed-short-guards/README.md).
