@@ -1,0 +1,26 @@
+[
+  {
+    "cap": "411/100",
+    "denominator": 19,
+    "excluded_open_intervals": 121,
+    "surviving_intervals": 38,
+    "tested_pairs": 1444,
+    "success": true
+  },
+  {
+    "cap": "42361/10000",
+    "denominator": 217,
+    "excluded_open_intervals": 14395,
+    "surviving_intervals": 966,
+    "tested_pairs": 933156,
+    "success": true
+  },
+  {
+    "cap": "1027/250",
+    "denominator": 18,
+    "excluded_open_intervals": 103,
+    "surviving_intervals": 33,
+    "tested_pairs": 1518,
+    "success": true
+  }
+]

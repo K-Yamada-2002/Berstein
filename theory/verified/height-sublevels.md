@@ -51,3 +51,18 @@ verified finite outer SFT supplies the bounds. This is not a periodic
 approximation *at exact threshold 4.3*.
 
 [4.3 proof, two exact graph implementations and ban audit](../../research/2026-12-25-return-430/README.md).
+
+
+## All-path right-gap semidecision (2026-12-26)
+
+For a rational $4<t<4.4$, an exact algorithm halts iff $(t,t+\delta)$
+is disjoint from the classical Markov spectrum for some positive $\delta$.
+It prunes only states without bi-infinite paths, retaining transitions
+between different recurrent components. The global graph maximum is
+itself a Markov value, so a true right-hand gap forces a uniformly
+bounded new strike length at each nonhalting iteration. At a halt the
+forbidden-word shift is exactly the sublevel $X_t$. This is a
+semidecision, not a membership or interval decision algorithm.
+[Analytical proof, executable and separate rational cap verification](2026-12-26-all-path-gap-sieve/README.md).
+The samples test already-known gaps; the executable conservatively
+reports unresolved arithmetic at equality, and no new gap is claimed.

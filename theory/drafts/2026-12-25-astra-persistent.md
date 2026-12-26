@@ -60,3 +60,15 @@ No claim in this list is promoted to the accepted theorem index merely
 because the source PR is public or a finite diagnostic passed. Once
 independently reviewed, it can be moved to the relevant subject page,
 with the analytic proof and computational dependencies explicitly linked.
+
+
+### Narrow verified portions, 26 December
+
+Three portions have been independently separated from the larger claims:
+[finite projective interpolation and suffix-rewrite sufficiency](../verified/2026-12-26-projective-returns/README.md)
+from #129, with an additional independent rational Farey sweep of #128's
+limited exclusions; and an [all-path Markov right-gap semidecision](../verified/2026-12-26-all-path-gap-sieve/README.md)
+proven independently of #131's component and pressure assumptions. The
+full PRs remain in review, especially the dependent uniform estimates
+and the unverified profile. No new interval or gap is established by
+these checks.

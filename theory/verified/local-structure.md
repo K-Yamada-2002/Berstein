@@ -84,3 +84,26 @@ where $B_*=(8311159988035657-339714260\sqrt{10})/1927537420105401$.
 The [equality-case corollary](../../research/2026-12-25-digit-four-guard/endpoint-corollary.md)
 uses increasingly long splices, not a fixed strictly lower background
 margin. This is not optimality of the left endpoint.
+
+
+## Finite defects, returns and local uniformity (analytical, 2026-12-26)
+
+For a continuous height on a finite full shift, a maximizing sequence
+with both remote literal tails admitted by a common transitive background
+of maximum at most the realized value admits a return construction. No
+strict positive margin and no uniformly bounded bridge length is needed.
+The separate Baire argument shows that pointwise strict finite-defect
+witnesses throughout an interval yield uniform central-word, remote
+height and escape-width data on a subinterval of every open subinterval.
+Neither statement establishes the pointwise hypothesis or any new interval.
+[Statements and proof](finite-defects-and-returns.md).
+
+## Projective interpolation and suffix rewrites (2026-12-26)
+
+The independently reviewed parts of PR #129 give a finite
+near-identity projective interpolation theorem via alternating four-point
+cross ratios, and a conditional stable-band criterion allowing bounded
+suffix erasure and nonmonotone widths. The latter uses a sum-minimum
+invariant and nonrepeating paths. A returning region for cp35 remains
+unproved; no equivalence to (H) beyond reviewed statements is assumed.
+[Precise proofs, audits and independent Farey sweep](2026-12-26-projective-returns/README.md).

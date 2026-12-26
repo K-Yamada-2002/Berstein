@@ -946,3 +946,25 @@ a closed table or a general performance claim.
   discovery pass even on a substantially unclosed frontier. Full
   aggregate receipts and compact runnable sample in the preceding
   method note.
+
+
+## 2026-12-26: all-path gap semidecision and abstract return criteria
+
+- **Change:** in the gap sieve retain every viable bi-infinite edge,
+  not just the all-2 recurrent component; use an exact global maximum
+  and finite outward strike. **Why:** that maximum is itself a Markov
+  value, so a genuine right-hand gap gives a uniform strike length
+  and forces termination. **Scope:** rational thresholds $4<t<4.4$;
+  the executable samples are independently cap-checked, but equality
+  in the complete mathematical algorithm needs algebraic comparison.
+  No new gap. [Proof and replay](../theory/verified/2026-12-26-all-path-gap-sieve/README.md).
+- **Change:** separate the finite interpolation and suffix-erasure
+  conditions of PR #129 from its broader unverified stack, and use
+  a common transitive background to permit unbounded bridge lengths
+  without requiring a strict height margin. **Why:** the former can
+  protect both cylinders by a lower-sum invariant rather than a word
+  length monotonicity rule; the latter preserves a limsup under
+  uniform continuity. **Scope:** conditional creation/return criteria,
+  not a verified returning cell or new interval.
+  [Reviewed interpolation/rewrites](../theory/verified/2026-12-26-projective-returns/README.md),
+  [finite-defect/return and Baire proof](../theory/verified/finite-defects-and-returns.md).
