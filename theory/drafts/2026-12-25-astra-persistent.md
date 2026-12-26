@@ -94,3 +94,12 @@ at 4.1 using an explicit four-pair binary return code. It removes the
 special-cut pressure comparison from the lower-bound argument, but
 the full-dimensional supplied markers and sharp near-height fiber
 regularity needed for the exact #130 exponent remain open in this audit.
+
+The sharp two-sided exponent of #130 at $q=4.1$ has subsequently been
+[established by a different proof](../verified/sharp-pressure-410.md):
+the full exact marked fiber and its Ahlfors regularity, uniform guard
+for all mixed seams, near-height proximity, and finite binary exits
+give the full-dimensional readable marker supply. Exact independent
+graph and pressure checks accompany this reconstruction. The more
+demanding short-window condition and the dependent #132--134
+statements are still separate review obligations.

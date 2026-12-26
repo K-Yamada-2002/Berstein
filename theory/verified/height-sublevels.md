@@ -93,3 +93,24 @@ has algebraic degree at most four; if a witness attains its maximum twice,
 at most two. [Independent finite-marker proof](right-end-finite-markers.md).
 These are restrictions on endpoints of *genuine* gaps, not an exclusion
 near an unproved candidate or a classification of accumulating gaps.
+
+## All-component Lagrange right-gap semidecision and graph compression
+
+For rational $4<t<4.4$ the analogous exact Lagrange procedure takes the
+maximum **only over every edge internal to a cyclic SCC**, not over
+inter-component paths and not just the all-2 component. That recurrent
+maximum is attained as a Lagrange limsup by joining longer centered
+segments within the component. A one-sided path eventually stays in
+one component. Thus the same strict strike argument proves a right-gap
+semidecision for classical $L$. The corresponding continuous-height
+argument on a finite full shift is an exact-oracle criterion, not an
+unconditional computability assertion.
+
+[Proof, independently checked deterministic quotient and compact replay](2026-12-26-recurrent-gap-sieve/README.md).
+The quotient preserves all labeled bilateral paths; the recurrent and
+all-path caps can differ, as the independently checked fixture shows.
+Fresh searches did not find a global gap.
+[Three exact periodic common-spectrum points](../../research/2026-12-26-periodic-points/README.md)
+include a point within $2.3\cdot 10^{-10}$ of the lower endpoint of an
+earlier fixed-entrance local hole, with all cyclic heights checked by two
+independent arithmetic routes.

@@ -140,3 +140,23 @@ $r>0$, both increments at $q=4.1$ at least $c r^{2d(q)-0.14}$.
 Thus $d$ is strictly varying in every sufficiently small two-sided scale
 at 4.1 despite $d'(4.1)=0$. The exact sharper exponent remains conditional
 on full-dimensional readable-marker supply and near-height regularity.
+
+### Sharp two-sided power at 4.1 (independently reconstructed)
+
+Let $q=4.1$ and let $D$ be the marked left-arm equality fiber at $q$.
+With $\delta=\dim_H D\approx0.244493844793795$, the exact order is
+$$d(q+r)-d(q)\asymp d(q)-d(q-r)\asymp r^{2d(q)-\delta}.$$
+The independent exact reconstruction of the full fiber uses 39
+necessary bans, 936 live paired states, all 40,804 mixed-seam checks,
+and a projected 144-state recurrent core. Its Ahlfors regularity,
+near-height proximity and finite binary exits supply full-dimensional
+readable markers in the previous insertion principle.
+[Alternative proof and exact checks](sharp-pressure-410.md).
+This recovers #130's sharp power at 4.1, not its short-window theorem
+or interval inclusion.
+
+[Free safe words at every geometric scale](safe-scale-words.md) are
+a further consequence of the uniform pressure estimate: on a compact
+height subinterval, at scale $h$ one has a freely concatenable family
+of order $h^{-d(t)}$ words, safe under arbitrary ternary exteriors.
+This does not establish a prescribed marked height band.
