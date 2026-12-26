@@ -1,0 +1,55 @@
+{
+  "source": "safe-4.3-r4.json",
+  "minimal_bans_verified": 11,
+  "old_bans": 19,
+  "compact_bans": [
+    "1313",
+    "3131",
+    "21312",
+    "111312",
+    "213111",
+    "1213112",
+    "2113121",
+    "231131213",
+    "312131132",
+    "312131133",
+    "331131213"
+  ],
+  "max_length": 9,
+  "minimum_max_length_proof": {
+    "shorter": 8,
+    "shorter_words": 5795,
+    "strict": {
+      "from": "shorter-envelope",
+      "to": "safe-4.3-r4.json",
+      "included": false,
+      "missing_word": "231131213",
+      "cycle": "111111231131213222222"
+    }
+  },
+  "compact_words": 16924,
+  "equivalence": [
+    {
+      "from": "safe-4.3-r4.json",
+      "to": "compact",
+      "included": true
+    },
+    {
+      "from": "compact",
+      "to": "safe-4.3-r4.json",
+      "included": true
+    }
+  ],
+  "cap": {
+    "upper": "5198198967936780297855395/1208925819614629174706176",
+    "upper_float": 4.299849406470462,
+    "edges3": 5638,
+    "max_edge": [
+      "32313211",
+      "23132113"
+    ],
+    "states": 5795,
+    "max_back": 11,
+    "max_out": 11
+  }
+}

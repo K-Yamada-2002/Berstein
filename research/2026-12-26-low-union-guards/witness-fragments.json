@@ -1,0 +1,69 @@
+[
+  {
+    "target": "cap430/raw-deleted3.jsonl",
+    "fragments": [
+      "cap430/raw-deleted3.jsonl.xz.b64.00"
+    ],
+    "sha256": "48196b12bf44865c18d4906ad83f0f62060e9176df70b39cb63b5cad2eeb7cbd",
+    "bytes": 419371
+  },
+  {
+    "target": "cap430/raw-deleted4.jsonl",
+    "fragments": [
+      "cap430/raw-deleted4.jsonl.xz.b64.00"
+    ],
+    "sha256": "a04b6cbc180d6c9ba5d9018cdc3596644e8088457b2be06c40b459179138f51c",
+    "bytes": 419371
+  },
+  {
+    "target": "cap430/shape-deleted3.jsonl",
+    "fragments": [
+      "cap430/shape-deleted3.jsonl.xz.b64.00"
+    ],
+    "sha256": "ac319c506af293d035e43dfe1a424ffe21cd8d0620f3b6ea039e5ce1810fe913",
+    "bytes": 559123
+  },
+  {
+    "target": "cap430/shape-deleted4.jsonl",
+    "fragments": [
+      "cap430/shape-deleted4.jsonl.xz.b64.00"
+    ],
+    "sha256": "a5ccc8bedb006a6d4ca67fc0d676592d78db12accc1e3bf6ad216678b0a0d8bf",
+    "bytes": 559123
+  },
+  {
+    "target": "cap430-clone/projected-outer3.jsonl",
+    "fragments": [
+      "cap430-clone/projected-outer3.jsonl.xz.b64.00",
+      "cap430-clone/projected-outer3.jsonl.xz.b64.01",
+      "cap430-clone/projected-outer3.jsonl.xz.b64.02"
+    ],
+    "sha256": "7ccd0c1e2beb45dbb1d30feb7e403cbd6fd95016848356c44a2b6708b30660a8",
+    "bytes": 6658470
+  },
+  {
+    "target": "union4300/filtered27.pending.txt",
+    "fragments": [
+      "union4300/filtered27.pending.txt.xz.b64.00",
+      "union4300/filtered27.pending.txt.xz.b64.01"
+    ],
+    "sha256": "87dbf84bc9adb67b1b21e270cf1f554f0aa172e0d11ff9ea103227dca24033b6",
+    "bytes": 904152
+  },
+  {
+    "target": "union4300/pending-outer3.jsonl",
+    "fragments": [
+      "union4300/pending-outer3.jsonl.xz.b64.00"
+    ],
+    "sha256": "9d04586dd679e1ce55e52d6d56709853079ebf736b16e95db6d22df510358a91",
+    "bytes": 413989
+  },
+  {
+    "target": "union4300/pending-outer4.jsonl",
+    "fragments": [
+      "union4300/pending-outer4.jsonl.xz.b64.00"
+    ],
+    "sha256": "a0cece76a48c40199ac5af14078bae3377b14fa3f99044f1a0aac0dcc5f6bc1e",
+    "bytes": 194532
+  }
+]

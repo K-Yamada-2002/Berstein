@@ -1067,3 +1067,57 @@ a closed table or a general performance claim.
   theorem is explicitly required. No explicit numerical exponent,
   contained interval, or local absolute-continuity theorem.
   [Proof and independent exact synchronous graph](../theory/verified/short-window-410.md).
+
+## 2026-12-26 evening: shape-dependent donor keys and alternative local proof core
+
+- **Change:** augment a width-ratio row by one or both denominator-shape
+  cell indices, possibly refining only selected base rows. Carry the
+  exact fractional-linear shape image through every appended chunk;
+  intersect donors over the incident destination cells, swapping them
+  with the normalized axes. **Why:** prove a row on a narrower actual
+  shape domain rather than forcing identical height bands across an
+  entire uniform shape hull. **Scope:** same physical descent and
+  guards, with exact chart/partition/direction binding and independent
+  donor-only replay required; no positive closed interval yet.
+- **Change:** generate a rooted invariant outer support on a fine
+  denominator grid and project it to coarse shape cells. **Why:**
+  root and every legal ordinary or zero-digit move are checked,
+  rather than using unsupported shapes indiscriminately. A separate
+  fixed-parameter finite outer sample can prune candidate atoms that
+  a uniform row cannot cover. No sampled hole is a spectral gap.
+- **Change:** retain alternative local proofs as OR-of-AND blocks;
+  prune the last support of each target only when every alternative
+  is eliminated. **Why:** disjoint greedy selection can discard a
+  different set of sufficient donor obligations. **Scope:** exact
+  finite closure diagnostic, not a substitute for mathematical local
+  proofs. The frozen shape fixture independently accepts 271 local
+  blocks/4,248 atoms but has zero closed core. Exact midpoint
+  exclusion sample, support checks and negative controls are included.
+  [Definitions, portable sources and independent replay](../research/2026-12-26-shape-product/README.md).
+
+## 2026-12-26 evening: actual-language compression, strict union envelopes and source menus
+
+- **Change:** minimize an SFT by its actual live language, then form
+  finite-local envelopes of unions of actual languages (rather than
+  unioning forbidden sets). **Why:** this retains legal continuation
+  diversity without automatically importing the full height range of
+  arbitrary cross-language mixing. **Scope:** exact 11/13 minimal
+  absent words, proved minimal maximum word lengths, and two strict
+  enlarged safe-language envelopes. Exact maxima and literal
+  state/guard checks certified; candidate intervals remain conditional.
+- **Change:** certify finite outer holes at sampled uniform chart
+  parameters and split two implicated zero-restriction states by their
+  actual source context. **Why:** distinguishes a geometric obstruction
+  to uniform row coverage from a mere failure to deepen sufficient
+  search; narrower legitimate shapes recover some local proofs.
+  **Scope:** exact row/clone exclusions and 749 independently accepted
+  local blocks, not unrestricted spectral gaps or closed coverage.
+- **Change:** sharpen the noncentral guard for an arm with an infinite
+  all-2 past by comparing the literal central residual (starting with
+  3) to the all-2 residual after the reversed fixed root; use the
+  first contraction when the initial change is downward.
+  **Why:** reduces the root guard error relative to the crude full
+  cylinder width, admitting shorter physical entries.
+  **Scope:** finite exact language-extension, rational bound, and
+  root-binding audits; no new interval yet.
+  [Complete proofs and reproducible independent checks](../research/2026-12-26-low-union-guards/README.md).
