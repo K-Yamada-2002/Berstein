@@ -14,8 +14,8 @@ are not assertions of literature priority.
 | Theme | Contents |
 | --- | --- |
 | [Rational heights and equality fibers](verified/rational-fibers.md) | Rational CF sums, finite-state algorithms, quadratic witnesses, strict generators, dimensions and proximity of exact spectral witness fibers. |
-| [Height sublevels and symbolic dynamics](verified/height-sublevels.md) | Multiplicity of Perron heights, nonsofic sublevels, finite-memory sandwiches, periodic approximations, return bounds and an all-path gap semidecision. |
-| [Local structure and interval criteria](verified/local-structure.md) | Quantitative neighborhoods, conditional stable-band transfer, finite-defect return criteria, projective interpolation and exact endpoints. |
+| [Height sublevels and symbolic dynamics](verified/height-sublevels.md) | Multiplicity of Perron heights, nonsofic sublevels, finite-memory sandwiches, periodic approximations, return bounds, all-path gap semidecision, endpoint fibers and finite-marker periodicity. |
+| [Local structure and interval criteria](verified/local-structure.md) | Quantitative neighborhoods, conditional stable-band transfer, finite-defect return criteria, projective interpolation, exact endpoints and uniform dimension-increment bounds. |
 
 These pages distinguish:
 
