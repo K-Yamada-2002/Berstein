@@ -1,0 +1,4 @@
+{"pool": "final-pool0.bin", "blocks": 10240, "gain": 139874, "gain_first19": 1303, "gain_first128": 7663, "gain_first512": 28352, "gain_first1024": 49463, "new_union": 0}
+{"pool": "final-pool1.bin", "blocks": 10865, "gain": 148025, "gain_first19": 1170, "gain_first128": 7911, "gain_first512": 27726, "gain_first1024": 51130, "new_union": 0}
+{"pool": "final-pool2.bin", "blocks": 10818, "gain": 146752, "gain_first19": 1145, "gain_first128": 7513, "gain_first512": 27151, "gain_first1024": 49766, "new_union": 0}
+{"missing_before": 1520801, "gain": 434651, "new": 0, "projected_missing": 1086150, "chosen_blocks": 31923, "source_gain": {"final-pool2.bin": 146752, "final-pool1.bin": 148025, "final-pool0.bin": 139874}, "sha256": "d1565a234f7ba92b45c820daf81d6bcb918d51fe0e3697a1ae63679c13f7dac7"}

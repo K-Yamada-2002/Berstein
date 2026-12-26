@@ -1,0 +1,11 @@
+{"pool": "day26-pool0.bin", "blocks": 7788, "gain": 73881, "gain_first128": 3784, "gain_first512": 10476, "new_union": 0}
+{"pool": "day26-pool1.bin", "blocks": 9226, "gain": 82788, "gain_first128": 3902, "gain_first512": 11655, "new_union": 0}
+{"pool": "day26-pool2.bin", "blocks": 9953, "gain": 88162, "gain_first128": 3270, "gain_first512": 11258, "new_union": 0}
+{"pool": "day26-pool3.bin", "blocks": 8356, "gain": 76146, "gain_first128": 3321, "gain_first512": 10761, "new_union": 0}
+{"pool": "day26-pool4.bin", "blocks": 8244, "gain": 78043, "gain_first128": 3794, "gain_first512": 11793, "new_union": 0}
+{"pool": "day26-pool5.bin", "blocks": 9372, "gain": 83379, "gain_first128": 3896, "gain_first512": 11461, "new_union": 0}
+{"pool": "day26-alt1.bin", "blocks": 7049, "gain": 145528, "gain_first128": 21967, "gain_first512": 67404, "new_union": 0}
+{"pool": "day26-alt2.bin", "blocks": 8172, "gain": 159661, "gain_first128": 21967, "gain_first512": 67404, "new_union": 0}
+{"pool": "day26-alt3.bin", "blocks": 7532, "gain": 151265, "gain_first128": 21967, "gain_first512": 67404, "new_union": 0}
+{"pool": "day26-halo2.bin", "blocks": 2244, "gain": 56675, "gain_first128": 19699, "gain_first512": 56675, "new_union": 7499}
+{"missing_before": 1298352, "gain": 482417, "new": 7, "projected_missing": 815942, "chosen_blocks": 53513, "source_gain": {"day26-pool0.bin": 56164, "day26-pool2.bin": 69929, "day26-pool5.bin": 65696, "day26-pool1.bin": 62778, "day26-pool3.bin": 58218, "day26-pool4.bin": 58493, "day26-alt1.bin": 77090, "day26-halo2.bin": 4604, "day26-alt2.bin": 28256, "day26-alt3.bin": 1189}, "sha256": "ab14847ae224d6eba99d1679e5f30a45f9c4b124d31e5e3dafc35601ee670b5e"}

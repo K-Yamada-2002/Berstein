@@ -1,0 +1,7 @@
+{"pool": "day26-second-raw.bin", "blocks": 396, "gain": 1040, "gain_first19": 6, "gain_first128": 67, "gain_first512": 401, "gain_first1024": 780, "new_union": 0}
+{"pool": "day26-second-shape.bin", "blocks": 450, "gain": 1183, "gain_first19": 6, "gain_first128": 72, "gain_first512": 424, "gain_first1024": 806, "new_union": 0}
+{"pool": "day26-second-halo8.bin", "blocks": 56, "gain": 179, "gain_first19": 8, "gain_first128": 12, "gain_first512": 77, "gain_first1024": 179, "new_union": 51}
+{"pool": "day26-second-binhalo.bin", "blocks": 46, "gain": 148, "gain_first19": 0, "gain_first128": 4, "gain_first512": 53, "gain_first1024": 148, "new_union": 41}
+{"pool": "day26-second-tiered.bin", "blocks": 51, "gain": 161, "gain_first19": 10, "gain_first128": 40, "gain_first512": 161, "gain_first1024": 161, "new_union": 45}
+{"pool": "day26-second-fulltiered.bin", "blocks": 109, "gain": 345, "gain_first19": 10, "gain_first128": 36, "gain_first512": 155, "gain_first1024": 345, "new_union": 92}
+{"missing_before": 815942, "gain": 1465, "new": 107, "projected_missing": 814584, "chosen_blocks": 531, "source_gain": {"day26-second-binhalo.bin": 105, "day26-second-raw.bin": 791, "day26-second-fulltiered.bin": 232, "day26-second-shape.bin": 292, "day26-second-halo8.bin": 25, "day26-second-tiered.bin": 20}, "sha256": "3f2012731eb147a4190e2dc2dc079f9bfb3cbf7baa739d2768163c48719544ae"}

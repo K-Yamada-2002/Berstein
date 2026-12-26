@@ -1,0 +1,14 @@
+repair 20332 11597 883655 112167 pops 4096 checks 42850 removed 9516 active atoms 323329 pending 4154 blocks 15388 invalidations 11247 hints 325 pref 0/0 deep 0/0 elapsed 113.981
+repair 36541 22244 1814448 317487 pops 8192 checks 78501 removed 17481 active atoms 534839 pending 7818 blocks 29839 invalidations 22438 hints 680 pref 0/0 deep 0/0 elapsed 231.944
+repair 49465 30353 2428353 441462 pops 12288 checks 109219 removed 24637 active atoms 803450 pending 11075 blocks 41737 invalidations 30654 hints 1009 pref 0/0 deep 0/0 elapsed 338.752
+GC pruned 305 blocks, 5487 atoms; remain 969270 pending 10981 trimmed 488 trimmed atoms 8045
+repair 64883 41365 3461526 663767 pops 16384 checks 144023 removed 32575 active atoms 969270 pending 10981 blocks 56552 invalidations 42398 hints 1354 pref 0/0 deep 0/0 elapsed 467.062
+repair 81644 53111 4548856 842769 pops 20480 checks 182078 removed 41498 active atoms 1168235 pending 16547 blocks 72070 invalidations 54673 hints 1719 pref 0/0 deep 0/0 elapsed 609.341
+repair 94816 61909 5238565 1029995 pops 24576 checks 212510 removed 48355 active atoms 1326648 pending 20974 blocks 84689 invalidations 64017 hints 2045 pref 0/0 deep 0/0 elapsed 713.326
+repair 115167 76219 6528835 1397651 pops 28672 checks 257167 removed 58810 active atoms 1337720 pending 25752 blocks 102745 invalidations 80302 hints 2527 pref 0/0 deep 0/0 elapsed 872.836
+GC pruned 453 blocks, 7377 atoms; remain 1437003 pending 23201 trimmed 1267 trimmed atoms 14072
+repair 128222 85194 7281919 1656174 pops 32768 checks 290880 removed 67386 active atoms 1437003 pending 23201 blocks 115521 invalidations 90478 hints 2985 pref 0/0 deep 0/0 elapsed 992.321
+INVALIDATION_REPAIR attempts 128222 success 85194 saved 7281919 lost 1656174
+GC pruned 0 blocks, 0 atoms; remain 1437003 pending 23201 trimmed 0 trimmed atoms 0
+CHECKPOINT 24285 live blocks
+CAPPED pops 32768 checks 290880 removed 67386 active atoms 1437003 pending 23201 blocks 115521 invalidations 90478 hints 2985 pref 0/0 deep 0/0 elapsed 992.843

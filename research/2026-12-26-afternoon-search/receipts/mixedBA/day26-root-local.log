@@ -1,0 +1,6 @@
+mixedBA preferred-intersection.rows
+{"checked":false,"calls":15,"tested":4799,"offered":499}
+mixedBA preferred-union.rows
+{"checked":true,"calls":1,"tested":2,"offered":1}
+mixedBA rows
+{"checked":true,"calls":1,"tested":2,"offered":1}

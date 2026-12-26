@@ -1,0 +1,6 @@
+HALO 2 new allowed atoms 452639
+rows 128 queries 2917 blocks 642 gain 19699 elapsed 9.08117
+rows 256 queries 8087 blocks 1164 gain 32591 elapsed 58.7415
+rows 384 queries 13056 blocks 1684 gain 44672 elapsed 84.617
+rows 512 queries 17417 blocks 2244 gain 56675 elapsed 104.243
+FINAL rows 512 queries 17417 blocks 2244 gain 56675 donor atoms 380865 seconds 104.243

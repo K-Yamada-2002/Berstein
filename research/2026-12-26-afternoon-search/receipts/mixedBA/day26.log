@@ -1,0 +1,14 @@
+repair 21667 12100 861546 87174 pops 4096 checks 46881 removed 10865 active atoms 343681 pending 4172 blocks 15890 invalidations 11811 hints 330 pref 0/0 deep 0/0 elapsed 124.79
+repair 40130 24167 1866692 169141 pops 8192 checks 87520 removed 20234 active atoms 662325 pending 7718 blocks 31724 invalidations 23503 hints 661 pref 0/0 deep 0/0 elapsed 256.111
+repair 56431 35932 2958393 465839 pops 12288 checks 124423 removed 28778 active atoms 752911 pending 12214 blocks 47294 invalidations 36642 hints 1087 pref 0/0 deep 0/0 elapsed 398.468
+GC pruned 431 blocks, 11234 atoms; remain 949852 pending 12218 trimmed 740 trimmed atoms 8673
+repair 73459 46835 3880893 633506 pops 16384 checks 164907 removed 38870 active atoms 949852 pending 12218 blocks 61881 invalidations 47887 hints 1498 pref 0/0 deep 0/0 elapsed 517.206
+repair 88309 58281 5087313 857307 pops 20480 checks 198113 removed 46258 active atoms 1099455 pending 17447 blocks 77165 invalidations 60588 hints 1935 pref 0/0 deep 0/0 elapsed 655.463
+repair 98731 66527 5924535 1030001 pops 24576 checks 223381 removed 51846 active atoms 1293558 pending 21772 blocks 89294 invalidations 69692 hints 2253 pref 0/0 deep 0/0 elapsed 771.99
+repair 113397 76107 6670962 1111027 pops 28672 checks 257105 removed 59605 active atoms 1591506 pending 25270 blocks 102692 invalidations 78819 hints 2587 pref 0/0 deep 0/0 elapsed 900.56
+GC pruned 324 blocks, 5486 atoms; remain 1629573 pending 22453 trimmed 1202 trimmed atoms 13097
+repair 126811 86444 7603948 1386523 pops 32768 checks 287575 removed 66347 active atoms 1629573 pending 22453 blocks 116863 invalidations 90790 hints 2939 pref 0/0 deep 0/0 elapsed 1009.28
+INVALIDATION_REPAIR attempts 126811 success 86444 saved 7603948 lost 1386523
+GC pruned 0 blocks, 0 atoms; remain 1629573 pending 22453 trimmed 0 trimmed atoms 0
+CHECKPOINT 25318 live blocks
+CAPPED pops 32768 checks 287575 removed 66347 active atoms 1629573 pending 22453 blocks 116863 invalidations 90790 hints 2939 pref 0/0 deep 0/0 elapsed 1009.96

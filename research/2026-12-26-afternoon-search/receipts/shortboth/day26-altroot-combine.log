@@ -1,0 +1,2 @@
+{"pool": "day26-altroot-pool.bin", "blocks": 8917, "gain": 91378, "gain_first128": 11497, "gain_first512": 39750, "new_union": 0}
+{"missing_before": 2956341, "gain": 91378, "new": 0, "projected_missing": 2864963, "chosen_blocks": 8917, "source_gain": {"day26-altroot-pool.bin": 91378}, "sha256": "90d8dd73713a1da0d7955b02421050fbe0e9b7323a7124b50ae1e87ddb0b2c22"}

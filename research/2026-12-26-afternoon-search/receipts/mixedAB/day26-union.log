@@ -1,0 +1,4 @@
+INVALIDATION_REPAIR attempts 6435 success 4319 saved 151151 lost 4187
+GC pruned 86 blocks, 574 atoms; remain 33853 pending 9573 trimmed 164 trimmed atoms 1360
+CHECKPOINT 1139 live blocks
+CAPPED pops 536 checks 13939 removed 3514 active atoms 33853 pending 9573 blocks 4825 invalidations 3600 hints 956 pref 0/0 deep 0/0 elapsed 486.46

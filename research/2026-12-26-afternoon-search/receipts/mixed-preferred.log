@@ -1,0 +1,5 @@
+{"a_atoms": 1922268, "b_atoms": 1518578, "union": 3311863, "intersection": 128983, "intersection_rows": 2585, "union_rows": 51007}
+mixedAB union rows 102014 atoms 6623726
+mixedAB intersection rows 5170 atoms 257966
+mixedBA union rows 102014 atoms 6623726
+mixedBA intersection rows 5170 atoms 257966

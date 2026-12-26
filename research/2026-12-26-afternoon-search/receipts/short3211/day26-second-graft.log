@@ -1,0 +1,6 @@
+SEED accepted 111332 invalid 0 wanted 2736745 proved 1920803 missing 815942
+PASS 0 blocks 450 gain 1183 new 0 missing 815942 -> 814759 skipped_cost 81 skipped_deleted 0
+PASS 1 blocks 0 gain 0 new 0 missing 814759 -> 814759 skipped_cost 81 skipped_deleted 0
+PASS 2 blocks 81 gain 282 new 107 missing 814759 -> 814584 skipped_cost 0 skipped_deleted 0
+PASS 3 blocks 0 gain 0 new 0 missing 814584 -> 814584 skipped_cost 0 skipped_deleted 0
+FINAL seed_invalid 0 imported 531 imported_target 1465 imported_new_demands 107 wanted 2736852 proven 1922268 missing 814584 blocks 111863
