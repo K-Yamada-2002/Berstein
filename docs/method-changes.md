@@ -1121,3 +1121,13 @@ a closed table or a general performance claim.
   **Scope:** finite exact language-extension, rational bound, and
   root-binding audits; no new interval yet.
   [Complete proofs and reproducible independent checks](../research/2026-12-26-low-union-guards/README.md).
+
+- **Change (additional 26 December evening family):** form the symmetric
+  length-eleven envelope of the actual languages of the two short Hazel
+  variants and both reflected languages. **Why:** allows switches
+  between those source histories through common local words, preserving
+  substantially more admissible words without increasing the cap much.
+  **Scope:** 44 bans, 143,210 actual length-eleven words, a verified
+  cap below 4.311667731, and 62 exact conditional physical roots in
+  the 81-state width chart. No closed table.
+  [Independent literal and root audits](../research/2026-12-26-hazel-union-r11/README.md).
