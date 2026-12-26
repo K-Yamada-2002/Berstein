@@ -1050,3 +1050,20 @@ a closed table or a general performance claim.
   **Scope:** three periodic common-spectrum points only, one less than
   $2.3\cdot10^{-10}$ above a fixed-entrance local-hole endpoint.
   [Words and both exact checkers](../research/2026-12-26-periodic-points/README.md).
+
+## 2026-12-26 evening: short-window pressure near 4.1
+
+- **Change:** synchronize the independently reconstructed exact
+  rational paired-fiber graph by one left digit and three-digit
+  lookahead, then use a non-local-integrability transfer estimate and
+  short logarithmic counts. Reuse the generic grid and readable-marker
+  pressure estimates instead of special cuts or high-position surgery.
+  **Why:** fixes scale matching at prescribed near-height windows and
+  keeps the safe filler contribution separate from exact-fiber returns.
+  **Scope:** local two-sided dimension-increment and near-height
+  paired-cover estimates for width at least $r^{1+\kappa}$, some
+  $\kappa>0$. The lower pair count is realized by periodic witnesses;
+  the upper includes nonmaximal marked sites. The external Naud
+  theorem is explicitly required. No explicit numerical exponent,
+  contained interval, or local absolute-continuity theorem.
+  [Proof and independent exact synchronous graph](../theory/verified/short-window-410.md).

@@ -103,3 +103,13 @@ give the full-dimensional readable marker supply. Exact independent
 graph and pressure checks accompany this reconstruction. The more
 demanding short-window condition and the dependent #132--134
 statements are still separate review obligations.
+
+The #130 short-window statement has also been independently reconstructed
+using a synchronous three-digit-lookahead Markov map, Naud's spectral
+estimate, parity-filtered short-log-window counts, and readable
+arbitrary-exterior-safe markers rather than the draft's special cuts.
+[Proof and independently checked synchronous graph](../verified/short-window-410.md).
+This accepts the stated existence of a positive width exponent and the
+two-sided pressure/cover estimates, not the original implementation of
+every cutting lemma, the exact value of the width exponent, or the
+subsequent #132--134 statements.

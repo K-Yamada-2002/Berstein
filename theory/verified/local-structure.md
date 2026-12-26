@@ -160,3 +160,18 @@ a further consequence of the uniform pressure estimate: on a compact
 height subinterval, at scale $h$ one has a freely concatenable family
 of order $h^{-d(t)}$ words, safe under arbitrary ternary exteriors.
 This does not establish a prescribed marked height band.
+
+### Short-window pressure and paired-fiber counts near 4.1
+
+For $r=\max(|a-4.1|,|b-4.1|)$ and $w=b-a\ge r^{1+\kappa}$, some
+$\kappa>0$, the independently reconstructed synchronous graph and
+Naud's transfer-operator theorem give uniformly
+$$d(b)-d(a)\asymp w r^{2d(4.1)-\delta-1}.$$
+The radius-$w$ cover number of actual near-height marked pairs is
+bounded above by $Cr^{-\delta}(w/r)^{1-2d(4.1)}$, and periodic
+witnesses with a unique maximum in the period realize the matching
+lower count. In particular on these scales there is no empty
+window in either spectrum. [Proof, external input and exact
+synchronous graph check](short-window-410.md).
+The positive width exponent is existential, not numerically bounded;
+smaller gaps and the 4.1 interior question are still unresolved.
