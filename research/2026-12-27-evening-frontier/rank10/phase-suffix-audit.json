@@ -35,25 +35,16 @@
       "accepted": 26,
       "remaining": 96,
       "receipt_sha": "bc1e86e78fb429ed90f387d4f0b801bdaa641573f1c9aaff91f4c203fedc72d3"
-    }
-  ],
-  "unresolved_after_complete_phases": 96,
-  "partial_next_phase": [
-    {
-      "file": "phase6.part0.txt.tmp",
-      "complete_records": 0,
-      "accepted_local_records": 0
     },
     {
-      "file": "phase6.part1.txt",
-      "complete_records": 32,
-      "accepted_local_records": 5
-    },
-    {
-      "file": "phase6.part2.txt",
-      "complete_records": 32,
-      "accepted_local_records": 7
+      "phase": 6,
+      "input_cells": 96,
+      "accepted": 18,
+      "remaining": 78,
+      "receipt_sha": "bcc02dcb3aa7d5ca4826ef088144232e578e54de541d76eb457167fbd004c8d8"
     }
   ],
+  "unresolved_after_complete_phases": 78,
+  "partial_next_phase": [],
   "scope": "exact partition and duty identity; partial shard output not a complete phase"
 }

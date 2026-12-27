@@ -88,3 +88,21 @@ monitor literal context even across an inactive resetting edge and
 bound the new background maximum. This is a proposed broadening of
 the method, not an implemented complete guarded strategy or new
 interval.
+
+## Exact-local prototype (27 December evening)
+
+The concrete formerly troublesome donor cell 120479:31 has rank 11
+and mixed duty 11312112312 on arm 1. It has ten active digits and
+one nonactive final digit, so the former rule using total suffix
+length would wrongly discard it by 11 >= 11. The new prototype
+checks the actual initial active length instead, extends the
+cache key and propagates a bounded nonprogress clock. With the
+full preparatory 438,572-mark mixed candidate input, S16 / depth8 /
+cutoff2 / countdown8, it **accepted the entire marked atom's local
+protection** (361,353 memoized subproblems, 290,026 positive; root
+not a vacuous rank drop). This is conditional on the actual
+complete mixed flag census and the rest of the corrected strategy.
+The prototype is not an independent full-verifier acceptance, nor
+does it prove any new spectral interval. A separate exact exterior
+arrival-subbox pilot at the previously failed leaf was still
+running at this checkpoint.

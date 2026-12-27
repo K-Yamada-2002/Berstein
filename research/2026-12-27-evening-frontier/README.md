@@ -201,3 +201,48 @@ newline-complete shard prefix (the snapshot helper truncates the
 last incomplete record); old proof-work counters for a resumed
 partial shard are not reconstructed. Exact cell identity and
 acceptance partition must still be checked.
+
+### Evening endpoint of the completed work
+
+The suffix row subset completed phase 6 (18 further cells, 78 still
+unresolved). The prefix phase 6 is still incomplete. Relative to
+the completed phase receipts only, 409 distinct cells/505 flags
+still require repair, including 265 cells with just the second
+state17 shortened word. This is a local proof bottleneck, not a
+claim that the underlying spectrum has a gap.
+
+A new literal-duty/countdown prototype actually accepted local
+protection for the entire previously problematic donor atom
+120479:31 with the mixed suffix 11312112312. The old full-suffix
+rank test would have discarded this obligation incorrectly, so the
+new code uses its **active-prefix** length and a finite nonprogress
+allowance. This is a meaningful local check under the new candidate,
+but needs independent full proof audit and global closure.
+[Scope and source](guard/mixed-duty.md).
+
+Round 5 completed all 339,989 targeted R13 rechecks with atom-labelled
+captures: 80,386 fully retained, 259,603 trimmed, 1,147,010 atoms
+removed, 1,815,354 queries; exact completed/unfinished partition,
+21,367,111 captured atom spans. 849.1 seconds measured. The frozen
+round-4 continuation archive is hash-bound separately, SHA-256
+9d85b81d81d7e1a90370c4c77f48e6eb62b4dec44a8ed66cef4d0e6465f347be.
+The global closed table has not been found. The interval ledger and
+figures remain unchanged.
+
+The completed round-5 narrowing has 470,210,373 retained atoms and
+the same conditional root band. A full exact mixed-cache invalidation
+scan then selected 27,138,075 atom demands in 302,729 rows, versus
+53,940,634 atoms under whole-row invalidation (26,802,559 fewer).
+These are concrete next-recheck obligations, not completed local
+or global coverage. The next selective recheck and independent
+global closure still remain. This identifies a substantial useful
+reduction in the proof workload rather than a new spectral result.
+
+Run timing: 27 December 22:01 JST fresh cloud setup, continuing
+research through approximately 23:01 JST (about 60 minutes of active
+research and concurrent exact computation; no artificial wait).
+The long prefix phase-6 and mixed local-arrival runs did not have
+complete receipts at the final checkpoint and must not be counted
+as accepted. The complete suffix phase-6 and mixed whole-atom
+prototype are saved. Main's separate verified structural PR #151
+was merged; numerical registry, figure, and pinned upstream are unchanged.

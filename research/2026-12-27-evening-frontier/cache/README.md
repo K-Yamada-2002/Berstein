@@ -131,3 +131,28 @@ donor span invalidates one parent atom instead of all three;
 exact conservative conversion yields the same whole-row invalidation
 as before. This is a restart/selection tool, not an independent
 interval verifier.
+
+### Full actual mixed-cache selection after round 5
+
+Round 5 completed all 339,989 selected rows, 259,603 trimmed,
+1,147,010 atoms deleted, 21,367,111 parent-labelled donor spans
+captured. Exact partition audit has no unfinished rows. The
+candidate now retains 470,210,373 atoms; still all 187 conditional
+root atoms, with independently verified physical projection.
+The full mixed-cache scan over all 2,627,968 rows and 197,256,362
+captured spans has no unrecorded rows. In the 339,989 rows with fine
+parent-atom captures, 38,687,625 atoms would be rechecked by the
+coarser whole-row rule; the actual narrower mask invalidates only
+11,885,066 of them, sparing 26,802,559 (69.3%). The older whole-row
+captures add 15,253,009 target atoms. Total next targeted atoms:
+27,138,075 across 302,729 rows, instead of 53,940,634 under whole-row
+invalidation, a 49.7% reduction of next demands. This is the actual
+exact dependency invalidation scan, not a matched runtime speedup
+or a completed global selective recheck. The follow-up must prove
+these demands, preserve unaffected subband dependency records,
+and finish with a fresh independent all-row closure and physical
+root/height argument.
+
+Restart round5 mask and exact selected atom targets:
+SHA-256 f4b03f209f6cfb73d5e15af9cd7b4f90937a2048035705c7599114c49cae8743
+for the archive; individual file hashes in r6-manifest.sha256.
