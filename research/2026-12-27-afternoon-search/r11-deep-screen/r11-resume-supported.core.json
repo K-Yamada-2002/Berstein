@@ -1,0 +1,1 @@
+{"file": "r11-resume-supported.bin", "blocks": 42157, "grid": 128, "shape_product": 1, "shape": 16, "depth": 8, "proved_atoms": 592419, "wanted_atoms": 2734770, "missing_atoms": 2142351, "projected_proved": 592419, "projected_wanted": 2734770, "initial_bad": 32573, "core_atoms": 0, "core_blocks": 0, "root_in_core": false}

@@ -1,0 +1,1 @@
+{"file": "bridge-order2.bin", "blocks": 8700, "grid": 128, "shape_product": 1, "shape": 16, "depth": 6, "proved_atoms": 120910, "wanted_atoms": 428306, "missing_atoms": 307396, "projected_proved": 120910, "projected_wanted": 428306, "initial_bad": 7331, "core_atoms": 0, "core_blocks": 0, "root_in_core": false}

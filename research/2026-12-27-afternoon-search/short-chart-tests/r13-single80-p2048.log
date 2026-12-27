@@ -1,0 +1,20 @@
+pops 128 checks 187 deletes 6 invalid 6 active 2837 pending 279 elapsed 1.05166
+pops 256 checks 752 deletes 88 invalid 60 active 5802 pending 496 elapsed 3.30373
+pops 384 checks 1122 deletes 129 invalid 99 active 8793 pending 854 elapsed 5.85104
+pops 512 checks 1650 deletes 173 invalid 140 active 12056 pending 1103 elapsed 8.41886
+pops 640 checks 2157 deletes 223 invalid 186 active 16146 pending 1366 elapsed 11.4135
+pops 768 checks 2653 deletes 267 invalid 234 active 19619 pending 1572 elapsed 14.132
+pops 896 checks 3097 deletes 303 invalid 278 active 22210 pending 1998 elapsed 19.5222
+pops 1024 checks 3510 deletes 342 invalid 309 active 25529 pending 2197 elapsed 21.2458
+GC pruned 1818 proved 4745 wanted_rows 547 pending_rows 375 missing 7016
+pops 1152 checks 3956 deletes 384 invalid 341 active 7381 pending 755 elapsed 24.2568
+pops 1280 checks 4321 deletes 418 invalid 368 active 9983 pending 1079 elapsed 25.1242
+pops 1408 checks 4690 deletes 460 invalid 405 active 12190 pending 1434 elapsed 25.8259
+pops 1536 checks 5164 deletes 510 invalid 452 active 14767 pending 1780 elapsed 27.655
+pops 1664 checks 5624 deletes 558 invalid 500 active 17627 pending 2027 elapsed 28.3092
+pops 1792 checks 6015 deletes 594 invalid 532 active 21120 pending 2238 elapsed 28.6408
+pops 1920 checks 6436 deletes 634 invalid 571 active 24227 pending 2500 elapsed 29.9573
+pops 2048 checks 6967 deletes 684 invalid 617 active 26679 pending 2744 elapsed 30.2229
+GC pruned 1183 proved 16665 wanted_rows 1622 pending_rows 1189 missing 28637
+GC pruned 0 proved 16665 wanted_rows 1622 pending_rows 1189 missing 28637
+FINAL pops 2048 checks 6967 deletes 684 invalidations 617 proved 16665 pending 1189 root_deleted 0 midpoint_rows 10124 midpoint_lost 141410 seconds 30.2372

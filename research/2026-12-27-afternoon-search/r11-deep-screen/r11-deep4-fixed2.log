@@ -1,0 +1,21 @@
+seed blocks 22635 missing 406639 rows 15647
+rows 128 checks 6220 gain 1963 elapsed 28.169
+rows 256 checks 11847 gain 3580 elapsed 61.2029
+rows 384 checks 17110 gain 5753 elapsed 85.5887
+rows 512 checks 22511 gain 8352 elapsed 109.924
+rows 640 checks 28207 gain 10614 elapsed 136.105
+rows 768 checks 33371 gain 12811 elapsed 158.277
+rows 896 checks 38343 gain 15217 elapsed 177.679
+rows 1024 checks 43364 gain 17592 elapsed 199.657
+rows 1152 checks 48162 gain 19630 elapsed 219.118
+rows 1280 checks 52307 gain 21735 elapsed 239.551
+rows 1408 checks 56421 gain 24230 elapsed 263.216
+rows 1536 checks 60769 gain 26289 elapsed 290.247
+rows 1664 checks 65132 gain 28774 elapsed 336.052
+rows 1792 checks 68962 gain 31038 elapsed 370.192
+rows 1920 checks 72837 gain 33358 elapsed 403.494
+rows 2048 checks 76674 gain 35900 elapsed 424.641
+rows 2176 checks 80813 gain 37912 elapsed 440.26
+rows 2304 checks 84287 gain 40007 elapsed 453.446
+rows 2432 checks 87931 gain 42443 elapsed 469.591
+FINAL rows 2487 checks 89224 blocks 6383 gain 43177 donors 6329146 seconds 480.002

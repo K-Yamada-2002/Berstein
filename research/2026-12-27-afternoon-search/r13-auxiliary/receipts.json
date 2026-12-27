@@ -1,0 +1,317 @@
+{
+  "audit.json": {
+    "states": 56,
+    "mapped_positive_edges": 135,
+    "mapped_zero_restrictions": 30,
+    "ghost_geometry_digits": 1,
+    "exact_copied_rows": 2627968,
+    "copied_atoms": 475865544,
+    "root_same_hulls": true,
+    "status": "PASS conditional geometry and table copy; no closure claim"
+  },
+  "radius-corrected.json": {
+    "matched": 56,
+    "strong_radius": [
+      55,
+      53,
+      51,
+      49,
+      46,
+      44,
+      42,
+      41,
+      40,
+      31,
+      6,
+      0,
+      0
+    ],
+    "digit_radius": [
+      56,
+      55,
+      53,
+      51,
+      49,
+      46,
+      44,
+      42,
+      41,
+      40,
+      31,
+      6,
+      0
+    ],
+    "root_pair": [
+      16,
+      7
+    ],
+    "root_strong_radii": [
+      9,
+      9
+    ],
+    "root_digit_radii": [
+      10,
+      10
+    ],
+    "safe8": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ],
+    "digit8": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ]
+  },
+  "round1.json": {
+    "rows": 2627968,
+    "changed_rows": 101279,
+    "tested_rows": 101279,
+    "old_atoms": 475865544,
+    "new_atoms": 475150068,
+    "removed": 715476,
+    "sha256": "956135ce0fbc474bc28eca86d6771f91981b6f672454d2012f54698428a5ab23"
+  },
+  "final-risk-overlap.json": {
+    "wanted_rows": 178729,
+    "trim_hit_rows": 8,
+    "trim_hit_wanted_atoms": 8,
+    "trim_hit_proved_atoms": 0,
+    "wanted_bad": [
+      [
+        267740,
+        174
+      ],
+      [
+        268860,
+        160
+      ],
+      [
+        315771,
+        160
+      ],
+      [
+        785019,
+        194
+      ],
+      [
+        1743319,
+        181
+      ],
+      [
+        1921725,
+        35
+      ],
+      [
+        1921726,
+        35
+      ],
+      [
+        2058773,
+        206
+      ]
+    ],
+    "proved_atoms": 1325206,
+    "wanted_atoms": 5352801,
+    "scope": "distinct row count before querying failed-row lookups; hit counts unchanged"
+  },
+  "risk-wanted.trim-overlap.json": {
+    "trim_atoms_all": 801,
+    "trim_atoms_wanted": 9,
+    "trim_atoms_proved": 0,
+    "wanted": [
+      [
+        267740,
+        174
+      ],
+      [
+        268860,
+        160
+      ],
+      [
+        315771,
+        160
+      ],
+      [
+        785019,
+        194
+      ],
+      [
+        1743319,
+        181
+      ],
+      [
+        1921725,
+        35
+      ],
+      [
+        1921726,
+        35
+      ],
+      [
+        2058773,
+        206
+      ],
+      [
+        2431720,
+        79
+      ]
+    ],
+    "proved": []
+  },
+  "risk-wanted.exclusions.summary": {
+    "rows": 9,
+    "tested": 9,
+    "excluded": 3,
+    "comparisons": 1615669,
+    "seconds": 0.274257
+  },
+  "aux-root.bin.core.json": {
+    "file": "aux-root.bin",
+    "blocks": 103804,
+    "grid": 208,
+    "shape_product": 1,
+    "shape": 16,
+    "depth": 8,
+    "proved_atoms": 1325206,
+    "wanted_atoms": 5352801,
+    "missing_atoms": 4027595,
+    "projected_proved": 1325206,
+    "projected_wanted": 5352801,
+    "initial_bad": 91824,
+    "core_atoms": 0,
+    "core_blocks": 0,
+    "root_in_core": false
+  },
+  "independent_actual_root": {
+    "candidate": "R13 aligned actual hull chart",
+    "raw_graph_cap": {
+      "upper": "1303121611172689818277341/302231454903657293676544",
+      "upper_float": 4.311667730243656,
+      "edges3": 48205,
+      "max_edge": [
+        "1131221121",
+        "1312211213"
+      ]
+    },
+    "literal_future_states": 75322,
+    "max_pad_length": 12,
+    "product_pairs": 49573,
+    "ordinary_states_checked": 46,
+    "partial_states_checked": 10,
+    "root_count": 1,
+    "roots": [
+      {
+        "id": 0,
+        "row": 757117,
+        "atom": 104,
+        "pair": [
+          "1122121",
+          "1211122"
+        ],
+        "guard": "4032972876912661212132620192206267220895892767688915875107467243397/935356880230286781491948104206719791153315464337715112809093660672"
+      }
+    ],
+    "physical_gap_count": 0,
+    "gaps": []
+  },
+  "risk-full.log": "FINAL risk_rows 1219290 safe_rows 1408678 tested 1219290 passed 1118011 failed 101279 atoms 220017326 failure_row_atoms 18336931 seconds 283.209",
+  "risk-extra.trim.log": "FINAL risk_rows 0 safe_rows 0 tested 67878 passed 67878 failed 0 atoms 12541529 failure_row_atoms 0 seconds 47.9777",
+  "risk-full.trim.log": "FINAL risk_rows 0 safe_rows 0 tested 101279 passed 0 failed 101279 atoms 18336931 failure_row_atoms 715476 seconds 212.758",
+  "aux-root.audit.err": "checked 103804 passed 103804 atoms 1325206 accepted 1325206 root 757117:104",
+  "full12.audit.err": "checked 1 passed 1 atoms 1 accepted 1 root 757117:104",
+  "hashes": {
+    "chart": "b4f60fddd2d8a1025c641bebc621a8418e8fb5dc806cc6b3cd06e220c0aacc5c",
+    "geometry": "f98d954f2b5405a3beaed58f273a279c3cdd350ea64808b51172cc4e815ed1bf",
+    "rows": "104e8de81cd3af283e519766ce202a7f88b1f4d1065d88f770b0d659386c925d",
+    "rows.round1": "956135ce0fbc474bc28eca86d6771f91981b6f672454d2012f54698428a5ab23",
+    "risk-full.fail": "995213979ac89c903ef23196fa2231a3e532e43467e3da94d5bb22542b8e92c6",
+    "risk-full.trim": "66f4164faa022fe289c7727daaaaf67d64b16f82271b063db22f2e48b3d284d6",
+    "aux-root.bin": "2ce7242c5a569ee255e20372e3b4f1ad255a77373d4fb1e9a4aceb3aac1a827e"
+  },
+  "independent_trim_control": {
+    "row": 38036,
+    "original_failed_atom": 205,
+    "before": "FINAL nonempty 2627968 selected 1 checked 1 passed 0 atoms 197 bad_atoms 1 singleton_queries 197 seconds 0.0022623",
+    "after": "FINAL nonempty 2627968 selected 1 checked 1 passed 1 atoms 196 bad_atoms 0 singleton_queries 0 seconds 0.000408356",
+    "scope": "one-row negative and repaired positive control"
+  },
+  "geometry_negative_control": "Swapping one old ghost digit bit (state40 digit3) to new legal-successor mask is rejected by independent morphism audit",
+  "portable_construction": "chart, geometry and copied rows byte-identical; independent root bound PASS"
+}

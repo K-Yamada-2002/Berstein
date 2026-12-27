@@ -1,0 +1,1 @@
+{"file": "w80-base.bin", "blocks": 8123, "grid": 128, "shape_product": 1, "shape": 16, "depth": 6, "proved_atoms": 130899, "wanted_atoms": 335566, "missing_atoms": 204667, "projected_proved": 130899, "projected_wanted": 335566, "initial_bad": 5961, "core_atoms": 0, "core_blocks": 0, "root_in_core": false}

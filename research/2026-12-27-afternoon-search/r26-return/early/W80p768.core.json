@@ -1,0 +1,1 @@
+{"file": "W80p768.bin", "blocks": 216, "grid": 128, "shape_product": 1, "shape": 16, "depth": 6, "proved_atoms": 3886, "wanted_atoms": 10138, "missing_atoms": 6252, "projected_proved": 3886, "projected_wanted": 10138, "initial_bad": 137, "core_atoms": 0, "core_blocks": 0, "root_in_core": false}

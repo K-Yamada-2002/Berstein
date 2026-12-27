@@ -1,0 +1,1 @@
+{"file": "r13-single80-p2048.bin", "blocks": 1048, "grid": 128, "shape_product": 1, "shape": 16, "depth": 6, "proved_atoms": 16665, "wanted_atoms": 45302, "missing_atoms": 28637, "projected_proved": 16665, "projected_wanted": 45302, "initial_bad": 739, "core_atoms": 0, "core_blocks": 0, "root_in_core": false}

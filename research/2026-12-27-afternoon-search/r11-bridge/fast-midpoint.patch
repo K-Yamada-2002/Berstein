@@ -1,0 +1,27 @@
+--- shape_product.cpp
++++ fast-midpoint.cpp
+@@ -309,10 +309,20 @@
+  vector<Range> U;
+  for(auto a:v){if(U.empty()||a.lo>U.back().hi)U.push_back(a);else U.back().hi=max(U.back().hi,a.hi);}
+  Row out;int n0=0,n1=0;
+- for(auto [l,h]:table[base]){n0+=h-l;for(int z=l;z<h;z++){
+-  Int lo=Int(z)*Q,hi=Int(z+1)*Q;bool good=any_of(U.begin(),U.end(),[&](Range a){return D*a.lo<=lo&&hi<=D*a.hi;});
+-  if(good){if(!out.empty()&&out.back().b==z)out.back().b++;else out.push_back({z,z+1});n1++;}
+- }}
++ for(auto [l,h]:table[base])n0+=h-l;
++ // Exactly equivalent integer run test: [z,z+1] must be contained
++ // in a joined outer band. Thus ceil(D*l/Q)<=z<floor(D*h/Q).
++ Row possible;
++ for(auto v:U) {
++   int l=ceil_q(Wide(D)*v.lo,Q),h=floor_q(Wide(D)*v.hi,Q);
++   if(l<h){if(!possible.empty()&&l<=possible.back().b)possible.back().b=max(h,possible.back().b);else possible.push_back({l,h});}
++ }
++ size_t i0=0,j0=0;
++ while(i0<table[base].size()&&j0<possible.size()){
++  auto a=table[base][i0],b=possible[j0];int l=max(a.a,b.a),h=min(a.b,b.b);
++  if(l<h){if(!out.empty()&&out.back().b==l)out.back().b=h;else out.push_back({l,h});n1+=h-l;}
++  if(a.b<b.b)i0++;else j0++;
++ }
+  midpoint_rows++;midpoint_lost+=n0-n1;
+  return midpoint_cache.emplace(id,move(out)).first->second;
+ }

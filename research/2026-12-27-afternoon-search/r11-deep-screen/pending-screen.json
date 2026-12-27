@@ -1,0 +1,982 @@
+[
+  {
+    "row": 1600911,
+    "atom": 64,
+    "samples": 9,
+    "ranked": true,
+    "excluded": null
+  },
+  {
+    "row": 1600886,
+    "atom": 65,
+    "samples": 9,
+    "ranked": true,
+    "excluded": null
+  },
+  {
+    "row": 1653357,
+    "atom": 66,
+    "samples": 9,
+    "ranked": true,
+    "excluded": null
+  },
+  {
+    "row": 1652743,
+    "atom": 65,
+    "samples": 9,
+    "ranked": true,
+    "excluded": null
+  },
+  {
+    "row": 1600794,
+    "atom": 68,
+    "samples": 9,
+    "ranked": true,
+    "excluded": null
+  },
+  {
+    "row": 1601392,
+    "atom": 64,
+    "samples": 9,
+    "ranked": true,
+    "excluded": null
+  },
+  {
+    "row": 1600912,
+    "atom": 64,
+    "samples": 9,
+    "ranked": true,
+    "excluded": null
+  },
+  {
+    "row": 1591168,
+    "atom": 67,
+    "samples": 9,
+    "ranked": true,
+    "excluded": null
+  },
+  {
+    "row": 1652706,
+    "atom": 69,
+    "samples": 9,
+    "ranked": true,
+    "excluded": null
+  },
+  {
+    "row": 1601536,
+    "atom": 65,
+    "samples": 9,
+    "ranked": true,
+    "excluded": null
+  },
+  {
+    "row": 1601394,
+    "atom": 64,
+    "samples": 9,
+    "ranked": true,
+    "excluded": null
+  },
+  {
+    "row": 1652707,
+    "atom": 68,
+    "samples": 9,
+    "ranked": true,
+    "excluded": null
+  },
+  {
+    "row": 1600885,
+    "atom": 65,
+    "samples": 9,
+    "ranked": true,
+    "excluded": null
+  },
+  {
+    "row": 1652784,
+    "atom": 62,
+    "samples": 9,
+    "ranked": true,
+    "excluded": null
+  },
+  {
+    "row": 1600862,
+    "atom": 88,
+    "samples": 9,
+    "ranked": true,
+    "excluded": null
+  },
+  {
+    "row": 1600723,
+    "atom": 55,
+    "samples": 9,
+    "ranked": true,
+    "excluded": {
+      "depth": 5,
+      "x": 0,
+      "y": 0,
+      "ratio": 0,
+      "point": "1288945272268222073618200663602379734125376231693213569265927404470947564637962885253155737832831440839449806314201322776627576424633242689/2949639933630268124030448688090603899656136772681202413334576222509319305979436110980385180793838511742848952886032441225570206181742346240"
+    }
+  },
+  {
+    "row": 1601384,
+    "atom": 64,
+    "samples": 9,
+    "ranked": true,
+    "excluded": null
+  },
+  {
+    "row": 1601367,
+    "atom": 65,
+    "samples": 9,
+    "ranked": true,
+    "excluded": null
+  },
+  {
+    "row": 1652785,
+    "atom": 62,
+    "samples": 9,
+    "ranked": true,
+    "excluded": null
+  },
+  {
+    "row": 1652599,
+    "atom": 54,
+    "samples": 9,
+    "ranked": true,
+    "excluded": null
+  },
+  {
+    "row": 1591169,
+    "atom": 67,
+    "samples": 9,
+    "ranked": true,
+    "excluded": null
+  },
+  {
+    "row": 45738,
+    "atom": 63,
+    "samples": 9,
+    "ranked": true,
+    "excluded": null
+  },
+  {
+    "row": 1653358,
+    "atom": 66,
+    "samples": 9,
+    "ranked": true,
+    "excluded": null
+  },
+  {
+    "row": 1653356,
+    "atom": 66,
+    "samples": 9,
+    "ranked": true,
+    "excluded": null
+  },
+  {
+    "row": 1652789,
+    "atom": 52,
+    "samples": 9,
+    "ranked": true,
+    "excluded": null
+  },
+  {
+    "row": 1600896,
+    "atom": 66,
+    "samples": 9,
+    "ranked": true,
+    "excluded": null
+  },
+  {
+    "row": 1601537,
+    "atom": 64,
+    "samples": 9,
+    "ranked": true,
+    "excluded": null
+  },
+  {
+    "row": 1600847,
+    "atom": 42,
+    "samples": 9,
+    "ranked": true,
+    "excluded": null
+  },
+  {
+    "row": 823313,
+    "atom": 61,
+    "samples": 9,
+    "ranked": true,
+    "excluded": null
+  },
+  {
+    "row": 1652790,
+    "atom": 52,
+    "samples": 9,
+    "ranked": true,
+    "excluded": null
+  },
+  {
+    "row": 1601385,
+    "atom": 64,
+    "samples": 9,
+    "ranked": true,
+    "excluded": null
+  },
+  {
+    "row": 1601336,
+    "atom": 81,
+    "samples": 9,
+    "ranked": true,
+    "excluded": null
+  },
+  {
+    "row": 901869,
+    "atom": 3,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 279665,
+    "atom": 1,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 321119,
+    "atom": 95,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 1738118,
+    "atom": 40,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 849090,
+    "atom": 23,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 296478,
+    "atom": 94,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 804875,
+    "atom": 76,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 771319,
+    "atom": 64,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 1656304,
+    "atom": 95,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 1669190,
+    "atom": 13,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 1626348,
+    "atom": 48,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 282687,
+    "atom": 10,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 909397,
+    "atom": 10,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 1600954,
+    "atom": 2,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 1319254,
+    "atom": 116,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 280904,
+    "atom": 126,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 1660294,
+    "atom": 67,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 259806,
+    "atom": 6,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 735709,
+    "atom": 103,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 49373,
+    "atom": 81,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 926798,
+    "atom": 17,
+    "samples": 9,
+    "ranked": false,
+    "excluded": {
+      "depth": 6,
+      "x": 0,
+      "y": 0,
+      "ratio": 64,
+      "point": "722807717086282174863645234950285927630174385693340711807272431582006097865031116954739732157104107791540776544719602260419698019/5276289425727249010755637309884238844979640164563143008608795545627879955921335809797893565227555369665452055559047843493925879808"
+    }
+  },
+  {
+    "row": 841064,
+    "atom": 2,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 1642041,
+    "atom": 51,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 1617375,
+    "atom": 7,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 337554,
+    "atom": 99,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 1902374,
+    "atom": 1,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 519770,
+    "atom": 120,
+    "samples": 9,
+    "ranked": false,
+    "excluded": {
+      "depth": 6,
+      "x": 7,
+      "y": 9,
+      "ratio": 32,
+      "point": "2196516695493716359709784322783601805670598169703263398100199344172699749279085457427738465582988567062222088387394773821663221938953896313287/2326309967028699203842084513696863222224889757519374556371266922535010667812924257112709537665349908322997940856626873157609529310592368640000"
+    }
+  },
+  {
+    "row": 902176,
+    "atom": 65,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 1876169,
+    "atom": 1,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 952852,
+    "atom": 70,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 1642335,
+    "atom": 113,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 745644,
+    "atom": 11,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 1883185,
+    "atom": 66,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 236727,
+    "atom": 0,
+    "samples": 9,
+    "ranked": false,
+    "excluded": {
+      "depth": 4,
+      "x": 9,
+      "y": 9,
+      "ratio": 32,
+      "point": "13118688354094162858705829457320898660334715664602156572059168391407711811690399008136051522612794079329787725889681525/10637703942955668399498977961283821673937929027168694366346066618188655472562071898093681764766602697901035943503018852352"
+    }
+  },
+  {
+    "row": 1912470,
+    "atom": 33,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 852595,
+    "atom": 34,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 878823,
+    "atom": 126,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 803890,
+    "atom": 121,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 1877459,
+    "atom": 58,
+    "samples": 9,
+    "ranked": false,
+    "excluded": {
+      "depth": 4,
+      "x": 9,
+      "y": 9,
+      "ratio": 32,
+      "point": "7116541972114979398348024304449006595265754763119826671508944924364947714222154064300525860660018521397955839186888058284392272105048892707934712892684193/15694927269284335929469377717512610926703328318696371670551242673395931043158580519983985628298869090549229319051941475378502459249368449007736663415193600"
+    }
+  },
+  {
+    "row": 210730,
+    "atom": 127,
+    "samples": 9,
+    "ranked": false,
+    "excluded": {
+      "depth": 4,
+      "x": 7,
+      "y": 9,
+      "ratio": 32,
+      "point": "7314011952178666794805937105647859010033913375160150881240148139041093083931853033314846174874628688169177091131893231/7353972554917854796775793319791302780409773763981606931004432111750962609951942472023660721653526919691541697691385856"
+    }
+  },
+  {
+    "row": 426218,
+    "atom": 121,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 751839,
+    "atom": 50,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 1005531,
+    "atom": 71,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 149808,
+    "atom": 88,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 356906,
+    "atom": 12,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 1685299,
+    "atom": 1,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 127258,
+    "atom": 74,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 1739505,
+    "atom": 82,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 20405,
+    "atom": 100,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 1885871,
+    "atom": 1,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 622737,
+    "atom": 3,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 839677,
+    "atom": 10,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 237066,
+    "atom": 80,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 745873,
+    "atom": 117,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 20400,
+    "atom": 103,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 287443,
+    "atom": 23,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 943974,
+    "atom": 114,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 908346,
+    "atom": 3,
+    "samples": 9,
+    "ranked": false,
+    "excluded": {
+      "depth": 4,
+      "x": 9,
+      "y": 7,
+      "ratio": 32,
+      "point": "158409188201497096921831071285614764709206740294217396036547676283676191105441926734052047387319795486192118295694875/5731867085163296092568648141478109227913360820273300973442172745854510667933321696274190840352042747200938129001283584"
+    }
+  },
+  {
+    "row": 399858,
+    "atom": 71,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 9913,
+    "atom": 8,
+    "samples": 9,
+    "ranked": false,
+    "excluded": {
+      "depth": 4,
+      "x": 9,
+      "y": 9,
+      "ratio": 32,
+      "point": "7374451944011009761800733269892696683054312528439717352523643419130065865459310980226227112649622010919761556040114282615484165360452270984708585/109224156204067794285690891730187652724967480484271964725119423122347661711627040438881274907120543779727677166737184012458959674011901935931621376"
+    }
+  },
+  {
+    "row": 62104,
+    "atom": 3,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 60159,
+    "atom": 15,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 167031,
+    "atom": 110,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 1886215,
+    "atom": 12,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 150475,
+    "atom": 5,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 772466,
+    "atom": 49,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 340091,
+    "atom": 84,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 1581932,
+    "atom": 127,
+    "samples": 9,
+    "ranked": false,
+    "excluded": {
+      "depth": 4,
+      "x": 10,
+      "y": 9,
+      "ratio": 32,
+      "point": "522832175415397408877777285101405823209137859587746437930702016275784267303951075319178997587350670536694082954501394577/523692302838643511974546176008977209919791379613711382838027098459344820676306985682178517785166275784534897289330688000"
+    }
+  },
+  {
+    "row": 953015,
+    "atom": 10,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 1559502,
+    "atom": 98,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 45994,
+    "atom": 106,
+    "samples": 9,
+    "ranked": false,
+    "excluded": {
+      "depth": 5,
+      "x": 0,
+      "y": 0,
+      "ratio": 0,
+      "point": "1917465360357249681702320668634140284510980237833919201429820506825887800895755210093494650237728802907431162420938543147500691318976743103929280352923541/2313907219254836896209476841248183761856359092952889799546681421188684192630014547543637727524315429123874431556033343627878088275954864957623784964096000"
+    }
+  },
+  {
+    "row": 1669272,
+    "atom": 37,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 771870,
+    "atom": 102,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 210732,
+    "atom": 127,
+    "samples": 9,
+    "ranked": false,
+    "excluded": {
+      "depth": 4,
+      "x": 7,
+      "y": 9,
+      "ratio": 32,
+      "point": "7334937213446389222961658335941453747804808171267875430749060241239921523630969190703254629448602079980406013521079823/7375290884454049000875904650833689915732558114703765087211110940332655590119375224728165446501538562326275338818027520"
+    }
+  },
+  {
+    "row": 1871544,
+    "atom": 26,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 1669035,
+    "atom": 55,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 1037564,
+    "atom": 2,
+    "samples": 9,
+    "ranked": false,
+    "excluded": {
+      "depth": 5,
+      "x": 13,
+      "y": 9,
+      "ratio": 32,
+      "point": "6141721978811742389458908721062400996874229621485427188096434071031289162242693577446361867698969641523060535221041405044710930368323777127851021/343222980697870911804311188340097181496261948152215020319878970184969197414224947002791881764402410601859367888965079306094928189109454510898544640"
+    }
+  },
+  {
+    "row": 1731391,
+    "atom": 118,
+    "samples": 9,
+    "ranked": false,
+    "excluded": {
+      "depth": 4,
+      "x": 7,
+      "y": 7,
+      "ratio": 32,
+      "point": "951508752163666301432883022666750687031675685265736288922364405272601440939836179567764506093503791795148498062968935974930593342248978970111929933968345296020877/1025493555952769799379318606491675142400821494116615372696693495763642452106717297641073911791281410846641877973545670833693024683954347354609573700040104555315200"
+    }
+  },
+  {
+    "row": 875827,
+    "atom": 1,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 927008,
+    "atom": 126,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 622679,
+    "atom": 23,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 1653547,
+    "atom": 22,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 383650,
+    "atom": 121,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 1586866,
+    "atom": 23,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 771072,
+    "atom": 86,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 1653842,
+    "atom": 118,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 1662326,
+    "atom": 2,
+    "samples": 9,
+    "ranked": false,
+    "excluded": {
+      "depth": 5,
+      "x": 7,
+      "y": 9,
+      "ratio": 32,
+      "point": "38104645537014186176446333374031707703754546868227921781738106166527174983045570467944697421767780570131085896476099278080895858505881662023972936109807/1901698703528245106417175428369535936163513605892628463214309499848396837274498138196539377760359007846266816719470485317525074850534090330044141446103040"
+    }
+  },
+  {
+    "row": 282440,
+    "atom": 76,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 1911616,
+    "atom": 123,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 1591109,
+    "atom": 98,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 227405,
+    "atom": 93,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 837095,
+    "atom": 26,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 918492,
+    "atom": 2,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 1669217,
+    "atom": 12,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 1914508,
+    "atom": 75,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  },
+  {
+    "row": 839581,
+    "atom": 15,
+    "samples": 9,
+    "ranked": false,
+    "excluded": null
+  }
+]

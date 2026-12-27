@@ -1,0 +1,36 @@
+--- repo/theory/verified/2026-12-26-recurrent-gap-sieve/compressed-opt.cpp	2026-12-27 14:59:06.876924129 +0900
++++ pareto/compressed-opt.cpp	2026-12-27 15:03:23.537612186 +0900
+@@ -34,15 +34,17 @@
+  }
+  return out;
+ }
+-pair<string,F> strike(string x,string y,F t){
++vector<pair<string,F>> strikes(string x,string y,F t){
+  auto X=prefix_exact(x),Y=prefix_exact(y);
+- int i=0,j=0;while(F(3)+X.lo[i]+Y.lo[j]<=t){
+-  if(i<int(x.size())&&(j==int(y.size())||X.den[i]<=Y.den[j]))i++;else j++;
+-  if(i>int(x.size())||j>int(y.size()))throw runtime_error("strike");
++ int j=y.size(), prev=INT_MAX; vector<pair<string,F>> out;
++ for(int i=0;i<=int(x.size());i++){
++  if(F(3)+X.lo[i]+Y.lo[j]<=t)continue;
++  while(j>0 && t<F(3)+X.lo[i]+Y.lo[j-1])j--;
++  if(j>=prev)continue;
++  prev=j;F z=F(3)+X.lo[i]+Y.lo[j];
++  string a=x.substr(0,i);reverse(a.begin(),a.end());a+="3"+y.substr(0,j);out.push_back({a,z});
+  }
+- while(i&&t<F(3)+X.lo[i-1]+Y.lo[j])i--;
+- while(j&&t<F(3)+X.lo[i]+Y.lo[j-1])j--;
+- x.resize(i);y.resize(j);F z=F(3)+X.lo[i]+Y.lo[j];reverse(x.begin(),x.end());return {x+"3"+y,z};
++ if(out.empty())throw runtime_error("strike");return out;
+ }
+ using UW=__uint128_t;constexpr U DS=U(1)<<60;constexpr UW DSS=UW(DS)*DS;
+ struct Grid4{U lowerFloor,lowerCeil,upperFloor,upperCeil;};
+@@ -94,7 +96,7 @@
+     if(hl>bestHi)bestHi=hl;if(hh>=bestHi)upperCandidates.push_back({lk,rk,hh});
+     bool hit=ll>tc;
+     if(!hit&&lh>tf){F l=F(3)+lo(word(lk,n))+lo(word(rk,n));hit=t<l;}
+-    if(hit){auto [w,z]=strike(word(lk,n),word(rk,n),t);for(int o=0;o<2;o++){if(B.count(w))throw runtime_error("old strike");auto it=fresh.find(w);if(it==fresh.end()||it->second<z)fresh[w]=z;reverse(w.begin(),w.end());}}
++    if(hit){for(auto [w,z]:strikes(word(lk,n),word(rk,n),t))for(int o=0;o<2;o++){if(B.count(w))throw runtime_error("old strike");auto it=fresh.find(w);if(it==fresh.end()||it->second<z)fresh[w]=z;reverse(w.begin(),w.end());}}
+    }
+    pairs=seen.size();
+    // Exact comparison of the few remaining peak candidates. Their rounded

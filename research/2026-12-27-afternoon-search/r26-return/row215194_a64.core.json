@@ -1,0 +1,1 @@
+{"file": "row215194_a64.bin", "blocks": 9460, "grid": 128, "shape_product": 1, "shape": 16, "depth": 6, "proved_atoms": 143553, "wanted_atoms": 382999, "missing_atoms": 239446, "projected_proved": 143553, "projected_wanted": 382999, "initial_bad": 7039, "core_atoms": 0, "core_blocks": 0, "root_in_core": false}

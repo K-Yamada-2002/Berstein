@@ -1,0 +1,1 @@
+{"file": "r11-deep4-fixed2-grafted.bin", "blocks": 29016, "grid": 128, "shape_product": 1, "shape": 16, "depth": 8, "proved_atoms": 320607, "wanted_atoms": 684077, "missing_atoms": 363470, "projected_proved": 320607, "projected_wanted": 684077, "initial_bad": 24212, "core_atoms": 0, "core_blocks": 0, "root_in_core": false}

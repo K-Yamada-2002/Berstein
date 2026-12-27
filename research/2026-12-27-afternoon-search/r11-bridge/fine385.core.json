@@ -1,0 +1,1 @@
+{"file": "fine385.bin", "blocks": 7462, "grid": 2048, "shape_product": 1, "shape": 16, "depth": 6, "proved_atoms": 1422697, "wanted_atoms": 3491888, "missing_atoms": 2069191, "projected_proved": 1422697, "projected_wanted": 3491888, "initial_bad": 4956, "core_atoms": 0, "core_blocks": 0, "root_in_core": false}

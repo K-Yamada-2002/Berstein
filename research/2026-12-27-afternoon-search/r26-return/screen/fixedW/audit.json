@@ -1,0 +1,78 @@
+{
+  "checked": 8,
+  "status": "pass",
+  "results": [
+    {
+      "row": 121094,
+      "atom": 76,
+      "x": 8,
+      "y": 8,
+      "ratio": 32,
+      "depth": 8,
+      "witness": "153/256"
+    },
+    {
+      "row": 121095,
+      "atom": 79,
+      "x": 8,
+      "y": 8,
+      "ratio": 32,
+      "depth": 8,
+      "witness": "159/256"
+    },
+    {
+      "row": 121096,
+      "atom": 82,
+      "x": 8,
+      "y": 8,
+      "ratio": 32,
+      "depth": 8,
+      "witness": "165/256"
+    },
+    {
+      "row": 121097,
+      "atom": 83,
+      "x": 8,
+      "y": 8,
+      "ratio": 32,
+      "depth": 8,
+      "witness": "167/256"
+    },
+    {
+      "row": 121098,
+      "atom": 83,
+      "x": 8,
+      "y": 8,
+      "ratio": 32,
+      "depth": 8,
+      "witness": "167/256"
+    },
+    {
+      "row": 121099,
+      "atom": 83,
+      "x": 8,
+      "y": 8,
+      "ratio": 32,
+      "depth": 8,
+      "witness": "167/256"
+    },
+    {
+      "row": 121100,
+      "atom": 83,
+      "x": 8,
+      "y": 8,
+      "ratio": 32,
+      "depth": 8,
+      "witness": "167/256"
+    },
+    {
+      "row": 598375,
+      "atom": 74,
+      "x": 8,
+      "y": 8,
+      "ratio": 32,
+      "depth": 8,
+      "witness": "149/256"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"file": "w80-relaxed-3.bin", "blocks": 91, "grid": 128, "shape_product": 1, "shape": 64, "depth": 6, "proved_atoms": 738, "wanted_atoms": 1803, "missing_atoms": 1065, "projected_proved": 738, "projected_wanted": 1803, "initial_bad": 50, "core_atoms": 0, "core_blocks": 0, "root_in_core": false}

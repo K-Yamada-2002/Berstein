@@ -1,0 +1,146 @@
+pops 128 checks 159 deletes 3 invalid 4 active 3128 pending 333 elapsed 2.69623
+pops 256 checks 616 deletes 64 invalid 53 active 5072 pending 496 elapsed 5.6181
+pops 384 checks 982 deletes 109 invalid 79 active 7174 pending 715 elapsed 8.10102
+pops 512 checks 1535 deletes 160 invalid 135 active 9542 pending 900 elapsed 11.0618
+pops 640 checks 1961 deletes 196 invalid 178 active 13086 pending 1220 elapsed 14.4808
+pops 768 checks 2379 deletes 241 invalid 218 active 15833 pending 1435 elapsed 16.5503
+pops 896 checks 2896 deletes 310 invalid 261 active 18099 pending 1653 elapsed 18.9693
+pops 1024 checks 3464 deletes 375 invalid 326 active 20707 pending 1902 elapsed 20.8503
+GC pruned 1656 proved 3900 wanted_rows 432 pending_rows 265 missing 6130
+pops 1152 checks 3813 deletes 402 invalid 347 active 6457 pending 550 elapsed 21.6614
+pops 1280 checks 4296 deletes 435 invalid 380 active 10265 pending 879 elapsed 23.4086
+pops 1408 checks 4775 deletes 473 invalid 406 active 15184 pending 1215 elapsed 24.6837
+pops 1536 checks 5193 deletes 510 invalid 448 active 16944 pending 1412 elapsed 25.3921
+pops 1664 checks 5586 deletes 540 invalid 480 active 19309 pending 1754 elapsed 26.3238
+pops 1792 checks 5865 deletes 568 invalid 508 active 22586 pending 2139 elapsed 27.0166
+pops 1920 checks 6133 deletes 596 invalid 532 active 24886 pending 2328 elapsed 27.2636
+pops 2048 checks 6528 deletes 630 invalid 560 active 27739 pending 2589 elapsed 27.8838
+GC pruned 637 proved 23689 wanted_rows 2534 pending_rows 1926 missing 35465
+pops 2176 checks 6772 deletes 657 invalid 582 active 25203 pending 2245 elapsed 28.3344
+pops 2304 checks 7132 deletes 698 invalid 613 active 26941 pending 2668 elapsed 29.5063
+pops 2432 checks 7357 deletes 713 invalid 633 active 29777 pending 3027 elapsed 30.0299
+pops 2560 checks 7645 deletes 738 invalid 659 active 32416 pending 3280 elapsed 30.5577
+pops 2688 checks 8010 deletes 771 invalid 697 active 34416 pending 3530 elapsed 31.0628
+pops 2816 checks 8336 deletes 810 invalid 722 active 36545 pending 3767 elapsed 31.3037
+pops 2944 checks 8814 deletes 848 invalid 750 active 40035 pending 4131 elapsed 31.8598
+pops 3072 checks 9159 deletes 886 invalid 781 active 42533 pending 4291 elapsed 32.4296
+GC pruned 1170 proved 32430 wanted_rows 3811 pending_rows 2958 missing 56911
+pops 3200 checks 9373 deletes 905 invalid 796 active 33650 pending 3116 elapsed 32.8988
+pops 3328 checks 9747 deletes 954 invalid 822 active 35116 pending 3318 elapsed 33.7768
+pops 3456 checks 9985 deletes 981 invalid 839 active 36821 pending 3536 elapsed 34.2734
+pops 3584 checks 10304 deletes 1010 invalid 860 active 38646 pending 3825 elapsed 34.7228
+pops 3712 checks 10639 deletes 1033 invalid 876 active 41686 pending 4090 elapsed 35.8254
+pops 3840 checks 10941 deletes 1061 invalid 908 active 43176 pending 4265 elapsed 36.1986
+pops 3968 checks 11284 deletes 1096 invalid 935 active 45245 pending 4612 elapsed 36.6317
+pops 4096 checks 11695 deletes 1134 invalid 973 active 46963 pending 4802 elapsed 37.0267
+GC pruned 959 proved 40440 wanted_rows 4641 pending_rows 3517 missing 72015
+pops 4224 checks 11900 deletes 1155 invalid 982 active 41881 pending 3717 elapsed 37.6643
+pops 4352 checks 12225 deletes 1187 invalid 1008 active 43715 pending 3919 elapsed 38.1615
+pops 4480 checks 12609 deletes 1228 invalid 1033 active 46027 pending 4223 elapsed 38.6566
+pops 4608 checks 12871 deletes 1254 invalid 1054 active 47879 pending 4458 elapsed 39.0014
+pops 4736 checks 13207 deletes 1280 invalid 1078 active 49887 pending 4686 elapsed 39.516
+pops 4864 checks 13494 deletes 1299 invalid 1094 active 52714 pending 4828 elapsed 39.7286
+pops 4992 checks 13832 deletes 1323 invalid 1114 active 55886 pending 5200 elapsed 40.5446
+pops 5120 checks 14187 deletes 1353 invalid 1134 active 57497 pending 5417 elapsed 40.747
+GC pruned 1077 proved 49606 wanted_rows 5718 pending_rows 4255 missing 87051
+pops 5248 checks 14418 deletes 1380 invalid 1148 active 51000 pending 4570 elapsed 41.1492
+pops 5376 checks 14688 deletes 1409 invalid 1171 active 53691 pending 4848 elapsed 41.6818
+pops 5504 checks 14969 deletes 1432 invalid 1190 active 55773 pending 5170 elapsed 42.024
+pops 5632 checks 15266 deletes 1459 invalid 1225 active 57527 pending 5566 elapsed 42.6469
+pops 5760 checks 15592 deletes 1494 invalid 1248 active 59780 pending 5846 elapsed 43.2184
+pops 5888 checks 16013 deletes 1533 invalid 1280 active 61792 pending 6067 elapsed 43.8233
+pops 6016 checks 16362 deletes 1565 invalid 1308 active 62991 pending 6279 elapsed 44.5834
+pops 6144 checks 16753 deletes 1595 invalid 1334 active 66505 pending 6565 elapsed 44.9869
+GC pruned 1513 proved 51827 wanted_rows 5774 pending_rows 4218 missing 90832
+pops 6272 checks 16971 deletes 1619 invalid 1343 active 53649 pending 4483 elapsed 45.3715
+pops 6400 checks 17254 deletes 1630 invalid 1355 active 55609 pending 4705 elapsed 46.3499
+pops 6528 checks 17538 deletes 1653 invalid 1382 active 57572 pending 4904 elapsed 46.6336
+pops 6656 checks 17815 deletes 1674 invalid 1404 active 59722 pending 5140 elapsed 46.9857
+pops 6784 checks 18146 deletes 1704 invalid 1427 active 61592 pending 5297 elapsed 47.3429
+pops 6912 checks 18523 deletes 1737 invalid 1465 active 64131 pending 5607 elapsed 47.8029
+pops 7040 checks 18863 deletes 1772 invalid 1492 active 65395 pending 5795 elapsed 48.6343
+pops 7168 checks 19182 deletes 1802 invalid 1519 active 67118 pending 6123 elapsed 49.1024
+GC pruned 1164 proved 55533 wanted_rows 6198 pending_rows 4473 missing 96930
+pops 7296 checks 19410 deletes 1822 invalid 1530 active 57063 pending 4661 elapsed 49.5165
+pops 7424 checks 19674 deletes 1843 invalid 1543 active 59700 pending 4937 elapsed 50.4244
+pops 7552 checks 19952 deletes 1863 invalid 1556 active 62026 pending 5257 elapsed 50.8704
+pops 7680 checks 20352 deletes 1895 invalid 1587 active 64546 pending 5559 elapsed 51.3551
+pops 7808 checks 20713 deletes 1922 invalid 1617 active 67012 pending 5879 elapsed 51.5708
+pops 7936 checks 20979 deletes 1942 invalid 1633 active 68721 pending 6134 elapsed 51.7778
+pops 8064 checks 21359 deletes 1976 invalid 1657 active 70899 pending 6530 elapsed 52.1679
+pops 8192 checks 21682 deletes 2003 invalid 1683 active 73310 pending 6810 elapsed 52.7019
+GC pruned 1153 proved 62739 wanted_rows 7071 pending_rows 5195 missing 112210
+pops 8320 checks 21914 deletes 2014 invalid 1691 active 64015 pending 5385 elapsed 53.2116
+pops 8448 checks 22201 deletes 2040 invalid 1707 active 66448 pending 5650 elapsed 53.6967
+pops 8576 checks 22506 deletes 2067 invalid 1720 active 68810 pending 5988 elapsed 54.0366
+pops 8704 checks 22834 deletes 2093 invalid 1735 active 71791 pending 6380 elapsed 54.8088
+pops 8832 checks 23100 deletes 2121 invalid 1751 active 74216 pending 6749 elapsed 55.328
+pops 8960 checks 23337 deletes 2137 invalid 1763 active 76527 pending 6936 elapsed 55.7743
+pops 9088 checks 23701 deletes 2162 invalid 1783 active 78866 pending 7230 elapsed 56.7056
+pops 9216 checks 23942 deletes 2179 invalid 1803 active 80926 pending 7455 elapsed 57.249
+GC pruned 870 proved 73387 wanted_rows 8229 pending_rows 6076 missing 129700
+pops 9344 checks 24214 deletes 2198 invalid 1820 active 75273 pending 6280 elapsed 58.0311
+pops 9472 checks 24407 deletes 2213 invalid 1828 active 76890 pending 6404 elapsed 58.2013
+pops 9600 checks 24644 deletes 2232 invalid 1844 active 79339 pending 6542 elapsed 58.452
+pops 9728 checks 25014 deletes 2264 invalid 1878 active 81640 pending 6732 elapsed 58.8608
+pops 9856 checks 25407 deletes 2307 invalid 1903 active 82821 pending 6905 elapsed 59.2462
+pops 9984 checks 25669 deletes 2324 invalid 1913 active 84453 pending 7100 elapsed 59.652
+pops 10112 checks 25975 deletes 2346 invalid 1937 active 85758 pending 7309 elapsed 60.0427
+pops 10240 checks 26374 deletes 2389 invalid 1965 active 88028 pending 7632 elapsed 60.5045
+GC pruned 1233 proved 75853 wanted_rows 8126 pending_rows 5773 missing 130131
+pops 10368 checks 26699 deletes 2412 invalid 1981 active 76823 pending 5982 elapsed 61.2249
+pops 10496 checks 27043 deletes 2434 invalid 1992 active 78493 pending 6099 elapsed 61.9256
+pops 10624 checks 27303 deletes 2448 invalid 2004 active 80274 pending 6397 elapsed 62.1584
+pops 10752 checks 27669 deletes 2474 invalid 2025 active 82681 pending 6646 elapsed 62.5869
+pops 10880 checks 27962 deletes 2500 invalid 2038 active 84681 pending 7020 elapsed 62.7775
+pops 11008 checks 28349 deletes 2539 invalid 2066 active 87468 pending 7338 elapsed 63.4004
+pops 11136 checks 28615 deletes 2554 invalid 2079 active 89151 pending 7573 elapsed 63.93
+pops 11264 checks 28959 deletes 2574 invalid 2093 active 91955 pending 7897 elapsed 64.2082
+GC pruned 915 proved 84691 wanted_rows 9465 pending_rows 6749 missing 146963
+pops 11392 checks 29168 deletes 2590 invalid 2104 active 86798 pending 6930 elapsed 64.6597
+pops 11520 checks 29481 deletes 2618 invalid 2129 active 88780 pending 7321 elapsed 65.0539
+pops 11648 checks 29820 deletes 2641 invalid 2144 active 90247 pending 7585 elapsed 65.3372
+pops 11776 checks 30151 deletes 2671 invalid 2158 active 92568 pending 7720 elapsed 65.586
+pops 11904 checks 30344 deletes 2680 invalid 2166 active 94215 pending 7994 elapsed 66.1695
+pops 12032 checks 30592 deletes 2703 invalid 2178 active 95489 pending 8162 elapsed 66.6251
+pops 12160 checks 30807 deletes 2718 invalid 2187 active 97372 pending 8390 elapsed 66.7734
+pops 12288 checks 31156 deletes 2748 invalid 2212 active 99419 pending 8672 elapsed 67.0675
+GC pruned 749 proved 94138 wanted_rows 10516 pending_rows 7481 missing 165321
+pops 12416 checks 31363 deletes 2765 invalid 2224 active 95494 pending 7696 elapsed 68.4146
+pops 12544 checks 31656 deletes 2788 invalid 2249 active 98646 pending 8025 elapsed 69.1268
+pops 12672 checks 31948 deletes 2815 invalid 2275 active 100972 pending 8374 elapsed 69.4514
+pops 12800 checks 32262 deletes 2837 invalid 2297 active 103628 pending 8725 elapsed 69.8813
+pops 12928 checks 32641 deletes 2861 invalid 2318 active 106288 pending 9035 elapsed 70.9017
+pops 13056 checks 32902 deletes 2882 invalid 2343 active 108456 pending 9233 elapsed 71.4657
+pops 13184 checks 33177 deletes 2900 invalid 2355 active 112156 pending 9582 elapsed 72.151
+pops 13312 checks 33570 deletes 2937 invalid 2401 active 114653 pending 9924 elapsed 72.699
+GC pruned 1002 proved 104856 wanted_rows 11854 pending_rows 8591 missing 182218
+pops 13440 checks 33848 deletes 2964 invalid 2409 active 106956 pending 8792 elapsed 73.3613
+pops 13568 checks 34120 deletes 2981 invalid 2424 active 109307 pending 9096 elapsed 73.8465
+pops 13696 checks 34382 deletes 3009 invalid 2445 active 110969 pending 9393 elapsed 74.4197
+pops 13824 checks 34705 deletes 3049 invalid 2478 active 112832 pending 9511 elapsed 75.0255
+pops 13952 checks 35019 deletes 3074 invalid 2498 active 115373 pending 9690 elapsed 75.9084
+pops 14080 checks 35332 deletes 3107 invalid 2521 active 117444 pending 9876 elapsed 76.4608
+pops 14208 checks 35612 deletes 3125 invalid 2550 active 119472 pending 10140 elapsed 76.6982
+pops 14336 checks 35952 deletes 3160 invalid 2586 active 120846 pending 10430 elapsed 77.1967
+GC pruned 938 proved 114468 wanted_rows 12585 pending_rows 9041 missing 196175
+pops 14464 checks 36193 deletes 3184 invalid 2595 active 116678 pending 9227 elapsed 77.6061
+pops 14592 checks 36454 deletes 3212 invalid 2610 active 118258 pending 9399 elapsed 77.7387
+pops 14720 checks 36694 deletes 3227 invalid 2617 active 119266 pending 9645 elapsed 78.1352
+pops 14848 checks 37029 deletes 3253 invalid 2636 active 122061 pending 9952 elapsed 78.9385
+pops 14976 checks 37437 deletes 3294 invalid 2666 active 124488 pending 10151 elapsed 79.9742
+pops 15104 checks 37777 deletes 3324 invalid 2686 active 126775 pending 10436 elapsed 81.2355
+pops 15232 checks 38069 deletes 3353 invalid 2708 active 128304 pending 10711 elapsed 82.447
+pops 15360 checks 38317 deletes 3378 invalid 2730 active 131070 pending 10908 elapsed 82.7264
+GC pruned 874 proved 123100 wanted_rows 13531 pending_rows 9708 missing 208472
+pops 15488 checks 38505 deletes 3390 invalid 2739 active 125078 pending 9842 elapsed 83.0757
+pops 15616 checks 38743 deletes 3400 invalid 2748 active 126596 pending 9910 elapsed 83.2866
+pops 15744 checks 38989 deletes 3436 invalid 2769 active 127852 pending 10093 elapsed 83.6839
+pops 15872 checks 39222 deletes 3460 invalid 2782 active 129802 pending 10275 elapsed 83.9555
+pops 16000 checks 39509 deletes 3489 invalid 2807 active 131334 pending 10549 elapsed 84.4366
+pops 16128 checks 39835 deletes 3517 invalid 2829 active 132414 pending 10694 elapsed 84.7873
+pops 16256 checks 40128 deletes 3536 invalid 2843 active 135129 pending 10878 elapsed 86.4578
+pops 16384 checks 40391 deletes 3559 invalid 2861 active 136879 pending 11105 elapsed 86.8694
+GC pruned 783 proved 132713 wanted_rows 14197 pending_rows 10054 missing 222181
+GC pruned 0 proved 132713 wanted_rows 14197 pending_rows 10054 missing 222181
+FINAL pops 16384 checks 40391 deletes 3559 invalidations 2861 proved 132713 pending 10054 root_deleted 0 midpoint_rows 43307 midpoint_lost 553581 seconds 87.1675

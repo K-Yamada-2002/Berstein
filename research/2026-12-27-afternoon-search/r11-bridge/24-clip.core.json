@@ -1,0 +1,1 @@
+{"file": "24-clip.bin", "blocks": 6342, "grid": 128, "shape_product": 1, "shape": 16, "depth": 6, "proved_atoms": 113008, "wanted_atoms": 305149, "missing_atoms": 192141, "projected_proved": 113008, "projected_wanted": 305149, "initial_bad": 4772, "core_atoms": 0, "core_blocks": 0, "root_in_core": false}

@@ -1,0 +1,1 @@
+{"file": "w80-hole-6.bin", "blocks": 91, "grid": 128, "shape_product": 1, "shape": 64, "depth": 6, "proved_atoms": 738, "wanted_atoms": 1520, "missing_atoms": 782, "projected_proved": 738, "projected_wanted": 1520, "initial_bad": 50, "core_atoms": 0, "core_blocks": 0, "root_in_core": false}

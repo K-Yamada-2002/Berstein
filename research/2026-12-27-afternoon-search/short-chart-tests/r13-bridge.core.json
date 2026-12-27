@@ -1,0 +1,1 @@
+{"file": "r13-bridge.bin", "blocks": 9045, "grid": 128, "shape_product": 1, "shape": 16, "depth": 6, "proved_atoms": 132713, "wanted_atoms": 354894, "missing_atoms": 222181, "projected_proved": 132713, "projected_wanted": 354894, "initial_bad": 6599, "core_atoms": 0, "core_blocks": 0, "root_in_core": false}

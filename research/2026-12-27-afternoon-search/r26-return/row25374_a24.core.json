@@ -1,0 +1,1 @@
+{"file": "row25374_a24.bin", "blocks": 5689, "grid": 128, "shape_product": 1, "shape": 16, "depth": 6, "proved_atoms": 86518, "wanted_atoms": 224437, "missing_atoms": 137919, "projected_proved": 86518, "projected_wanted": 224437, "initial_bad": 4054, "core_atoms": 0, "core_blocks": 0, "root_in_core": false}

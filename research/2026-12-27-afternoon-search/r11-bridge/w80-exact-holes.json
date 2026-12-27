@@ -1,0 +1,236 @@
+{
+  "depth": 4,
+  "total_missing": 783,
+  "excluded_uniform_atoms": 1,
+  "heavy_pair_missing": 671,
+  "heavy_pair_excluded": 0,
+  "rectangles": 562248,
+  "records": [
+    {
+      "row": 146374,
+      "states": [
+        11,
+        23
+      ],
+      "sign": 1,
+      "missing": 8,
+      "ruled_out": 0,
+      "atoms": [],
+      "example": null
+    },
+    {
+      "row": 146375,
+      "states": [
+        11,
+        23
+      ],
+      "sign": 1,
+      "missing": 13,
+      "ruled_out": 0,
+      "atoms": [],
+      "example": null
+    },
+    {
+      "row": 146376,
+      "states": [
+        11,
+        23
+      ],
+      "sign": 1,
+      "missing": 18,
+      "ruled_out": 0,
+      "atoms": [],
+      "example": null
+    },
+    {
+      "row": 146377,
+      "states": [
+        11,
+        23
+      ],
+      "sign": 1,
+      "missing": 19,
+      "ruled_out": 0,
+      "atoms": [],
+      "example": null
+    },
+    {
+      "row": 146378,
+      "states": [
+        11,
+        23
+      ],
+      "sign": 1,
+      "missing": 18,
+      "ruled_out": 0,
+      "atoms": [],
+      "example": null
+    },
+    {
+      "row": 146379,
+      "states": [
+        11,
+        23
+      ],
+      "sign": 1,
+      "missing": 17,
+      "ruled_out": 0,
+      "atoms": [],
+      "example": null
+    },
+    {
+      "row": 146380,
+      "states": [
+        11,
+        23
+      ],
+      "sign": 1,
+      "missing": 17,
+      "ruled_out": 0,
+      "atoms": [],
+      "example": null
+    },
+    {
+      "row": 839656,
+      "states": [
+        64,
+        63
+      ],
+      "sign": 1,
+      "missing": 77,
+      "ruled_out": 0,
+      "atoms": [],
+      "example": null
+    },
+    {
+      "row": 839657,
+      "states": [
+        64,
+        63
+      ],
+      "sign": 1,
+      "missing": 77,
+      "ruled_out": 0,
+      "atoms": [],
+      "example": null
+    },
+    {
+      "row": 839658,
+      "states": [
+        64,
+        63
+      ],
+      "sign": 1,
+      "missing": 77,
+      "ruled_out": 0,
+      "atoms": [],
+      "example": null
+    },
+    {
+      "row": 839659,
+      "states": [
+        64,
+        63
+      ],
+      "sign": 1,
+      "missing": 77,
+      "ruled_out": 0,
+      "atoms": [],
+      "example": null
+    },
+    {
+      "row": 839660,
+      "states": [
+        64,
+        63
+      ],
+      "sign": 1,
+      "missing": 76,
+      "ruled_out": 0,
+      "atoms": [],
+      "example": null
+    },
+    {
+      "row": 839661,
+      "states": [
+        64,
+        63
+      ],
+      "sign": 1,
+      "missing": 76,
+      "ruled_out": 0,
+      "atoms": [],
+      "example": null
+    },
+    {
+      "row": 839662,
+      "states": [
+        64,
+        63
+      ],
+      "sign": 1,
+      "missing": 76,
+      "ruled_out": 0,
+      "atoms": [],
+      "example": null
+    },
+    {
+      "row": 839663,
+      "states": [
+        64,
+        63
+      ],
+      "sign": 1,
+      "missing": 68,
+      "ruled_out": 0,
+      "atoms": [],
+      "example": null
+    },
+    {
+      "row": 839664,
+      "states": [
+        64,
+        63
+      ],
+      "sign": 1,
+      "missing": 67,
+      "ruled_out": 0,
+      "atoms": [],
+      "example": null
+    },
+    {
+      "row": 852659,
+      "states": [
+        65,
+        64
+      ],
+      "sign": 0,
+      "missing": 1,
+      "ruled_out": 1,
+      "atoms": [
+        42
+      ],
+      "example": [
+        42,
+        [
+          0,
+          0,
+          0,
+          "2179343512164859157228823846383801585795652174944955618719396981667246014295209936073609710548912994181428707555721418965804750497/6498278146447627813335980866644050854786272025584854733998672215199440229308974425311759737064723875733917227903950304444206284800"
+        ]
+      ]
+    },
+    {
+      "row": 852662,
+      "states": [
+        65,
+        64
+      ],
+      "sign": 0,
+      "missing": 1,
+      "ruled_out": 0,
+      "atoms": [],
+      "example": null
+    }
+  ]
+}

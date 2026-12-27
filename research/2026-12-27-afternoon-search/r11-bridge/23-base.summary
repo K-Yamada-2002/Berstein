@@ -1,0 +1,3 @@
+GC pruned 969 proved 105114 wanted_rows 11044 pending_rows 8132 missing 184645
+GC pruned 0 proved 105114 wanted_rows 11044 pending_rows 8132 missing 184645
+FINAL pops 16384 checks 45262 deletes 4413 invalidations 3276 proved 105114 pending 8132 root_deleted 0 midpoint_rows 46678 midpoint_lost 583743 seconds 36.5268

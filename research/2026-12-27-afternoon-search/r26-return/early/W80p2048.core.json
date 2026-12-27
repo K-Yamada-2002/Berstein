@@ -1,0 +1,1 @@
+{"file": "W80p2048.bin", "blocks": 67, "grid": 128, "shape_product": 1, "shape": 16, "depth": 6, "proved_atoms": 744, "wanted_atoms": 1645, "missing_atoms": 901, "projected_proved": 744, "projected_wanted": 1645, "initial_bad": 48, "core_atoms": 0, "core_blocks": 0, "root_in_core": false}

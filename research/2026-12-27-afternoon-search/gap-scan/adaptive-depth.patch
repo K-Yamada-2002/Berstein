@@ -1,0 +1,11 @@
+--- repo/theory/verified/2026-12-26-recurrent-gap-sieve/compressed-opt.cpp	2026-12-27 14:59:06.876924129 +0900
++++ adaptive/compressed-opt.cpp	2026-12-27 15:04:51.472584835 +0900
+@@ -107,7 +107,7 @@
+       }
+       return peak;
+    };
+-   if(bestHi>tc&&fresh.empty()&&n<depth)continue;
++   if(bestHi>tc&&fresh.size()<=16&&n<depth)continue;
+    plo=exact_peak(lowerCandidates,bestLo,false);phi=exact_peak(upperCandidates,bestHi,true);
+    if(!(F(4)<phi))throw runtime_error("missing 3-edge maximum");if(!fresh.empty()||phi<t)break;
+   }

@@ -1,0 +1,317 @@
+{
+  "row25374_a24.bin.binding.json": {
+    "chart": {
+      "path": "chart",
+      "sha256": "e206df690ad0f454d0857a53ae9b6dc05b7492716b2933b7f81e2760ce6498e4"
+    },
+    "geometry": {
+      "path": "geometry",
+      "sha256": "cd8343c3dc2a7342a70d03f09e1f42fefc45cb0f01b12a219d53a5bc7d7cacc2"
+    },
+    "base": {
+      "path": "rows",
+      "sha256": "d1f43bf31103402db168ecc4aade5b00af4c9f86d585705000ec418c3d750c5f"
+    },
+    "axis_mode": 0,
+    "support": null,
+    "partition": null,
+    "search_executable": {
+      "path": "shape-product-sample9",
+      "sha256": "8b368b01adc07c3787943340c6ceeb1ef8f40d908c7a5fb0a8b0ec356a8168e6"
+    },
+    "tier": false,
+    "midpoint": true,
+    "samples": 9,
+    "arguments": [
+      1,
+      16,
+      6,
+      25374,
+      0,
+      0,
+      24,
+      16384,
+      600
+    ],
+    "checkpoint": {
+      "path": "row25374_a24.bin",
+      "sha256": "1e1cba40cd7803a7ff04291808446f7309bbe35d5ed54373fe5fd26df3bad40b"
+    },
+    "header": [
+      1213419569,
+      67,
+      160,
+      128,
+      1,
+      16,
+      6,
+      25374,
+      24,
+      5689
+    ],
+    "returncode": 2
+  },
+  "bridge-order2.bin.binding.json": {
+    "chart": {
+      "path": "chart",
+      "sha256": "e206df690ad0f454d0857a53ae9b6dc05b7492716b2933b7f81e2760ce6498e4"
+    },
+    "geometry": {
+      "path": "geometry",
+      "sha256": "cd8343c3dc2a7342a70d03f09e1f42fefc45cb0f01b12a219d53a5bc7d7cacc2"
+    },
+    "base": {
+      "path": "rows",
+      "sha256": "d1f43bf31103402db168ecc4aade5b00af4c9f86d585705000ec418c3d750c5f"
+    },
+    "axis_mode": 0,
+    "support": null,
+    "partition": null,
+    "search_executable": {
+      "path": "shape-product-order2",
+      "sha256": "b57df136d29908dd5599178bb03008fe919ed28a99a476c0c192d05991e343e1"
+    },
+    "tier": false,
+    "midpoint": true,
+    "samples": 9,
+    "arguments": [
+      1,
+      16,
+      6,
+      25374,
+      0,
+      0,
+      24,
+      16384,
+      600
+    ],
+    "checkpoint": {
+      "path": "bridge-order2.bin",
+      "sha256": "95101933104c34b3e19b91e5f207eb4bd08111ef9b09e359950efc36e4e9e825"
+    },
+    "header": [
+      1213419569,
+      67,
+      160,
+      128,
+      1,
+      16,
+      6,
+      25374,
+      24,
+      8700
+    ],
+    "returncode": 2
+  },
+  "bridge-supported.bin.binding.json": {
+    "chart": {
+      "path": "chart",
+      "sha256": "e206df690ad0f454d0857a53ae9b6dc05b7492716b2933b7f81e2760ce6498e4"
+    },
+    "geometry": {
+      "path": "geometry",
+      "sha256": "cd8343c3dc2a7342a70d03f09e1f42fefc45cb0f01b12a219d53a5bc7d7cacc2"
+    },
+    "base": {
+      "path": "rows",
+      "sha256": "d1f43bf31103402db168ecc4aade5b00af4c9f86d585705000ec418c3d750c5f"
+    },
+    "axis_mode": 0,
+    "support": {
+      "path": "bridge.reach.mask",
+      "sha256": "b06b262b9a9236f37041ccdb8a5fc9bc648327020b0a7e9e4930a88b0efeca84"
+    },
+    "partition": null,
+    "search_executable": {
+      "path": "shape-product-sample9",
+      "sha256": "8b368b01adc07c3787943340c6ceeb1ef8f40d908c7a5fb0a8b0ec356a8168e6"
+    },
+    "tier": false,
+    "midpoint": true,
+    "samples": 9,
+    "arguments": [
+      1,
+      16,
+      6,
+      25374,
+      0,
+      0,
+      24,
+      16384,
+      600
+    ],
+    "checkpoint": {
+      "path": "bridge-supported.bin",
+      "sha256": "f6edba93902cac74f73487f6aef4332300720cbdfe8fc72de0a532de46da9da4"
+    },
+    "header": [
+      1213419569,
+      67,
+      160,
+      128,
+      1,
+      16,
+      6,
+      25374,
+      24,
+      5690
+    ],
+    "returncode": 2
+  },
+  "row215194_a64.bin.binding.json": {
+    "chart": {
+      "path": "chart",
+      "sha256": "e206df690ad0f454d0857a53ae9b6dc05b7492716b2933b7f81e2760ce6498e4"
+    },
+    "geometry": {
+      "path": "geometry",
+      "sha256": "cd8343c3dc2a7342a70d03f09e1f42fefc45cb0f01b12a219d53a5bc7d7cacc2"
+    },
+    "base": {
+      "path": "rows",
+      "sha256": "d1f43bf31103402db168ecc4aade5b00af4c9f86d585705000ec418c3d750c5f"
+    },
+    "axis_mode": 0,
+    "support": null,
+    "partition": null,
+    "search_executable": {
+      "path": "shape-product-sample9",
+      "sha256": "8b368b01adc07c3787943340c6ceeb1ef8f40d908c7a5fb0a8b0ec356a8168e6"
+    },
+    "tier": false,
+    "midpoint": true,
+    "samples": 9,
+    "arguments": [
+      1,
+      16,
+      6,
+      215194,
+      0,
+      0,
+      64,
+      16384,
+      600
+    ],
+    "checkpoint": {
+      "path": "row215194_a64.bin",
+      "sha256": "2f5b6382c4d792ad993c74612ee59ec9de91779f8d36083d4cd650978b4d36f6"
+    },
+    "header": [
+      1213419569,
+      67,
+      160,
+      128,
+      1,
+      16,
+      6,
+      215194,
+      64,
+      9460
+    ],
+    "returncode": 2
+  },
+  "no-pair-p2048.bin.binding.json": {
+    "chart": {
+      "path": "chart",
+      "sha256": "346c8daf03b1295a6fe8cda97261ade857179a927021dad9bd56be6b9d212585"
+    },
+    "geometry": {
+      "path": "geometry",
+      "sha256": "cd8343c3dc2a7342a70d03f09e1f42fefc45cb0f01b12a219d53a5bc7d7cacc2"
+    },
+    "base": {
+      "path": "rows-no55-54-s1",
+      "sha256": "c8d67b746043cc4e6b21aa845d7fa135bc4efb34691bc62125bd2b2f92320ed9"
+    },
+    "axis_mode": 0,
+    "support": null,
+    "partition": null,
+    "search_executable": {
+      "path": "shape-product-sample9",
+      "sha256": "8b368b01adc07c3787943340c6ceeb1ef8f40d908c7a5fb0a8b0ec356a8168e6"
+    },
+    "tier": false,
+    "midpoint": true,
+    "samples": 9,
+    "arguments": [
+      1,
+      16,
+      6,
+      12687,
+      0,
+      0,
+      24,
+      2048,
+      600
+    ],
+    "checkpoint": {
+      "path": "no-pair-p2048.bin",
+      "sha256": "466346deba43759b7579713ed7c98fd95f66360761b2dd1dcafb649264769b36"
+    },
+    "header": [
+      1213419569,
+      67,
+      80,
+      128,
+      1,
+      16,
+      6,
+      12687,
+      24,
+      1326
+    ],
+    "returncode": 2
+  },
+  "no-pair-p4096.bin.binding.json": {
+    "chart": {
+      "path": "chart",
+      "sha256": "346c8daf03b1295a6fe8cda97261ade857179a927021dad9bd56be6b9d212585"
+    },
+    "geometry": {
+      "path": "geometry",
+      "sha256": "cd8343c3dc2a7342a70d03f09e1f42fefc45cb0f01b12a219d53a5bc7d7cacc2"
+    },
+    "base": {
+      "path": "rows-no55-54-s1",
+      "sha256": "c8d67b746043cc4e6b21aa845d7fa135bc4efb34691bc62125bd2b2f92320ed9"
+    },
+    "axis_mode": 0,
+    "support": null,
+    "partition": null,
+    "search_executable": {
+      "path": "shape-product-sample9",
+      "sha256": "8b368b01adc07c3787943340c6ceeb1ef8f40d908c7a5fb0a8b0ec356a8168e6"
+    },
+    "tier": false,
+    "midpoint": true,
+    "samples": 9,
+    "arguments": [
+      1,
+      16,
+      6,
+      12687,
+      0,
+      0,
+      24,
+      4096,
+      600
+    ],
+    "checkpoint": {
+      "path": "no-pair-p4096.bin",
+      "sha256": "467b126656bb93c654ad5379e5bca517b9f9a44fcf554594fe4cc716aca2c1eb"
+    },
+    "header": [
+      1213419569,
+      67,
+      80,
+      128,
+      1,
+      16,
+      6,
+      12687,
+      24,
+      2577
+    ],
+    "returncode": 2
+  }
+}

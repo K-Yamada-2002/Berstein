@@ -1,0 +1,48 @@
+{
+  "input": [
+    "row25374_a24.bin",
+    "bridge-order2.bin"
+  ],
+  "wanted_atoms": 610511,
+  "proved_atoms": 200568,
+  "initial_missing": 409943,
+  "layers": [
+    {
+      "blocks": 14389,
+      "atoms": 200568,
+      "root": true
+    },
+    {
+      "blocks": 3240,
+      "atoms": 29359,
+      "root": true
+    },
+    {
+      "blocks": 574,
+      "atoms": 3971,
+      "root": true
+    },
+    {
+      "blocks": 83,
+      "atoms": 568,
+      "root": true
+    },
+    {
+      "blocks": 6,
+      "atoms": 18,
+      "root": true
+    },
+    {
+      "blocks": 1,
+      "atoms": 1,
+      "root": true
+    },
+    {
+      "blocks": 0,
+      "atoms": 0,
+      "root": false
+    }
+  ],
+  "core_atoms": 0,
+  "root_in_core": false
+}

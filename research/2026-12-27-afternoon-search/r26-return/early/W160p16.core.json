@@ -1,0 +1,1 @@
+{"file": "W160p16.bin", "blocks": 16, "grid": 128, "shape_product": 1, "shape": 16, "depth": 6, "proved_atoms": 138, "wanted_atoms": 337, "missing_atoms": 199, "projected_proved": 138, "projected_wanted": 337, "initial_bad": 7, "core_atoms": 0, "core_blocks": 0, "root_in_core": false}

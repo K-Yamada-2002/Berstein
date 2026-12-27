@@ -1,0 +1,53 @@
+// Necessary one-return test at selected exact parameter samples. It admits
+// every legal pair of prefixes total length<=depth and menu restrictions,
+// even moves pruned by discovery. Uncertain ratio bins and endpoints
+// are enclosed outward; the donor set is the frozen W only.
+#define WIDTH_AS_LIBRARY
+#include "shape_product.cpp"
+#include "run-mask.hpp"
+#include <map>
+unordered_map<int,Row> P,Want;
+int main(int argc,char**argv)try{
+ check(argc==6,"chart rows seed depth out");ifstream f(argv[3],ios::binary);
+ auto get=[&](){uint32_t u;f.read((char*)&u,4);check(bool(f),"short");return int(u);};
+ check(get()==0x48535031,"magic");int nn=get(),ww=get(),dd=get();G=get();S=get();get();int root=get(),ra=get(),n=get();depth=stoi(argv[4]);
+ check(G==1&&depth>0&&depth<=8,"grid");load(argv[1],argv[2]);check(N==nn&&W==ww&&D==dd,"binding");load_shape_mask();
+ for(int k=0;k<n;k++){int r=get(),nt=get(),nd=get();for(int j=0;j<nt;j++){int a=get(),h=get();row_add(P[r],a,h);row_add(Want[r],a,h);}for(int j=0;j<nd;j++){int r=get(),a=get(),h=get();row_add(Want[r],a,h);}}
+ check(f.peek()==EOF,"end");row_add(Want[root],ra,ra+1);tree.resize(N);for(int i=0;i<N;i++)make_tree(i);
+ // Index wanted rows by ordered state pair/parity; only rows intersecting
+ // the outward child-ratio interval can contribute a move.
+ map<int,vector<int>> lookup;for(auto &[r,v]:Want)if(!v.empty())lookup[r/W].push_back(r);
+ auto weighted=[&](Segment x,Segment y,int z,Int lam,bool ishi){Int p=ishi?ceil_q(Wide(D-z)*x.left.hi+Wide(z)*x.right.hi,D):floor_q(Wide(D-z)*x.left.lo+Wide(z)*x.right.lo,D);
+  Int q=ishi?ceil_q(Wide(D-z)*y.left.hi+Wide(z)*y.right.hi,D):floor_q(Wide(D-z)*y.left.lo+Wide(z)*y.right.lo,D);
+  return ishi?ceil_q(Wide(Q)*p+Wide(lam)*q,Q+lam):floor_q(Wide(Q)*p+Wide(lam)*q,Q+lam);};
+ ofstream o(argv[5]);long long total=0,lost=0,rows=0,loops=0;vector<int>keys;for(auto &[r,v]:Want)if(!row_difference(v,P[r]).empty())keys.push_back(r);sort(keys.begin(),keys.end());
+ for(int r:keys){int g=r/W,k=r%W,i=g/2/N,j=g/2%N,sg=g%2;Row rem=row_difference(Want[r],P[r]);for(auto[a,h]:rem)total+=h-a;
+  vector<array<int,3>> params{{S/2,S/2,T/2}};for(int a:{0,S})for(int b:{0,S})for(int t:{0,T})params.push_back({a,b,t});
+  for(auto p:params){if(rem.empty())break;Int lam=cuts[k*T+p[2]];vector<Range> ranges;
+   for(const auto &x:tree[i])for(const auto &y:tree[j]){if(x.length+y.length>depth)continue;
+    if(x.length+y.length==0&&x.state==i&&y.state==j)continue;
+    int parity=sg^((x.length+y.length)&1);
+    Segment a=x.segments[p[0]],b=y.segments[p[1]];if(sg)b=b.reflect();Range wx=a.width(),wy=b.width();
+    check(wx.lo>0&&wy.lo>0,"width");
+    Wide rlo=Wide(lam)*wy.lo/wx.hi,rhi=(Wide(lam)*wy.hi+wx.lo-1)/wx.lo;
+    for(int sw=0;sw<2;sw++){if((sw==0&&rlo>Q)||(sw==1&&rhi<Q))continue;
+      Wide invden=max(Wide(Q),rlo); Int lo=sw==0?Int(rlo):Int(Wide(Q)*Q/rhi),hi=sw==0?Int(min(Wide(Q),rhi)):Int((Wide(Q)*Q+invden-1)/invden);
+      if(hi<cuts.front()||lo>Q)continue;
+      int geom=(2*(sw==0?x.state*N+y.state:y.state*N+x.state)+parity);
+      auto it=lookup.find(geom);if(it==lookup.end())continue;
+      bool flip=(x.length%2)^(parity&&sw);
+      for(int donor:it->second){int dk=donor%W;if(cuts[dk*T]>hi||lo>cuts[(dk+1)*T])continue;
+       for(auto[l,h]:Want[donor]){if(flip){int tmp=D-h;h=D-l;l=tmp;}
+         ranges.push_back({weighted(a,b,l,lam,false),weighted(a,b,h,lam,true)});loops++;
+       }}
+    }
+   }
+   sort(ranges.begin(),ranges.end(),[](Range a,Range b){return a.lo<b.lo;});vector<Range> U;for(auto z:ranges){if(U.empty()||U.back().hi<z.lo)U.push_back(z);else U.back().hi=max(U.back().hi,z.hi);}
+   Row next;size_t q=0;for(auto[l,h]:rem)for(int a=l;a<h;a++){Int x=Int(a)*Q,y=Int(a+1)*Q;while(q<U.size()&&D*U[q].hi<x)q++;if(q<U.size()&&D*U[q].lo<=x&&y<=D*U[q].hi)row_add(next,a,a+1);}
+   for(auto[l,h]:row_difference(rem,next)){o<<r<<" "<<l<<" "<<h<<" "<<p[0]<<" "<<p[1]<<" "<<p[2]<<" "<<depth<<"\n";lost+=h-l;}
+   rem.swap(next);
+  }
+  rows++;cout<<"row "<<r<<" unresolved "<<([&](){int z=0;for(auto[a,h]:rem)z+=h-a;return z;})()<<"\n";
+ }
+ cout<<"FINAL rows "<<rows<<" atoms "<<total<<" excluded "<<lost<<" donor_runs "<<loops<<"\n";return 0;
+}catch(exception&e){cerr<<e.what()<<endl;return 1;}

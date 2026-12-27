@@ -1,0 +1,1 @@
+{"file": "r11-resume-budget.bin", "blocks": 37705, "grid": 128, "shape_product": 1, "shape": 16, "depth": 8, "proved_atoms": 500396, "wanted_atoms": 2241776, "missing_atoms": 1741380, "projected_proved": 500396, "projected_wanted": 2241776, "initial_bad": 28818, "core_atoms": 0, "core_blocks": 0, "root_in_core": false}

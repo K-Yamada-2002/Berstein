@@ -1,0 +1,4 @@
+pops 16384 checks 50160 deletes 5048 invalid 3972 active 142684 pending 9903 elapsed 56.1648
+GC pruned 1111 proved 130899 wanted_rows 11384 pending_rows 8113 missing 204667
+GC pruned 0 proved 130899 wanted_rows 11384 pending_rows 8113 missing 204667
+FINAL pops 16384 checks 50160 deletes 5048 invalidations 3972 proved 130899 pending 8113 root_deleted 0 midpoint_rows 41182 midpoint_lost 504096 seconds 56.4651

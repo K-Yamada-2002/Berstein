@@ -1,0 +1,14 @@
+--- shape_product.cpp
++++ pair_product.cpp
+@@ -796,6 +796,11 @@
+             }
+             donor_mode=0;
+         }else visit(0,0);
++        if(getenv("PAIR_DIRECT") && !need.empty() && depth>=2) {
++            const auto& ax=tree[i][0];const auto& ay=tree[j][0];
++            for(int u=ax.first;u<ax.end&&!need.empty();u++)
++              for(int v=ay.first;v<ay.end&&!need.empty();v++)visit(u,v);
++        }
+         if (need.empty()) return true;
+         // The order of bisection is heuristic. Both closed halves must pass.
+         Box left=box,right=box;

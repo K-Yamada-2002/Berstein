@@ -1,0 +1,1 @@
+{"file": "no-pair-p2048.bin", "blocks": 1326, "grid": 128, "shape_product": 1, "shape": 16, "depth": 6, "proved_atoms": 21574, "wanted_atoms": 63179, "missing_atoms": 41605, "projected_proved": 21574, "projected_wanted": 63179, "initial_bad": 903, "core_atoms": 0, "core_blocks": 0, "root_in_core": false}

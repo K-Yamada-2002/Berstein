@@ -1,0 +1,1 @@
+{"file": "r11-deep4-stripped.bin", "blocks": 25111, "grid": 128, "shape_product": 1, "shape": 16, "depth": 8, "proved_atoms": 260783, "wanted_atoms": 737353, "missing_atoms": 476570, "projected_proved": 260783, "projected_wanted": 737353, "initial_bad": 19916, "core_atoms": 0, "core_blocks": 0, "root_in_core": false}

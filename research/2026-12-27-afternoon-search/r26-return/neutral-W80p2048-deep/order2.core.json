@@ -1,0 +1,1 @@
+{"file": "order2.graft.bin", "blocks": 88, "grid": 128, "shape_product": 1, "shape": 16, "depth": 8, "proved_atoms": 790, "wanted_atoms": 1645, "missing_atoms": 855, "projected_proved": 790, "projected_wanted": 1645, "initial_bad": 55, "core_atoms": 0, "core_blocks": 0, "root_in_core": false}

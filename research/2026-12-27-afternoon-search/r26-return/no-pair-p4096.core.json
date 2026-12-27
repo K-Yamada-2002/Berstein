@@ -1,0 +1,1 @@
+{"file": "no-pair-p4096.bin", "blocks": 2577, "grid": 128, "shape_product": 1, "shape": 16, "depth": 6, "proved_atoms": 41345, "wanted_atoms": 119327, "missing_atoms": 77982, "projected_proved": 41345, "projected_wanted": 119327, "initial_bad": 1955, "core_atoms": 0, "core_blocks": 0, "root_in_core": false}

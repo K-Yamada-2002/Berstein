@@ -1,0 +1,1 @@
+{"file": "r11-deep4-repaired.bin", "blocks": 35048, "grid": 128, "shape_product": 1, "shape": 16, "depth": 8, "proved_atoms": 377596, "wanted_atoms": 896077, "missing_atoms": 518481, "projected_proved": 377596, "projected_wanted": 896077, "initial_bad": 27768, "core_atoms": 0, "core_blocks": 0, "root_in_core": false}

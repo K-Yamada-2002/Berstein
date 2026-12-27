@@ -1,0 +1,1 @@
+{"file": "23-base.bin", "blocks": 6421, "grid": 128, "shape_product": 1, "shape": 16, "depth": 6, "proved_atoms": 105114, "wanted_atoms": 289759, "missing_atoms": 184645, "projected_proved": 105114, "projected_wanted": 289759, "initial_bad": 4842, "core_atoms": 0, "core_blocks": 0, "root_in_core": false}

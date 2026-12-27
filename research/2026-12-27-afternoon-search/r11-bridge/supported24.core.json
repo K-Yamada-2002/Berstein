@@ -1,0 +1,1 @@
+{"file": "supported24.bin", "blocks": 7107, "grid": 128, "shape_product": 1, "shape": 16, "depth": 6, "proved_atoms": 117242, "wanted_atoms": 316457, "missing_atoms": 199215, "projected_proved": 117242, "projected_wanted": 316457, "initial_bad": 5297, "core_atoms": 0, "core_blocks": 0, "root_in_core": false}

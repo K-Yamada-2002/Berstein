@@ -1,0 +1,24 @@
+--- repo/theory/verified/2026-12-26-recurrent-gap-sieve/compressed-opt.cpp	2026-12-27 14:59:06.876924129 +0900
++++ alt/compressed-opt.cpp	2026-12-27 15:02:23.366124915 +0900
+@@ -36,13 +36,15 @@
+ }
+ pair<string,F> strike(string x,string y,F t){
+  auto X=prefix_exact(x),Y=prefix_exact(y);
+- int i=0,j=0;while(F(3)+X.lo[i]+Y.lo[j]<=t){
+-  if(i<int(x.size())&&(j==int(y.size())||X.den[i]<=Y.den[j]))i++;else j++;
+-  if(i>int(x.size())||j>int(y.size()))throw runtime_error("strike");
++ int j=y.size(), best=INT_MAX; string ans; F cap;
++ for(int i=0;i<=int(x.size());i++){
++  if(F(3)+X.lo[i]+Y.lo[j]<=t)continue;
++  while(j>0 && t<F(3)+X.lo[i]+Y.lo[j-1])j--;
++  F z=F(3)+X.lo[i]+Y.lo[j];
++  string a=x.substr(0,i);reverse(a.begin(),a.end());a+="3"+y.substr(0,j);
++  if(i+j<best||(i+j==best&&cap<z)){best=i+j;ans=a;cap=z;}
+  }
+- while(i&&t<F(3)+X.lo[i-1]+Y.lo[j])i--;
+- while(j&&t<F(3)+X.lo[i]+Y.lo[j-1])j--;
+- x.resize(i);y.resize(j);F z=F(3)+X.lo[i]+Y.lo[j];reverse(x.begin(),x.end());return {x+"3"+y,z};
++ if(best==INT_MAX)throw runtime_error("strike");return {ans,cap};
+ }
+ using UW=__uint128_t;constexpr U DS=U(1)<<60;constexpr UW DSS=UW(DS)*DS;
+ struct Grid4{U lowerFloor,lowerCeil,upperFloor,upperCeil;};
