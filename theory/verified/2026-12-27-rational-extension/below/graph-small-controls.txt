@@ -1,0 +1,4 @@
+21/5 cap=134 roots=2 states=9294 edges=15522 stopped=0 cyclicSCC=1 cycleStates=3548 intrinsicBranches=892
+21/5 F 112 11 11111122 11122111 21111122 11222111
+17/4 cap=107 roots=1 states=2358 edges=3808 stopped=0 cyclicSCC=1 cycleStates=548 intrinsicBranches=96
+17/4 F 1112 11 1111111212 1111212111 2111111212 1112212111

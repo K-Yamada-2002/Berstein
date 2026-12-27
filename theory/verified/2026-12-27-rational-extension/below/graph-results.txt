@@ -1,0 +1,5 @@
+43/10 cap=267 roots=1 states=853 edges=1136 stopped=0 cyclicSCC=0 cycleStates=0 intrinsicBranches=0
+907/221 cap=5882 roots=2 states=1500001 edges=2268273 stopped=1
+911/222 cap=5909 roots=2 states=1500001 edges=2250807 stopped=1
+913/222 cap=5909 roots=2 states=1500001 edges=2247074 stopped=1
+919/224 cap=5962 roots=1 states=1500002 edges=2251267 stopped=1

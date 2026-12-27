@@ -1,0 +1,100 @@
+{
+  "rows": 2685,
+  "by_denominator_type": {
+    "composite": {
+      "F": 1523,
+      "S": 129,
+      "Y": 220
+    },
+    "prime": {
+      "F": 795,
+      "S": 15,
+      "Y": 3
+    }
+  },
+  "over_2_50": 41,
+  "max_word": 99,
+  "max_stem": 32,
+  "near_targets": {
+    "4.1 above": {
+      "q": "1226/299",
+      "distance": "1/2990",
+      "kind": "F",
+      "stem_lengths": [
+        4,
+        3
+      ],
+      "return_lengths": [
+        18,
+        18,
+        22,
+        22
+      ],
+      "denominator_product": 31750793804163
+    },
+    "4.2 below": {
+      "q": "1243/296",
+      "distance": "1/1480",
+      "kind": "F",
+      "stem_lengths": [
+        13,
+        14
+      ],
+      "return_lengths": [
+        34,
+        38,
+        11,
+        11
+      ],
+      "denominator_product": 558081191197975
+    },
+    "4.2 above": {
+      "q": "1256/299",
+      "distance": "1/1495",
+      "kind": "F",
+      "stem_lengths": [
+        5,
+        4
+      ],
+      "return_lengths": [
+        18,
+        18,
+        24,
+        24
+      ],
+      "denominator_product": 208689504771220
+    },
+    "frontier below": {
+      "q": "1134/263",
+      "distance": "19091511666338458889028277651/1315000000000000000000000000000000",
+      "kind": "F",
+      "stem_lengths": [
+        11,
+        11
+      ],
+      "return_lengths": [
+        14,
+        14,
+        12,
+        12
+      ],
+      "denominator_product": 35275562
+    },
+    "frontier above": {
+      "q": "1272/295",
+      "distance": "18530801565346125192195177257/295000000000000000000000000000000",
+      "kind": "F",
+      "stem_lengths": [
+        3,
+        3
+      ],
+      "return_lengths": [
+        17,
+        13,
+        14,
+        14
+      ],
+      "denominator_product": 2661381721
+    }
+  }
+}
