@@ -268,3 +268,27 @@ exact Farey census, every gap meeting the conjectured interval has
 width strictly less than $1/1188$. This does not exclude gaps accumulating
 at a rational point or establish that any rational point is interior.
 [Complete combined certificate and replay](2026-12-27-rational-extension/README.md).
+
+## Quantitative criterion for upgrading density one (2026-12-27)
+
+If the actual averaged density in the renewal construction has a Hölder
+seminorm O(r^(-k)) on its ideal flat band, with k below the product of
+the Hölder exponent and the established L1 approximation exponent, its
+density is uniformly positive on the entire normalized annulus.
+This is a conditional inclusion criterion, not a verified estimate for
+the CF measure. Two explicit mixed-radix counterexamples establish why
+positive L1 annulus decay, Frostman exponent >1/2, and density one with
+power error at any finite rational family alone cannot yield an interval.
+[Analytical proof, counterexamples, and finite-scale limit](2026-12-27-density-criterion/README.md).
+
+## Short finite defects near the left frontier (2026-12-27)
+
+For the restricted marked-height set with binary tails outside radius
+four and at least one additional digit 3, an exact maximal model gap
+contains both the present lower reach and the proposed length-ten
+guard. Radius-five finite defects, when the center realizes the
+Markov maximum, still exclude [4.311743,4.311746]. Exact padded
+radius-five and radius-six points escape the respective model
+obstructions and belong to both L and M. These are not gaps in either
+classical spectrum, and no interval is added.
+[Exact model definition, proof and independent matrix replays](../../research/2026-12-27-finite-defect-frontier/README.md).

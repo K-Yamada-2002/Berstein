@@ -1,0 +1,15 @@
+{
+  "target": [
+    "4311743/1000000",
+    "2155873/500000"
+  ],
+  "eligible_pairs": 58025,
+  "initial": 8,
+  "checked": 238,
+  "disjoint": 115,
+  "noncentral_lower_guard": 8,
+  "max_prefix": 11,
+  "open": 0,
+  "frontier": [],
+  "closed": true
+}
