@@ -19,7 +19,7 @@ struct Node {
     Box left,right;
     I w0,w1,t0,t1;
     array<Node*,3> child{};
-    Node(I a,I b,I c,I d,const State &s):a(a),b(b),c(c),d(d),s(s) {
+    Node(I a,I b,I c,I d,const State &s,I outer):a(a),b(b),c(c),d(d),s(s) {
         check(0<d && d<(I(1)<<26) && a>=0 && b>=0 && c>=0 &&
               a<=d && b<=d && c<=d,"matrix");
         I det=a*d-b*c;
@@ -28,7 +28,12 @@ struct Node {
         auto at=[&](I x,bool high)->I {
             W num=V*(W(a)*x+W(b)*U);
             W den=W(c)*x+W(d)*U;
-            return high?divup(num,den):divdown(num,den);
+            I y=high?divup(num,den):divdown(num,den);
+            if(!outer) return y;
+            // Optional P_r(y)=y/(1+r y), r=outer/V. Round the denominator
+            // in the opposite direction, after enclosing the argument.
+            I z=high?divdown(W(outer)*y,V):divup(W(outer)*y,V);
+            return high?divup(W(y)*V,V+z):divdown(W(y)*V,V+z);
         };
         if(!flip) {
             left={at(s.m0,false),at(s.m1,true)};
@@ -39,10 +44,12 @@ struct Node {
         }
         w0=right.lo-left.hi;w1=right.hi-left.lo;
         tag=s.tag;
-        if(W(c)*U<W(d)*s.s0 || W(c)*U>W(d)*s.s1 || w0<=0) tag=-1;
+        // The lower row of the composition with P_r is (c+r a,d+r b).
+        W A=W(c)*V+W(a)*outer, D=W(d)*V+W(b)*outer;
+        if(A*U<D*s.s0 || A*U>D*s.s1 || w0<=0) tag=-1;
         t0=t1=0;
         if(tag<0) return;
-        I l=I(W(c)*U/d),h=I((W(c)*U+d-1)/d),mu=s.s0+s.s1;
+        I l=I(A*U/D),h=I((A*U+D-1)/D),mu=s.s0+s.s1;
         auto correction=[&](I r,I m,I M,bool high)->I {
             // den in [p*q, (p+1)*(q+1)] / U^2.  Work at Z accuracy.
             I p=U+I(W(r)*m/U), q=U+I(W(mu)*M/(2*U));
@@ -70,6 +77,7 @@ struct Node {
 
 struct Projector {
     const Proof &proof;
+    const I outer;
     deque<Node> pool;
     vector<pair<Node*,Node*>> origin;
     vector<I> hist,entries;
@@ -80,12 +88,13 @@ struct Projector {
     uint64_t progress=0;
     Node *stem(const string &w,int i) {
         I a=1,b=0,c=0,d=1;
-        for(char r:w) {
+        check(outer || w!="-","empty unscaled word");
+        if(w!="-") for(char r:w) {
             int j=r-'0';
             check(1<=j && j<=3 && d<(I(1)<<24),"word");
             a+=j*b;c+=j*d;swap(a,b);swap(c,d);
         }
-        pool.emplace_back(a,b,c,d,proof.nodes.at(i));
+        pool.emplace_back(a,b,c,d,proof.nodes.at(i),outer);
         return &pool.back();
     }
     Node *follow(Node *x,int j) {
@@ -94,12 +103,14 @@ struct Projector {
         Node *&q=x->child[j-1];
         if(!q) {
             check(pool.size()<680000,"node budget");
-            pool.emplace_back(x->b,x->a+j*x->b,x->d,x->c+j*x->d,proof.nodes.at(i));
+            pool.emplace_back(x->b,x->a+j*x->b,x->d,x->c+j*x->d,proof.nodes.at(i),outer);
             q=&pool.back();
         }
         return q;
     }
-    explicit Projector(const Proof &p):proof(p),hist(p.H+1),entries(p.roots.size()),lookup(65537) {
+    explicit Projector(const Proof &p,I r=0):proof(p),outer(r),hist(p.H+1),
+            entries(p.roots.size()),lookup(65537) {
+        check(0<=outer && outer<=V,"outer shape");
         for(auto &x:p.roots) {
             Node *a=stem(x.x,x.i), *b=stem(x.y,x.j);
             origin.emplace_back(a,b);
@@ -187,7 +198,7 @@ struct Projector {
         return false;
     }
     bool run(I low,I high,I budget) {
-        check(low>V && low<high && high<2*V && margin>0 && margin<V/(I(1)<<21),"target");
+        check(low>(outer?0:V) && low<high && high<2*V && margin>0 && margin<V/(I(1)<<21),"target");
         front=low;
         while(front<high && attempts<budget) {
             best=front;
