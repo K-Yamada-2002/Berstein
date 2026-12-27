@@ -1,0 +1,44 @@
+{
+  "states": 52,
+  "all_reach_two_hub": true,
+  "ratio_bin": 403,
+  "ratio_verified": true,
+  "records": [
+    {
+      "normalized": [
+        3,
+        8
+      ],
+      "projection_ok": true
+    },
+    {
+      "normalized": [
+        9,
+        14
+      ],
+      "projection_ok": true
+    },
+    {
+      "normalized": [
+        22,
+        175
+      ],
+      "projection_ok": true
+    },
+    {
+      "normalized": [
+        177,
+        198
+      ],
+      "projection_ok": true
+    },
+    {
+      "normalized": [
+        203,
+        206
+      ],
+      "projection_ok": true
+    }
+  ],
+  "scope": "inward physical projection only; no closure"
+}

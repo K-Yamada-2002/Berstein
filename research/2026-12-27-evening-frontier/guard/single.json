@@ -1,0 +1,89 @@
+[
+  {
+    "word": "1131211231",
+    "active": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "terminal": 32,
+    "coordinate": [
+      6132637170,
+      6139133356
+    ],
+    "compatible": true
+  },
+  {
+    "word": "11312112311",
+    "active": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "terminal": 0,
+    "coordinate": [
+      6132643634,
+      6139133356
+    ],
+    "compatible": true
+  },
+  {
+    "word": "11312112312",
+    "active": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      false
+    ],
+    "terminal": 6,
+    "coordinate": [
+      6132639024,
+      6139126595
+    ],
+    "compatible": true
+  },
+  {
+    "word": "11312112313",
+    "active": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "terminal": 33,
+    "coordinate": [
+      6132637170,
+      6139123169
+    ],
+    "compatible": true
+  }
+]

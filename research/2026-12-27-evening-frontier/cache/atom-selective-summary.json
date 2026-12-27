@@ -1,0 +1,490 @@
+{
+  "rows": 80,
+  "retained_atoms_after_round3": 14261,
+  "rows_invalidated_whole": 13,
+  "atoms_recheck_whole": 2433,
+  "atoms_recheck_selective": 842,
+  "atoms_spared": 1591,
+  "detail": [
+    {
+      "row": 13561,
+      "atoms": 192,
+      "invalid": 0,
+      "retained": 192
+    },
+    {
+      "row": 50298,
+      "atoms": 157,
+      "invalid": 0,
+      "retained": 157
+    },
+    {
+      "row": 58266,
+      "atoms": 160,
+      "invalid": 0,
+      "retained": 160
+    },
+    {
+      "row": 226820,
+      "atoms": 189,
+      "invalid": 0,
+      "retained": 189
+    },
+    {
+      "row": 235548,
+      "atoms": 170,
+      "invalid": 0,
+      "retained": 170
+    },
+    {
+      "row": 273465,
+      "atoms": 193,
+      "invalid": 0,
+      "retained": 193
+    },
+    {
+      "row": 276135,
+      "atoms": 145,
+      "invalid": 0,
+      "retained": 145
+    },
+    {
+      "row": 374700,
+      "atoms": 164,
+      "invalid": 0,
+      "retained": 164
+    },
+    {
+      "row": 417459,
+      "atoms": 156,
+      "invalid": 0,
+      "retained": 156
+    },
+    {
+      "row": 533319,
+      "atoms": 199,
+      "invalid": 0,
+      "retained": 199
+    },
+    {
+      "row": 550126,
+      "atoms": 177,
+      "invalid": 97,
+      "retained": 80
+    },
+    {
+      "row": 561733,
+      "atoms": 196,
+      "invalid": 0,
+      "retained": 196
+    },
+    {
+      "row": 562823,
+      "atoms": 163,
+      "invalid": 0,
+      "retained": 163
+    },
+    {
+      "row": 582433,
+      "atoms": 160,
+      "invalid": 0,
+      "retained": 160
+    },
+    {
+      "row": 610411,
+      "atoms": 200,
+      "invalid": 0,
+      "retained": 200
+    },
+    {
+      "row": 627348,
+      "atoms": 180,
+      "invalid": 0,
+      "retained": 180
+    },
+    {
+      "row": 646638,
+      "atoms": 176,
+      "invalid": 0,
+      "retained": 176
+    },
+    {
+      "row": 673325,
+      "atoms": 201,
+      "invalid": 0,
+      "retained": 201
+    },
+    {
+      "row": 698159,
+      "atoms": 166,
+      "invalid": 0,
+      "retained": 166
+    },
+    {
+      "row": 704169,
+      "atoms": 201,
+      "invalid": 0,
+      "retained": 201
+    },
+    {
+      "row": 727479,
+      "atoms": 177,
+      "invalid": 0,
+      "retained": 177
+    },
+    {
+      "row": 757117,
+      "atoms": 187,
+      "invalid": 0,
+      "retained": 187
+    },
+    {
+      "row": 758023,
+      "atoms": 141,
+      "invalid": 0,
+      "retained": 141
+    },
+    {
+      "row": 787840,
+      "atoms": 183,
+      "invalid": 0,
+      "retained": 183
+    },
+    {
+      "row": 805430,
+      "atoms": 179,
+      "invalid": 0,
+      "retained": 179
+    },
+    {
+      "row": 818187,
+      "atoms": 193,
+      "invalid": 0,
+      "retained": 193
+    },
+    {
+      "row": 859611,
+      "atoms": 191,
+      "invalid": 0,
+      "retained": 191
+    },
+    {
+      "row": 864733,
+      "atoms": 190,
+      "invalid": 0,
+      "retained": 190
+    },
+    {
+      "row": 1032933,
+      "atoms": 154,
+      "invalid": 0,
+      "retained": 154
+    },
+    {
+      "row": 1046148,
+      "atoms": 195,
+      "invalid": 0,
+      "retained": 195
+    },
+    {
+      "row": 1084490,
+      "atoms": 169,
+      "invalid": 0,
+      "retained": 169
+    },
+    {
+      "row": 1116264,
+      "atoms": 150,
+      "invalid": 0,
+      "retained": 150
+    },
+    {
+      "row": 1125268,
+      "atoms": 201,
+      "invalid": 0,
+      "retained": 201
+    },
+    {
+      "row": 1167054,
+      "atoms": 171,
+      "invalid": 0,
+      "retained": 171
+    },
+    {
+      "row": 1200450,
+      "atoms": 134,
+      "invalid": 0,
+      "retained": 134
+    },
+    {
+      "row": 1227163,
+      "atoms": 186,
+      "invalid": 0,
+      "retained": 186
+    },
+    {
+      "row": 1235162,
+      "atoms": 196,
+      "invalid": 0,
+      "retained": 196
+    },
+    {
+      "row": 1294858,
+      "atoms": 179,
+      "invalid": 0,
+      "retained": 179
+    },
+    {
+      "row": 1303037,
+      "atoms": 196,
+      "invalid": 0,
+      "retained": 196
+    },
+    {
+      "row": 1304845,
+      "atoms": 166,
+      "invalid": 55,
+      "retained": 111
+    },
+    {
+      "row": 1341285,
+      "atoms": 175,
+      "invalid": 0,
+      "retained": 175
+    },
+    {
+      "row": 1399116,
+      "atoms": 176,
+      "invalid": 1,
+      "retained": 175
+    },
+    {
+      "row": 1442380,
+      "atoms": 189,
+      "invalid": 0,
+      "retained": 189
+    },
+    {
+      "row": 1510258,
+      "atoms": 195,
+      "invalid": 0,
+      "retained": 195
+    },
+    {
+      "row": 1584766,
+      "atoms": 168,
+      "invalid": 0,
+      "retained": 168
+    },
+    {
+      "row": 1617786,
+      "atoms": 164,
+      "invalid": 0,
+      "retained": 164
+    },
+    {
+      "row": 1655221,
+      "atoms": 197,
+      "invalid": 0,
+      "retained": 197
+    },
+    {
+      "row": 1661923,
+      "atoms": 189,
+      "invalid": 0,
+      "retained": 189
+    },
+    {
+      "row": 1669353,
+      "atoms": 167,
+      "invalid": 0,
+      "retained": 167
+    },
+    {
+      "row": 1702545,
+      "atoms": 187,
+      "invalid": 0,
+      "retained": 187
+    },
+    {
+      "row": 1718038,
+      "atoms": 186,
+      "invalid": 0,
+      "retained": 186
+    },
+    {
+      "row": 1734568,
+      "atoms": 191,
+      "invalid": 0,
+      "retained": 191
+    },
+    {
+      "row": 1828802,
+      "atoms": 201,
+      "invalid": 198,
+      "retained": 3
+    },
+    {
+      "row": 1830263,
+      "atoms": 147,
+      "invalid": 0,
+      "retained": 147
+    },
+    {
+      "row": 1830595,
+      "atoms": 198,
+      "invalid": 90,
+      "retained": 108
+    },
+    {
+      "row": 1842718,
+      "atoms": 201,
+      "invalid": 8,
+      "retained": 193
+    },
+    {
+      "row": 1855330,
+      "atoms": 202,
+      "invalid": 137,
+      "retained": 65
+    },
+    {
+      "row": 1858500,
+      "atoms": 185,
+      "invalid": 36,
+      "retained": 149
+    },
+    {
+      "row": 1864354,
+      "atoms": 169,
+      "invalid": 162,
+      "retained": 7
+    },
+    {
+      "row": 1890578,
+      "atoms": 133,
+      "invalid": 0,
+      "retained": 133
+    },
+    {
+      "row": 1903136,
+      "atoms": 135,
+      "invalid": 0,
+      "retained": 135
+    },
+    {
+      "row": 1966051,
+      "atoms": 176,
+      "invalid": 0,
+      "retained": 176
+    },
+    {
+      "row": 1972602,
+      "atoms": 188,
+      "invalid": 0,
+      "retained": 188
+    },
+    {
+      "row": 2012065,
+      "atoms": 136,
+      "invalid": 0,
+      "retained": 136
+    },
+    {
+      "row": 2050072,
+      "atoms": 189,
+      "invalid": 1,
+      "retained": 188
+    },
+    {
+      "row": 2058850,
+      "atoms": 187,
+      "invalid": 21,
+      "retained": 166
+    },
+    {
+      "row": 2068157,
+      "atoms": 198,
+      "invalid": 4,
+      "retained": 194
+    },
+    {
+      "row": 2176955,
+      "atoms": 194,
+      "invalid": 0,
+      "retained": 194
+    },
+    {
+      "row": 2192443,
+      "atoms": 184,
+      "invalid": 32,
+      "retained": 152
+    },
+    {
+      "row": 2424158,
+      "atoms": 189,
+      "invalid": 0,
+      "retained": 189
+    },
+    {
+      "row": 2465331,
+      "atoms": 201,
+      "invalid": 0,
+      "retained": 201
+    },
+    {
+      "row": 2508724,
+      "atoms": 159,
+      "invalid": 0,
+      "retained": 159
+    },
+    {
+      "row": 2521611,
+      "atoms": 150,
+      "invalid": 0,
+      "retained": 150
+    },
+    {
+      "row": 2550281,
+      "atoms": 199,
+      "invalid": 0,
+      "retained": 199
+    },
+    {
+      "row": 2556229,
+      "atoms": 197,
+      "invalid": 0,
+      "retained": 197
+    },
+    {
+      "row": 2559891,
+      "atoms": 188,
+      "invalid": 0,
+      "retained": 188
+    },
+    {
+      "row": 2570735,
+      "atoms": 166,
+      "invalid": 0,
+      "retained": 166
+    },
+    {
+      "row": 2592804,
+      "atoms": 143,
+      "invalid": 0,
+      "retained": 143
+    },
+    {
+      "row": 2597215,
+      "atoms": 195,
+      "invalid": 0,
+      "retained": 195
+    },
+    {
+      "row": 2620209,
+      "atoms": 184,
+      "invalid": 0,
+      "retained": 184
+    }
+  ]
+}

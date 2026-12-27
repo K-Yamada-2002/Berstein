@@ -687,3 +687,29 @@ $[4.3118997824499431300111733,4.312]$ の包含を従来の区間に重ね、4.5
 - Short13全2ハブの初帰還語だけからなる一状態IFSでは5,171語で次元>0.61、18語（最長7）だけでも次元>1/2。生DFA・有理微分で独立検算。新しい二次元閉表のGMP有理検査を作り正負対照で検証。指定18語、固定格子・子長方形の一回帰閉被覆では厳密消去で空になるが、(H)や実和集合の区間を否定しない。[誘導帰還と検査](../research/2026-12-23-evening-bundles/low-transfer.md)。
 
 本回の探索候補や中断状態は新区間と区別する。
+
+## 2026-12-27 evening: dependency-aware narrowing and contextual guards (draft)
+
+- **Change:** cache all child atom spans consumed by a successful whole
+  query, then invalidate only parent proofs whose actual spans disappear
+  from a narrower frozen mask. Additionally attach the parent atoms
+  touched by each consumed span. **Why:** reuse exact proofs rather than
+  rerunning all rows, or all atoms of an impacted row. **Scope:** full R13
+  round-3 capture census and independently replayed donor-only 80-row
+  controls, including the exact real deletion wave and atom-selective
+  pilot; no closed table. [Details](../research/2026-12-27-evening-frontier/cache/README.md).
+- **Change:** split the full length-ten guard's later repair by disjoint
+  complete-row intervals while retaining all original flags in both
+  checks, and compare strict direct covered rows, hybrid protection and
+  a concrete interacting flag obstruction. **Why:** checkpoint expensive
+  later proofs without accidentally treating an omitted flag as safe.
+  **Scope:** full initial inverse pass; later exact partitions still
+  in progress. No interval extension.
+- **Change:** monitor a literal context extending an active word by one
+  nonactive digit rather than excluding the entire active prefix. An
+  independent literal-prefix automaton gives a smaller conditional cap;
+  finite countdown plus literal-duty length provides a separate
+  well-founded protection principle. **Why:** permits more continuation
+  choices than the short active-word ban. **Scope:** exact rank-free
+  guard, conditional induction principle; a new mixed flag census and
+  full replacement proof are required. [Evening record](../research/2026-12-27-evening-frontier/README.md).

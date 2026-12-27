@@ -1,0 +1,16 @@
+shard 0 flags 500 CPU 7.46797
+shard 2 flags 500 CPU 12.88
+shard 1 flags 500 CPU 13.5728
+shard 3 flags 500 CPU 12.4907
+shard 2 flags 1000 CPU 46.9072
+shard 0 flags 1000 CPU 55.8505
+shard 2 flags 1500 CPU 69.5768
+DONE first shard 2 flags 1658 failed 82 boxes 22897146 CPU 82.6419
+shard 0 flags 1500 CPU 77.2655
+shard 1 flags 1000 CPU 82.2826
+shard 1 flags 1500 CPU 102.681
+DONE first shard 0 flags 1659 failed 72 boxes 24321552 CPU 96.769
+shard 3 flags 1000 CPU 84.3091
+DONE first shard 1 flags 1658 failed 83 boxes 31076934 CPU 118.1
+shard 3 flags 1500 CPU 114.876
+DONE first shard 3 flags 1658 failed 63 boxes 32473097 CPU 122.121

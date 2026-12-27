@@ -1,0 +1,38 @@
+{
+  "words": [
+    [
+      17,
+      "11312112313",
+      11
+    ],
+    [
+      17,
+      "11312112312",
+      10
+    ]
+  ],
+  "entry": [],
+  "upper": "539/125",
+  "counts": [
+    [
+      17,
+      "11312112313",
+      22299
+    ],
+    [
+      17,
+      "11312112312",
+      130947
+    ]
+  ],
+  "flags": 153246,
+  "extra": 0,
+  "prefixes": 5,
+  "root_flags": [],
+  "flag_sha": "a77963a3f19bd06ed9a3c8434b8694c1e04f21c2ae6af708a30bd4e42ba9143e",
+  "early_rank4_records": 0,
+  "source": "3f81a05b2bf7be8916d799b8fe843f592fa6e390abbf4ddd9cee9388e85a9935",
+  "early": "7f633d103575bce716f580c66daa387e47aba6cc73cea824787d24f62d13c858",
+  "conditional_cap_target": "4.311784014240",
+  "scope": "preparatory mixed/full active suffix census; rank residual indexed by active part, old all-active proof driver is inapplicable"
+}

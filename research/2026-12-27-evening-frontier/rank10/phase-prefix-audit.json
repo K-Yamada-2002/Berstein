@@ -1,0 +1,47 @@
+{
+  "initial_cells": 5199,
+  "completed_phases": [
+    {
+      "phase": 1,
+      "input_cells": 5199,
+      "accepted": 3579,
+      "remaining": 1620,
+      "receipt_sha": "7d22175f35980f59930abe92e6d9a6b99813c3c3feb4634656f68961f4107a48"
+    },
+    {
+      "phase": 2,
+      "input_cells": 1620,
+      "accepted": 113,
+      "remaining": 1507,
+      "receipt_sha": "78fd7cd8ddc7cbf49cafbe563a8d56db6d5d2443ae05d2d21f67e5e5696c967e"
+    },
+    {
+      "phase": 3,
+      "input_cells": 1507,
+      "accepted": 812,
+      "remaining": 695,
+      "receipt_sha": "e0ff77062ab5a305eba96ae60dcec8878e998e8ff5edce5e484f9d138d235e20"
+    },
+    {
+      "phase": 4,
+      "input_cells": 695,
+      "accepted": 249,
+      "remaining": 446,
+      "receipt_sha": "9d41bbd6652428bd0e596bce5b22a9b53c9da205913f67837a01ca96bedd25fe"
+    }
+  ],
+  "unresolved_after_complete_phases": 446,
+  "partial_next_phase": [
+    {
+      "file": "phase5.part0.txt.tmp",
+      "complete_records": 0,
+      "accepted_local_records": 0
+    },
+    {
+      "file": "phase5.part1.txt.tmp",
+      "complete_records": 0,
+      "accepted_local_records": 0
+    }
+  ],
+  "scope": "exact partition and duty identity; partial shard output not a complete phase"
+}

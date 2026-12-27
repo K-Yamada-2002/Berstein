@@ -1,17 +1,17 @@
 {
   "flags": 416633,
   "prefixes": 16,
-  "checked": 310000,
-  "remaining": 106633,
-  "refused": 6000,
-  "accepted": 304000,
+  "checked": 416633,
+  "remaining": 0,
+  "refused": 8163,
+  "accepted": 408470,
   "counters": {
-    "pairs": 2301665852,
-    "ratios": 416722330,
-    "bins": 1007419100,
-    "requests": 1682361708,
-    "boxes": 1685464694,
-    "visits": 294180384
+    "pairs": 4116744611,
+    "ratios": 766105173,
+    "bins": 1851717342,
+    "requests": 3134075901,
+    "boxes": 3139237541,
+    "visits": 543285984
   },
   "receipt_sha256s": {
     "part0.json": "f80fa4c9f9b56ab6914da0a806abd3616acf960d8ed1fefc5b96fe21196dba79",
@@ -24,7 +24,13 @@
     "part-190000-220000.json": "5b2017648ea05572c7da89f7f317efec1c10b3c4b3a2f4c99349c28a6c5c185e",
     "part-220000-250000.json": "3f865af25a60a5b839cc686b722ef7d6a9d0c53fda8db4019e4d3aa11cbb7fe7",
     "part-250000-280000.json": "fa87d186ef42e446c5a29b1efbefe05a03829450235117aade9af7e794306f57",
-    "part-280000-310000.json": "9444d6f7aaf9010a1d442a291ad0ffb76af9817efca556217bec7432954c25de"
+    "part-280000-310000.json": "9444d6f7aaf9010a1d442a291ad0ffb76af9817efca556217bec7432954c25de",
+    "part-310000-330000.json": "e4fb79f55176c55445a8adae20708c14ee8fdad1580b93aefcfa299c35f7d356",
+    "part-330000-350000.json": "280338f343b702c5867b5cf46ca7ac5712f6bdec829342c2a85686b16b6b29af",
+    "part-350000-370000.json": "b0f56c1820a52c0d4840d3bfdb73bf5d31ab63da30b50ae87af551356291b803",
+    "part-370000-390000.json": "61aee85fb66c02b8413781e324adf32234d8d9842bf988b47136d73bbf4108cb",
+    "part-390000-410000.json": "ebca40320697ced881d0ed5cbb875bb679ecab6446e53f2692a3e03eb1b46da3",
+    "part-410000-416633.json": "5aa17b946fa2ecbeb7d60482edc0711bb21145247e242ab974f3d60b9aa40299"
   },
   "input_sha256s": {
     "length10.flags.txt": "ab10df06d951990e84c8f4a73c1aa8da7c4b5aae3d24779ce30dcd1156cdacea",
@@ -33,5 +39,6 @@
     "rows": "97828b0f11b1209d6d0a7ffa5136442d3b136cfb56a0014da17242367651b3f0",
     "bres": "3f81a05b2bf7be8916d799b8fe843f592fa6e390abbf4ddd9cee9388e85a9935",
     "lowres": "7f633d103575bce716f580c66daa387e47aba6cc73cea824787d24f62d13c858"
-  }
+  },
+  "first_complete_sha256": "559944c2a53ac59c91ecc487170c140e72fe38a357e8787387c64e895738b0e8"
 }

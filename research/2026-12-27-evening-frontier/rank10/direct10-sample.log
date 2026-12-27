@@ -1,0 +1,9 @@
+processed 1000 passed 999 atoms 54749 good 54733
+processed 2000 passed 1998 atoms 107842 good 107824
+processed 3000 passed 2997 atoms 142173 good 142154
+processed 4000 passed 3996 atoms 176809 good 176673
+processed 5000 passed 4996 atoms 206573 good 206437
+processed 6000 passed 5995 atoms 236550 good 236413
+processed 7000 passed 6992 atoms 275895 good 275678
+processed 8000 passed 7991 atoms 310080 good 309732
+FINAL 416633 flags 8470 rows 8461 accepted 323547 atoms 323199 covered

@@ -35,3 +35,15 @@ above the reference upper bound (the smallest separation exceeds 5.7437e-5). Thi
 spectrum or about an optimized different family of bans, only the tested
 one-for-one alternatives in the existing relaxed machine. The reference
 pattern remains necessary to attain its bound in that restricted design.
+
+## 27 December evening: complete first inverse pass
+
+All 416,633 initial flags were checked, 408,470 accepted and 8,163
+refused (to be handled by later local protection/repair). All range
+receipts partition the exact full input; 4,116,744,611 incoming pairs,
+3,139,237,541 boxes. The generated complete first-pass binary SHA-256
+is 559944c2a53ac59c91ecc487170c140e72fe38a357e8787387c64e895738b0e8.
+The first pass alone does not prove closure. The evening continuation
+splits the later refused cells into disjoint complete-row subsets
+while retaining the full original flag census in both runs.
+[Evening continuation](../../2026-12-27-evening-frontier/README.md).
