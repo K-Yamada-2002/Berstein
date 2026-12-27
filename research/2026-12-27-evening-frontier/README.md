@@ -148,3 +148,56 @@ literal-prefix product graph verifies a conditional cap
 candidate). Changing the full flag set invalidates automatic reuse of
 the old inverse-repair receipts; this is an alternative for a future
 replay, not a proved extension.
+
+### Matched selected inverse test of the alternative guard
+
+On the same 8,470 direct row/rank jobs the alternative third word
+accepts 8,463 strict queries instead of 8,461, rescuing two jobs
+and introducing no new failures in that sample. An exact selected
+inverse test with the full alternative flag input checked 384 new
+flags (379 accepted), 192 common previously accepted flags
+(all accepted), and 192 common previously refused flags (none
+repaired). The previous third word contributed 1,557 first-pass
+refusals out of 74,027 marks. This is a diagnostic sample, not a
+full inverse comparison. In particular the unchanged hard
+obligations do not disappear when the third word is replaced.
+
+### Further completed repairs and concrete bottleneck
+
+Both disjoint row subsets completed phases 1–5. The prefix has
+331 cells left and the suffix 96; their full 427-cell, 524-flag
+remaining identity census is preserved. A striking concentration:
+275 cells have only the state17 condition 1131211231, and another
+22 cells have it among several pending conditions. Replacing the
+third state32 word by the alternative removes 40 old pending flag
+identities, but only three whole pending-cell duty lists, and adds
+new flags at those cells. Replacing the broad second word by the
+mixed context changes most pending identities but does not by
+itself establish any repair. This is why the new mixed protection
+pilot targets that actual bottleneck rather than just increasing
+all search depths. Phase 6 and the mixed whole-atom/actual-arrival
+pilots were still in progress when this checkpoint was written.
+
+The exact full R13 round-4 recheck yielded 471,357,383 retained
+candidate atoms and again preserved the conditional root, with
+339,989 next invalidated rows. A concrete shortest dependency
+chain for the chosen whole-row cached proofs is
+757117 → 375597 → 1353925 → 2544551, where the last proof needs
+donor row 595143 atoms [104,182), but atom 104 has disappeared
+in the round-4 candidate. This is a diagnostic of these selected
+proofs, not an obstruction to all covering strategies. The next
+recheck captures the finer atom-labelled dependencies. Neither
+the retained root nor the cache correctness implies global closure.
+
+Restart data are hash-bound separately from this public record.
+Full rank10 first receipt and completed phase checkpoint SHA-256
+840d47223604775f8011621483e5a97b5b75cb1d5ffb2e745accec8ec5f2c452;
+R13 round3 cache archive
+81b1ad0254800eff28badd9272fb80b7825105dc8d2a43fc17c82d6fc6fb9167;
+round4 cache archive
+627beae3162e6c02b4ea8012406437d239ee7423ea0854f1cb0a2f56399d06e1.
+The local-phased-resume driver can continue an externally hash-bound,
+newline-complete shard prefix (the snapshot helper truncates the
+last incomplete record); old proof-work counters for a resumed
+partial shard are not reconstructed. Exact cell identity and
+acceptance partition must still be checked.

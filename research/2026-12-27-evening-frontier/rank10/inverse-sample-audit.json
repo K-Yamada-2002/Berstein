@@ -1,0 +1,18 @@
+{
+  "results": {
+    "old_refused": {
+      "sampled": 192,
+      "accepted": 0
+    },
+    "new": {
+      "sampled": 384,
+      "accepted": 379
+    },
+    "old_accepted": {
+      "sampled": 192,
+      "accepted": 192
+    }
+  },
+  "old_third_refused": 1557,
+  "scope": "selected inverse sample only; no closure"
+}

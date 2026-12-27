@@ -109,3 +109,25 @@ implement the global atom-selective update loop.
   that control.
 
 See the exact machine-readable receipts, source, and restart notes.
+
+### Round 4 and the mixed-cache next check
+
+Round 4 completed the exact 364,731 invalidated-row queries against
+frozen round 3. 86,553 fully retained; 278,178 trimmed, deleting
+1,494,333 atoms (2,199,696 queries, 810.5 seconds measured). The
+new candidate has 471,357,383 atoms and the same 187 root atoms.
+The independent physical root projection again passes, conditional
+on global closure. Scanning the latest row proof records from the
+two rounds gives 339,989 invalidated rows and 2,287,979 reusable
+rows (no unseen rows). There is still no accepted global closure.
+
+Round 5 uses the finer parent-atom capture format on this exact
+next target set against frozen round 4. The converter
+`atomcache-to-row.cpp` merges parent-labelled spans into the
+older conservative whole-row interface; `cache-mixed-targets.cpp`
+accepts newest-first A: (atom-labelled) or R: (whole-row) caches
+and selects only invalidated current atoms. Tiny test: one missing
+donor span invalidates one parent atom instead of all three;
+exact conservative conversion yields the same whole-row invalidation
+as before. This is a restart/selection tool, not an independent
+interval verifier.

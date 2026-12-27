@@ -28,17 +28,24 @@
       "accepted": 249,
       "remaining": 446,
       "receipt_sha": "9d41bbd6652428bd0e596bce5b22a9b53c9da205913f67837a01ca96bedd25fe"
+    },
+    {
+      "phase": 5,
+      "input_cells": 446,
+      "accepted": 115,
+      "remaining": 331,
+      "receipt_sha": "56a73e2055386074c94e5e5b631a5ea3510b987b6410bf92c5f51edb07770844"
     }
   ],
-  "unresolved_after_complete_phases": 446,
+  "unresolved_after_complete_phases": 331,
   "partial_next_phase": [
     {
-      "file": "phase5.part0.txt.tmp",
+      "file": "phase6.part0.txt.tmp",
       "complete_records": 0,
       "accepted_local_records": 0
     },
     {
-      "file": "phase5.part1.txt.tmp",
+      "file": "phase6.part1.txt.tmp",
       "complete_records": 0,
       "accepted_local_records": 0
     }

@@ -1,0 +1,109 @@
+{
+  "completed_phases": {
+    "prefix": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "suffix": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "unresolved_cells_after_completed_phases": 427,
+  "unresolved_flags": 524,
+  "flags_by_word": [
+    [
+      "17",
+      "1131211231",
+      297
+    ],
+    [
+      "17",
+      "1121311231",
+      101
+    ],
+    [
+      "32",
+      "32113121123",
+      47
+    ],
+    [
+      "32",
+      "3231323132",
+      40
+    ],
+    [
+      "32",
+      "321121311231",
+      39
+    ]
+  ],
+  "cells_by_word": [
+    [
+      "17",
+      "1131211231",
+      297
+    ],
+    [
+      "17",
+      "1121311231",
+      101
+    ],
+    [
+      "32",
+      "32113121123",
+      47
+    ],
+    [
+      "32",
+      "3231323132",
+      40
+    ],
+    [
+      "32",
+      "321121311231",
+      39
+    ]
+  ],
+  "cells_with_only_this_word": [
+    [
+      "17",
+      "1131211231",
+      275
+    ],
+    [
+      "17",
+      "1121311231",
+      87
+    ],
+    [
+      "32",
+      "3231323132",
+      3
+    ],
+    [
+      "32",
+      "32113121123",
+      1
+    ]
+  ],
+  "alternative_third_word": {
+    "removed_old_pending_flags": 40,
+    "cells_with_all_old_pending_flags_removed": 3,
+    "such_cells_with_no_newly_added_flags": 0,
+    "new_flags_at_old_pending_cells": 56
+  },
+  "mixed_second_word": {
+    "removed_old_pending_flags": 297,
+    "cells_with_all_old_pending_flags_removed": 275,
+    "such_cells_with_no_newly_added_flags": 1,
+    "new_flags_at_old_pending_cells": 336
+  },
+  "scope": "identity changes only, never a reuse of proof acceptance across changed guards"
+}

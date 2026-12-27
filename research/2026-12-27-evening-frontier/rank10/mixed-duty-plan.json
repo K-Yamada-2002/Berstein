@@ -1,0 +1,24 @@
+{
+  "flags": 438572,
+  "prefixes": 16,
+  "sha": "57abd2944667a3bddce0d4d3d1b157a00cd71ad73d38678c4b311efd92aee856",
+  "target": [
+    [
+      "120479",
+      "31",
+      "1",
+      "0",
+      "17",
+      "11312112312"
+    ],
+    [
+      "120479",
+      "31",
+      "1",
+      "2",
+      "32",
+      "32113121123"
+    ]
+  ],
+  "scope": "mixed candidate, not old all-active driver"
+}
