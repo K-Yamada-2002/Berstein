@@ -1217,3 +1217,9 @@ a closed table or a general performance claim.
   exclusion in [4.311743,4.311746], and exact common-spectrum points
   beyond each restricted exclusion. No new classical gap or interval.
   [Proof and replays](../research/2026-12-27-finite-defect-frontier/README.md).
+
+## 2026-12-28　警戒語の前後を指定し、読み残しでランクを制限する
+
+- **変更点**　手の途中に始まる警戒語について、始点に入る直前の辺と核の後の非警戒辺も照合する。旧表の 19 段のランクを使い、代替手ではまだ完成し得る核の接尾語ごとに子のランクを制限する。共有された次桁制限でも実際の通常状態の形の範囲を使える。
+- **効果**　長さ 11 以上の連続警戒辺をいくら禁止しても残る[長さ 10 の障害](../research/2026-12-27-active-run-obstruction/README.md)を避けた。区画全体で成功した指示の証明は、形の格子を細分した後にも使える。
+- **検証範囲**　[6 条件の証明と検査器](../research/2026-12-28-escape/README.md)で 392,531 件の印を全て処理。ランクを仮定しない高さ評価と入口、無限接続を合わせ、$[(1590574013425-12288665\sqrt{10})/368879893278,4.312]\subset L_3\cap M_3$ を得た。4.1 への接続と成分の真の左端は未決。公開台帳への反映はレビュー後の判断に委ねる。

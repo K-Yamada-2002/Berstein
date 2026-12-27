@@ -1,0 +1,124 @@
+{
+  "label": "diagnostic only, closure unfinished",
+  "plan": {
+    "counts": [
+      27618,
+      22299,
+      49407,
+      6769,
+      155058,
+      131307
+    ],
+    "deleted": 68,
+    "flags": 392526,
+    "limit_count": 7153,
+    "extension_checks": 2688,
+    "min_ratio_bound": "2016874587966247650137802233219525310344850032403108936231895207029791318849449287654756673701549196139542979116961219964160704512/146295713079567981601694318111358513714119947884240839577733191375104469712682672595185907322216147392485923443230017927229757745",
+    "max_ratio": "1099511627776/97770352357",
+    "sha256": "db76f7f82833d42eba613aab3bf775f9f3bb855b8812043c586c1bd3820e0a0b"
+  },
+  "guard": "4.31179903450497617882924515692615026606532580217551822103293248404",
+  "failed": [
+    [
+      802823,
+      205
+    ],
+    [
+      838630,
+      5
+    ]
+  ],
+  "attempt": {
+    "flags": 392526,
+    "prefixes": 26,
+    "pairs": 1886747568,
+    "ratios": 382093444,
+    "bins": 817458233,
+    "requests": 299534215,
+    "boxes": 301027612,
+    "visits": 297069561,
+    "refused": 3678,
+    "cells": 3238,
+    "passes": [
+      {
+        "resolution": 16,
+        "depth": 8,
+        "cutoff": 6,
+        "local": 0,
+        "tested": 89070,
+        "success": 67997,
+        "local_tests": 0,
+        "local_success": 0,
+        "empty_ratio": 0,
+        "remaining": 489,
+        "resolved": 2749
+      },
+      {
+        "resolution": 16,
+        "depth": 12,
+        "cutoff": 6,
+        "local": 0,
+        "tested": 28891,
+        "success": 25684,
+        "local_tests": 0,
+        "local_success": 0,
+        "empty_ratio": 0,
+        "remaining": 306,
+        "resolved": 183
+      },
+      {
+        "resolution": 16,
+        "depth": 12,
+        "cutoff": 5,
+        "local": 0,
+        "tested": 71166,
+        "success": 66078,
+        "local_tests": 0,
+        "local_success": 0,
+        "empty_ratio": 0,
+        "remaining": 169,
+        "resolved": 137
+      },
+      {
+        "resolution": 16,
+        "depth": 12,
+        "cutoff": 5,
+        "local": 1,
+        "tested": 37016,
+        "success": 34202,
+        "local_tests": 5734,
+        "local_success": 2831,
+        "empty_ratio": 0,
+        "remaining": 92,
+        "resolved": 77
+      },
+      {
+        "resolution": 32,
+        "depth": 14,
+        "cutoff": 4,
+        "local": 1,
+        "tested": 123952,
+        "success": 119369,
+        "local_tests": 7494,
+        "local_success": 7102,
+        "empty_ratio": 0,
+        "remaining": 3,
+        "resolved": 89
+      },
+      {
+        "resolution": 64,
+        "depth": 16,
+        "cutoff": 4,
+        "local": 1,
+        "tested": 66973,
+        "success": 66155,
+        "local_tests": 65,
+        "local_success": 21,
+        "empty_ratio": 0,
+        "remaining": 2,
+        "resolved": 1
+      }
+    ],
+    "unresolved": 2
+  }
+}
