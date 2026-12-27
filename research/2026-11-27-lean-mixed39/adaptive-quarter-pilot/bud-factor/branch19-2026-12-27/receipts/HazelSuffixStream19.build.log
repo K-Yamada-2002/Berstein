@@ -1,0 +1,4 @@
+'Berstein.HazelSuffixStream19.suffixAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelSuffixStream19.suffix_stream_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelSuffixStream19.shifted_tail_in_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelSuffixStream19.value_of_cut' depends on axioms: [propext, Classical.choice, Quot.sound]

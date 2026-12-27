@@ -1,0 +1,11 @@
+rank grid: 5945479 first records, 194286030 distinct atoms
+local receipt 16 accepted; 1 local roots
+local receipt 23 accepted; 2 local roots
+local receipt 31 accepted; 3 local roots
+missing-child negative control rejected
+missing-child negative control rejected
+local receipt 13900 accepted; 4174 local roots
+local receipt 13901 accepted; 4175 local roots
+local receipt 13902 accepted; 4176 local roots
+local receipt 13903 accepted; 4177 local roots
+every 4177 successful arrival-subbox protection and 1538 child jobs accepted; local { rows := 4177, boxes := 7767, donors := 52323, leaves := 5972, splits := 1795 }, child { rows := 1538, boxes := 109350, donors := 329463, leaves := 55444, splits := 53906 }; not the full inverse cover

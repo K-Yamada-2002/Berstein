@@ -871,3 +871,23 @@ from completeness of the full inverse-parent cover and ranks 1–8.
 The new numerical interval is **not** claimed Lean-verified. All
 sources and reproducible evidence are in
 [branch19-2026-12-26](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/branch19-2026-12-26/README.md).
+
+## 2026-12-27: direct safe selected-donor covers (Lean draft)
+
+Instead of needing an inverse reroute for every possible original
+parent hand, test the actual chosen first-band tree and regenerate
+only its unsafe rows. The stricter Lean donor predicate keeps the
+rank/digit constraints, verifies no newly fired flag for every donated
+atom, and has a kernel-proved cached equivalent. A separate hybrid
+predicate allows a fired duty only when it is explicitly included in
+an existing whole-atom protection job. Actual selection must follow
+the protected future; unconditional deletions cannot be admitted.
+The rank-8 screen found only 258 of 205,337 rows with a fired flag.
+The actual verification receipts and remaining rows are documented in
+[the 27 December draft](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/branch19-2026-12-27/README.md).
+The global corrected infinite path and newer endpoint are not claimed.
+
+The flag-only checker can reuse the previous geometric acceptance of
+the byte-identical selected tree, with a kernel theorem combining
+the all-donation-flag test and the old capped-rank tree acceptance.
+This avoids a second geometric replay of unchanged clear trees.

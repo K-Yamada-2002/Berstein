@@ -1,0 +1,15 @@
+new36/HazelRealizedCoordinate19.lean:63:15: warning: This simp argument is unused:
+  hsign
+
+Hint: Omit it from the simp argument list.
+  simp only [h̵s̵i̵g̵n̵,̵Bool.false_eq_true, ̲if_false] at H
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+new36/HazelRealizedCoordinate19.lean:72:15: warning: This simp argument is unused:
+  hsign
+
+Hint: Omit it from the simp argument list.
+  simp only [̵h̵s̵i̵g̵n̵,̵i̵f̵_̵t̵r̵u̵e̵]̵[̲i̲f̲_̲t̲r̲u̲e̲]̲ at H
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Berstein.HazelRealizedCoordinate19.coordinate_from_sum' depends on axioms: [propext, Classical.choice, Quot.sound]

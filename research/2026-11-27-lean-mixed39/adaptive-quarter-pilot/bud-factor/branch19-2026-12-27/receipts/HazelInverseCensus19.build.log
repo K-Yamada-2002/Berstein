@@ -1,0 +1,4 @@
+'Berstein.HazelInverseCensus19.inverse_ratio_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelInverseCensus19.inverse_bin_retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelInverseCensus19.parent_rank_retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelInverseCensus19.actual_parent_rank' depends on axioms: [propext, Classical.choice, Quot.sound]

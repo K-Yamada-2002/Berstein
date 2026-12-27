@@ -44,3 +44,18 @@ local protection/exterior-cut receipts have been checked. The full
 inverse-parent cover and first-band trees of ranks 1–8 are not yet
 complete in Lean. The numerical endpoint and Lean-verified interval
 on this branch remain unchanged.
+
+### Branch-19 continuation and direct safe covers (27 December, draft)
+
+The [next progress index](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/branch19-2026-12-27/README.md)
+adds the full rank-8 replay and the earlier local-arrival phases 4–5,
+plus a sufficient direct safe-donor tree checker. Actual physical
+streams, fired-duty exclusion and ranked pair chains are connected in
+kernel theorems; global corrected path existence is still outstanding.
+The verified interval is unchanged.
+
+The flag-only lemma `HazelFlagOnly19.direct_of_checked_and_flags`
+combines original accepted geometry with a separate safe-donor check on
+the *same* tree. The hybrid checker has the explicit whole-atom bank
+protection premise. The 27 December record names the exact input
+partition and acceptance evidence, separately from path closure.

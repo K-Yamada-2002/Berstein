@@ -1,0 +1,14 @@
+new36/HazelCutSafety19.lean:24:5: warning: Variable name `ha` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'Berstein.HazelCutSafety19.mark_length' depends on axioms: [propext]
+'Berstein.HazelCutSafety19.split_mark_at_cut' depends on axioms: [propext, Quot.sound]
+'Berstein.HazelCutSafety19.internal_fires' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelCutSafety19.zero_fires' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelCutSafety19.supported_suffix_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelCutSafety19.flag_of_required' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelCutSafety19.append_avoid_marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelCutSafety19.safe_chunks_avoid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelCutSafety19.root_cut_safe' depends on axioms: [propext, Classical.choice, Quot.sound]

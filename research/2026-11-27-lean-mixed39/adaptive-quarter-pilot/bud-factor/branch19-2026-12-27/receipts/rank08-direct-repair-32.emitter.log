@@ -1,0 +1,19 @@
+unproved 56986 136 -417 -416
+unproved 104178 248 -153 -152
+unproved 127642 304 -153 -152
+unproved 139374 332 -153 -152
+unproved 411782 982 -95 -94
+unproved 482139 1150 -130 -129
+unproved 550447 1313 -119 -118
+unproved 604380 1442 -237 -236
+unproved 705671 1684 -344 -343
+unproved 770833 1839 -127 -126
+unproved 916171 2186 -182 -181
+unproved 1031395 2461 -183 -182
+unproved 1033200 2465 -54 -53
+unproved 1043815 2491 -333 -332
+unproved 1047963 2501 -375 -374
+unproved 1195047 2852 -360 -359
+unproved 1409501 3363 -15 -14
+unproved 1429791 3412 -256 -255
+{"cells":20,"intervals":29,"atoms":32,"boxes":830,"nodes":91470,"donors":301895,"max_depth":16,"failures":18}

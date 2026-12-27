@@ -1,0 +1,3 @@
+'Berstein.HazelDirectSafe19.direct_donor_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelDirectSafe19.direct_tree_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelDirectSafe19.cachedDirectTree_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

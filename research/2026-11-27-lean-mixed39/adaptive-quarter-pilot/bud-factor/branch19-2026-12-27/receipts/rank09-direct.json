@@ -1,0 +1,13 @@
+{
+  "scope": "selected tree donation flags; no inverse cover",
+  "rows": 101444,
+  "donors": 1519423,
+  "strict_bad_rows": 113,
+  "strict_good_rows": 101331,
+  "strict_bad_donors": 1124,
+  "strict_fires": 1377,
+  "unprotected_bad_rows": 31,
+  "unprotected_bad_donors": 99,
+  "unprotected_fires": 145,
+  "distinct_flagged_cells": 131
+}

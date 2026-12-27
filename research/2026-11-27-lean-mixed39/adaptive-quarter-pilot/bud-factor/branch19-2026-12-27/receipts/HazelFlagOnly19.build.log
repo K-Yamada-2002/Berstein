@@ -1,0 +1,2 @@
+'Berstein.HazelFlagOnly19.combine_row_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelFlagOnly19.direct_of_checked_and_flags' depends on axioms: [propext, Classical.choice, Quot.sound]

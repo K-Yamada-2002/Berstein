@@ -1,0 +1,3 @@
+'Berstein.HazelPairChunkChain19.pair_chain_arm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelPairChunkChain19.pair_chain_active_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelPairChunkChain19.pair_chain_prune_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

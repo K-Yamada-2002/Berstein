@@ -1,0 +1,28 @@
+{
+  "status": "pass exact input/context/duty identities and parent/child ranks only; no cover assertion",
+  "unique_parent_rank_rows": 2651,
+  "child_cells": 84,
+  "first_records": 5945479,
+  "phases": [
+    {
+      "phase": 4,
+      "parts": 16,
+      "arrivals": 13909,
+      "jobs": 4177,
+      "full_fired_duties": 6801
+    },
+    {
+      "phase": 5,
+      "parts": 32,
+      "arrivals": 7922,
+      "jobs": 6067,
+      "full_fired_duties": 11352
+    }
+  ],
+  "pins": {
+    "chart": "8ebf9c3df98756f5f58741be21344aa61a2c9217ef153b046f2f0f9d34a775fd",
+    "rows": "97828b0f11b1209d6d0a7ffa5136442d3b136cfb56a0014da17242367651b3f0",
+    "first19.txt": "c5487b38403513b348d29d895b3fb0f9b562eb00da8af3377e8cde69b55f000c",
+    "full-flags.txt": "ecae2636fa186bb0ce37c75db2fb705c95a858261b84d8d2fbc1177b00a22eea"
+  }
+}

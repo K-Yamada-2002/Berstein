@@ -1,0 +1,2 @@
+'Berstein.HazelHybridSafe19.bank_has_sound' depends on axioms: [propext, Quot.sound]
+'Berstein.HazelHybridSafe19.hybrid_landing_safe' depends on axioms: [propext, Classical.choice, Quot.sound]

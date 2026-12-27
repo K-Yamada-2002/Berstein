@@ -1,0 +1,6 @@
+pack parsed 869006 records through rank 1; atoms 92162460
+rank 1, checked prefix 1000, last id 14407
+rank 1, checked prefix 2000, last id 15407
+rank 1, checked prefix 65000, last id 163883
+parsed rank 1, earned atoms 92162460, rows 869006
+rank 1 selected-cached: { rows := 65000, boxes := 65000, donors := 2162058, leaves := 65000, splits := 0 }

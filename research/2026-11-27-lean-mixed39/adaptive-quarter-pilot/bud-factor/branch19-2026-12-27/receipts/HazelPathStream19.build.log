@@ -1,0 +1,8 @@
+new36/HazelPathStream19.lean:73:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+new36/HazelPathStream19.lean:88:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Berstein.HazelPathStream19.growing_realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelPathStream19.growing_legal_hull' depends on axioms: [propext, Classical.choice, Quot.sound]

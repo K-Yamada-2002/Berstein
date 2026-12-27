@@ -1,0 +1,5 @@
+'Berstein.HazelResidualCensusSound19.checked_candidate_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelResidualCensusSound19.first_rank_in_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelResidualCensusSound19.required_flag_of_first_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

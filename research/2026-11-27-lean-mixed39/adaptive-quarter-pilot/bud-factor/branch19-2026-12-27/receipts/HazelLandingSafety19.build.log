@@ -1,0 +1,6 @@
+'Berstein.HazelLandingSafety19.fired_duty_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelLandingSafety19.protected_flag_avoided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelLandingSafety19.deletion_cannot_be_protected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelLandingSafety19.no_flag_landing_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelLandingSafety19.protected_from_pruned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelLandingSafety19.internal_mark_blocked' depends on axioms: [propext, Classical.choice, Quot.sound]

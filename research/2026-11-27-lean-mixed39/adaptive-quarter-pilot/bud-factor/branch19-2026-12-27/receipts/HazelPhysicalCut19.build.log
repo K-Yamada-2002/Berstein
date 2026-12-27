@@ -1,0 +1,6 @@
+'Berstein.HazelPhysicalCut19.related_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelPhysicalCut19.physical_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelPhysicalCut19.physical_prefix_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelPhysicalCut19.marks_active_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelPhysicalCut19.mark_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelPhysicalCut19.mark_cut_in_census' depends on axioms: [propext, Classical.choice, Quot.sound]
