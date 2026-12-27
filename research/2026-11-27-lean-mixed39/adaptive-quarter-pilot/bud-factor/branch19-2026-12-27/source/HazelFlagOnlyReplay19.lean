@@ -36,11 +36,15 @@ def readFlags (path : String) : IO Flags := do
 IDs are tested; an original full native geometry receipt for the same
 trace and a matching ID set are required to combine the acceptance.
 No geometry acceptance is inferred from this parser alone. -/
+def strictlyIncreasing : List Nat → Bool
+  | a::b::rest => a < b && strictlyIncreasing (b::rest)
+  | _ => true
+
 def run (args : List String) : IO Unit := do
   let [flagPath,tracePath,idsPath] := args | throw (IO.userError "usage full-flags exact-original-trace selected-ids")
   let flags ← readFlags flagPath
   let ids ← liftE (((← IO.FS.readFile idsPath).splitOn "\n").filter (· != "") |>.mapM parseNat)
-  unless !ids.isEmpty && ids.mergeSort==ids && ids.eraseDups==ids do throw (IO.userError "selected ids")
+  unless !ids.isEmpty && strictlyIncreasing ids do throw (IO.userError "selected ids")
   let mut wanted := ids
   let f ← IO.FS.Handle.mk tracePath .read
   let mut selected := false
@@ -69,6 +73,7 @@ def run (args : List String) : IO Unit := do
           selected := true
           wanted := ws
           rows := rows+1
+          if rows%10000==0 then IO.eprintln s!"selected prefix {rows}, current row {id}"
     else if line.startsWith "D " then
       unless previous.isSome do throw (IO.userError "donor before row")
       if selected then

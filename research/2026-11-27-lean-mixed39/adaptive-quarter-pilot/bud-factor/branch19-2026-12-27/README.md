@@ -159,3 +159,33 @@ logged axis/width endpoint bounds** are implied by the independent
 Lean `axisAt` enclosures, with exact parent segment, ratio-knot and
 parity bindings checked. This strengthens the local arrival geometry
 trust boundary but does not supply missing inverse cover enumeration.
+
+### Completed direct/hybrid rank-8 partition
+
+All 205,337 first-band row IDs of rank 8 now have exact local
+cover acceptance by the alternative strategy, in a disjoint
+partition: **205,079** unchanged trees (old full geometry acceptance
+and complete native flag-only replay of 3,905,169 selected donor
+records), **242** regenerated strictly safe trees (58,536 boxes,
+108,041 donor records), and **16** regenerated hybrid trees (1,390
+boxes, 3,378 donors). The latter use the exact already-accepted
+phase1–3 whole-atom protection bank and require the chosen future
+to respect that protection. The combined receipt and exact input
+hashes are in `receipts/rank08-direct-partition.json`. The original
+unsafe-row negative control was rejected; no new interval is implied.
+
+The flag-only parser uses a linear adjacent-ID test rather than
+quadratic duplicate removal. Its proof combines only identical
+original tree acceptance with the new all-donation flag predicate.
+The old rank9 whole-tree receipt plus the flag-only replay accepted
+101,331 unchanged rank9 rows, with 1,507,864 donors. Rank1's five
+hybrid repairs passed the native checker, in addition to its 64,985
+strict direct-safe rows.
+
+All **21,831** phase4/5 exterior cuts, parent context checks, and
+stronger independent axis-enclosure implications now pass the
+Lean native checker. All **10,244** local subbox protections and
+6,982 dependent child jobs pass, separately from the prior phase6
+164 local protections. The full inverse-parent coverage (for the
+parts still needing inverse repairs), remaining rank partitions
+and global path construction stay outstanding.

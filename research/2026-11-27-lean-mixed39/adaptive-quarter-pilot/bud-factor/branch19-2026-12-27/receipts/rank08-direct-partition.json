@@ -1,0 +1,22 @@
+{
+  "status": "exact complete rank8 covering partition, hybrid conditioned on verified bank future; not a global path proof",
+  "complete_rows": 205337,
+  "flag_only_original": 205079,
+  "strict_repaired": 242,
+  "hybrid": 16,
+  "exact_ID_partition": true,
+  "sha256s": {
+    "rank08.ids": "cd9d1cfbda6d271af77b60a3cbb42f04d6bda9846106d77f83bdcbf36a9f7779",
+    "rank08.trace.zst": "7153a79a2a38512b3d2c647b29d840ede524421a8e24c0afeceddd28943994b3",
+    "rank08.lean.log": "ec436d5a51aaf42eab30298bee580cd53831e2d739ce02b7f621515499713ee7",
+    "rank08-direct.good.ids": "0bb0a03a8e7b578eaa500629a6caade6979bcd645e04621078f8cd26459a5507",
+    "rank08-flag-only.log": "9c1e111cbf23538c7e3162850e9cce47b9da61da3eb2f24c60ac25cec8af4a3d",
+    "rank08-repair-mixed.ids": "adc84635d931395302d0541c038d76b73dd3d6f5d36cd6cbb2eb53adac1e22cd",
+    "rank08-repair-mixed.trace": "7f001317814775454c80605ba445475bcee606e877ba38f5a79d1a26ce380696",
+    "rank08-repair-mixed.direct-lean.log": "cb89f8a3fea447e51052b1587b445fa22c792c81935af8b3af1bc5471877c477",
+    "rank08-hybrid-repair-16.ids": "f41903350a236b947ee164e0b6168bdd52068bd1879b13f3c22ef71b75e28058",
+    "rank08-hybrid-repair-16.trace": "dcee0b11cce368022c9027a10283f1ab0da0206628ed8af0c818fc34dd23b5c9",
+    "rank08-hybrid-repair-16.lean.log": "79bba5e37b7c2de72b3585c130764dd1958ce0ff9af0e6f15492bdb74184896d",
+    "protected-bank.txt": "61852ca520d7c38501b01805d5acff3a8e9e49653bf7d5a3a43621928377484d"
+  }
+}

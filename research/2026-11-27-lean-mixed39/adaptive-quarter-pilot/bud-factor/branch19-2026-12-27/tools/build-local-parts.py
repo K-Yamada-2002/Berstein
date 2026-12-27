@@ -20,7 +20,7 @@ if sys.argv[1] in ('local','cached'):
  extra=[p/'restore/native-reach/HazelRankPhysical.o']
  mode=sys.argv[1]; mod='HazelProtectLocalParts19' if mode=='local' else 'HazelProtectLocalPartsCached19'
  obj.append(build(mod,src)); name='local-parts-native' if mode=='local' else 'local-parts-cached-native'
-elif sys.argv[1] in ('direct','hybrid','flag-only','mixed'):
+elif sys.argv[1] in ('direct','hybrid','flag-only','mixed','long-hybrid'):
  mods='HazelBranch19 HazelBranchPartition19 HazelBranchPackIO19 HazelBranchProgress19 HazelBranchCached19 HazelLongDonor HazelDuties35 HazelProtectOne19'.split()
  obj=[p/'restored/native19'/(m+'.o')for m in mods]
  mode=sys.argv[1]
@@ -30,8 +30,10 @@ elif sys.argv[1] in ('direct','hybrid','flag-only','mixed'):
   obj.append(out/'HazelDirectSafe19.o')
   mods2=['HazelDirectMixedReplay19'] if mode=='mixed' else ['HazelFlagOnly19','HazelFlagOnlyReplay19']
   obj.extend([build(m,src)for m in mods2]);name='direct-mixed-native' if mode=='mixed' else 'flag-only-native'
- else:
+ elif mode=='hybrid':
   obj.append(out/'HazelDirectSafe19.o');obj.extend([build(m,src)for m in ['HazelHybridCore19','HazelHybridReplay19']]);name='hybrid-native'
+ else:
+  obj.extend([out/'HazelDirectSafe19.o',out/'HazelHybridCore19.o']);obj.extend([p/'restored/native19'/(m+'.o')for m in ['HazelAtomRank19','HazelProtectRecursive19','HazelProtectRecursiveCached19','HazelActiveRun19','HazelLongTerminal19']]);obj.append(p/'restore/native-reach/HazelRankPhysical.o');obj.extend([build(m,src)for m in ['HazelHybridLong19','HazelHybridLongReplay19']]);name='long-hybrid-native'
  extra=[]
 else:
  obj=[p/'restored/native19'/(m+'.o')for m in 'HazelBranch19 HazelBranchProgress19 HazelBranchWidth19 HazelBranchMarks HazelLocalArrival35 HazelFlagHeight19 HazelRankExitPhysical HazelRankStartPhysical'.split()]
