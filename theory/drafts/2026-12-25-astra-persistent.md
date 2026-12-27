@@ -113,3 +113,16 @@ This accepts the stated existence of a positive width exponent and the
 two-sided pressure/cover estimates, not the original implementation of
 every cutting lemma, the exact value of the width exponent, or the
 subsequent #132--134 statements.
+
+On 27 December the [density-one part of #128](../verified/2026-12-27-density-one/README.md)
+was independently reconstructed using a uniform mixed-norm renewal
+estimate, binary smoothing and exact all-6,184 guard checks. It applies
+to total missing length with a power error, without implying interiority.
+
+The [power-growth part of #133](../verified/2026-12-27-pressure-support/proof.md)
+has an independent proof using separated readable marker positions and
+the verified uniform word-pressure theorem, avoiding the periodic trace
+estimates of #132. This also gives a pressure-support identity in the
+stated sense and Hausdorff-dimension bounds on off-support Markov heights.
+It does not accept the full Stieltjes absolute-continuity, derivative
+positivity or profile claims of #132--134.

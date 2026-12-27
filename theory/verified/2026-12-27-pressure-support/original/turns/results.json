@@ -1,0 +1,57 @@
+{
+  "ternary_tree": {
+    "bans": [
+      "LLLL",
+      "RRRR"
+    ],
+    "mesh": 64,
+    "upper": "21/50",
+    "sizes": [
+      1,
+      3,
+      8,
+      15,
+      15
+    ],
+    "rules": 59,
+    "rounds": 160,
+    "minimum": 71815489216,
+    "maximum": 241858302712,
+    "growth_ppb_upper": 999897442
+  },
+  "no_131_tree": {
+    "bans": [
+      "LLLL",
+      "LRLLLRL",
+      "RLRRRLR",
+      "RRRR"
+    ],
+    "mesh": 32,
+    "upper": "118/401",
+    "sizes": [
+      1,
+      3,
+      15,
+      53,
+      126,
+      188,
+      210,
+      210
+    ],
+    "rules": 600,
+    "rounds": 180,
+    "minimum": 61672582454,
+    "maximum": 293533260873,
+    "growth_ppb_upper": 999968223
+  },
+  "free_ternary": {
+    "mesh": 128,
+    "upper": "199/282",
+    "rounds": 30,
+    "minimum": 78198118202,
+    "maximum": 139794870580,
+    "growth_ppb_upper": 999984367
+  },
+  "total": "113075/113082",
+  "deficit": "7/113082"
+}
