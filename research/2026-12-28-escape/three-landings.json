@@ -1,0 +1,17 @@
+{
+  "plan_sha256": "309ea30d0a992413b766fa15bec3d4830fefd0c17631b3fa9c38cc5f3afaa4ce",
+  "marks": 392538,
+  "paths": 531071,
+  "width_combinations": 1082,
+  "unit": 1208925819614629174706176,
+  "height_tests": 657732,
+  "counts": [
+    27518,
+    22234,
+    49346,
+    6760,
+    153790,
+    130507
+  ],
+  "required": 390155
+}

@@ -39,7 +39,8 @@ $X/(c_0Y)$ 以下。比の格子との共通部分が空なら除く。
 
 核の残り $p$ 桁に対し $p$ 段後にも残った区画を `bres` から照合する。
 最低でも $p=5$ なので早い段の記録は不要。核の後に非警戒辺を指定したときは
-**その末尾まで含む**円筒を使う。反対腕は合法な 4 桁の円筒を全て使う。
+**その末尾まで含む**円筒を使う。複数のときはそれぞれの末尾を検査し、
+いずれかで必要ならばその印を要求する。反対腕は合法な 4 桁の円筒を全て使う。
 尾の端を直接連分数に代入し、
 $(P_r(t)-P_r(x))/(P_r(y)-P_r(x))$ を有理数で計算する。
 この式は $[x,y]$ 上で $t,r$ について非減少、$x,y$ について非増加である。
@@ -56,6 +57,7 @@ $(P_r(t)-P_r(x))/(P_r(y)-P_r(x))$ を有理数で計算する。
 |:--|--:|--:|--:|--:|
 |[`213`, `21`](landings.json)|657,732|389,899|392,531|0|
 |[`21`, `2`](short-landings.json)|657,732|390,012|392,536|0|
+|[`21`, `2,113,1121`](three-landings.json)|657,732|390,155|392,538|0|
 
 全件数には一律禁止も含む。二つの外包が違うため、件数が同一になる必要はない。
 いずれも印ファイルのハッシュを全件検査に用いる計画のハッシュと照合する。
@@ -74,7 +76,11 @@ python3 -BS "$d/plan.py" "$CACHE" "$out/base"
     python3 -BS -c 'import plan,short,sys
 from pathlib import Path
 plan.make_plan(Path(sys.argv[1]),Path(sys.argv[2]),short.RULES,short.DELETE)' "$CACHE" "$out/short"
+    python3 -BS -c 'import plan,three,sys
+from pathlib import Path
+plan.make_plan(Path(sys.argv[1]),Path(sys.argv[2]),three.RULES,three.DELETE)' "$CACHE" "$out/three"
 )
 python3 -BS "$d/audit_landings.py" "$CACHE" "$out/base" | diff -u "$d/landings.json" -
 python3 -BS "$d/audit_landings.py" "$CACHE" "$out/short" | diff -u "$d/short-landings.json" -
+python3 -BS "$d/audit_landings.py" "$CACHE" "$out/three" | diff -u "$d/three-landings.json" -
 ```

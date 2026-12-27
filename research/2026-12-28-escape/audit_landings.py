@@ -187,14 +187,15 @@ def audit(folder, path):
         m, *src, before, core, post = next(stream).decode().split()
         assert len(src) == int(m)
         read = lambda s: () if s == '-' else tuple(map(int, s))
-        rules.append((tuple(map(int,src)), read(before), read(core), read(post)))
+        tails = tuple(map(read, post.split(',')))
+        rules.append((tuple(map(int,src)), read(before), read(core), tails))
     total = int(next(stream))
     covered = set(tuple(map(int, line.split())) for line in stream)
     assert len(covered) == total
     # Use the narrower cylinder including any final unmonitored letters.
     visits, allowed = widths(chart, rules)
     tests = defaultdict(list)
-    for n, (src, trigger, core, post) in enumerate(rules):
+    for n, (src, trigger, core, tails) in enumerate(rules):
         states = {chart.follow(i, trigger) for i in src}
         assert len(states) == 1 and len(core) > 8
         j, = states
@@ -208,7 +209,8 @@ def audit(folder, path):
                     continue
                 length = len(core)-s
                 assert 5 <= length <= 18
-                tests[length,t].append((n,s,chart.interval(t,core[s:]+post)))
+                targets = [chart.interval(t,core[s:]+post) for post in tails]
+                tests[length,t].append((n,s,targets))
             j = chart.adj[j][digit-1]
     count, considered = Counter(), 0
     h = sha256()
@@ -221,7 +223,7 @@ def audit(folder, path):
             i, j = divmod(a, N)
             q = chart.ratio[k:k+2]
             for side, (t, other) in enumerate(((i,j), (j,i))):
-                for n, s, tail in tests.get((p,t), ()):
+                for n, s, targets in tests.get((p,t), ()):
                     if s >= 3:
                         limit = allowed.get((n,s,t,other), 0)
                         if (limit*Q < q[0]*U if side else limit*q[1] < Q*U):
@@ -230,7 +232,7 @@ def audit(folder, path):
                     for x, y in zip(band[::2], band[1::2]):
                         for z in range(x,y):
                             considered += 1
-                            if feasible(q, side, sign, tail, opp, z):
+                            if any(feasible(q, side, sign, tail, opp, z) for tail in targets):
                                 key = idx, z, side, s, n
                                 assert key in covered, key
                                 count[n] += 1

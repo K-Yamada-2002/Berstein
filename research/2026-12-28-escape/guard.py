@@ -18,9 +18,10 @@ def machine(adj, rules):
     # A vertex remembers the ordinary state and all not-yet-finished
     # forbidden strings that started at an *earlier* digit.
     opens = defaultdict(set)
-    for states, before, core, after in rules:
+    for states, before, core, endings in rules:
         for i in states:
-            opens[i].add(before + core + after)
+            for after in endings.split(','):
+                opens[i].add(before + core + after)
     nodes = [(i, ()) for i in range(34)]
     number = {x: i for i, x in enumerate(nodes)}
     edges = []

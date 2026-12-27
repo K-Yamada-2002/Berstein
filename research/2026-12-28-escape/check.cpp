@@ -11,6 +11,7 @@ struct Rule {
     bool activated;
     int start;
     string core, post;
+    vector<string> alternatives;
 };
 vector<Rule> rules;
 struct Flag {
@@ -63,6 +64,13 @@ void label() {
 using List=vector<pair<int,string>>;
 map<List,int> names;
 List duty;
+void add_obligations(List &jobs,const Flag &f) {
+    check(f.rule>=0 && !f.rest.empty(),"missing pattern");
+    jobs.emplace_back(f.side,f.rest);
+    const Rule &r=rules[f.rule];
+    for(const string& other:r.alternatives)
+        jobs.emplace_back(f.side,r.core.substr(f.count)+other);
+}
 map<array<int,3>,bool> checked;
 map<array<int,5>,Row> offers;
 int good=0, cutoff=6;
@@ -322,6 +330,14 @@ int prepare(char**argv) {
         string start;
         check(bool(cin>>start>>r.core>>r.post) && (start=="-" || start=="2"),"rule");
         if(r.post=="-")r.post.clear();
+        if(r.post.find(',')!=string::npos) {
+            check(start=="2" && r.post.back()!=',',"multiple posts");
+            istringstream stream(r.post);
+            getline(stream,r.post,',');
+            string text;
+            while(getline(stream,text,','))r.alternatives.push_back(text);
+            check(!r.post.empty() && !r.alternatives.empty(),"empty post");
+        }
         r.activated=start=="2";
         if(r.activated) {
             r.start=17;
@@ -336,6 +352,16 @@ int prepare(char**argv) {
             check('1'<=d&&d<='3',"digit");
             t=sides[t].next[d-'1'];
             check(t>=0 && t<34,"path");
+        }
+        for(const string& other:r.alternatives) {
+            check(!other.empty(),"missing alternative");
+            int h=r.start;
+            for(char d:r.core)h=sides[h].next[d-'1'];
+            for(char d:other) {
+                check('1'<=d&&d<='3' && !(digit(h)&(1<<(d-'0'))),"alternative");
+                h=sides[h].next[d-'1'];
+                check(h>=0 && h<34,"alternative path");
+            }
         }
         rules.push_back(r);
     }
@@ -400,7 +426,7 @@ bool repair(const Path& x,const Path& y,int bin,int z,const Query &q,
     List todo;
     for(auto &f:flags.at(id)) if(f.z==zz && ((f.side?ty:tx)&f.bit)) {
         if(f.rest.empty()) return false; // unconditional deletion
-        todo.emplace_back(f.side,f.rest);
+        add_obligations(todo,f);
     }
     check(!todo.empty(),"no obligation");
     auto px=landing_shape(x,q.box.x),py=landing_shape(y,q.box.y);
@@ -525,7 +551,7 @@ int main(int argc,char**argv) try {
                 List job;
                 for(auto &f:it->second) {
                     if(f.rest.empty()) {ok=false;break;}
-                    job.emplace_back(f.side,f.rest);
+                    add_obligations(job,f);
                 }
                 if(ok) ok=protect(i,z,job);
             }

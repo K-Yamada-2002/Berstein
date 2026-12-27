@@ -81,13 +81,18 @@ def core(c, spec):
         assert c.active[q[-1]] & (1 << d)
         q.append(c.adj[q[-1]][d - 1])
         assert 0 <= q[-1] < 34
-    i = q[-1]
-    for d in map(int, final):
-        for t in (i, c.part[i]):
-            if t >= 0:
-                assert not (c.active[t] & (1 << d))
-        i = c.adj[i][d - 1]
-        assert i >= 0
+    # The same core alarm can impose several simultaneous obligations.
+    ends = final.split(',')
+    assert len(ends) == 1 or (activation and all(ends))
+    for post in ends:
+        i = q[-1]
+        for d in map(int, post):
+            assert 1 <= d <= 3
+            for t in (i, c.part[i]):
+                if t >= 0:
+                    assert not (c.active[t] & (1 << d))
+            i = c.adj[i][d - 1]
+            assert i >= 0
     return q
 
 
