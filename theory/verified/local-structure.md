@@ -239,3 +239,17 @@ support is at most $199/282+4/25$ in $(4.082,4.4)$, and at most
 $327/500$ on $[4.1,4.103]$. No global literature record or pressure
 absolute continuity is claimed.
 [Proof and independent bridge/pressure checks](2026-12-27-pressure-support/proof.md).
+
+## Limit of the long-active-word relaxed guard (2026-12-27)
+
+In the original fixed Hazel active-edge background, an independently
+checked 368-letter periodic witness has maximum within $5\times10^{-18}$
+below B*, and no active run longer than ten letters. Adding any number
+of forbidden words consisting entirely of at least eleven consecutive
+active edges cannot remove this witness. Thus it cannot materially
+improve that uniform relaxed guard. Shorter active-word restrictions
+give a substantially lower conditional cap, but the corresponding
+rank/closure proof is still unestablished. This is a barrier for one
+guard construction, **not** a barrier for the spectral component or
+all possible proof methods.
+[Exact witness and proof](../../research/2026-12-27-active-run-obstruction/README.md).

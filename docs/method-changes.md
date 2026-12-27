@@ -1153,3 +1153,29 @@ a closed table or a general performance claim.
   equivalences and dimension bounds on off-pressure-support heights;
   no proof of the required all-window growth or of absolute continuity.
   [Proof and exact checks](../theory/verified/2026-12-27-pressure-support/proof.md).
+
+## 2026-12-27: enlarging the short-Hazel union and diagnosing the long-active-word limit
+
+- **Change:** from the length-ten envelope of all four A/B/reversed
+  source languages, retain only a single reversal pair of length-11
+  bans, then remove a further thirteen redundant short bans.
+  **Why:** the 26- and 13-ban languages strictly contain their previous
+  envelopes, with exactly the same independently bounded noncentral
+  maximum and smaller width charts (81 → 67 → 49 states).
+  **Scope:** 64 exact physical root/guard bindings in each new chart,
+  including a conditional band crossing the current lower reach.
+  No global closure. Exact lower witnesses also rule out the other
+  14 single reversal-group refinements of the length-ten envelope.
+  [Independent literal and entry replays](../research/2026-12-27-shorter-union/README.md).
+- **Change:** explicitly minimize the constraint class by capping
+  all consecutive active runs and comparing actual periodic lower
+  witnesses, not just upper envelopes. **Why:** a verified 368-digit
+  period which survives every all-active forbidden word of length
+  at least eleven has its maximum less than 5e-18 below B*: the old
+  relaxed guard cannot be materially improved by adding only more
+  such long words. Shortening the two state-17 restrictions and
+  adding one length-10 state-32 restriction gives a conditional
+  cap below 4.311744152619380. **Scope:** exact relaxed background
+  obstruction and height guard, not a restriction on the true
+  spectrum or a proof that shorter monitored paths can be avoided
+  by the rank policy. [Explicit witness and independent quadratic audit](../research/2026-12-27-active-run-obstruction/README.md).
