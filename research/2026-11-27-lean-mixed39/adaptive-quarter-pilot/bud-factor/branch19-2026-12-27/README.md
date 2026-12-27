@@ -189,3 +189,41 @@ Lean native checker. All **10,244** local subbox protections and
 164 local protections. The full inverse-parent coverage (for the
 parts still needing inverse repairs), remaining rank partitions
 and global path construction stay outstanding.
+
+### Longer safe repairs (no obsolete small-rank digit cap)
+
+The strictly short direct donor bound is a sufficient *original*
+first-rank proof restriction, not a mathematical necessity for a
+corrected safe path. The new `HazelHybridLong19` checker retains
+`rankBandCheck` and the independent long-donor geometry, at most eight
+digits per physical arm and sixteen combined. Any long hand must pass
+the existing `terminalOk` check, which bounds internally starting
+terminal active suffixes by two. The hybrid bank rule still protects
+every fired duty. The kernel proves the selected donor and tree
+soundness without the previous small-rank cap.
+
+The ten remaining selected rank1 rows resisted the stricter depth-eight
+direct search. The long hybrid emitter reconstructed all ten at
+resolution16, and the native Lean checker accepted all ten (10 boxes,
+489 donors), including the checked terminal-suffix condition.
+Thus the entire selected 65,000 rank1 prefix has a local covering
+partition: 64,985 strictly safe, 5 short hybrid, 10 long hybrid.
+This is not all 869,006 rank1 rows, nor a global path construction.
+
+For rank9, the flag-only check leaves 113 of 101,444 original rows
+requiring repair. The native direct mixed check accepted 106 repairs
+and the short hybrid check accepted 5. The remaining two were
+reconstructed by the long hybrid emitter; its exact native result
+is recorded separately when available.
+
+The long-hybrid rank9 native check subsequently accepted its two
+remaining rows (124 boxes, 368 donors). Exact disjoint identity
+accounting gives **all 101,444 rank9 records**: 101,331 unchanged
+flag-only plus previous geometric acceptance, 106 regenerated strict,
+5 short hybrid and 2 long hybrid. The exact rank1 prefix and rank9
+partitions with receipts and hashes are in
+`receipts/rank01-rank09-direct-partition.json`. Together with rank8,
+this demonstrates the alternative local-cover method on two **full**
+rank layers and one selected prefix. Protected-bank selection,
+remaining ranks, nonmonitored ordinary parent rows and the actual
+globally corrected path are still required for the interval.

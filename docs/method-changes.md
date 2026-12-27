@@ -891,3 +891,10 @@ The flag-only checker can reuse the previous geometric acceptance of
 the byte-identical selected tree, with a kernel theorem combining
 the all-donation-flag test and the old capped-rank tree acceptance.
 This avoids a second geometric replay of unchanged clear trees.
+
+Long hybrid repair retains the existing checked terminal-suffix rule,
+at most eight digits per arm and sixteen combined, and the actual rank
+bound, instead of insisting on the original small-rank digit cap.
+This is a different sufficient direct cover; the checked bank is
+still required whenever a fired duty is admitted. All ten residual
+rows of the first 65,000 rank1 records pass this long hybrid check.

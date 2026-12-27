@@ -1,0 +1,3 @@
+pack parsed 869006 records through rank 1; atoms 92162460
+parsed rank 1, earned atoms 92162460, rows 869006
+long hybrid rank 1 selected: { rows := 10, boxes := 10, donors := 489, leaves := 10, splits := 0 }

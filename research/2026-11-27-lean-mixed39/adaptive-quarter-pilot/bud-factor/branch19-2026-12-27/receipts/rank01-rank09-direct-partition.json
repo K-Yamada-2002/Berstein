@@ -1,0 +1,75 @@
+{
+  "scope": "complete selected rank1 and full rank9 local cover partitions; no global path theorem",
+  "rank1": {
+    "source_id_file": "rank01-prefix65000.ids",
+    "source_sha256": "86a50cbf24201a3c4566b21bf4aa0359acb4f750049fa6e5df0181f6391a4b83",
+    "rows": 65000,
+    "exact_partition": true,
+    "batches": [
+      {
+        "ids": "rank01-direct-merged16.ids",
+        "log": "rank01-direct-merged16.direct-lean.log",
+        "rows": 64985,
+        "receipt": "direct rank 1 selected-cached: { rows := 64985, boxes := 65013, donors := 2161663, leaves := 64999, splits := 14 }",
+        "ids_sha256": "8e994759dd00eb60b36801bb6cc4f2747a1090f66b4cda6ed0a1229c5fe56ec4",
+        "log_sha256": "07e4e98b8c884cbc5195791ed9a87a55ee10922bed33111a19eeb43b067d4dc5"
+      },
+      {
+        "ids": "rank01-hybrid-repair-16.ids",
+        "log": "rank01-hybrid-repair-16.lean.log",
+        "rows": 5,
+        "receipt": "hybrid rank 1 selected: { rows := 5, boxes := 5, donors := 158, leaves := 5, splits := 0 }",
+        "ids_sha256": "a5dd265fac49bd1bab4e1efc91326fc4954b129b45afb4d510daaf948e3e9a04",
+        "log_sha256": "bc45835416d2f410923a58e3d3a60da31029094dbaf4c70fe74e6fa9573bef86"
+      },
+      {
+        "ids": "rank01-hybrid-long16.ids",
+        "log": "rank01-hybrid-long16.lean.log",
+        "rows": 10,
+        "receipt": "long hybrid rank 1 selected: { rows := 10, boxes := 10, donors := 489, leaves := 10, splits := 0 }",
+        "ids_sha256": "851908a72ee794594597ce0a59ae31af4d370af30886f57aeb5ab2ae165acdfb",
+        "log_sha256": "0603d5e56b4d1bf80da63bad27ca3ec867d9001ecc9eb6f6d79d1305fbfd099d"
+      }
+    ]
+  },
+  "rank9": {
+    "source_id_file": "rank09-full.ids",
+    "source_sha256": "c73b02032a44e8f650c28f99fc10fc6660b26a8d7542049dad50fc002642533e",
+    "rows": 101444,
+    "exact_partition": true,
+    "batches": [
+      {
+        "ids": "rank09-direct.good.ids",
+        "log": "rank09-flag-only.log",
+        "rows": 101331,
+        "receipt": "flag-only: 101331 selected rows of 101444 exact original rows, 1507864 donor records, all noFlagBand true; combine only with original accepted tree receipt",
+        "ids_sha256": "8b309db2c96b0ec98e08a1b5cfde915a85005afa0d68ef914dbf468795dca8ce",
+        "log_sha256": "0b5bdb47206287f4d78cfd2b8f0131d1aa6c29b7828f8045bed7b1fb4fa043d1"
+      },
+      {
+        "ids": "rank09-repair-mixed.ids",
+        "log": "rank09-repair-mixed.direct-lean.log",
+        "rows": 106,
+        "receipt": "direct rank 9 selected-cached: { rows := 106, boxes := 3208, donors := 11261, leaves := 1657, splits := 1551 }",
+        "ids_sha256": "ca478f301f2bb825144ddea1f272ad8cb73fb3f19b6ec82ebc6942e6e4c540c3",
+        "log_sha256": "987862fb0c56cee4d51a8f0bc7cafd5ca7a23305b671f9a4c56bdf6cf035c9c8"
+      },
+      {
+        "ids": "rank09-hybrid-repair-16.ids",
+        "log": "rank09-hybrid-repair-16.lean.log",
+        "rows": 5,
+        "receipt": "hybrid rank 9 selected: { rows := 5, boxes := 35, donors := 151, leaves := 20, splits := 15 }",
+        "ids_sha256": "dc485d0cc81877119e5f32701b3287c2d0a15a0a1d0ef08406bf5718059814ae",
+        "log_sha256": "7a6a505f4c842dd00b1d5f0ca19ff30b51255a0f0fe5007e5a247714ff1ff871"
+      },
+      {
+        "ids": "rank09-hybrid-long16.ids",
+        "log": "rank09-hybrid-long16.lean.log",
+        "rows": 2,
+        "receipt": "long hybrid rank 9 selected: { rows := 2, boxes := 124, donors := 368, leaves := 63, splits := 61 }",
+        "ids_sha256": "e1b0463d14dbeaec7205c3ab6be32b0095aa2eda2799f98c835f4768f5926f53",
+        "log_sha256": "293b0444a2d151f3b4482a8f5f2de6dae8a86815dec075ef829d747d72a3b7f0"
+      }
+    ]
+  }
+}
