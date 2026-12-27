@@ -25,9 +25,11 @@ FIXED = {
 SPECS = {
     "five": ((22, 4, 3, 12, 22), 2*10**12+1),
     "one": ((24, 4, 3, 12, 24), 2*10**13+1),
+    "fine": ((30, 4, 3, 12, 26), 2*10**13+1),
 }
 START, CUT, END = map(F, ("4.1", "4.217", "4.311783"))
 V = geometry.V
+EXTRA = ["11/112312", "121/23123", "1212/231211"]
 
 
 def digest(data):
@@ -35,7 +37,11 @@ def digest(data):
 
 
 def windows(name):
-    if name == "five":
+    if name == "fine":
+        ends = [START + j*F(3, 2000) for j in range(79)]
+        caps = [1800000]*78
+        assert ends[-1] == CUT
+    elif name == "five":
         ends = [START + j*F(3, 1000) for j in range(40)]
         caps = [490000]*39
         assert ends[-1] == CUT
@@ -51,10 +57,15 @@ def source(name):
     for path, checksum in FIXED.items():
         assert digest((HERE.parent/path).read_bytes()) == checksum
     params, B = SPECS[name]
-    guard = audit.audit(name)
-    assert F(guard["ceiling"])+F(1, B) < (START if name == "five" else CUT)
+    model = "five" if name == "fine" else name
+    menu = geometry.entries(model)
+    if name == "fine":
+        menu.extend(EXTRA)
+    assert len(set(menu)) == len(menu)
+    guard = audit.audit(model, menu)
+    assert F(guard["ceiling"])+F(1, B) < (START if model == "five" else CUT)
     file = io.StringIO()
-    g, pairs = geometry.write(file, name, params, B)
+    g, pairs = geometry.write(file, model, params, B, menu)
     assert len(pairs) == guard["entries"] and g.n == guard["states"]
     data = file.getvalue().encode("ascii")
     return data, dict(name=name, guard=guard, sha256=digest(data),
@@ -74,7 +85,7 @@ def receipt(name, src, data):
     H = (end+2)*bits
     table = [row("level", 4) for _ in range(end+2)]
     assert [d for d,*_ in table] == list(range(bits, H+1, bits))
-    start, stop = (START, CUT) if name == "five" else (CUT, END)
+    start, stop = (CUT, END) if name == "one" else (START, CUT)
     reaches = floor((start-3)*V)
     entries = [0]*src["guard"]["entries"]
     levels = [0]*(H+1)
@@ -106,17 +117,29 @@ def build(tmp):
 def compute(name, exe, source_data):
     data, src = source_data
     args = [str(x) for w in windows(name) for x in w]
+    if name == "fine":
+        args.insert(0, "--wide-first")
     proc = subprocess.run([str(exe), *args], input=data, stdout=subprocess.PIPE, check=True)
     return receipt(name, src, proc.stdout)
 
 
 def audit_fixed(name, src, obj):
     assert obj["inputs"] == src
+    _, bits, _, _, end = src["params"]
+    H = (end+2)*bits
+    assert len(obj["levels"]) == H+1 and min(obj["levels"]) >= 0
+    assert [d for d, *_ in obj["table"]] == list(range(bits, H+1, bits))
+    assert len(obj["entries"]) == src["guard"]["entries"] and min(obj["entries"]) >= 0
     assert sum(obj["entries"]) == sum(obj["levels"]) == obj["advances"]
     assert sum(r[3] for r in obj["cover"]) == obj["advances"]
     assert len(obj["cover"]) == len(windows(name))
-    for (l, h, n), (a, b, f, count, *_) in zip(windows(name), obj["cover"]):
-        assert (l, h) == (a, b) and f >= b and 0 < count <= n
+    start, stop = (CUT, END) if name == "one" else (START, CUT)
+    assert obj["cover"][0][0] <= floor((start-3)*V)
+    assert obj["cover"][-1][2] >= ceil((stop-3)*V)
+    for (l, h, n), rec in zip(windows(name), obj["cover"]):
+        a, b, f, count, visits, trials, pool, checksum = rec
+        assert (l, h) == (a, b) and a < b <= f and 0 < count <= n
+        assert 0 < visits and trials >= 0 and 0 < pool <= 680000 and 0 <= checksum < 2**64
     assert all(v[2] >= w[0] for v, w in zip(obj["cover"], obj["cover"][1:]))
 
 

@@ -97,7 +97,9 @@ def range_cf(w):
     return l,h
 
 
-def audit(name):
+def audit(name, menu=None):
+    if menu is None:
+        menu = entries(name)
     bans = BANS[name]
     assert set(bans)=={b[::-1] for b in bans}
     assert all(3<=len(b)<=4 and "3" in b for b in bans)
@@ -126,7 +128,7 @@ def audit(name):
     # Product with literal newly completed forbidden words.
     depth = max(map(len,bans))-1
     queue,margins = [],[]
-    for pair in entries(name):
+    for pair in menu:
         a,b = pair.split("/")
         assert min(len(a),len(b))>=2
         for x,y in ((a,b),(b,a)):
@@ -189,7 +191,7 @@ def audit(name):
     for i in range(g.n):
         assert any(j==i for j,_ in queue)
     return dict(states=g.n, maps=count, suffix_states=len(queue), edges=edges,
-                entries=len(entries(name)), ceiling=str(bound), pads=pads,
+                entries=len(menu), ceiling=str(bound), pads=pads,
                 joins=len(pads)**2, exceptional_comparisons=len(margins),
                 margin=str(min(margins)) if margins else None)
 

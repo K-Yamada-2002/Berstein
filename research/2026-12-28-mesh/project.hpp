@@ -78,6 +78,7 @@ struct Node {
 struct Projector {
     const Proof &proof;
     const I outer;
+    const bool wide_first;
     deque<Node> pool;
     vector<pair<Node*,Node*>> origin;
     vector<I> hist,entries;
@@ -108,7 +109,7 @@ struct Projector {
         }
         return q;
     }
-    explicit Projector(const Proof &p,I r=0):proof(p),outer(r),hist(p.H+1),
+    explicit Projector(const Proof &p,I r=0,bool wide=false):proof(p),outer(r),wide_first(wide),hist(p.H+1),
             entries(p.roots.size()),lookup(65537) {
         check(0<=outer && outer<=V,"outer shape");
         for(auto &x:p.roots) {
@@ -179,7 +180,7 @@ struct Projector {
             Node *u=follow(p,p->flip?j:4-j);
             if(!u)continue;
             walk(left?u:x,left?y:u);
-            if(best>front && (visits>360 || best-front>=enough))return;
+            if(best>front && (visits>(wide_first?300:360) || best-front>=enough))return;
             if(visits>quota)return;
         }
     }
@@ -202,7 +203,7 @@ struct Projector {
         front=low;
         while(front<high && attempts<budget) {
             best=front;
-            if(!try_range(15,2400) && !try_range(8,12000) && !try_range(0,40000))break;
+            if(!try_range(wide_first?21:15,2400) && !try_range(8,12000) && !try_range(0,40000))break;
             if(best<=front)break;
             ++hist.at(chosen);
             ++entries.at(winner);
