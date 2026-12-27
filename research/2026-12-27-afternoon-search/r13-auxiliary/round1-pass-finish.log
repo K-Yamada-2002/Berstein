@@ -1,0 +1,4 @@
+processed 106752 fully retained 103182 trimmed 3570 deleted 8188 restored 0 elapsed 27.2448
+processed 106880 fully retained 103309 trimmed 3571 deleted 8189 restored 0 elapsed 27.2626
+DELETION deleted 8190 restored 0 queries 119205 emptyrows 0 selected 106946
+FINAL risk_rows 0 safe_rows 0 tested 106946 passed 103374 failed 3572 atoms 18790176 failure_row_atoms 8190 seconds 27.2814

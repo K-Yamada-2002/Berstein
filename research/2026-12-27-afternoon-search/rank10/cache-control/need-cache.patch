@@ -1,0 +1,36 @@
+--- a/research/2026-12-25-revisable/steer/steer.cpp
++++ b/research/2026-12-25-revisable/steer/steer.cpp
+@@ -160,15 +160,25 @@
+         for(int j=mon?low:20;j<=(mon?complete[pid]:20);j++) {
+             rank0=j;
+             Query q{isrc,jsrc,parity,{{0,S},{0,S},{k0*T,(k0+1)*T}},0,0,{}};
+-            for(auto [l,h]:table[pid]) for(int a=l;a<h;a++) {
+-                if(mon && R[pid][a]!=j) continue;
+-                if(q.need.empty()||q.need.back().hi<a*Q) q.need.push_back({a*Q,(a+1)*Q});
+-                else q.need.back().hi=(a+1)*Q;
++            // Parent need is independent of the incoming flag/hand. All
++            // table/rank/deletion inputs are fixed for the entire first pass.
++            static map<pair<int,int>,decltype(q.need)> need_cache;
++            auto key=make_pair(pid,j);
++            auto hit=need_cache.find(key);
++            if(hit!=need_cache.end()) q.need=hit->second;
++            else {
++                for(auto [l,h]:table[pid]) for(int a=l;a<h;a++) {
++                    if(mon && R[pid][a]!=j) continue;
++                    if(q.need.empty()||q.need.back().hi<a*Q) q.need.push_back({a*Q,(a+1)*Q});
++                    else q.need.back().hi=(a+1)*Q;
++                }
++                // A zero-count flag fires on *every* incoming hand. Such an
++                // atom never uses the old policy, even when protected.
++                for(auto &g:flags[pid]) if(g.count==0)
++                    erase_part(q.need,g.z*Q,(g.z+1)*Q);
++                if(need_cache.size()>=32768) need_cache.clear();
++                need_cache.emplace(key,q.need);
+             }
+-            // A zero-count flag fires on *every* incoming hand. Such an
+-            // atom never uses the old policy, even when protected.
+-            for(auto &g:flags[pid]) if(g.count==0)
+-                erase_part(q.need,g.z*Q,(g.z+1)*Q);
+             if(q.need.empty()) continue;
+             ++requests;
+             Test test{x,y,sw?-1-k:k,z};

@@ -62,7 +62,8 @@ receipts and original inputs, and the restart state is retained separately.
   independent exact sample). Finer G2/G4 shape incidence rebindings
   reduce donor edges but do not close the core. A direct rational width
   formula avoids subtraction/cancellation at depth 12; 77/77 necessary
-  screen exclusions in one row, not a global impossibility.
+  screen exclusions in one row (32/32 sampled independent exact replays),
+  not a global impossibility.
 - `r13-auxiliary/`: transport the old auxiliary chart geometry under an
   explicit graph map, retain a ghost digit only in the geometric hull,
   and independently check real allowed moves. The original large

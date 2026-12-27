@@ -19,3 +19,19 @@ inputs of #138. `combined-progress.json` binds their hashes and the
 flag list and executable. This is only work toward a stronger rank guard;
 a partial receipt is not an accepted certificate. All later inverse/local
 and rank closure obligations remain necessary even after the first pass.
+
+## One-word substitution screen
+
+The largest individual flag contributor, state 17 / 1121311231,
+was replaced in turn by each other possible length-10 active path in
+the *same relaxed guard graph*, holding the other two length-10 additions
+fixed. Two exact dyadic bounds on each min/max extremum are propagated
+under the decreasing digit Möbius maps: the upper bound of a child maximum
+gives the lower bound of the parent minimum, and conversely. The lower
+bound on the edge-height maximum uses the lower maximum at both ends of
+a retained digit-3 edge. The corresponding upper bound uses both upper
+maxima. After 64 iterations, 106 of 106 alternatives are strictly
+above the reference upper bound (the smallest separation exceeds 5.7437e-5). This is not a claim about the global
+spectrum or about an optimized different family of bans, only the tested
+one-for-one alternatives in the existing relaxed machine. The reference
+pattern remains necessary to attain its bound in that restricted design.

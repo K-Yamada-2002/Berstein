@@ -1,24 +1,29 @@
 {
   "flags": 416633,
   "prefixes": 16,
-  "checked": 130000,
-  "remaining": 286633,
-  "refused": 2649,
-  "accepted": 127351,
+  "checked": 280000,
+  "remaining": 136633,
+  "refused": 4519,
+  "accepted": 275481,
   "counters": {
-    "pairs": 941798110,
-    "ratios": 167054863,
-    "bins": 403554433,
-    "requests": 689966404,
-    "boxes": 691154647,
-    "visits": 121883244
+    "pairs": 1876220382,
+    "ratios": 329240110,
+    "bins": 793463695,
+    "requests": 1321858336,
+    "boxes": 1324099739,
+    "visits": 233445542
   },
   "receipt_sha256s": {
     "part0.json": "f80fa4c9f9b56ab6914da0a806abd3616acf960d8ed1fefc5b96fe21196dba79",
     "part-10000-40000.json": "e0f1b48e55d3876460e9ed0e822aeae139c43c2ad958762d8d06702ff6c0280a",
     "part-40000-70000.json": "bd1f8d5cdc147965e8b89fb82a451c3a1cd215bf8b8774dd7ab355328a07b977",
     "part-70000-100000.json": "49d0e654229ab3f25ffd93d98f115b86718e635e27f9e7cb8f34a1111fdaa3dc",
-    "part-100000-130000.json": "6678e8b97693f84af2b535356c7e757c7f34a06ae23ae94ec28dfba244614af6"
+    "part-100000-130000.json": "6678e8b97693f84af2b535356c7e757c7f34a06ae23ae94ec28dfba244614af6",
+    "part-130000-160000.json": "eb8becdece8ef5f08aa1903b5cf11204edbdc4ba869fb68c5f9c7e0370c22275",
+    "part-160000-190000.json": "1f1f84fae9fa9dcb04e48852d1b905c15c886b8c4ab9dcb072b5559ee63fe6d9",
+    "part-190000-220000.json": "5b2017648ea05572c7da89f7f317efec1c10b3c4b3a2f4c99349c28a6c5c185e",
+    "part-220000-250000.json": "3f865af25a60a5b839cc686b722ef7d6a9d0c53fda8db4019e4d3aa11cbb7fe7",
+    "part-250000-280000.json": "fa87d186ef42e446c5a29b1efbefe05a03829450235117aade9af7e794306f57"
   },
   "input_sha256s": {
     "length10.flags.txt": "ab10df06d951990e84c8f4a73c1aa8da7c4b5aae3d24779ce30dcd1156cdacea",

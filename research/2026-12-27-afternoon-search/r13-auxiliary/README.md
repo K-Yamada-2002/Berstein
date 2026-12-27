@@ -42,3 +42,25 @@ RISK_ONLY_CHANGED=1 RISK_UNFINISHED="$work/unfinished.rows" "$work/trim" "$work/
 The initial corrected risk scan reproduces the union of the two actual tool runs (older 41-state classifier plus 67,878 extra rows). Output order is deterministic. Use `verify-independent.cpp` for a distinct full-table local replay once a candidate has zero deletion; it does not assume the inherited safe-row criterion. The full round1 closure pass was still running when the initial checkpoint was written. No new interval or true gap is claimed.
 
 A fresh portable preparation independently regenerated the actual and auxiliary charts, copied table, and exact root guard; the generated chart, geometry mask and copied table were byte-identical. The distinct full-table arithmetic verifier rejected original row 38036 atom 205 and accepted all 196 remaining atoms of that row in the first trimmed candidate. This is a small negative/positive control, not global closure. The ghost-digit geometry mutation is also rejected by the separate morphism audit.
+
+The exact physical projection of the retained root [22,175]/208 band is [4.311711948234197..., 4.311815649256003...]; it overlaps the previously certified component, so if the whole band survives an eventual closed table this would extend that component by about 8.96e-5. The distinct [177,198]/208 band is also above the guard but detached at this stage. These are conditional target intervals only; see conditional-round1-bands.json, projection-audit.json and whole-band-independent.json. The corrected projection and literal whole-band guard audit pass independently (75,322 future states, 49,573 product pairs); no closure is established.
+
+The next frozen-mask complete-row scan processed 2,521,022 of 2,627,968
+rows (106,946 unfinished at its 900s cutoff); 2,335,775 fully retained,
+185,247 trimmed, and 943,669 deleted atoms, zero restored/empty rows.
+The root itself passes all 187 retained atoms against the frozen round1
+candidate, including the overlapping band. Other donor rows may still
+fail after narrowing. The reusable dependency-cache sample captures
+distinct donor row IDs on 3,797 of 4,096 sampled rows (124,222 references,
+mean 32.72); an unchanged donor mask and unchanged parent mask preserve
+the recorded proof. A full final independent pass remains required.
+See continuation.md and the exact restart input hashes; no closed table.
+
+The exact remaining 106,946 rows were then checked against the **same**
+frozen round1 table in 27.3 seconds. Of these, 103,374 fully retained and
+3,572 trimmed, removing another 8,190 atoms. Combined full pass:
+2,627,968 rows, 2,439,149 fully retained, 188,819 trimmed, 951,859 total
+removed atoms; all row accounting and disjointness checked. The new
+round2 candidate has 474,198,209 atoms and retains all 187 root atoms.
+It still needs another all-row check, or an equivalently validated
+dependency-driven recheck followed by independent final verification.
