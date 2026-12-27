@@ -10,13 +10,13 @@ from tempfile import TemporaryDirectory
 
 import plan
 from arrival import pitch
-from guard import guard
+from guard import guard, in_sqrt10
 
 HERE = plan.HERE
 LOW, HIGH = F('4.31179682'), F('4.312')
 
 
-def prepare(root, cached_ranks):
+def prepare(root, cached_ranks, *, low=LOW, rules=plan.RULES, deleted=plan.DELETE, value=in_sqrt10):
     branch = plan.OLD / 'branch'
     proof = json.loads((branch / 'verification.json').read_text())
     old = plan.OLD / 'independent-2026-12-25/four-recomputed.json'
@@ -32,12 +32,12 @@ def prepare(root, cached_ranks):
     cfg, _, bind, _, _ = pitch.replay.base.data(root)
     assert cfg['roots'][0] == ['111111', '1231']
     assert bind.side('111111')[0] == 1 and bind.side('1231')[0] == 32
-    entry = bind.chain(cfg['roots'][:1], LOW, HIGH)
+    entry = bind.chain(cfg['roots'][:1], low, HIGH)
     assert entry == proof['entry'] == independent['entry'] and entry[0]['cell'] == 62405
-    flags = plan.make_plan(root, root / 'alarms')
-    cap = guard()
-    assert LOW < F(cap['lower']) <= F(cap['upper']) < HIGH
-    return dict(inputs=plan.PINS, entry=entry, entry_test=[str(LOW), str(HIGH)],
+    flags = plan.make_plan(root, root / 'alarms', rules, deleted)
+    cap = guard(rules, value)
+    assert low < F(cap['lower']) <= F(cap['upper']) < HIGH
+    return dict(inputs=plan.PINS, entry=entry, entry_test=[str(low), str(HIGH)],
                 plan=flags, guard=cap)
 
 
@@ -51,8 +51,8 @@ def report(inputs, strategy):
     return plan.four.compact(dict(**inputs, strategy=strategy))
 
 
-def verify(root, cached_ranks):
-    inputs = prepare(root, cached_ranks)
+def verify(root, cached_ranks, **options):
+    inputs = prepare(root, cached_ranks, **options)
     binary = root / 'escape'
     check_call([os.environ.get('CXX', 'c++'), '-std=c++17', '-O3',
                 HERE / 'check.cpp', '-o', binary])

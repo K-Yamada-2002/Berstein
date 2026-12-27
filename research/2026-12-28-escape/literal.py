@@ -14,9 +14,9 @@ NEW = ('21321121311231213',) + tuple(
     pre + '2113121123121' for pre in ('111213', '21213', '31213'))
 
 
-def graph():
+def graph(new=NEW):
     base = json.loads((HERE.parent / '2026-12-20-width/hazel.json').read_text())
-    bans = tuple(base['bans']) + OLD + NEW
+    bans = tuple(base['bans']) + OLD + new
     prefixes = {w[:i] for w in bans for i in range(len(w))}
 
     def move(s, d):
@@ -89,11 +89,11 @@ def height(roots, edges):
                 fixed_upper=fixed, source=s, target=t, triples=len(candidates))
 
 
-def equivalent(roots, edges):
+def equivalent(roots, edges, rules=None):
     # Compare finite rooted words, even when the first differing word
     # would lie across the last digits of a fixed stem.
     from guard import machine, q, RULES
-    nodes, paths = machine(q.chart_data(), RULES)
+    nodes, paths = machine(q.chart_data(), RULES if rules is None else rules)
     a, b = {}, {}
     for i, d, j in paths:
         assert (i, d) not in a
@@ -117,10 +117,10 @@ def equivalent(roots, edges):
     return dict(paired_states=len(seen), transitions=n)
 
 
-def audit():
-    roots, nodes, edges = graph()
-    return dict(roots=roots, extra=OLD+NEW, states=len(nodes), edges=len(edges),
-                bound=height(roots, edges), comparison=equivalent(roots, edges))
+def audit(new=NEW, rules=None):
+    roots, nodes, edges = graph(new)
+    return dict(roots=roots, extra=OLD+new, states=len(nodes), edges=len(edges),
+                bound=height(roots, edges), comparison=equivalent(roots, edges, rules))
 
 
 if __name__ == '__main__':

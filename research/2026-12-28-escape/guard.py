@@ -56,7 +56,11 @@ def padding(nodes, edges):
     return [pad[i] for i in range(len(nodes))]
 
 
-def sharp(nodes, edges):
+def in_sqrt10(a, b):
+    return q.add((F(3), F(0)), q.add(q.exact10(a), q.exact10(b)))
+
+
+def sharp(nodes, edges, value=in_sqrt10):
     # Nonnegative vertices read away from the marker. Negative ones
     # (-1-i) read inwards, and on reaching one of the roots may cross
     # the fixed block back into the outward graph.
@@ -95,7 +99,7 @@ def sharp(nodes, edges):
         return text[:n], text[n:]
 
     # Use rational enclosing intervals to separate all strictly smaller
-    # contenders. Resolve the remaining comparisons in Q(sqrt(10)).
+    # contenders. Resolve the remaining comparisons as exact sums of quadratic irrationals.
     candidates = []
     for i, d, j in edges:
         if d != 3 or ~i not in live or j not in live:
@@ -105,9 +109,6 @@ def sharp(nodes, edges):
         x, y = q.enclosure(r)
         candidates.append((3+a+x, 3+b+y, i, j, l, r))
     lo, hi, _, _, l, r = max(candidates)
-
-    def value(a, b):
-        return q.add((F(3), F(0)), q.add(q.exact10(a), q.exact10(b)))
 
     val = value(l, r)
     ties = []
@@ -124,13 +125,13 @@ def sharp(nodes, edges):
                           upper=q.decimal_bound(hi, 65, True))
 
 
-def guard(rules=RULES):
+def guard(rules=RULES, value=in_sqrt10):
     adj = q.chart_data()
     assert q.CHART_SHA == PINS['chart']
     nodes, edges = machine(adj, rules)
     pads = padding(nodes, edges)
     cap = extrema(nodes, edges, 100)
-    (lo, hi), details = sharp(nodes, edges)
+    (lo, hi), details = sharp(nodes, edges, value)
     assert F(cap['fixed'], A) < lo <= hi <= F(cap['arm'], A)
     assert 4 < lo and hi < F('4.312')
     graph = ''.join(f'{i} {d} {j}\n' for i, d, j in edges).encode()

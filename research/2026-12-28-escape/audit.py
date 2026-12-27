@@ -19,6 +19,15 @@ def endpoints(a, b, d):
     return F(a*unit-b*(root+1), d*unit), F(a*unit-b*root, d*unit)
 
 
+def check_landings(plan, name):
+    other = json.loads((HERE / name).read_text())
+    assert other['plan_sha256'] == plan['sha256']
+    assert other['marks'] == plan['flags']
+    assert other['required'] == sum(other['counts'])
+    assert len(other['counts']) == len(plan['counts'])
+    assert all(a <= b for a, b in zip(other['counts'], plan['counts']))
+
+
 def check():
     rec = json.loads((HERE / 'verification.json').read_text())
     literal = json.loads((HERE / 'literal.json').read_text())
@@ -53,6 +62,7 @@ def check():
     assert F(span['continuation']['last_bound']) > F('4.52005')
     assert F(span['continuation']['min_overlap_and_advance']) > 0
     marks, proof = rec['plan'], rec['strategy']
+    check_landings(marks, 'landings.json')
     assert len(marks['counts']) == len(RULES) and marks['deleted'] == len(DELETE)
     assert sum(marks['counts']) + len(DELETE) == marks['flags'] == proof['flags']
     prior, remaining = 0, proof['cells']
