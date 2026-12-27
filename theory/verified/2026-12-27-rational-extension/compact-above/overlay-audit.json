@@ -1,0 +1,11 @@
+{
+  "base_count": 2639,
+  "replaced": 31,
+  "verified_stem_centers": 91,
+  "minimum_stem_margin": "4959787/323663720",
+  "minimum_nonlinearity": 1657609439062500,
+  "max_cost": 1092741333542100,
+  "max_cost_q": "1111/254",
+  "strict_fiber_dimension_lower": "1/50",
+  "overlayed_plaintext_sha": "bcca21d407fa702ecd7a42ab410718a1a9256d39aacfe6a0cd99323820dc7612"
+}

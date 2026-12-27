@@ -1,0 +1,68 @@
+{
+  "rows": 2639,
+  "by_denominator_type": {
+    "composite": {
+      "S": 1459,
+      "F": 270,
+      "X": 111
+    },
+    "prime": {
+      "S": 650,
+      "F": 98,
+      "X": 51
+    }
+  },
+  "over_2_50": 31,
+  "max_word": 96,
+  "max_stem": 26,
+  "near_targets": {
+    "4.1 above": {
+      "q": "1147/266",
+      "distance": "141/665",
+      "kind": "S",
+      "stem_lengths": [
+        3,
+        3
+      ],
+      "return_lengths": [
+        23,
+        23,
+        23,
+        21
+      ],
+      "denominator_product": 50157571117635
+    },
+    "4.2 above": {
+      "q": "1147/266",
+      "distance": "149/1330",
+      "kind": "S",
+      "stem_lengths": [
+        3,
+        3
+      ],
+      "return_lengths": [
+        23,
+        23,
+        23,
+        21
+      ],
+      "denominator_product": 50157571117635
+    },
+    "frontier above": {
+      "q": "1147/266",
+      "distance": "151942315393068383907829806359/665000000000000000000000000000000",
+      "kind": "S",
+      "stem_lengths": [
+        3,
+        3
+      ],
+      "return_lengths": [
+        23,
+        23,
+        23,
+        21
+      ],
+      "denominator_product": 50157571117635
+    }
+  }
+}

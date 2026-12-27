@@ -1179,3 +1179,17 @@ a closed table or a general performance claim.
   obstruction and height guard, not a restriction on the true
   spectrum or a proof that shorter monitored paths can be avoided
   by the rank policy. [Explicit witness and independent quadratic audit](../research/2026-12-27-active-run-obstruction/README.md).
+
+## 2026-12-27: expand rational-return certificates to denominator 300
+
+- **Change:** extend directed matched-state return discovery with
+  explicit guarded exceptional stems and larger bounded searches,
+  and then replace all 72 high-cost certificates by compact
+  alternatives. **Why:** retain two distinct conjugate return paths
+  per rational center while avoiding the blowup of a complete
+  bidirectional matrix graph. **Scope:** all 11,508 reduced rationals
+  of denominator at most 300, each exact guarded return pair
+  independently replayed. The density-one theorem applies to all
+  these centers and the uniform fiber lower bound $>1/50$ is preserved.
+  The resulting strict gap-width bound $<1/1188$ is not an interval
+  or gap-existence result. [Combined exact replay](../theory/verified/2026-12-27-rational-extension/README.md).

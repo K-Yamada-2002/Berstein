@@ -253,3 +253,18 @@ rank/closure proof is still unestablished. This is a barrier for one
 guard construction, **not** a barrier for the spectral component or
 all possible proof methods.
 [Exact witness and proof](../../research/2026-12-27-active-run-obstruction/README.md).
+
+## Complete denominator-300 rational family (2026-12-27)
+
+The matched-return and density-one certificates have now been extended
+to all 11,508 reduced rationals in $[4.1,4.52]$ of denominator at most 300.
+All 5,324 new rows and 72 compact replacement rows are independently
+checked, and all original rows are also rechecked. The uniform genuine
+centered equality-fiber dimension lower bound $>1/50$ is retained.
+None of these rational points can be an endpoint of a nondegenerate
+gap of either classical spectrum, by the two-sided total missed-length
+bound. Together with the existing common interval above 4.312 and the
+exact Farey census, every gap meeting the conjectured interval has
+width strictly less than $1/1188$. This does not exclude gaps accumulating
+at a rational point or establish that any rational point is interior.
+[Complete combined certificate and replay](2026-12-27-rational-extension/README.md).

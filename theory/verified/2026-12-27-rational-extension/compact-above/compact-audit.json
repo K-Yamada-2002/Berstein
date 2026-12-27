@@ -1,0 +1,14 @@
+guard F bulk 139957/34155 states 11
+guard S bulk 4369/1032 states 3
+{
+  "total": 31,
+  "goals": 31,
+  "language": {
+    "X": 31
+  },
+  "stem_centers": 91,
+  "min_stem_margin": "4959787/323663720",
+  "nonlinearity_min": 1657609439062500,
+  "failed": [],
+  "pending": []
+}

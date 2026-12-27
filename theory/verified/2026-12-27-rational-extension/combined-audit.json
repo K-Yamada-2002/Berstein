@@ -1,0 +1,27 @@
+guard F bulk 139957/34155 states 11
+guard S bulk 4369/1032 states 3
+{
+  "total": 11508,
+  "old_rows": 6184,
+  "new_below": 2685,
+  "new_above": 2639,
+  "compact_replacements": 72,
+  "types": {
+    "F": 7721,
+    "S": 3099,
+    "X": 417,
+    "Y": 271
+  },
+  "stem_centers": 25448,
+  "min_stem_margin": "24188352/12580224197",
+  "min_commutator": 562500,
+  "max_cost": 1124485240415280,
+  "max_cost_q": "1117/264",
+  "strict_dimension_lower": "1/50",
+  "strict_gap_upper": "1/1188",
+  "farey_pair": [
+    "1262/297",
+    "17/4"
+  ],
+  "combined_plaintext_sha": "816d881ccb9c5635a21d1c7c20412304c60499e6b363fcaf3b68698291bdb555"
+}

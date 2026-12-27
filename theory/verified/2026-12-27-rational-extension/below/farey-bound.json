@@ -1,0 +1,15 @@
+{
+  "old": {
+    "count": 3126,
+    "max_adjacent": "1/868",
+    "left": "922/217",
+    "right": "17/4"
+  },
+  "new": {
+    "count": 5811,
+    "max_adjacent": "1/1188",
+    "left": "1262/297",
+    "right": "17/4"
+  },
+  "ratio": "217/297"
+}
