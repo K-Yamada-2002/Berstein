@@ -1193,3 +1193,27 @@ a closed table or a general performance claim.
   these centers and the uniform fiber lower bound $>1/50$ is preserved.
   The resulting strict gap-width bound $<1/1188$ is not an interval
   or gap-existence result. [Combined exact replay](../theory/verified/2026-12-27-rational-extension/README.md).
+
+## 2026-12-27: pointwise density criterion and short-defect frontier
+
+- **Change:** identify the precise additional regularity estimate on the
+  actual averaged renewal law that upgrades the L1 comparison with the
+  ideal flat annulus density to uniform positivity; distinguish varying
+  an ideal real scale from the finite set of actual return-word laws
+  near a fixed nonzero displacement. **Why:** directs analytic effort
+  toward a pointwise or scale-consistent estimate, rather than merely
+  improving a total missed-length bound. **Scope:** conditional
+  Hölder/Fourier implication, proved abstract counterexamples (including
+  two null inputs for the untransformed convolution), and exact finite
+  scale proximity; no new interval or asserted CF regularity.
+  [Proof](../theory/verified/2026-12-27-density-criterion/README.md).
+- **Change:** enumerate short finite ternary defects with arbitrary
+  binary exteriors using exact cylinder hulls and noncentral-height
+  lower bounds; test the next defect radius with an independently
+  checked padded witness. **Why:** separates an obstruction within a
+  small, explicit family from a global spectral gap, near the current
+  lower reach and the prospective length-ten guard. **Scope:** exact
+  maximal radius-four model gap, radius-five centered maximum
+  exclusion in [4.311743,4.311746], and exact common-spectrum points
+  beyond each restricted exclusion. No new classical gap or interval.
+  [Proof and replays](../research/2026-12-27-finite-defect-frontier/README.md).
