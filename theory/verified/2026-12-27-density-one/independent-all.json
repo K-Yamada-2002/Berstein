@@ -1,0 +1,14 @@
+guard F bulk 139957/34155 states 11
+guard S bulk 4369/1032 states 3
+{
+  "total": 6184,
+  "language": {
+    "F": 5042,
+    "S": 872,
+    "X": 225,
+    "Y": 45
+  },
+  "stem_centers": 12695,
+  "min_stem_margin": "24188352/12580224197",
+  "nonlinearity_min": 562500
+}

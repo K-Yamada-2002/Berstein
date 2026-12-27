@@ -209,3 +209,33 @@ source cap. Independent literal language and cap verification,
 the 81-state chart, and 62 guarded physical root bindings provide
 additional candidate entries below the current connected component.
 The recursive table remains unclosed.
+
+## Density one at rational centers and uniform pressure support (2026-12-27)
+
+For every one of the 6,184 rational centers $q$ above there exist
+$C,\eta,r_0>0$ (uniform over this finite list) such that for $0<r<r_0$,
+$$ |[q-r,q+r]\setminus(L_3\cap M_3)|\le C r^{1+\eta}. $$
+At $q=4.1$ the stronger assertion holds for the set $3+C(2)+C(2)$
+itself, with $C(2)$ the two-digit continued-fraction Cantor set.
+The independent reconstruction uses the Algom–Rodriguez Hertz–Wang
+renewal estimate and uniform smoothing of images of a fixed binary
+Bernoulli measure. All rational return contexts, arbitrary-exterior
+guards (12,695 noncentral stem sites) and nonlinear return conditions
+were independently replayed. This is a bound on total missing length,
+not simply on the largest hole and not a proof of interiority.
+[Proof, precise external input, and exact replay](2026-12-27-density-one/README.md).
+
+A separate direct multiple-marker counting argument, using uniform
+word pressure and explicitly safe bridges, avoids the unverified
+periodic trace estimates. It proves a lower power bound for the
+dimension increment in terms of the Lebesgue measure of spectral
+heights in each window. Uniform lower growth $d(b)-d(a)\ge c(b-a)^{3.58}$
+on all sufficiently small subwindows of $[4.1,4.312]$ is equivalent to
+Berstein's conjecture; on $[4.1,4.103]$ exponent $1.9$ suffices for
+the corresponding interval criterion. The proof does **not** establish
+those growth hypotheses. Pressure support lies in the common spectra;
+the relative Hausdorff dimension of Markov heights outside that
+support is at most $199/282+4/25$ in $(4.082,4.4)$, and at most
+$327/500$ on $[4.1,4.103]$. No global literature record or pressure
+absolute continuity is claimed.
+[Proof and independent bridge/pressure checks](2026-12-27-pressure-support/proof.md).

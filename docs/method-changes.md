@@ -1131,3 +1131,25 @@ a closed table or a general performance claim.
   cap below 4.311667731, and 62 exact conditional physical roots in
   the 81-state width chart. No closed table.
   [Independent literal and root audits](../research/2026-12-26-hazel-union-r11/README.md).
+
+## 2026-12-27: rational-center density and multi-marker pressure without periodic traces
+
+- **Change:** use a fixed binary Bernoulli measure with dimension
+  greater than one half, uniform smoothing under bounded smooth
+  coordinate changes, and a renewal-controlled average of scales
+  from two conjugate returns. **Why:** bound the *total* omitted length
+  near a rational height rather than only the length of individual
+  holes. **Scope:** the binary sumset at 4.1 and the 6,184 rational
+  centers with independently audited return data and noncentral
+  margins; the external ARHW renewal theorem is required. No explicit
+  exponent or new interval. [Proof and independent replay](../theory/verified/2026-12-27-density-one/README.md).
+- **Change:** count separated readable marker locations within
+  equal-length safe words, using uniform pressure bounds instead
+  of a periodic-sum trace approximation. **Why:** the same marked
+  height may be produced by several words, yet different anchor
+  positions in this construction cannot produce the same word.
+  This removes the unverified periodic-sum dependency and improves
+  the logarithmic loss. **Scope:** quantitative growth/interval
+  equivalences and dimension bounds on off-pressure-support heights;
+  no proof of the required all-window growth or of absolute continuity.
+  [Proof and exact checks](../theory/verified/2026-12-27-pressure-support/proof.md).

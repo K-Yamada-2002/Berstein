@@ -1,0 +1,12 @@
+{
+  "binary_sum": "6476/6435",
+  "binary_determinant": 4,
+  "T": [
+    -7,
+    9,
+    8,
+    4
+  ],
+  "returns_determinant": 239708160000,
+  "derivative_bound": "130321/331776"
+}
