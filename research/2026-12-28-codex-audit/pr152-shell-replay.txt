@@ -1,0 +1,148 @@
+Mon Dec 28 06:05:10 UTC 2026
+shell input audit 110 34597219 1c4e62c8d86fdfb898794bfdae6bc5c93e97bd245cd63535cd264369bed6e43e
+
+real	0m2.749s
+user	0m1.140s
+sys	0m0.059s
+level 4 1.33816 0.611053s
+level 8 1.33816 0.993615s
+level 12 1.33816 2.02491s
+level 16 1.24069 2.92875s
+level 20 1.13665 3.83099s
+level 24 1.07844 4.65438s
+level 28 1.03234 5.58322s
+level 32 0.991294 6.69558s
+level 36 0.944847 7.90193s
+level 40 0.910009 9.48282s
+level 44 0.881608 11.3179s
+level 48 0.851143 13.5498s
+level 52 0.807846 16.3117s
+level 56 0.761124 20.6047s
+level 60 0.697429 24.6706s
+level 64 0.628806 30.2207s
+level 68 0.567528 36.4333s
+level 72 0.511451 43.9612s
+level 76 0.452276 51.9811s
+level 80 0.396893 60.2583s
+level 84 0.34062 69.0127s
+level 88 0.281099 78.3938s
+level 92 0.22202 87.3214s
+level 96 0.16106 97.3869s
+level 100 0.110185 107.327s
+level 104 0.0699732 117.394s
+part 0 n 3 advance 327685 time 119.141s
+part 0 n 4 advance 347361 time 120.918s
+part 0 n 5 advance 340425 time 122.678s
+part 0 n 6 advance 343742 time 124.449s
+part 0 n 7 advance 342574 time 126.196s
+part 0 n 8 advance 343162 time 127.894s
+part 0 n 9 advance 343151 time 129.747s
+part 0 n 10 advance 343254 time 131.681s
+part 0 n 11 advance 343139 time 133.666s
+part 0 n 12 advance 342985 time 135.489s
+part 0 n 13 advance 343174 time 137.36s
+part 0 n 14 advance 343060 time 139.151s
+part 0 n 15 advance 343010 time 141.102s
+part 0 n 16 advance 342987 time 143.243s
+part 0 n 17 advance 343004 time 145.506s
+part 0 n 18 advance 343021 time 147.528s
+part 0 n 19 advance 343017 time 150.072s
+part 0 n 20 advance 343012 time 152.519s
+part 0 n 21 advance 343023 time 154.903s
+part 0 n 22 advance 343023 time 157.261s
+part 0 n 23 advance 343019 time 160.094s
+part 0 n 24 advance 343020 time 163.453s
+part 0 n 25 advance 343020 time 167.172s
+part 0 n 26 advance 343021 time 169.011s
+part 0 n 27 advance 343021 time 171.25s
+part 0 n 28 advance 343021 time 173.983s
+part 0 n 29 advance 343021 time 176.114s
+part 0 n 30 advance 343021 time 178.016s
+part 0 n 31 advance 343022 time 180.029s
+part 0 n 32 advance 343021 time 182.011s
+part 0 n 33 advance 343021 time 183.959s
+part 0 n 34 advance 343021 time 185.781s
+part 0 n 35 advance 343021 time 187.736s
+part 0 n 36 advance 343021 time 189.613s
+part 0 n 37 advance 343020 time 191.503s
+part 0 n 38 advance 343021 time 193.582s
+part 1 n 2 advance 361514 time 195.682s
+part 1 n 3 advance 318732 time 197.336s
+part 1 n 4 advance 334773 time 199.4s
+part 1 n 5 advance 328511 time 201.245s
+part 1 n 6 advance 331300 time 203.433s
+part 1 n 7 advance 330819 time 205.415s
+part 1 n 8 advance 331095 time 207.373s
+part 1 n 9 advance 331239 time 209.284s
+part 1 n 10 advance 331096 time 211.116s
+part 1 n 11 advance 331346 time 213.151s
+part 1 n 12 advance 331290 time 214.926s
+part 1 n 13 advance 331285 time 216.626s
+part 1 n 14 advance 331281 time 218.385s
+part 1 n 15 advance 331304 time 220.455s
+part 1 n 16 advance 331355 time 222.538s
+part 1 n 17 advance 331342 time 224.162s
+part 1 n 18 advance 331327 time 225.871s
+part 1 n 19 advance 331340 time 227.741s
+part 1 n 20 advance 331339 time 229.524s
+part 1 n 21 advance 331335 time 231.209s
+part 1 n 22 advance 331335 time 232.887s
+part 1 n 23 advance 331334 time 234.707s
+part 1 n 24 advance 331334 time 236.723s
+part 1 n 25 advance 331334 time 238.452s
+part 1 n 26 advance 331334 time 240.514s
+part 1 n 27 advance 331334 time 242.009s
+part 1 n 28 advance 331334 time 244.073s
+part 1 n 29 advance 331334 time 246.284s
+part 1 n 30 advance 331334 time 248.16s
+part 1 n 31 advance 331334 time 250.016s
+part 1 n 32 advance 331334 time 252.069s
+part 1 n 33 advance 331334 time 254.072s
+part 1 n 34 advance 331334 time 255.954s
+part 1 n 35 advance 331334 time 257.808s
+part 1 n 36 advance 331334 time 259.673s
+part 1 n 37 advance 331334 time 261.55s
+part 1 n 38 advance 331334 time 263.419s
+part 2 n 2 advance 296887 time 265.104s
+part 2 n 3 advance 258313 time 266.681s
+part 2 n 4 advance 273046 time 268.843s
+part 2 n 5 advance 267703 time 270.759s
+part 2 n 6 advance 269863 time 272.45s
+part 2 n 7 advance 269017 time 274.347s
+part 2 n 8 advance 269771 time 276.049s
+part 2 n 9 advance 269277 time 278.605s
+part 2 n 10 advance 269365 time 281.725s
+part 2 n 11 advance 269300 time 284.203s
+part 2 n 12 advance 269158 time 286.163s
+part 2 n 13 advance 269223 time 288.796s
+part 2 n 14 advance 269312 time 290.85s
+part 2 n 15 advance 269267 time 293.077s
+part 2 n 16 advance 269353 time 295.621s
+part 2 n 17 advance 269360 time 299.264s
+part 2 n 18 advance 269352 time 303.06s
+part 2 n 19 advance 269368 time 304.733s
+part 2 n 20 advance 269357 time 307.298s
+part 2 n 21 advance 269363 time 308.907s
+part 2 n 22 advance 269362 time 310.402s
+part 2 n 23 advance 269359 time 311.88s
+part 2 n 24 advance 269360 time 314.252s
+part 2 n 25 advance 269360 time 315.779s
+part 2 n 26 advance 269360 time 317.444s
+part 2 n 27 advance 269360 time 319.114s
+part 2 n 28 advance 269360 time 320.65s
+part 2 n 29 advance 269360 time 322.57s
+part 2 n 30 advance 269360 time 324.164s
+part 2 n 31 advance 269360 time 325.659s
+part 2 n 32 advance 269360 time 327.202s
+part 2 n 33 advance 269360 time 328.594s
+part 2 n 34 advance 269360 time 330.013s
+part 2 n 35 advance 269360 time 331.406s
+part 2 n 36 advance 269360 time 332.815s
+part 2 n 37 advance 269360 time 334.272s
+part 2 n 38 advance 269360 time 335.776s
+shell full replay 110 34597219 1c4e62c8d86fdfb898794bfdae6bc5c93e97bd245cd63535cd264369bed6e43e
+
+real	6m43.812s
+user	5m36.099s
+sys	0m4.821s
+Mon Dec 28 06:11:57 UTC 2026

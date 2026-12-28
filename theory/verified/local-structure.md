@@ -292,3 +292,30 @@ radius-five and radius-six points escape the respective model
 obstructions and belong to both L and M. These are not gaps in either
 classical spectrum, and no interval is added.
 [Exact model definition, proof and independent matrix replays](../../research/2026-12-27-finite-defect-frontier/README.md).
+
+## Strict projective three-ban cover and marked boundary (2026-12-28)
+
+A full three-parameter polytope cover with strict margins uses just
+2,400 rows and 4,324 bands. Two exact clipping implementations check
+the whole enlarged family. Compact interior subintervals of
+[6√1495/53,5/2+7√3/6] persist under small C^{1+α} perturbations of
+the digit maps and small Lipschitz perturbations of the height.
+A countable block family gives exact endpoints and boundary dimension
+between 0.14686 and 0.14688 for the restricted marked witness set;
+not gaps of the ordinary spectra.
+[Proof and audit](../../research/2026-12-28-projective/README.md).
+
+## Finite proximity, including relative scales (2026-12-28)
+
+Exact finite directed chains with moving endpoint coordinates establish
+distance to L₃∩M₃ at most 1/(2·10^13+1) throughout [4.1,4.52], and
+proportional to distance from 2+√5 with factor 1/(2·10^11+1) on
+[4.217,4.52]. These are not interval proofs.
+[Full replays and separate bridge to old inclusion](../../research/2026-12-28-mesh/README.md).
+
+## Four largest gaps near Hall's ray (2026-12-28)
+
+The classical spectra have exactly four common maximal gaps of width
+at least 10^-5 above 4.1. Uniqueness of Berstein's second gap as the
+largest on [4.521,ν_F] resolves the stated Erazo–Matheus–Moreira
+comparison. [Exact endpoints and three replays](../../research/2026-12-28-largest/README.md).

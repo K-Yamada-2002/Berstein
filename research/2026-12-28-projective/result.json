@@ -1,0 +1,71 @@
+{
+  "cascade": {
+    "corners": 288,
+    "dimension": [
+      "0.14686",
+      "0.14688"
+    ],
+    "upper": {
+      "competitors": 427,
+      "reach": "25195887288668610586407938945/5568669521428265524565349987",
+      "rows": 35,
+      "sha256": "c4d5424d4da33589331c86def2137fe9902d23ae91e420c8dbcd3c102ab1a9f1",
+      "start": "2260875475161/500000000000"
+    }
+  },
+  "insert": {
+    "cap": "1165/266",
+    "polynomials": 36,
+    "windows": 75
+  },
+  "ordinary": {
+    "background": "6 sqrt(1495)/53",
+    "competitors": 326,
+    "entries": 34,
+    "entries_sha256": "c3e36866012853aa86d4d9cc7a9ee94438eccae819098af07d437cc4281c8585",
+    "equal_words": 1,
+    "minimum": "2562722683554027247538993298010178646074391567/807532320047688098620811772356356674048678330371201",
+    "pads": [
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "2",
+      "12",
+      "2",
+      "2",
+      "2"
+    ],
+    "periodic": 44,
+    "reach": "748703901516902693631981/165638124508173217715695",
+    "to_target": 34
+  },
+  "separate": {
+    "band_unit": "rho^k",
+    "bands": [
+      ".031",
+      ".037"
+    ],
+    "unit": "2 sqrt(3) rho^k",
+    "windows": [
+      "13/10000",
+      "1/400"
+    ]
+  },
+  "table": {
+    "bands": 4324,
+    "chart": "73d7efaa60dcca76590b39e44d7dd9d126215d2954d895048da5b7527871fd99",
+    "fragments": 61011,
+    "height": 36,
+    "length": 6,
+    "masks": "65859ebd9f5026d42a6012d9205adc6bb2f7d7565fad91f3b3cc7c02225719d0",
+    "moves": 21046,
+    "nonempty": 2400,
+    "peak": 78,
+    "rows": 2400,
+    "units": 74807,
+    "uses": 65335,
+    "width": 12
+  }
+}

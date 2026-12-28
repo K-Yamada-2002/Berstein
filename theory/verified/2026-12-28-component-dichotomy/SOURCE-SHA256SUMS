@@ -1,0 +1,6 @@
+38ff7832c4de5c0e4bedf9cab847cd20c4490100e3597638c59f9f6169fea4b0  theory/verified/check-binary-pressure.py
+6dd908bce3c16923cf7e417cb1c0e7b61b7f1842db8ed62382cf696c7da49c19  theory/verified/binary-pressure.json
+f7545ea6fce05b01616eda5a709f5c43bc901262872f329c1cb3289a7380de73  theory/verified/2026-12-27-pressure-support/check_independent.py
+2216eee23dd8d900dc528406ffd12a3e02827d2b7a3d9c08d1db5fca081b11c8  theory/verified/2026-12-27-pressure-support/independent.json
+35380f05b7ef10c2e51f2fb1cc484e49f4c77b54e65cf91620475e7c4dd513f1  theory/verified/2026-12-27-pressure-support/proof.md
+859fcfa726c55763773384d9dd2b8ca18d92792c7cdb5a4c3ead0dc3071d313c  theory/verified/grid-pressure.md

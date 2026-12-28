@@ -114,3 +114,14 @@ Fresh searches did not find a global gap.
 include a point within $2.3\cdot 10^{-10}$ of the lower endpoint of an
 earlier fixed-entrance local hole, with all cyclic heights checked by two
 independent arithmetic routes.
+
+## Principal component and dimension dichotomy (2026-12-28)
+
+On (4.082,4.52173), support S of increasing arm dimension has full
+generator dimension d(t)>11/20 at each point of S; the complement
+has generator packing dimension at most 4/25. Outside S, packing
+dimensions of L and M there are at most 8/25 and 22/25 respectively.
+In the two stated restricted ranges nonprincipal components are simple
+cycles and S=L'. Berstein's conjecture is equivalent to strict increase
+of d on [4.1,4.52].
+[Self-contained basic proof and exact checks](2026-12-28-component-dichotomy/README.md).

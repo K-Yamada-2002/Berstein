@@ -98,3 +98,21 @@ The renderer uses only the Python standard library. Output is deterministic, and
 Outside contributions are welcome; see [CONTRIBUTING.md](../CONTRIBUTING.md) for what to submit and how proposals are verified. [AGENTS.md](../AGENTS.md) covers the recurring AI-assisted research workflow, direct commits, draft PRs, and research logging. The scheduled research is run separately from GitHub; opening a PR does not trigger execution of its code.
 
 Upstream is MIT-licensed; [LICENSE](../LICENSE) retains the original text.
+
+## Additional verified structure, 28 December
+
+- [Four largest classical gaps above 4.1](../research/2026-12-28-largest/README.md):
+  exact endpoints and independent third replay. The longest near Hall's
+  ray is Berstein's second gap, uniquely, resolving the stated
+  Erazo–Matheus–Moreira comparison.
+- [Uniform distance and relative proximity](../research/2026-12-28-mesh/README.md):
+  every missing open interval wholly within [4.1,4.52] has width
+  <10^-13. Positive error is not inclusion. A separate new bridge to
+  the old verified interval removes reliance on the rank/history work
+  in PR #152.
+- [Compact strict projective certificate](../research/2026-12-28-projective/README.md):
+  2,400 rows, 4,324 bands, two exact clipping algorithms and stability
+  of compact interior intervals.
+- [Arm-dimension dichotomy](../theory/verified/2026-12-28-component-dichotomy/README.md):
+  verified reduction of the conjecture to strict increase of arm
+  dimension, not its resolution.

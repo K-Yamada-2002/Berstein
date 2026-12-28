@@ -1217,3 +1217,64 @@ a closed table or a general performance claim.
   exclusion in [4.311743,4.311746], and exact common-spectrum points
   beyond each restricted exclusion. No new classical gap or interval.
   [Proof and replays](../research/2026-12-27-finite-defect-frontier/README.md).
+
+## 2026-12-28: directed finite chains, strict projective cells, and gap ranking
+
+Source: verified portions of owner-submitted PR #152 at
+1c682d82749c0498c274cea23d71f9a8bb4a432a. The independent review
+does not automatically accept all the other assertions in that draft.
+
+- **Change:** construct a directed finite chain of actual tail sums with
+  moving endpoint coordinates and guaranteed one-sided step size.
+  Transport precision through the geometric mean of both cylinder
+  widths, intersect guarantees over all possible child ratio bins.
+  **Why:** finite-error proximity no longer needs a zero-error closed
+  table. **Scope:** independently regenerated 64,451,405 exact advances
+  in 84 windows and 645 additional advances from 4.311783 to 4.311802,
+  connecting to the previously verified interval without the new rank
+  extension. All of [4.1,4.52] is within 1/(2·10^13+1) of L₃∩M₃,
+  so every missing open interval contained there has width <10^-13.
+  The 110-window relative shell proof (34,597,219 advances) controls
+  proximity by |z−(2+√5)|/(2·10^11+1) on [4.217,4.52], including all
+  shrinking scales; no zero-error conclusion.
+  [Proof, source and full replay](../research/2026-12-28-mesh/README.md).
+- **Change:** use three projective equation parameters (ratio, mixed
+  coefficient, target) and cover the entire enlarged closed polytope
+  by legal substitutions into original cells. **Why:** strict surplus
+  yields both 2,400-row compact proofs and uniform small perturbations
+  without changing the forbidden language. **Scope:** 4,324 bands,
+  two distinct exact clipping implementations, four negative controls;
+  [6√1495/53,5/2+7√3/6]⊂L₃∩M₃, and a second ternary interval above
+  4.52175. Every compact interior subinterval of the first persists
+  under small C^{1+α} digit-map and Lipschitz height perturbations.
+  Additional exact endpoints and the 0.14686–0.14688 boundary dimension
+  concern the restricted marked witness set, not ordinary gaps.
+  [Proof and independent replay](../research/2026-12-28-projective/README.md).
+- **Change:** exhaustive central-window exclusion followed by periodic
+  witness spacing, and exact first-departure tests near each proposed
+  endpoint. **Why:** this bounds every other gap, not just an incomplete
+  search for large gaps. **Scope:** the four gaps of width ≥10^-5 in
+  [4.52,4.528] are exactly determined for both spectra. The longest is
+  Berstein's second gap, uniquely, answering the question of Erazo,
+  Matheus and Moreira for M on [4.521,ν_F]; also for L. A third independent
+  rational-matrix replay with all 878 periodic checks verifies all
+  eight endpoints, the exclusions and spacing. The established lower
+  width bound and Hall's ray extend the classification above 4.1.
+  [Proof and independent review](../research/2026-12-28-largest/README.md).
+
+## 2026-12-28: finite-component dichotomy and strict-increase criterion
+
+- **Change:** connect a strongly connected component to the all-2 cycle
+  with two intermediate-tail cuts in opposite directions. Use exact
+  cut-free branching pressure bounds for every remaining component,
+  then nest the outer finite graphs. **Why:** identifies the support
+  of arm dimension with spectral heights approachable by periodic
+  maxima with arbitrarily long 2-runs, and separates exceptional low
+  generator dimensions. **Scope:** on (4.082,4.52173) either
+  dim_H G(t)=dim_P G(t)=d(t)>11/20 on the support or dim_P G(t)≤4/25
+  on a plateau. Berstein's conjecture is equivalent to strict increase
+  of d on the target. A separate quaternary rational checker verifies
+  149 comparisons, five fan weights and absolute pressure upper bound
+  using a different mesh and scale; the loop and dimension proof is
+  independent of other unreviewed endpoint/rate proposals.
+  [Verified basic theorem and reproduction](../theory/verified/2026-12-28-component-dichotomy/README.md).
