@@ -1473,3 +1473,18 @@ The [two full replays](../research/2026-12-28-shorter/experiments.md)
 agree, including the 6,833 resolved cells. This extends the
 ternary inclusion to the quadratic endpoint with inward rounding
 4.311740183437423100. The public registry awaits review.
+
+### 28 December 2026 – classifying rational slopes by opposite pressure tests (draft)
+
+A [pair of integer calculations](../research/2026-12-28-steep/checks.md)
+bounds ordinary word growth and centered pairs in opposite
+directions. The [graph argument](../research/2026-12-28-steep/graphs.md)
+allows the second replay to charge only one projection and
+checks the whole four-letter outer approximation at $9/2$.
+[Both one-sided increments](../research/2026-12-28-steep/variation.md)
+give five zero slopes and eleven infinite slopes at all
+rationals of denominator at most ten in $[4.1,4.52]$.
+At $31/7$ the finite family alone exceeds dimension $1/2$,
+allowing a [difference and slice estimate](../research/2026-12-28-steep/difference.md)
+by recombining its exact arms. These statements concern
+variation and fiber sizes, with no interval extension.
