@@ -1,0 +1,128 @@
+{
+  "unit": 100000000000000000000000000000000000,
+  "scale": 10000000000,
+  "margin": 1000000000000000000,
+  "depth": 17,
+  "extra": 7,
+  "checks": [
+    {
+      "alphabet": 3,
+      "first": 1,
+      "lower": 411500,
+      "upper": 421710,
+      "weight_power": [
+        3,
+        25
+      ],
+      "visits": 67247693,
+      "cuts": 1524076,
+      "leaves": 4339,
+      "past": 11,
+      "halves": 20,
+      "horizon": 10,
+      "psum": 9999962915
+    },
+    {
+      "alphabet": 3,
+      "first": 2,
+      "lower": 411500,
+      "upper": 421710,
+      "weight_power": [
+        3,
+        25
+      ],
+      "visits": 1209965,
+      "cuts": 27180,
+      "leaves": 612,
+      "past": 6,
+      "halves": 11,
+      "horizon": 10,
+      "psum": 9999505584
+    },
+    {
+      "alphabet": 3,
+      "first": 1,
+      "lower": 431900,
+      "upper": 449010,
+      "weight_power": [
+        3,
+        25
+      ],
+      "visits": 5925423,
+      "cuts": 133457,
+      "leaves": 1746,
+      "past": 8,
+      "halves": 18,
+      "horizon": 10,
+      "psum": 9999809960
+    },
+    {
+      "alphabet": 3,
+      "first": 2,
+      "lower": 431900,
+      "upper": 449010,
+      "weight_power": [
+        3,
+        25
+      ],
+      "visits": 3999242,
+      "cuts": 91388,
+      "leaves": 1347,
+      "past": 6,
+      "halves": 13,
+      "horizon": 10,
+      "psum": 9998974818
+    },
+    {
+      "alphabet": 4,
+      "first": 1,
+      "lower": 449000,
+      "upper": 452173,
+      "weight_power": [
+        4,
+        25
+      ],
+      "visits": 86,
+      "cuts": 2,
+      "leaves": 1,
+      "past": 0,
+      "halves": 0,
+      "horizon": 0,
+      "psum": 9156778325
+    },
+    {
+      "alphabet": 4,
+      "first": 2,
+      "lower": 449000,
+      "upper": 452173,
+      "weight_power": [
+        4,
+        25
+      ],
+      "visits": 7929599,
+      "cuts": 177035,
+      "leaves": 201,
+      "past": 7,
+      "halves": 13,
+      "horizon": 7,
+      "psum": 9962136759
+    },
+    {
+      "alphabet": 4,
+      "first": 3,
+      "lower": 449000,
+      "upper": 452173,
+      "weight_power": [
+        4,
+        25
+      ],
+      "visits": 40361,
+      "cuts": 386,
+      "leaves": 66,
+      "past": 5,
+      "halves": 17,
+      "horizon": 7,
+      "psum": 9997112190
+    }
+  ]
+}
