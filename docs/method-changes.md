@@ -1534,3 +1534,23 @@ $4.427943517497809330\ldots$ over $L\cap[4.1,4.52]$, with a
 unique extremizer. This handles arbitrary partial quotients,
 including the possible forced pairs of fours. The single free
 site results below the cap give no new interval there.
+
+### 28 December 2026 – tracking gaps under changes of both pasts (draft)
+
+[The four gaps](../research/2026-12-28-chambers/README.md)
+are the only possible ones of width at least $10^{-4}$ meeting
+the central half for a two-parameter family of projections of a
+background below 4.1. Filling sufficiently small gaps on each
+arm reduces the problem to a finite ordering of endpoint pairs.
+Clearing the denominators and tracking the sign of each pair
+[allows the two pasts to change independently](../research/2026-12-28-chambers/physical.md).
+The computation includes the transition to a fourth gap after
+the first three fall below the cutoff.
+
+The [analytical extension](../research/2026-12-28-chambers/local.md)
+uses cylinder linearization and restarting on every interval
+for a uniform local sum of powers of gap lengths. Each connected
+component of [the missing configurations](../research/2026-12-28-chambers/components.md)
+has a finite affine description. These estimates leave open
+whether a whole height interval survives for a neighborhood of
+slopes and pasts. They do not certify a new spectral interval.

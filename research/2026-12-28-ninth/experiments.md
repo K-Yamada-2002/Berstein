@@ -171,3 +171,29 @@ $[0,47]/1024$ を除いた。
 終了コード 0。7,706 区画から 5,297、4,830、3,771、1,306、801、
 0 まで保留を減らした。64 分割は不要だった。
 [記録](verification.json) を保存し、`--audit` でも照合した。
+
+## 別のコンパイラと制限演算の照合
+
+`w=work/escape` として [前の全件照合](../2026-12-28-shorter/experiments.md) と
+同じラッパーを使った。中身は
+`exec clang++ -fsanitize=undefined -fno-sanitize-recover=all "$@"`。
+Apple Clang 21、CPU 上限 3,940 秒。
+
+```sh
+(ulimit -t 3940
+ time CXX="$w/clang-ubsan" python3 -BS "$ci/ninth.py" --cross --cached-ranks "$t" \
+    > "$cv/ubsan.json" 2> "$cv/ubsan.log")
+cmp "$cv/n13.json" "$cv/ubsan.json"
+cmp "$ci/verification.json" "$cv/ubsan.json"
+```
+
+2,909.45 + 44.01 秒、実時間 51 分 0.94 秒、終了コード 0。
+未定義動作の報告はなかった。別式との比較を出発時 848,883 回、
+着地時 240,711,045 回、目標の反転 16,016,303 回、
+区画内の補間 173,821,120 回行った。
+GCC 版との保留数の推移および [出力](verification.json) が一致し、
+SHA-256 は `993d506aeace6ec29040330d3ddf46ce531956378e0c0f1cfbf1482c24471543`。
+被覆の判定自体には同じ実装を使っている。
+
+次に 別の 2 規則を加え、
+状態 32 で末尾の 2 を条件にし、状態 19 では桁 1 で起動する場合を検討する。
