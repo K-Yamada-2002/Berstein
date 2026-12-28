@@ -5,6 +5,28 @@ For structural and analytical results rather than interval-search chronology, se
 ## Recorded interval
 
 The connected interval within the target now reaches
+[4.311669949522041799](../research/2026-12-28-r13-closed/README.md)
+in both spectra. Seven exact physical root bands extend from the
+stated inward lower bound through 4.311815649256002567, overlapping
+the previous connected interval. A newly closed thirteen-ban
+auxiliary-hull chart has [complete independent replay](../research/2026-12-28-r13-closed/independent-summary.json)
+of 2,627,968 rows and 468,046,689 retained atoms, zero failures.
+The auxiliary geometry, root extrema and literal guard/padding
+conditions are checked separately. The true endpoint remains open.
+
+Previous seven-history result:
+
+The connected interval within the target now reaches
+[4.311744152619388971](../research/2026-12-28-seventh/README.md)
+in both spectra, with exact algebraic lower reach
+$E=8427089988/1952457169-8153180\sqrt{10}/5857371507$ rounded inward.
+The [fresh full replay and exact guard audit](../research/2026-12-28-seventh/independent-2026-12-28/README.md)
+covers 392,538 ordinary marks and 951 conditional arrival cuts,
+including fractional-height exclusions. The true endpoint remains open.
+
+Previous grouped-history result:
+
+The connected interval within the target now reaches
 [4.311772865443973885](../research/2026-12-28-grouped/README.md)
 in both spectra, with exact algebraic lower reach
 \(E=54874265423/12726276186-\sqrt{165}/126410-2\sqrt{10}/503373\) rounded inward.

@@ -1523,3 +1523,22 @@ version remains separate until it is independently replayed.
   through 4.52 (inward); the background upper bound is about
   4.311667730243656, not a component endpoint. Not Lean formalized.
   [Proof, frozen public mask and complete reproduction](../research/2026-12-28-r13-closed/README.md).
+## 2026-12-28 — All seven histories and fractional arrival restrictions
+
+- **Change:** distinguish the pasts entering states 8 and 27,
+  including those which coalesce after the first digit. Permit a
+  conditional arrival exclusion to cut only a fraction of an old
+  integer height atom, leaving the rest usable. Inverses round
+  outward, donor pieces round inward, and cuts are taken before
+  reflection and intersection over possible bins.
+  **Why:** whole-cell exclusions remove surplus height bands needed
+  by other legal hands. Seven histories exhaust the two activation
+  states, so a common shorter literal core can now be forbidden.
+  **Scope:** the 19-layer rank table and ordinary marks are reused;
+  the final seven-history replay checks 951 arrival exclusions and
+  completes all remaining obligations. Exact noncentral cap and
+  rooted literal automaton checked independently. The proof gives
+  [4.311744152619388971,4.52] in both spectra, with inward rounding.
+  Not an independently reimplemented full cover or Lean formalization.
+  [Proof](../research/2026-12-28-seventh/README.md) and
+  [independent review](../research/2026-12-28-seventh/independent-2026-12-28/README.md).
