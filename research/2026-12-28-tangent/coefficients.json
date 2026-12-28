@@ -1,0 +1,11 @@
+{
+  "accepted": 202,
+  "decorated_entries": 519,
+  "state_parities": 1912,
+  "coefficient_pairs": 5736,
+  "projective_signs": [
+    1
+  ],
+  "max_left_length": 27,
+  "max_right_length": 28
+}
