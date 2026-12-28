@@ -1488,3 +1488,18 @@ At $31/7$ the finite family alone exceeds dimension $1/2$,
 allowing a [difference and slice estimate](../research/2026-12-28-steep/difference.md)
 by recombining its exact arms. These statements concern
 variation and fiber sizes, with no interval extension.
+
+### 28 December 2026 – signs and parity at a single change (draft)
+
+A [first change within eight digits](../research/2026-12-28-locks/README.md)
+works in either direction along either arm at an exact 4.1 peak.
+The length is sharp even with an increased allowance of 4.106 at
+all other sites. [Reusing one arm](../research/2026-12-28-locks/dimension.md)
+has local dimension $d(4.1)$ for an individual arm and
+$d(4.1)+\dim_H D<.901$ for the union over exact arms, so this
+restriction loses every interval in a neighborhood of 4.1.
+The [parity graph](../research/2026-12-28-locks/periods.md)
+keeps the even sites alone and removes a cut if a certified change
+can raise the central height. Its four surviving cycles have exact
+minimum costs. [Conjugate signs and reduction modulo three](../research/2026-12-28-locks/endpoints.md)
+give an additional necessary condition for a rational gap endpoint.
