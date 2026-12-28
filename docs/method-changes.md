@@ -726,3 +726,35 @@ $[4.3118997824499431300111733,4.312]$ の包含を従来の区間に重ね、4.5
   of expanding only the old width ratio table. **Scope:** fixed-map mask
   emptied; recentered adaptive pass retains 53553 versus 51052 atoms,
   still no closure. [Exploratory record](../research/2026-12-28-afternoon-frontier/README.md).
+
+## 2026-12-28 night (exploratory adaptive geometry)
+
+- **Change:** condition the nine-digit active core on actual history,
+  trim ordinary alarm heights by a disjoint union of exact cylinder
+  projection bands, and focus the nonuniform shape mesh on the
+  route's actual interval instead of all coarse shape values.
+  **Why:** the original inverse may require donors where the history
+  cannot occur, and a uniform mesh can straddle a narrow local cover.
+  **Scope:** one previous failing parent passes both target bands;
+  adjacent bin remains unresolved. Smaller guard only, no interval.
+  [Record](../research/2026-12-28-night-frontier/short-core/README.md).
+- **Change:** subdivide the mixed coefficient of a projective
+  chart relative to its shape-dependent bound, with exact clipping
+  and genuine zero-digit restriction states.
+  **Why:** a single point obstructs an entire unsliced atom even
+  when its other parameter regions can return. A matched check
+  fixes the donor mask and enumerates all permitted word pairs.
+  **Scope:** local geometry improvement, 38 independently checked
+  parent non-return witnesses with 87 accepted quarter cells,
+  refined to 194 eighths and 412 sixteenths. No closed table.
+  [Record](../research/2026-12-28-mixed-projective-slicing/README.md).
+
+- **Change:** in the R13 dependency logger, compact selected cached
+  spans and split only affected ratio bins into independently tested
+  halves. **Why:** uniform cells frequently fail in one half but
+  admit valid donors in the other, so a later sparse subdivision
+  can preserve locally reusable subregions. **Scope:** 471/512 sampled
+  removed atoms pass exactly one half; restoring 46 proved half
+  regions against a frozen mask rescues 11 full parent atoms.
+  The uniform R13 proof is separately validated on main; the sparse
+  experiment is unclosed. [Records](../research/2026-12-28-night-frontier/r13-cache/README.md).

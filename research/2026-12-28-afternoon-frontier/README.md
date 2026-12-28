@@ -29,9 +29,11 @@ complete round summaries and checksums are included.
 | 10 | 200962 | 10339778 | 140628 | 468329914 |
 | 11 | 187778 | 8906099 | 117146 | 468212768 |
 
-This is not an invariant table or monotonic lower bound. The original
-conditional root 757117 retained all 187 required atoms through R6, but only
-10 of them remained in round 10. The fixed selected-donor core test became
+At this stage this was not yet an invariant table or monotonic lower bound.
+Correction (evening full-mask audit): the count 10 was for the selected
+capture/target subset, not the full row. The actual surviving root
+row 757117 still retained the complete [22,175) band and additional atoms.
+The fixed selected-donor core test became
 empty after 11 eliminations; a traced failure from root atom 104 identifies
 a route to lost donor atoms. Deeper recovery on one frozen donor table
 recovered 7 of 601 target atoms; it did not recover the critical root donor.
