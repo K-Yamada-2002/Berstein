@@ -1,0 +1,14 @@
+forbidden ('131',) factor 1100 shape pairs 550
+25000000 jobs 550 initial pairs 4992978 max rounds 23 pending 533
+12500000 jobs 533 initial pairs 12728038 max rounds 19 pending 215
+6250000 jobs 215 initial pairs 13291244 max rounds 15 pending 17
+3125000 jobs 17 initial pairs 2015510 max rounds 7 pending 0
+forbidden ('1313', '3131', '21312') factor 1045 shape pairs 170
+4255319 jobs 170 initial pairs 14862324 max rounds 58 pending 88
+2564102 jobs 88 initial pairs 15052940 max rounds 41 pending 10
+1538461 jobs 10 initial pairs 2281824 max rounds 27 pending 1
+1052631 jobs 1 initial pairs 310432 max rounds 16 pending 0
+forbidden none vs 131 factor 1045 shape pairs 170
+14285714 jobs 170 initial pairs 2466396 max rounds 25 pending 40
+7142857 jobs 40 initial pairs 1126287 max rounds 21 pending 1
+3571428 jobs 1 initial pairs 50809 max rounds 12 pending 0
