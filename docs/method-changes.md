@@ -1542,3 +1542,26 @@ version remains separate until it is independently replayed.
   Not an independently reimplemented full cover or Lean formalization.
   [Proof](../research/2026-12-28-seventh/README.md) and
   [independent review](../research/2026-12-28-seventh/independent-2026-12-28/README.md).
+
+## 2026-12-28 — Finer frontier mesh and ternary rational traces
+
+- **Change:** regenerate the exact one-language proximity mesh on
+  [4.31,4.311783] at inverse radius 200000000000001; transfer its
+  individual strict noncentral margin to the finite quadratic form
+  criterion, distinguishing the small exceptional convergent
+  denominators rather than paying the full cutoff at every site.
+  **Scope:** actual L/M gaps and d plateaus wholly contained in that
+  window have width <10^-14; any finite circle exclusion of a height
+  there requires a denominator greater than 1,430,000. This is not
+  the infinite-cutoff criterion. Fresh GCC/UBSAN exact replay passes.
+  [Proof](../research/2026-12-28-frontier-fine/README.md).
+- **Change:** generalize the transpose/complement rational-return
+  construction from binary tails to ternary tails avoiding 131,
+  with palindrome separator 22 and a two-symbol return alphabet
+  selected to protect every competing 3 across seams.
+  **Scope:** relative density of positive-dimensional strict rational
+  fibers in the one-ban sum over (4.25,4.52173), with values in S;
+  combining with the one-entry finer mesh gives such rationals in
+  every window above the explicit mesh width, not arbitrary
+  interiority or density in the entire real target.
+  [Proof and orientation/seam check](../theory/verified/2026-12-28-ternary-traces/README.md).
