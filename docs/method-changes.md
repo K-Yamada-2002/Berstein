@@ -1594,3 +1594,22 @@ force infinitely many jumps in each of the two component ends
 as the cap increases to its optimum. This concerns the cost of
 competitors near an interior point of the verified interval.
 It does not imply a gap or a new inclusion in a spectrum.
+
+### 28 December 2026 – classify the two tails away from a 4.1 center (draft)
+
+[Balancing both future and past fractions](../research/2026-12-28-double/graph.md)
+extends the affine equality graph to all primitive determinant-100
+relations. The main component below the first change coincides with
+the 875-state graph of the marked problem. Two more cycles account
+for a single additional continued fraction class. [A two-site
+inequality](../research/2026-12-28-double/gap.md) proves a maximal
+gap about 4.1 for the larger of the two Lagrange values, with
+[explicit realizations of both endpoints](../research/2026-12-28-double/attainment.md).
+In particular both arms of every marked solution have limsup at
+most $4.099065623213021123332497\ldots$, sharply.
+
+[Forbidding words near the lower maximum](../research/2026-12-28-double/loss.md)
+and [counting overlapping additional words at the upper maximum](../research/2026-12-28-double/gain.md)
+give order $r^{2\delta}$ for the dimension change at each end, where
+$\delta$ is the marked arm dimension. These are statements about
+simultaneous approximation. No ordinary spectral exclusion follows.

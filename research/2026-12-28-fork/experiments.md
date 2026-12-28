@@ -250,3 +250,26 @@ $0.000000000170072435244095$。最後の高さを同じ精度で切り捨てて
 $4.366461816466582552794908$。特別に 19 節点を調べた部分での
 上界は $4.311223476874$ 未満。次は状態 8,27、19 の起動から
 8 桁で、その後の 2 を条件にできるかが課題である。
+
+## 別のコンパイラと制限演算の全件照合
+
+コミット `bf728d706e5aa923c0c36b14307c7e4edd8d17eb` の検査を
+Apple Clang 21 でも再生した。[前の照合](../2026-12-28-ninth/experiments.md)
+と同じ `w=work/escape` のラッパー
+`exec clang++ -fsanitize=undefined -fno-sanitize-recover=all "$@"`
+を使った。ランクは保存済みのものを読む。
+
+```sh
+(ulimit -t 5200
+ time CXX="$w/clang-ubsan" python3 -BS "$d/fork.py" --cross --cached-ranks "$t" \
+    > "$v/ubsan.json" 2> "$v/ubsan.log")
+cmp "$v/v8.json" "$v/ubsan.json"
+cmp "$d/verification.json" "$v/ubsan.json"
+```
+
+3,583.72 + 29.77 秒、実時間 1 時間 1 分 2.50 秒、終了コード 0。
+未定義動作の報告はなかった。出発時に 1,408,190 回、着地時に
+322,271,141 回、目標の反転で 34,464,434 回、区画内の補間で
+300,680,290 回、演算を別式と照合した。各段階の保留数と
+[出力全体](verification.json)が GCC 版と一致した。
+被覆の判定には同じ実装を使っている。
