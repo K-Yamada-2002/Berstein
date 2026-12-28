@@ -1496,3 +1496,30 @@ version remains separate until it is independently replayed.
   This does not prove an interval in the binary sum or density of
   such rationals in all of S.
   [Proof and exact examples](../theory/verified/2026-12-28-rational-support/README.md).
+
+## 2026-12-28 — Closed R13 auxiliary-hull certificate
+
+- **Change:** restrict Hazel by the two reversal-paired words
+  32112131123 and 32113121123 (13 literal bans total). Copy the old
+  exact hulls as auxiliary enclosing hulls instead of renormalizing
+  each new state; map every legal new transition and terminal menu
+  into the old chart, preserving the old geometric extremum mask
+  even for an absent digit. That ghost digit cannot be selected.
+  **Why:** much of the old width chart remains reusable without
+  pretending that the tighter language attains old extrema.
+- **Change:** keep only atoms admitting a cover and follow exact
+  *parent-atom* donor dependencies after narrowing the fixed mask;
+  iterate through 34 rounds, then discard the cache for a distinct
+  fresh all-row arithmetic replay. Scan new physical binary roots
+  and join seven exact inward bands. **Why:** use exact selective
+  rechecks to reach a stable table, not a larger rank or more long
+  forbidden words; the alternative roots bridge the former apparent
+  holes of one particular entry.
+  **Scope:** all 2,627,968 rows and 468,046,689 retained atoms accepted
+  in the 14-range independent full replay, with zero bad atoms.
+  Actual-versus-auxiliary root extrema agree as exact infinite greedy
+  words, and a literal all-position cap plus padding proof handles
+  both spectra. The connected result reaches 4.311669949522041799
+  through 4.52 (inward); the background upper bound is about
+  4.311667730243656, not a component endpoint. Not Lean formalized.
+  [Proof, frozen public mask and complete reproduction](../research/2026-12-28-r13-closed/README.md).
