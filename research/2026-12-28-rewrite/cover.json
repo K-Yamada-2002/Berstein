@@ -1,0 +1,16 @@
+{
+  "bands": 6650,
+  "chart": "95f6f784d83fb036ef8f34ac010f909f920b0d83428bb0c789192bbb134a44c8",
+  "conditional": 47582,
+  "fragments": 492109,
+  "height": 112,
+  "length": 7,
+  "masks": "3cfac259ef677ff7340dcd243329a1f9b53cced407eb6c2f0f8ce0d36af3ddc7",
+  "moves": 222394,
+  "nonempty": 4000,
+  "peak": 100,
+  "rows": 4000,
+  "units": 430666,
+  "uses": 539691,
+  "width": 20
+}
