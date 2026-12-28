@@ -1373,3 +1373,23 @@ version remains separate until it is independently replayed.
   independently reimplemented full closure or Lean formalization.
   [Proof](../research/2026-12-28-grouped/README.md) and
   [independent review](../research/2026-12-28-grouped/independent-2026-12-28/README.md).
+
+## 2026-12-28 — Full marked fiber at 4.3 (independently reviewed scope)
+
+- **Change:** recover the actual equality fiber by separating necessary
+  and sufficient word guards, then decorate the synchronous equation
+  graph by four left digits to get an expanding primitive Markov map.
+  **Why:** finite reconstruction of the entire fiber allows its local
+  scale counts to replace the coarse outer-language bound.
+  **Scope:** Ahlfors regularity; uniform strict noncentral margin even
+  for mixed arms; $0.316859440881258<\dim_H D_{4.3}<0.316859440881259$.
+  Exact graph and two rational residual tests freshly replayed.
+- **Change:** use two protected binary return loops from every scale
+  stop, cross the matched arms, and count markers with bounded parsing
+  multiplicity. **Why:** the existing safe-background lower-pressure
+  and grid upper-pressure arguments then give the same power.
+  **Scope:** $d(4.3+r)-d(4.3)$ and $d(4.3)-d(4.3-r)$ both
+  comparable to $r^{2d(4.3)-\dim_H D_{4.3}}$; the exponent is strictly
+  above one, so $d'(4.3)=0$. No interval inclusion, absence of gaps,
+  common leading coefficient, or claimed density-profile theorem.
+  [Proof and independent audit](../research/2026-12-28-rational-variation/README.md).

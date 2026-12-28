@@ -71,3 +71,17 @@ intervals of length $O(r)$, not a conclusion about the measure of
 the projected height axis.
 
 [Proximity proof and exact graph replay](../../research/2026-12-25-rational-proximity/README.md).
+
+## Full marked fiber and sharp two-sided increment order at 4.3
+
+The entire classical marked fiber $D_{4.3}$ is Ahlfors regular with
+$0.316859440881258<\dim_H D_{4.3}<0.316859440881259$. Mixed exact
+arms retain a uniform strict noncentral bound. The nearby marked
+sublevel pairs are within $O(r)$ of this exact fiber. Both one-sided
+dimension increments based at 4.3 are comparable to
+$r^{2d(4.3)-\dim_H D_{4.3}}$; the exponent is in
+$(1.048303399118741,1.048308519118742)$. In particular $d'(4.3)=0$,
+with nonzero variation on each side. These are not interval or gap
+exclusion results.
+
+[Proof, exact graph and pressure certificates, independent replay](../../research/2026-12-28-rational-variation/README.md).
