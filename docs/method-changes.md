@@ -1413,3 +1413,19 @@ each rational marked maximum, including the strict version, and the
 two full-sublevel size exponents. It leaves open existence at
 individual rational levels. The example certificates use separate
 matrix checks. No numerical registry change.
+
+### 28 December 2026 – complete 4.3 arm language and pressure bounds (draft)
+
+The [full 4.3 reconstruction](../research/2026-12-28-rational-variation/README.md)
+separates necessary and sufficient arm guards. All live
+equality outputs pass the inner tests, and a finite entrance
+test decides the remaining competitors. Four digits of
+lookahead give a primitive expanding presentation. Polynomial
+sub- and supersolutions, checked by two rational residual
+computations, place the actual fiber dimension between
+0.316859440881258 and 0.316859440881259. The resulting
+[two-sided variation proof](../research/2026-12-28-rational-variation/increments.md)
+gives a zero derivative at 4.3. The stronger
+[common density profile](../research/2026-12-28-rational-variation/tangent.md)
+uses additional analytical inputs under review. The results
+concern local dimension and density, with no new covered interval.

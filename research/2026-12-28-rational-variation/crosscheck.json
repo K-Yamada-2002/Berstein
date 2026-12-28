@@ -1,0 +1,19 @@
+{
+  "inner_product": 4986,
+  "accepted": 74,
+  "mixed": "14448734418/3362569985",
+  "layers": [
+    9,
+    9,
+    18,
+    36,
+    36,
+    90,
+    126,
+    126,
+    0
+  ],
+  "reached": 4786,
+  "all_left_states": 5422,
+  "comparison": 5424
+}

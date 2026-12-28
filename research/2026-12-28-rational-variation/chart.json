@@ -1,0 +1,124 @@
+{
+  "exact": {
+    "outer": {
+      "reached": 6413,
+      "live": 4878,
+      "forms": 267,
+      "gradient_K": "26/5"
+    },
+    "guard": {
+      "necessary": 137,
+      "least_rival_lower": "146087925/33973936",
+      "inner": 109,
+      "cap": "429999/100000",
+      "bulk_nodes": 436,
+      "bulk_pruned": 189,
+      "bulk_accepted": 102,
+      "max_upper": "73243653/17033455",
+      "max_tested_length": 17,
+      "stems": [
+        "11213222112221122211222112",
+        "12111111122211222112221122211"
+      ],
+      "near": [
+        [
+          -5,
+          "41476144908744312380/10036733296105486893"
+        ]
+      ],
+      "oneban_upper": "4369/1032",
+      "digit_cylinder_gap": "215/4154"
+    },
+    "absence_tests": 218,
+    "pruning_steps": 23,
+    "paired": {
+      "vertices": 4786,
+      "edges": 6026,
+      "period": 2,
+      "out_radius": 62,
+      "in_radius": 45
+    },
+    "starts": 106,
+    "accepted": 74,
+    "denied": 32,
+    "denied_margin": "210741268/13896982715",
+    "mixed": 5476,
+    "mixed_upper": "14448734418/3362569985",
+    "loop_chart": [
+      14,
+      -9,
+      -8,
+      -2
+    ],
+    "largest_entry": 42
+  },
+  "sync": {
+    "entries": 81,
+    "max_run": [
+      3,
+      3
+    ],
+    "synchronous": {
+      "vertices": 2430,
+      "edges": 3898,
+      "period": 1,
+      "out_radius": 33,
+      "in_radius": 23
+    },
+    "outputs": {
+      "0": 705,
+      "1": 1858,
+      "2": 1292,
+      "3": 43
+    },
+    "collisions": [
+      897,
+      290,
+      27,
+      0
+    ],
+    "decorated": {
+      "vertices": 10696,
+      "edges": 16727,
+      "period": 1,
+      "out_radius": 33,
+      "in_radius": 25
+    }
+  },
+  "subset": {
+    "states": 3071,
+    "largest": 3,
+    "minimized": 587,
+    "rounds": 11,
+    "pruning": 3,
+    "recurrent": {
+      "vertices": 434,
+      "edges": 675,
+      "period": 1,
+      "out_radius": 28,
+      "in_radius": 22
+    }
+  },
+  "binary": {
+    "origin": [
+      2338,
+      "2111"
+    ],
+    "loops": [
+      [
+        "211111212",
+        "121111122"
+      ],
+      [
+        "211121212",
+        "121211122"
+      ]
+    ],
+    "gaps": [
+      "42607/21630206",
+      "22693/21894306",
+      "133723/17235246",
+      "7513/21903861"
+    ]
+  }
+}
