@@ -337,3 +337,16 @@ B1=4.324137906377829448659064… . Conditional on a genuine gap,
 the two-arm ordering and symmetry lead to an eventually exactly
 linear word complexity for bounded-mark-distance subshifts.
 [Proof, exclusions and independent audit](2026-12-28-crossings/README.md).
+
+## Ordered exits on 14,526 additional bands
+
+With the earlier arm-dimension support $S$, local Hausdorff dimension one
+in either classical spectrum, and local packing dimension one in $M$,
+characterize $S$ on $(4.082,4.52173)$. On the explicitly checked union
+$V$ (87.5897% of the conjecture interval by length), one has
+$S=L'$ and $M'=M''$. On $V\cap(M'\setminus S)$ the local Hausdorff and
+packing dimensions of $M$ and $M\setminus L$ equal $d(t)$; at least one
+arm is from a fixed finite list of eventually periodic arms.
+These identities on bands are not new spectral inclusions.
+
+[Proof and exact cut-tree replays](2026-12-28-ordered-bands/README.md).

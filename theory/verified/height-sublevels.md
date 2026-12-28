@@ -153,3 +153,11 @@ selected interval-witness certificates require this many words.
 
 [Proof](../../research/2026-12-28-rational-dimension/graphs.md) and
 [independent analytical review](../../research/2026-12-28-rational-dimension/audit.md).
+
+## Periodic-only marker near 4.12737
+
+Every word containing 21323 or its reversal and with classical Markov
+height at most 4.1273712733 is, up to shift and reversal, the orbit
+of period 21323313, of height $5\sqrt{10309}/123$.
+This marker-specific statement is not a gap in the full spectrum.
+[Proof and exact finite checker](2026-12-28-mark-21323/README.md).
