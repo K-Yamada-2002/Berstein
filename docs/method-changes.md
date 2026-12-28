@@ -1503,3 +1503,34 @@ keeps the even sites alone and removes a cut if a certified change
 can raise the central height. Its four surviving cycles have exact
 minimum costs. [Conjugate signs and reduction modulo three](../research/2026-12-28-locks/endpoints.md)
 give an additional necessary condition for a rational gap endpoint.
+
+### 28 December 2026 – blocking a nine-digit core at every entrance (draft)
+
+[Six path rules](../research/2026-12-28-ninth/README.md)
+use the same nine monitored edges after every activation at 8
+or 27. The seven histories are exhaustive and allow a different
+partial-cell exclusion for each past. Two constructions of the
+possible landings and a forward test of the inverse history
+conditions support the [complete replay](../research/2026-12-28-ninth/experiments.md).
+All 7,706 cells were resolved. This gives the ternary interval
+with inward rounding 4.311667730243655666 through 4.52005.
+
+### 28 December 2026 – moving the root and prescribing accumulation sets (draft)
+
+[Changing the first pair of words](../research/2026-12-28-marked/README.md)
+uses 884 new entrances to the same cover. An inner bound on the
+hull of possible pasts allows each new entrance to inherit the
+bound at all of its future sites. With a single free site and the
+cap between the preceding endpoint and 4.31207, the right end
+of the component containing 4.1 lies in a window of width
+$6.442\cdot10^{-11}$. The [accumulation-set argument](../research/2026-12-28-marked/limits.md)
+also gives exact Hausdorff and packing dimensions when the
+prescribed high set has small Hausdorff dimension.
+
+[Equal-height returns](../research/2026-12-28-second/README.md)
+allow the highest value to repeat at nearby sites. The
+second distinct accumulation value has best uniform cap
+$4.427943517497809330\ldots$ over $L\cap[4.1,4.52]$, with a
+unique extremizer. This handles arbitrary partial quotients,
+including the possible forced pairs of fours. The single free
+site results below the cap give no new interval there.
