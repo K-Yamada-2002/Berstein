@@ -1360,3 +1360,16 @@ version remains separate until it is independently replayed.
   linear complexity. The proposed IET, low-chain and rate assertions
   are deliberately excluded.
   [Proof and independent replay](../theory/verified/2026-12-28-crossings/README.md).
+
+## 2026-12-28 grouped histories (verified scope)
+
+- **Change:** add origin 22 to the fifth contextual guard and combine
+  origins 5 and 6 for the long sixth history after they coalesce on
+  their first digit; retain the history conditions instead of banning
+  the entire active prefix globally. **Why:** erase the old maximum
+  and a whole recurrent family while preserving more legal coverage.
+  **Scope:** the exact bound E, inward 4.311772865443973885 through 4.52;
+  fresh full replay and independent cap/history calculations, not
+  independently reimplemented full closure or Lean formalization.
+  [Proof](../research/2026-12-28-grouped/README.md) and
+  [independent review](../research/2026-12-28-grouped/independent-2026-12-28/README.md).

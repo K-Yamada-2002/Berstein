@@ -1607,6 +1607,58 @@
         "date": "2026-12-28",
         "code_commit": "1c682d82749c0498c274cea23d71f9a8bb4a432a"
       }
+    },
+    {
+      "id": "hazel-grouped-histories-20261228",
+      "lower": "4.311772865443973885",
+      "upper": "4.52",
+      "date": "2026-12-28",
+      "date_kind": "verification",
+      "forbidden_words": [
+        "111213112",
+        "111213211312112311121",
+        "11121321131211231113",
+        "111213211312112312",
+        "111312",
+        "11132112131123121",
+        "1313",
+        "211312111",
+        "21131212",
+        "21131213",
+        "21132112131123121",
+        "212121321131211231",
+        "21213112",
+        "21213211312112311121",
+        "2121321131211231113",
+        "21213211312112312",
+        "213111",
+        "21312",
+        "2132112131123121",
+        "231321121311231",
+        "23132113121123",
+        "312121321131211231",
+        "31213112",
+        "3121321131211231",
+        "31213211312112311121",
+        "3121321131211231113",
+        "31213211312112312",
+        "3131",
+        "3211213112313",
+        "3211312112313",
+        "331321121311231",
+        "33132113121123"
+      ],
+      "status": "verified",
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/1fd2dc46634592ba420322ee9ff78a64724cd981/research/2026-12-28-grouped/README.md",
+      "source_commit": "1fd2dc46634592ba420322ee9ff78a64724cd981",
+      "proof_path": "research/2026-12-28-grouped/README.md",
+      "notes": "Both ternary spectra. Exact lower reach E=54874265423/12726276186−√165/126410−2√10/503373, rounded inward. Two coalescing long-history origins and additional origin22 activate conditional guards; previous ranked table retained. Fresh replay of 392538 marks, 146 history-dependent bans and 331035670 boxes to zero pending cells. Independent tagged history, exact noncentral cap and entry/padding checks. Not Lean formalized; true left endpoint unknown.",
+      "verification": {
+        "report_path": "research/2026-12-28-grouped/independent-2026-12-28/replayed-verification.json",
+        "command": "python3 -B -S research/2026-12-28-grouped/grouped.py --cached-ranks \"$CACHE\"",
+        "date": "2026-12-28",
+        "code_commit": "1fd2dc46634592ba420322ee9ff78a64724cd981"
+      }
     }
   ]
 }
