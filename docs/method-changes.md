@@ -1633,3 +1633,21 @@ arms and normalized trace at least $10^{-4}$ for the endpoint.
 [The rational case](../research/2026-12-28-parity/arithmetic.md) leaves
 four possible periods. These are restrictions on gaps, without
 an interval inclusion.
+
+### Common interval endpoints and their jumps (28 December 2026, proposal)
+
+For each ceiling between the eight-rule bound and the optimal common
+ceiling, a [two-arm cutting and counting argument](../research/2026-12-28-frontier/thin.md)
+puts the exceptional marked heights in a set of upper box dimension
+strictly below one. It also works along a monotone relation between
+height and ceiling. Positive-length intervals agree for the marked
+problem, the closure with eventually constant ends, and on the
+specified range the second accumulation value. The component
+endpoints move entirely by jumps.
+
+[Paired insertions of 2113](../research/2026-12-28-frontier/proof.md)
+and [exact excluded windows](../research/2026-12-28-frontier/exclusions.py)
+locate [seven common jumps](../research/2026-12-28-frontier/README.md)
+of the right endpoint. The largest accounts for more than 76.6% of
+its total increase. This study varies a common ceiling above 4.1.
+It gives no new spectral inclusion at the lower end of the conjecture.
