@@ -1723,3 +1723,14 @@ The computation adapts the threshold bands to the periodic past and
 uses extra digits after the proposed periodic bound. Neither the
 isolation with a prescribed match nor the recognition of a short
 cycle excludes a gap of the unrestricted spectrum.
+
+### 2026-12-28 — Sharp isolation orders for unbounded periods
+
+[Two periodic families](../research/2026-12-28-odd-periods/README.md)
+attain both trace powers and both leading match-length coefficients
+in the isolation bound. The coordinate of each arm relative to the
+two fixed points makes the two exterior changes at a whole chain
+of 3s explicit. In the odd family a gap between allowed tails
+selects a different minimizing exterior for even chain length.
+The formulas give exact Markov and Lagrange minima under specified
+match conditions. The threshold differences are not spectral gaps.
