@@ -1445,3 +1445,17 @@ The proposed analytical estimates give power density in
 content at the rational trace centers, with bounds for
 increments and periodic arm counts at all widths outside
 small exceptional covers. Interiority is open.
+
+### 28 December 2026 – variation and unavailable exits (draft)
+
+For a rational height with full fiber dimension $\delta$ and
+exit dimension $\delta_2$, the [centered growth estimate](../research/2026-12-28-exit-cost/README.md)
+uses $\max(\delta_2,\delta/2)$ in place of $\delta$.
+On padded finite samples we retain a margin for the entire
+future. A loss of this margin forces [intervals of comparable length](../research/2026-12-28-exit-cost/lengths.md)
+on which earlier constraints restrict the continuation.
+The part beyond the stopping scale costs additional site mass.
+[Returning to a common context](../research/2026-12-28-exit-cost/returns.md)
+then gives the exponent on either side if $0<\delta_2$ and
+$\delta\le2\delta_2$. This does not determine whether the two
+fiber dimensions can differ in the target range.
