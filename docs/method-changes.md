@@ -1678,3 +1678,17 @@ on all independent combinations of exact marked arms. The
 controls the cost of replacing a past after a binary cycle.
 These mixed arms form a restricted family. Their gaps are
 compatible with inclusion of the same levels in the ordinary spectra.
+
+### Two restrictions on the periodic tails (28 December 2026, proposal)
+
+In the [ten-rule cover](../research/2026-12-28-period-cap/README.md)
+two ordinary starts constrain long segments on opposite sides of
+the previous maximizing paths. One restriction includes an extra
+digit after the monitored core. The [complete check](../research/2026-12-28-period-cap/verification.json)
+discharges 9,875 deferred cells, with the seven histories still used
+for the sixth rule. The quadratic cap and padding give
+$[4.311576607154473969,4.52005]\subset L_3\cap M_3$, improving the
+exact left reach by about $5.82\times10^{-15}$. The
+[965 entrances](../research/2026-12-28-period-cap/entrances.json)
+extend the marked-height result to the same cap. They do not
+establish interiority at 4.1.

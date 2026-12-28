@@ -57,7 +57,7 @@ def bounds():
     return cap, simple, json.loads(json.dumps(words)), other["comparison"]
 
 
-def history():
+def history(cuts=CUTS):
     paths = []
     for j, head in enumerate(n.headers()):
         start, w = head.decode('ascii').split()
@@ -66,7 +66,7 @@ def history():
         paths.append(dict(starts=list(a), path=w))
     assert len(paths) == 7
     assert SIMPLE[5] == ((8,27), "2", d.C[:9], "")
-    data = CUTS.read_bytes()
+    data = cuts.read_bytes()
     seen, counts, parts = set(), Counter(), Counter()
     for line in data.decode('ascii').splitlines():
         i,z,h,j,k,l,r = map(int,line.split())
@@ -87,7 +87,7 @@ def history():
                 cells=len({(i,z) for i,z,*_ in seen}), sha256=sha256(data).hexdigest())
 
 
-def prepare(root, cache):
+def prepare(root, cache, generate=make_plan):
     # Same table and independently verified layer reports as in the
     # escape replay, with a new lower test point and a different plan.
     plan, pitch = d.plan, d.old.pitch
@@ -105,7 +105,7 @@ def prepare(root, cache):
     assert bind.side('111111')[0] == 1 and bind.side('1231')[0] == 32
     entry = bind.chain(cfg['roots'][:1], LOW, d.old.HIGH)
     assert entry == proof['entry'] == independent_rank['entry'] and entry[0]['cell'] == 62405
-    flags = make_plan(root,root/'alarms')
+    flags = generate(root,root/'alarms')
     return dict(inputs=plan.PINS, entry=entry, entry_test=[str(LOW),str(d.old.HIGH)], plan=flags)
 
 

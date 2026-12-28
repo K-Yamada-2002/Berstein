@@ -24,17 +24,17 @@ def core_path(c, spec):
     return d.plan.core(c,spec)
 
 
-def cases():
+def cases(specs=RULES):
     def digits(w):
         return tuple(map(int, w))
-    for n, (src, trigger, text, post) in enumerate(RULES):
+    for n, (src, trigger, text, post) in enumerate(specs):
         yield src, digits(trigger), digits(text), digits(post)
 
 
-def make_plan(root, dest):
+def make_plan(root, dest, specs=RULES):
     c = d.plan.chart(root)
     q = a.Chart(root)
-    rules = list(cases())
+    rules = list(cases(specs))
     # widths() uses only lengths 3..7, and checks for at least
     # five digits left in the supplied word. Append a dummy 1
     # only in this call. Test the actual core lengths separately.
@@ -42,7 +42,7 @@ def make_plan(root, dest):
     assert min(len(rules[n][2])-k for n, k, _, _ in limits) == 4
     tests = defaultdict(list)
     for n, (src, trigger, core, post) in enumerate(rules):
-        path = core_path(c, RULES[n])
+        path = core_path(c, specs[n])
         assert all(q.follow(i, trigger) == path[0] for i in src)
         assert 8 < len(core) <= 18
         for k, digit in enumerate(core[:8]):
@@ -85,8 +85,8 @@ def make_plan(root, dest):
     assert len(set(alarms)) == len(alarms) and not any(x[0] == 62405 for x in alarms)
     with dest.open('w', encoding='ascii') as out:
         print(*c.active, file=out)
-        print(len(RULES), file=out)
-        for src, trigger, text, end in RULES:
+        print(len(specs), file=out)
+        for src, trigger, text, end in specs:
             print(len(src), *src, trigger or '-', text, end or '-', file=out)
         print(len(alarms), file=out)
         for row in sorted(alarms):

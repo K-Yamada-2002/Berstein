@@ -14,7 +14,7 @@ from active import N, D, W, Q
 U = 2**120
 
 
-def ratios(c, paths):
+def ratios(c, paths, specs=RULES):
     # For s>=3 the marked arm has read >=4 digits. The other
     # can thus have read at most 4. This includes the empty hand.
     a = [[F(2)]*5 for _ in range(N)]
@@ -34,7 +34,7 @@ def ratios(c, paths):
     limits = defaultdict(F)
     cut = F(c.cuts[0], Q)
     used = 0
-    for n, ((src, start, core, _), path) in enumerate(zip(RULES, paths)):
+    for n, ((src, start, core, _), path) in enumerate(zip(specs, paths)):
         for s in range(3,8):
             count = s+len(start)
             target = tuple(map(int,start+core[:s]))
@@ -68,27 +68,27 @@ def ratios(c, paths):
                         if r >= cut:
                             key = n,s,t,other
                             limits[key] = max(limits[key], r)
-    assert min(len(RULES[n][2])-s for n,s,t,b in limits) >= 4
+    assert min(len(specs[n][2])-s for n,s,t,b in limits) >= 4
     return limits, choices, used
 
 
-def audit(folder, plan):
+def audit(folder, plan, specs=RULES):
     c = d.plan.chart(folder)
     with plan.open() as src:
         assert list(map(int, next(src).split())) == c.active
-        assert int(next(src)) == len(RULES)
-        for a, x, y, z in RULES:
+        assert int(next(src)) == len(specs)
+        for a, x, y, z in specs:
             assert next(src).split() == list(map(str,(len(a),*a,x or '-',y,z or '-')))
         total = int(next(src))
         marks = {tuple(map(int,row.split())) for row in src}
         assert len(marks) == total and all(i != 62405 for i,*_ in marks)
         assert {(i,z,0,0,-1) for i,z in DELETE} <= marks
     paths = []
-    for src,trigger,core,post in RULES:
+    for src,trigger,core,post in specs:
         first, = set(c.adj[i][int(trigger)-1] if trigger else i for i in src)
         assert first >= 0
         paths.append(d.plan.core(c, ((first,), "", core, post)))
-    bounds, choices, used = ratios(c, paths)
+    bounds, choices, used = ratios(c, paths, specs)
 
     @lru_cache(None)
     def position(i, w, j):
@@ -118,7 +118,7 @@ def audit(folder, plan):
     # Work backwards from the two ends of a height cell and solve
     # the projection inequalities for the unknown opposite coordinate.
     tests = defaultdict(list)
-    for n, ((_, _, text, post), path) in enumerate(zip(RULES, paths)):
+    for n, ((_, _, text, post), path) in enumerate(zip(specs, paths)):
         after = post
         end = path[-1]
         for digit in map(int,after):
@@ -168,7 +168,7 @@ def audit(folder, plan):
                                     count[n,k] += 1
     return dict(unit=U, opposite=choices, matching=used, width_combinations=len(bounds),
                 tests=checked, required=sum(count.values()), marks=total,
-                counts=[sum(h for (i,k),h in count.items() if i == n) for n in range(len(RULES))],
+                counts=[sum(h for (i,k),h in count.items() if i == n) for n in range(len(specs))],
                 at_four=[count[5,5],count[7,5]])
 
 
