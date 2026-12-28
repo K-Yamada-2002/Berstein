@@ -1429,3 +1429,19 @@ gives a zero derivative at 4.3. The stronger
 [common density profile](../research/2026-12-28-rational-variation/tangent.md)
 uses additional analytical inputs under review. The results
 concern local dimension and density, with no new covered interval.
+
+### 28 December 2026 – rational growth and the subfamily with uniform exits (draft)
+
+For rational $q$, [the exit exponent](../research/2026-12-28-rational-growth/padded.md)
+is the common Hausdorff and packing dimension of pairs
+approximable by words ending in all 2s with a fixed margin
+away from the mark. A primitive graph presentation of the
+whole fiber is unnecessary for
+[the two bounds on variation](../research/2026-12-28-rational-growth/README.md).
+The inner estimate uses any one finite full shift of matched
+returns. The outer estimate uses the rational covering bound.
+These exponents agree under the stated component tests.
+The proposed analytical estimates give power density in
+content at the rational trace centers, with bounds for
+increments and periodic arm counts at all widths outside
+small exceptional covers. Interiority is open.
