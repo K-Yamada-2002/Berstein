@@ -1,0 +1,10 @@
+states 9 rows 1944 old atoms 57597 bans ['1313', '3131', '21312', '1312', '2131'] hints 27552 extras 48402
+round 1 checked 1 / 1944 changed 1 seconds 4.16
+round 1 checked 251 / 1944 changed 215 seconds 82.9
+round 1 checked 501 / 1944 changed 435 seconds 163.99
+round 1 checked 751 / 1944 changed 637 seconds 234.43
+round 1 checked 1001 / 1944 changed 844 seconds 307.07
+round 1 checked 1251 / 1944 changed 1048 seconds 372.06
+round 1 checked 1501 / 1944 changed 1266 seconds 409.28
+round 1 checked 1751 / 1944 changed 1472 seconds 467.49
+ROUND {"round": 1, "rows": 1944, "changed": 1633, "atoms": 53553, "removed": 4044, "nonempty": 1944, "tried": 376686, "split_tests": 9040, "caps": 0, "digest": "972c194f52dea8137e43201190433c59c1b3771f82348eb73234c066157826d0", "seconds": 507.52906347399994}

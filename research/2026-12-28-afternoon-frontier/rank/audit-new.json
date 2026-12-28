@@ -1,0 +1,50 @@
+{
+  "initial_cells": 5199,
+  "completed_phases": [
+    {
+      "phase": 1,
+      "input_cells": 5199,
+      "accepted": 3579,
+      "remaining": 1620,
+      "receipt_sha": "094d36ae5135795ff64a285d24eba8d99cafd938ec39f6bf09b0bc5618c118f2"
+    },
+    {
+      "phase": 2,
+      "input_cells": 1620,
+      "accepted": 113,
+      "remaining": 1507,
+      "receipt_sha": "28aae2ebcda3fd181a487a69fd59fc9d43d7b5bcac85299a35585a0737898826"
+    },
+    {
+      "phase": 3,
+      "input_cells": 1507,
+      "accepted": 812,
+      "remaining": 695,
+      "receipt_sha": "d9c053459e8e160a0ef4d21f7a11e9c528b67b67315e616c2aa30fb728753d9f"
+    },
+    {
+      "phase": 4,
+      "input_cells": 695,
+      "accepted": 249,
+      "remaining": 446,
+      "receipt_sha": "f43fd3abb4fa371b9a9f34ec3a6a609cab7bc693a1cfb13bf267d6925f45ecbe"
+    },
+    {
+      "phase": 5,
+      "input_cells": 446,
+      "accepted": 115,
+      "remaining": 331,
+      "receipt_sha": "86a322cd8ed15d7f1f58e12138976348c054d34058f180299f1de9a8db0e02a7"
+    },
+    {
+      "phase": 6,
+      "input_cells": 331,
+      "accepted": 56,
+      "remaining": 275,
+      "receipt_sha": "1cd508d7f895be39df6d76f32e5aae12e44ca800ca5214d3357fcdd0b4ab2246"
+    }
+  ],
+  "unresolved_after_complete_phases": 275,
+  "partial_next_phase": [],
+  "scope": "exact partition and duty identity; partial shard output not a complete phase"
+}

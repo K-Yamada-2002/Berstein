@@ -1,0 +1,28 @@
+states 9 rows 1944 old atoms 60331 bans ['1313', '3131', '21312', '1312', '2131'] hints 16434 extras 48402
+round 1 checked 1 / 1944 changed 0 seconds 0.12
+round 1 checked 251 / 1944 changed 57 seconds 1.47
+round 1 checked 501 / 1944 changed 137 seconds 3.81
+round 1 checked 751 / 1944 changed 274 seconds 6.6
+round 1 checked 1001 / 1944 changed 415 seconds 8.48
+round 1 checked 1251 / 1944 changed 487 seconds 9.21
+round 1 checked 1501 / 1944 changed 703 seconds 10.49
+round 1 checked 1751 / 1944 changed 918 seconds 12.39
+ROUND {"round": 1, "rows": 1944, "changed": 958, "atoms": 54255, "removed": 6076, "nonempty": 1944, "tried": 232426, "split_tests": 22951, "caps": 0, "digest": "15529b5b77b747aa5c3773dbce2467ee0f4509a4ff1e64bb307611bbbdc5777b", "seconds": 12.761656522000067}
+round 2 checked 1 / 1944 changed 1 seconds 12.97
+round 2 checked 251 / 1944 changed 164 seconds 16.71
+round 2 checked 501 / 1944 changed 316 seconds 22.12
+round 2 checked 751 / 1944 changed 493 seconds 26.87
+round 2 checked 1001 / 1944 changed 720 seconds 31.38
+round 2 checked 1251 / 1944 changed 877 seconds 33.93
+round 2 checked 1501 / 1944 changed 1003 seconds 34.85
+round 2 checked 1751 / 1944 changed 1140 seconds 36.36
+ROUND {"round": 2, "rows": 1944, "changed": 1237, "atoms": 49649, "removed": 4606, "nonempty": 1944, "tried": 310852, "split_tests": 30885, "caps": 0, "digest": "44a7321b608dd2887f4001058367b2ea81645e84bfe459fe8db306d7ec84248d", "seconds": 38.09335610699986}
+round 3 checked 1 / 1944 changed 0 seconds 38.55
+round 3 checked 251 / 1944 changed 222 seconds 46.14
+round 3 checked 501 / 1944 changed 437 seconds 55.28
+round 3 checked 751 / 1944 changed 638 seconds 61.34
+round 3 checked 1001 / 1944 changed 836 seconds 65.98
+round 3 checked 1251 / 1944 changed 1043 seconds 69.72
+round 3 checked 1501 / 1944 changed 1212 seconds 70.78
+round 3 checked 1751 / 1944 changed 1356 seconds 73.41
+ROUND {"round": 3, "rows": 1944, "changed": 1484, "atoms": 45911, "removed": 3738, "nonempty": 1944, "tried": 372495, "split_tests": 33865, "caps": 0, "digest": "f948f10f424db97369dfa988f201c250d1a403f40e77a9d96f4e8aac3056fe9f", "seconds": 75.902083188}

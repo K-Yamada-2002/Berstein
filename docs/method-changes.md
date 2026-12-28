@@ -713,3 +713,16 @@ $[4.3118997824499431300111733,4.312]$ の包含を従来の区間に重ね、4.5
   choices than the short active-word ban. **Scope:** exact rank-free
   guard, conditional induction principle; a new mixed flag census and
   full replacement proof are required. [Evening record](../research/2026-12-27-evening-frontier/README.md).
+
+## 2026-12-28 afternoon (exploratory)
+
+- **Change:** multi-round parent-atom selective capture merge and
+  independently checked reuse of exact local donor spans. **Why:** prevent
+  every affected row from triggering all its atom queries. **Scope:**
+  completed R13 rounds 6–11, no fixed closed table; original root lost.
+- **Change:** map a strict-projective chart to a short-ban lower background,
+  then recenter rational chart parameters on its actual hulls and add
+  adaptive legal-word moves. **Why:** test a different geometry instead
+  of expanding only the old width ratio table. **Scope:** fixed-map mask
+  emptied; recentered adaptive pass retains 53553 versus 51052 atoms,
+  still no closure. [Exploratory record](../research/2026-12-28-afternoon-frontier/README.md).

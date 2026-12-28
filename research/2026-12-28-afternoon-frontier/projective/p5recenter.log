@@ -1,0 +1,46 @@
+states 9 rows 1944 old atoms 66096 bans ['1313', '3131', '21312', '1312', '2131'] hints 16434 extras 48402
+round 1 checked 1 / 1944 changed 1 seconds 0.24
+round 1 checked 251 / 1944 changed 135 seconds 4.52
+round 1 checked 501 / 1944 changed 303 seconds 8.92
+round 1 checked 751 / 1944 changed 421 seconds 11.62
+round 1 checked 1001 / 1944 changed 593 seconds 15.26
+round 1 checked 1251 / 1944 changed 774 seconds 18.51
+round 1 checked 1501 / 1944 changed 819 seconds 19.15
+round 1 checked 1751 / 1944 changed 889 seconds 20.51
+ROUND {"round": 1, "rows": 1944, "changed": 940, "atoms": 64098, "removed": 1998, "nonempty": 1944, "tried": 134088, "split_tests": 3880, "caps": 0, "digest": "09da945c906bf585c913c871b13f3e73eb89b67b670e49f544e6ddaacef9226d", "seconds": 21.319329367000137}
+round 2 checked 1 / 1944 changed 0 seconds 21.42
+round 2 checked 251 / 1944 changed 190 seconds 26.66
+round 2 checked 501 / 1944 changed 400 seconds 34.26
+round 2 checked 751 / 1944 changed 593 seconds 39.71
+round 2 checked 1001 / 1944 changed 766 seconds 43.33
+round 2 checked 1251 / 1944 changed 959 seconds 46.46
+round 2 checked 1501 / 1944 changed 1126 seconds 47.8
+round 2 checked 1751 / 1944 changed 1288 seconds 49.48
+ROUND {"round": 2, "rows": 1944, "changed": 1406, "atoms": 61362, "removed": 2736, "nonempty": 1944, "tried": 170792, "split_tests": 5690, "caps": 0, "digest": "5fe2be65839fed9477d113755f37ce2151ecf8212cd74f8b4bc61a79e71e4a4b", "seconds": 50.823548985000116}
+round 3 checked 1 / 1944 changed 1 seconds 50.97
+round 3 checked 251 / 1944 changed 222 seconds 55.98
+round 3 checked 501 / 1944 changed 430 seconds 63.35
+round 3 checked 751 / 1944 changed 639 seconds 68.88
+round 3 checked 1001 / 1944 changed 855 seconds 72.99
+round 3 checked 1251 / 1944 changed 1081 seconds 76.17
+round 3 checked 1501 / 1944 changed 1278 seconds 77.97
+round 3 checked 1751 / 1944 changed 1473 seconds 81.11
+ROUND {"round": 3, "rows": 1944, "changed": 1625, "atoms": 57597, "removed": 3765, "nonempty": 1944, "tried": 233974, "split_tests": 7924, "caps": 0, "digest": "49f99cdc9389a71582c8dc1872dda96036948555e02aa9f657ee611249c29883", "seconds": 83.87814063199994}
+round 4 checked 1 / 1944 changed 1 seconds 84.13
+round 4 checked 251 / 1944 changed 247 seconds 92.98
+round 4 checked 501 / 1944 changed 490 seconds 107.43
+round 4 checked 751 / 1944 changed 722 seconds 117.45
+round 4 checked 1001 / 1944 changed 960 seconds 124.76
+round 4 checked 1251 / 1944 changed 1200 seconds 131.1
+round 4 checked 1501 / 1944 changed 1437 seconds 134.76
+round 4 checked 1751 / 1944 changed 1668 seconds 138.86
+ROUND {"round": 4, "rows": 1944, "changed": 1844, "atoms": 51052, "removed": 6545, "nonempty": 1944, "tried": 376920, "split_tests": 13500, "caps": 0, "digest": "62ee71f397d9db3846e935835a090d184af2cb3c982611baa50892bad29db4e7", "seconds": 142.35512281900014}
+round 5 checked 1 / 1944 changed 1 seconds 142.89
+round 5 checked 251 / 1944 changed 251 seconds 160.84
+round 5 checked 501 / 1944 changed 501 seconds 190.68
+round 5 checked 751 / 1944 changed 751 seconds 210.67
+round 5 checked 1001 / 1944 changed 1001 seconds 225.19
+round 5 checked 1251 / 1944 changed 1250 seconds 237.06
+round 5 checked 1501 / 1944 changed 1499 seconds 242.1
+round 5 checked 1751 / 1944 changed 1746 seconds 251.89
+ROUND {"round": 5, "rows": 1944, "changed": 1935, "atoms": 38227, "removed": 12825, "nonempty": 1944, "tried": 723489, "split_tests": 23537, "caps": 0, "digest": "e63e102cff582a44d848236dca076144dbd4cac40391583bf090272485cc379a", "seconds": 259.3513089600001}

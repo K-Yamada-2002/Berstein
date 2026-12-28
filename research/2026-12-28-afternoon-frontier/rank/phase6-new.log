@@ -1,0 +1,10 @@
+SUBSET rows [0,1290356) flags 6385 cells 5199 full flags 416633
+COMPLETE phase 1 tried 5199 accepted 3579 remaining 1620
+COMPLETE phase 2 tried 1620 accepted 113 remaining 1507
+COMPLETE phase 3 tried 1507 accepted 812 remaining 695
+COMPLETE phase 4 tried 695 accepted 249 remaining 446
+COMPLETE phase 5 tried 446 accepted 115 remaining 331
+phase 6 shard 0 100 accepted 23 CPU 389.765
+phase 6 shard 1 100 accepted 17 CPU 446.684
+COMPLETE phase 6 tried 331 accepted 56 remaining 275
+FINAL subset unprocessed 275 cells
