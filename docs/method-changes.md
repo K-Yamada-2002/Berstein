@@ -1397,3 +1397,19 @@ a closed table or a general performance claim.
 
 - [一つの上限から等号経路を切り出す方法](../research/2026-12-28-tangent/reduction.md)。#134 の滑らかな停止と偶奇別の更新を用い、残る両端の分布には一つの上限での独立な二腕の公式を使った。非中央の条件を両方の接合部に制限する際の誤差と、正規化後の[細かい幅での平滑化](../research/2026-12-28-tangent/smooth.md)を一様に抑える。
 - [先頭係数の一致](../research/2026-12-28-tangent/README.md)。$q=4.1$, $P=2d(q)-\dim_H D_q$ とし、ある $p>1$ に対して $r^{1-P}d'(q+ru)$ が $C|u|^{P-1}$ に局所 $L^p$ で $O(r^\xi)$ の誤差で収束するという証明案。$C>0$ の[積分表示](../research/2026-12-28-tangent/coefficient.md)と、例外集合の大きさを指定した全ての幅での近似も得た。数値定数、4.1 の内点性と予想全体は未決。
+
+### 2026-12-28 — Sharp local covering exponent at every rational height
+
+[Proof proposal and example checks](../research/2026-12-28-rational-dimension/README.md).
+Project approximate pairs onto the finite equation graph while
+retaining the scaled error of each noncentral height. A cut nearly
+saturating any earlier constraint admits at most four next blocks
+of proportional logarithmic length. Conditional digit probabilities
+in the rescaled sample retain the entropy of paths accessible from
+the prescribed entrance. A return argument then extracts strict
+finite families arbitrarily close to the local covering exponent.
+This identifies the Hausdorff, upper box and Assouad dimensions for
+each rational marked maximum, including the strict version, and the
+two full-sublevel size exponents. It leaves open existence at
+individual rational levels. The example certificates use separate
+matrix checks. No numerical registry change.
