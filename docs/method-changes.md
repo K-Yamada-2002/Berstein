@@ -1651,3 +1651,16 @@ locate [seven common jumps](../research/2026-12-28-frontier/README.md)
 of the right endpoint. The largest accounts for more than 76.6% of
 its total increase. This study varies a common ceiling above 4.1.
 It gives no new spectral inclusion at the lower end of the conjecture.
+
+### Finite return estimates for simultaneous ceilings (28 December 2026, proposal)
+
+[Counting nearly tight prefixes and charging neighboring cuts](../research/2026-12-28-finite-return/coding.md)
+gives a finite bound on return lengths for an approximation
+to the dimension at two simultaneous Lagrange ceilings for
+$x,Nx$. A [balanced determinant graph](../research/2026-12-28-finite-return/simultaneous.md)
+then gives a computable modulus for that dimension, including
+ordinary arm dimension at $N=1$.
+[At a rational marked height](../research/2026-12-28-finite-return/marked.md)
+the local covering constant becomes effective. The initial
+entrance length is still unrestricted. The estimates do not
+establish strict increase on an interval.
