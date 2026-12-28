@@ -5,6 +5,16 @@ For structural and analytical results rather than interval-search chronology, se
 ## Recorded interval
 
 The connected interval within the target now reaches
+[4.311772865443973885](../research/2026-12-28-grouped/README.md)
+in both spectra, with exact algebraic lower reach
+\(E=54874265423/12726276186-\sqrt{165}/126410-2\sqrt{10}/503373\) rounded inward.
+The [fresh full replay and independent cap/history review](../research/2026-12-28-grouped/independent-2026-12-28/README.md)
+accepted all 392,538 ordinary marks, 146 conditional bans and all local
+obligations. The true endpoint remains open.
+
+Previous two-pasts result:
+
+The connected interval within the target now reaches
 [4.311774303383078314](../research/2026-12-28-two-pasts/README.md)
 in both spectra, the exact algebraic lower reach
 $D_*=(336660299155-1894052\sqrt{10})/78077906205$ rounded inward.

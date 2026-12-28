@@ -11,7 +11,7 @@ AI agents run scheduled searches for forbidden words, starting configurations, a
 The [current computer-assisted result](docs/research-guide.md#recorded-interval) is
 
 $$
-[4.311774303383078314,\;4.52]\subset L\cap M.
+[4.311772865443973885,\;4.52]\subset L\cap M.
 $$
 
 This covers about **49.6% of the target by length**, continuously from its right-hand end. The stated lower bound is rounded inward, not the true left endpoint. The exact right endpoint lies [just above 4.52](research/2026-11-23-right-of-452/README.md); the true left endpoint and the full conjecture remain open. The interval displayed above has not been fully formalized in Lean.
@@ -22,6 +22,7 @@ The figure shows the record **inside the target**: green denotes intervals verif
 
 ## Read or reproduce the proof
 
+- [Grouped history extension](research/2026-12-28-grouped/README.md) · [fresh full replay and independent exact cap and history checks](research/2026-12-28-grouped/independent-2026-12-28/README.md).
 - [Two-pasts contextual extension](research/2026-12-28-two-pasts/README.md) · [fresh independent replay, exact noncentral cap and semantic audit](research/2026-12-28-two-pasts/independent-2026-12-28/README.md).
 - [Four-word left extension](research/2026-12-25-revisable/local/README.md) · [independent replay](research/2026-12-25-revisable/independent-2026-12-25/README.md) · [prior rank extension](research/2026-12-23-guard/README.md) · [Proof and fixed certificates](research/2026-12-20-width/README.md) · [replay of the previous connected span](research/2026-12-20-width/span.md#11-禁止語の場合).
 - [Research guide](docs/research-guide.md) · [interval registry](data/intervals.json) · [method changes](docs/method-changes.md).
