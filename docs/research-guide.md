@@ -156,3 +156,8 @@ Upstream is MIT-licensed; [LICENSE](../LICENSE) retains the original text.
 - [Arm-dimension dichotomy](../theory/verified/2026-12-28-component-dichotomy/README.md):
   verified reduction of the conjecture to strict increase of arm
   dimension, not its resolution.
+
+The [finer local proximity and finite form test](../research/2026-12-28-frontier-fine/README.md)
+restrict classical gaps and d-plateaus wholly in [4.31,4.311783] to
+width <10^-14; a finite quadratic-form exclusion there would require
+denominator >1,430,000. This is a finite barrier, not interval inclusion.

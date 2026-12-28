@@ -122,3 +122,15 @@ $K$ satisfying $r+K-K\subset S$. Below 4.4 the construction stays
 inside $B$. No interval in $B$ or density in the entire $S$ follows.
 
 [Proof and exact examples](2026-12-28-rational-support/README.md).
+
+## Rational traces in the ternary one-ban sum
+
+Positive-dimensional strict rational marked fibers are relatively
+dense in $3+C_{\neg131}+C_{\neg131}$ on $(4.25,4.52173)$, where
+the two ternary arms avoid 131. The construction is at arbitrary
+precision of an already represented height; it does not establish
+interiority of this sum. The finer local mesh implies such a rational
+point in every open window of width >2/(2·10^14+1) contained in
+[4.31,4.311783].
+
+[Proof and exact seam checks](2026-12-28-ternary-traces/README.md).
