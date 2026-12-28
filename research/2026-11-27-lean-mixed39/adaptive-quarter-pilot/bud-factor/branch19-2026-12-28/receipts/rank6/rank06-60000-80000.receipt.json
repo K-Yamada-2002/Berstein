@@ -1,0 +1,19 @@
+{
+  "rank": 6,
+  "start": 60000,
+  "end": 80000,
+  "rows": 20000,
+  "boxes": 195838,
+  "donors": 601444,
+  "leaves": 107919,
+  "splits": 87919,
+  "source_sha256": "7031a4cf4e4b648c05178ec47db9fe0ae9f14dfea10a69e0bf7c98c38396369e",
+  "sha256s": {
+    "rank06-60000-80000.ids": "de732fb80c25b13466628f1c5d8a1e9d98059ea48d8bb7ec399d75f3a2c9a497",
+    "rank06-60000-80000.trace.zst": "b748d03cf41c3359cbd15701229a8833b5c3bc9f9705e84c191456d6e6547c35",
+    "rank06-60000-80000.lean.log": "234ec0afcb644e119611f0e470ef4f43c138d16d7f3b53bf47c86dd99c4d3e5b",
+    "rank06-60000-80000.emitter.log": "289dc1e49a1fde30e04e40b88b91fc7631a1931018c8f87410b107a3ec8d34f7",
+    "rank06-60000-80000.exit": "c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00"
+  },
+  "mode": "selected-cached"
+}

@@ -167,6 +167,6 @@ The remaining width necessity and first-cut flag joins must now
 be connected to this theorem. No claim of complete cut necessity.
 
 Rank 6 has begun bounded native geometry replays; the first
-40,000 of 616,495 records accepted on two exact 20,000-record
-partitions. These are ordinary ranked geometry only, not yet
+100,000 of 616,495 records accepted on five exact 20,000-record
+partitions (1,314,578 boxes; 4,012,347 donors). These are ordinary ranked geometry only, not yet
 the direct/hybrid safety partition.
