@@ -1613,3 +1613,23 @@ and [counting overlapping additional words at the upper maximum](../research/202
 give order $r^{2\delta}$ for the dimension change at each end, where
 $\delta$ is the marked arm dimension. These are statements about
 simultaneous approximation. No ordinary spectral exclusion follows.
+
+### Parity restrictions at right endpoints (28 December 2026, proposal)
+
+A [finite local test with a variable ceiling](../research/2026-12-28-parity/table.md)
+keeps real ceiling intervals on colored words. It finds 334 possible
+periods when one parity stays at least $10^{-4}$ below the ceiling
+and the indicated changes are unavailable. Every period has a
+maximum on that same parity. Combining opposite changes bounds
+[the number of high positions per limit](../research/2026-12-28-parity/README.md)
+at a right endpoint of a gap in $L$ or $M$ within $[4.1,4.312]$.
+
+[A separate argument for Lagrange limits](../research/2026-12-28-parity/clusters.md)
+groups late high positions so that finite replacements on the limit
+words can be made simultaneously. It requires finiteness per limit,
+with no a priori common bound. Under the parity hypothesis, a generator
+at a Lagrange right endpoint forces a limit with eventually periodic
+arms and normalized trace at least $10^{-4}$ for the endpoint.
+[The rational case](../research/2026-12-28-parity/arithmetic.md) leaves
+four possible periods. These are restrictions on gaps, without
+an interval inclusion.
