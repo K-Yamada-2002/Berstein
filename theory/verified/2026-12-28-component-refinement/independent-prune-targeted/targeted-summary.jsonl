@@ -1,0 +1,7 @@
+{"alphabet": 3, "first": 1, "lower": 411500, "upper": 421710, "leaf_count": 4339, "extremum_visits": 103296877, "forced_comparisons": 2340730, "maxpast": 11, "maxhalves": 20, "maxhorizon": 10, "maxweight": 1099507550076}
+{"alphabet": 4, "first": 1, "lower": 449000, "upper": 452173, "leaf_count": 1, "extremum_visits": 86, "forced_comparisons": 2, "maxpast": 0, "maxhalves": 0, "maxhorizon": 0, "maxweight": 1006798424043}
+{"alphabet": 4, "first": 3, "lower": 449000, "upper": 452173, "leaf_count": 66, "extremum_visits": 92364, "forced_comparisons": 1323, "maxpast": 5, "maxhalves": 17, "maxhorizon": 7, "maxweight": 1099194109577}
+{"alphabet": 3, "first": 2, "lower": 411500, "upper": 421710, "leaf_count": 612, "extremum_visits": 2567897, "forced_comparisons": 57714, "maxpast": 6, "maxhalves": 11, "maxhorizon": 10, "maxweight": 1099457265958}
+{"alphabet": 3, "first": 2, "lower": 431900, "upper": 449010, "leaf_count": 1347, "extremum_visits": 6384896, "forced_comparisons": 145623, "maxpast": 6, "maxhalves": 13, "maxhorizon": 10, "maxweight": 1099398907688}
+{"alphabet": 3, "first": 1, "lower": 431900, "upper": 449010, "leaf_count": 1746, "extremum_visits": 10064504, "forced_comparisons": 226587, "maxpast": 8, "maxhalves": 18, "maxhorizon": 10, "maxweight": 1099490732580}
+{"alphabet": 4, "first": 2, "lower": 449000, "upper": 452173, "leaf_count": 201, "extremum_visits": 8801124, "forced_comparisons": 195960, "maxpast": 7, "maxhalves": 13, "maxhorizon": 7, "maxweight": 1095348520171}

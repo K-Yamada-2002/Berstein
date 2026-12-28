@@ -319,3 +319,21 @@ The classical spectra have exactly four common maximal gaps of width
 at least 10^-5 above 4.1. Uniqueness of Berstein's second gap as the
 largest on [4.521,ν_F] resolves the stated Erazo–Matheus–Moreira
 comparison. [Exact endpoints and three replays](../../research/2026-12-28-largest/README.md).
+
+### Full bounded finite-defect models
+
+The single-3 binary Cantor sums close the missing case in the
+previous radius-four and radius-five exclusions. Two exact maximal
+gaps of these full radius-limited models contain explicit common
+spectral points at the next radius. They illustrate the limitation
+of a bound on the defect, not genuine spectral gaps.
+[Exact independent matrix checks](../../research/2026-12-28-finite-defect-full/README.md).
+
+### Crossing and complexity criteria
+
+The independently checked finite cuts and high-side chain classification
+identify S=L' on (4.082,4.127328) and (4.216371,B1], with
+B1=4.324137906377829448659064… . Conditional on a genuine gap,
+the two-arm ordering and symmetry lead to an eventually exactly
+linear word complexity for bounded-mark-distance subshifts.
+[Proof, exclusions and independent audit](2026-12-28-crossings/README.md).

@@ -1312,3 +1312,51 @@ version remains separate until it is independently replayed.
   (336660299155−1894052√10)/78077906205, so the recorded common
   interval begins at 4.311774303383078314. The earlier rank closure is
   reused; this is not a new rank regeneration or Lean formalization.
+
+## 2026-12-28: past-conditioned cut bounds and proximity to arm-dimension support
+
+- **Change:** propagate independent outward intervals for necessary
+  future viability and use a separate inward sufficient test for a
+  bridge to all 2s, retaining the actual past hull. The extremal
+  viable prefix and the safe bridge force a common prefix in a
+  cut-free component. A finite stopping-list recursion handles every
+  singleton or adjacent split; threshold and chronological suffix
+  subdivisions cover all cases. **Why:** reduce the small dimension
+  alternative without assuming the height spectrum has a gap.
+  **Scope:** on the conjecture interval any point outside the support
+  S of arm dimension has generator packing dimension ≤.06; packing
+  dimension of L outside S ≤.12 and M outside S ≤.739. Independent
+  integer dyadic checker completed all 8,312 leaf cells, with
+  131,207,748 visits and exact maximal upper weight below 1; separate
+  suffix-trie coverage and negative controls passed. Original exact
+  verifier and separate pressure audit also passed.
+  [Refinement and replays](../theory/verified/2026-12-28-component-refinement/README.md).
+- **Change:** identify S with the relative closure of finite-word
+  maxima padded with 2s, and promote every generated marked value in
+  the finite mesh/shell to S using the checked legal connectors and
+  uniform contraction at all exceptional positions. **Why:** the
+  distance bounds now constrain flat intervals of arm dimension,
+  not only gaps of the spectra. **Scope:** no flat interval of d
+  fully within [4.1,4.52] can have width ≥10^-13; within [4.217,4.52]
+  its width is at most 10^-11 times its distance from 2+√5.
+  In particular no nontrivial flat interval there can have 2+√5
+  as an endpoint. Positive error is still not strict increase.
+  [Proof](../theory/verified/2026-12-28-component-refinement/mesh-support.md).
+- **Change:** include the single central 3 in the short finite-defect
+  exclusion model using exact binary-Cantor hull recursion with
+  an independent reversed-order matrix replay. **Why:** a gap in
+  the nonbinary-defect subfamily need not survive in the full
+  bounded-radius model; now both parts are excluded. **Scope:**
+  exact maximal radius-four and radius-five model gaps with widths
+  about 8.8233·10^-7 and 3.1592·10^-13; each has an explicit
+  independently checked padded point at the next radius inside it.
+  Neither is a classical gap or a new interval.
+  [Exact model results](../research/2026-12-28-finite-defect-full/README.md).
+- **Change:** isolate and independently verify the crossing/separator
+  arguments and upper chain classification. **Why:** distinguish support
+  of the dimension function from the derived Lagrange spectrum using
+  finite cut geometry and ordered symbolic arms. **Scope:** S=L' on
+  the two stated open/half-open ranges; gap-conditional symmetry and
+  linear complexity. The proposed IET, low-chain and rate assertions
+  are deliberately excluded.
+  [Proof and independent replay](../theory/verified/2026-12-28-crossings/README.md).

@@ -1,0 +1,51 @@
+[
+  {
+    "file": "independent-leaves-3-1-411500.json",
+    "leaf_count": 4339,
+    "trie_checked": 376,
+    "max_bound": 1099507550076,
+    "Q": 1099511627776
+  },
+  {
+    "file": "independent-leaves-3-1-431900.json",
+    "leaf_count": 1746,
+    "trie_checked": 193,
+    "max_bound": 1099490732580,
+    "Q": 1099511627776
+  },
+  {
+    "file": "independent-leaves-3-2-411500.json",
+    "leaf_count": 612,
+    "trie_checked": 106,
+    "max_bound": 1099457265958,
+    "Q": 1099511627776
+  },
+  {
+    "file": "independent-leaves-3-2-431900.json",
+    "leaf_count": 1347,
+    "trie_checked": 127,
+    "max_bound": 1099398907688,
+    "Q": 1099511627776
+  },
+  {
+    "file": "independent-leaves-4-1-449000.json",
+    "leaf_count": 1,
+    "trie_checked": 1,
+    "max_bound": 1006798424043,
+    "Q": 1099511627776
+  },
+  {
+    "file": "independent-leaves-4-2-449000.json",
+    "leaf_count": 201,
+    "trie_checked": 81,
+    "max_bound": 1095348520171,
+    "Q": 1099511627776
+  },
+  {
+    "file": "independent-leaves-4-3-449000.json",
+    "leaf_count": 66,
+    "trie_checked": 33,
+    "max_bound": 1099194109577,
+    "Q": 1099511627776
+  }
+]
