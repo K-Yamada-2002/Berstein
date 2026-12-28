@@ -1,0 +1,158 @@
+{
+  "g491": [
+    {
+      "phase": 0,
+      "comparisons": []
+    },
+    {
+      "phase": 1,
+      "comparisons": []
+    }
+  ],
+  "g500": [
+    {
+      "phase": 0,
+      "comparisons": []
+    },
+    {
+      "phase": 1,
+      "comparisons": []
+    }
+  ],
+  "g501": [
+    {
+      "phase": 1,
+      "comparisons": []
+    },
+    {
+      "phase": 1,
+      "comparisons": []
+    }
+  ],
+  "gap1": [
+    {
+      "phase": 1,
+      "comparisons": []
+    },
+    {
+      "phase": 1,
+      "comparisons": []
+    }
+  ],
+  "g538": [
+    {
+      "phase": 1,
+      "comparisons": []
+    },
+    {
+      "phase": 1,
+      "comparisons": []
+    }
+  ],
+  "g623a": [
+    {
+      "phase": 0,
+      "comparisons": []
+    },
+    {
+      "phase": 0,
+      "comparisons": []
+    }
+  ],
+  "g623b": [
+    {
+      "phase": 0,
+      "comparisons": []
+    },
+    {
+      "phase": 0,
+      "comparisons": []
+    }
+  ],
+  "gap2": [
+    {
+      "phase": 0,
+      "comparisons": []
+    },
+    {
+      "phase": 1,
+      "comparisons": []
+    }
+  ],
+  "gap3": [
+    {
+      "phase": 1,
+      "comparisons": []
+    },
+    {
+      "phase": 1,
+      "comparisons": []
+    }
+  ],
+  "alpha": [
+    {
+      "phase": 0,
+      "comparisons": []
+    },
+    {
+      "phase": 0,
+      "comparisons": []
+    }
+  ],
+  "next": [
+    {
+      "phase": 0,
+      "comparisons": []
+    },
+    {
+      "phase": 0,
+      "comparisons": []
+    }
+  ],
+  "rank1": [
+    {
+      "phase": 0,
+      "comparisons": [
+        5,
+        7
+      ]
+    },
+    {
+      "phase": 0,
+      "comparisons": [
+        1,
+        7
+      ]
+    }
+  ],
+  "rank2": [
+    {
+      "phase": 0,
+      "comparisons": []
+    },
+    {
+      "phase": 0,
+      "comparisons": []
+    }
+  ],
+  "rank3": [
+    {
+      "phase": 0,
+      "comparisons": []
+    },
+    {
+      "phase": 0,
+      "comparisons": []
+    }
+  ],
+  "rank4": [
+    {
+      "phase": 0,
+      "comparisons": []
+    },
+    {
+      "phase": 0,
+      "comparisons": []
+    }
+  ]
+}
