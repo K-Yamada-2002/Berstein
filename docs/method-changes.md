@@ -1576,3 +1576,21 @@ for at most seven digits checks the six additional positions
 directly and brings the pasts back inside. This extends the
 single free site and prescribed accumulation results to the
 new cap.
+
+### 28 December 2026 – exact approach to the most expensive mark (draft)
+
+[The first departure from a long run of ones](../research/2026-12-28-jumps/slopes.md)
+has extremal continuations given by the period `313111` and a 2
+followed by that period. A constraint at the second 3 rules out
+an earlier improvement even when arbitrarily many equal maximum
+cluster values are allowed. This gives exact one-sided upper
+limits for the ratios of cost reduction to distance, two infinite
+families of optimal marks and isolated right-hand marks at their
+optimal caps. The latter cannot be approximated at the same cap
+by words eventually all 2 on both ends.
+
+[Three additional templates and four existing ones](../research/2026-12-28-jumps/fronts.md)
+force infinitely many jumps in each of the two component ends
+as the cap increases to its optimum. This concerns the cost of
+competitors near an interior point of the verified interval.
+It does not imply a gap or a new inclusion in a spectrum.
