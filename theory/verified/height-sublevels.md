@@ -125,3 +125,16 @@ In the two stated restricted ranges nonprincipal components are simple
 cycles and S=L'. Berstein's conjecture is equivalent to strict increase
 of d on [4.1,4.52].
 [Self-contained basic proof and exact checks](2026-12-28-component-dichotomy/README.md).
+
+### Past-conditioned refinement and flat-interval bounds
+
+Independent dyadic and original exact branch/pressure replays reduce
+the small generator alternative on [4.1,4.52] to packing dimension
+at most .06. Thus the conjecture is equivalent to generator Hausdorff
+dimension >.06 at every point there. S is the relative closure of
+all-2 padded finite maxima. Promoting the absolute and relative
+finite mesh results to S gives dist(z,S)≤1/(2·10^13+1) on the whole
+target and dist(z,S)≤|z−(2+√5)|/(2·10^11+1) on [4.217,4.52].
+Every flat interval fully inside the target has width <10^-13.
+No claim of strict increase follows from positive error.
+[Refined proof and independent replays](2026-12-28-component-refinement/README.md).
