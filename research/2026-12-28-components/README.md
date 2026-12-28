@@ -6,6 +6,15 @@ The arguments build on the [ternary interpolation checks](../../theory/verified/
 and the [gap-endpoint analysis](../2026-12-28-conjugates/README.md).
 There is no assertion of priority.
 
+## Improved bounds
+
+The [past-dependent interpolation test](refinement.md) lowers the
+small alternative to **.08 throughout $I$ and .06 on the conjectured
+interval**. On the latter the exceptional parts of $L$ and $M$
+have packing dimensions at most .12 and .739 respectively. The
+original proof below is retained for the basic dichotomy, for the
+nonadjacent cuts and for the simple-cycle conclusion.
+
 ## Statements
 
 For the classical Markov sublevel $X_t=\{u:H(u)\le t\}$ let $d(t)$
