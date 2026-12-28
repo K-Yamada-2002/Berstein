@@ -1707,3 +1707,19 @@ variation of arm dimension in the target, .08 for the exceptional
 Lagrange values and .714 for the exceptional Markov values.
 This leaves open the possibility of an interval of constant arm
 dimension. No interval registry change.
+
+### 2026-12-28 — Alternating maxima and departure from a prescribed period
+
+A [three-site inequality](../research/2026-12-28-departures/isolation.md)
+bounds the change of each arm at a middle peak by the largest height
+increase at three alternating sites. It gives uniform isolation with
+a prescribed match for periods of any length with maxima on both
+parities. For [periods of length at most 16](../research/2026-12-28-departures/README.md)
+in $[4.1,4.312]$, every one-parity maximum has a strict descent
+on each side using at most one digit before padding. On the same
+range a departure of a short period is possible at cap $t$ exactly
+when a departure ending in 2s is possible at every cap $t+\epsilon$.
+The computation adapts the threshold bands to the periodic past and
+uses extra digits after the proposed periodic bound. Neither the
+isolation with a prescribed match nor the recognition of a short
+cycle excludes a gap of the unrestricted spectrum.
