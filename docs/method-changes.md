@@ -1416,3 +1416,27 @@ version remains separate until it is independently replayed.
   membership or yield a contained interval. No density, common
   coefficient or periodic-pressure assumptions enter.
   [Theorems and audit](../research/2026-12-28-rational-dimension/README.md).
+
+## 2026-12-28 — Ordered exits and a periodic-only marker
+
+- **Change:** classify all ternary paths through marker 21323 by full
+  rational two-sided extension through radius 12. The sole surviving
+  window contains recurrent copies of the marker, forcing the whole
+  orbit. **Why:** the marker can be omitted from the nonsimple
+  component comparison without assuming a global prohibition.
+  **Scope:** at height at most 4.1273712733 the marker or its reversal
+  forces the period 21323313, of height $5\sqrt{10309}/123$. This
+  extends the earlier lower separator range, not a spectral gap.
+  [Proof and exact checker](../theory/verified/2026-12-28-mark-21323/README.md).
+- **Change:** certify the two ordered exits at every split, including
+  transient vertices, on 14,526 additional bands, with an independent
+  inspector of the complete rational/dyadic cut trees.
+  **Why:** the common past and ordered exit prevent branching on one
+  side unless the centered vertex connects to the principal component.
+  **Scope:** on 87.5897% by length of the target, $S=L'$ and
+  $M'=M''$; off $S$ at an accumulation point of $M$ one fixed arm
+  suffices (finite eventual-periodic list), and local dimensions of
+  $M$ and $M\setminus L$ equal $d(t)$. Local dimension one characterizes
+  $S$ on (4.082,4.52173) by two free binary arms and the regular
+  Cantor image theorem. No membership or new interval claim.
+  [Proof and independent replay](../theory/verified/2026-12-28-ordered-bands/README.md).

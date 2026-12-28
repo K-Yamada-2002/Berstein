@@ -1,0 +1,4 @@
+bands 14526 length 36919750000 remaining 52123250000 maximum_remaining 693625000
+longest 4149988000000 4151737000000
+split 1 2 parts 16862 leaves 322694 exclusions 29731 past 12 period 42 stem 91
+split 2 3 parts 14991 leaves 83307 exclusions 5329 past 12 period 42 stem 90
