@@ -1692,3 +1692,18 @@ exact left reach by about $5.82\times10^{-15}$. The
 [965 entrances](../research/2026-12-28-period-cap/entrances.json)
 extend the marked-height result to the same cap. They do not
 establish interiority at 4.1.
+
+### 2026-12-28 — Carrying the bracket from an earlier split
+
+In a direction with no exit to the all-2 component, intersect the
+outer interval for unread tails with the **whole interval** forced
+by the two padded insertions at each split. Carry this constraint
+through later inverse digit maps and further splits. It can still
+restrict branches after the forced common prefixes end.
+[An integer stopping check](../research/2026-12-28-split-bounds/README.md)
+and two convex pressure bounds give packing dimensions strictly
+below .04 for each exact Lagrange level outside the support of
+variation of arm dimension in the target, .08 for the exceptional
+Lagrange values and .714 for the exceptional Markov values.
+This leaves open the possibility of an interval of constant arm
+dimension. No interval registry change.
