@@ -137,7 +137,7 @@ def upper(t):
     return dict(t.stats,cases=cases,active=active,crossing=crossing())
 
 
-def recover(small,large):
+def recover(small,large,limit=10000):
     """Finite blocks avoiding the six additional factors, read on the large chart."""
     starts = [(i,"","") for i in large.fwd]
     ids = {v:i for i,v in enumerate(starts)}
@@ -153,7 +153,7 @@ def recover(small,large):
             if z not in ids:
                 ids[z] = len(starts)
                 starts.append(z)
-                assert len(starts)<10000
+                assert len(starts)<limit
             row.append((k,s,ids[z]))
         raw[ids[v]] = row
     core = reverse(trim(reverse(trim(raw))))

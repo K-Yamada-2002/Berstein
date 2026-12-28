@@ -1,6 +1,6 @@
 """Simultaneous continued fractions. Generalize theory/verified/check-full-fiber.py.
 
-This file uses only the 39 strings and the standard library. No graph input.
+Default input is the list of 39 strings. No graph input.
 The convention in a pair of words is (Y, X), with Y = m(X).
 """
 from fractions import Fraction as F
@@ -208,14 +208,14 @@ def expand(g,nodes,s):
 
 
 class Chart:
-    def __init__(self,level,marked=False):
-        self.rules = frozenset(w for w in FULL if peak(w)[0]>level)
+    def __init__(self,level,marked=False,*,factors=FULL,numerator=11,limit=10000):
+        self.rules = frozenset(w for w in factors if peak(w)[0]>level)
         self.trans,bounds = tail_ranges(self.rules)
         moves = self.trans
         side = policy(bounds)
         V = [("","",m) for m in candidates() if side("","",m) is not None]
         if marked:
-            V = [("","",norm((-10,11,0,10)))]
+            V = [("","",norm((-10,numerator,0,10)))]
         roots = len(V)
         ids = {v:i for i,v in enumerate(V)}
         raw = {}
@@ -233,11 +233,11 @@ class Chart:
                 if z not in ids:
                     ids[z] = len(V)
                     V.append(z)
-                    assert len(V)<10000
+                    assert len(V)<limit
                 row.append((k,s,ids[z]))
             raw[i] = row
         self.ids,self.vertices = ids,V
-        live = trim(raw)
+        live = self.live = trim(raw)
         self.bwd = trim(reverse(live))
         self.fwd = reverse(self.bwd)
         todo = set(self.fwd)

@@ -1664,3 +1664,17 @@ ordinary arm dimension at $N=1$.
 the local covering constant becomes effective. The initial
 entrance length is still unrestricted. The estimates do not
 establish strict increase on an interval.
+
+### Two-stream crossings and independent arms (28 December 2026, proposal)
+
+The [determinant-100 gap around 4.3](../research/2026-12-28-double-430/joint.md)
+has a crossing with a single distinguished stream. Its
+[endpoint estimates](../research/2026-12-28-double-430/gain.md)
+count overlapping edge words allowing the distinguished stream
+to change. At both 4.1 and 4.3, reversing the graph and permitting
+a return through the center gives a [sharp noncentral bound](../research/2026-12-28-double-430/mixed.md)
+on all independent combinations of exact marked arms. The
+[local dimension identity](../research/2026-12-28-double-430/dimension.md)
+controls the cost of replacing a past after a binary cycle.
+These mixed arms form a restricted family. Their gaps are
+compatible with inclusion of the same levels in the ordinary spectra.
