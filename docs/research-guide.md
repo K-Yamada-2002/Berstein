@@ -4,7 +4,15 @@ For structural and analytical results rather than interval-search chronology, se
 
 ## Recorded interval
 
-The connected interval within the target has a certified lower reach of
+The connected interval within the target now reaches
+[4.311774303383078314](../research/2026-12-28-two-pasts/README.md)
+in both spectra, the exact algebraic lower reach
+$D_*=(336660299155-1894052\sqrt{10})/78077906205$ rounded inward.
+The [fresh full replay and independent cap/semantic review](../research/2026-12-28-two-pasts/independent-2026-12-28/README.md)
+accepted all 392,538 ordinary marks and 146 conditional bans,
+with all local obligations discharged. The true endpoint remains open.
+
+The preceding independent result reached
 [4.311801590503168319](../research/2026-12-25-revisable/local/README.md)
 in both the Lagrange and Markov spectra, following the independent
 [complete replay of the four-word extension](../research/2026-12-25-revisable/independent-2026-12-25/README.md).

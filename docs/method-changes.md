@@ -1278,3 +1278,37 @@ does not automatically accept all the other assertions in that draft.
   using a different mesh and scale; the loop and dimension proof is
   independent of other unreviewed endpoint/rate proposals.
   [Verified basic theorem and reproduction](../theory/verified/2026-12-28-component-dichotomy/README.md).
+
+## 2026-12-28: preserve multiple partial history obligations in ranked Hazel
+
+Source: owner PR #152, reviewed fixed head
+1c682d82749c0498c274cea23d71f9a8bb4a432a. The later grouped-history
+version remains separate until it is independently replayed.
+
+- **Change:** record an activating digit before and nonmonitored
+  continuation after each active core. Preserve the weak rank condition
+  via the remaining *active* suffix, and recursively protect the
+  full stronger directive only where necessary. This lets the same
+  literal core have several possible forbidden continuations without
+  imposing the more restrictive unconditional core ban. The prefix
+  shapes for ordinary origins sharing a two-choice menu are retained.
+- **Change:** refine the last rule only when either of two specified
+  histories from state 6 occurs (13 or 1213 before the activating 2).
+  Check history compatibility through whole and partial hands, forward
+  versus reverse matching, and impose all simultaneous fired directives.
+  A forbidden landing is replaced rather than assumed subject to an
+  unconditional global ban. The weak suffix invariant, rank descent,
+  width bounds and finite-word compactness preserve the infinite
+  construction.
+- **Effect and scope:** all 392,538 flags and 146 history-conditioned
+  bans on the existing ranked table replayed from scratch. Seven local
+  passes discharged 3,284 initially pending cells (994,809,491,220,126,
+  13,0 remaining). Independent literal suffix-budget and activation
+  audits, negative controls, exact cap and padding, and agreement of
+  the forward and inverse history predicates complement the complete
+  integer replay. [Proof and replay](../research/2026-12-28-two-pasts/README.md),
+  [independent review and receipts](../research/2026-12-28-two-pasts/independent-2026-12-28/README.md).
+  The exact lower reach becomes
+  (336660299155−1894052√10)/78077906205, so the recorded common
+  interval begins at 4.311774303383078314. The earlier rank closure is
+  reused; this is not a new rank regeneration or Lean formalization.

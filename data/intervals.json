@@ -1557,6 +1557,56 @@
         "date": "2026-12-25",
         "code_commit": "971a7eadc8f2f807ddc4b129a3702bfc1c98f720"
       }
+    },
+    {
+      "id": "hazel-two-pasts-20261228",
+      "lower": "4.311774303383078314",
+      "upper": "4.52",
+      "date": "2026-12-28",
+      "date_kind": "verification",
+      "forbidden_words": [
+        "111213112",
+        "111213211312112311121",
+        "11121321131211231113",
+        "111213211312112312",
+        "111312",
+        "11132112131123121",
+        "1313",
+        "211312111",
+        "21131212",
+        "21131213",
+        "21213112",
+        "21213211312112311121",
+        "2121321131211231113",
+        "21213211312112312",
+        "213111",
+        "21312",
+        "2132112131123121",
+        "231321121311231",
+        "23132113121123",
+        "312121321131211231",
+        "31213112",
+        "3121321131211231",
+        "31213211312112311121",
+        "3121321131211231113",
+        "31213211312112312",
+        "3131",
+        "3211213112313",
+        "3211312112313",
+        "331321121311231",
+        "33132113121123"
+      ],
+      "status": "verified",
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/1c682d82749c0498c274cea23d71f9a8bb4a432a/research/2026-12-28-two-pasts/README.md",
+      "source_commit": "1c682d82749c0498c274cea23d71f9a8bb4a432a",
+      "proof_path": "research/2026-12-28-two-pasts/README.md",
+      "notes": "Both ternary spectra. Exact lower reach D_*=(336660299155−1894052√10)/78077906205, rounded inward to 4.311774303383078314. The 30 rooted literal bans combine the 11 Hazel bans with 19 additional words from the state-aware guard; the proof uses contextual rank/landing restrictions. All 392538 marks, 146 history-conditioned landing bans, 2046226699 incoming pairs and 328446367 boxes were freshly replayed to zero remaining cells (994,809,491,220,126,13,0). Independent literal-history and active-suffix semantic controls, exact cap and splice checks also passed. Existing 19 ranked layers reused from the previously independently verified archive. Not Lean formalized; true left endpoint unknown.",
+      "verification": {
+        "report_path": "research/2026-12-28-two-pasts/independent-2026-12-28/replayed-verification.json",
+        "command": "python3 -B -S research/2026-12-28-two-pasts/two.py --cached-ranks \"$CACHE\"",
+        "date": "2026-12-28",
+        "code_commit": "1c682d82749c0498c274cea23d71f9a8bb4a432a"
+      }
     }
   ]
 }
