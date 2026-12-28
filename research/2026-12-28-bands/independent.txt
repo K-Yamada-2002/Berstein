@@ -1,0 +1,1 @@
+bands 14526 length 36919750000 pieces 31853 contexts 406001 exclusions 35060 better_digits 27051918
