@@ -1,0 +1,27 @@
+{
+  "roots": 4487,
+  "unique_cells": true,
+  "all_duties_nonempty": true,
+  "all_jobs_exact_old_accepted": true,
+  "bank_sha256": "61852ca520d7c38501b01805d5acff3a8e9e49653bf7d5a3a43621928377484d",
+  "phases": [
+    {
+      "phase": 1,
+      "roots": 4176,
+      "jobs_sha256": "a13d70a2521bfba8a54fb731d0e21ee6eb6b9a27c9e6762d3f5e65637841613a",
+      "log_sha256": "b8c294081b7a88d5f78f2ebb0281e5ec37f1a7219322307abbf0507a7b59cf06"
+    },
+    {
+      "phase": 2,
+      "roots": 66,
+      "jobs_sha256": "e9ec6da4ecd242be5f888e555a64f3d0239af34486102796d7bdd8e9261bcca4",
+      "log_sha256": "912e14e454cf8716b963d35a5708e7fc82d5f3be5a92b399d5d2de8986ef170c"
+    },
+    {
+      "phase": 3,
+      "roots": 245,
+      "jobs_sha256": "7c3e62c618f41fdf0405846be83bc2edf21dbdd935042a9f2b5e7946fd4c0127",
+      "log_sha256": "15b80918e6d595a12e628f9f339fee143aeaf9b60221ddb312f51b14378fff12"
+    }
+  ]
+}

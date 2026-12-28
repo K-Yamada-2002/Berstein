@@ -1,0 +1,22 @@
+import HazelChosenHeight19
+import HazelBranchEndToEnd19
+import HazelFirstCutFacts19
+import HazelActualHeightTest19
+import HazelHybridFlagOnly19
+#print axioms Berstein.HazelBankJoint19.joint_bank_landing
+#print axioms Berstein.HazelHybridFlagOnly19.hybrid_of_checked_and_bank
+#print axioms Berstein.HazelScheduledDuties19.finite_landing_safe
+#print axioms Berstein.HazelScheduledStream19.stream_landing_avoided
+#print axioms Berstein.HazelScheduledCut19.scheduled_cut_blocked
+#print axioms Berstein.HazelAdoptedAtom19.lower_first_rank_of_atom
+#print axioms Berstein.HazelLocalSchedule19.selected_physical_path
+#print axioms Berstein.HazelLocalSelector19.selector_of_coverage
+#print axioms Berstein.HazelGridSpec19.from_checked_partition
+#print axioms Berstein.HazelGridSpec19.first_rank_unique
+#print axioms Berstein.HazelScheduleAvoid19.actual_words_no_bans
+#print axioms Berstein.HazelFirstCutFacts19.every_cut_of_first_facts
+#print axioms Berstein.HazelBranchEndToEnd19.both_from_verified_local_coverage
+#print axioms Berstein.HazelScheduledGeometry19.actual_cut_sum
+#print axioms Berstein.HazelPrefixHeight19.prefix_coordinate
+#print axioms Berstein.HazelActualHeightTest19.height_from_actual_tails
+#print axioms Berstein.HazelChosenHeight19.chosen_height_test

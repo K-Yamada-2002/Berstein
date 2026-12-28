@@ -898,3 +898,18 @@ bound, instead of insisting on the original small-rank digit cap.
 This is a different sufficient direct cover; the checked bank is
 still required whenever a fired duty is admitted. All ten residual
 rows of the first 65,000 rank1 records pass this long hybrid check.
+
+## 2026-12-28 Lean local-policy closure (draft)
+
+- **Change:** retain the closed adopted height atom, exact first rank,
+  selected donor, all landing and carried duties, and the whole unique
+  protection job as one local-policy state. **Why:** avoid assuming an
+  independently chosen safe infinite future, and construct the exact
+  physical path with rank/edge discharge and swaps. **Scope:** kernel
+  implication from total local coverage and first-cut facts to both
+  spectra; no new interval until all concrete premises are discharged.
+- **Change:** combine identical accepted geometric trees with a separate
+  hybrid bank-only replay. **Why:** no repeated geometry work for
+  unchanged protected rows. **Scope:** rank 7 full exact partition and
+  ranks 10–19 except 19 unresolved cells; new repairs use the longer
+  donor checker. [Proof and receipts](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/branch19-2026-12-28/README.md).

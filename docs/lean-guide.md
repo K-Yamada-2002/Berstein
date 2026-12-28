@@ -59,3 +59,17 @@ combines original accepted geometry with a separate safe-donor check on
 the *same* tree. The hybrid checker has the explicit whole-atom bank
 protection premise. The 27 December record names the exact input
 partition and acceptance evidence, separately from path closure.
+
+### Branch-19 local-policy closure (28 December, draft)
+
+The [28 December source and replay index](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/branch19-2026-12-28/README.md)
+now gives the conditional main theorem
+[HazelBranchEndToEnd19.both_from_verified_local_coverage](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/branch19-2026-12-28/source/HazelBranchEndToEnd19.lean).
+A total accepted local policy constructs the actual infinite
+ranked path and jointly transports every fired duty; exact local
+cut necessity connects it to the existing height guard and classical
+spectra. All 403,643 rank-7 rows have full geometry and disjoint
+strict/hybrid local-cover acceptance; ranks 10–19 have 87,796 of
+87,815 selected covers accepted. The remaining lower/ordinary rows,
+19 high cells, complete cut necessity and input bindings are not
+yet discharged. The Lean interval lower reach is unchanged.

@@ -1,0 +1,29 @@
+pack parsed 5550883 records through rank 7; atoms 193824144
+rank 7, checked prefix 1000, last id 1127387
+rank 7, checked prefix 2000, last id 1129344
+rank 7, checked prefix 3000, last id 1131853
+rank 7, checked prefix 4000, last id 1134361
+rank 7, checked prefix 5000, last id 1137093
+rank 7, checked prefix 6000, last id 1139487
+rank 7, checked prefix 7000, last id 1141418
+rank 7, checked prefix 8000, last id 1143336
+rank 7, checked prefix 9000, last id 1145227
+rank 7, checked prefix 10000, last id 1146658
+rank 7, checked prefix 11000, last id 1148721
+rank 7, checked prefix 12000, last id 1150811
+rank 7, checked prefix 13000, last id 1152907
+rank 7, checked prefix 14000, last id 1154536
+rank 7, checked prefix 15000, last id 1156598
+rank 7, checked prefix 16000, last id 1158727
+rank 7, checked prefix 17000, last id 1160182
+rank 7, checked prefix 18000, last id 1161963
+rank 7, checked prefix 19000, last id 1168184
+rank 7, checked prefix 20000, last id 1172685
+parsed rank 1, earned atoms 92162460, rows 869006
+parsed rank 2, earned atoms 55431672, rows 1008218
+parsed rank 3, earned atoms 27824480, rows 957470
+parsed rank 4, earned atoms 11649448, rows 929167
+parsed rank 5, earned atoms 4524502, rows 766884
+parsed rank 6, earned atoms 1622667, rows 616495
+parsed rank 7, earned atoms 608915, rows 403643
+rank 7 selected-cached: { rows := 20000, boxes := 139450, donors := 408097, leaves := 79725, splits := 59725 }
