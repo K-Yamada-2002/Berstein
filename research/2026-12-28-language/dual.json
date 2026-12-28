@@ -1,0 +1,17 @@
+{
+  "levels": 11508,
+  "kinds": {
+    "0": 11506,
+    "S": 2
+  },
+  "bulk": {
+    "F": "139957/34155",
+    "S": "4369/1032"
+  },
+  "noncentral_stem_tests": 925900,
+  "exit_contexts": 79927,
+  "gap_lower": "19/12900",
+  "max_product": 1124485240415280,
+  "max_dual_stem": 517,
+  "dual_sha256": "2c5f6c42ff342aa40e2072ecae9844e7c6631b362fdf085aec0f144ed77b7177"
+}
