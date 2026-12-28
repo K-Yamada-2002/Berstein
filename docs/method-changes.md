@@ -1470,3 +1470,29 @@ version remains separate until it is independently replayed.
   gap or interval in the unrestricted classical spectra follows.
   [Proof](../research/2026-12-28-four-runs/README.md) and
   [independent check](../research/2026-12-28-four-runs/independent-2026-12-28/README.md).
+
+## 2026-12-28 — Rational support tests and arbitrary-precision binary traces
+
+- **Change:** apply the finite fixed-arm theorem to every centered
+  representation of a nearby height, rather than selecting one
+  representative per height. **Why:** the opposite fractional arm
+  at an exact height is uniquely determined by the fixed arm and
+  center digit. **Scope:** off S on the verified ordered bands the
+  marked fiber is finite, and the approximate fiber has uniformly
+  bounded local covering numbers. On J off S the packing dimension
+  of the exact fiber is at most .06. A rational height with positive
+  fiber dimension implies support membership on the bands (or
+  dimension >.06 on J); rational L values on the bands belong to S.
+  Exact rational M membership is decidable under the specified
+  promise q outside S or q having positive-dimensional fiber.
+- **Change:** independently derive a transpose/complement parallel
+  return identity for arbitrarily long binary prefixes, with a
+  separate guarded upper-height case using digits 2 and 3 in
+  the return code. **Why:** makes positive-dimensional strict
+  rational fibers dense relative to the binary sum below 4.4
+  without any finite mesh.
+  **Scope:** near every point of the binary sum in I, there is a
+  rational r and a compact positive-dimensional K with r+K-K in S.
+  This does not prove an interval in the binary sum or density of
+  such rationals in all of S.
+  [Proof and exact examples](../theory/verified/2026-12-28-rational-support/README.md).

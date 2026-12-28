@@ -103,3 +103,22 @@ For rational $q\in(4,4.4)$ the grid inequality further gives
 $d(q+r)-d(q),d(q)-d(q-r)=O_\eta(r^{2d(q)-\dim_H D_q-\eta})$
 for every $\eta>0$. In particular if $2d(q)-\dim_H D_q>1$ then
 $d'(q)=0$. [Corollary](../../research/2026-12-28-rational-dimension/variation.md).
+
+## Rational support tests and binary traces
+
+Off $S$ in the verified ordered bands, every centered representation
+has one arm from a fixed finite list, so the exact fiber is finite and
+the nearby marked fiber has uniformly bounded covering numbers at its
+tolerance scale. Positive marked-fiber dimension implies support
+membership on those bands; dimension above .06 suffices on all
+$[4.1,4.52]$. Rational $L$ values in the bands belong to $S$.
+The [conditional decision procedure](2026-12-28-rational-support/proof.md)
+decides rational $M$ membership under the stated promise.
+
+At arbitrary precision near a point in the binary sum
+$B=3+C_2+C_2$ in $(4.082,4.52173)$ there is a rational $r$ with a
+positive-dimensional strict fiber and a compact positive-dimensional
+$K$ satisfying $r+K-K\subset S$. Below 4.4 the construction stays
+inside $B$. No interval in $B$ or density in the entire $S$ follows.
+
+[Proof and exact examples](2026-12-28-rational-support/README.md).
