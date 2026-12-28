@@ -1459,3 +1459,17 @@ The part beyond the stopping scale costs additional site mass.
 then gives the exponent on either side if $0<\delta_2$ and
 $\delta\le2\delta_2$. This does not determine whether the two
 fiber dimensions can differ in the target range.
+
+### 28 December 2026 – nine monitored digits at a shorter history (draft)
+
+The [new interval proof](../research/2026-12-28-shorter/README.md)
+combines two possible duties at one activation. Keeping the
+stronger simultaneous tests in both arms allows a nine-digit
+forbidden core with a prescribed following 2. The first four
+digits of a remaining obligation now suffice for some old
+landings, so the marking test uses the fourth rank report too.
+A second construction bounds the required marks independently.
+The [two full replays](../research/2026-12-28-shorter/experiments.md)
+agree, including the 6,833 resolved cells. This extends the
+ternary inclusion to the quadratic endpoint with inward rounding
+4.311740183437423100. The public registry awaits review.
