@@ -1393,3 +1393,26 @@ version remains separate until it is independently replayed.
   above one, so $d'(4.3)=0$. No interval inclusion, absence of gaps,
   common leading coefficient, or claimed density-profile theorem.
   [Proof and independent audit](../research/2026-12-28-rational-variation/README.md).
+
+## 2026-12-28 — Rational marked fibers and full-sublevel size
+
+- **Change:** retain the prefix-conditional probabilities of near-height
+  sample paths projected onto the exact rational equation graph.
+  Normalize past and future guard margins by continuant scales; a
+  nearly tight earlier height allows at most four short future blocks.
+  Positive entropy consequently supplies strict return loops of large
+  cardinality, with contexts guaranteeing all-position gluing.
+  **Why:** the full-sublevel inequalities need not form a finite-state
+  language even at a rational height; counting the unconstrained
+  equation graph alone cannot yield the actual fiber dimension.
+  **Scope:** at each rational height, strict and ordinary actual marked
+  fibers have the same Hausdorff and Assouad dimension, and the local
+  near-fiber covering exponent is that dimension (with arbitrary
+  positive exponent loss). Finite strict families approximate it
+  from below. The minimal sizes of finite forbidden-word lists and
+  of graph presentations sandwiching the full sublevel have that
+  logarithmic power exponent. These are analytical results reviewed
+  with separate small example replays; they do not decide rational
+  membership or yield a contained interval. No density, common
+  coefficient or periodic-pressure assumptions enter.
+  [Theorems and audit](../research/2026-12-28-rational-dimension/README.md).

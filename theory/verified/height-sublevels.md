@@ -138,3 +138,18 @@ target and dist(z,S)≤|z−(2+√5)|/(2·10^11+1) on [4.217,4.52].
 Every flat interval fully inside the target has width <10^-13.
 No claim of strict increase follows from positive error.
 [Refined proof and independent replays](2026-12-28-component-refinement/README.md).
+
+## Rational full-sublevel description complexity (analytical)
+
+For rational $q$, let $\delta=\dim_H D_q$ for the actual marked
+fiber. The minimum forbidden-word count $b(\epsilon)$ and minimum
+digit-graph vertex count $v(\epsilon)$ for a full sublevel sandwich
+between $X_{q-\epsilon}$ and $X_{q+\epsilon}$ satisfy
+$1+b(\epsilon)=\epsilon^{-\delta+o(1)}$ and
+$1+v(\epsilon)=\epsilon^{-\delta+o(1)}$; when $\delta>0$ the shortest
+possible longest prohibition grows on the order of $\log(1/\epsilon)$.
+The proof also treats one-sided sandwiches and does not assert that
+selected interval-witness certificates require this many words.
+
+[Proof](../../research/2026-12-28-rational-dimension/graphs.md) and
+[independent analytical review](../../research/2026-12-28-rational-dimension/audit.md).

@@ -85,3 +85,21 @@ with nonzero variation on each side. These are not interval or gap
 exclusion results.
 
 [Proof, exact graph and pressure certificates, independent replay](../../research/2026-12-28-rational-variation/README.md).
+
+## General rational marked fibers and strict return approximation (analytical)
+
+For a rational level $q$, the actual marked fiber and its subset with
+uniformly strictly lower heights away from the mark have equal Hausdorff
+dimension; this is also the Assouad dimension of the actual fiber.
+The same dimension controls local approximate-fiber covering numbers up
+to any positive exponent loss. If positive, it is approached from below
+by uniform strict, freely concatenable return families. In particular
+the dimension is lower semicomputable. This is not a membership
+decision, nor does it prove interval inclusion.
+
+[Proof and scoped analytical review](../../research/2026-12-28-rational-dimension/README.md).
+
+For rational $q\in(4,4.4)$ the grid inequality further gives
+$d(q+r)-d(q),d(q)-d(q-r)=O_\eta(r^{2d(q)-\dim_H D_q-\eta})$
+for every $\eta>0$. In particular if $2d(q)-\dim_H D_q>1$ then
+$d'(q)=0$. [Corollary](../../research/2026-12-28-rational-dimension/variation.md).
