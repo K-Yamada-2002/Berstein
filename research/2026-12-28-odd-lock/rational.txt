@@ -1,0 +1,2 @@
+denominator at most 100000000 visited 1353477 Farey tests 169218
+nonzero candidates rejected 23575 by digit 38
