@@ -350,3 +350,14 @@ arm is from a fixed finite list of eventually periodic arms.
 These identities on bands are not new spectral inclusions.
 
 [Proof and exact cut-tree replays](2026-12-28-ordered-bands/README.md).
+
+## Signed normalized height and rewritable return regions (conditional)
+
+A bounded signed normalized target is sufficient for the robust
+interval transfer criterion when both widths remain comparable and
+rewrites have suitable progress. A lexicographically protected maximal
+prefix, or an initialization by two cycles with positive combined
+weighted score per logarithmic width, prevents short paths. The
+existence of such a returning region is not proved.
+
+[Conditional proof](2026-12-28-signed-return/README.md).

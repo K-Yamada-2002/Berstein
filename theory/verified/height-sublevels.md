@@ -161,3 +161,16 @@ height at most 4.1273712733 is, up to shift and reversal, the orbit
 of period 21323313, of height $5\sqrt{10309}/123$.
 This marker-specific statement is not a gap in the full spectrum.
 [Proof and exact finite checker](2026-12-28-mark-21323/README.md).
+
+## Exact cost of a maximal run of digit 4
+
+The minimal global height for a finite maximal odd run of $n$ 4s is
+$\sqrt{(9/2)^2+4/d_n^2}$, where $d_0=1,d_1=4,d_{n+2}=4d_{n+1}+d_n$.
+All even run minima are strictly increasing to 4.5, with four exact
+eventually periodic exterior recipes. Odd minima decrease to 4.5;
+a half-infinite 4-run with a transition has minimum exactly 4.5.
+Finite run minima also coincide with the least Lagrange limsup for
+infinitely many such runs. These are specified-word thresholds,
+not classical gaps.
+
+[Proof and separate exact reciprocal-window replay](../../research/2026-12-28-four-runs/README.md).

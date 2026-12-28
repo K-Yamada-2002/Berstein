@@ -1,0 +1,37 @@
+{
+  "matrix_identity_controls": 32,
+  "even": [
+    {
+      "k": 1,
+      "floor_height_E30": 4498461954488373330162667826750,
+      "first_deviations": 47,
+      "total_window_nodes": 55,
+      "exit_and_period_checks": 251,
+      "margin_floor_E15": 1247115177
+    },
+    {
+      "k": 2,
+      "floor_height_E30": 4499995222599003471796065945091,
+      "first_deviations": 44,
+      "total_window_nodes": 44,
+      "exit_and_period_checks": 151,
+      "margin_floor_E15": 2399193204
+    },
+    {
+      "k": 3,
+      "floor_height_E30": 4499999985163199974113253493193,
+      "first_deviations": 48,
+      "total_window_nodes": 72,
+      "exit_and_period_checks": 187,
+      "margin_floor_E15": 1654400801
+    },
+    {
+      "k": 4,
+      "floor_height_E30": 4499999999953922536803008326960,
+      "first_deviations": 52,
+      "total_window_nodes": 52,
+      "exit_and_period_checks": 235,
+      "margin_floor_E15": 5141574
+    }
+  ]
+}
