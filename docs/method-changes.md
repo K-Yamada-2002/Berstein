@@ -1554,3 +1554,25 @@ component of [the missing configurations](../research/2026-12-28-chambers/compon
 has a finite affine description. These estimates leave open
 whether a whole height interval survives for a neighborhood of
 slopes and pasts. They do not certify a new spectral interval.
+
+### 28 December 2026 – two more forbidden paths at the lower end (draft)
+
+[An eight-rule cover](../research/2026-12-28-fork/README.md)
+keeps the preceding six paths, adds a restriction from state 32
+conditional on the digit following its ten-digit core, and
+starts a nine-digit core on reading **1** from state 19. The
+old trigger used only 2. The forward test now checks both
+activations against the bit masks of every ordinary or restricted
+hand. Four digits remaining are handled in two separate states.
+The full replay covers 9,296 initially deferred cells using
+4,009 exclusions and extends the connected interval in both
+ternary spectra down to
+$(28856821306276-13322981\sqrt{10})/6692860130892$.
+
+For the [additional 947 entrances](../research/2026-12-28-fork/README.md#中央だけを自由にする場合),
+one incoming range of pasts protrudes beyond the uniform
+inner bound. Following every allowed branch from that range
+for at most seven digits checks the six additional positions
+directly and brings the pasts back inside. This extends the
+single free site and prescribed accumulation results to the
+new cap.
