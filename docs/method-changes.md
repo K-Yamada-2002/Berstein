@@ -1440,3 +1440,33 @@ version remains separate until it is independently replayed.
   $S$ on (4.082,4.52173) by two free binary arms and the regular
   Cantor image theorem. No membership or new interval claim.
   [Proof and independent replay](../theory/verified/2026-12-28-ordered-bands/README.md).
+
+## 2026-12-28 — Signed normalized height in conditional returns
+
+- **Change:** prevent excessive shortening by lexicographically
+  protecting an initial maximal prefix, or by initializing a large
+  weighted score using two comparable-width cycles. This permits
+  bounded signed normalized heights outside the sum of the current
+  hulls (instead of requiring the target above the hull minimum).
+  **Why:** compactness only needs the target within bounded multiples
+  of widths tending to zero; nested cylinders are not required.
+  **Scope:** an independently reviewed conditional sufficient
+  criterion for robust common intervals, not an accepted return
+  certificate, no new numerical entry or interval.
+  [Proof](../theory/verified/2026-12-28-signed-return/README.md).
+
+## 2026-12-28 — Exact finite-run thresholds for digit 4
+
+- **Change:** compare the heights at a run endpoint and its second
+  exterior 3 using the identities g=1-E and E=S f^2 S^{-1}. For the
+  even case the two comparisons force a common long exterior
+  prefix; a finite exact first-deviation census closes the remaining
+  four eventually periodic cases, uniformly for all k>=4.
+  **Why:** odd, even and half-infinite 4-runs have distinct optimal
+  competitors, obscured by a single alphabet-wide guard.
+  **Scope:** all odd and even maximal run minima and half-infinite
+  transition minimum 4.5; Lagrange repeated-run realization; exact
+  reciprocal-window audit independent of the matrix checker. No
+  gap or interval in the unrestricted classical spectra follows.
+  [Proof](../research/2026-12-28-four-runs/README.md) and
+  [independent check](../research/2026-12-28-four-runs/independent-2026-12-28/README.md).
