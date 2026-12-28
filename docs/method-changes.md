@@ -1734,3 +1734,18 @@ of 3s explicit. In the odd family a gap between allowed tails
 selects a different minimizing exterior for even chain length.
 The formulas give exact Markov and Lagrange minima under specified
 match conditions. The threshold differences are not spectral gaps.
+
+### 2026-12-28 — Simultaneous cuts on projective fibers
+
+The [boundary fiber proof](../research/2026-12-28-boundary-fibers/README.md)
+tracks every active branch in one common parent polytope. A potential
+on state pairs and orientations gives a strict cut in at most 53
+expansions, with two exact traversals. Local rescaling and stability
+then bound the Assouad dimension of each removable fiber by
+$.2199999$ for the three-word graph, including nonlinear heights.
+This yields [local central variations](../research/2026-12-28-boundary-fibers/applications.md)
+at every marked representation of 4.1 and 4.3 with prescribed
+competitor bounds on growing finite windows. The remote ceiling is
+above both heights. The [general criterion](../research/2026-12-28-boundary-fibers/criterion.md)
+relates (H) to a uniform exponent drop for near-contacts of disjoint
+projective images. The lower-background case is open.

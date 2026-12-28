@@ -200,3 +200,27 @@ python3 scripts/render_intervals.py --check
 
 3 検査とも成功し、上流は固定されたまま、既存の 64 テストは
 7.287 秒で通過。公表用の登録と図には変更を加えていない。
+
+## 制限演算を別の式で照合した再生
+
+`e239700d2ec1c969a2eeb56bb4d05e23f3f6b215` の全件検査を
+[8 規則で使ったラッパー](../2026-12-28-fork/experiments.md#別のコンパイラと制限演算の全件照合)
+で再実行した。Apple Clang 21.0.0、`-fsanitize=undefined`、
+`-fno-sanitize-recover=all`。保存したランクを使用した。
+
+```sh
+set -eo pipefail
+(ulimit -t 5520
+ time CXX="work/escape/clang-ubsan" python3 -BS "$d/period.py" --cross --cached-ranks "$t" \
+    > "$o/ubsan.json" 2> "$o/ubsan.log")
+cmp "$o/ubsan.json" "$d/verification.json"
+shasum -a 256 "$o/ubsan.json"
+```
+
+3,969.99 + 24.58 CPU 秒、実時間 1 時間 6 分 48.40 秒、終了コード 0。
+未定義動作の報告はなかった。別式との照合は出発時 1,722,851 回、
+着地時 417,303,426 回、目標の反転 41,798,879 回、
+区画内の補間 365,748,398 回。
+各解像度の計算を始める直前の保留数が GCC 版と等しく、32 分割の
+終了時に 0。[最終出力](verification.json)はバイト単位で一致した。
+閉被覆の判定に使うコードは共通である。
