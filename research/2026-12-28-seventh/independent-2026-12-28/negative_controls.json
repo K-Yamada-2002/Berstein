@@ -1,0 +1,11 @@
+{
+  "rejected": [
+    "missing seventh history",
+    "drop second activation source",
+    "wrong origin set",
+    "omitted cut",
+    "duplicate slot",
+    "reversed interval",
+    "nonzero pending"
+  ]
+}

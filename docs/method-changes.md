@@ -1496,3 +1496,49 @@ version remains separate until it is independently replayed.
   This does not prove an interval in the binary sum or density of
   such rationals in all of S.
   [Proof and exact examples](../theory/verified/2026-12-28-rational-support/README.md).
+
+## 2026-12-28 — Closed R13 auxiliary-hull certificate
+
+- **Change:** restrict Hazel by the two reversal-paired words
+  32112131123 and 32113121123 (13 literal bans total). Copy the old
+  exact hulls as auxiliary enclosing hulls instead of renormalizing
+  each new state; map every legal new transition and terminal menu
+  into the old chart, preserving the old geometric extremum mask
+  even for an absent digit. That ghost digit cannot be selected.
+  **Why:** much of the old width chart remains reusable without
+  pretending that the tighter language attains old extrema.
+- **Change:** keep only atoms admitting a cover and follow exact
+  *parent-atom* donor dependencies after narrowing the fixed mask;
+  iterate through 34 rounds, then discard the cache for a distinct
+  fresh all-row arithmetic replay. Scan new physical binary roots
+  and join seven exact inward bands. **Why:** use exact selective
+  rechecks to reach a stable table, not a larger rank or more long
+  forbidden words; the alternative roots bridge the former apparent
+  holes of one particular entry.
+  **Scope:** all 2,627,968 rows and 468,046,689 retained atoms accepted
+  in the 14-range independent full replay, with zero bad atoms.
+  Actual-versus-auxiliary root extrema agree as exact infinite greedy
+  words, and a literal all-position cap plus padding proof handles
+  both spectra. The connected result reaches 4.311669949522041799
+  through 4.52 (inward); the background upper bound is about
+  4.311667730243656, not a component endpoint. Not Lean formalized.
+  [Proof, frozen public mask and complete reproduction](../research/2026-12-28-r13-closed/README.md).
+## 2026-12-28 — All seven histories and fractional arrival restrictions
+
+- **Change:** distinguish the pasts entering states 8 and 27,
+  including those which coalesce after the first digit. Permit a
+  conditional arrival exclusion to cut only a fraction of an old
+  integer height atom, leaving the rest usable. Inverses round
+  outward, donor pieces round inward, and cuts are taken before
+  reflection and intersection over possible bins.
+  **Why:** whole-cell exclusions remove surplus height bands needed
+  by other legal hands. Seven histories exhaust the two activation
+  states, so a common shorter literal core can now be forbidden.
+  **Scope:** the 19-layer rank table and ordinary marks are reused;
+  the final seven-history replay checks 951 arrival exclusions and
+  completes all remaining obligations. Exact noncentral cap and
+  rooted literal automaton checked independently. The proof gives
+  [4.311744152619388971,4.52] in both spectra, with inward rounding.
+  Not an independently reimplemented full cover or Lean formalization.
+  [Proof](../research/2026-12-28-seventh/README.md) and
+  [independent review](../research/2026-12-28-seventh/independent-2026-12-28/README.md).

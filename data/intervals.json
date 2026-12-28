@@ -1659,6 +1659,80 @@
         "date": "2026-12-28",
         "code_commit": "1fd2dc46634592ba420322ee9ff78a64724cd981"
       }
+    },
+    {
+      "id": "hazel-seven-histories-20261228",
+      "lower": "4.311744152619388971",
+      "upper": "4.52",
+      "date": "2026-12-28",
+      "date_kind": "verification",
+      "forbidden_words": [
+        "111213112",
+        "11121321131211231",
+        "111312",
+        "1132112131123121",
+        "1313",
+        "211312111",
+        "21131212",
+        "21131213",
+        "21213112",
+        "213111",
+        "21312",
+        "2132112131123121",
+        "21321131211231",
+        "231321121311231",
+        "23132113121123",
+        "31213112",
+        "3131",
+        "3211213112313",
+        "3211312112313",
+        "331321121311231",
+        "33132113121123"
+      ],
+      "status": "verified",
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/13aab34242f1c741648c90419e492d545b851c5f/research/2026-12-28-seventh/README.md",
+      "source_commit": "13aab34242f1c741648c90419e492d545b851c5f",
+      "proof_path": "research/2026-12-28-seventh/README.md",
+      "notes": "Both ternary spectra. Exact lower reach E=8427089988/1952457169−8153180√10/5857371507, rounded inward. Seven histories, 951 conditional arrival cuts (including fractional height cuts), reuse of the fixed independently checked 19-rank table. New full replay plus separate fractional arithmetic and independent literal-prefix-set exact noncentral-height and padding verification. The verified new span directly overlaps the already checked grouped extension. Not Lean formalized; true left endpoint unknown.",
+      "verification": {
+        "report_path": "research/2026-12-28-seventh/independent-2026-12-28/replayed-verification.json",
+        "command": "python3 -B -S research/2026-12-28-seventh/seventh.py --cached-ranks \"$CACHE\"",
+        "date": "2026-12-28",
+        "code_commit": "13aab34242f1c741648c90419e492d545b851c5f"
+      }
+    },
+    {
+      "id": "r13-auxiliary-closed-20261228",
+      "lower": "4.311669949522041799",
+      "upper": "4.52",
+      "date": "2026-12-28",
+      "date_kind": "verification",
+      "forbidden_words": [
+        "111213112",
+        "111312",
+        "1313",
+        "211312111",
+        "21131212",
+        "21131213",
+        "21213112",
+        "213111",
+        "21312",
+        "31213112",
+        "3131",
+        "32112131123",
+        "32113121123"
+      ],
+      "status": "verified",
+      "source_url": "https://github.com/K-Yamada-2002/Berstein/blob/a7be1daad9f5588812da7814b2cc6129cdcfbbf4/research/2026-12-28-r13-closed/README.md",
+      "source_commit": "a7be1daad9f5588812da7814b2cc6129cdcfbbf4",
+      "proof_path": "research/2026-12-28-r13-closed/README.md",
+      "notes": "Both ternary spectra. Seven guarded physical root intervals, joined in exact rational arithmetic, cover [4.311669949522041799,4.311815649256002567] with inward rounding; this overlaps the already verified grouped-history interval. R13 auxiliary enclosing hulls map into the old Hazel language; the stable mask was separately fully replayed across 2627968 rows and 468046689 retained atoms, 14 disjoint ranges, zero bad atoms. Exact old/new extrema, ratio and shapes, literal all-position guards and all-2 padding independently audited. Not Lean formalized; true left endpoint unknown.",
+      "verification": {
+        "report_path": "research/2026-12-28-r13-closed/independent-summary.json",
+        "command": "See exact replay commands in research/2026-12-28-r13-closed/README.md",
+        "date": "2026-12-28",
+        "code_commit": "a7be1daad9f5588812da7814b2cc6129cdcfbbf4"
+      }
     }
   ]
 }
