@@ -1778,3 +1778,21 @@ give rational violations above 4.311389 when a required condition is
 dropped. This classifies every subfamily of each of the three fixed
 lists. It makes no assertion about more general languages or about a
 central cover.
+
+## 2026-12-29 — Which Hazel occurrences can coexist
+
+The [context test](../research/2026-12-29-contexts/README.md)
+uses the reverse graph through the original center to give lower
+bounds for individual occurrences. At $E_{11}$, 11 of 21 rule
+and state pairs are impossible. Each of the other ten has a word
+with exactly the desired hit. Legal pasts and futures consisting
+of short loops and 2s bracket the interval at either join. This
+preserves the sharp cap on arbitrary intervening graph paths.
+Thus the two arms can realize arbitrary lists independently.
+This complements the [minimal uniform bans](../research/2026-12-29-nine-paths/README.md),
+which have a different quantifier. The
+[pressure bounds and slice argument](../research/2026-12-29-contexts/fibers.md)
+give a strict dimension increase under each enlargement of the
+allowed set of insertions and simultaneous realizations on a
+positive-measure set. The latter uses external analysis. It
+does not certify a new interval.
