@@ -1,0 +1,107 @@
+{
+  "terminal": {
+    "suffixes": 36,
+    "comparisons": 4320
+  },
+  "matched": 1458,
+  "terminal_four": {
+    "x": "13003/30007",
+    "tests": {
+      "41/10": {
+        "last_height": "36917222009/8602009000",
+        "first_hole": 7
+      },
+      "43/10": {
+        "last_height": "38718062107/9022107000",
+        "first_hole": 30
+      }
+    }
+  },
+  "grids": [
+    {
+      "t": "4",
+      "denominator": 1009,
+      "through": 47,
+      "fractions": 1008,
+      "tests": 4346,
+      "accepted": 34,
+      "last_four": 78,
+      "last_four_accepted": 0,
+      "at_orders": {
+        "1": 500,
+        "3": 262,
+        "7": 153,
+        "19": 72,
+        "47": 34
+      }
+    },
+    {
+      "t": "41/10",
+      "denominator": 1009,
+      "through": 47,
+      "fractions": 1008,
+      "tests": 4346,
+      "accepted": 39,
+      "last_four": 78,
+      "last_four_accepted": 0,
+      "at_orders": {
+        "1": 514,
+        "3": 282,
+        "7": 166,
+        "19": 78,
+        "47": 39
+      }
+    },
+    {
+      "t": "43/10",
+      "denominator": 1009,
+      "through": 47,
+      "fractions": 1008,
+      "tests": 4346,
+      "accepted": 50,
+      "last_four": 78,
+      "last_four_accepted": 0,
+      "at_orders": {
+        "1": 537,
+        "3": 316,
+        "7": 192,
+        "19": 97,
+        "47": 50
+      }
+    },
+    {
+      "t": "431/100",
+      "denominator": 1009,
+      "through": 47,
+      "fractions": 1008,
+      "tests": 4346,
+      "accepted": 50,
+      "last_four": 78,
+      "last_four_accepted": 0,
+      "at_orders": {
+        "1": 538,
+        "3": 317,
+        "7": 194,
+        "19": 98,
+        "47": 50
+      }
+    },
+    {
+      "t": "439/100",
+      "denominator": 1009,
+      "through": 47,
+      "fractions": 1008,
+      "tests": 4346,
+      "accepted": 63,
+      "last_four": 78,
+      "last_four_accepted": 0,
+      "at_orders": {
+        "1": 546,
+        "3": 328,
+        "7": 202,
+        "19": 111,
+        "47": 63
+      }
+    }
+  ]
+}

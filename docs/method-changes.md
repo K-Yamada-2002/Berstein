@@ -2397,3 +2397,22 @@ explicit onset. The [directed finite tests](../research/2026-12-29-survivors/exp
 give decreases around both centers at order $10^8$. The growing
 window estimates restrict possible omissions without keeping
 a fixed noncentral height at all orders.
+
+### 29 December 2026 · Normalized angular length as a density of dimension change
+
+The [continuant renewal argument](../research/2026-12-29-denominators/inversion.md)
+uses a twisted two-block estimate and summable corrections at
+variable block lengths. It keeps the full sublevel for ceilings
+in $[A,A+1]$ with $A\ge4$. On $[4,4.39]$ the
+[last three tested digits](../research/2026-12-29-denominators/exits.md)
+supply a positive terminal constant, and a
+[uniform convolution bound](../research/2026-12-29-denominators/bands.md)
+allows the cutoff on each arm to depend on its actual prefix.
+This gives [convergence in a norm above one](../research/2026-12-29-denominators/variation.md)
+of $N^{4(1-d(t))}|S_N(t)|$ to a specified positive multiple of
+the derivative of arm dimension. The
+[growing windows at 4.1 and 4.3](../research/2026-12-29-denominators/matched.md)
+share that factor times the tangent coefficient, for both signs.
+At fixed nonzero distance the window still has a maximal order.
+The finite checks are of identities and tests, with no new
+interval certificate.
