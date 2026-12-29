@@ -1,0 +1,152 @@
+{
+  "rows": [
+    {
+      "m": 1,
+      "total": 1,
+      "states": 5,
+      "peak": 5,
+      "head": 0,
+      "cycle": 4,
+      "bits": 4,
+      "digest": "121f0ff87aabb208b5d41bd632dc67aa41e485381a21ab58cc80cb3db4e7c9ba"
+    },
+    {
+      "m": 2,
+      "total": 0,
+      "states": 0,
+      "peak": 0,
+      "head": 0,
+      "cycle": 0,
+      "bits": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "m": 3,
+      "total": 0,
+      "states": 0,
+      "peak": 0,
+      "head": 0,
+      "cycle": 0,
+      "bits": 0,
+      "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "m": 4,
+      "total": 8,
+      "states": 866,
+      "peak": 128,
+      "head": 73,
+      "cycle": 30,
+      "bits": 37,
+      "digest": "6dafe523cceb28a7d8dba70598035023600c7e5ccdc2194d2d81b876f60863f9"
+    },
+    {
+      "m": 5,
+      "total": 16,
+      "states": 1914,
+      "peak": 148,
+      "head": 108,
+      "cycle": 58,
+      "bits": 64,
+      "digest": "fc913454579db9fcb36fdb06fb83eed10cfb464ad9a6bb0d3b40e7793f031de6"
+    },
+    {
+      "m": 6,
+      "total": 8,
+      "states": 4366,
+      "peak": 605,
+      "head": 358,
+      "cycle": 316,
+      "bits": 335,
+      "digest": "7df7403f24f4717b0e2f65dbac163a984ae080aed207c4ae22cf084f3aada27c"
+    },
+    {
+      "m": 7,
+      "total": 40,
+      "states": 7569,
+      "peak": 354,
+      "head": 220,
+      "cycle": 178,
+      "bits": 199,
+      "digest": "17e43ee477d00104b6e58558620e50454698ad57866e75954f32a9742c1bee43"
+    },
+    {
+      "m": 8,
+      "total": 32,
+      "states": 15321,
+      "peak": 955,
+      "head": 495,
+      "cycle": 254,
+      "bits": 270,
+      "digest": "9ccc8ae6054f233a3c947bd00bed35ffe60cb04be952fe0bb2513d9627e997e5"
+    },
+    {
+      "m": 9,
+      "total": 68,
+      "states": 50338,
+      "peak": 1138,
+      "head": 692,
+      "cycle": 672,
+      "bits": 746,
+      "digest": "7db62ae6e306031c2687f0489e824f37e16825e552553876a6dfec72ccc1b69c"
+    },
+    {
+      "m": 10,
+      "total": 104,
+      "states": 81287,
+      "peak": 1615,
+      "head": 1169,
+      "cycle": 1028,
+      "bits": 1114,
+      "digest": "04e7ea0ac37087892c52f00f4113ca30e6c0d6f34d6906505f6e50b0425cc1cd"
+    },
+    {
+      "m": 11,
+      "total": 156,
+      "states": 73150,
+      "peak": 1104,
+      "head": 656,
+      "cycle": 584,
+      "bits": 632,
+      "digest": "e6e42bd6fb6f4b3e3ac25631904e5086d5f32b321108bf451c719cc73e6eaca3"
+    },
+    {
+      "m": 12,
+      "total": 168,
+      "states": 259766,
+      "peak": 3276,
+      "head": 2127,
+      "cycle": 1548,
+      "bits": 1690,
+      "digest": "9a832eaa6cabac6c71c73d13c920f884ce7ca218221a93a763cb486648bf906b"
+    },
+    {
+      "m": 13,
+      "total": 228,
+      "states": 184796,
+      "peak": 1905,
+      "head": 1370,
+      "cycle": 868,
+      "bits": 941,
+      "digest": "994466af501d6dd01daf801b386f245c4c79a2e132f8376dc9921a947cd984d6"
+    },
+    {
+      "m": 14,
+      "total": 308,
+      "states": 623067,
+      "peak": 3890,
+      "head": 2284,
+      "cycle": 2262,
+      "bits": 2437,
+      "digest": "6007e54a30c55f98c0ee328af8b11d857df8b4b445812ebe399e87b764878ded"
+    }
+  ],
+  "misses": {
+    "X:(7, -2, 2, 11)": 8,
+    "X:(19, -6, 6, 31)": 3,
+    "X:(28, -9, 4, 45)": 6,
+    "cp35:(7, -2, 2, 11)": 8,
+    "cp35:(19, -6, 6, 31)": 3,
+    "cp35:(28, -9, 4, 45)": 6
+  }
+}

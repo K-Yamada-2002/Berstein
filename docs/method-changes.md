@@ -2082,3 +2082,21 @@ not check a covering strategy for these shorter paths.
   the form test, with $k$ counting vertices. [Conjugate signs](../research/2026-12-29-bridges/signs.md)
   force $k=1$ for quartic endpoints of this type. No example
   with $k>1$ is inferred from the formula.
+
+## 2026-12-29 · Rational contacts at a common determinant
+
+* **Change.** For X and cp35, use one list of fourth-power
+  determinants to approximate every real incident projectivity
+  on a compact set. A conjugated small translation matches the
+  remaining coefficient after the two word extensions have set
+  the point and derivative. Many folds giving the same translation
+  preserve a positive-dimensional set of exact contacts.
+* **Reason and scope.** Testing (H) reduces to a lower limit of
+  rejection rates on a fixed box. For a finite prefix test, Hecke
+  equidistribution and counting the relative matrices give power
+  convergence to the displacing volume fraction even slightly
+  past resolution $m^{-4/3}$. For the infinite graph test,
+  1,137 individual matrices at radii up to $1/10$, $1\le m\le14$,
+  have two free returns each. This finite family leaves (H) and
+  interiority of 4.1 open.
+* [Statements, proofs and integer tests](../research/2026-12-29-rational-contacts/README.md).

@@ -1,0 +1,28 @@
+{"counts": {"hit": 1}, "exceptions": [], "head": 0, "m": 1, "name": "X", "order": 10, "peak": 2, "period": 2, "states": 2, "total": 1}
+{"counts": {"hit": 1}, "exceptions": [], "head": 0, "m": 1, "name": "cp35", "order": 10, "peak": 2, "period": 2, "states": 2, "total": 1}
+{"counts": {}, "exceptions": [], "head": 0, "m": 2, "name": "X", "order": 10, "peak": 0, "period": 0, "states": 0, "total": 0}
+{"counts": {}, "exceptions": [], "head": 0, "m": 2, "name": "cp35", "order": 10, "peak": 0, "period": 0, "states": 0, "total": 0}
+{"counts": {}, "exceptions": [], "head": 0, "m": 3, "name": "X", "order": 10, "peak": 0, "period": 0, "states": 0, "total": 0}
+{"counts": {}, "exceptions": [], "head": 0, "m": 3, "name": "cp35", "order": 10, "peak": 0, "period": 0, "states": 0, "total": 0}
+{"counts": {"hit": 8}, "exceptions": [], "head": 61, "m": 4, "name": "X", "order": 10, "peak": 90, "period": 24, "states": 574, "total": 8}
+{"counts": {"hit": 8}, "exceptions": [], "head": 73, "m": 4, "name": "cp35", "order": 10, "peak": 131, "period": 30, "states": 613, "total": 8}
+{"counts": {"hit": 16}, "exceptions": [], "head": 63, "m": 5, "name": "X", "order": 10, "peak": 94, "period": 18, "states": 887, "total": 16}
+{"counts": {"hit": 16}, "exceptions": [], "head": 66, "m": 5, "name": "cp35", "order": 10, "peak": 97, "period": 18, "states": 914, "total": 16}
+{"counts": {"hit": 8}, "exceptions": [], "head": 411, "m": 6, "name": "X", "order": 10, "peak": 788, "period": 536, "states": 2277, "total": 8}
+{"counts": {"hit": 8}, "exceptions": [], "head": 93, "m": 6, "name": "cp35", "order": 10, "peak": 185, "period": 44, "states": 1260, "total": 8}
+{"counts": {"hit": 40}, "exceptions": [], "head": 125, "m": 7, "name": "X", "order": 10, "peak": 202, "period": 36, "states": 3418, "total": 40}
+{"counts": {"hit": 40}, "exceptions": [], "head": 132, "m": 7, "name": "cp35", "order": 10, "peak": 211, "period": 36, "states": 3647, "total": 40}
+{"counts": {"hit": 32}, "exceptions": [], "head": 147, "m": 8, "name": "X", "order": 10, "peak": 464, "period": 180, "states": 9126, "total": 32}
+{"counts": {"hit": 32}, "exceptions": [], "head": 193, "m": 8, "name": "cp35", "order": 10, "peak": 550, "period": 272, "states": 9821, "total": 32}
+{"counts": {"hit": 68}, "exceptions": [], "head": 374, "m": 9, "name": "X", "order": 10, "peak": 670, "period": 104, "states": 14086, "total": 68}
+{"counts": {"hit": 68}, "exceptions": [], "head": 462, "m": 9, "name": "cp35", "order": 10, "peak": 683, "period": 104, "states": 16832, "total": 68}
+{"counts": {"hit": 104}, "exceptions": [], "head": 703, "m": 10, "name": "X", "order": 10, "peak": 1183, "period": 678, "states": 52411, "total": 104}
+{"counts": {"hit": 104}, "exceptions": [], "head": 695, "m": 10, "name": "cp35", "order": 10, "peak": 992, "period": 404, "states": 49409, "total": 104}
+{"counts": {"hit": 156}, "exceptions": [], "head": 467, "m": 11, "name": "X", "order": 10, "peak": 974, "period": 342, "states": 51237, "total": 156}
+{"counts": {"hit": 156}, "exceptions": [], "head": 595, "m": 11, "name": "cp35", "order": 10, "peak": 955, "period": 342, "states": 62188, "total": 156}
+{"counts": {"hit": 168}, "exceptions": [], "head": 1470, "m": 12, "name": "X", "order": 10, "peak": 2084, "period": 844, "states": 153226, "total": 168}
+{"counts": {"hit": 168}, "exceptions": [], "head": 1598, "m": 12, "name": "cp35", "order": 10, "peak": 2522, "period": 1166, "states": 191586, "total": 168}
+{"counts": {"hit": 228}, "exceptions": [], "head": 1119, "m": 13, "name": "X", "order": 10, "peak": 1573, "period": 170, "states": 64608, "total": 228}
+{"counts": {"hit": 228}, "exceptions": [], "head": 694, "m": 13, "name": "cp35", "order": 10, "peak": 1015, "period": 170, "states": 58417, "total": 228}
+{"counts": {"hit": 308}, "exceptions": [], "head": 1509, "m": 14, "name": "X", "order": 10, "peak": 2910, "period": 1612, "states": 338035, "total": 308}
+{"counts": {"hit": 308}, "exceptions": [], "head": 1852, "m": 14, "name": "cp35", "order": 10, "peak": 2767, "period": 1072, "states": 291807, "total": 308}
