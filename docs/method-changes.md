@@ -2154,3 +2154,18 @@ At 4.1, 4.3 and 31/7 symmetric matrix products give the sharp
 constant for periodic approximation from either side. These
 analytical results do not verify the criterion on all intervals.
 [Proofs, a finite example and replay](../research/2026-12-29-distinct/README.md).
+
+### Shorter active paths and the cost of the fixed connector (2026-12-29)
+
+[Exact hitting-set tests](../research/2026-12-29-short-paths/proof.md)
+give all intermediate optima for runs of length 1 through 7.
+For pairs of bans, [all optimal contexts](../research/2026-12-29-short-paths/README.md)
+fit within a pair of longest words at each length. Two five-step
+bans alone lower the noncentral supremum to about 4.301923,
+but even removing every active edge cannot bring it to 4.3. A
+[second affine induction](../research/2026-12-29-short-paths/bulk.md)
+removes the connectors through the marked center and determines
+the largest height on bi-infinite paths for every run limit. The
+strict loss at lengths congruent to 2 modulo 4 is asymptotically
+quadratic in the marked deficit. These are extrema and spectrum
+points. The changed languages have no interval proof here.
