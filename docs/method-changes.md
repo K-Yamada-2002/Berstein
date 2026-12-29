@@ -1640,3 +1640,27 @@ version remains separate until it is independently replayed.
   the dimension criterion for the conjecture but does not prove
   interiority or a particular spectral gap.
   [Proof and replay](../theory/verified/2026-12-29-cut-free-bounds/README.md).
+
+## 2026-12-29 — Physical support and deeper exact return under four short bans
+
+- **Change:** exploit the identity G=BP+AQ+ABZ for mixed projective
+  coefficients arising from actual continued-fraction prefixes. Enclose
+  allowed past shapes by exact suffix hulls and discard only the
+  parameter regions disjoint from their physical-support tubes.
+  **Why:** an unrestricted mixed-coefficient atom can contain impossible
+  pasts. At the same frozen unclosed donor, depth six and chart, 12 of
+  38 former whole-atom nonreturn instances are completely covered
+  after imposing this necessary physical support; two independent exact
+  clipping checks agree. [Proof and matched data](../research/2026-12-29-physical-support/README.md).
+- **Change:** index legal cylinder hulls by the monotone incidence map
+  Y=(Z−PX)/(Q+GX) before exact target-cell tests, checking closed
+  endpoints. This avoids the vast majority of impossible pairs without
+  limiting legal depth. **Why:** an actual guarded binary-prefix target
+  at 4.288803729481728… has no legal return through total digit length
+  ten into the same donor (3,879,918 exact exhaustive pairs; separate
+  rational index retains 249,372), but has a first legal return of
+  length eleven, 13313/211113.
+  **Scope:** concrete physical example supporting deeper search with
+  a short four-ban language; the donor mask is unclosed, and neither
+  local result proves a contained interval or real spectral gap.
+  [Exact minimum return proof](../research/2026-12-29-first-physical-return/README.md).
