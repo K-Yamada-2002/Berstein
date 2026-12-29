@@ -1909,3 +1909,17 @@ then rule out such short returns at most arithmetic neighbors,
 without ruling out other representations. The accompanying
 [polynomial tests](../research/2026-12-29-efficiency/pressure.md)
 bound $d(4.1)$ between 0.65089408 and 0.65089529.
+
+## Testing the relative height on one pair of cylinders, 29 December 2026
+
+In [this further extension](../research/2026-12-29-window/README.md)
+the starting state and a list of possible extra digits specify
+which instances of an alarm to avoid. For each relevant pair of
+cylinders [subtract the same two references](../research/2026-12-29-window/argument.md)
+from both the required height and its proposed replacements.
+This controls their difference while the past and width ratio
+vary. The [complete supplemental replay](../research/2026-12-29-window/experiments.md#complete-run-at-c2)
+uses the two denominator-13 stems and the original pending list.
+With [the new guard](../research/2026-12-29-window/postwindow.py)
+and the same compactness and padding arguments the shared interval
+now starts at $4.3115523604260483405108\ldots$.
