@@ -1759,3 +1759,23 @@ version remains separate until it is independently replayed.
   [physical return](../research/2026-12-29-physical-return-interval/README.md),
   [angle-height diagnosis](../research/2026-12-29-old-chart-local-diagnostic/README.md).
   No ordinary spectral gap, included interval, or global closure claimed.
+
+- **Change:** replace explicit extremal continued-fraction strings in
+  the finite all-path gap sieve by an exact common ordered dictionary
+  of alternating prefix ranks. Build the suffix automaton with
+  failure links and propagate outward reciprocal envelopes once
+  per rank rather than once per state or full word.
+  **Why:** preserve exactly the finite extremal choices and arithmetic
+  certificates while removing redundant long-string comparisons.
+  **Scope:** byte-identical matched 25-round candidates, roughly
+  12–17× faster than explicit strings; separate UBSAN replay and
+  independent necessary-word checks. Deeper 30-round scans reach
+  over one million viable states, with all 157,297 bans independently
+  checked, but do not resolve any new gap. Replayed the two known
+  positive controls with independent exact cap checks.
+  [Code and receipts](../research/2026-12-29-rank-gap-sieve/README.md).
+  The same sieve also supports exact warm restart: recheck every
+  previous strike at the requested new threshold and retain only
+  strict ones. Reusing a known cap's list gives the next positive
+  control in six further rounds and reconstructs a million-state
+  unfinished search byte-for-byte from its saved word list.
