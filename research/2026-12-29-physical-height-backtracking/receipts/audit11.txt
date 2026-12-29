@@ -1,0 +1,12 @@
+0 2 exact independent corner replay PASS 1 components
+1 2 exact independent corner replay PASS 1 components
+2 1 exact independent corner replay PASS 1 components
+3 1 exact independent corner replay PASS 1 components
+4 1 exact independent corner replay PASS 1 components
+5 1 exact independent corner replay PASS 1 components
+6 1 exact independent corner replay PASS 1 components
+7 1 exact independent corner replay PASS 1 components
+8 1 exact independent corner replay PASS 1 components
+9 4 exact independent corner replay PASS 2 components
+10 4 exact independent corner replay PASS 2 components
+11 4 exact independent corner replay PASS 2 components
