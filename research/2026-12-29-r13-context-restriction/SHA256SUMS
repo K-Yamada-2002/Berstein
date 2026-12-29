@@ -1,0 +1,14 @@
+d062093f692bbfdaf89dbf8ca78794b79b94a82fe43c43023c716a15e1779a6a  ./.gitattributes
+f01176799d9d0cbf8d3486b5c0d8806e23e27e7d9dc0bb5ddf37878f4b19ea9c  ./README.md
+bb380bb671305fe6e31e0f6e7c857e9a342ecdd95acf03d04938f46c18281053  ./lowerB-exact-cap-root.json
+3b353d784164502955b3e00e243dc55346d24a2991165a722d8b00dc4133531e  ./r13-B-root-audit.json
+e63a79a1033f8f000501c5afc9a335753e0bfa0cf7237102d26ce64c3f0bb042  ./r13-B-round1-root-audit.json
+428d0217ec43e6a96d6a71ac4d1f854b00364adda012b631ddbfc1431f42f464  ./r13-B-round1-root-audit.log
+80ae23711bafd6a2b65ffe47aa5d9c38ac69313e450b152c4b2c9b2acf004199  ./r13-B-round2-root-audit.json
+2595d3a4ada6941291ea0e491c542c61f1b98a1743e69af61f78998fc051a1d8  ./r13-B-round2-root-audit.log
+d29c542c846840b6daf511de0867d00362bef687e24a5fff309399ec2a9674e4  ./r13-hull-loss-root.json
+43533467d391a78662ec3d050d90aabad184e2ced5305a467b129d0d79ce5365  ./r13-literal-A.json
+bebb5c5dee4a1f8cd88fcfaf2d328867316402d3857db2245b213a88bb5284ab  ./r13-literal-B.json
+eb2e4bfb2e0e49bcd187ceffc0548ededb8a77b4e88e7b94140ce3bd1f85c7d7  ./source-and-receipts.tar.zst.part-00
+253237cd16675874c350e28bc0ed4d7538f4934fa6399ebea2f1ac06bcbb3bc5  ./source-and-receipts.tar.zst.part-01
+132583b6bd6c88a91b3e7d8c39a99815dce7b3229d7a3da53d439e44a136a0fb  ./source-and-receipts.tar.zst.part-02

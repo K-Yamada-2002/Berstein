@@ -15,7 +15,8 @@ are not assertions of literature priority.
 | --- | --- |
 | [Rational heights and equality fibers](verified/rational-fibers.md) | Rational CF sums, finite-state algorithms, quadratic witnesses, strict generators, dimensions and proximity of exact spectral witness fibers. |
 | [Height sublevels and symbolic dynamics](verified/height-sublevels.md) | Multiplicity of Perron heights, nonsofic sublevels, finite-memory sandwiches, periodic approximations, return bounds, all-path gap semidecision, endpoint fibers and finite-marker periodicity. |
-| [Local structure and interval criteria](verified/local-structure.md) | Quantitative neighborhoods, conditional stable-band transfer, finite-defect return criteria, projective interpolation, exact endpoints and uniform dimension-increment bounds. |
+| [Local structure and interval criteria](verified/local-structure.md) | Quantitative neighborhoods, conditional stable-band transfer, finite-defect return criteria, projective interpolation, exact endpoints, uniform dimension-increment bounds, absolute continuity and derivative criteria, and derived-set obstructions. |
+| [Global scattered Markov values and perfect kernel](verified/2026-12-29-global-scattered/README.md) | Real biquadratic restrictions, finite Cantor–Bendixson rank, and through-cycle-tail obstruction for hypothetical scattered accumulation values. Does not prove M′=M″. |
 
 These pages distinguish:
 

@@ -161,3 +161,12 @@ deeper candidate words at the same threshold and running zero
 further rounds reconstructs the entire previous million-state
 result byte-for-byte in 20.228 seconds; this is a useful
 checkpoint validation, not a newly verified gap.
+
+An additional exact binary-search shortening trial (binary_sieve.cpp)
+uses nested-prefix monotonicity to find the first successful
+balanced prefix length and shrink each arm by binary search,
+instead of testing lengths one by one. The outputs matched all
+five previous controls and candidates byte-for-byte. It was slower
+in the three hard matched workloads (7.817, 7.073, 4.481 seconds
+versus 3.987, 6.101, 3.112), so this variant is archived as a
+negative performance test and is not the default.

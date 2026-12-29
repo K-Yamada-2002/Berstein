@@ -456,3 +456,10 @@ These are regions with the two local derived-set identities, not
 regions of spectral interval inclusion. The ablation shows that
 period length 42 was a limiting factor for a specific missed band;
 long periods up to 76 resolve it by the same mechanism.
+
+[Sharper 4.1 arm pressure bracket](../../research/2026-12-29-410-pressure/README.md)
+— from two independent residual calculations on the exact inner
+and necessary sublevel languages:
+0.65089408 < d(4.1) < 0.65089529, which in the common tangent theorem
+gives 1.0572943152062 < P < 1.05729673520621. This is not interval
+inclusion or exclusion of gaps near 4.1.
