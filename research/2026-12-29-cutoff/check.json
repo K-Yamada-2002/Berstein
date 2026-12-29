@@ -1,0 +1,82 @@
+[
+  {
+    "Q": 1,
+    "fractions": 2,
+    "tested": 5141,
+    "passed": 1455,
+    "rectangle_tests": 106,
+    "accepted_tests": 61,
+    "seen": 2,
+    "longest_run": 53
+  },
+  {
+    "Q": 2,
+    "fractions": 3,
+    "tested": 5141,
+    "passed": 885,
+    "rectangle_tests": 318,
+    "accepted_tests": 70,
+    "seen": 3,
+    "longest_run": 42
+  },
+  {
+    "Q": 3,
+    "fractions": 5,
+    "tested": 5141,
+    "passed": 514,
+    "rectangle_tests": 1060,
+    "accepted_tests": 86,
+    "seen": 7,
+    "longest_run": 17
+  },
+  {
+    "Q": 5,
+    "fractions": 11,
+    "tested": 5141,
+    "passed": 228,
+    "rectangle_tests": 3054,
+    "accepted_tests": 102,
+    "seen": 21,
+    "longest_run": 8
+  },
+  {
+    "Q": 8,
+    "fractions": 23,
+    "tested": 5141,
+    "passed": 146,
+    "rectangle_tests": 9792,
+    "accepted_tests": 131,
+    "seen": 56,
+    "longest_run": 4
+  },
+  {
+    "Q": 13,
+    "fractions": 59,
+    "tested": 5141,
+    "passed": 115,
+    "rectangle_tests": 32606,
+    "accepted_tests": 177,
+    "seen": 161,
+    "longest_run": 2
+  },
+  {
+    "Q": 21,
+    "fractions": 141,
+    "tested": 5141,
+    "passed": 44,
+    "rectangle_tests": 97500,
+    "accepted_tests": 229,
+    "seen": 229,
+    "longest_run": 1
+  },
+  {
+    "Q": 34,
+    "fractions": 361,
+    "tested": 5141,
+    "passed": 38,
+    "rectangle_tests": 362454,
+    "accepted_tests": 311,
+    "seen": 311,
+    "longest_run": 1
+  }
+]

@@ -2034,3 +2034,25 @@ not check a covering strategy for these shorter paths.
   also excludes algebraic irrational directions at that scale.
   This distinguishes a limitation of a proposed iteration
   from nonmembership in either spectrum.
+
+## 2026-12-29 — Convergence of finite denominator tests
+
+* [Active equalities](../research/2026-12-29-cutoff/ties.md)
+  characterize finite one-sided exclusions in terms of periodic
+  witnesses and the parity of ties. The
+  [left half of a gap](../research/2026-12-29-cutoff/left.md)
+  has either eventual agreement or sharp inverse-square error.
+  The [upper half](../research/2026-12-29-cutoff/right.md)
+  admits an estimate faster than any inverse power of the
+  logarithm by local prediction and coding the cuts that cannot
+  be continued. For a [fixed arm](../research/2026-12-29-cutoff/fixed.md),
+  delay a departure from the limiting period before separating
+  two paths to recover the inverse-square alternative.
+* [Crossings into the principal component](../research/2026-12-29-cutoff/branches.md)
+  give the exact local accumulation set off variation on the
+  classified ranges. Combined with
+  [one interval per Farey rectangle](../research/2026-12-29-cutoff/farey.md),
+  this gives [matching bounds](../research/2026-12-29-cutoff/counts.md)
+  on the number and total length of surviving intervals.
+  The cutoff estimates depend on the gap or the neighborhood.
+  No specific finite order proves coverage at infinite order.
