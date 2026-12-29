@@ -1831,3 +1831,19 @@ small exceptional covers, with a sharp low moment for each
 witness. These are analytic results with finite graph inputs.
 Uniform inclusion throughout either neighborhood still requires
 a further argument.
+
+## Square denominators near three marks, 29 December 2026
+
+In a [constant-difference block](../research/2026-12-29-transpose/fold.md)
+choose a short middle word making the symmetric part of the
+residual matrix have rank one. This expresses the displacement
+as a constant divided by an integer square. [All seams and
+exits](../research/2026-12-29-transpose/guards.md) were checked
+at $41/10,43/10,31/7$. [Renewal and a multiplicity estimate](../research/2026-12-29-transpose/count.md)
+supply many nearby rational marks with optimal denominator order.
+For the third graph the common-denominator classes retain enough
+branches for a fixed positive dimension bound. The [transpose
+version](../research/2026-12-29-transpose/multipliers.md) gives
+bounds for simultaneous Lagrange constants at fourth-power
+multipliers. The [checks](../research/2026-12-29-transpose/experiments.md)
+do not establish coverage between the rational marks.
