@@ -2244,3 +2244,19 @@ without the old connectors changes six minima and exchanges the
 fourth and fifth eight-digit prohibitions. These pasts are used
 only for height bounds. They provide no right to replace fixed
 digits or to reuse a cover with incompatible initial data.
+
+### 29 December 2026 • Two high positions at the ends of a palindrome
+
+For a stationary subgraph, a gap of the height at one position
+can underestimate the gap of both spectra on both sides.
+[Four restricted gaps](../research/2026-12-29-passive/README.md)
+are obtained by classifying every high mark in the entire live
+graph, including vertices outside the main component. In two
+cases a forced palindrome connects two positions. A lower bound
+on just one external tail, monotonicity and the Lipschitz bound
+on the intervening map give a bound for the larger height.
+Equal external tails realize it. The [join check](../research/2026-12-29-passive/right.py)
+also constructs the Lagrange endpoints. Finite high periodic
+witnesses bound the length of *any* single extra prohibition
+sufficient at the cut. These gaps are limited to the indicated
+path spaces.
