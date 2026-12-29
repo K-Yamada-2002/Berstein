@@ -1847,3 +1847,17 @@ version](../research/2026-12-29-transpose/multipliers.md) gives
 bounds for simultaneous Lagrange constants at fourth-power
 multipliers. The [checks](../research/2026-12-29-transpose/experiments.md)
 do not establish coverage between the rational marks.
+
+## Counting rational marks by nonsingular forms, 29 December 2026
+
+For the [11,508 reduced rationals](../research/2026-12-29-heights/README.md)
+through denominator 300, use two signed joins with positive
+discriminant. The [checked stems and ordinary seams](../research/2026-12-29-heights/experiments.md)
+use 21 alternative witnesses. Factoring the form reduces the
+scale count to a two-argument renewal estimate, and primitive
+solutions in a congruence class have [separated directions](../research/2026-12-29-heights/separation.md).
+At 4.1 and 4.3 the empty middle gives
+[absolute cross determinant one](../research/2026-12-29-heights/windows.md#farey-neighbors-at-41-and-43)
+while preserving the full return exponent. This counts distinct
+strict rational maxima. The power estimate is asymptotic and
+does not settle all nearby real heights.
