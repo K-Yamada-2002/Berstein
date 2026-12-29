@@ -1910,3 +1910,29 @@ version remains separate until it is independently replayed.
   populations are solver scans, not proof of H. Consequently
   a universal contact radius, if it exists, is <4/27; no positive
   radius or 4.1 interior established. [Independent audit and extension](../research/2026-12-29-rational-contact-audit/AUDIT.md).
+
+- **Change:** localize the potentially firing contextual suffix and
+  subtract the same parameter-dependent reference from target and
+  replacement candidate.
+  **Why:** subtraction before outward/inner enclosure reduces dependency
+  loss between the shared height origins; it is a common translation,
+  not a hypothesis that the center exists as a tail.
+  **Scope:** 29 contextual conditions, all 18,028 supplement obligations
+  freshly replayed in both exact normal and cross/UBSAN modes with all
+  ordered deferrals agreeing. Prior independently verified legacy
+  complement and rank pins unchanged. Independent literal/monitor guard,
+  entry, centered arithmetic and nonnested compactness review. New
+  inward verified endpoint 4.311552360426048341 in both spectra, not Lean formalized.
+  [Source](../research/2026-12-29-window/README.md) ·
+  [Independent replay](../research/2026-12-29-window/independent-2026-12-29/README.md).
+
+- **Change:** reduce boundary avoidance to a finite elimination along a
+  single run of digit 2, allowing either other arm to advance under
+  the same budget; bound the uniform centered interval by exact seed
+  checks and periodic weight/shape identities.
+  **Scope:** for the independently completed Window cover, a run of 21
+  consecutive 2s sufficiently far along either arm guarantees stable
+  projection interior; uniform radius 10^-33 min coefficient magnitude
+  at the all-2 fixed point, and dimension drop for unstable contacts.
+  Other languages require their own full cover. No 4.1/CP35 conclusion.
+  [Source and independent replay](../research/2026-12-29-twos/README.md).
