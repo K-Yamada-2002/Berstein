@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/tmp/boundary-review29-audit/independent_marked.py", line 316, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/tmp/boundary-review29-audit/independent_marked.py", line 294, in main
+    t=chart(q,marked=True); raw_vertices,raw_edges=audit_chart(t,q);core=topo_core(t)
+                                                   ^^^^^^^^^^^^^^^^
+  File "/tmp/boundary-review29-audit/independent_marked.py", line 70, in audit_chart
+    assert bounds==t.bounds
+                   ^^^^^^^^
+AttributeError: 'Chart' object has no attribute 'bounds'
+
+real	0m0.746s
+user	0m0.703s
+sys	0m0.046s

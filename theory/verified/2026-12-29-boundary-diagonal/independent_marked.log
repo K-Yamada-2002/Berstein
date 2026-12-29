@@ -1,0 +1,92 @@
+{
+  "41/10": {
+    "binary": 387,
+    "cap": "10247663/2500000",
+    "classes": 145,
+    "core": 144,
+    "depth": 1,
+    "edges": 199,
+    "entries": 202,
+    "exceptional": 4,
+    "period": 1,
+    "pressure": [
+      {
+        "degree": 12,
+        "edges": 199,
+        "iterations": 220,
+        "min_positive_numerator": "80437061158960580303996877375262521697",
+        "min_residual_numerator": "634315225819274732330768374508307323483077030341778738202040420",
+        "scale": "1237940039285380274899124224",
+        "states": 144,
+        "test": "lower",
+        "tested": "6/25",
+        "unit": "1000000000000",
+        "witness_sha256": "4ca8c6c1c9c0d5aba9a9c19c63aaa002b413709941fc40f525af901490bc3b2a"
+      },
+      {
+        "degree": 12,
+        "edges": 199,
+        "iterations": 220,
+        "min_positive_numerator": "17593588800183744393421049163427717642",
+        "min_residual_numerator": "168705828891700161079125151632285565829548393269783769971366970",
+        "scale": "1237940039285380274899124224",
+        "states": 144,
+        "test": "upper",
+        "tested": "1/4",
+        "unit": "1000000000000",
+        "witness_sha256": "451e62462bcf4fff705b5cd0fea80b9d8d96e3cfaae951bd98f82ad17391a764"
+      }
+    ],
+    "projected_vertices": 7135,
+    "raw_edges": 1392,
+    "raw_vertices": 1210,
+    "rejected": 4,
+    "subsets": 919,
+    "threes": 823
+  },
+  "43/10": {
+    "binary": 1459,
+    "cap": "42999/10000",
+    "classes": 436,
+    "core": 434,
+    "depth": 2,
+    "edges": 675,
+    "entries": 38,
+    "exceptional": 4,
+    "period": 1,
+    "pressure": [
+      {
+        "degree": 12,
+        "edges": 675,
+        "iterations": 220,
+        "min_positive_numerator": "154010925579554371249222435542092794647",
+        "min_residual_numerator": "1876044619989222995858017103359957950331336242159820030702665395",
+        "scale": "1237940039285380274899124224",
+        "states": 434,
+        "test": "lower",
+        "tested": "31/100",
+        "unit": "1000000000000",
+        "witness_sha256": "d8c131710251f9e6bcab9f29a4654c8ae55ee3e41a82aa6894f93d1046d5b73b"
+      },
+      {
+        "degree": 12,
+        "edges": 675,
+        "iterations": 220,
+        "min_positive_numerator": "31858131345701557153986948697201907298",
+        "min_residual_numerator": "176283291231266629703666961688929868073803203189875649845859714",
+        "scale": "1237940039285380274899124224",
+        "states": 434,
+        "test": "upper",
+        "tested": "8/25",
+        "unit": "1000000000000",
+        "witness_sha256": "783c0ee6921e0860a06c7e5bf2366bd1d1ade6cec5c97465ccbda73a7deb900f"
+      }
+    ],
+    "projected_vertices": 10338,
+    "raw_edges": 6494,
+    "raw_vertices": 5162,
+    "rejected": 14,
+    "subsets": 2426,
+    "threes": 1739
+  }
+}

@@ -418,3 +418,19 @@ representation with two eventually periodic CF arms; if it is in L
 it admits a periodic realization. Moreover every point of M outside K
 has finite Cantor–Bendixson rank: M^(omega)=K. This requires no finite
 period cutoff and does not prove M'=M''. No novelty claim is made.
+
+## Boundary fibers and near-identity projective returns
+
+[Independent analytical and numerical audits](2026-12-29-boundary-diagonal/README.md).
+The stable-band transfer hypothesis H is equivalent to a self-contact
+neighborhood of identity and a uniform dimension drop in contact
+tubes for displacing maps. H itself is still unresolved. In the
+three-ban language a simultaneous exact cut bounds removable height
+fibers in Assouad dimension by .2199999. This gives sharp local
+central-height mobility around the marked fibers at 4.1 and 4.3,
+subject to a larger remote height ceiling. The common-prefix renewal
+law gives restricted mixed families with ordinary dimension 2δ<1
+but quasi-Assouad dimension 1. A separate scalar-renewal quadratic
+return construction yields many approximate pairs at a power-improved
+scale, with growing rescaled coefficient distance; it is not a stable
+intersection proof. No new classical interval or gap.

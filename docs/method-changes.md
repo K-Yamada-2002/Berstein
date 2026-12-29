@@ -1708,3 +1708,17 @@ version remains separate until it is independently replayed.
   It does not prove M'=M''. Purely analytical proof using Moreira's
   L'=L''; preliminary literature check, no novelty claim.
   [Proof](../theory/verified/2026-12-29-global-scattered/README.md).
+
+- **Change:** exact simultaneous cut constraints in physical bilinear
+  coordinates and Ahlfors-regular contact-tube comparison; common-prefix
+  renewal via one-coordinate transfer, plus symmetric quadratic CF
+  contacts with scalar narrow-window normalization.
+  **Why:** measure, local central mobility, and power-scale near-density
+  are not stable intersection. Distinguish the obstruction to H
+  (uniform unstable contact exponent drop) from ordinary Hausdorff
+  dimension and apparent numerical coverage.
+  **Scope:** three-ban boundary fiber Assouad bound .2199999, two complete
+  marked chart audits, near-diagonal law, and approximate return
+  theorem. Two exact clipping implementations agree on 366,347 cases;
+  independent graph and pressure checks. [Proofs and replay](../theory/verified/2026-12-29-boundary-diagonal/README.md).
+  H and ordinary spectral intervals at those marks remain open.

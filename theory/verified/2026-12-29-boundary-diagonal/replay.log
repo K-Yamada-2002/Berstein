@@ -1,0 +1,19 @@
+All projective rows, ordinary entries, uniform insertions and exclusions passed.
+All four negative controls rejected. Run planes.py for independent clipping.
+rows 2400 steps 21046 fragments after cuts 770512 peak 99
+{
+  "bound": 999990903961,
+  "cases": 366347,
+  "cuts": 41506,
+  "depth": 53,
+  "digits": 3,
+  "forks": 3899,
+  "leaves": 12,
+  "max_cases": 23739,
+  "singleton": 964335757490
+}
+6 sqrt(1495)/53 8 2
+
+real	17m47.757s
+user	15m58.207s
+sys	0m28.115s

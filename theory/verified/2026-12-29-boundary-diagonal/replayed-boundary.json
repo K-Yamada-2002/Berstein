@@ -1,0 +1,18 @@
+{
+  "bound": 999990903961,
+  "cases": 366347,
+  "chart": "73d7efaa60dcca76590b39e44d7dd9d126215d2954d895048da5b7527871fd99",
+  "cuts": 41506,
+  "depth": 53,
+  "digits": 3,
+  "exponent": [
+    11,
+    50
+  ],
+  "forks": 3899,
+  "leaves": 12,
+  "masks": "65859ebd9f5026d42a6012d9205adc6bb2f7d7565fad91f3b3cc7c02225719d0",
+  "max_cases": 23739,
+  "singleton": 964335757490,
+  "units": 1000000000000
+}
