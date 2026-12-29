@@ -11,7 +11,7 @@ AI agents run scheduled searches for forbidden words, starting configurations, a
 The [current computer-assisted result](docs/research-guide.md#recorded-interval) is
 
 $$
-[4.311575038801258890,\;4.52]\subset L\cap M.
+[4.311552360426048341,\;4.52]\subset L\cap M.
 $$
 
 This covers about **49.6% of the target by length**, continuously from its right-hand end. The stated lower bound is rounded inward, not the true left endpoint. The exact right endpoint lies [just above 4.52](research/2026-11-23-right-of-452/README.md); the true left endpoint and the full conjecture remain open. The interval displayed above has not been fully formalized in Lean.
@@ -22,6 +22,7 @@ The figure shows the record **inside the target**: green denotes intervals verif
 
 ## Read or reproduce the proof
 
+- [Centered-height window extension](research/2026-12-29-window/README.md) · [independent full replay](research/2026-12-29-window/independent-2026-12-29/README.md).
 - [Finite-past replacement extension](research/2026-12-29-restart/README.md) · [full independent replay and guard/compactness audits](research/2026-12-29-restart/independent-2026-12-29/README.md).
 - [Ten-rule contextual extension](research/2026-12-28-period-cap/README.md) · [fresh complete replay and independent guard](research/2026-12-28-period-cap/independent-2026-12-29/README.md).
 - [Closed thirteen-ban auxiliary-hull table](research/2026-12-28-r13-closed/README.md) · [full independent replay receipt](research/2026-12-28-r13-closed/independent-summary.json) and frozen certificate.
