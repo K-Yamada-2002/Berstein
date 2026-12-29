@@ -1,0 +1,16 @@
+{"m": 3, "k": 6, "counts": {"hit": 8}, "cost": 100, "peak": 26, "exceptions": [], "complete": true, "total": 8, "tested": 8}
+{"m": 4, "k": 6, "counts": {"hit": 8}, "cost": 270, "peak": 92, "exceptions": [], "complete": true, "total": 8, "tested": 8}
+{"m": 5, "k": 6, "counts": {"hit": 40}, "cost": 1090, "peak": 107, "exceptions": [], "complete": true, "total": 40, "tested": 40}
+{"m": 6, "k": 6, "counts": {"hit": 68}, "cost": 7976, "peak": 581, "exceptions": [], "complete": true, "total": 68, "tested": 68}
+{"m": 7, "k": 6, "counts": {"hit": 96}, "cost": 4863, "peak": 211, "exceptions": [], "complete": true, "total": 96, "tested": 96}
+{"m": 8, "k": 6, "counts": {"hit": 112}, "cost": 16164, "peak": 628, "exceptions": [], "complete": true, "total": 112, "tested": 112}
+{"m": 9, "k": 6, "counts": {"hit": 172}, "cost": 23008, "peak": 592, "exceptions": [], "complete": true, "total": 172, "tested": 172}
+{"m": 10, "k": 6, "counts": {"hit": 404}, "cost": 98471, "peak": 1558, "exceptions": [], "complete": true, "total": 404, "tested": 404}
+{"m": 11, "k": 6, "counts": {"hit": 432}, "cost": 77983, "peak": 1190, "exceptions": [], "complete": true, "total": 432, "tested": 432}
+{"m": 12, "k": 6, "counts": {"hit": 950}, "cost": 493277, "peak": 2522, "exceptions": [], "complete": true, "total": 950, "tested": 950}
+{"m": 13, "k": 6, "counts": {"hit": 824}, "cost": 124512, "peak": 1105, "exceptions": [], "complete": true, "total": 824, "tested": 824}
+{"m": 14, "k": 6, "counts": {"hit": 1424}, "cost": 791956, "peak": 3418, "exceptions": [], "complete": true, "total": 1424, "tested": 1424}
+{"m": 15, "k": 6, "counts": {"hit": 1720}, "cost": 911583, "peak": 3353, "exceptions": [], "complete": true, "total": 1720, "tested": 1720}
+{"m": 16, "k": 6, "counts": {"hit": 1972}, "cost": 1516491, "peak": 4372, "exceptions": [], "complete": true, "total": 1972, "tested": 1972}
+{"m": 17, "k": 6, "counts": {"hit": 1980}, "cost": 552375, "peak": 2427, "exceptions": [], "complete": true, "total": 1980, "tested": 1980}
+{"m": 18, "k": 6, "counts": {"hit": 3390, "miss": 2}, "cost": 3614450, "peak": 6141, "exceptions": [{"h": [320, 48, -47, 321], "status": "miss", "states": 47, "radius": "4/27", "multiplicity": 2}], "complete": false, "total": 4676, "tested": 3392}

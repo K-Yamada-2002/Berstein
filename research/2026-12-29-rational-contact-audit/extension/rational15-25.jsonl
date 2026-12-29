@@ -1,0 +1,11 @@
+{"m": 15, "k": 10, "counts": {"hit": 368}, "cost": 185462, "peak": 3056, "exceptions": [], "complete": true, "total": 368, "tested": 368}
+{"m": 16, "k": 10, "counts": {"hit": 460}, "cost": 307147, "peak": 3689, "exceptions": [], "complete": true, "total": 460, "tested": 460}
+{"m": 17, "k": 10, "counts": {"hit": 544}, "cost": 166991, "peak": 2427, "exceptions": [], "complete": true, "total": 544, "tested": 544}
+{"m": 18, "k": 10, "counts": {"hit": 1016}, "cost": 1054595, "peak": 5703, "exceptions": [], "complete": true, "total": 1016, "tested": 1016}
+{"m": 19, "k": 10, "counts": {"hit": 816}, "cost": 339313, "peak": 3178, "exceptions": [], "complete": true, "total": 816, "tested": 816}
+{"m": 20, "k": 10, "counts": {"hit": 1416}, "cost": 1587194, "peak": 5634, "exceptions": [], "complete": true, "total": 1416, "tested": 1416}
+{"m": 21, "k": 10, "counts": {"hit": 1492}, "cost": 1352173, "peak": 6402, "exceptions": [], "complete": true, "total": 1492, "tested": 1492}
+{"m": 22, "k": 10, "counts": {"hit": 1636}, "cost": 2021869, "peak": 8039, "exceptions": [], "complete": true, "total": 1636, "tested": 1636}
+{"m": 23, "k": 10, "counts": {"hit": 1716}, "cost": 1682709, "peak": 6048, "exceptions": [], "complete": true, "total": 1716, "tested": 1716}
+{"m": 24, "k": 10, "counts": {"hit": 3208}, "cost": 6224308, "peak": 10319, "exceptions": [], "complete": true, "total": 3208, "tested": 3208}
+{"m": 25, "k": 10, "counts": {"hit": 2328}, "cost": 3031777, "peak": 9723, "exceptions": [], "complete": true, "total": 2328, "tested": 2328}

@@ -1,0 +1,11 @@
+{"m": 15, "k": 10, "total": 368, "counts": {"hit": 368}, "states": 185462, "peak": 3056, "witness_sha256": "ef254ab82ac2ca545f357e5fbc649d5cf82a959f6cc87a7b66d059cb08dcccf5"}
+{"m": 16, "k": 10, "total": 460, "counts": {"hit": 460}, "states": 307147, "peak": 3689, "witness_sha256": "2bbbea54471dc0ffa0060011a465b5ed594ab7ec439bee20158334c5939c2d2a"}
+{"m": 17, "k": 10, "total": 544, "counts": {"hit": 544}, "states": 166991, "peak": 2427, "witness_sha256": "f4015e8c254378c95e01a8f730a1b32da9cf478d5991fcf6f99db5389b1d6303"}
+{"m": 18, "k": 10, "total": 1016, "counts": {"hit": 1016}, "states": 1054595, "peak": 5703, "witness_sha256": "e9b669c9e13035b8aab1008f5b6085b5babb93ba28814ea4dfe4925adb19a88b"}
+{"m": 19, "k": 10, "total": 816, "counts": {"hit": 816}, "states": 339313, "peak": 3178, "witness_sha256": "4343eae1249d8a0ede4bb05818deaa21270928e606d398b9b32b96ab3f72c24c"}
+{"m": 20, "k": 10, "total": 1416, "counts": {"hit": 1416}, "states": 1587194, "peak": 5634, "witness_sha256": "aeb32cd166478a7608ca2e8434919925d87982e5c32af8eff5b3cc6c69bf0d8c"}
+{"m": 21, "k": 10, "total": 1492, "counts": {"hit": 1492}, "states": 1352173, "peak": 6402, "witness_sha256": "fd1e52dcaa41fe3ce222552228da95e738e9756ce91bb873c0f4dedf8bdf7177"}
+{"m": 22, "k": 10, "total": 1636, "counts": {"hit": 1636}, "states": 2021869, "peak": 8039, "witness_sha256": "b90ad9c48b66e3b8064c29123371097765305b7d07038cae6b3b282b531a4864"}
+{"m": 23, "k": 10, "total": 1716, "counts": {"hit": 1716}, "states": 1682709, "peak": 6048, "witness_sha256": "1f4cc29139eb86b998f300793dfd56bf0cd4b5072d5a7412fbdec466470a892f"}
+{"m": 24, "k": 10, "total": 3208, "counts": {"hit": 3208}, "states": 6224308, "peak": 10319, "witness_sha256": "e5d3c70f2d1e664273bff74e66c8618a209543537350579e0bb23254c148e37c"}
+{"m": 25, "k": 10, "total": 2328, "counts": {"hit": 2328}, "states": 3031777, "peak": 9723, "witness_sha256": "fe0883a67e7dc1fbf33fe02302253503a9c4a4a8d99d67de7ddc5566e6942897"}

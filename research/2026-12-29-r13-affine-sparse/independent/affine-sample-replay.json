@@ -1,0 +1,7 @@
+{
+  "sample_rows": 1300,
+  "exact_atomic_checks": 451865,
+  "retained_atoms": 185395,
+  "source_rows": 2251,
+  "status": "all matched"
+}

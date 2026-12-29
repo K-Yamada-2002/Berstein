@@ -1,0 +1,52 @@
+{
+  "positive": {
+    "counts": {
+      "1": 1,
+      "4": 8,
+      "5": 16,
+      "6": 8,
+      "7": 40,
+      "8": 32,
+      "9": 68,
+      "10": 104,
+      "11": 156,
+      "12": 168,
+      "13": 228,
+      "14": 308
+    },
+    "total": 1137,
+    "max_dimension_bits": 2437
+  },
+  "negative": {
+    "('X', (7, -2, 2, 11))": {
+      "vertices": 205,
+      "edges": 267,
+      "acyclic": true
+    },
+    "('X', (19, -6, 6, 31))": {
+      "vertices": 3,
+      "edges": 2,
+      "acyclic": true
+    },
+    "('X', (28, -9, 4, 45))": {
+      "vertices": 32,
+      "edges": 44,
+      "acyclic": true
+    },
+    "('cp35', (7, -2, 2, 11))": {
+      "vertices": 205,
+      "edges": 267,
+      "acyclic": true
+    },
+    "('cp35', (19, -6, 6, 31))": {
+      "vertices": 3,
+      "edges": 2,
+      "acyclic": true
+    },
+    "('cp35', (28, -9, 4, 45))": {
+      "vertices": 32,
+      "edges": 44,
+      "acyclic": true
+    }
+  }
+}
