@@ -1,0 +1,12 @@
+{
+  "branch_weight_inequalities": 4,
+  "circular_cut_checks": 94068,
+  "circular_reconstructions": 3348,
+  "cycle_logdet_coefficients": 4,
+  "double_distinguished_checks": 18,
+  "nonlocal_failure_words": 432,
+  "open_cut_checks": 48729,
+  "open_reconstructions": 3360,
+  "single_distinguished_checks": 16,
+  "words": 3360
+}
