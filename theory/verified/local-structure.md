@@ -381,3 +381,14 @@ existence of such a returning region is not proved.
   Total length of plateaus in each shell r/2≤|t−q|≤r is
   O(r^(1+pξ)) for some ξ>0. No exclusion of arbitrarily thin
   plateaus, no new interior interval, and no Lean formalization.
+
+## Cut-free exceptional dimensions (2026-12-29)
+
+[Propagated cut-free brackets](2026-12-29-cut-free-bounds/README.md)
+— computer-assisted proof with a separate dyadic verifier and pressure
+bound. On J=[4.1,4.52] outside S, the maximal possible packing dimension
+of a Lagrange level-set G(t) is uniformly <1/25; the exceptional
+value sets (L\S)∩J and (M\S)∩J have packing dimensions <.08 and
+<.714 respectively. Consequently Berstein's conjecture is equivalent
+to dim_H G(t)≥1/25 for every t∈J (also with packing dimension).
+This is an improved criterion, not a resolution of the conjecture.
