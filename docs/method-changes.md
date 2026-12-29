@@ -1875,3 +1875,21 @@ the two marked graphs outside a power-saving exceptional cover.
 The [finite checks](../research/2026-12-29-returns/README.md)
 verify the reversal data for four backgrounds. The transfer
 hypothesis remains open.
+
+## Replacing finite pasts in the interval proof, 29 December 2026
+
+For the [restricted eleven rules](../research/2026-12-29-restart/README.md),
+revisit a free parent using only previously certified responses,
+then allow changes of a bounded suffix of either arm. Rechecking
+the histories across the new cut, increasing the sum of two path
+weights and controlling the width ratio replaces the nested
+cylinder argument by [compactness](../research/2026-12-29-restart/argument.md).
+The method depends on both initial denominators being 13. From
+that entrance it covers the [remaining tests](../research/2026-12-29-restart/verification.json)
+and lowers the common interval endpoint to
+$4.3115750388012588892947\ldots$. All guards, the root band and
+the padding argument are part of the inclusion. The full
+eleven-rule restrictions and transfer to arbitrary entrances
+remain open. The [experiments](../research/2026-12-29-restart/experiments.md)
+include a failed cross-check and the separate second-visit
+verification that resolved it.
