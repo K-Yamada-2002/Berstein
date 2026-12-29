@@ -1960,3 +1960,24 @@ extensions at the first different edge. This classifies all
 optimizers through the saturation budget of six. Two short
 paths already imply all eleven original rules. The results do
 not check a covering strategy for these shorter paths.
+
+## 2026-12-29 — Interior from one long run in either arm
+
+* The [window proof](../research/2026-12-29-window/README.md) used
+  a fixed central entrance. For its 133 accessible states, the
+  [new start argument](../research/2026-12-29-twos/argument.md)
+  applies the table deep in arbitrary pairs of legal prefixes.
+  Large total weight and bounded relative widths ensure that all
+  finite rewrites stay far from the original entrance. Initial
+  shapes and nonzero signed coefficient ratios are free.
+* A [finite elimination](../research/2026-12-29-twos/track.cpp)
+  tests the possible heights of the other arm at consecutive
+  digit boundaries. Advancing only that arm reuses a necessary
+  condition within the same budget. The [integer replay](../research/2026-12-29-twos/verification.json)
+  suffices for a single run of 21 twos far enough down one arm.
+  Its two other tests require separate covers for their languages.
+* The [quantitative version](../research/2026-12-29-twos/radius.md)
+  supplies an explicit interval about the two fixed tails and
+  a uniform dimension loss for the union of the arms of unstable
+  projective contacts. This does not lower the noncentral cap
+  or establish the transfer hypothesis in cp35.
