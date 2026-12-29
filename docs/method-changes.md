@@ -2214,3 +2214,18 @@ for finite presentations](../research/2026-12-29-loss/states.md)
 allows nondeterministic graphs. These are estimates on background
 languages. They do not test central coverage or restrict the
 number of rows of a verifier.
+
+### 29 December 2026 • Exact finite-length optimization at 4.1
+
+The [length 1 through 9 classification](../research/2026-12-29-order/README.md)
+forces at least one deletion in each certified high word. A
+[branching proof](../research/2026-12-29-order/proof.md)
+uses strict pressure upper bounds and introduces new high words
+at surviving leaves, with no symmetry assumption. It checks
+the optimizers by a second transfer expansion and height test.
+The first improvement from allowing asymmetric languages is at
+length nine, with two reflected optimizers. Their dimension
+exceeds $0.6507759193155$ and both admit bounded returns for
+the [conditional transfer](../research/2026-12-29-order/application.md).
+This improves the choice of background. It leaves stability
+of the projected sums open.

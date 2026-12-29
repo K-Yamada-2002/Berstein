@@ -1,0 +1,120 @@
+{
+  "5": {
+    "vertices": 15,
+    "edges": 35,
+    "hub": 8,
+    "binary": [
+      8,
+      5,
+      0,
+      1,
+      2
+    ],
+    "max_return": 3,
+    "supersets": [
+      "5",
+      "7",
+      "8",
+      "S"
+    ]
+  },
+  "7": {
+    "vertices": 23,
+    "edges": 54,
+    "hub": 20,
+    "binary": [
+      20,
+      14,
+      0,
+      15,
+      1,
+      16,
+      5
+    ],
+    "max_return": 3,
+    "supersets": [
+      "7",
+      "8",
+      "S"
+    ]
+  },
+  "8": {
+    "vertices": 30,
+    "edges": 69,
+    "hub": 22,
+    "binary": [
+      22,
+      10,
+      0,
+      11,
+      1,
+      12,
+      5
+    ],
+    "max_return": 4,
+    "supersets": [
+      "8",
+      "S"
+    ]
+  },
+  "9": {
+    "vertices": 60,
+    "edges": 138,
+    "hub": 35,
+    "binary": [
+      35,
+      36,
+      1,
+      37,
+      2,
+      28,
+      7,
+      17
+    ],
+    "max_return": 4,
+    "supersets": [
+      "9"
+    ]
+  },
+  "S": {
+    "vertices": 54,
+    "edges": 123,
+    "hub": 33,
+    "binary": [
+      33,
+      34,
+      1,
+      35,
+      2,
+      26,
+      7,
+      17
+    ],
+    "max_return": 4,
+    "supersets": [
+      "S"
+    ]
+  },
+  "R": {
+    "vertices": 58,
+    "edges": 131,
+    "hub": 36,
+    "binary": [
+      36,
+      37,
+      28,
+      38,
+      0,
+      2,
+      29,
+      1,
+      6,
+      7,
+      17
+    ],
+    "max_return": 4,
+    "supersets": [
+      "R"
+    ]
+  }
+}
