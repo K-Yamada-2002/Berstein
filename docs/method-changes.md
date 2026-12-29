@@ -2329,3 +2329,23 @@ use the same detector component between two marks and improve
 the grammar approximation lower exponent beyond .13 at this
 rational. The two one-sided extremal values do not delimit
 a spectral gap. Central closure with the new tests is open.
+
+## Countable windows and isolated accumulation points
+
+The [pair-of-components test](../research/2026-12-29-countable/graphs.md)
+checks the whole compact graph between consecutive or more
+distant ends. A connection above both component maxima
+and the lower cut gives positive dimension if one end branches. Combining this test with markings in a lower gap gives
+a [necessary and sufficient finite certificate](../research/2026-12-29-countable/criterion.md)
+for the existence of an isolated derived point somewhere in
+an open interval, allowing the thresholds and radii to vary.
+
+Counting visits to simple cyclic components gives the
+[exact logarithmic covering exponent](../research/2026-12-29-countable/size.md)
+on these countable windows. For a single accumulation point,
+[local estimates](../research/2026-12-29-countable/scales.md)
+use the common quadratic unit of high cycles, or the signs
+at the two outer transitions of a four-cycle path. In the
+Berstein range a [directed finite-departure obstruction](../research/2026-12-29-countable/target.md)
+requires a period longer than 16. Existence of an actual
+passing graph and coverage of the remaining target are open.

@@ -1,0 +1,128 @@
+{
+  "full": [
+    {
+      "a": "14/5",
+      "b": "29/10",
+      "radius": 3,
+      "vertices": 2,
+      "edges": 2,
+      "marks": 1,
+      "cycles": [
+        "1",
+        "2"
+      ],
+      "high": [
+        "2"
+      ],
+      "connectors": [],
+      "low_to_low_marked": 0,
+      "m": 0,
+      "k": 0
+    },
+    {
+      "a": "29/10",
+      "b": "149/50",
+      "radius": 5,
+      "vertices": 6,
+      "edges": 6,
+      "marks": 2,
+      "cycles": [
+        "1",
+        "1122",
+        "2"
+      ],
+      "high": [
+        "1122"
+      ],
+      "connectors": [],
+      "low_to_low_marked": 0,
+      "m": 0,
+      "k": 0
+    },
+    {
+      "a": "149/50",
+      "b": "2997/1000",
+      "radius": 7,
+      "vertices": 12,
+      "edges": 12,
+      "marks": 2,
+      "cycles": [
+        "1",
+        "111122",
+        "1122",
+        "2"
+      ],
+      "high": [
+        "111122"
+      ],
+      "connectors": [],
+      "low_to_low_marked": 0,
+      "m": 0,
+      "k": 0
+    }
+  ],
+  "restricted_low_three": {
+    "radius": 24,
+    "vertices": 116,
+    "edges": 118,
+    "marks": 1,
+    "cycles": [
+      "1112212",
+      "112122",
+      "112212"
+    ],
+    "high": [],
+    "connectors": [
+      "1112212>112122",
+      "112122>112212"
+    ],
+    "low_to_low_marked": 2,
+    "m": 3,
+    "k": 1
+  },
+  "restricted_low_four": {
+    "radius": 24,
+    "vertices": 172,
+    "edges": 175,
+    "marks": 2,
+    "cycles": [
+      "1112122",
+      "1112212",
+      "112122",
+      "112212"
+    ],
+    "high": [],
+    "connectors": [
+      "1112212>112122",
+      "112122>112212",
+      "112212>1112122"
+    ],
+    "low_to_low_marked": 5,
+    "m": 4,
+    "k": 2
+  },
+  "restricted_high_four": {
+    "radius": 24,
+    "vertices": 175,
+    "edges": 178,
+    "marks": 10,
+    "cycles": [
+      "11112113",
+      "11113112",
+      "1112122",
+      "1112212"
+    ],
+    "high": [
+      "11112113",
+      "11113112"
+    ],
+    "connectors": [
+      "11112113>1112122",
+      "11113112>11112113",
+      "1112212>11113112"
+    ],
+    "low_to_low_marked": 1,
+    "m": 4,
+    "k": 2
+  }
+}
