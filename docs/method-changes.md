@@ -2169,3 +2169,17 @@ the largest height on bi-infinite paths for every run limit. The
 strict loss at lengths congruent to 2 modulo 4 is asymptotically
 quadratic in the marked deficit. These are extrema and spectrum
 points. The changed languages have no interval proof here.
+
+### Joint height and dimension restrictions on a fixed graph (2026-12-29)
+
+The [ordinary Hazel edge classification](../research/2026-12-29-edges/README.md)
+allows deletion of any of the 87 ordinary edges, without extending
+the state space. Short forced high paths give branching conditions.
+[Convexity of transfer-operator iterates](../research/2026-12-29-edges/pressure.md)
+gives rational upper tests on a finite grid, and bounded curvature
+gives separate lower tests. Exactly 59 strongly connected subgraphs
+have maximum at most 4.14 and one-sided dimension at least 7/11.
+Only one of them has maximum below $3\sqrt{93}/7$. Its dimension
+is about 0.63653, less than the known cp35 lower bound. This
+restriction on stationary digit graphs does not imply a gap in
+either spectrum.
