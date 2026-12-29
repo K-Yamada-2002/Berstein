@@ -2349,3 +2349,20 @@ at the two outer transitions of a four-cycle path. In the
 Berstein range a [directed finite-departure obstruction](../research/2026-12-29-countable/target.md)
 requires a period longer than 16. Existence of an actual
 passing graph and coverage of the remaining target are open.
+
+### 29 December 2026 — How far to inspect both sides of a Hazel location
+
+At the ordinary maximum $H$, the [two extremal paths](../research/2026-12-29-alarms/sites.json)
+can be isolated even among 149 marked nine-edge paths. Replacing an
+unobserved half of an occurrence now forces every test with the given
+observation lengths to reject a specific finite path. In conjunction
+with the matching construction by avoiding extreme words, this proves
+[sharp dimension losses](../research/2026-12-29-alarms/cost.md) at
+ceiling $H-\epsilon$. The best loss for a fixed total budget $K$ of
+extra edges is comparable to $\max(\epsilon^2,(\sqrt{10}-3)^K)^d$,
+where $d$ is the ordinary arm dimension. Observing only one side costs
+at least a constant times $\epsilon^d$ even with unlimited length.
+The [one-sided rule](../research/2026-12-29-alarms/rays.md) and
+[scales of its changes](../research/2026-12-29-alarms/records.md)
+use the same isolated occurrences. The scope is a constraint on
+the background language. No new spectral interval follows from it.
