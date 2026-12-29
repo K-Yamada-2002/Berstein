@@ -2229,3 +2229,18 @@ exceeds $0.6507759193155$ and both admit bounded returns for
 the [conditional transfer](../research/2026-12-29-order/application.md).
 This improves the choice of background. It leaves stability
 of the projected sums open.
+
+### 29 December 2026 • Bracket the history before a new entrance
+
+The [49 entrances](../research/2026-12-29-entrances/README.md)
+give a chain of original Hazel bands over $[4.30183,4.3115]$ with
+independent coefficient perturbations. Each inward tail through
+the marked 3 lies strictly between two inactive pasts of length
+12. [Monotonicity through any intervening word](../research/2026-12-29-entrances/proof.md)
+therefore controls off-center heights by the remote maximum even
+after arbitrary purely active restrictions. Recomputing the
+[41 budget comparisons](../research/2026-12-29-entrances/minimum.py)
+without the old connectors changes six minima and exchanges the
+fourth and fifth eight-digit prohibitions. These pasts are used
+only for height bounds. They provide no right to replace fixed
+digits or to reuse a cover with incompatible initial data.
