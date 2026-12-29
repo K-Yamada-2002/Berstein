@@ -2462,3 +2462,19 @@ increase the count of square-denominator marks near 4.1 and
 4.3 and the size of the common list of degrees for projective
 contacts. The height checks and the transposition constructions
 are unchanged. This does not prove coverage of the intervening values.
+
+### 29 December 2026 · Visits to the four large gaps above 4.52
+
+The [common prefix test](../research/2026-12-29-alternation/thresholds.md)
+keeps the inward fraction in a range that also allows a different
+ceiling in the [independent arm problem](../research/2026-12-29-alternation/independent.md).
+A first differing digit from a 9-cycle then gives sharp thresholds
+for the independent arms, a single actual occurrence and a subsequential
+limit. [Normalized differences at one site](../research/2026-12-29-alternation/periods.md)
+compare *all* periods using 24 bridges beyond the short list.
+These are statements about local heights inside known gaps. The
+[separate entry](../research/2026-12-29-alternation/visits.md)
+gives an ordinary interior interval containing all three thresholds.
+The [circle comparison](../research/2026-12-29-alternation/chain.md)
+determines the selected components and reduces the target conjecture
+to strict growth of the one-arm sets, still unproved.
