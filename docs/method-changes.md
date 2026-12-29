@@ -1810,3 +1810,24 @@ version remains separate until it is independently replayed.
   proposed affine transport is a future seed method, not a proof.
   [Checkpoint](../research/2026-12-29-r13-context-restriction/README.md).
   No interval, gap, or Lean endpoint change.
+
+- **Change:** specialize the old 11-rule constraints (10 contextual rules),
+  permit finite past replacement before a new old hand, and reuse only
+  responses whose earlier alarm/history obligations are already resolved.
+  The finite paths are not necessarily nested.
+  **Why:** ordinary forward-only repairs cannot reach some valid donors;
+  rewind both paths with exact coordinate transport and require the sum
+  of fixed positive integer edge weights to increase strictly. Uniform
+  width ratio forces both path lengths unbounded; compactness preserves
+  the fixed target and ordinary/spliced legality.
+  **Scope:** all original 2,512,758 flags and 5,769 cuts checked against
+  the exact saved complement (3,892 unresolved flags/cuts by label);
+  both supplement implementations accept every 18,028 alarm/history
+  obligation. The exact cap, root-entry row, monitor/literal equivalence
+  and padding were independently audited. The old initial flag scan
+  is independently parallelized only with no live duty, stable inputs
+  and deterministic counter aggregation; its full raw JSON and exact
+  pending list match the original byte-for-byte. New verified lower
+  endpoint 4.311575038801258890 in both spectra; not Lean formalized.
+  [Source](../research/2026-12-29-restart/README.md) ·
+  [Independent replay](../research/2026-12-29-restart/independent-2026-12-29/README.md).

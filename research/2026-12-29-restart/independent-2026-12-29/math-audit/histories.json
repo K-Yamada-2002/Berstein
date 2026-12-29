@@ -1,0 +1,13 @@
+{
+  "tags": 97,
+  "history_pairs": 9604,
+  "coexisting": 346,
+  "hands": 273562,
+  "matching_suffix_tests": 2891801,
+  "nonmatching_suffix_pairs": 23643713,
+  "results": {
+    "impossible": 2758535,
+    "inside_hand": 132307,
+    "residual": 959
+  }
+}

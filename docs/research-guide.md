@@ -5,6 +5,11 @@ For structural and analytical results rather than interval-search chronology, se
 ## Recorded interval
 
 The connected interval within the target now reaches
+[4.311575038801258890](../research/2026-12-29-restart/README.md) in both spectra. A certified finite-past replacement can change already read digits, with strictly increasing total integer weight; bounded width ratio and compactness ensure an infinite limiting representation. The [complete independent replay](../research/2026-12-29-restart/independent-2026-12-29/README.md) checks the exact legacy complement and all 18,028 specialized alarm/history obligations, plus alternate arithmetic/history checks, exact noncentral bound and all-2 padding. The new span reaches 4.312, overlapping the ten-rule interval below. The true endpoint remains open.
+
+Previous ten-rule contextual result:
+
+The connected interval within the target previously reached
 [4.311576607154473969](../research/2026-12-28-period-cap/README.md) in both
 spectra. The ten-rule contextual chart uses an exact noncentral cap,
 923,910 marks and 4,486 arrival restrictions. The [fresh full replay and
