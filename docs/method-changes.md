@@ -1749,3 +1749,19 @@ competitor bounds on growing finite windows. The remote ceiling is
 above both heights. The [general criterion](../research/2026-12-28-boundary-fibers/criterion.md)
 relates (H) to a uniform exponent drop for near-contacts of disjoint
 projective images. The lower-background case is open.
+
+### Secant renewal and gap counts near the identity
+
+The [29 December diagonal calculation](../research/2026-12-29-diagonal/README.md)
+uses the exact secant multiplier of a common continued-fraction prefix.
+The two-argument operator restricts to the ordinary transfer operator
+on the diagonal. On the kernel it contracts exponentially, so the
+one-variable high-frequency estimate gives a two-point renewal formula
+with a power error. This yields near-contact counts for an entire
+family of displacements and a lower bound on how many gaps a projective
+displacement must use. The [finite part](../research/2026-12-29-diagonal/experiments.md)
+checks primitivity of the full marked arm presentations at 4.1 and
+4.3 and dimension comparisons with $2/3$ for three backgrounds.
+The resulting mixed-height sets illustrate how power-scale coverage
+can coexist with measure zero. Neither exact stability nor a new
+interval is inferred.
