@@ -1879,3 +1879,34 @@ version remains separate until it is independently replayed.
   Terminal actual points still have 5–17 other destinations outside
   the 13 surviving rows; compare scaled height drift versus very small
   angle drift. This diagnoses the chosen bank, not an intrinsic gap.
+
+- **Change:** re-embed the R13 mask into the actual restricted hull
+  coordinates by outward affine transport, compare permissive and
+  conservative seed selection on the same physical target atoms,
+  and request only captured dependencies reachable from the guarded
+  roots, rather than a full initial pruning wave.
+  **Why:** old index reuse can incorrectly correlate changed normalized
+  coordinates; the permissive affine seed is a heuristic whose
+  physical transfers are checked exactly, and root-directed replay
+  avoids unrelated rows. On 6,147,661 identical target atoms,
+  permissive lost 1,049 vs old-index 1,341; conservative lost 3,790.
+  **Scope:** exact local checks and frozen guarded roots through B12
+  and A10. B conditional span [4.310836359469628143,4.311648145496025150],
+  A main-connected conditional span [4.308910302297707425,4.311829374014525053].
+  Full closed coverage remains unverified; interrupted full wave and
+  next rounds explicitly incomplete. [Reproducibility package](../research/2026-12-29-r13-affine-sparse/README.md).
+
+- **Change:** turn CP35 stable contact into a fixed-radius
+  determinant-grid rejection test using the finite rational-contact
+  graph and qualitative Hecke equidistribution; materialize cycle
+  certificates for positive contact and acyclic literal rejecting
+  DAGs for noncontact.
+  **Scope:** conditional equivalence to (H) for a fixed radius with
+  vanishing rejection liminf, independently reconstructed. All
+  1,137 original two-loop certificates m≤14/R=.1 and 15,000 additional
+  one-cycle contact certificates m15–25/R=.1 exactly verified.
+  New displacements at radii .19, 45/256 and 4/27 confirmed by
+  independent full graph and one-side DAG arithmetic. Larger finite
+  populations are solver scans, not proof of H. Consequently
+  a universal contact radius, if it exists, is <4/27; no positive
+  radius or 4.1 interior established. [Independent audit and extension](../research/2026-12-29-rational-contact-audit/AUDIT.md).

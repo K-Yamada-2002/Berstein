@@ -1,0 +1,38 @@
+{
+  "(96, 16, -19, 101)": {
+    "X": {
+      "vertices": 1439,
+      "edges": 1967,
+      "acyclic": true
+    },
+    "cp35": {
+      "vertices": 1439,
+      "edges": 1967,
+      "acyclic": true
+    }
+  },
+  "(248, 40, -45, 257)": {
+    "X": {
+      "vertices": 1451,
+      "edges": 1984,
+      "acyclic": true
+    },
+    "cp35": {
+      "vertices": 1451,
+      "edges": 1984,
+      "acyclic": true
+    }
+  },
+  "(320, 48, -47, 321)": {
+    "X": {
+      "vertices": 1618,
+      "edges": 2214,
+      "acyclic": true
+    },
+    "cp35": {
+      "vertices": 1621,
+      "edges": 2217,
+      "acyclic": true
+    }
+  }
+}
