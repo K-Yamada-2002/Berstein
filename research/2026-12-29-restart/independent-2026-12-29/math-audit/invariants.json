@@ -1,0 +1,44 @@
+{
+  "ordinary_suffix_states": 83,
+  "ordinary_memory_states": 2151,
+  "histories_by_state": {
+    "8": 16,
+    "27": 67
+  },
+  "history_matches": {
+    "5": 4,
+    "0": 4,
+    "6": 67,
+    "2": 1,
+    "4": 2,
+    "1": 2,
+    "3": 3
+  },
+  "augmented_progress_states": 173,
+  "projected_states": 110,
+  "transitions_checked": 457,
+  "allowances": {
+    "19": 90,
+    "8": 9,
+    "10": 2,
+    "9": 5,
+    "7": 10,
+    "6": 13,
+    "5": 8,
+    "4": 8,
+    "3": 8,
+    "2": 10,
+    "1": 9,
+    "0": 17
+  },
+  "terms": 290,
+  "blocked": 75,
+  "rejected_suffixes": 17,
+  "weak_rank_cases": 5398,
+  "complete_forbidden_cases": 353,
+  "carried_cases": 2253,
+  "menu_discharged_cases": 781,
+  "shape_edges": 87,
+  "partial_inclusions": 24,
+  "padding_max": 4
+}

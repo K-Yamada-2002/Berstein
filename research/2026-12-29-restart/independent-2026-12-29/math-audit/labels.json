@@ -1,0 +1,18 @@
+{
+  "hands": 273562,
+  "hand_lengths": {
+    "0": 42,
+    "1": 103,
+    "2": 293,
+    "3": 844,
+    "4": 2471,
+    "5": 7212,
+    "6": 21066,
+    "7": 61587,
+    "8": 179944
+  },
+  "all_possible_flags": 21064274,
+  "literal_suffix_cases_checked": 4518098,
+  "matched_suffix_cases": 1504352,
+  "signature_keys": 61
+}

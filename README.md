@@ -2,7 +2,7 @@
 
 This project uses recurring AI-assisted research to investigate **Berstein’s conjecture**: $[4.1, 4.52]\subset L$, where $L$ is the Lagrange spectrum. This is the formulation in Berstein’s 1973 paper (p. 77; see [Erazo, Matheus and Moreira, §1](https://arxiv.org/abs/2611.27731)). We study the target interval and its boundaries in both $L$ and the Markov spectrum $M$.
 
-The method comes from [verify-freiman-constant](https://github.com/K-Yamada-2002/verify-freiman-constant). The key idea is to prove **closure of a finite table**: each row specifies a band for pairs of continued-fraction cylinders, and bands from legal extensions in the same table must cover it. Exact arithmetic checks these covers. Iterating them constructs infinite tails for every value in the starting bands; the proof also controls the continued-fraction heights at other positions.
+The method comes from [verify-freiman-constant](https://github.com/K-Yamada-2002/verify-freiman-constant). The key idea is to prove **closure of a finite table**: each row specifies a band for pairs of continued-fraction cylinders, and bands from legal extensions in the same table must cover it. Exact arithmetic checks these covers. Iterating them constructs infinite tails for every value in the starting bands; the proof also controls the continued-fraction heights at other positions. In the latest extension, certified replacements of finite pasts need not be nested: a strictly increasing integer weight, bounded width ratio and compactness instead give the limiting representation.
 
 AI agents run scheduled searches for forbidden words, starting configurations, and tables that can extend the proved interval. The repository records the resulting proofs and certificates alongside exploratory results.
 
@@ -11,7 +11,7 @@ AI agents run scheduled searches for forbidden words, starting configurations, a
 The [current computer-assisted result](docs/research-guide.md#recorded-interval) is
 
 $$
-[4.311576607154473969,\;4.52]\subset L\cap M.
+[4.311575038801258890,\;4.52]\subset L\cap M.
 $$
 
 This covers about **49.6% of the target by length**, continuously from its right-hand end. The stated lower bound is rounded inward, not the true left endpoint. The exact right endpoint lies [just above 4.52](research/2026-11-23-right-of-452/README.md); the true left endpoint and the full conjecture remain open. The interval displayed above has not been fully formalized in Lean.
@@ -22,6 +22,7 @@ The figure shows the record **inside the target**: green denotes intervals verif
 
 ## Read or reproduce the proof
 
+- [Finite-past replacement extension](research/2026-12-29-restart/README.md) · [full independent replay and guard/compactness audits](research/2026-12-29-restart/independent-2026-12-29/README.md).
 - [Ten-rule contextual extension](research/2026-12-28-period-cap/README.md) · [fresh complete replay and independent guard](research/2026-12-28-period-cap/independent-2026-12-29/README.md).
 - [Closed thirteen-ban auxiliary-hull table](research/2026-12-28-r13-closed/README.md) · [full independent replay receipt](research/2026-12-28-r13-closed/independent-summary.json) and frozen certificate.
 - [Seven-history extension with partial height cuts](research/2026-12-28-seventh/README.md) · [fresh full replay and independent exact cap and arithmetic checks](research/2026-12-28-seventh/independent-2026-12-28/README.md).
