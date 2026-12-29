@@ -1664,3 +1664,21 @@ version remains separate until it is independently replayed.
   a short four-ban language; the donor mask is unclosed, and neither
   local result proves a contained interval or real spectral gap.
   [Exact minimum return proof](../research/2026-12-29-first-physical-return/README.md).
+
+## 2026-12-29 — Robust two-sided lower slopes on M
+
+- **Change:** strengthen the finite smoothing argument to moving upper
+  caps with a common positive error majorant and summed dyadic-cell
+  suprema. Use cut-frequency bounds to find robust marked words on
+  many scales, then count failed dyadic trials by their duration
+  rather than the number of failures alone.
+  **Why:** a positive signal at one radius or per fixed cap does not
+  yield an all-radii lower increment estimate or its inverse moments.
+  **Scope:** on M∩J, lower difference quotients and d′ have finite
+  negative moments and strictly positive values outside a
+  Hausdorff-dimension <1 subset. The exact conjecture criterion is
+  ordinary-a.e. positivity (or finite inverse moment) on the entire
+  target J, not just on M. Independent analytic proof, literal
+  finite-cut comparisons, pressure checks and source receipts.
+  [Proof](../theory/verified/2026-12-29-positive-lower-slopes/README.md).
+  Not an interval inclusion or Lean result.

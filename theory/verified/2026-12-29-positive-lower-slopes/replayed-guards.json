@@ -1,0 +1,29 @@
+{
+  "unit": 1000000000000,
+  "binary_upper": 982243849012,
+  "ranges": [
+    {
+      "alphabet": 3,
+      "tested_inside_child": 32,
+      "minimum_separation_floor": 1931901139,
+      "minimum_height_slack_floor": 9506767776,
+      "fan_ceilings": {
+        "113 231": 992687005652,
+        "213 331": 881277316539
+      }
+    },
+    {
+      "alphabet": 4,
+      "tested_inside_child": 149,
+      "minimum_separation_floor": 191497427,
+      "minimum_height_slack_floor": 14777276784,
+      "fan_ceilings": {
+        "113 231": 999972959382,
+        "2131 33": 890176691523,
+        "2131 34": 852144779930,
+        "2131 331312 344": 881108868006,
+        "31312 4": 907878556600
+      }
+    }
+  ]
+}

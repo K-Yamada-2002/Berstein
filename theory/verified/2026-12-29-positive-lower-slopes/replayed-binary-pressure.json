@@ -1,0 +1,10 @@
+{
+  "mesh": 96,
+  "scale": 1000000000000,
+  "steps": 48,
+  "min_lower": 2065725876563,
+  "max_upper": 512093369310,
+  "lower_pressure_block_gt_one": true,
+  "upper_pressure_block_lt_one": true,
+  "all_avoid13_31_heights_lt_4": true
+}

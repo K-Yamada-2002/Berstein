@@ -392,3 +392,18 @@ value sets (L\S)∩J and (M\S)∩J have packing dimensions <.08 and
 <.714 respectively. Consequently Berstein's conjecture is equivalent
 to dim_H G(t)≥1/25 for every t∈J (also with packing dimension).
 This is an improved criterion, not a resolution of the conjecture.
+
+## Positive lower slopes almost everywhere on M (2026-12-29)
+
+[Inverse moments and pointwise positivity](2026-12-29-positive-lower-slopes/README.md)
+— analytical proof with exact finite cut/fan checks, using the new
+uniform periodic and fixed-ceiling results. On a compact J in
+(4.082,4.52173), the two-sided lower difference quotient of d has
+a finite negative moment on M∩J; its zero set there, as well as
+the points failing pointwise differentiability/positivity, lie in
+a set of Hausdorff dimension <1. The same inverse-moment estimate
+holds for d′ on M∩J. In particular Berstein is equivalent to
+ordinary Lebesgue-a.e. positivity of d′ on the **whole** [4.1,4.52],
+or a finite inverse-derivative moment on that whole interval.
+The theorem proves the M-restricted condition only and does not
+establish ambient positivity, exclude gaps, or settle Berstein.
