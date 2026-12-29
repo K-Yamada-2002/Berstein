@@ -1,0 +1,10 @@
+5d4d1df676ab42c59afeefc58e326d9feff19349f3863ea4caaad15025b69c2d  ./README.md
+2ffbae6a3da835f9bbcffca1d560663899187054f20ebaee70c5611663c1f165  ./receipts/robust-12.txt
+a83a15072fc7b673b1c1f42eb586d7d8d5c3882126cc6264399dbc8861dd6561  ./receipts/robust-index12.json
+6b3e1a248f5f3f9050b5c8f2a2304cf3ab6cfee74089b1ae61f324bf5bf4c248  ./receipts/root-replay.log
+e7c8a5866d570dc63550868ed166f1dba6af8f8f480e17c7fbea4468c0283a37  ./replay.sh
+6a034861c1525cf3ca10ef8971a217af536b7fc7ac0d6ef37804deb2d2231d7b  ./source/audit_support.py
+e3c17b908c4ad9af85e420a80bf7170c731b16c0b85d56d60e7a142e39214376  ./source/exact_index.py
+195fee6aef489036ca8c4aace5ee8f5949810349149ba6c2858f7fb7810cdd42  ./source/interval_index.py
+739cfd7886819c0308639e9422e1d1808d56bef7af1a15adf3f5c8d50cb377c2  ./source/robust_actual.cpp
+9f225eb05ba6d9b9a5f7046414711d36820fab559a1702cb046158b0a23b9559  ./source/robust_input.py

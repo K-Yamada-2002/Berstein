@@ -1739,3 +1739,23 @@ version remains separate until it is independently replayed.
   [sharper criterion](../theory/verified/2026-12-29-departures/sharp-graph-obstructions.md),
   [bands](../theory/verified/2026-12-29-deep-bands/README.md).
   No numerical spectral interval extension or global M'=M'' claim.
+
+- **Change:** prune source-specific activation duties by rigorous
+  ordinary-past shape disjointness and group exact ratio-bin reverse
+  obligations with identical target/rank/signature. Sweep a rational
+  physical root height line rather than all ambient configuration
+  parameters; separately test the effect of angle-height coupling.
+  **Why:** the old fixed joint duties can genuinely exclude local
+  normalized sums, while a whole configuration atom may fail despite
+  a physical root having a robust shallow return.
+  **Scope:** E11 selected replay resolved 13,096 of 13,097 obligation
+  cells, not the full 1,124,389 cells; the final residual persists.
+  A depth-ten exclusion and depth-eleven return persist on an exact
+  physical height segment. A different deleted root around 4.2917265
+  has a three-digit return throughout a width-5.15e-6 height band;
+  the same move's whole-cell uniform vertex test first succeeds at
+  refinement factor 2^14, driven by the transformed upper height wall.
+  [E11](../research/2026-12-29-e11-source-eligibility/README.md),
+  [physical return](../research/2026-12-29-physical-return-interval/README.md),
+  [angle-height diagnosis](../research/2026-12-29-old-chart-local-diagnostic/README.md).
+  No ordinary spectral gap, included interval, or global closure claimed.
