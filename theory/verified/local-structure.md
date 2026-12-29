@@ -361,3 +361,23 @@ weighted score per logarithmic width, prevents short paths. The
 existence of such a returning region is not proved.
 
 [Conditional proof](2026-12-28-signed-return/README.md).
+
+## Uniform pressure laws and the dimension-function tangent at 4.1 (2026-12-29)
+
+- [Exponential normalization and equilibrium laws](2026-12-29-periodic-normalization/README.md)
+  — analytical proof, using the previously verified exact binary pressure input.
+  For a fixed alphabet at caps t≥4: uniform word/scale masses, exponential
+  all-length periodic normalization and open end laws, unique equilibrium
+  and uniform exponential β-mixing. This includes nonsofic sublevels and
+  counts period words at each origin, without a primitivity restriction.
+- [Fixed-ceiling total variation and common tangent](2026-12-29-ceiling-tangent/README.md)
+  — analytical proof with the first result and the verified 4.1 equality
+  chart and renewal strip as dependencies. The Stieltjes variation of d
+  is absolutely continuous on [4,∞), with L^p densities and local uniform
+  power translation estimates for some p>1 on each fixed cap range.
+  For q=4.1 and P=2d(q)−dim_H D_q>1.005,
+  r^(1−P)d'(q+ru) tends in local L^p to C|u|^(P−1), C>0,
+  at a positive power rate, with the same coefficient on both sides.
+  Total length of plateaus in each shell r/2≤|t−q|≤r is
+  O(r^(1+pξ)) for some ξ>0. No exclusion of arbitrarily thin
+  plateaus, no new interior interval, and no Lean formalization.

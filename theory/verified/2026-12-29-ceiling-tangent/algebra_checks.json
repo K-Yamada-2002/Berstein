@@ -1,0 +1,15 @@
+{
+  "pair_formula_cases": 51200,
+  "arm_weight_cases": 102400,
+  "matrix_product_cases": 1600,
+  "rank_one_cases": 1600,
+  "cross_contraction_cases": 43648,
+  "telescope_steps": 15309,
+  "rotation_masks": 8190,
+  "mutation_rejected": {
+    "wrong_central_sign": 51110,
+    "wrong_Gamma_10": 51200,
+    "wrong_reversal": 61272
+  },
+  "exponent_integer_checks": "all pass"
+}

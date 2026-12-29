@@ -1599,3 +1599,28 @@ version remains separate until it is independently replayed.
   numerically, but R13 and the additional root still need Lean verification.
   No numerical endpoint change.
   [Proof and exact receipt](../research/2026-12-28-r13-closed/ternary-bridge/README.md).
+
+## 2026-12-29 — Fixed-block periodic normalization and a common-ceiling tangent
+
+- **Change:** keep an ordinary block length fixed; use exact open/circular
+  cut expansions, concentration estimates for long failures, disjoint
+  interval selection and rank-one spectral separation to sum all
+  interaction lengths. Coprime block sizes identify the limits on every
+  period length, not merely on multiples of one block size.
+  **Why:** a uniform equilibrium law and independent open end laws are
+  needed even when the actual height sublevel has no finite presentation.
+  **Scope:** exponential normalization, finite marginal convergence,
+  unique equilibrium, cap comparison and separated-observation mixing.
+  [Independent proof](../theory/verified/2026-12-29-periodic-normalization/README.md).
+- **Change:** compare the fixed-upper-ceiling site law and dimension
+  variation in total variation by separating two potential high
+  positions; combine finite oscillatory slope averaging with smooth
+  stopping and equal-residue parity renewal on the marked equality chart.
+  **Why:** weak or dyadic-scale bounds alone do not determine a derivative
+  density or its common limit from the two sides.
+  **Scope:** locally absolutely continuous d above 4, a power-rate
+  L^p tangent at 4.1 with positive common coefficient, and the shell
+  bound for the sum of plateau widths. The conjectured real interval
+  remains unresolved. Finite formula controls and the analytic
+  dependency chain reviewed separately.
+  [Proof and audit](../theory/verified/2026-12-29-ceiling-tangent/README.md).
