@@ -1858,3 +1858,24 @@ version remains separate until it is independently replayed.
   independently verified exclusions yield necessary uniform
   `c<0.0000309088` (previously `c<0.00006095`), but no positive lower bound,
   no disproof of (H), and no spectral gap. [Proof and independent replay](../research/2026-12-29-dilation/README.md).
+
+- **Change:** pull donor inequalities back to the actual one-dimensional
+  physical height line; use exact interval incidence queries and
+  backtrack choices without increasing the move-depth cap. Bind the
+  row graph to actual physical paths rather than replacing the
+  configuration whenever it reaches a row.
+  **Why:** axis-aligned ambient cells introduce artificial variation.
+  Height-dependent return branches can cover a physical interval that
+  a single move or greedy choice misses; a representative row edge
+  is only a necessary condition for recurrence.
+  **Scope:** F4 depth-eleven indexed vs exhaustive return spans match
+  (14.23× fewer exact tests). Old nine-state root 429 has a complete
+  five-return finite cover repaired with depth five. The 73-row graph
+  peels to empty; expanding to 150 leaves 13, but all 13 designated
+  actual paths fail before seven returns. No infinite closed table
+  or spectral inclusion. [Proof, diagnostics, and exact replay](../research/2026-12-29-physical-height-backtracking/README.md).
+  Atom refinement of the same 150 representative rows (381 coarse edges
+  to 289 atom-respecting edges) removes the apparent cycles entirely.
+  Terminal actual points still have 5–17 other destinations outside
+  the 13 surviving rows; compare scaled height drift versus very small
+  angle drift. This diagnoses the chosen bank, not an intrinsic gap.

@@ -1,0 +1,5 @@
+STAGE 1 2 covered 1.0 checked 492 maximum_move 4 failures 0
+STAGE 2 3 covered 1.0 checked 393 maximum_move 4 failures 0
+STAGE 3 7 covered 1.0 checked 295 maximum_move 3 failures 0
+STAGE 4 22 covered 0.9996554616249078 checked 939 maximum_move 5 failures 1
+STAGE 5 58 covered 0.9996544615003945 checked 7912 maximum_move 5 failures 1

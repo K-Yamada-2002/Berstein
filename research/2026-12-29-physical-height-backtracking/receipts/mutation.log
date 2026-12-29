@@ -1,0 +1,2 @@
+Mutation: extend depth-four certificate right endpoint to 1.
+Independent exact checker rejected diagonal-height inequality (AssertionError).

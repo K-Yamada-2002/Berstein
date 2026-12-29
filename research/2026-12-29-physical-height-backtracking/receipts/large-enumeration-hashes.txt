@@ -1,0 +1,6 @@
+sorted exhaustive return intervals through depth 11 (both implementations)
+2342b86057c6a2843128877a501126cc10b408b46ba9443112e359b5ebc9b69d  -
+2342b86057c6a2843128877a501126cc10b408b46ba9443112e359b5ebc9b69d  -
+gap-depth12, raw return intervals (both empty)
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  gap12.spans.txt
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  index-gap12.spans.txt
