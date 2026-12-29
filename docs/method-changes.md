@@ -2366,3 +2366,18 @@ The [one-sided rule](../research/2026-12-29-alarms/rays.md) and
 [scales of its changes](../research/2026-12-29-alarms/records.md)
 use the same isolated occurrences. The scope is a constraint on
 the background language. No new spectral interval follows from it.
+
+### 29 December 2026 · Length and spacing after rational holes merge
+
+The [component bound](../research/2026-12-29-rational-holes/README.md)
+applies before or after taking the infinite order. Bracketing each
+side by one of five pairs of eventually periodic continued fractions
+keeps the full component of least denominator $n$ shorter than
+$0.499/n^2$ throughout the target. A bridge across two components
+of smaller or equal denominators forces a convergent followed by
+3 below 4.32, or by 3 or 4 up to 4.52. In a hypothetical exclusion
+from $M$ near 4.1, 4.3 or 4.31, [local peaks of the denominators](../research/2026-12-29-rational-holes/peaks.md)
+force this in many disjoint triples. For the first two centers the
+[finite-order localization](../research/2026-12-29-rational-holes/tube.md)
+matches the scale of the packed marked fiber. These are restrictions
+on circle covers. They do not exclude all such covers.
