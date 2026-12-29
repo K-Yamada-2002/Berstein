@@ -407,3 +407,14 @@ ordinary Lebesgue-a.e. positivity of d′ on the **whole** [4.1,4.52],
 or a finite inverse-derivative moment on that whole interval.
 The theorem proves the M-restricted condition only and does not
 establish ambient positivity, exclude gaps, or settle Berstein.
+
+## Scattered values and the perfect kernel of M (global)
+
+[Analytical proof](2026-12-29-global-scattered/README.md).
+At each point outside the perfect kernel K of the Markov spectrum,
+there are finitely many real biquadratic fields whose union contains
+all the nearby Markov values. Each such value admits a centered
+representation with two eventually periodic CF arms; if it is in L
+it admits a periodic realization. Moreover every point of M outside K
+has finite Cantor–Bendixson rank: M^(omega)=K. This requires no finite
+period cutoff and does not prove M'=M''. No novelty claim is made.
