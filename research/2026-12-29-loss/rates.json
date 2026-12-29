@@ -1,0 +1,86 @@
+{
+  "41/10": {
+    "accepted": 202,
+    "removed": 4,
+    "vertices": 875,
+    "edges": 1023,
+    "max_run": 2,
+    "binary": 387,
+    "period": 2,
+    "reduced": 300,
+    "arcs": 354,
+    "sha256": "6a290cff3b3f846751360aab2a43b06aa0daede94b42608a94ca481a3bb222f1",
+    "lower": {
+      "s": "65089529/100000000",
+      "rate": "9729203/20000000",
+      "sign": 1,
+      "iterations": 1470,
+      "degree": 22,
+      "min_times_10_16": 31318940,
+      "worst": 289,
+      "alternate": {
+        "order": 77,
+        "min_times_10_16": 31318940,
+        "worst": 289
+      },
+      "witness_sha256": "3c54e147075b9964a645d47457394c8b9a2e1e56981780cef980b6366de90341"
+    },
+    "upper": {
+      "s": "508511/781250",
+      "rate": "24323047/50000000",
+      "sign": -1,
+      "iterations": 1470,
+      "degree": 22,
+      "min_times_10_16": 17644583,
+      "worst": 157,
+      "alternate": {
+        "order": 77,
+        "min_times_10_16": 17644583,
+        "worst": 157
+      },
+      "witness_sha256": "ca59e8c92e033a2e101c5bef3e134c9916980e326f7648f3506d494e92469348"
+    }
+  },
+  "43/10": {
+    "accepted": 38,
+    "removed": 14,
+    "vertices": 4794,
+    "edges": 6040,
+    "max_run": 3,
+    "binary": 1459,
+    "period": 2,
+    "reduced": 892,
+    "arcs": 1126,
+    "sha256": "4dc6bd7757a19c93d287432224f162d9b01710230c6960bf361731e21b9bbdc7",
+    "lower": {
+      "s": "34129199/50000000",
+      "rate": "2436959/5000000",
+      "sign": 1,
+      "iterations": 430,
+      "degree": 22,
+      "min_times_10_16": 8039842,
+      "worst": 343,
+      "alternate": {
+        "order": 77,
+        "min_times_10_16": 8043160,
+        "worst": 568
+      },
+      "witness_sha256": "10cda987099a6a0a25939cbb99b73d856ef525aa58dcd016bec6311ff654cc14"
+    },
+    "upper": {
+      "s": "34129071/50000000",
+      "rate": "24369673/50000000",
+      "sign": -1,
+      "iterations": 430,
+      "degree": 22,
+      "min_times_10_16": 2645769,
+      "worst": 343,
+      "alternate": {
+        "order": 77,
+        "min_times_10_16": 2649283,
+        "worst": 343
+      },
+      "witness_sha256": "517a9e55b764d8cfa8a89f0645b9b1c992b550537f5494816694b50b75c98e7f"
+    }
+  }
+}

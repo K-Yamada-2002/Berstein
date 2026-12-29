@@ -2199,3 +2199,18 @@ All 18,971 such tests closed, with a second compiler and extra
 checks on the supplement. The earlier [projection implications](../research/2026-12-29-reserved/applications.md)
 for the same graph now have their required cover. The 263-cell
 trial and the original incomplete scan cannot supply this premise.
+
+### 29 December 2026 • Cost of truncating the height condition
+
+The [finite-language estimates](../research/2026-12-29-loss/README.md)
+use the marked equality graphs at 4.1 and 4.3 with both streams
+counting towards the allowed length. The [polynomial checks](../research/2026-12-29-loss/rates.md)
+include identity transitions and exponent $4d(q)$, with two
+residual calculations. In the [analytical proposal](../research/2026-12-29-loss/switch.md),
+each marked pair produces protected alternatives with a forbidden
+crossing. Counting readable missing words gives the rate of the
+smallest dimension error from either side. The [separate argument
+for finite presentations](../research/2026-12-29-loss/states.md)
+allows nondeterministic graphs. These are estimates on background
+languages. They do not test central coverage or restrict the
+number of rows of a verifier.
