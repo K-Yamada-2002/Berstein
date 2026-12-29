@@ -1565,3 +1565,21 @@ version remains separate until it is independently replayed.
   every window above the explicit mesh width, not arbitrary
   interiority or density in the entire real target.
   [Proof and orientation/seam check](../theory/verified/2026-12-28-ternary-traces/README.md).
+
+## 2026-12-29 — Contextual activation and two tied background maximizers
+
+- **Change:** forbid the two tied six-rule noncentral maximizers with
+  a conditional next-digit restriction from state 32 and a separate
+  activation on digit 1 from state 19. Two longer periodic-tail
+  constraints further refine the exact cap. The ten path rules have
+  an equivalent rooted automaton with 29 literal bans.
+  **Why:** a tied maximum survives if only one of its two realizations
+  is excluded. The eight-rule improvement accounts for virtually all
+  the descent; the last two rules improve it by only about 5.82e-15.
+  **Scope:** the fixed ranked chart is reused; the selective arrival
+  and local-repair checks close the ten-rule cover. The exact bound
+  rounds inward to 4.311576607154473969, with the interval overlapping
+  the previous R13 construction. Independent exact literal-guard,
+  padding, and fixed-cover replays. Not Lean formalized.
+  [Proof](../research/2026-12-28-period-cap/README.md) and
+  [independent review](../research/2026-12-28-period-cap/independent-2026-12-29/README.md).

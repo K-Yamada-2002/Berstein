@@ -1,0 +1,2466 @@
+25000 flags, 638 deferred, 72.7723s
+50000 flags, 1007 deferred, 146.703s
+75000 flags, 1322 deferred, 177.975s
+100000 flags, 1391 deferred, 185.747s
+125000 flags, 1624 deferred, 205.581s
+150000 flags, 1869 deferred, 223.702s
+175000 flags, 2108 deferred, 297.194s
+200000 flags, 2612 deferred, 433.129s
+225000 flags, 2963 deferred, 598.902s
+250000 flags, 3058 deferred, 619.855s
+275000 flags, 3732 deferred, 699.223s
+300000 flags, 4265 deferred, 792.367s
+325000 flags, 4629 deferred, 856.199s
+350000 flags, 4758 deferred, 871.811s
+375000 flags, 4812 deferred, 878.657s
+400000 flags, 5089 deferred, 936.673s
+425000 flags, 5148 deferred, 938.433s
+450000 flags, 5174 deferred, 941.919s
+475000 flags, 5236 deferred, 946.467s
+500000 flags, 5438 deferred, 961.441s
+525000 flags, 5491 deferred, 967.597s
+550000 flags, 5527 deferred, 969.588s
+575000 flags, 5620 deferred, 978.478s
+600000 flags, 5736 deferred, 1000.83s
+625000 flags, 5808 deferred, 1007.23s
+650000 flags, 5956 deferred, 1034.58s
+675000 flags, 6182 deferred, 1146.86s
+700000 flags, 7739 deferred, 1382.11s
+725000 flags, 8049 deferred, 1432.84s
+750000 flags, 8451 deferred, 1569.12s
+775000 flags, 8813 deferred, 1889.27s
+800000 flags, 9117 deferred, 2174.83s
+825000 flags, 9209 deferred, 2211.03s
+850000 flags, 9318 deferred, 2293.64s
+875000 flags, 9591 deferred, 2345.4s
+900000 flags, 9927 deferred, 2459.44s
+16 8 6 0 pending 9875 t 2598.63
+16 12 6 0 pending 6541 t 2645.24
+16 12 5 0 pending 6010 t 2772.44
+16 12 5 1 pending 4876 t 3002.23
+uncovered 9039 195 rule -2 via 818012 1 1/ 0 history 0
+uncovered 11134 195 rule -2 via 504168 20 1/ 0 history 0
+uncovered 12208 193 rule -2 via 504168 20 1/1 0 history 0
+uncovered 14304 193 rule 5 via 1392702 2 32/1 1 history 7
+uncovered 14714 193 rule 2 via 1075624 14 132/1 1 history 0
+uncovered 14715 193 rule 2 via 1075624 14 132/1 1 history 0
+uncovered 18376 196 rule 5 via 1337458 20 211/ 1 history 1
+uncovered 18377 196 rule 5 via 1337458 20 211/ 1 history 1
+uncovered 18378 196 rule 5 via 1337456 20 211/ 1 history 1
+uncovered 18648 86 rule 5 via 1346684 20 2113/11 1 history 1
+uncovered 20052 174 rule 5 via 1344631 20 21131/311 1 history 1
+uncovered 22120 10 rule -2 via 444891 5 1/ 0 history 0
+uncovered 22752 124 rule -2 via 445523 2 1/ 0 history 0
+uncovered 27680 133 rule 2 via 620369 15 313/311 1 history 0
+uncovered 27769 196 rule 2 via 1110891 1 13/1 1 history 0
+uncovered 27840 195 rule 2 via 1075624 14 13/1 1 history 0
+uncovered 31870 133 rule -2 via 1469991 5 213/1 1 history 0
+uncovered 33811 38 rule 5 via 1356753 1 211/1 1 history 1
+uncovered 33880 31 rule 5 via 1364272 1 211/1 1 history 1
+uncovered 34134 192 rule 5 via 1337459 20 211/ 1 history 1
+uncovered 34135 192 rule 5 via 1337458 20 211/ 1 history 1
+uncovered 34136 192 rule 5 via 1337458 20 211/ 1 history 1
+uncovered 35861 31 rule -2 via 1270179 3 311/1 1 history 0
+uncovered 37789 37 rule -2 via 35862 20 /1 0 history 0
+uncovered 42978 195 rule -2 via 283101 20 1/11 1 history 0
+uncovered 42979 195 rule -2 via 7098 20 111/1 0 history 0
+uncovered 43564 22 rule -2 via 283101 20 1/111 1 history 0
+uncovered 43650 118 rule -2 via 77491 20 11/11 0 history 0
+uncovered 43983 22 rule -2 via 44236 20 1/ 0 history 0
+uncovered 44235 195 rule -2 via 283101 20 11/11 1 history 0
+uncovered 44236 195 rule -2 via 7098 20 111/11 0 history 0
+uncovered 46330 195 rule -2 via 44236 20 /3 0 history 0
+uncovered 46331 195 rule -2 via 44236 20 /3 0 history 0
+uncovered 46583 118 rule -2 via 77491 20 11/113 0 history 0
+uncovered 46916 22 rule -2 via 44236 20 1/3 0 history 0
+uncovered 47152 32 rule -2 via 47404 20 1/ 0 history 0
+uncovered 47304 71 rule -2 via 81930 20 11/1 0 history 0
+uncovered 47404 193 rule -2 via 283101 20 1131/11 1 history 0
+uncovered 47405 193 rule -2 via 44236 20 /31 0 history 0
+uncovered 49587 29 rule 5 via 67741 20 /2 0 history 1
+uncovered 49587 29 rule 2 via 1057563 13 132/1 1 history 0
+uncovered 52988 106 rule 5 via 1338881 20 211/ 1 history 1
+uncovered 53573 196 rule 5 via 1338295 20 211/ 1 history 1
+uncovered 53574 196 rule 5 via 1338295 20 211/ 1 history 1
+uncovered 53575 196 rule 5 via 1338294 20 211/ 1 history 1
+uncovered 54064 160 rule -2 via 69235 14 1/3 0 history 0
+uncovered 54161 43 rule 5 via 1338296 20 2113/1 1 history 1
+uncovered 54162 43 rule 5 via 1338295 20 2113/1 1 history 1
+uncovered 54163 43 rule 5 via 1338294 20 2113/1 1 history 1
+uncovered 63211 71 rule 2 via 177129 20 313/21111 1 history 0
+uncovered 64785 123 rule -2 via 65037 20 1/ 0 history 0
+uncovered 66453 122 rule -2 via 101901 20 1/ 0 history 0
+uncovered 67400 30 rule -2 via 775474 1 / 1 history 0
+uncovered 67401 71 rule -2 via 1469991 5 213/111 1 history 0
+uncovered 67401 72 rule -2 via 1469991 5 213/111 1 history 0
+uncovered 67402 71 rule -2 via 1469991 5 213/111 1 history 0
+uncovered 68746 122 rule 5 via 1338881 20 211/ 1 history 1
+uncovered 68982 124 rule -2 via 69235 14 1/ 0 history 0
+uncovered 69079 29 rule 5 via 1338295 20 211/1 1 history 1
+uncovered 69080 29 rule 5 via 1338295 20 211/1 1 history 1
+uncovered 69081 29 rule 5 via 1338294 20 211/1 1 history 1
+uncovered 69331 192 rule 5 via 1338296 20 211/ 1 history 1
+uncovered 69332 192 rule 5 via 1338295 20 211/ 1 history 1
+uncovered 69333 192 rule 5 via 1338294 20 211/ 1 history 1
+uncovered 69334 192 rule 5 via 1338294 20 211/ 1 history 1
+uncovered 73229 128 rule -2 via 742204 1 1/ 0 history 0
+uncovered 79179 22 rule -2 via 748154 1 1/ 0 history 0
+uncovered 82112 22 rule -2 via 18201 1 3/1 1 history 0
+uncovered 82349 32 rule -2 via 18201 1 31/1 1 history 0
+uncovered 88768 196 rule 5 via 1339134 20 211/ 1 history 1
+uncovered 88769 196 rule 5 via 1339134 20 211/ 1 history 1
+uncovered 88770 196 rule 5 via 1339132 20 211/ 1 history 1
+uncovered 97466 41 rule -2 via 1058392 2 1/ 1 history 0
+uncovered 102598 72 rule -2 via 726674 2 11/ 0 history 0
+uncovered 102916 22 rule -2 via 1304113 20 3/ 1 history 0
+uncovered 102917 22 rule -2 via 1304112 20 3/ 1 history 0
+uncovered 104275 29 rule 5 via 1355057 1 211/1 1 history 1
+uncovered 104276 29 rule 5 via 1355056 1 211/1 1 history 1
+uncovered 104277 29 rule 5 via 1355055 1 211/1 1 history 1
+uncovered 104527 192 rule 5 via 1339134 20 211/ 1 history 1
+uncovered 104528 192 rule 5 via 1339133 20 211/ 1 history 1
+uncovered 104529 192 rule 5 via 1339133 20 211/ 1 history 1
+uncovered 105667 193 rule -2 via 116873 20 /11 0 history 0
+uncovered 106505 37 rule -2 via 107929 20 /1 0 history 0
+uncovered 106607 101 rule -2 via 73229 20 11/ 1 history 0
+uncovered 112274 178 rule -2 via 143571 20 1/ 1 history 0
+uncovered 112992 175 rule -2 via 1093177 20 23111/213 0 history 0
+uncovered 114376 22 rule -2 via 818012 1 11/ 0 history 0
+uncovered 117309 22 rule -2 via 504168 20 11/ 0 history 0
+uncovered 117366 33 rule -2 via 10955 20 1/1 0 history 0
+uncovered 117545 32 rule -2 via 504168 20 11/1 0 history 0
+uncovered 119980 29 rule 5 via 31959 20 1/2 0 history 1
+uncovered 120051 31 rule 2 via 1075624 14 132/11 1 history 0
+uncovered 120051 32 rule 2 via 1075624 14 132/11 1 history 0
+uncovered 120479 31 rule 5 via 953181 1 2/ 1 history 7
+uncovered 122819 1 rule 2 via 1075624 14 1321/11 1 history 0
+uncovered 123964 196 rule 5 via 1339972 20 211/ 1 history 1
+uncovered 123965 196 rule 5 via 1339972 20 211/ 1 history 1
+uncovered 123966 196 rule 5 via 1339971 20 211/ 1 history 1
+uncovered 124553 43 rule 5 via 1337459 20 2113/1 1 history 1
+uncovered 124554 43 rule 5 via 1337458 20 2113/1 1 history 1
+uncovered 129015 60 rule -2 via 704500 1 3/1 1 history 0
+uncovered 131264 45 rule -2 via 563572 20 123/1 1 history 0
+uncovered 132483 37 rule -2 via 1269922 7 31/ 1 history 0
+uncovered 132662 41 rule -2 via 1059229 2 1/ 1 history 0
+uncovered 134015 24 rule 2 via 1075624 14 13/11 1 history 0
+uncovered 137246 166 rule -2 via 143571 20 1/ 1 history 0
+uncovered 138045 170 rule -2 via 1469991 5 213/11 1 history 0
+uncovered 138113 22 rule -2 via 1304950 20 3/ 1 history 0
+uncovered 138194 23 rule -2 via 32019 20 1/ 0 history 0
+uncovered 139471 29 rule 5 via 1337458 20 211/1 1 history 1
+uncovered 139472 29 rule 5 via 1337458 20 211/1 1 history 1
+uncovered 139722 192 rule 5 via 1339973 20 211/ 1 history 1
+uncovered 139723 192 rule 5 via 1339972 20 211/ 1 history 1
+uncovered 139724 192 rule 5 via 1339971 20 211/ 1 history 1
+uncovered 144404 204 rule -2 via 1235768 20 2/ 0 history 0
+uncovered 145241 204 rule -2 via 1236605 20 2/ 0 history 0
+uncovered 146079 204 rule -2 via 47152 20 2/2 0 history 0
+uncovered 147173 203 rule -2 via 47152 20 2/21 0 history 0
+uncovered 147174 203 rule -2 via 1130325 1 21/ 1 history 0
+uncovered 147475 201 rule -2 via 144404 20 1/ 1 history 0
+uncovered 153898 202 rule -2 via 165349 3 /2 0 history 0
+uncovered 153899 202 rule -2 via 165350 3 /2 0 history 0
+uncovered 155571 202 rule -2 via 1260061 3 2/2 0 history 0
+uncovered 155572 202 rule -2 via 1260061 3 2/2 0 history 0
+uncovered 155573 202 rule -2 via 168698 3 /2 0 history 0
+uncovered 159172 196 rule 5 via 1367326 20 211/2 1 history 1
+uncovered 159290 192 rule 5 via 1367211 20 2113/2 1 history 1
+uncovered 159291 192 rule 5 via 1367210 20 2113/2 1 history 1
+uncovered 159409 98 rule 5 via 1339604 20 2113/2 1 history 1
+uncovered 159627 181 rule 5 via 1338296 20 2113/12 1 history 1
+uncovered 159628 181 rule 5 via 1337458 20 2113/12 1 history 1
+uncovered 159629 182 rule 5 via 1337457 20 2113/12 1 history 1
+uncovered 160695 169 rule 5 via 1337457 20 21131/12 1 history 1
+uncovered 160751 205 rule -2 via 778035 9 1/ 1 history 0
+uncovered 165349 203 rule -2 via 164931 4 /1 0 history 0
+uncovered 166185 205 rule -2 via 1271161 7 3/ 1 history 0
+uncovered 167024 205 rule -2 via 1258388 20 2/ 0 history 0
+uncovered 168118 204 rule -2 via 1271161 7 31/ 1 history 0
+uncovered 170445 26 rule -2 via 38887 20 / 1 history 0
+uncovered 172446 199 rule -2 via 147475 20 / 0 history 0
+uncovered 174125 198 rule -2 via 158371 1 / 0 history 0
+uncovered 174930 193 rule 5 via 1367326 20 211/2 1 history 1
+uncovered 174931 192 rule 5 via 1367326 20 211/2 1 history 1
+uncovered 174931 193 rule 5 via 1367326 20 211/2 1 history 1
+uncovered 175941 160 rule -2 via 1058392 2 1/2 1 history 0
+uncovered 181276 204 rule -2 via 1131162 1 2/ 1 history 0
+uncovered 182370 203 rule -2 via 1131162 1 21/ 1 history 0
+uncovered 182371 203 rule -2 via 180438 20 /1 0 history 0
+uncovered 182671 201 rule -2 via 215634 20 1/ 1 history 0
+uncovered 182672 201 rule -2 via 1236605 20 21/ 1 history 0
+uncovered 190768 202 rule -2 via 1330460 3 2/2 0 history 0
+uncovered 190769 202 rule -2 via 1330461 3 2/2 0 history 0
+uncovered 193948 22 rule 4 via 1370258 5 211/2 1 history 0
+uncovered 194365 196 rule 5 via 1368999 20 211/2 1 history 1
+uncovered 194366 196 rule 5 via 1368999 20 211/2 1 history 1
+uncovered 194369 196 rule 5 via 313029 20 211/2 1 history 1
+uncovered 194605 205 rule 5 via 1343791 20 2113/2 1 history 1
+uncovered 194824 181 rule 5 via 1350021 7 2113/12 1 history 1
+uncovered 194886 4 rule 5 via 1370160 7 2113/2 1 history 1
+uncovered 194886 49 rule 5 via 1368482 20 2113/2 1 history 1
+uncovered 195889 169 rule 5 via 1350021 7 21131/12 1 history 1
+uncovered 195890 169 rule 5 via 1368999 20 21131/212 1 history 1
+uncovered 196009 195 rule 5 via 1367211 20 21131/212 1 history 1
+uncovered 196077 194 rule 5 via 1347163 20 21131/212 1 history 1
+uncovered 201382 205 rule -2 via 594432 20 3/2 1 history 0
+uncovered 202221 205 rule -2 via 1342387 20 3/ 1 history 0
+uncovered 203315 204 rule -2 via 1342387 20 31/ 1 history 0
+uncovered 207643 199 rule -2 via 1333370 20 2/ 0 history 0
+uncovered 209321 198 rule -2 via 193567 1 / 0 history 0
+uncovered 209706 30 rule 4 via 1370258 5 211/2 1 history 0
+uncovered 210124 192 rule 5 via 1368999 20 211/2 1 history 1
+uncovered 210127 192 rule 5 via 313029 20 211/2 1 history 1
+uncovered 211138 160 rule -2 via 1073472 2 1/2 1 history 0
+uncovered 216472 204 rule -2 via 1132000 1 2/ 1 history 0
+uncovered 217567 203 rule -2 via 214798 20 /1 0 history 0
+uncovered 217868 201 rule -2 via 1449195 1 2/ 0 history 0
+uncovered 224291 202 rule -2 via 235742 3 /2 0 history 0
+uncovered 224292 202 rule -2 via 235743 3 /2 0 history 0
+uncovered 227087 201 rule -2 via 1026259 6 21/ 1 history 0
+uncovered 227926 201 rule -2 via 1459254 1 2/ 0 history 0
+uncovered 229123 3 rule 5 via 1371940 1 211/2 1 history 1
+uncovered 229561 198 rule 5 via 1372340 2 211/2 1 history 1
+uncovered 229562 196 rule 5 via 1372339 1 211/2 1 history 1
+uncovered 229565 196 rule 5 via 1372336 1 211/2 1 history 1
+uncovered 229759 203 rule -2 via 245515 5 /3 0 history 0
+uncovered 229802 205 rule 5 via 1364735 9 2113/2 1 history 1
+uncovered 229817 167 rule 5 via 1349603 20 2113/2 1 history 1
+uncovered 230080 4 rule 5 via 1371823 3 2113/2 1 history 1
+uncovered 230081 4 rule 5 via 1371823 3 2113/2 1 history 1
+uncovered 236579 205 rule -2 via 632969 7 3/2 1 history 0
+uncovered 238511 204 rule -2 via 1473597 7 2/31 0 history 0
+uncovered 238512 204 rule -2 via 237418 20 /1 0 history 0
+uncovered 242839 199 rule -2 via 1449195 1 2/ 0 history 0
+uncovered 242840 199 rule -2 via 217868 20 / 0 history 0
+uncovered 244518 198 rule -2 via 1459254 1 2/ 0 history 0
+uncovered 244859 22 rule 4 via 315995 1 211/2 1 history 0
+uncovered 244881 5 rule 5 via 1371940 1 211/2 1 history 1
+uncovered 244963 3 rule 5 via 1371858 1 211/2 1 history 1
+uncovered 244998 3 rule 5 via 1371823 3 211/2 1 history 1
+uncovered 245319 194 rule 5 via 1372340 2 211/2 1 history 1
+uncovered 245320 192 rule 5 via 1372339 1 211/2 1 history 1
+uncovered 245321 192 rule 5 via 1372339 1 211/2 1 history 1
+uncovered 245324 192 rule 5 via 1372336 1 211/2 1 history 1
+uncovered 245528 141 rule 5 via 1364765 10 211/2 1 history 1
+uncovered 247880 29 rule -2 via 212103 20 1/ 0 history 0
+uncovered 248133 35 rule -2 via 228865 1 1/1 0 history 0
+uncovered 248718 29 rule -2 via 142548 20 1/ 0 history 0
+uncovered 252506 8 rule -2 via 147475 20 1/ 1 history 0
+uncovered 253592 25 rule -2 via 252506 20 3/ 1 history 0
+uncovered 253592 26 rule -2 via 252506 20 3/ 1 history 0
+uncovered 253593 26 rule -2 via 1449195 1 21/3 0 history 0
+uncovered 257758 118 rule -2 via 254825 20 /3 0 history 0
+uncovered 259230 10 rule -2 via 1027380 3 2/ 1 history 0
+uncovered 259231 10 rule -2 via 1027379 3 2/ 1 history 0
+uncovered 260904 10 rule -2 via 1168167 3 2/ 1 history 0
+uncovered 260905 10 rule -2 via 1168167 3 2/ 1 history 0
+uncovered 264747 196 rule 5 via 1343325 20 211/ 1 history 1
+uncovered 264748 196 rule 5 via 1343325 20 211/ 1 history 1
+uncovered 265239 160 rule -2 via 268425 1 /3 0 history 0
+uncovered 265341 42 rule 5 via 1369000 20 2113/21 1 history 1
+uncovered 265342 42 rule 5 via 1368999 20 2113/21 1 history 1
+uncovered 265345 42 rule 5 via 313029 20 2113/21 1 history 1
+uncovered 265460 32 rule 5 via 1367211 20 2113/21 1 history 1
+uncovered 265461 32 rule 5 via 1367210 20 2113/21 1 history 1
+uncovered 265579 5 rule 5 via 1343791 20 2113/21 1 history 1
+uncovered 265594 76 rule 5 via 1349603 20 2113/21 1 history 1
+uncovered 265688 39 rule 5 via 1367210 20 21131/21 1 history 1
+uncovered 265806 7 rule 5 via 1343791 20 21131/21 1 history 1
+uncovered 267029 8 rule -2 via 815774 8 2/ 1 history 0
+uncovered 269526 27 rule -2 via 191890 2 1/3 0 history 0
+uncovered 269527 27 rule -2 via 1459254 1 21/3 0 history 0
+uncovered 272545 106 rule -2 via 146722 20 2121/33 0 history 0
+uncovered 273269 39 rule -2 via 166004 8 1/1 0 history 0
+uncovered 273341 6 rule -2 via 272246 11 /1 0 history 0
+uncovered 273450 7 rule -2 via 1473597 7 21/31 0 history 0
+uncovered 274455 15 rule 2 via 1062276 13 13/ 1 history 0
+uncovered 276660 13 rule -2 via 203894 3 1/2 0 history 0
+uncovered 276661 13 rule -2 via 1027380 3 2/ 1 history 0
+uncovered 277477 10 rule -2 via 252506 20 / 0 history 0
+uncovered 277478 10 rule -2 via 252506 20 / 0 history 0
+uncovered 277628 122 rule -2 via 172296 20 1/ 0 history 0
+uncovered 277778 15 rule -2 via 252506 20 / 1 history 0
+uncovered 277779 15 rule -2 via 1449195 1 21/ 0 history 0
+uncovered 278645 15 rule -2 via 253593 20 / 0 history 0
+uncovered 279457 16 rule -2 via 1459254 1 21/ 0 history 0
+uncovered 279457 17 rule -2 via 1459254 1 21/ 0 history 0
+uncovered 280040 33 rule 5 via 1343791 20 211/ 1 history 1
+uncovered 280259 28 rule 5 via 1368999 20 211/21 1 history 1
+uncovered 280260 28 rule 5 via 1368999 20 211/21 1 history 1
+uncovered 280263 28 rule 5 via 313029 20 211/21 1 history 1
+uncovered 280506 192 rule 5 via 1343325 20 211/ 1 history 1
+uncovered 280817 9 rule -2 via 1473597 7 21/31 0 history 0
+uncovered 282794 56 rule -2 via 1469991 5 213/111 0 history 0
+uncovered 288540 72 rule -2 via 253593 20 3/ 1 history 0
+uncovered 288541 72 rule -2 via 1309640 20 3/ 1 history 0
+uncovered 290831 91 rule -2 via 311638 20 /3 0 history 0
+uncovered 290832 91 rule -2 via 311639 20 /3 0 history 0
+uncovered 296535 162 rule 5 via 1344550 20 2/ 1 history 1
+uncovered 296536 162 rule 5 via 1344549 20 2/ 1 history 1
+uncovered 296577 49 rule 5 via 172446 20 13/32 0 history 3
+uncovered 298466 205 rule 5 via 1344550 20 21/ 1 history 1
+uncovered 298507 65 rule 5 via 172446 20 13/321 0 history 3
+uncovered 300431 9 rule 5 via 312735 20 2113/3 1 history 1
+uncovered 302281 75 rule -2 via 1322135 6 3/2 0 history 0
+uncovered 303112 81 rule -2 via 267029 7 3/1 0 history 0
+uncovered 303531 81 rule -2 via 303112 6 /1 0 history 0
+uncovered 307057 61 rule -2 via 535140 2 3/ 1 history 0
+uncovered 307058 61 rule -2 via 535139 2 3/ 1 history 0
+uncovered 309293 104 rule -2 via 273341 10 3/3 0 history 0
+uncovered 309403 82 rule -2 via 1450437 5 3/ 1 history 0
+uncovered 311119 78 rule -2 via 1469991 5 213/111 0 history 0
+uncovered 311558 120 rule -2 via 1303195 20 3/ 0 history 0
+uncovered 311638 125 rule -2 via 1304950 20 3/ 0 history 0
+uncovered 311639 125 rule -2 via 1303275 20 3/ 0 history 0
+uncovered 313241 122 rule -2 via 263535 1 3/21 0 history 0
+uncovered 313592 82 rule -2 via 307057 1 / 0 history 0
+uncovered 313593 82 rule -2 via 288540 20 / 0 history 0
+uncovered 314703 131 rule 0 via 1192902 16 21121/3 1 history 0
+uncovered 315234 7 rule 5 via 1344632 20 211/ 1 history 1
+uncovered 315755 119 rule -2 via 148003 20 11/ 1 history 0
+uncovered 316624 125 rule -2 via 559059 8 31/3 1 history 0
+uncovered 335223 163 rule 5 via 1309150 20 32113/1 1 history 4
+uncovered 335527 199 rule 5 via 288884 20 2113/1 1 history 1
+uncovered 335528 199 rule 5 via 288884 20 2113/1 1 history 1
+uncovered 335772 61 rule 5 via 288640 20 2113/1 1 history 1
+uncovered 335773 60 rule 5 via 288638 20 2113/1 1 history 1
+uncovered 335794 4 rule 5 via 288617 20 2113/1 1 history 1
+uncovered 335830 104 rule 5 via 1344549 20 2113/1 1 history 1
+uncovered 336593 197 rule 5 via 288884 20 21131/1 1 history 1
+uncovered 337368 120 rule 5 via 313241 20 211312/31 1 history 1
+uncovered 346776 175 rule -2 via 7098 20 1111/1 1 history 0
+uncovered 346777 175 rule -2 via 283101 20 1/111 0 history 0
+uncovered 370549 146 rule 5 via 288640 20 2113/11 1 history 1
+uncovered 370550 147 rule 5 via 288638 20 2113/11 1 history 1
+uncovered 370571 203 rule 5 via 288617 20 2113/11 1 history 1
+uncovered 370607 103 rule 5 via 1344549 20 2113/11 1 history 1
+uncovered 371142 8 rule 5 via 288884 20 2113/11 1 history 1
+uncovered 371143 8 rule 5 via 288884 20 2113/11 1 history 1
+uncovered 372145 87 rule 5 via 1344184 20 211312/11 1 history 1
+uncovered 381553 32 rule -2 via 748154 1 1/ 1 history 0
+uncovered 381554 32 rule -2 via 346776 20 1/ 0 history 0
+uncovered 404572 123 rule -2 via 960128 5 21/ 1 history 0
+uncovered 405430 123 rule 5 via 290811 20 211/ 1 history 1
+uncovered 405501 191 rule 2 via 1075624 14 13211/113 1 history 0
+uncovered 405502 191 rule 2 via 1075624 14 13211/113 1 history 0
+uncovered 414275 44 rule 9 via 1065888 16 1/ 1 history 0
+uncovered 420850 2 rule 5 via 282794 20 211/3 1 history 6
+uncovered 421249 187 rule -2 via 1303195 20 3211/3 1 history 0
+uncovered 421260 185 rule 2 via 1075624 14 13211/113 1 history 0
+uncovered 421260 186 rule 2 via 1075624 14 13211/113 1 history 0
+uncovered 421279 203 rule 5 via 1346689 20 211/ 1 history 7
+uncovered 422220 205 rule 2 via 58017 6 113/31 0 history 0
+uncovered 429738 34 rule -2 via 1312579 20 3/ 1 history 0
+uncovered 436647 14 rule 2 via 58017 6 1131/3132 0 history 0
+uncovered 436648 14 rule 2 via 58017 6 1131/3132 0 history 0
+uncovered 440309 11 rule 5 via 1347933 20 211/ 1 history 1
+uncovered 440310 11 rule 5 via 1347933 20 211/ 1 history 1
+uncovered 441414 19 rule 5 via 1346689 20 2113/1 1 history 7
+uncovered 450611 12 rule 2 via 58017 6 1131/313 0 history 0
+uncovered 454641 74 rule -2 via 445523 2 / 0 history 0
+uncovered 456068 15 rule 5 via 1347933 20 211/ 1 history 1
+uncovered 476312 199 rule 5 via 973530 4 2113/113 1 history 7
+uncovered 476578 4 rule 5 via 288617 20 2113/113 1 history 1
+uncovered 476613 104 rule 5 via 1344550 20 2113/113 1 history 1
+uncovered 476614 104 rule 5 via 1344549 20 2113/113 1 history 1
+uncovered 484633 38 rule 9 via 961246 4 31/ 1 history 0
+uncovered 486972 56 rule -2 via 381802 20 3/ 0 history 0
+uncovered 487560 175 rule -2 via 381553 20 3/ 0 history 0
+uncovered 487561 175 rule -2 via 381553 20 3/ 0 history 0
+uncovered 498762 2 rule -2 via 47152 20 21/ 1 history 0
+uncovered 510708 6 rule 5 via 1349603 20 211/ 1 history 1
+uncovered 513297 158 rule 5 via 1337891 20 211312/31 1 history 1
+uncovered 522369 110 rule -2 via 81930 20 11/1 1 history 0
+uncovered 526467 9 rule 5 via 1349603 20 211/ 1 history 1
+uncovered 533234 204 rule -2 via 1026259 6 2/ 0 history 0
+uncovered 534109 190 rule -2 via 1414291 7 2/ 0 history 0
+uncovered 534329 203 rule -2 via 1026259 6 2/1 0 history 0
+uncovered 535139 29 rule -2 via 1052351 3 2/3 0 history 0
+uncovered 535140 29 rule -2 via 1027379 3 2/3 0 history 0
+uncovered 542739 186 rule 7 via 687115 2 12/32 0 history 0
+uncovered 546094 186 rule -2 via 1414291 7 2/1 0 history 0
+uncovered 546095 186 rule -2 via 1414291 7 2/1 0 history 0
+uncovered 546342 182 rule 7 via 683893 1 12/1 0 history 0
+uncovered 546783 181 rule 5 via 1343327 20 2113/12 1 history 1
+uncovered 546785 181 rule 5 via 1343325 20 2113/12 1 history 1
+uncovered 547552 3 rule 5 via 1346667 20 21131/112 1 history 1
+uncovered 547850 169 rule 5 via 1343325 20 21131/12 1 history 1
+uncovered 551073 31 rule -2 via 1038275 3 2/3 0 history 0
+uncovered 552205 206 rule 4 via 1317438 11 32112/31 0 history 0
+uncovered 552624 206 rule 4 via 1317438 11 32112/311 0 history 0
+uncovered 555274 204 rule -2 via 1047205 6 2/1 0 history 0
+uncovered 559235 35 rule -2 via 1439418 8 2/ 0 history 0
+uncovered 559325 18 rule -2 via 1052351 3 2/ 0 history 0
+uncovered 559326 18 rule -2 via 1027379 3 2/ 0 history 0
+uncovered 560055 189 rule 7 via 687115 2 12/3 0 history 0
+uncovered 560173 206 rule 0 via 1368885 20 2112/3 0 history 0
+uncovered 561004 19 rule -2 via 1038275 3 2/ 0 history 0
+uncovered 561843 3 rule 5 via 301975 11 211/112 1 history 1
+uncovered 561844 3 rule 5 via 1405073 12 3112/211 0 history 1
+uncovered 568428 204 rule -2 via 1140384 1 2/ 1 history 0
+uncovered 569523 203 rule -2 via 1140384 1 21/ 1 history 0
+uncovered 581519 196 rule 5 via 312210 1 211/2 1 history 1
+uncovered 581708 193 rule 5 via 1358032 4 2113/2 1 history 7
+uncovered 581929 166 rule 5 via 1368482 20 2113/22 1 history 1
+uncovered 581978 181 rule 5 via 1133778 6 322/2113 0 history 1
+uncovered 582091 45 rule 5 via 1357542 5 2113/22 1 history 1
+uncovered 582115 1 rule 5 via 301550 6 2113/22 1 history 1
+uncovered 582684 4 rule 5 via 1339633 20 21131/22 1 history 1
+uncovered 582685 4 rule 5 via 1364765 10 21131/22 1 history 1
+uncovered 582753 3 rule 5 via 1355489 9 21131/22 1 history 1
+uncovered 582754 3 rule 5 via 1355489 9 21131/22 1 history 1
+uncovered 583042 169 rule 5 via 1133776 5 322/21131 0 history 2
+uncovered 583043 169 rule 5 via 1133778 6 322/21131 0 history 1
+uncovered 588534 204 rule -2 via 1281219 8 3/ 1 history 0
+uncovered 589373 204 rule -2 via 537480 2 2/3 0 history 0
+uncovered 590467 204 rule -2 via 1281219 8 31/ 1 history 0
+uncovered 590468 204 rule -2 via 589373 20 /1 0 history 0
+uncovered 597009 31 rule 5 via 1357542 5 211/22 1 history 1
+uncovered 597033 1 rule 5 via 301550 6 211/22 1 history 1
+uncovered 597277 192 rule 5 via 312210 1 211/2 1 history 1
+uncovered 597278 192 rule 5 via 1350859 20 211/ 1 history 1
+uncovered 597464 198 rule 5 via 1358032 4 211/2 1 history 7
+uncovered 598384 120 rule 5 via 1356753 1 2/1 0 history 1
+uncovered 598813 119 rule 5 via 1357182 1 2/1 0 history 1
+uncovered 598814 119 rule 5 via 1357182 1 2/1 0 history 1
+uncovered 598897 109 rule 5 via 1337458 20 2/ 0 history 1
+uncovered 598898 108 rule 5 via 1337458 20 2/ 0 history 1
+uncovered 598898 109 rule 5 via 1337458 20 2/ 0 history 1
+uncovered 598899 108 rule 5 via 1337459 20 2/ 0 history 1
+uncovered 599733 109 rule 5 via 1338293 20 2/ 0 history 1
+uncovered 599734 109 rule 5 via 1338294 20 2/ 0 history 1
+uncovered 599735 109 rule 5 via 1338295 20 2/ 0 history 1
+uncovered 599736 109 rule 5 via 1338296 20 2/ 0 history 1
+uncovered 600235 112 rule 5 via 1339634 20 2/ 0 history 7
+uncovered 600236 112 rule 5 via 1339634 20 2/ 0 history 7
+uncovered 600572 109 rule 5 via 1339132 20 2/ 0 history 1
+uncovered 600573 109 rule 5 via 1339133 20 2/ 0 history 1
+uncovered 600574 108 rule 5 via 1339134 20 2/ 0 history 1
+uncovered 600574 109 rule 5 via 1339134 20 2/ 0 history 1
+uncovered 601410 109 rule 5 via 1339970 20 2/ 0 history 1
+uncovered 601411 109 rule 5 via 1339971 20 2/ 0 history 1
+uncovered 601412 108 rule 5 via 1339972 20 2/ 0 history 1
+uncovered 601412 109 rule 5 via 1339972 20 2/ 0 history 1
+uncovered 601413 108 rule 5 via 1339973 20 2/ 0 history 1
+uncovered 601414 108 rule 5 via 1339974 20 2/ 0 history 1
+uncovered 601855 104 rule 5 via 1366943 20 2/2 0 history 1
+uncovered 602118 5 rule -2 via 1093177 20 2/2 0 history 0
+uncovered 602238 110 rule 5 via 1367326 20 2/2 0 history 1
+uncovered 602239 109 rule 5 via 1367326 20 2/2 0 history 1
+uncovered 602239 110 rule 5 via 1367326 20 2/2 0 history 1
+uncovered 602659 113 rule 4 via 1370258 5 2/2 0 history 0
+uncovered 602694 104 rule 5 via 981359 1 2/2 0 history 7
+uncovered 603075 110 rule 5 via 313028 20 2/2 0 history 1
+uncovered 603076 110 rule 5 via 313028 20 2/2 0 history 1
+uncovered 603079 109 rule 5 via 1368999 20 2/2 0 history 1
+uncovered 603913 110 rule 5 via 1372336 1 2/2 0 history 1
+uncovered 603916 109 rule 5 via 1372339 1 2/2 0 history 1
+uncovered 603917 109 rule 5 via 1372339 1 2/2 0 history 1
+uncovered 604393 108 rule 5 via 1343791 20 2/ 0 history 1
+uncovered 604764 109 rule 5 via 1343325 20 2/ 0 history 1
+uncovered 604765 109 rule 5 via 1343325 20 2/ 0 history 1
+uncovered 605233 101 rule 5 via 1344631 20 2/ 0 history 1
+uncovered 605533 30 rule -2 via 1400851 3 213/2 1 history 0
+uncovered 605534 30 rule -2 via 1193138 3 2/3 0 history 0
+uncovered 605535 30 rule -2 via 1193139 3 2/3 0 history 0
+uncovered 605838 108 rule 5 via 1309750 20 3/2 1 history 1
+uncovered 607717 104 rule 5 via 1367084 20 2/3 0 history 1
+uncovered 607719 103 rule 5 via 282794 20 2/3 0 history 6
+uncovered 608147 107 rule 2 via 1075624 14 132/113 0 history 0
+uncovered 608218 124 rule 5 via 290811 20 2/ 0 history 1
+uncovered 608535 108 rule 5 via 1347933 20 2/ 0 history 1
+uncovered 608535 109 rule 5 via 1347933 20 2/ 0 history 1
+uncovered 612299 109 rule 5 via 1350859 20 2/ 0 history 1
+uncovered 612300 109 rule 5 via 312210 1 2/2 0 history 1
+uncovered 613116 202 rule -2 via 626241 3 /2 0 history 0
+uncovered 614820 109 rule 5 via 1353381 20 2/ 0 history 1
+uncovered 614821 109 rule 5 via 1353381 20 2/ 0 history 1
+uncovered 614824 108 rule 5 via 1353384 20 2/ 0 history 1
+uncovered 616365 133 rule 5 via 1353834 20 2/1 0 history 1
+uncovered 616903 193 rule 5 via 1347163 20 2113/2 1 history 1
+uncovered 616912 107 rule 5 via 303110 2 2/13 0 history 5
+uncovered 617287 45 rule 5 via 746604 3 32/2113 0 history 1
+uncovered 617359 4 rule 5 via 1360091 5 2113/2 1 history 1
+uncovered 617360 4 rule 5 via 1360091 5 2113/2 1 history 1
+uncovered 617362 3 rule 5 via 1360089 5 2113/2 1 history 1
+uncovered 617634 131 rule -2 via 556021 7 1131/2 1 history 0
+uncovered 617877 4 rule 5 via 1347249 20 21131/32 1 history 7
+uncovered 621448 113 rule 1 via 1343803 20 211213/32 1 history 0
+uncovered 621468 31 rule -2 via 1194817 3 2/3 0 history 0
+uncovered 621469 31 rule -2 via 1177387 3 2/3 0 history 0
+uncovered 623632 105 rule 5 via 245515 5 132/3123 0 history 1
+uncovered 623632 105 rule 2 via 1125420 5 132/3123 0 history 0
+uncovered 624470 105 rule 5 via 535139 2 33/2 1 history 1
+uncovered 625996 162 rule 9 via 1065888 16 13/2 1 history 0
+uncovered 626810 142 rule 5 via 1097773 20 13/32 1 history 3
+uncovered 627812 126 rule 5 via 1367210 20 2/ 0 history 1
+uncovered 627928 125 rule 5 via 1367326 20 2/ 0 history 1
+uncovered 628383 85 rule 5 via 1366943 20 2/ 0 history 1
+uncovered 628473 146 rule 5 via 1367034 20 2/ 0 history 1
+uncovered 628474 146 rule 5 via 311066 20 2/ 0 history 1
+uncovered 628512 122 rule 4 via 315995 1 2/2 0 history 0
+uncovered 628592 126 rule 5 via 1358032 4 2/ 0 history 7
+uncovered 629047 111 rule 5 via 1357542 5 2/2 0 history 1
+uncovered 629364 125 rule 5 via 1343791 20 2/ 0 history 1
+uncovered 629365 125 rule 5 via 1343791 20 2/ 0 history 1
+uncovered 629598 124 rule 5 via 313028 20 2/ 0 history 1
+uncovered 629601 124 rule 5 via 1368999 20 2/ 0 history 1
+uncovered 629630 35 rule -2 via 981773 4 2/ 0 history 0
+uncovered 629720 19 rule -2 via 1193138 3 2/ 0 history 0
+uncovered 629721 19 rule -2 via 1193139 3 2/ 0 history 0
+uncovered 630054 86 rule 5 via 981359 1 2/ 0 history 7
+uncovered 630182 118 rule 5 via 1356325 1 2/ 0 history 7
+uncovered 630183 118 rule 5 via 1356326 1 2/ 0 history 7
+uncovered 630220 115 rule 5 via 1367084 20 2/3 0 history 1
+uncovered 630221 115 rule 5 via 771319 2 3/2 1 history 1
+uncovered 630222 115 rule 5 via 1469991 5 2132/1113 0 history 1
+uncovered 630223 115 rule 5 via 102598 20 3/2 1 history 7
+uncovered 630268 126 rule 5 via 1347163 20 2/ 0 history 1
+uncovered 630285 111 rule 5 via 1363148 1 2/ 0 history 1
+uncovered 630638 120 rule 5 via 1362664 1 2/ 0 history 1
+uncovered 630639 120 rule 5 via 1362664 1 2/ 0 history 1
+uncovered 631000 142 rule 5 via 1344508 20 2/ 0 history 1
+uncovered 631379 74 rule 1 via 1343803 20 21121/32 1 history 0
+uncovered 631398 20 rule -2 via 1194817 3 2/ 0 history 0
+uncovered 631399 20 rule -2 via 1177387 3 2/ 0 history 0
+uncovered 632205 31 rule 5 via 605812 2 32/211 0 history 1
+uncovered 632231 1 rule 5 via 314938 7 211/32 1 history 1
+uncovered 632240 3 rule 5 via 1087890 16 132/211 0 history 1
+uncovered 632659 198 rule 5 via 1347163 20 211/2 1 history 1
+uncovered 639661 9 rule -2 via 1026259 6 21/1 0 history 0
+uncovered 646386 11 rule -2 via 552504 3 1/2 0 history 0
+uncovered 648059 11 rule -2 via 1177387 3 2/ 1 history 0
+uncovered 650839 3 rule 7 via 702873 3 121/321 0 history 0
+uncovered 651426 43 rule -2 via 156076 6 11/ 1 history 0
+uncovered 652500 43 rule 5 via 1350018 8 2113/1 1 history 1
+uncovered 660718 20 rule 4 via 486972 20 21121/331 0 history 0
+uncovered 663815 14 rule -2 via 1177387 3 2/ 1 history 0
+uncovered 663816 14 rule -2 via 552504 3 1/2 0 history 0
+uncovered 664083 66 rule 7 via 698110 20 121/2 0 history 0
+uncovered 664632 11 rule -2 via 1026259 6 21/1 0 history 0
+uncovered 667972 9 rule -2 via 1047205 6 21/1 0 history 0
+uncovered 668066 1 rule 2 via 520988 4 121/31 0 history 0
+uncovered 669997 85 rule -2 via 564412 20 1/1 0 history 0
+uncovered 670483 36 rule -2 via 686992 4 /1 0 history 0
+uncovered 670583 101 rule -2 via 262614 20 11/ 1 history 0
+uncovered 674856 9 rule -2 via 1459254 1 21/ 1 history 0
+uncovered 683255 11 rule -2 via 591048 3 1/2 0 history 0
+uncovered 687100 196 rule 5 via 1353381 20 211/ 1 history 1
+uncovered 687115 192 rule -2 via 720139 3 1/ 1 history 0
+uncovered 687692 42 rule 5 via 1350860 20 2113/1 1 history 1
+uncovered 687693 42 rule 5 via 1350859 20 2113/1 1 history 1
+uncovered 687695 42 rule 5 via 1350857 20 2113/1 1 history 1
+uncovered 687879 30 rule 5 via 1358032 4 2113/21 1 history 7
+uncovered 687880 30 rule 5 via 1358032 4 2113/21 1 history 7
+uncovered 688107 39 rule 5 via 1358032 4 21131/21 1 history 7
+uncovered 689379 9 rule -2 via 583100 8 1/2 0 history 0
+uncovered 695800 8 rule -2 via 1281219 8 31/1 1 history 0
+uncovered 695801 8 rule -2 via 1072635 6 1/ 1 history 0
+uncovered 699828 11 rule -2 via 1459254 1 21/ 1 history 0
+uncovered 702610 28 rule 5 via 1350859 20 211/1 1 history 1
+uncovered 702858 192 rule 5 via 1353381 20 211/ 1 history 1
+uncovered 702873 187 rule -2 via 614806 5 11/ 1 history 0
+uncovered 703167 9 rule -2 via 1072635 6 1/ 1 history 0
+uncovered 703997 192 rule -2 via 722740 9 /11 0 history 0
+uncovered 704231 201 rule 5 via 1337458 20 21/ 0 history 1
+uncovered 704232 201 rule 5 via 1337458 20 21/ 0 history 1
+uncovered 704233 201 rule 5 via 1357268 5 21/1 0 history 1
+uncovered 704487 198 rule 5 via 1364272 1 21/1 0 history 1
+uncovered 704556 194 rule 5 via 1356753 1 21/1 0 history 1
+uncovered 704817 192 rule 4 via 1337541 20 21/11 0 history 0
+uncovered 705067 201 rule 5 via 1338294 20 21/ 0 history 1
+uncovered 705068 201 rule 5 via 1338294 20 21/ 0 history 1
+uncovered 705069 201 rule 5 via 1338295 20 21/ 0 history 1
+uncovered 705070 201 rule 5 via 1338296 20 21/ 0 history 1
+uncovered 705320 199 rule 5 via 1338294 20 21/1 0 history 1
+uncovered 705321 199 rule 5 via 1338295 20 21/1 0 history 1
+uncovered 705322 199 rule 5 via 1338296 20 21/1 0 history 1
+uncovered 705323 199 rule 5 via 1339135 20 21/1 0 history 1
+uncovered 705906 201 rule 5 via 1339133 20 21/ 0 history 1
+uncovered 705907 201 rule 5 via 1339134 20 21/ 0 history 1
+uncovered 705908 201 rule 5 via 1339134 20 21/ 0 history 1
+uncovered 706157 199 rule 5 via 1355055 1 21/1 0 history 1
+uncovered 706158 199 rule 5 via 1355055 1 21/1 0 history 1
+uncovered 706159 199 rule 5 via 1355056 1 21/1 0 history 1
+uncovered 706160 199 rule 5 via 1355057 1 21/1 0 history 1
+uncovered 706407 177 rule 5 via 1339634 20 21/ 0 history 7
+uncovered 706408 177 rule 5 via 1339634 20 21/ 0 history 7
+uncovered 706744 201 rule 5 via 1339971 20 21/ 0 history 1
+uncovered 706745 201 rule 5 via 1339971 20 21/ 0 history 1
+uncovered 706746 201 rule 5 via 1339972 20 21/ 0 history 1
+uncovered 706747 201 rule 5 via 1339973 20 21/ 0 history 1
+uncovered 706997 199 rule 5 via 1337458 20 21/1 0 history 1
+uncovered 707572 201 rule 5 via 1367326 20 21/2 0 history 1
+uncovered 708409 201 rule 5 via 313029 20 21/2 0 history 1
+uncovered 708410 201 rule 5 via 313029 20 21/2 0 history 1
+uncovered 708412 201 rule 5 via 1368999 20 21/2 0 history 1
+uncovered 708413 201 rule 5 via 1368999 20 21/2 0 history 1
+uncovered 708414 202 rule 5 via 313033 20 21/2 0 history 1
+uncovered 708998 202 rule 5 via 1349603 20 21/2 0 history 1
+uncovered 709247 201 rule 5 via 1372336 1 21/2 0 history 1
+uncovered 709250 201 rule 5 via 1372339 1 21/2 0 history 1
+uncovered 709251 201 rule 5 via 1372339 1 21/2 0 history 1
+uncovered 709573 206 rule 5 via 1371823 3 21/2 0 history 1
+uncovered 710099 200 rule 5 via 1343325 20 21/ 0 history 1
+uncovered 710226 203 rule 5 via 1367210 20 21/21 0 history 1
+uncovered 710342 199 rule 5 via 313029 20 21/21 0 history 1
+uncovered 710345 199 rule 5 via 1368999 20 21/21 0 history 1
+uncovered 710346 199 rule 5 via 1370678 1 21/21 0 history 1
+uncovered 710346 200 rule 5 via 1372340 2 21/21 0 history 1
+uncovered 710565 190 rule 5 via 1343791 20 21/ 0 history 1
+uncovered 710565 191 rule 5 via 1343791 20 21/ 0 history 1
+uncovered 710631 185 rule 0 via 1192902 16 21/3 0 history 0
+uncovered 711405 204 rule 5 via 1344631 20 21/ 0 history 1
+uncovered 711697 195 rule 5 via 289028 20 1/21 1 history 5
+uncovered 711926 193 rule 5 via 1344550 20 21/1 0 history 1
+uncovered 712345 193 rule 5 via 1344550 20 21/11 0 history 1
+uncovered 713481 197 rule 2 via 1075624 14 1321/113 0 history 0
+uncovered 713552 150 rule 5 via 290811 20 21/ 0 history 1
+uncovered 713889 206 rule 5 via 1367084 20 21/3 0 history 1
+uncovered 713890 206 rule 5 via 311119 20 21/3 0 history 6
+uncovered 713891 206 rule 5 via 282794 20 21/3 0 history 6
+uncovered 714461 192 rule 2 via 1075624 14 1321/1131 0 history 0
+uncovered 714472 192 rule -2 via 1085788 5 21/31 0 history 0
+uncovered 714707 201 rule 5 via 1347933 20 21/ 0 history 1
+uncovered 715278 193 rule 5 via 1344550 20 21/113 0 history 1
+uncovered 716376 203 rule 5 via 1349603 20 21/ 0 history 1
+uncovered 716777 11 rule -2 via 1038275 3 2/ 1 history 0
+uncovered 717340 195 rule 5 via 1350453 1 21/2 0 history 1
+uncovered 717349 202 rule 5 via 1350462 1 21/2 0 history 1
+uncovered 717410 191 rule 5 via 1350523 1 21/2 0 history 1
+uncovered 717633 201 rule 5 via 312210 1 21/2 0 history 1
+uncovered 717634 201 rule 5 via 312210 1 21/2 0 history 1
+uncovered 718286 205 rule 5 via 1347163 20 21/2 0 history 1
+uncovered 718450 11 rule -2 via 626241 3 1/2 0 history 0
+uncovered 718656 191 rule 5 via 1362664 1 21/2 0 history 1
+uncovered 720140 198 rule -2 via 614806 5 1/ 0 history 0
+uncovered 720154 200 rule 5 via 1353381 20 21/ 0 history 1
+uncovered 720155 200 rule 5 via 1353381 20 21/ 0 history 1
+uncovered 720402 199 rule 5 via 312210 1 21/21 0 history 1
+uncovered 720403 199 rule 5 via 1350860 20 21/1 0 history 1
+uncovered 722083 198 rule 5 via 1353381 20 21/1 0 history 1
+uncovered 722084 198 rule 5 via 1343325 20 21/1 0 history 1
+uncovered 722570 163 rule 0 via 409406 1 21/3 0 history 0
+uncovered 722740 183 rule -2 via 304023 3 21/3 0 history 0
+uncovered 722787 159 rule -2 via 737705 5 /3 0 history 0
+uncovered 722787 160 rule -2 via 737705 5 /3 0 history 0
+uncovered 722815 193 rule 5 via 1357973 3 21/113 0 history 1
+uncovered 722887 42 rule 5 via 1351700 8 2113/1 1 history 1
+uncovered 723075 30 rule 5 via 1347163 20 2113/21 1 history 1
+uncovered 723084 205 rule 5 via 303529 1 21/3 0 history 2
+uncovered 723302 39 rule 5 via 1347163 20 21131/21 1 history 1
+uncovered 723805 172 rule -2 via 304023 3 21/31 0 history 0
+uncovered 724344 205 rule 5 via 1357463 11 21/2 0 history 1
+uncovered 725554 124 rule -2 via 861614 5 1/ 1 history 0
+uncovered 725973 124 rule -2 via 861614 5 11/ 1 history 0
+uncovered 729804 205 rule 5 via 245515 5 1321/3123 0 history 1
+uncovered 729927 202 rule 5 via 1344631 20 21/3 0 history 1
+uncovered 730641 205 rule 5 via 1365371 4 21/3 0 history 1
+uncovered 730641 205 rule 2 via 1062276 13 1321/33 0 history 0
+uncovered 730996 8 rule -2 via 1283989 7 31/ 1 history 0
+uncovered 732167 103 rule 9 via 1065888 16 13/21 1 history 0
+uncovered 732168 103 rule 9 via 1065888 16 13/21 1 history 0
+uncovered 732884 192 rule 5 via 1356753 1 21/1 0 history 1
+uncovered 733984 166 rule 5 via 1367210 20 21/ 0 history 1
+uncovered 734206 14 rule -2 via 626241 3 1/2 0 history 0
+uncovered 734381 200 rule 5 via 1357542 5 21/2 0 history 1
+uncovered 735536 185 rule 5 via 1343791 20 21/ 0 history 1
+uncovered 735972 193 rule 5 via 1362664 1 21/ 0 history 1
+uncovered 736338 204 rule 2 via 1062276 13 1321/33 0 history 0
+uncovered 736354 204 rule 5 via 1356325 1 21/ 0 history 7
+uncovered 736383 206 rule 5 via 1356354 2 21/ 0 history 1
+uncovered 736392 206 rule 5 via 1367084 20 21/3 0 history 1
+uncovered 736393 206 rule 5 via 771319 2 3/21 1 history 1
+uncovered 736402 206 rule 5 via 1360511 1 21/ 0 history 1
+uncovered 736403 206 rule 5 via 1360511 1 21/ 0 history 1
+uncovered 736440 173 rule 5 via 1347163 20 21/ 0 history 1
+uncovered 738053 191 rule 5 via 1354221 9 211/ 1 history 1
+uncovered 738363 9 rule -2 via 1283989 7 31/ 1 history 0
+uncovered 739429 18 rule 5 via 1364272 1 211/1 0 history 1
+uncovered 739778 32 rule -2 via 556021 7 11311/211 1 history 0
+uncovered 740262 17 rule 5 via 1338294 20 211/1 0 history 1
+uncovered 740263 17 rule 5 via 1338294 20 211/1 0 history 1
+uncovered 740264 17 rule 5 via 1338295 20 211/1 0 history 1
+uncovered 740265 17 rule 5 via 1338296 20 211/1 0 history 1
+uncovered 740867 39 rule -2 via 721595 5 1/1 0 history 0
+uncovered 741100 17 rule 5 via 1355055 1 211/1 0 history 1
+uncovered 741101 17 rule 5 via 1355056 1 211/1 0 history 1
+uncovered 741102 17 rule 5 via 1355056 1 211/1 0 history 1
+uncovered 741452 32 rule -2 via 670475 20 1/ 0 history 0
+uncovered 741705 39 rule -2 via 758748 8 /11 0 history 0
+uncovered 741938 17 rule 5 via 1337457 20 211/1 0 history 1
+uncovered 741940 17 rule 5 via 1337458 20 211/1 0 history 1
+uncovered 742900 4 rule 5 via 1337458 20 211/12 0 history 1
+uncovered 743737 4 rule 5 via 1350020 7 211/12 0 history 1
+uncovered 743738 4 rule 5 via 1350021 7 211/12 0 history 1
+uncovered 744515 2 rule 5 via 1371823 3 211/2 0 history 1
+uncovered 744516 2 rule 5 via 1371823 3 211/2 0 history 1
+uncovered 744550 2 rule 5 via 1371858 1 211/2 0 history 1
+uncovered 744779 12 rule 5 via 1349603 20 211/2 0 history 1
+uncovered 745036 14 rule 5 via 1349603 20 211/21 0 history 1
+uncovered 745050 1 rule 5 via 1364735 9 211/21 0 history 1
+uncovered 745051 1 rule 5 via 1343791 20 211/21 0 history 1
+uncovered 745169 9 rule 5 via 1367210 20 211/21 0 history 1
+uncovered 745285 16 rule 5 via 313029 20 211/21 0 history 1
+uncovered 745288 17 rule 5 via 1368999 20 211/21 0 history 1
+uncovered 746867 31 rule 5 via 1344549 20 211/1 0 history 1
+uncovered 746868 31 rule 5 via 1344550 20 211/1 0 history 1
+uncovered 746903 1 rule 5 via 288617 20 211/1 0 history 1
+uncovered 748124 31 rule 5 via 1344549 20 211/11 0 history 1
+uncovered 748125 31 rule 5 via 1344550 20 211/11 0 history 1
+uncovered 748154 195 rule -2 via 254825 20 1/ 0 history 0
+uncovered 748160 1 rule 5 via 288617 20 211/11 0 history 2
+uncovered 750220 31 rule 5 via 1344550 20 211/113 0 history 1
+uncovered 750249 195 rule -2 via 257758 20 1/ 0 history 0
+uncovered 750255 1 rule 5 via 288617 20 211/113 0 history 2
+uncovered 751220 72 rule -2 via 716277 5 1/ 0 history 0
+uncovered 751324 193 rule -2 via 257758 20 1/1 0 history 0
+uncovered 752904 6 rule 5 via 1367668 1 211/2 0 history 1
+uncovered 753129 12 rule 5 via 1350462 1 211/2 0 history 1
+uncovered 753130 12 rule 5 via 1350462 1 211/2 0 history 1
+uncovered 753147 12 rule 5 via 1350480 1 211/2 0 history 1
+uncovered 753191 35 rule 5 via 1350523 1 211/2 0 history 1
+uncovered 753227 5 rule 5 via 1358032 4 211/2 0 history 7
+uncovered 753610 1 rule 5 via 1360092 5 211/2 0 history 1
+uncovered 753611 1 rule 5 via 1360092 5 211/2 0 history 1
+uncovered 754066 5 rule 5 via 1347163 20 211/2 0 history 1
+uncovered 754489 38 rule 7 via 683893 1 121/1 1 history 0
+uncovered 755158 6 rule 5 via 1358032 4 211/21 0 history 7
+uncovered 755345 17 rule 5 via 1350859 20 211/1 0 history 1
+uncovered 755346 17 rule 5 via 1350860 20 211/1 0 history 1
+uncovered 757026 18 rule 5 via 1343325 20 211/1 0 history 1
+uncovered 757027 18 rule 5 via 1343325 20 211/1 0 history 1
+uncovered 757028 18 rule 5 via 1343326 20 211/1 0 history 1
+uncovered 757758 31 rule 5 via 1357973 3 211/113 0 history 1
+uncovered 758077 45 rule 5 via 1343327 20 2113/1 1 history 1
+uncovered 758078 45 rule 5 via 1343326 20 2113/1 1 history 1
+uncovered 758079 45 rule 5 via 1343325 20 2113/1 1 history 1
+uncovered 758080 45 rule 5 via 1354219 9 2113/1 1 history 1
+uncovered 758748 67 rule -2 via 722740 9 1/1 0 history 0
+uncovered 760813 64 rule 5 via 1358262 9 211/1 0 history 1
+uncovered 765587 41 rule 4 via 381802 20 3211/33 0 history 0
+uncovered 765589 8 rule 2 via 1062276 13 13211/333 0 history 0
+uncovered 765605 9 rule 5 via 1356326 1 211/3 0 history 7
+uncovered 765633 3 rule 5 via 1356354 2 211/3 0 history 1
+uncovered 765634 3 rule 5 via 1356354 2 211/3 0 history 1
+uncovered 765643 4 rule 5 via 771319 2 33/211 1 history 1
+uncovered 765644 4 rule 5 via 771319 2 33/211 1 history 1
+uncovered 765653 4 rule 5 via 316134 2 211/33 0 history 1
+uncovered 767110 206 rule 9 via 694730 20 3211/13 0 history 0
+uncovered 767758 23 rule 5 via 1364272 1 211/1 0 history 1
+uncovered 767827 35 rule 5 via 1356753 1 211/1 0 history 1
+uncovered 768588 22 rule 5 via 1337456 20 211/1 0 history 1
+uncovered 768589 22 rule 5 via 1337458 20 211/1 0 history 1
+uncovered 768590 22 rule 5 via 1337458 20 211/1 0 history 1
+uncovered 769367 1 rule 5 via 1360092 5 211/2 0 history 1
+uncovered 769741 205 rule 9 via 694730 20 3211/132 0 history 0
+uncovered 770256 21 rule 5 via 313029 20 211/21 0 history 1
+uncovered 770259 21 rule 5 via 1368999 20 211/21 0 history 1
+uncovered 770260 21 rule 5 via 1368999 20 211/21 0 history 1
+uncovered 770371 123 rule -2 via 700232 20 1/ 0 history 0
+uncovered 770479 44 rule 5 via 1343791 20 211/ 0 history 1
+uncovered 771048 1 rule 5 via 288617 20 211/113 0 history 2
+uncovered 771281 6 rule 5 via 1365371 4 211/3 0 history 1
+uncovered 771297 6 rule 5 via 1356325 1 211/ 0 history 7
+uncovered 771326 2 rule 5 via 1356354 2 211/ 0 history 1
+uncovered 771335 2 rule 5 via 1367084 20 211/3 0 history 1
+uncovered 771336 2 rule 5 via 771319 2 3/211 1 history 1
+uncovered 771345 2 rule 5 via 1360511 1 211/ 0 history 1
+uncovered 771764 1 rule 5 via 1360092 5 211/ 0 history 1
+uncovered 771765 1 rule 5 via 1360092 5 211/ 0 history 1
+uncovered 771937 22 rule 5 via 1350859 20 211/1 0 history 1
+uncovered 771938 22 rule 5 via 1350860 20 211/1 0 history 1
+uncovered 772784 23 rule 5 via 1343325 20 211/1 0 history 1
+uncovered 772785 23 rule 5 via 1343325 20 211/1 0 history 1
+uncovered 772786 23 rule 5 via 1343326 20 211/1 0 history 1
+uncovered 772817 53 rule 5 via 1355490 9 211/ 1 history 1
+uncovered 772818 53 rule 5 via 1355489 9 211/ 1 history 1
+uncovered 772964 64 rule 5 via 1355489 9 211/ 0 history 1
+uncovered 772995 30 rule 5 via 1343326 20 211/1 1 history 1
+uncovered 772995 31 rule 5 via 1343327 20 211/1 1 history 1
+uncovered 772996 30 rule 5 via 1343326 20 211/1 1 history 1
+uncovered 772997 30 rule 5 via 1343325 20 211/1 1 history 1
+uncovered 774480 181 rule 5 via 288540 20 2113/3311 0 history 1
+uncovered 774481 181 rule 5 via 1344508 20 2113/3311 0 history 1
+uncovered 774485 182 rule 5 via 309293 9 2113/2311 0 history 3
+uncovered 774494 180 rule 5 via 1366943 20 2113/2311 0 history 1
+uncovered 774494 181 rule 5 via 1366943 20 2113/2311 0 history 1
+uncovered 774598 189 rule 5 via 1344631 20 2113/311 0 history 1
+uncovered 775474 19 rule -2 via 740028 5 3/1 0 history 0
+uncovered 778743 201 rule 5 via 1358032 4 2113/212 0 history 7
+uncovered 778812 200 rule 5 via 1367211 20 2113/212 0 history 1
+uncovered 779433 187 rule 5 via 1356362 6 2113/312 0 history 1
+uncovered 779434 187 rule 5 via 1356363 4 2113/312 0 history 1
+uncovered 779435 187 rule 5 via 1367084 20 2113/3312 0 history 1
+uncovered 779437 186 rule 5 via 311119 20 2113/3312 0 history 6
+uncovered 780676 200 rule 5 via 1347163 20 2113/2121 0 history 1
+uncovered 780744 199 rule 5 via 1367211 20 2113/2121 0 history 1
+uncovered 780862 170 rule 5 via 1337457 20 2113/121 0 history 1
+uncovered 780863 170 rule 5 via 1337458 20 2113/121 0 history 1
+uncovered 780865 194 rule 5 via 313033 20 2113/2121 0 history 1
+uncovered 781030 196 rule 5 via 1343791 20 2113/213 0 history 1
+uncovered 781030 200 rule 5 via 1343791 20 2113/213 0 history 1
+uncovered 782534 168 rule 5 via 313241 20 2113/31 0 history 1
+uncovered 788614 205 rule 5 via 1353834 20 2113/132 0 history 1
+uncovered 790080 170 rule 5 via 1343325 20 2113/121 0 history 1
+uncovered 792616 170 rule -2 via 263657 11 3211/13 1 history 0
+uncovered 792616 171 rule -2 via 263657 11 3211/13 1 history 0
+uncovered 792617 170 rule -2 via 304023 3 211/3 1 history 0
+uncovered 793107 174 rule 5 via 302281 4 2113/113 1 history 1
+uncovered 794425 31 rule 5 via 1343346 20 211312/13 1 history 1
+uncovered 799706 194 rule 5 via 1360089 5 2113/23 0 history 1
+uncovered 799709 191 rule 5 via 1360092 5 2113/23 0 history 1
+uncovered 799746 188 rule 5 via 1087890 16 1323/2113 1 history 1
+uncovered 799748 187 rule 5 via 301975 11 2113/1123 0 history 1
+uncovered 799756 201 rule 5 via 301550 6 2113/223 0 history 1
+uncovered 799806 183 rule 5 via 301708 5 2113/23 0 history 5
+uncovered 799807 183 rule 5 via 781322 7 1223/2113 1 history 1
+uncovered 799826 184 rule 5 via 1370160 7 2113/23 0 history 1
+uncovered 799827 184 rule 5 via 1370160 7 2113/23 0 history 1
+uncovered 799828 184 rule 5 via 1371823 3 2113/23 0 history 1
+uncovered 800549 190 rule 5 via 288617 20 2113/1133 0 history 1
+uncovered 801639 191 rule 5 via 1360089 5 2113/231 0 history 1
+uncovered 801642 187 rule 5 via 1360092 5 2113/231 0 history 1
+uncovered 801689 199 rule 5 via 301550 6 2113/2231 0 history 1
+uncovered 801932 177 rule 5 via 311119 20 2113/331 0 history 6
+uncovered 801932 178 rule 5 via 1347118 20 2113/31 0 history 6
+uncovered 801933 177 rule 5 via 1347118 20 2113/31 0 history 6
+uncovered 801962 133 rule 5 via 1344598 20 2113/31 0 history 1
+uncovered 802809 205 rule 5 via 1344508 20 2113/3311 0 history 1
+uncovered 802810 205 rule 5 via 1359498 10 2113/3311 0 history 1
+uncovered 802811 205 rule 5 via 303531 5 2113/3311 0 history 1
+uncovered 802812 205 rule 5 via 312735 20 2113/3311 0 history 1
+uncovered 802813 205 rule 5 via 1365261 9 2113/2311 0 history 1
+uncovered 802823 205 rule 5 via 1337891 20 2113/311 0 history 1
+uncovered 805071 183 rule 5 via 1372080 9 2113/322 0 history 1
+uncovered 805072 183 rule 5 via 1355950 10 2113/112 0 history 1
+uncovered 805103 204 rule 5 via 1364765 10 2113/22 0 history 1
+uncovered 805104 204 rule 5 via 1339633 20 2113/22 0 history 1
+uncovered 806054 199 rule 5 via 1343791 20 2113/21 0 history 1
+uncovered 806054 202 rule 5 via 1343791 20 2113/21 0 history 1
+uncovered 806493 132 rule 5 via 1350470 2 2113/3 0 history 1
+uncovered 806998 205 rule 5 via 1337926 20 2113/221 0 history 1
+uncovered 807775 192 rule -2 via 1424039 5 3/ 0 history 0
+uncovered 807781 156 rule 5 via 1358032 4 2113/21 0 history 7
+uncovered 807782 156 rule 5 via 1347163 20 2113/21 0 history 1
+uncovered 808028 5 rule 5 via 303112 6 211/13 1 history 1
+uncovered 808031 5 rule 5 via 303110 2 211/13 1 history 1
+uncovered 809299 165 rule 5 via 311119 20 2113/331 0 history 6
+uncovered 809299 166 rule 5 via 102598 20 331/2113 1 history 7
+uncovered 809345 182 rule 2 via 940995 14 3/1 0 history 0
+uncovered 809346 182 rule 2 via 940996 14 3/1 0 history 0
+uncovered 810284 56 rule 5 via 1363866 20 21131/311 0 history 1
+uncovered 810301 57 rule 5 via 1337891 20 21131/311 0 history 1
+uncovered 815240 49 rule 5 via 1356362 6 21131/312 0 history 1
+uncovered 815244 51 rule 5 via 1347118 20 21131/312 0 history 6
+uncovered 815301 55 rule 5 via 1344626 20 21131/312 0 history 7
+uncovered 815302 55 rule 5 via 1344626 20 21131/312 0 history 7
+uncovered 815774 4 rule -2 via 778035 9 1/1 0 history 0
+uncovered 816381 101 rule -2 via 805598 5 1/3 0 history 0
+uncovered 816556 37 rule -2 via 266086 6 3/ 1 history 0
+uncovered 816836 29 rule 5 via 1343791 20 21131/213 0 history 1
+uncovered 816837 18 rule 5 via 1343791 20 21131/213 0 history 1
+uncovered 816879 53 rule -2 via 245515 5 13/31 1 history 0
+uncovered 823589 5 rule 5 via 1338792 20 21131/222 0 history 1
+uncovered 823589 6 rule 5 via 1338792 20 21131/222 0 history 1
+uncovered 823590 5 rule 5 via 1338792 20 21131/222 0 history 1
+uncovered 823590 6 rule 5 via 1338792 20 21131/222 0 history 1
+uncovered 823996 82 rule -2 via 760906 5 1132/31 1 history 0
+uncovered 824132 57 rule 5 via 1357463 11 2/ 1 history 1
+uncovered 832813 56 rule -2 via 581715 5 13/1 1 history 0
+uncovered 835220 9 rule 5 via 1364765 10 21131/223 0 history 1
+uncovered 835221 9 rule 5 via 1339633 20 21131/223 0 history 1
+uncovered 835222 9 rule 5 via 1339634 20 21131/223 0 history 7
+uncovered 836607 39 rule 5 via 1360089 5 21131/231 0 history 1
+uncovered 836608 39 rule 5 via 1360089 5 21131/231 0 history 1
+uncovered 837651 96 rule 2 via 1075624 14 13/ 1 history 0
+uncovered 837652 96 rule 2 via 1075624 14 13/ 1 history 0
+uncovered 838613 5 rule 5 via 1363866 20 21131/311 0 history 1
+uncovered 838629 5 rule 5 via 1337891 20 21131/311 0 history 1
+uncovered 838630 5 rule 5 via 1337891 20 21131/311 0 history 1
+uncovered 840007 5 rule 5 via 1346667 20 21131/112 0 history 1
+uncovered 840040 52 rule 5 via 1368741 20 21131/322 0 history 1
+uncovered 840041 52 rule 5 via 1346702 20 21131/112 0 history 1
+uncovered 840072 6 rule 5 via 1339633 20 21131/22 0 history 1
+uncovered 840072 7 rule 5 via 1339633 20 21131/22 0 history 1
+uncovered 840073 6 rule 5 via 1339633 20 21131/22 0 history 1
+uncovered 840073 7 rule 5 via 1339633 20 21131/22 0 history 1
+uncovered 840076 6 rule 5 via 1347249 20 21131/32 0 history 7
+uncovered 840211 9 rule 5 via 1356362 6 21131/312 0 history 1
+uncovered 840211 10 rule 5 via 1356362 6 21131/312 0 history 1
+uncovered 840212 9 rule 5 via 1356362 6 21131/312 0 history 1
+uncovered 840212 10 rule 5 via 1356362 6 21131/312 0 history 1
+uncovered 840215 9 rule 5 via 1347118 20 21131/312 0 history 6
+uncovered 840215 12 rule 5 via 1347118 20 21131/312 0 history 6
+uncovered 840216 12 rule 5 via 1347118 20 21131/312 0 history 7
+uncovered 840745 6 rule -2 via 778035 9 1/1 0 history 0
+uncovered 841737 52 rule 5 via 1353834 20 21131/13 0 history 1
+uncovered 841882 9 rule 5 via 1364728 5 21131/213 0 history 1
+uncovered 841882 10 rule 5 via 1364728 5 21131/213 0 history 1
+uncovered 841883 9 rule 5 via 1364729 6 21131/213 0 history 1
+uncovered 841883 10 rule 5 via 1364729 6 21131/213 0 history 1
+uncovered 841888 9 rule 5 via 1343790 20 21131/213 0 history 1
+uncovered 841889 9 rule 5 via 1343790 20 21131/213 0 history 1
+uncovered 841889 12 rule 5 via 1343791 20 21131/213 0 history 1
+uncovered 843360 106 rule 5 via 1355950 10 211/1 1 history 1
+uncovered 844267 86 rule 5 via 311119 20 21131/331 0 history 6
+uncovered 844268 86 rule 5 via 1347118 20 21131/31 0 history 6
+uncovered 844268 87 rule 5 via 1347118 20 21131/31 0 history 6
+uncovered 851648 166 rule -2 via 195948 8 13/2 1 history 0
+uncovered 862389 178 rule 5 via 302294 9 211/ 1 history 1
+uncovered 867582 163 rule -2 via 583100 8 13/2 1 history 0
+uncovered 878825 202 rule 5 via 1357585 9 211/ 1 history 1
+uncovered 897352 112 rule 5 via 1359080 10 21/ 1 history 1
+uncovered 899120 47 rule 5 via 1357463 11 2113/21 1 history 1
+uncovered 914184 103 rule 5 via 302294 9 211/1 1 history 5
+uncovered 914185 103 rule 5 via 1358262 9 211/1 1 history 1
+uncovered 916424 60 rule -2 via 916757 4 /11 0 history 0
+uncovered 932129 95 rule 5 via 1359080 10 21/1 1 history 1
+uncovered 951506 54 rule -2 via 445523 2 111/ 1 history 0
+uncovered 952343 54 rule -2 via 726674 2 11/ 1 history 0
+uncovered 953181 54 rule -2 via 1392702 2 3/11 0 history 0
+uncovered 957252 68 rule -2 via 664632 2 3/3 0 history 0
+uncovered 962895 201 rule -2 via 646300 6 3/112 0 history 0
+uncovered 968269 150 rule 7 via 700628 20 1213/2211 0 history 0
+uncovered 968747 203 rule 5 via 983521 10 2113/3 1 history 7
+uncovered 971824 77 rule -2 via 724574 7 3/1 0 history 0
+uncovered 972243 77 rule -2 via 971824 6 /1 0 history 0
+uncovered 975769 58 rule -2 via 551074 2 3/ 1 history 0
+uncovered 975770 58 rule -2 via 551073 2 3/ 1 history 0
+uncovered 978115 77 rule -2 via 1466371 5 3/ 1 history 0
+uncovered 978209 191 rule 2 via 520988 4 1213/313 0 history 0
+uncovered 979831 74 rule -2 via 726674 2 11/ 1 history 0
+uncovered 980330 116 rule -2 via 704500 1 3/1 0 history 0
+uncovered 981687 30 rule -2 via 1404165 2 3/ 0 history 0
+uncovered 981773 114 rule -2 via 1159070 5 1121/3 1 history 0
+uncovered 982304 77 rule -2 via 551074 2 3/ 1 history 0
+uncovered 982305 77 rule -2 via 551073 2 3/ 1 history 0
+uncovered 982361 12 rule -2 via 1423699 7 23/3 1 history 0
+uncovered 984027 206 rule 7 via 700628 20 1213/2211 0 history 0
+uncovered 985335 119 rule -2 via 1149713 7 / 1 history 0
+uncovered 1027379 200 rule -2 via 991765 4 1/ 0 history 0
+uncovered 1027380 200 rule -2 via 164930 4 1/1 1 history 0
+uncovered 1052351 196 rule -2 via 991764 4 1/ 0 history 0
+uncovered 1052352 196 rule -2 via 991765 4 1/ 0 history 0
+uncovered 1062577 202 rule -2 via 632969 7 3/21 0 history 0
+uncovered 1062578 202 rule -2 via 1271161 7 3/1 0 history 0
+uncovered 1064634 181 rule -2 via 1275986 14 3/ 0 history 0
+uncovered 1064637 181 rule -2 via 1275988 14 3/ 0 history 0
+uncovered 1067567 181 rule -2 via 1278081 14 3/ 0 history 0
+uncovered 1067570 181 rule -2 via 1275988 14 3/3 0 history 0
+uncovered 1069770 198 rule -2 via 1086249 13 /2 0 history 0
+uncovered 1070205 197 rule 0 via 1063307 13 /2 0 history 0
+uncovered 1070206 197 rule 0 via 1278081 14 3/2 0 history 0
+uncovered 1070208 197 rule 0 via 1293179 14 3/2 0 history 0
+uncovered 1070209 197 rule 0 via 1063310 13 /2 0 history 0
+uncovered 1072635 202 rule -2 via 1281219 8 3/1 0 history 0
+uncovered 1072636 202 rule -2 via 1281219 8 3/1 0 history 0
+uncovered 1073474 202 rule -2 via 1283989 7 3/ 0 history 0
+uncovered 1074661 165 rule 5 via 1366097 20 2113/23 1 history 1
+uncovered 1075104 180 rule -2 via 1285618 14 3/ 0 history 0
+uncovered 1075107 180 rule -2 via 1394518 1 23/3 0 history 0
+uncovered 1075914 196 rule 5 via 301550 6 21131/223 1 history 1
+uncovered 1075915 196 rule 5 via 301550 6 21131/223 1 history 1
+uncovered 1075961 175 rule 5 via 1360092 5 21131/23 1 history 1
+uncovered 1075961 176 rule 5 via 1360092 5 21131/23 1 history 1
+uncovered 1075962 175 rule 5 via 1360092 5 21131/23 1 history 1
+uncovered 1075962 176 rule 5 via 1360092 5 21131/23 1 history 1
+uncovered 1075964 181 rule 5 via 1360089 5 21131/23 1 history 1
+uncovered 1075965 181 rule 5 via 1360089 5 21131/23 1 history 1
+uncovered 1076072 164 rule 5 via 1360089 5 211312/23 1 history 1
+uncovered 1082665 181 rule -2 via 1293179 14 3/ 0 history 0
+uncovered 1083263 205 rule 2 via 1082169 13 /1 0 history 0
+uncovered 1083522 205 rule 2 via 1081287 13 1/ 1 history 0
+uncovered 1087549 200 rule -2 via 632969 7 3/21 0 history 0
+uncovered 1088124 80 rule -2 via 535140 2 3/ 0 history 0
+uncovered 1088359 171 rule -2 via 1278081 14 3/ 0 history 0
+uncovered 1088360 171 rule -2 via 863167 1 3/ 0 history 0
+uncovered 1088362 171 rule -2 via 1275988 14 3/3 0 history 0
+uncovered 1088363 171 rule -2 via 1293179 14 3/ 0 history 0
+uncovered 1089228 199 rule -2 via 1283989 7 3/ 0 history 0
+uncovered 1089583 5 rule 5 via 1321812 4 3211/23 1 history 3
+uncovered 1090889 204 rule 2 via 1081287 13 1/ 1 history 0
+uncovered 1091300 200 rule -2 via 1111108 1 /1 0 history 0
+uncovered 1091555 198 rule -2 via 1118114 1 /1 0 history 0
+uncovered 1092390 198 rule -2 via 1093814 20 /1 0 history 0
+uncovered 1093227 198 rule -2 via 1108898 1 /1 0 history 0
+uncovered 1094065 198 rule -2 via 1091300 20 /1 0 history 0
+uncovered 1094066 198 rule -2 via 1111109 1 /11 0 history 0
+uncovered 1096320 200 rule -2 via 1126182 1 /2 0 history 0
+uncovered 1097415 198 rule -2 via 1095482 20 /1 0 history 0
+uncovered 1097773 202 rule -2 via 1342387 20 3/1 0 history 0
+uncovered 1097830 195 rule -2 via 1122854 20 /3 0 history 0
+uncovered 1101775 200 rule -2 via 413471 20 1/ 1 history 0
+uncovered 1104702 200 rule -2 via 1367727 1 3/2 0 history 0
+uncovered 1104703 200 rule -2 via 554649 1 2/ 1 history 0
+uncovered 1104966 198 rule -2 via 1111487 1 /2 0 history 0
+uncovered 1106992 202 rule -2 via 554179 3 1/ 1 history 0
+uncovered 1107472 198 rule -2 via 1104702 20 /1 0 history 0
+uncovered 1107831 202 rule -2 via 589373 20 1/ 1 history 0
+uncovered 1109022 3 rule 2 via 1062276 13 13211/33 1 history 0
+uncovered 1109153 198 rule -2 via 1106386 1 /1 0 history 0
+uncovered 1109679 144 rule 5 via 1369742 20 2113/3 1 history 1
+uncovered 1109680 144 rule 5 via 1369742 20 2113/3 1 history 1
+uncovered 1109738 164 rule 5 via 1344632 20 2113/3 1 history 1
+uncovered 1109771 166 rule 5 via 1344598 20 2113/3 1 history 1
+uncovered 1109772 166 rule 5 via 1344598 20 2113/3 1 history 1
+uncovered 1109793 190 rule 5 via 984846 3 2113/33 1 history 7
+uncovered 1109801 190 rule 5 via 282794 20 2113/33 1 history 6
+uncovered 1109802 190 rule 5 via 454391 20 1133/2113 0 history 7
+uncovered 1109812 191 rule 5 via 1356354 2 2113/3 1 history 1
+uncovered 1109856 165 rule 5 via 1344508 20 2113/33 1 history 1
+uncovered 1109857 165 rule 5 via 1363867 20 2113/3 1 history 1
+uncovered 1110866 185 rule 5 via 1347118 20 21131/3 1 history 6
+uncovered 1110867 185 rule 5 via 311119 20 21131/33 1 history 6
+uncovered 1110918 149 rule 5 via 314414 5 21131/33 1 history 1
+uncovered 1110921 150 rule 5 via 1344508 20 21131/33 1 history 1
+uncovered 1111487 170 rule -2 via 1182053 3 3/ 0 history 0
+uncovered 1121445 199 rule -2 via 1111487 1 / 0 history 0
+uncovered 1122744 200 rule -2 via 287512 20 3/ 0 history 0
+uncovered 1122745 200 rule -2 via 1258388 20 21/ 1 history 0
+uncovered 1123078 168 rule -2 via 166442 1 33/3 1 history 0
+uncovered 1123587 170 rule -2 via 1101084 20 / 0 history 0
+uncovered 1123588 170 rule -2 via 694730 20 3/ 1 history 0
+uncovered 1124310 192 rule 4 via 486972 20 21121/33 1 history 0
+uncovered 1124423 200 rule -2 via 554179 3 1/ 1 history 0
+uncovered 1124780 5 rule 2 via 1062276 13 13211/33 1 history 0
+uncovered 1126789 2 rule 2 via 1075624 14 1/1 0 history 0
+uncovered 1126790 2 rule 2 via 940995 14 311/1 1 history 0
+uncovered 1126860 2 rule 2 via 1110891 1 1/1 0 history 0
+uncovered 1130325 26 rule -2 via 1058392 2 1/2 0 history 0
+uncovered 1131162 26 rule -2 via 1073472 2 1/2 0 history 0
+uncovered 1133498 21 rule -2 via 1062577 6 1/3 0 history 0
+uncovered 1133498 22 rule -2 via 632969 7 31/213 0 history 0
+uncovered 1133778 53 rule -2 via 559059 8 31/3 0 history 0
+uncovered 1136283 1 rule 2 via 58017 6 113/31 1 history 0
+uncovered 1136284 1 rule 2 via 726991 5 1113/31 1 history 0
+uncovered 1136426 2 rule 2 via 58017 6 1131/31 1 history 0
+uncovered 1137227 156 rule -2 via 836571 4 13/ 1 history 0
+uncovered 1144188 23 rule 5 via 1364734 9 211/ 1 history 1
+uncovered 1144189 23 rule 5 via 1364734 9 211/ 1 history 1
+uncovered 1145516 80 rule 5 via 1344632 20 2113/31 1 history 1
+uncovered 1145532 17 rule 2 via 940996 14 3/1 1 history 0
+uncovered 1145533 17 rule 2 via 940995 14 3/1 1 history 0
+uncovered 1145759 25 rule 2 via 1075624 14 1/ 0 history 0
+uncovered 1145760 25 rule 2 via 1075624 14 1/ 0 history 0
+uncovered 1145806 46 rule 5 via 102598 20 331/21131 0 history 7
+uncovered 1145806 47 rule 5 via 311119 20 21131/331 1 history 6
+uncovered 1145858 116 rule 5 via 312735 20 21131/331 1 history 1
+uncovered 1146807 162 rule 5 via 1363867 20 211312/31 1 history 1
+uncovered 1149330 164 rule 4 via 1363855 20 211213/31 1 history 0
+uncovered 1149338 2 rule 2 via 520988 4 1213/31 1 history 0
+uncovered 1149432 23 rule -2 via 1072635 6 1/3 0 history 0
+uncovered 1149433 23 rule -2 via 1283989 7 31/3 0 history 0
+uncovered 1153356 3 rule 2 via 1081287 13 1/1 0 history 0
+uncovered 1156015 73 rule -2 via 1058392 2 1/ 0 history 0
+uncovered 1157684 13 rule -2 via 1062577 6 1/ 0 history 0
+uncovered 1158551 11 rule -2 via 1473597 7 213/31 1 history 0
+uncovered 1159363 14 rule -2 via 1283989 7 31/ 0 history 0
+uncovered 1160723 4 rule 2 via 1081287 13 1/1 0 history 0
+uncovered 1166580 148 rule 6 via 1121724 5 13/312 0 history 0
+uncovered 1170727 153 rule 2 via 1075624 14 13/113 0 history 0
+uncovered 1170728 153 rule 2 via 1075624 14 13/113 0 history 0
+uncovered 1178495 95 rule 5 via 1097773 20 13/321 0 history 3
+uncovered 1179587 70 rule 2 via 1081287 13 13211/13 1 history 0
+uncovered 1187887 154 rule 2 via 1062276 13 13/33 0 history 0
+uncovered 1187888 154 rule 2 via 1105870 2 13/33 0 history 0
+uncovered 1191534 168 rule 2 via 1075624 14 13/11 0 history 0
+uncovered 1196901 85 rule -2 via 1207376 20 /1 0 history 0
+uncovered 1198520 8 rule -2 via 18201 1 /1 0 history 0
+uncovered 1199666 61 rule -2 via 1207376 20 /11 0 history 0
+uncovered 1213695 95 rule 5 via 310237 20 21/ 1 history 3
+uncovered 1215577 165 rule 5 via 1337926 20 2113/ 1 history 1
+uncovered 1226008 9 rule -2 via 18201 1 /1 0 history 0
+uncovered 1228241 188 rule -2 via 732890 1 21/ 1 history 0
+uncovered 1232943 81 rule -2 via 106505 20 / 0 history 0
+uncovered 1234367 56 rule -2 via 107929 20 / 0 history 0
+uncovered 1234620 81 rule -2 via 90029 1 /11 0 history 0
+uncovered 1234870 56 rule -2 via 80946 20 /11 0 history 0
+uncovered 1237443 94 rule -2 via 97466 1 /2 0 history 0
+uncovered 1243804 74 rule -2 via 117366 20 / 0 history 0
+uncovered 1243983 60 rule -2 via 487561 20 1/ 1 history 0
+uncovered 1246418 60 rule 5 via 31959 20 1/2 0 history 1
+uncovered 1246418 60 rule 2 via 1057563 13 132/1 1 history 0
+uncovered 1246489 60 rule 2 via 1075624 14 132/11 1 history 0
+uncovered 1246919 59 rule 5 via 1367084 20 2/ 1 history 1
+uncovered 1248847 82 rule 5 via 282794 20 21/ 1 history 6
+uncovered 1248900 92 rule 5 via 311066 20 21/ 1 history 1
+uncovered 1249186 19 rule 5 via 67741 20 /21 0 history 1
+uncovered 1249257 4 rule 2 via 1075624 14 1321/11 1 history 0
+uncovered 1249445 61 rule 5 via 1367326 20 21/ 1 history 1
+uncovered 1249510 4 rule 2 via 1075624 14 13211/11 1 history 0
+uncovered 1249511 4 rule 2 via 1075624 14 13211/11 1 history 0
+uncovered 1249698 87 rule 5 via 1367326 20 211/ 1 history 1
+uncovered 1249698 88 rule 5 via 1367326 20 211/ 1 history 1
+uncovered 1249699 87 rule 5 via 1367326 20 211/ 1 history 1
+uncovered 1249815 69 rule 5 via 1367210 20 211/ 1 history 1
+uncovered 1250744 155 rule 5 via 1339633 20 2113/ 1 history 1
+uncovered 1250780 164 rule 5 via 1338760 20 2113/ 1 history 1
+uncovered 1250991 92 rule 5 via 1338296 20 2113/1 1 history 1
+uncovered 1250991 93 rule 5 via 1337459 20 2113/1 1 history 1
+uncovered 1250992 92 rule 5 via 1338295 20 2113/1 1 history 1
+uncovered 1250992 93 rule 5 via 1337458 20 2113/1 1 history 1
+uncovered 1250994 92 rule 5 via 1338294 20 2113/1 1 history 1
+uncovered 1251219 116 rule 5 via 1337458 20 21131/1 1 history 1
+uncovered 1251219 117 rule 5 via 1337458 20 21131/1 1 history 1
+uncovered 1251220 116 rule 5 via 1337458 20 21131/1 1 history 1
+uncovered 1251220 117 rule 5 via 1337458 20 21131/1 1 history 1
+uncovered 1251221 116 rule 5 via 1337456 20 21131/1 1 history 1
+uncovered 1258795 118 rule 2 via 750445 4 111/31 0 history 0
+uncovered 1258921 80 rule -2 via 1269922 7 31/ 1 history 0
+uncovered 1262400 12 rule 9 via 694730 20 32111/132 0 history 0
+uncovered 1265457 104 rule 5 via 1367326 20 211/ 1 history 1
+uncovered 1265573 93 rule 5 via 1367210 20 211/ 1 history 1
+uncovered 1265662 117 rule 5 via 1339634 20 211/ 1 history 7
+uncovered 1269803 86 rule -2 via 523219 3 11/ 1 history 0
+uncovered 1271997 1 rule -2 via 594432 20 /2 0 history 0
+uncovered 1271998 1 rule -2 via 1159070 5 11212/32 1 history 0
+uncovered 1274423 65 rule -2 via 1027379 3 2/3 0 history 0
+uncovered 1274424 65 rule -2 via 1193139 3 2/3 0 history 0
+uncovered 1285497 178 rule 5 via 1357607 1 2113/ 1 history 1
+uncovered 1285620 9 rule -2 via 1394518 1 2/3 0 history 0
+uncovered 1285855 160 rule 5 via 1337926 20 2113/2 1 history 1
+uncovered 1285927 13 rule 5 via 1358015 1 2113/ 1 history 1
+uncovered 1286013 14 rule 5 via 1359392 8 2113/2 1 history 1
+uncovered 1286013 15 rule 5 via 1361907 8 2113/2 1 history 1
+uncovered 1286014 15 rule 5 via 1370275 2 2113/2 1 history 1
+uncovered 1286015 15 rule 5 via 1370275 2 2113/2 1 history 1
+uncovered 1286129 9 rule 5 via 1371823 3 2113/2 1 history 1
+uncovered 1286129 10 rule 5 via 1371823 3 2113/2 1 history 1
+uncovered 1286130 9 rule 5 via 1370160 7 2113/2 1 history 1
+uncovered 1286130 10 rule 5 via 1370160 7 2113/2 1 history 1
+uncovered 1286130 111 rule 5 via 1368482 20 2113/2 1 history 1
+uncovered 1286151 10 rule 5 via 781322 7 122/2113 0 history 1
+uncovered 1286156 34 rule 5 via 1344250 20 2113/2 1 history 1
+uncovered 1286157 34 rule 5 via 311638 20 2113/32 1 history 1
+uncovered 1286177 97 rule 5 via 1344229 20 2113/2 1 history 1
+uncovered 1286178 96 rule 5 via 1372591 9 2113/32 1 history 1
+uncovered 1286201 3 rule 5 via 301550 6 2113/22 1 history 1
+uncovered 1286202 3 rule 5 via 1344204 20 2113/2 1 history 1
+uncovered 1286209 10 rule 5 via 301975 11 2113/112 1 history 1
+uncovered 1286248 8 rule 5 via 1360092 5 2113/2 1 history 1
+uncovered 1286248 9 rule 5 via 1360092 5 2113/2 1 history 1
+uncovered 1286249 8 rule 5 via 1360092 5 2113/2 1 history 1
+uncovered 1286251 7 rule 5 via 1360089 5 2113/2 1 history 1
+uncovered 1286252 7 rule 5 via 1360089 5 2113/2 1 history 1
+uncovered 1286252 8 rule 5 via 1360089 5 2113/2 1 history 1
+uncovered 1286357 11 rule 5 via 1370160 7 21131/2 1 history 1
+uncovered 1286357 132 rule 5 via 1368482 20 21131/2 1 history 1
+uncovered 1286378 13 rule 5 via 781322 7 122/21131 0 history 1
+uncovered 1286384 42 rule 5 via 1344249 20 21131/2 1 history 1
+uncovered 1286405 120 rule 5 via 1357542 5 21131/22 1 history 1
+uncovered 1286406 120 rule 5 via 1372591 9 21131/32 1 history 1
+uncovered 1286428 3 rule 5 via 301550 6 21131/22 1 history 1
+uncovered 1286429 3 rule 5 via 301550 6 21131/22 1 history 1
+uncovered 1286430 3 rule 5 via 314938 7 21131/32 1 history 1
+uncovered 1286476 12 rule 5 via 1360091 5 21131/2 1 history 1
+uncovered 1286479 10 rule 5 via 1360089 5 21131/2 1 history 1
+uncovered 1286885 205 rule 5 via 1339633 20 21131/2 1 history 1
+uncovered 1286886 205 rule 5 via 1364765 10 21131/2 1 history 1
+uncovered 1286920 142 rule 5 via 1337926 20 21131/2 1 history 1
+uncovered 1286921 142 rule 5 via 1337926 20 21131/2 1 history 1
+uncovered 1287713 11 rule 5 via 1347249 20 211312/32 1 history 7
+uncovered 1287715 11 rule 5 via 1340472 20 211312/22 1 history 1
+uncovered 1287716 11 rule 5 via 1339633 20 211312/22 1 history 1
+uncovered 1287717 11 rule 5 via 1364765 10 211312/22 1 history 1
+uncovered 1287719 104 rule 5 via 1338792 20 211312/22 1 history 1
+uncovered 1287749 100 rule 5 via 1347104 20 211312/22 1 history 1
+uncovered 1287750 100 rule 5 via 1347103 20 211312/22 1 history 1
+uncovered 1290228 11 rule 4 via 1368885 20 211213/32 1 history 0
+uncovered 1290357 68 rule -2 via 1038275 3 2/3 0 history 0
+uncovered 1290358 68 rule -2 via 1177387 3 2/3 0 history 0
+uncovered 1298063 2 rule -2 via 1439418 8 2/21 0 history 0
+uncovered 1298064 2 rule -2 via 981773 4 2/21 0 history 0
+uncovered 1299476 48 rule -2 via 1027379 3 2/3 0 history 0
+uncovered 1299477 48 rule -2 via 1193139 3 2/3 0 history 0
+uncovered 1299742 2 rule -2 via 1281219 8 /1 0 history 0
+uncovered 1300021 100 rule 7 via 700628 20 121/2 1 history 0
+uncovered 1300827 88 rule 5 via 1358032 4 211/ 1 history 7
+uncovered 1300907 45 rule 4 via 315995 1 211/2 1 history 0
+uncovered 1301210 189 rule 5 via 1357542 5 211/2 1 history 1
+uncovered 1303595 51 rule -2 via 248133 20 /1 0 history 0
+uncovered 1309640 56 rule -2 via 277778 20 /3 0 history 0
+uncovered 1309641 56 rule -2 via 253593 20 / 0 history 0
+uncovered 1316539 40 rule 5 via 1309640 20 /2 0 history 1
+uncovered 1317578 86 rule 4 via 1370672 5 21121/21 1 history 0
+uncovered 1319839 59 rule 5 via 313033 20 21/ 1 history 1
+uncovered 1319840 59 rule 5 via 1368999 20 21/ 1 history 1
+uncovered 1319843 59 rule 5 via 313029 20 21/ 1 history 1
+uncovered 1319844 59 rule 5 via 313028 20 21/ 1 history 1
+uncovered 1320093 85 rule 5 via 1368999 20 211/ 1 history 1
+uncovered 1320094 85 rule 5 via 1368999 20 211/ 1 history 1
+uncovered 1320097 84 rule 5 via 313028 20 211/ 1 history 1
+uncovered 1320097 85 rule 5 via 313028 20 211/ 1 history 1
+uncovered 1321171 96 rule 5 via 1343791 20 2113/ 1 history 1
+uncovered 1321172 96 rule 5 via 1343790 20 2113/ 1 history 1
+uncovered 1321177 162 rule 5 via 1343785 20 2113/ 1 history 1
+uncovered 1321177 163 rule 5 via 1343784 20 2113/ 1 history 1
+uncovered 1321389 90 rule 5 via 1369000 20 2113/21 1 history 1
+uncovered 1321390 90 rule 5 via 1368999 20 2113/21 1 history 1
+uncovered 1321391 90 rule 5 via 1368999 20 2113/21 1 history 1
+uncovered 1321393 90 rule 5 via 313029 20 2113/21 1 history 1
+uncovered 1321509 61 rule 5 via 1367210 20 2113/21 1 history 1
+uncovered 1321510 61 rule 5 via 1367210 20 2113/21 1 history 1
+uncovered 1321617 114 rule 5 via 1368999 20 21131/21 1 history 1
+uncovered 1321736 89 rule 5 via 1367211 20 21131/21 1 history 1
+uncovered 1321737 89 rule 5 via 1367210 20 21131/21 1 history 1
+uncovered 1321812 23 rule -2 via 265536 5 /1 0 history 0
+uncovered 1321854 9 rule 5 via 1343791 20 21131/21 1 history 1
+uncovered 1321855 14 rule 5 via 1343791 20 21131/21 1 history 1
+uncovered 1322800 13 rule 5 via 1343791 20 211312/21 1 history 1
+uncovered 1322800 20 rule 5 via 1343791 20 211312/21 1 history 1
+uncovered 1323077 18 rule -2 via 815774 8 2/ 1 history 0
+uncovered 1325574 59 rule -2 via 191890 2 1/3 0 history 0
+uncovered 1325575 59 rule -2 via 664632 2 3/ 1 history 0
+uncovered 1327857 38 rule -2 via 259231 2 /3 0 history 0
+uncovered 1327858 38 rule -2 via 260905 2 /3 0 history 0
+uncovered 1327948 91 rule -2 via 594432 20 3/ 1 history 0
+uncovered 1332709 28 rule -2 via 1193139 3 2/ 1 history 0
+uncovered 1332710 28 rule -2 via 1027379 3 2/ 1 history 0
+uncovered 1332800 60 rule -2 via 1439418 8 2/ 1 history 0
+uncovered 1333526 23 rule -2 via 252506 20 / 0 history 0
+uncovered 1333527 23 rule -2 via 277778 20 / 1 history 0
+uncovered 1334693 36 rule -2 via 253593 20 / 0 history 0
+uncovered 1335337 62 rule -2 via 263535 1 / 0 history 0
+uncovered 1335852 102 rule 5 via 1368999 20 211/ 1 history 1
+uncovered 1335855 101 rule 5 via 313028 20 211/ 1 history 1
+uncovered 1336088 69 rule 5 via 1343791 20 211/ 1 history 1
+uncovered 1336089 69 rule 5 via 1343791 20 211/ 1 history 1
+uncovered 1336756 16 rule -2 via 272246 11 /1 0 history 0
+uncovered 1336865 19 rule -2 via 1097773 20 1/ 1 history 0
+uncovered 1336866 19 rule -2 via 1062577 6 1/ 1 history 0
+uncovered 1337457 153 rule -2 via 301298 2 /1 0 history 0
+uncovered 1337458 153 rule -2 via 1347933 20 /1 0 history 0
+uncovered 1337459 153 rule -2 via 1347933 20 /1 0 history 0
+uncovered 1337891 154 rule -2 via 300894 1 /1 0 history 0
+uncovered 1337892 154 rule -2 via 1347528 20 /1 0 history 0
+uncovered 1337926 148 rule -2 via 300929 1 /1 0 history 0
+uncovered 1338296 153 rule -2 via 1338881 20 /1 0 history 0
+uncovered 1339134 153 rule -2 via 1355643 1 /1 0 history 0
+uncovered 1339135 153 rule -2 via 1355644 1 /1 0 history 0
+uncovered 1340471 149 rule -2 via 284504 20 / 0 history 0
+uncovered 1340472 149 rule -2 via 284504 20 / 0 history 0
+uncovered 1344130 60 rule -2 via 172905 20 1/ 1 history 0
+uncovered 1344184 155 rule -2 via 313241 20 /3 0 history 0
+uncovered 1344250 146 rule -2 via 1369274 20 /3 0 history 0
+uncovered 1344508 100 rule -2 via 288540 20 / 0 history 0
+uncovered 1346718 153 rule -2 via 138194 20 3/ 1 history 0
+uncovered 1346799 141 rule -2 via 290832 20 / 0 history 0
+uncovered 1347118 155 rule -2 via 131264 6 213/11113 0 history 0
+uncovered 1350857 153 rule -2 via 312208 1 /2 0 history 0
+uncovered 1350858 153 rule -2 via 312207 1 /2 0 history 0
+uncovered 1350860 153 rule -2 via 312209 1 /2 0 history 0
+uncovered 1352700 2 rule -2 via 1350768 3 /1 0 history 0
+uncovered 1353354 176 rule 7 via 687116 2 121/3 1 history 0
+uncovered 1354475 95 rule 5 via 629720 2 3/321 0 history 1
+uncovered 1355461 61 rule 5 via 1347163 20 211/ 1 history 1
+uncovered 1355890 178 rule 5 via 1362705 1 2113/ 1 history 1
+uncovered 1355891 178 rule 5 via 1362703 1 2113/ 1 history 1
+uncovered 1355892 178 rule 5 via 1362703 1 2113/ 1 history 1
+uncovered 1355919 205 rule 5 via 1360092 5 2113/ 1 history 1
+uncovered 1355920 205 rule 5 via 1360091 5 2113/ 1 history 1
+uncovered 1355922 206 rule 5 via 1360089 5 2113/ 1 history 1
+uncovered 1355923 206 rule 5 via 1360089 5 2113/ 1 history 1
+uncovered 1356317 12 rule 5 via 1344598 20 2113/ 1 history 1
+uncovered 1356318 12 rule 5 via 1363115 1 2113/ 1 history 1
+uncovered 1356325 154 rule -2 via 972255 1 /3 0 history 0
+uncovered 1356338 5 rule 5 via 1360511 1 2113/ 1 history 1
+uncovered 1356347 5 rule 5 via 282794 20 2113/3 1 history 6
+uncovered 1356348 5 rule 5 via 771319 2 3/2113 0 history 1
+uncovered 1356350 5 rule 5 via 287811 20 2113/3 1 history 1
+uncovered 1356351 5 rule 5 via 1356362 6 2113/ 1 history 1
+uncovered 1356352 5 rule 5 via 67407 20 3/2113 0 history 1
+uncovered 1356358 5 rule 5 via 1356354 2 2113/ 1 history 1
+uncovered 1356362 156 rule -2 via 303161 2 /13 0 history 0
+uncovered 1356387 14 rule 5 via 1356326 1 2113/ 1 history 7
+uncovered 1356387 15 rule 5 via 1356325 1 2113/ 1 history 7
+uncovered 1356402 14 rule 5 via 1309640 20 33/2113 0 history 1
+uncovered 1356403 14 rule 5 via 313592 20 2113/3 1 history 1
+uncovered 1356403 14 rule 2 via 1062276 13 132113/33 1 history 0
+uncovered 1356404 14 rule 5 via 1363028 2 2113/ 1 history 1
+uncovered 1356405 14 rule 5 via 1363028 2 2113/ 1 history 1
+uncovered 1356570 96 rule 5 via 313751 20 113/2113 0 history 1
+uncovered 1356615 119 rule 5 via 288638 20 2113/113 1 history 1
+uncovered 1356636 8 rule 5 via 288617 20 2113/113 1 history 2
+uncovered 1356636 9 rule 5 via 288617 20 2113/113 1 history 1
+uncovered 1356797 119 rule 5 via 313751 20 113/21131 0 history 1
+uncovered 1356798 119 rule 5 via 313751 20 113/21131 0 history 1
+uncovered 1356863 11 rule 5 via 288617 20 21131/113 1 history 2
+uncovered 1356863 12 rule 5 via 288617 20 21131/113 1 history 1
+uncovered 1357265 141 rule -2 via 301298 2 / 0 history 0
+uncovered 1357267 141 rule -2 via 301299 2 / 0 history 0
+uncovered 1357275 205 rule 5 via 1347249 20 21131/3 1 history 7
+uncovered 1357714 77 rule 5 via 1344249 20 211312/23 1 history 1
+uncovered 1357715 77 rule 5 via 1354238 5 211312/13 1 history 7
+uncovered 1358120 96 rule 5 via 1353834 20 211312/13 1 history 1
+uncovered 1358120 102 rule 5 via 1353834 20 211312/13 1 history 1
+uncovered 1358248 110 rule -2 via 1322135 6 3/2 0 history 0
+uncovered 1363671 159 rule -2 via 314090 20 3/ 1 history 0
+uncovered 1363867 157 rule -2 via 46916 20 213/12133 0 history 0
+uncovered 1364368 44 rule -2 via 1327914 1 331/ 1 history 0
+uncovered 1364765 149 rule -2 via 1363671 20 /1 0 history 0
+uncovered 1365371 120 rule -2 via 1450437 5 3/ 1 history 0
+uncovered 1366943 160 rule -2 via 310976 20 / 0 history 0
+uncovered 1367034 119 rule -2 via 311066 20 / 0 history 0
+uncovered 1367084 112 rule -2 via 137463 20 11/ 1 history 0
+uncovered 1367087 112 rule -2 via 1469991 5 213/111 0 history 0
+uncovered 1367394 192 rule -2 via 102542 20 1/ 1 history 0
+uncovered 1367606 167 rule -2 via 311638 20 / 0 history 0
+uncovered 1367607 167 rule -2 via 311639 20 / 0 history 0
+uncovered 1368174 139 rule -2 via 980919 2 / 0 history 0
+uncovered 1368175 139 rule -2 via 980919 2 / 0 history 0
+uncovered 1368999 140 rule -2 via 313032 20 / 0 history 0
+uncovered 1369209 172 rule -2 via 981953 1 / 0 history 0
+uncovered 1369560 120 rule -2 via 288540 20 / 0 history 0
+uncovered 1370058 26 rule -2 via 314090 20 / 0 history 0
+uncovered 1370777 164 rule -2 via 1353022 4 21121/3 1 history 0
+uncovered 1370785 162 rule 7 via 687115 2 121/3 1 history 0
+uncovered 1371202 10 rule 5 via 1363148 1 211/ 1 history 1
+uncovered 1371219 88 rule 5 via 1347163 20 211/ 1 history 1
+uncovered 1371256 4 rule 5 via 1360511 1 211/ 1 history 1
+uncovered 1371265 4 rule 5 via 282794 20 211/3 1 history 6
+uncovered 1371266 4 rule 5 via 771319 2 3/211 0 history 1
+uncovered 1371267 4 rule 5 via 1367084 20 211/3 1 history 1
+uncovered 1371275 4 rule 5 via 1356355 1 211/ 1 history 1
+uncovered 1371276 4 rule 5 via 1356354 2 211/ 1 history 1
+uncovered 1371304 10 rule 5 via 1356326 1 211/ 1 history 7
+uncovered 1371305 10 rule 5 via 1356325 1 211/ 1 history 7
+uncovered 1371320 10 rule 5 via 605533 2 33/211 0 history 1
+uncovered 1371321 10 rule 2 via 1062276 13 13211/33 1 history 0
+uncovered 1371675 206 rule 5 via 1360092 5 211/ 1 history 1
+uncovered 1372591 173 rule -2 via 171903 20 31/3 1 history 0
+uncovered 1374821 43 rule -2 via 681706 2 /111 0 history 0
+uncovered 1378232 92 rule -2 via 1073472 2 12/ 1 history 0
+uncovered 1391536 131 rule 5 via 1354712 1 2113/ 1 history 1
+uncovered 1391561 97 rule 5 via 1353848 20 2113/ 1 history 1
+uncovered 1391562 97 rule 5 via 1353847 20 2113/ 1 history 1
+uncovered 1391567 163 rule 5 via 1353842 20 2113/ 1 history 1
+uncovered 1391568 163 rule 5 via 1353842 20 2113/ 1 history 1
+uncovered 1391779 91 rule 5 via 1350860 20 2113/1 1 history 1
+uncovered 1391780 91 rule 5 via 1350859 20 2113/1 1 history 1
+uncovered 1391783 90 rule 5 via 1350857 20 2113/1 1 history 1
+uncovered 1391783 91 rule 5 via 1350018 8 2113/1 1 history 1
+uncovered 1392007 115 rule 5 via 1350860 20 21131/1 1 history 1
+uncovered 1392008 115 rule 5 via 1350020 7 21131/1 1 history 1
+uncovered 1392010 115 rule 5 via 1350018 8 21131/1 1 history 1
+uncovered 1392011 115 rule 5 via 1371523 8 21131/21 1 history 1
+uncovered 1392194 83 rule 5 via 1347163 20 21131/21 1 history 1
+uncovered 1392195 83 rule 5 via 1358032 4 21131/21 1 history 7
+uncovered 1393467 19 rule -2 via 583100 8 1/2 0 history 0
+uncovered 1398377 10 rule 4 via 1368885 20 21121/323 0 history 0
+uncovered 1399141 58 rule -2 via 735941 1 /3 0 history 0
+uncovered 1400886 106 rule 2 via 1293868 1 21/13 0 history 0
+uncovered 1401760 5 rule 4 via 1363855 20 21121/311 0 history 0
+uncovered 1403098 30 rule -2 via 1194818 3 2/ 1 history 0
+uncovered 1403099 30 rule -2 via 1177387 3 2/ 1 history 0
+uncovered 1403463 6 rule 4 via 1343785 20 21121/212 0 history 0
+uncovered 1403464 6 rule 4 via 1343785 20 21121/212 0 history 0
+uncovered 1403915 25 rule -2 via 1459254 1 21/ 1 history 0
+uncovered 1403916 25 rule -2 via 1459254 1 21/ 1 history 0
+uncovered 1407255 21 rule -2 via 1072635 6 1/ 1 history 0
+uncovered 1408915 84 rule -2 via 69235 14 111/ 1 history 0
+uncovered 1409501 59 rule -2 via 69235 14 11/ 1 history 0
+uncovered 1410339 59 rule 7 via 670474 20 1/ 0 history 0
+uncovered 1411447 97 rule 7 via 698110 20 1/2 0 history 0
+uncovered 1411787 9 rule 5 via 1337458 20 211/12 0 history 1
+uncovered 1411787 10 rule 5 via 1337458 20 211/12 0 history 1
+uncovered 1411788 9 rule 5 via 1338296 20 211/12 0 history 1
+uncovered 1411788 10 rule 5 via 1337458 20 211/12 0 history 1
+uncovered 1412505 2 rule 5 via 1367210 20 211/212 0 history 1
+uncovered 1412506 2 rule 5 via 1367210 20 211/212 0 history 1
+uncovered 1412625 10 rule 5 via 1350020 7 211/12 0 history 1
+uncovered 1413666 23 rule 5 via 1349603 20 211/2 0 history 1
+uncovered 1413675 1 rule 5 via 1364729 6 211/2 0 history 1
+uncovered 1413682 1 rule 5 via 1364735 9 211/2 0 history 1
+uncovered 1413718 11 rule 5 via 1337457 20 211/121 0 history 1
+uncovered 1413719 11 rule 5 via 1350021 7 211/121 0 history 1
+uncovered 1413720 11 rule 5 via 1337458 20 211/121 0 history 1
+uncovered 1413938 2 rule 5 via 1343791 20 211/21 0 history 1
+uncovered 1414056 17 rule 5 via 1367210 20 211/21 0 history 1
+uncovered 1415756 59 rule 5 via 1344550 20 211/1 0 history 1
+uncovered 1415791 2 rule 5 via 288617 20 211/1 0 history 1
+uncovered 1417013 59 rule 5 via 1344550 20 211/11 0 history 1
+uncovered 1417048 2 rule 5 via 288617 20 211/11 0 history 2
+uncovered 1418273 10 rule 5 via 1346689 20 211/1 0 history 7
+uncovered 1418302 59 rule -2 via 268587 4 1131/211 1 history 0
+uncovered 1419108 59 rule 5 via 1344550 20 211/113 0 history 1
+uncovered 1419143 2 rule 5 via 288617 20 211/113 0 history 2
+uncovered 1421184 53 rule 5 via 1355490 9 211/2 0 history 1
+uncovered 1422008 53 rule 5 via 1350453 1 211/2 0 history 1
+uncovered 1422017 23 rule 5 via 1350462 1 211/2 0 history 1
+uncovered 1422078 63 rule 5 via 1350523 1 211/2 0 history 1
+uncovered 1422498 2 rule 5 via 1360092 5 211/2 0 history 1
+uncovered 1422499 2 rule 5 via 1360092 5 211/2 0 history 1
+uncovered 1422937 11 rule 5 via 1343325 20 211/121 0 history 1
+uncovered 1423778 11 rule 5 via 1133776 5 3221/211 1 history 1
+uncovered 1424039 4 rule -2 via 597471 6 1/ 1 history 0
+uncovered 1424046 14 rule 5 via 1358032 4 211/21 0 history 7
+uncovered 1424884 14 rule 5 via 1347163 20 211/21 0 history 1
+uncovered 1426645 60 rule 5 via 1357973 3 211/113 0 history 1
+uncovered 1426920 13 rule 5 via 302281 4 211/113 0 history 1
+uncovered 1426964 96 rule 5 via 1353384 20 2113/1 1 history 1
+uncovered 1426965 95 rule 5 via 1343327 20 2113/1 1 history 1
+uncovered 1426966 95 rule 5 via 1343326 20 2113/1 1 history 1
+uncovered 1426967 95 rule 5 via 1343325 20 2113/1 1 history 1
+uncovered 1427147 16 rule 5 via 302281 4 211/1131 0 history 1
+uncovered 1427193 119 rule 5 via 1343327 20 21131/1 1 history 1
+uncovered 1427194 119 rule 5 via 1343325 20 21131/1 1 history 1
+uncovered 1427195 119 rule 5 via 1343325 20 21131/1 1 history 1
+uncovered 1433400 4 rule 5 via 1360089 5 211/23 0 history 1
+uncovered 1433403 4 rule 5 via 1360092 5 211/23 0 history 1
+uncovered 1433404 4 rule 5 via 1360092 5 211/23 0 history 1
+uncovered 1433450 2 rule 5 via 301550 6 211/223 0 history 1
+uncovered 1433522 8 rule 5 via 1371823 3 211/23 0 history 1
+uncovered 1434243 4 rule 5 via 288617 20 211/1133 0 history 2
+uncovered 1434243 5 rule 5 via 288617 20 211/1133 0 history 2
+uncovered 1434475 88 rule 4 via 381802 20 3211/33 0 history 0
+uncovered 1434476 18 rule 2 via 1062276 13 13211/333 0 history 0
+uncovered 1434477 18 rule 5 via 1309640 20 333/211 1 history 1
+uncovered 1434477 18 rule 2 via 1062276 13 13211/333 0 history 0
+uncovered 1434492 19 rule 5 via 1356326 1 211/3 0 history 7
+uncovered 1434521 8 rule 5 via 1356354 2 211/3 0 history 1
+uncovered 1434531 8 rule 5 via 771319 2 33/211 1 history 1
+uncovered 1434532 8 rule 5 via 282794 20 211/33 0 history 6
+uncovered 1434540 8 rule 5 via 316134 2 211/33 0 history 1
+uncovered 1434595 24 rule 5 via 1344632 20 211/3 0 history 1
+uncovered 1434713 120 rule 4 via 1370258 5 211/231 0 history 0
+uncovered 1434777 9 rule 5 via 1356354 2 211/31 0 history 1
+uncovered 1434788 10 rule 5 via 282794 20 211/331 0 history 6
+uncovered 1434797 10 rule 5 via 984846 3 211/331 0 history 7
+uncovered 1436645 48 rule 5 via 1364272 1 211/1 0 history 1
+uncovered 1436715 65 rule 5 via 1356753 1 211/1 0 history 1
+uncovered 1437475 45 rule 5 via 1338294 20 211/1 0 history 1
+uncovered 1437476 45 rule 5 via 1338294 20 211/1 0 history 1
+uncovered 1437477 46 rule 5 via 1337458 20 211/1 0 history 1
+uncovered 1437478 46 rule 5 via 1337459 20 211/1 0 history 1
+uncovered 1438251 3 rule 5 via 1360089 5 211/2 0 history 1
+uncovered 1438252 3 rule 5 via 1360089 5 211/2 0 history 1
+uncovered 1438254 3 rule 5 via 1360092 5 211/2 0 history 1
+uncovered 1438255 3 rule 5 via 1360092 5 211/2 0 history 1
+uncovered 1438373 5 rule 5 via 1370160 7 211/2 0 history 1
+uncovered 1438650 1 rule 6 via 1057195 13 13211/232 0 history 0
+uncovered 1438910 2 rule 5 via 1343791 20 211/21 0 history 1
+uncovered 1439027 23 rule 5 via 1367210 20 211/21 0 history 1
+uncovered 1439028 23 rule 5 via 1367210 20 211/21 0 history 1
+uncovered 1439144 43 rule 5 via 313029 20 211/21 0 history 1
+uncovered 1439147 44 rule 5 via 1368999 20 211/21 0 history 1
+uncovered 1439148 39 rule 5 via 1372340 2 211/21 0 history 1
+uncovered 1439935 3 rule 5 via 288617 20 211/113 0 history 2
+uncovered 1439936 3 rule 5 via 288617 20 211/113 0 history 2
+uncovered 1440187 24 rule 5 via 1350470 2 211/3 0 history 1
+uncovered 1440237 105 rule 7 via 687114 2 1/3 0 history 0
+uncovered 1440238 104 rule 7 via 1036920 3 23/1 1 history 0
+uncovered 1440238 105 rule 7 via 1036920 3 23/1 1 history 0
+uncovered 1440328 19 rule 5 via 1371387 3 211/3 0 history 1
+uncovered 1440493 73 rule 7 via 700628 20 1/ 0 history 0
+uncovered 1440638 17 rule 5 via 1347163 20 211/21 0 history 1
+uncovered 1440825 44 rule 5 via 1350859 20 211/1 0 history 1
+uncovered 1440825 45 rule 5 via 1350860 20 211/1 0 history 1
+uncovered 1441445 117 rule 7 via 683893 1 1/1 0 history 0
+uncovered 1441672 47 rule 5 via 1343325 20 211/1 0 history 1
+uncovered 1441673 48 rule 5 via 1343326 20 211/1 0 history 1
+uncovered 1441674 48 rule 5 via 1343326 20 211/1 0 history 1
+uncovered 1441705 104 rule 5 via 1355489 9 211/ 1 history 1
+uncovered 1441706 104 rule 5 via 1355489 9 211/ 1 history 1
+uncovered 1443728 4 rule 2 via 1075624 14 1/1 0 history 0
+uncovered 1443729 4 rule 2 via 1075624 14 1/1 0 history 0
+uncovered 1445655 5 rule 2 via 1075624 14 1/11 0 history 0
+uncovered 1445656 5 rule 2 via 1075624 14 1/11 0 history 0
+uncovered 1449195 71 rule -2 via 1073472 2 1/21 0 history 0
+uncovered 1449196 71 rule -2 via 1058392 2 1/21 0 history 0
+uncovered 1450437 48 rule -2 via 1062577 6 1/3 0 history 0
+uncovered 1450547 53 rule -2 via 272246 11 3/1 1 history 0
+uncovered 1453365 4 rule 2 via 58017 6 1131/31 1 history 0
+uncovered 1457336 29 rule 5 via 237418 20 132/1 1 history 1
+uncovered 1460081 40 rule 9 via 1065888 16 1/21 0 history 0
+uncovered 1461398 5 rule 2 via 1073485 13 1/ 0 history 0
+uncovered 1461938 150 rule 5 via 1363671 20 2113/1 1 history 1
+uncovered 1461968 89 rule 5 via 1364734 9 2113/ 1 history 1
+uncovered 1461969 89 rule 5 via 1364734 9 2113/ 1 history 1
+uncovered 1462699 49 rule 2 via 1075624 14 1/ 0 history 0
+uncovered 1462699 50 rule 2 via 1075624 14 1/ 0 history 0
+uncovered 1463633 152 rule 5 via 1344626 20 211312/31 1 history 7
+uncovered 1463691 154 rule 5 via 1347118 20 211312/31 1 history 6
+uncovered 1463695 152 rule 5 via 1356362 6 211312/31 1 history 1
+uncovered 1466277 5 rule 2 via 520988 4 1213/31 1 history 0
+uncovered 1466371 52 rule -2 via 1072635 6 1/3 0 history 0
+uncovered 1466372 52 rule -2 via 1283989 7 31/3 0 history 0
+uncovered 1468744 84 rule -2 via 1473597 7 /3 0 history 0
+uncovered 1468745 84 rule -2 via 632969 7 3/ 1 history 0
+uncovered 1469991 110 rule -2 via 1222024 6 331/1 1 history 0
+uncovered 1470358 41 rule -2 via 75761 20 331/3331 0 history 0
+uncovered 1472377 8 rule 2 via 1110891 1 1/11 0 history 0
+uncovered 1474167 89 rule -2 via 1073472 2 1/21 0 history 0
+uncovered 1475490 26 rule -2 via 1062577 6 1/3 0 history 0
+uncovered 1476856 111 rule 5 via 1363671 20 211/1 1 history 1
+16 12 4 0 pending 1450 t 3517.73
+32 14 4 1 pending 962 t 3698.74
+checking 9039 195 3699.72s
+checking 11134 195 3699.76s
+checking 12208 193 3699.91s
+checking 14304 193 3700.08s
+checking 18378 196 3706.22s
+checking 20052 174 3706.52s
+checking 22120 10 3706.56s
+checking 22752 124 3706.58s
+checking 27680 133 3707.71s
+checking 27769 196 3727.95s
+checking 31870 133 3732.71s
+checking 33811 38 3734.62s
+checking 33880 31 3736.11s
+checking 35861 31 3736.93s
+checking 37789 37 3737.46s
+checking 42978 195 3737.78s
+checking 42979 195 3737.91s
+checking 43564 22 3738.22s
+checking 43650 118 3738.36s
+checking 43983 22 3738.47s
+checking 44235 195 3738.59s
+checking 44236 195 3738.68s
+checking 46330 195 3738.9s
+checking 46331 195 3739.07s
+checking 46583 118 3739.38s
+checking 46916 22 3739.49s
+checking 47152 32 3739.67s
+checking 47304 71 3739.85s
+checking 47404 193 3739.94s
+checking 47405 193 3740.09s
+checking 49587 29 3740.28s
+checking 54064 160 3741.1s
+checking 54162 43 3741.18s
+checking 63211 71 3741.47s
+checking 64785 123 3741.74s
+checking 66453 122 3741.77s
+checking 67400 30 3741.81s
+checking 67401 71 3746.17s
+checking 67401 72 3747.37s
+checking 67402 71 3748.34s
+checking 68982 124 3748.73s
+checking 73229 128 3748.81s
+checking 79179 22 3748.84s
+checking 82112 22 3748.89s
+checking 82349 32 3749.06s
+checking 97466 41 3749.25s
+checking 102598 72 3749.53s
+checking 102916 22 3749.8s
+checking 102917 22 3749.95s
+checking 105667 193 3750.09s
+checking 106505 37 3750.23s
+checking 106607 101 3750.34s
+checking 112274 178 3750.43s
+checking 112992 175 3750.96s
+checking 114376 22 3751.52s
+checking 117309 22 3751.57s
+checking 117366 33 3751.79s
+checking 117545 32 3751.8s
+checking 119980 29 3752.01s
+checking 120479 31 3752.14s
+checking 124553 43 3752.58s
+checking 129015 60 3753.08s
+checking 131264 45 3753.15s
+checking 132483 37 3753.65s
+checking 132662 41 3753.7s
+checking 137246 166 3753.96s
+checking 138045 170 3754.57s
+checking 138113 22 3755.78s
+checking 138194 23 3755.94s
+checking 144404 204 3756.12s
+checking 145241 204 3756.15s
+checking 146079 204 3756.21s
+checking 147173 203 3757.35s
+checking 147174 203 3757.63s
+checking 147475 201 3758.68s
+checking 153898 202 3758.78s
+checking 153899 202 3758.82s
+checking 155571 202 3758.88s
+checking 155572 202 3758.94s
+checking 155573 202 3759.09s
+checking 159627 181 3759.23s
+checking 160695 169 3759.33s
+checking 160751 205 3759.75s
+checking 165349 203 3759.76s
+checking 166185 205 3759.76s
+checking 167024 205 3759.86s
+checking 168118 204 3759.98s
+checking 170445 26 3760.12s
+checking 172446 199 3760.16s
+checking 174125 198 3760.35s
+checking 175941 160 3760.43s
+checking 181276 204 3760.85s
+checking 182370 203 3761.07s
+checking 182371 203 3761.29s
+checking 182671 201 3761.51s
+checking 182672 201 3761.77s
+checking 190768 202 3761.93s
+checking 190769 202 3762.14s
+checking 193948 22 3762.42s
+checking 194365 196 3775.24s
+checking 194605 205 3775.31s
+checking 195889 169 3776.07s
+checking 195890 169 3776.18s
+checking 196009 195 3776.31s
+checking 196077 194 3776.34s
+checking 201382 205 3776.36s
+checking 202221 205 3777.14s
+checking 203315 204 3777.43s
+checking 207643 199 3778.15s
+checking 209321 198 3778.63s
+checking 209706 30 3778.82s
+checking 211138 160 3779.63s
+checking 216472 204 3779.82s
+checking 217567 203 3779.93s
+checking 217868 201 3780.1s
+checking 224291 202 3781.54s
+checking 224292 202 3781.58s
+checking 227087 201 3781.61s
+checking 227926 201 3781.71s
+checking 229123 3 3781.9s
+checking 229561 198 3782.04s
+checking 229759 203 3782.05s
+checking 229802 205 3782.07s
+checking 229817 167 3782.16s
+checking 230080 4 3782.82s
+checking 236579 205 3782.84s
+checking 238511 204 3783.02s
+checking 238512 204 3783.18s
+checking 242839 199 3783.36s
+checking 242840 199 3784.38s
+checking 244518 198 3785.6s
+checking 244881 5 3785.98s
+checking 244998 3 3787.57s
+checking 245319 194 3787.88s
+checking 245528 141 3787.89s
+checking 247880 29 3796.05s
+checking 248133 35 3796.17s
+checking 248718 29 3796.27s
+checking 252506 8 3796.36s
+checking 253592 25 3797.8s
+checking 253592 26 3798.77s
+checking 253593 26 3799.79s
+checking 257758 118 3801.02s
+checking 259230 10 3801.04s
+checking 259231 10 3801.12s
+checking 260904 10 3801.31s
+checking 260905 10 3801.72s
+checking 265239 160 3802.06s
+checking 265460 32 3802.09s
+checking 265579 5 3802.47s
+checking 265594 76 3802.53s
+checking 265688 39 3802.59s
+checking 265806 7 3802.76s
+checking 267029 8 3802.79s
+checking 269526 27 3802.84s
+checking 269527 27 3803.12s
+checking 272545 106 3803.51s
+checking 273269 39 3804.13s
+checking 273341 6 3804.27s
+checking 273450 7 3804.35s
+checking 274455 15 3805.08s
+checking 276660 13 3809.64s
+checking 276661 13 3810.17s
+checking 277477 10 3810.83s
+checking 277478 10 3811.67s
+checking 277628 122 3812.45s
+checking 277778 15 3812.8s
+checking 277779 15 3813.89s
+checking 278645 15 3815.75s
+checking 279457 16 3817.8s
+checking 279457 17 3818.22s
+checking 280040 33 3818.45s
+checking 280817 9 3820.35s
+checking 282794 56 3821.29s
+checking 288540 72 3821.77s
+checking 288541 72 3822.83s
+checking 290831 91 3823.39s
+checking 290832 91 3823.5s
+checking 296577 49 3823.64s
+checking 298507 65 3825.57s
+checking 300431 9 3826.99s
+checking 302281 75 3827.97s
+checking 303112 81 3828.01s
+checking 303531 81 3828.07s
+checking 307057 61 3828.13s
+checking 307058 61 3829.63s
+checking 309293 104 3831.81s
+checking 309403 82 3831.89s
+checking 311119 78 3833.16s
+checking 311558 120 3833.72s
+checking 311638 125 3833.99s
+checking 311639 125 3834.13s
+checking 313241 122 3834.31s
+checking 313592 82 3834.47s
+checking 313593 82 3838.01s
+checking 315234 7 3842.14s
+checking 315755 119 3842.35s
+checking 316624 125 3842.41s
+checking 335794 4 3842.63s
+checking 336593 197 3843.37s
+checking 337368 120 3843.38s
+checking 346776 175 3843.68s
+checking 346777 175 3843.83s
+checking 370571 203 3843.94s
+checking 372145 87 3843.94s
+checking 381553 32 3843.98s
+checking 381554 32 3844.25s
+checking 404572 123 3844.42s
+checking 405430 123 3844.44s
+checking 414275 44 3846.63s
+checking 420850 2 3854.67s
+checking 421249 187 3856.22s
+checking 421279 203 3856.58s
+checking 429738 34 3857.81s
+checking 441414 19 3857.83s
+checking 454641 74 3857.86s
+checking 476578 4 3858.13s
+checking 484633 38 3858.13s
+checking 486972 56 3858.44s
+checking 487560 175 3858.46s
+checking 487561 175 3859.18s
+checking 498762 2 3859.42s
+checking 510708 6 3859.94s
+checking 513297 158 3860.82s
+checking 522369 110 3860.89s
+checking 526467 9 3861s
+checking 533234 204 3861.05s
+checking 534109 190 3861.16s
+checking 534329 203 3861.25s
+checking 535139 29 3861.34s
+checking 535140 29 3861.66s
+checking 542739 186 3861.87s
+checking 546094 186 3900.62s
+checking 546095 186 3900.77s
+checking 546342 182 3900.81s
+checking 547552 3 3902.87s
+checking 547850 169 3902.98s
+checking 551073 31 3903.33s
+checking 552205 206 3903.46s
+checking 552624 206 3904.2s
+checking 555274 204 3904.22s
+checking 559235 35 3904.34s
+checking 559325 18 3904.52s
+checking 559326 18 3904.89s
+checking 560055 189 3905.15s
+checking 560173 206 3905.48s
+checking 561004 19 3909.02s
+checking 561844 3 3909.17s
+checking 568428 204 3910.1s
+checking 569523 203 3910.28s
+checking 581708 193 3910.46s
+checking 582684 4 3910.63s
+checking 582685 4 3910.93s
+checking 582753 3 3911.06s
+checking 582754 3 3912.64s
+checking 583042 169 3913.44s
+checking 583043 169 3913.67s
+checking 588534 204 3914.13s
+checking 589373 204 3914.74s
+checking 590467 204 3915.71s
+checking 590468 204 3916.14s
+checking 597464 198 3916.62s
+checking 598384 120 3916.92s
+checking 598813 119 3918.14s
+checking 598814 119 3919.2s
+checking 601412 109 3919.34s
+checking 601414 108 3919.62s
+checking 602118 5 3920.21s
+checking 602659 113 3920.84s
+checking 602694 104 3925.37s
+checking 605233 101 3925.65s
+checking 605533 30 3926.11s
+checking 605534 30 3926.32s
+checking 605535 30 3926.81s
+checking 605838 108 3927.15s
+checking 607719 103 3930.25s
+checking 608218 124 3932.44s
+checking 613116 202 3932.67s
+checking 614824 108 3933.1s
+checking 616903 193 3933.27s
+checking 616912 107 3933.35s
+checking 617287 45 3933.46s
+checking 617359 4 3934.36s
+checking 617360 4 3934.46s
+checking 617362 3 3934.47s
+checking 617634 131 3934.6s
+checking 617877 4 3934.67s
+checking 621448 113 3935.3s
+checking 621468 31 3938.79s
+checking 621469 31 3938.93s
+checking 623632 105 3939.16s
+checking 624470 105 3940.25s
+checking 625996 162 3950.69s
+checking 626810 142 3951.49s
+checking 628473 146 3952.33s
+checking 628474 146 3952.66s
+checking 628592 126 3952.97s
+checking 629630 35 3959.19s
+checking 629720 19 3959.34s
+checking 629721 19 3959.76s
+checking 630182 118 3960.22s
+checking 630183 118 3963.29s
+checking 630220 115 3963.68s
+checking 630221 115 3965.24s
+checking 630222 115 3966.33s
+checking 630223 115 3967.34s
+checking 630268 126 3968.43s
+checking 630285 111 3969.15s
+checking 631000 142 3972.65s
+checking 631379 74 3977.2s
+checking 631398 20 3992.55s
+checking 631399 20 3992.98s
+checking 632205 31 3993.53s
+checking 632240 3 3995.56s
+checking 632659 198 3996.17s
+checking 639661 9 3996.29s
+checking 646386 11 3996.35s
+checking 648059 11 3996.36s
+checking 650839 3 3996.63s
+checking 651426 43 3997.37s
+checking 660718 20 3997.66s
+checking 663815 14 3998.18s
+checking 663816 14 3998.38s
+checking 664083 66 3998.49s
+checking 664632 11 3999.06s
+checking 667972 9 3999.13s
+checking 669997 85 3999.19s
+checking 670483 36 3999.27s
+checking 670583 101 3999.33s
+checking 674856 9 3999.37s
+checking 683255 11 3999.55s
+checking 687115 192 3999.71s
+checking 687693 42 3999.86s
+checking 687879 30 4000.02s
+checking 687880 30 4000.02s
+checking 688107 39 4000.03s
+checking 689379 9 4000.04s
+checking 695800 8 4000.05s
+checking 695801 8 4000.17s
+checking 699828 11 4000.32s
+checking 702873 187 4000.52s
+checking 703167 9 4000.57s
+checking 703997 192 4000.83s
+checking 704233 201 4001.17s
+checking 704487 198 4001.23s
+checking 704556 194 4001.26s
+checking 704817 192 4001.35s
+checking 705323 199 4007.44s
+checking 705907 201 4007.65s
+checking 706747 201 4007.68s
+checking 708414 202 4007.69s
+checking 708998 202 4007.72s
+checking 709573 206 4008.59s
+checking 711405 204 4008.63s
+checking 711697 195 4009.29s
+checking 713552 150 4013.46s
+checking 713889 206 4013.66s
+checking 713890 206 4013.84s
+checking 713891 206 4013.95s
+checking 714472 192 4016.69s
+checking 716376 203 4016.89s
+checking 716777 11 4017.04s
+checking 717340 195 4017.13s
+checking 717349 202 4017.2s
+checking 717410 191 4017.99s
+checking 718286 205 4018.63s
+checking 718450 11 4018.83s
+checking 718656 191 4018.96s
+checking 720140 198 4026.45s
+checking 722570 163 4026.55s
+checking 722740 183 4040.07s
+checking 722787 159 4044.15s
+checking 722787 160 4044.18s
+checking 722887 42 4044.2s
+checking 723075 30 4044.26s
+checking 723084 205 4044.27s
+checking 723302 39 4044.31s
+checking 723805 172 4044.33s
+checking 725554 124 4044.47s
+checking 725973 124 4044.47s
+checking 729804 205 4044.48s
+checking 729927 202 4045.66s
+checking 730641 205 4045.78s
+checking 730996 8 4046.64s
+checking 732167 103 4046.82s
+checking 732168 103 4047.44s
+checking 732884 192 4047.5s
+checking 734206 14 4047.55s
+checking 734381 200 4047.9s
+checking 736338 204 4049.7s
+checking 736354 204 4050.66s
+checking 736383 206 4050.8s
+checking 736392 206 4051.52s
+checking 736393 206 4051.78s
+checking 736440 173 4052.3s
+checking 738363 9 4052.51s
+checking 739429 18 4052.71s
+checking 739778 32 4052.73s
+checking 740265 17 4053.14s
+checking 740867 39 4053.17s
+checking 741452 32 4053.2s
+checking 741705 39 4053.35s
+checking 741938 17 4053.75s
+checking 743738 4 4053.76s
+checking 744515 2 4053.81s
+checking 744516 2 4053.81s
+checking 744779 12 4053.82s
+checking 745036 14 4053.86s
+checking 745050 1 4053.93s
+checking 745051 1 4054.02s
+checking 745169 9 4054.06s
+checking 748154 195 4055.67s
+checking 750249 195 4055.7s
+checking 751220 72 4055.8s
+checking 751324 193 4055.91s
+checking 753129 12 4055.98s
+checking 753130 12 4056.05s
+checking 753147 12 4056.13s
+checking 753191 35 4057.15s
+checking 753227 5 4057.64s
+checking 754066 5 4057.67s
+checking 754489 38 4057.78s
+checking 755158 6 4057.86s
+checking 755346 17 4057.87s
+checking 758079 45 4057.94s
+checking 758748 67 4058.73s
+checking 765587 41 4058.93s
+checking 765589 8 4059.83s
+checking 765605 9 4060.25s
+checking 765633 3 4060.29s
+checking 765634 3 4060.35s
+checking 765643 4 4060.45s
+checking 765644 4 4060.73s
+checking 767110 206 4060.98s
+checking 767758 23 4061.39s
+checking 767827 35 4061.41s
+checking 769741 205 4061.53s
+checking 770371 123 4061.86s
+checking 770479 44 4061.9s
+checking 771048 1 4061.93s
+checking 771281 6 4062.32s
+checking 771297 6 4062.95s
+checking 771326 2 4063.04s
+checking 771335 2 4063.2s
+checking 771336 2 4063.49s
+checking 774480 181 4063.71s
+checking 774481 181 4063.93s
+checking 774485 182 4064.1s
+checking 774494 180 4064.16s
+checking 774494 181 4064.55s
+checking 774598 189 4064.89s
+checking 775474 19 4064.93s
+checking 778743 201 4067.51s
+checking 779433 187 4067.54s
+checking 779434 187 4067.72s
+checking 779435 187 4067.82s
+checking 779437 186 4069.2s
+checking 780676 200 4070.06s
+checking 780865 194 4070.14s
+checking 781030 196 4070.16s
+checking 781030 200 4070.19s
+checking 788614 205 4070.37s
+checking 792616 170 4070.51s
+checking 792616 171 4070.79s
+checking 792617 170 4071.06s
+checking 793107 174 4071.39s
+checking 794425 31 4071.53s
+checking 799706 194 4072.92s
+checking 799746 188 4072.96s
+checking 799828 184 4072.99s
+checking 801639 191 4073.01s
+checking 801932 177 4073.08s
+checking 801932 178 4073.42s
+checking 801933 177 4073.48s
+checking 802809 205 4074.92s
+checking 802810 205 4075.33s
+checking 802811 205 4075.46s
+checking 802812 205 4075.89s
+checking 802813 205 4077.52s
+checking 802823 205 4077.6s
+checking 805071 183 4078.23s
+checking 805072 183 4080.03s
+checking 805103 204 4083.54s
+checking 805104 204 4083.82s
+checking 806054 199 4084.04s
+checking 806054 202 4084.08s
+checking 806998 205 4084.26s
+checking 807775 192 4084.55s
+checking 807781 156 4084.64s
+checking 807782 156 4084.66s
+checking 808028 5 4084.68s
+checking 808031 5 4084.99s
+checking 809299 165 4085.01s
+checking 810284 56 4086.44s
+checking 810301 57 4086.54s
+checking 815240 49 4086.55s
+checking 815244 51 4086.57s
+checking 815301 55 4086.6s
+checking 815302 55 4086.6s
+checking 815774 4 4086.6s
+checking 816381 101 4086.63s
+checking 816556 37 4086.68s
+checking 816836 29 4086.72s
+checking 816837 18 4086.76s
+checking 816879 53 4086.88s
+checking 823589 5 4086.94s
+checking 823589 6 4087.09s
+checking 823590 5 4087.16s
+checking 823590 6 4087.17s
+checking 823996 82 4087.17s
+checking 832813 56 4087.26s
+checking 835220 9 4087.29s
+checking 835221 9 4087.39s
+checking 835222 9 4088.08s
+checking 836607 39 4088.26s
+checking 836608 39 4088.27s
+checking 838613 5 4088.28s
+checking 838629 5 4088.32s
+checking 838630 5 4088.4s
+checking 840007 5 4088.52s
+checking 840040 52 4088.55s
+checking 840041 52 4093.18s
+checking 840072 6 4094.17s
+checking 840072 7 4094.4s
+checking 840073 6 4094.69s
+checking 840073 7 4095.07s
+checking 840076 6 4095.42s
+checking 840211 9 4095.48s
+checking 840211 10 4095.52s
+checking 840212 9 4095.54s
+checking 840212 10 4095.58s
+checking 840215 9 4095.6s
+checking 840215 12 4095.62s
+checking 840216 12 4095.65s
+checking 840745 6 4095.71s
+checking 841737 52 4095.73s
+checking 841882 9 4096.48s
+checking 841882 10 4096.57s
+checking 841883 9 4096.63s
+checking 841883 10 4096.91s
+checking 841888 9 4096.96s
+checking 841889 9 4097.18s
+checking 841889 12 4097.53s
+checking 844267 86 4097.56s
+checking 844268 86 4097.69s
+checking 844268 87 4097.95s
+checking 851648 166 4099.66s
+checking 862389 178 4099.69s
+checking 867582 163 4100.31s
+checking 897352 112 4100.32s
+checking 916424 60 4100.59s
+checking 932129 95 4100.73s
+checking 951506 54 4100.81s
+checking 952343 54 4101.43s
+checking 953181 54 4101.52s
+checking 957252 68 4101.55s
+checking 962895 201 4102.11s
+checking 968269 150 4102.15s
+checking 968747 203 4102.51s
+checking 971824 77 4102.93s
+checking 972243 77 4102.99s
+checking 975769 58 4103.04s
+checking 975770 58 4103.87s
+checking 978115 77 4104.55s
+checking 979831 74 4104.94s
+checking 980330 116 4105.61s
+checking 981687 30 4105.69s
+checking 981773 114 4105.71s
+checking 982304 77 4105.77s
+checking 982305 77 4107.22s
+checking 982361 12 4108.43s
+checking 984027 206 4109.17s
+checking 985335 119 4109.39s
+checking 1027379 200 4109.75s
+checking 1027380 200 4109.79s
+checking 1052351 196 4109.83s
+checking 1052352 196 4109.89s
+checking 1062577 202 4109.9s
+checking 1062578 202 4110.56s
+checking 1064634 181 4110.93s
+checking 1064637 181 4110.94s
+checking 1067567 181 4110.96s
+checking 1067570 181 4111.04s
+checking 1069770 198 4111.1s
+checking 1070205 197 4111.44s
+checking 1070206 197 4118.42s
+checking 1070208 197 4120.06s
+checking 1070209 197 4124.69s
+checking 1072635 202 4131.23s
+checking 1072636 202 4131.39s
+checking 1073474 202 4131.55s
+checking 1075104 180 4131.71s
+checking 1075107 180 4131.87s
+checking 1075914 196 4132.37s
+checking 1075915 196 4132.45s
+checking 1075961 175 4132.47s
+checking 1075961 176 4132.48s
+checking 1075962 175 4132.49s
+checking 1075962 176 4132.49s
+checking 1075964 181 4132.5s
+checking 1075965 181 4132.51s
+checking 1076072 164 4132.52s
+checking 1082665 181 4132.53s
+checking 1083263 205 4132.91s
+checking 1083522 205 4137.43s
+checking 1087549 200 4138.21s
+checking 1088124 80 4138.9s
+checking 1088359 171 4141.96s
+checking 1088360 171 4143.23s
+checking 1088362 171 4144.24s
+checking 1088363 171 4145.55s
+checking 1089228 199 4146.6s
+checking 1089583 5 4146.94s
+checking 1090889 204 4147.06s
+checking 1091300 200 4147.69s
+checking 1091555 198 4147.95s
+checking 1092390 198 4148.05s
+checking 1093227 198 4148.1s
+checking 1094065 198 4148.14s
+checking 1094066 198 4148.2s
+checking 1096320 200 4148.35s
+checking 1097415 198 4148.63s
+checking 1097773 202 4148.92s
+checking 1097830 195 4149.22s
+checking 1101775 200 4149.31s
+checking 1104702 200 4149.33s
+checking 1104703 200 4149.66s
+checking 1104966 198 4150.2s
+checking 1106992 202 4150.63s
+checking 1107472 198 4150.85s
+checking 1107831 202 4151.1s
+checking 1109022 3 4151.32s
+checking 1109153 198 4151.71s
+checking 1109738 164 4151.85s
+checking 1109801 190 4151.91s
+checking 1109802 190 4152.82s
+checking 1109812 191 4152.87s
+checking 1109856 165 4152.9s
+checking 1110866 185 4155.86s
+checking 1110867 185 4156.91s
+checking 1110918 149 4156.98s
+checking 1110921 150 4157.99s
+checking 1111487 170 4160.78s
+checking 1121445 199 4160.85s
+checking 1122744 200 4161.86s
+checking 1122745 200 4162.13s
+checking 1123078 168 4162.26s
+checking 1123587 170 4165.13s
+checking 1123588 170 4166.3s
+checking 1124310 192 4167.37s
+checking 1124423 200 4167.51s
+checking 1124780 5 4168.15s
+checking 1126860 2 4168.61s
+checking 1130325 26 4170.25s
+checking 1131162 26 4170.57s
+checking 1133498 21 4170.74s
+checking 1133498 22 4171.47s
+checking 1133778 53 4172.01s
+checking 1137227 156 4172.2s
+checking 1144189 23 4172.25s
+checking 1145516 80 4172.32s
+checking 1145806 46 4172.39s
+checking 1145806 47 4172.69s
+checking 1145858 116 4173.52s
+checking 1146807 162 4176.95s
+checking 1149330 164 4176.99s
+checking 1149432 23 4177.59s
+checking 1149433 23 4177.78s
+checking 1153356 3 4177.94s
+checking 1156015 73 4178.95s
+checking 1157684 13 4179.33s
+checking 1158551 11 4180.18s
+checking 1159363 14 4181.23s
+checking 1160723 4 4181.58s
+checking 1178495 95 4182.56s
+checking 1179587 70 4183.13s
+checking 1187887 154 4183.14s
+checking 1187888 154 4183.28s
+checking 1196901 85 4183.53s
+checking 1198520 8 4183.68s
+checking 1199666 61 4183.7s
+checking 1213695 95 4183.87s
+checking 1226008 9 4183.99s
+checking 1228241 188 4184.13s
+checking 1232943 81 4184.18s
+checking 1234367 56 4184.44s
+checking 1234620 81 4184.53s
+checking 1234870 56 4185.13s
+checking 1237443 94 4185.29s
+checking 1243804 74 4186.33s
+checking 1243983 60 4186.35s
+checking 1246418 60 4186.89s
+checking 1246919 59 4187.36s
+checking 1248847 82 4187.54s
+checking 1248900 92 4189.93s
+checking 1249186 19 4190.38s
+checking 1250744 155 4192.48s
+checking 1250991 93 4192.97s
+checking 1251219 116 4193s
+checking 1251219 117 4193.28s
+checking 1251220 116 4193.45s
+checking 1251220 117 4193.77s
+checking 1251221 116 4193.84s
+checking 1258795 118 4194.26s
+checking 1258921 80 4219.94s
+checking 1262400 12 4220.08s
+checking 1265662 117 4220.41s
+checking 1269803 86 4222.01s
+checking 1271997 1 4222.14s
+checking 1271998 1 4222.86s
+checking 1274423 65 4223.38s
+checking 1274424 65 4224.06s
+checking 1285620 9 4224.55s
+checking 1286013 14 4225.12s
+checking 1286013 15 4225.2s
+checking 1286129 9 4225.26s
+checking 1286130 9 4225.3s
+checking 1286201 3 4225.33s
+checking 1286202 3 4225.47s
+checking 1286248 8 4225.52s
+checking 1286249 8 4225.67s
+checking 1286251 7 4225.72s
+checking 1286252 7 4225.79s
+checking 1286357 11 4225.89s
+checking 1286378 13 4225.96s
+checking 1286384 42 4225.99s
+checking 1286405 120 4226.17s
+checking 1286428 3 4226.83s
+checking 1286429 3 4227.52s
+checking 1286430 3 4227.77s
+checking 1286476 12 4227.91s
+checking 1286479 10 4227.94s
+checking 1286885 205 4227.98s
+checking 1286886 205 4228.86s
+checking 1286920 142 4229.34s
+checking 1286921 142 4229.61s
+checking 1287713 11 4229.84s
+checking 1287715 11 4229.88s
+checking 1287716 11 4229.94s
+checking 1287717 11 4230.12s
+checking 1287719 104 4230.15s
+checking 1287749 100 4230.2s
+checking 1287750 100 4230.32s
+checking 1290228 11 4230.48s
+checking 1290357 68 4230.49s
+checking 1290358 68 4230.94s
+checking 1298063 2 4231.44s
+checking 1298064 2 4232.28s
+checking 1299476 48 4232.81s
+checking 1299477 48 4235.57s
+checking 1299742 2 4238.03s
+checking 1300021 100 4239.32s
+checking 1300827 88 4239.46s
+checking 1301210 189 4239.52s
+checking 1303595 51 4239.63s
+checking 1309640 56 4240.58s
+checking 1309641 56 4241.34s
+checking 1316539 40 4242.76s
+checking 1319839 59 4245.5s
+checking 1321171 96 4248.61s
+checking 1321172 96 4248.65s
+checking 1321389 90 4248.69s
+checking 1321617 114 4248.71s
+checking 1321736 89 4248.89s
+checking 1321737 89 4248.89s
+checking 1321812 23 4249.25s
+checking 1321854 9 4249.28s
+checking 1321855 14 4249.41s
+checking 1322800 13 4249.44s
+checking 1322800 20 4249.74s
+checking 1323077 18 4249.78s
+checking 1325574 59 4249.84s
+checking 1325575 59 4250.09s
+checking 1327857 38 4250.56s
+checking 1327858 38 4251.58s
+checking 1327948 91 4252.96s
+checking 1332709 28 4253.67s
+checking 1332710 28 4254.53s
+checking 1332800 60 4255.46s
+checking 1333526 23 4256.2s
+checking 1333527 23 4258s
+checking 1334693 36 4258.59s
+checking 1335337 62 4260.82s
+checking 1336088 69 4261.02s
+checking 1336089 69 4261.05s
+checking 1336756 16 4261.07s
+checking 1336865 19 4261.2s
+checking 1336866 19 4261.31s
+checking 1337457 153 4262.15s
+checking 1337458 153 4262.67s
+checking 1337459 153 4262.97s
+checking 1337891 154 4263.26s
+checking 1337892 154 4263.54s
+checking 1337926 148 4263.91s
+checking 1338296 153 4264.26s
+checking 1339134 153 4264.69s
+checking 1339135 153 4264.87s
+checking 1340471 149 4265.08s
+checking 1340472 149 4265.22s
+checking 1344130 60 4265.33s
+checking 1344184 155 4265.97s
+checking 1344250 146 4266.36s
+checking 1344508 100 4266.51s
+checking 1346718 153 4268.39s
+checking 1346799 141 4269.23s
+checking 1347118 155 4269.64s
+checking 1350857 153 4270.53s
+checking 1350858 153 4271.33s
+checking 1350860 153 4272.22s
+checking 1352700 2 4273.13s
+checking 1353354 176 4273.24s
+checking 1354475 95 4273.33s
+checking 1355461 61 4277.65s
+checking 1355922 206 4277.77s
+checking 1355923 206 4277.83s
+checking 1356325 154 4277.87s
+checking 1356347 5 4278.03s
+checking 1356348 5 4278.33s
+checking 1356358 5 4278.61s
+checking 1356362 156 4278.75s
+checking 1356387 14 4281.91s
+checking 1356402 14 4281.95s
+checking 1356403 14 4285.46s
+checking 1356636 8 4285.93s
+checking 1356797 119 4285.95s
+checking 1356798 119 4285.97s
+checking 1356863 11 4285.99s
+checking 1356863 12 4286.02s
+checking 1357265 141 4286.06s
+checking 1357267 141 4286.14s
+checking 1357275 205 4286.2s
+checking 1357714 77 4286.24s
+checking 1357715 77 4286.61s
+checking 1358120 96 4286.73s
+checking 1358120 102 4286.79s
+checking 1358248 110 4287.18s
+checking 1363671 159 4287.32s
+checking 1363867 157 4287.66s
+checking 1364368 44 4289.97s
+checking 1364765 149 4294.4s
+checking 1365371 120 4295.14s
+checking 1366943 160 4296.72s
+checking 1367034 119 4297.12s
+checking 1367084 112 4297.51s
+checking 1367087 112 4298.01s
+checking 1367394 192 4299.24s
+checking 1367606 167 4300.13s
+checking 1367607 167 4300.6s
+checking 1368174 139 4300.94s
+checking 1368175 139 4303.11s
+checking 1368999 140 4305.48s
+checking 1369209 172 4305.71s
+checking 1369560 120 4305.94s
+checking 1370058 26 4311.55s
+checking 1370777 164 4312.08s
+checking 1370785 162 4313.32s
+checking 1371202 10 4313.41s
+checking 1371219 88 4313.48s
+checking 1371265 4 4313.62s
+checking 1371266 4 4314.04s
+checking 1371267 4 4314.36s
+checking 1371275 4 4314.5s
+checking 1371276 4 4314.59s
+checking 1371304 10 4314.71s
+checking 1371305 10 4314.76s
+checking 1371320 10 4314.82s
+checking 1371321 10 4318.63s
+checking 1372591 173 4319.17s
+checking 1374821 43 4320.15s
+checking 1378232 92 4320.24s
+checking 1391561 97 4320.39s
+checking 1391562 97 4320.48s
+checking 1391779 91 4320.53s
+checking 1392007 115 4320.56s
+checking 1392008 115 4320.7s
+checking 1392010 115 4320.93s
+checking 1392011 115 4321.31s
+checking 1392194 83 4321.49s
+checking 1392195 83 4321.52s
+checking 1393467 19 4321.54s
+checking 1398377 10 4321.58s
+checking 1399141 58 4321.6s
+checking 1401760 5 4321.93s
+checking 1403098 30 4323.08s
+checking 1403099 30 4324.23s
+checking 1403463 6 4325.34s
+checking 1403464 6 4328.01s
+checking 1403915 25 4328.6s
+checking 1403916 25 4329s
+checking 1407255 21 4329.43s
+checking 1408915 84 4329.85s
+checking 1409501 59 4330.34s
+checking 1410339 59 4330.57s
+checking 1411447 97 4330.68s
+checking 1413666 23 4331.14s
+checking 1413675 1 4331.18s
+checking 1413682 1 4332s
+checking 1413938 2 4332.11s
+checking 1418273 10 4332.16s
+checking 1418302 59 4333.54s
+checking 1422017 23 4333.92s
+checking 1422078 63 4334.08s
+checking 1423778 11 4334.19s
+checking 1424039 4 4334.47s
+checking 1424046 14 4334.52s
+checking 1424884 14 4334.53s
+checking 1426920 13 4334.66s
+checking 1426964 96 4334.99s
+checking 1427147 16 4335.01s
+checking 1427194 119 4335.11s
+checking 1427195 119 4335.45s
+checking 1433400 4 4335.77s
+checking 1433522 8 4335.87s
+checking 1434475 88 4335.92s
+checking 1434476 18 4336.24s
+checking 1434477 18 4336.53s
+checking 1434492 19 4339.43s
+checking 1434521 8 4339.49s
+checking 1434531 8 4339.68s
+checking 1434532 8 4339.83s
+checking 1434595 24 4340.7s
+checking 1434713 120 4340.79s
+checking 1434777 9 4341.08s
+checking 1434788 10 4341.16s
+checking 1436645 48 4341.42s
+checking 1436715 65 4341.43s
+checking 1438251 3 4341.49s
+checking 1438252 3 4341.64s
+checking 1438254 3 4341.76s
+checking 1438373 5 4341.89s
+checking 1438650 1 4342.03s
+checking 1438910 2 4342.09s
+checking 1439936 3 4342.13s
+checking 1440237 105 4342.2s
+checking 1440238 104 4343s
+checking 1440238 105 4343.14s
+checking 1440328 19 4343.36s
+checking 1440493 73 4343.74s
+checking 1440638 17 4345.4s
+checking 1441445 117 4345.51s
+checking 1449195 71 4345.73s
+checking 1449196 71 4346.01s
+checking 1450437 48 4346.54s
+checking 1450547 53 4347.27s
+checking 1457336 29 4347.37s
+checking 1460081 40 4348.57s
+checking 1461398 5 4350.45s
+checking 1461938 150 4350.75s
+checking 1461968 89 4351.06s
+checking 1461969 89 4351.08s
+checking 1463633 152 4351.09s
+checking 1463691 154 4351.09s
+checking 1463695 152 4351.1s
+checking 1466371 52 4351.12s
+checking 1466372 52 4351.26s
+checking 1468744 84 4351.45s
+checking 1468745 84 4351.73s
+checking 1469991 110 4352.04s
+checking 1470358 41 4354.33s
+checking 1472377 8 4355.12s
+checking 1474167 89 4357.38s
+checking 1475490 26 4357.84s
+64 16 4 1 pending 0 t 4359.08
+cross 1722851 417303426 41798879 365748398
+
+real	74m4.560s
+user	73m56.440s
+sys	0m6.565s
