@@ -2416,3 +2416,17 @@ share that factor times the tangent coefficient, for both signs.
 At fixed nonzero distance the window still has a maximal order.
 The finite checks are of identities and tests, with no new
 interval certificate.
+
+### 29 December 2026 · A limiting measure on the exact maximum fiber
+
+The [conditional length construction](../research/2026-12-29-fiber-mass/conditional.md)
+keeps cylinder coordinates through the moving order cutoff.
+A [joint estimate on the final scale](../research/2026-12-29-fiber-mass/sampling.md)
+allows the test to depend on both reverse fractions as well
+as the sum. This gives [counts with no loss in the exponent](../research/2026-12-29-fiber-mass/geometry.md)
+and moment bounds up to an order strictly above 1.
+Under the normalized law [both arms are generic](../research/2026-12-29-fiber-mass/visits.md)
+and the maximum is unique but approached on both sides.
+The conclusions about positive mass hold on $(4,4.39)$
+where the derivative is positive, outside a set of Hausdorff
+dimension less than 1. They do not supply any missing interval.
