@@ -1,0 +1,12 @@
+('1313', '3131', '21312') 10 26 ['1'] ['2']
+('121321', '123121', '131', '21322', '21323', '22312', '2313', '3132', '32312') 20 46 ['1'] ['22']
+binary pressure minimum-derivative sum at 1/2: 557994487/549078816 >1
+independent greedy past/future enclosures: 10 charts and 30 cost factors checked
+max candidate '1' 11131213111312131113121311131213 12131113121311131213111312131113
+max candidate '21' 12131113121311131213111312131113 11131213111312131113121311131213
+height bounds 4.377195833022159 4.377195833022159 strictly contain 6sqrt(1495)/53
+period 0 11131213
+period 1 12131113
+period 0 12131113
+period 1 11131213
+exact maximum = 6 sqrt(1495)/53 (period matrices)
