@@ -2290,3 +2290,21 @@ projected arm, compensating for coarser tests there. This removes
 the previous logarithmic loss for nondeterministic presentations.
 The construction uses occurrence in the actual sublevel. It gives
 no central coverage and requires no new interval entry.
+
+### Deterministic presentations and a second marked position
+
+At both levels the logarithmic factor is necessary if each
+outgoing digit has at most one successor. The optimal dimension
+error on either side is then of order
+$(\log M/M)^{2s/\delta-1}$. A
+[reversal check](../research/2026-12-29-deterministic/reversal.py)
+on the recurrent projected languages permits a
+[second near-maximum](../research/2026-12-29-deterministic/probes.md)
+to distinguish different pasts. Matching one prefix forces
+the altered continuation to go through the same vertex.
+The [inner argument](../research/2026-12-29-deterministic/inner.md)
+charges missing continuations at each vertex via a one-sided
+splice. The [outer argument](../research/2026-12-29-deterministic/outer.md)
+uses a minimum image of the protected words. This is a cost
+of approximating the whole sublevel shift by digit graphs,
+without a deduction about a cover for a single height.

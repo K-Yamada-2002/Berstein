@@ -1,0 +1,48 @@
+{
+  "41/10": {
+    "anchor": 246,
+    "entrance": "21113222111222",
+    "source": "6a290cff3b3f846751360aab2a43b06aa0daede94b42608a94ca481a3bb222f1",
+    "full": {
+      "states": 988,
+      "max_distance": 13,
+      "digest": "c9356241354c154fa7958466a505cfef449e2ca6867788b2c5e1b14a637cb44f"
+    },
+    "reduced": {
+      "states": 610,
+      "max_distance": 13,
+      "digest": "186d195053ddba94fed37c81039dcecd8c0943ba4078d09c064e1e2465af9cda"
+    },
+    "paths": {
+      "max_access": 61,
+      "loops": [
+        "111111222111222",
+        "112113222111222",
+        "112221122211222"
+      ]
+    }
+  },
+  "43/10": {
+    "anchor": 313,
+    "entrance": "1121322211",
+    "source": "4dc6bd7757a19c93d287432224f162d9b01710230c6960bf361731e21b9bbdc7",
+    "full": {
+      "states": 6237,
+      "max_distance": 21,
+      "digest": "b925190519ac59d720c2d379d24a975d062972346bae1c3c927c4fbf184b91af"
+    },
+    "reduced": {
+      "states": 3294,
+      "max_distance": 21,
+      "digest": "98302c44d31a92ee50b541e8a66e51e16d57d74b4bcd7a6c90ac79257ce33495"
+    },
+    "paths": {
+      "max_access": 59,
+      "loops": [
+        "111112321322211",
+        "211312321322211",
+        "111122211122211"
+      ]
+    }
+  }
+}
