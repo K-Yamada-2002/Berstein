@@ -1,0 +1,17 @@
+500 q 76 both 196 one 228 none; new 30
+1000 q 159 both 402 one 439 none; new 54
+1500 q 233 both 601 one 666 none; new 93
+2000 q 327 both 804 one 869 none; new 127
+2500 q 391 both 990 one 1119 none; new 158
+3000 q 460 both 1175 one 1365 none; new 182
+3500 q 531 both 1394 one 1575 none; new 204
+4000 q 620 both 1597 one 1783 none; new 244
+4500 q 715 both 1800 one 1985 none; new 283
+5000 q 791 both 1971 one 2238 none; new 306
+5500 q 861 both 2151 one 2488 none; new 339
+6000 q 962 both 2337 one 2701 none; new 384
+FINAL 6099 988 2376 2735 new 399
+
+real	1m25.733s
+user	1m17.603s
+sys	0m0.539s

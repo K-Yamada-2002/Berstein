@@ -134,3 +134,16 @@ point in every open window of width >2/(2·10^14+1) contained in
 [4.31,4.311783].
 
 [Proof and exact seam checks](2026-12-28-ternary-traces/README.md).
+
+## Signed narrow-window rational families and Farey neighbors
+
+For every reduced rational $q\in[4.1,4.52]$ of denominator at most
+300 (11,508 cases), both intervals of radius $R^{1+\beta}$ centered
+at $q\pm R$ contain $\gg R^{-1/50}$ distinct rational heights in
+$L_3\cap M_3$ for all sufficiently small $R$ and a suitable $\beta>0$.
+Their denominators are comparable to $1/R$. At 15,154 signed base
+cases (8,768 distinct bases, 6,386 with both signs), arbitrarily
+close strict rational heights can in addition be chosen as Farey
+neighbors, with $|h-q|=1/(\operatorname{den}(q)\operatorname{den}(h))$.
+These are density/counting assertions, not interval inclusion.
+[Proof, independent audits, and witnesses](2026-12-29-rational-farey/README.md).

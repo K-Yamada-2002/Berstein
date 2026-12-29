@@ -1,0 +1,28 @@
+500 q 239 both 104 one 157 none; new 0
+1000 q 441 both 223 one 336 none; new 0
+1500 q 650 both 357 one 493 none; new 0
+2000 q 837 both 474 one 689 none; new 0
+2500 q 1051 both 600 one 849 none; new 0
+3000 q 1304 both 720 one 976 none; new 0
+3500 q 1532 both 846 one 1122 none; new 0
+4000 q 1780 both 943 one 1277 none; new 0
+4500 q 2000 both 1061 one 1439 none; new 0
+5000 q 2224 both 1171 one 1605 none; new 0
+5500 q 2490 both 1262 one 1748 none; new 0
+6000 q 2708 both 1375 one 1917 none; new 0
+6500 q 2974 both 1503 one 2023 none; new 0
+7000 q 3235 both 1617 one 2148 none; new 0
+7500 q 3500 both 1720 one 2280 none; new 0
+8000 q 3753 both 1838 one 2409 none; new 0
+8500 q 3960 both 1958 one 2582 none; new 0
+9000 q 4180 both 2060 one 2760 none; new 0
+9500 q 4399 both 2168 one 2933 none; new 0
+10000 q 4620 both 2260 one 3120 none; new 0
+10500 q 4851 both 2375 one 3274 none; new 0
+11000 q 5092 both 2484 one 3424 none; new 0
+11500 q 5391 both 2574 one 3535 none; new 0
+FINAL 11508 5398 2574 3536 new 0
+
+real	2m12.975s
+user	1m57.440s
+sys	0m0.476s
