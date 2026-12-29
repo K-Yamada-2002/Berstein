@@ -1831,3 +1831,30 @@ version remains separate until it is independently replayed.
   endpoint 4.311575038801258890 in both spectra; not Lean formalized.
   [Source](../research/2026-12-29-restart/README.md) ·
   [Independent replay](../research/2026-12-29-restart/independent-2026-12-29/README.md).
+
+- **Change:** use oriented joins of eventually periodic maximal words
+  at a non-Lagrange right endpoint to propagate any downward change of
+  a peak to another head.
+  **Why:** a gap forces the later head's peak upward. Even separation
+  transports the sign across possible double maxima. The transient
+  marker bound precludes arbitrarily long directed paths, implying
+  isolated orbits and a sharp finite-form error order.
+  **Scope:** for actual gaps `4<a<b`, `b∉L` and the even-tie hypothesis
+  (automatic for quartic b), finite shift-orbit/sofic theorem and
+  `Q^{-2/k}` cutoff law; quartic case k=1. Exact reciprocal sign checks
+  (686 synthetic and 28 actual pairs) independently match. Those actual
+  examples do not satisfy `b∉L`; no new gap or interval.
+  [Independent audit](../theory/verified/2026-12-29-endpoint-bridges/AUDIT.md).
+
+- **Change:** reduce cp35 stable projection condition to locally uniform
+  one-sided neighborhoods at a periodic minimum, exploiting independent
+  periodic scale multipliers and a Baire argument. Search for excluded
+  correction slices by adaptive projected hulls and a bin-union filter,
+  then verify candidates with independent exact literal calculations.
+  **Why:** the periodic center eliminates one shape parameter; the finite
+  hull sweep discovers smaller holes without treating outer covers as
+  inclusion. The exact transfer rescales exclusions to all second shapes.
+  **Scope:** conditional equivalence of (H) with a uniform centered interval;
+  independently verified exclusions yield necessary uniform
+  `c<0.0000309088` (previously `c<0.00006095`), but no positive lower bound,
+  no disproof of (H), and no spectral gap. [Proof and independent replay](../research/2026-12-29-dilation/README.md).
