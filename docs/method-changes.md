@@ -1981,3 +1981,18 @@ not check a covering strategy for these shorter paths.
   a uniform dimension loss for the union of the arms of unstable
   projective contacts. This does not lower the noncentral cap
   or establish the transfer hypothesis in cp35.
+
+## 2026-12-29 — Transfer at a prescribed pair of periodic tails
+
+* The [endpoint test](../research/2026-12-29-dilation/criterion.md)
+  uses the 2-loop and a 323111-loop at a **minimum** of a second
+  tail set in cp35. Tune the coefficient before taking independent
+  powers to obtain a common interval centered on the two specified
+  points, conditional on (H). Conversely, intervals on just the
+  negative side with one shape fixed and the other near the
+  2-loop shape suffice on any nonmeagre set of positive coefficients.
+* Two rational implementations check a [band that these projections
+  miss](../research/2026-12-29-dilation/obstacle.md) on a recurrent
+  range of coefficients. This limits the possible size of the
+  uniform interval. The existence of a positive radius and the
+  interior question at 4.1 remain open.
