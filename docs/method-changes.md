@@ -2446,3 +2446,19 @@ the intensity is $4t d'(t)$ for both roots and signs together.
 The range is $(4,4.39)$ off a set of dimension below 1 at
 heights of positive derivative. The argument supplies no
 positive measure at the exceptional rational level 4.1.
+
+### 29 December 2026 · Separating many marked denominators by projection
+
+The [continuant argument](../research/2026-12-29-continuants/projection.md)
+uses the two integer coordinates of a suffix and the reversed
+prefix as a projection direction. For dimensions below one half
+it [repeats this at intermediate scales](../research/2026-12-29-continuants/induction.md),
+applying the spread-out projection theorem of Cohen, Shmerkin,
+Wang and Zakharov. Even in a sufficiently dense subcollection
+at denominator scale $G$, the proposal gives $G^{2d/(1+d)-\xi}$
+different values at separation $G^{(1-d)/(1+d)}$. The
+[applications](../research/2026-12-29-continuants/folds.md)
+increase the count of square-denominator marks near 4.1 and
+4.3 and the size of the common list of degrees for projective
+contacts. The height checks and the transposition constructions
+are unchanged. This does not prove coverage of the intervening values.
