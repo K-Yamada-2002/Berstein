@@ -2183,3 +2183,19 @@ Only one of them has maximum below $3\sqrt{93}/7$. Its dimension
 is about 0.63653, less than the known cp35 lower bound. This
 restriction on stationary digit graphs does not imply a gap in
 either spectrum.
+
+### Reserve whole cells before enlarging a landing exclusion (2026-12-29)
+
+The [11-rule extension](../research/2026-12-29-reserved/README.md)
+reaches $E_{11}=4.311350055452570358275\ldots$ in both spectra.
+[The ordinary checker](../research/2026-12-29-reserved/reserve.py)
+keeps the previous parent obligations, while removing 265 entire
+cells as potential sources of replacement coverage. This permits
+a subsequent change from $C_0$ to $C$ inside their union $D$,
+provided $C_0\subseteq C\subseteq C_0\cup D$. The [proof](../research/2026-12-29-reserved/argument.md)
+requires all enlarged and new obligations to be checked against the
+final restrictions in addition to the original unresolved ones.
+All 18,971 such tests closed, with a second compiler and extra
+checks on the supplement. The earlier [projection implications](../research/2026-12-29-reserved/applications.md)
+for the same graph now have their required cover. The 263-cell
+trial and the original incomplete scan cannot supply this premise.
