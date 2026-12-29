@@ -1,0 +1,68 @@
+[
+  {
+    "level": "41/10",
+    "bans": 39,
+    "margin": "8344459/652091608110",
+    "start": 155,
+    "steps": 23,
+    "destinations": 76,
+    "graph": {
+      "rules": 39,
+      "candidates": 549,
+      "roots": 518,
+      "vertices": 8348,
+      "edges": 10093,
+      "live": 7066,
+      "core": 899,
+      "core_edges": 1047,
+      "runs": [
+        2,
+        2
+      ],
+      "components": [
+        [
+          875,
+          1023
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          12,
+          12
+        ]
+      ]
+    },
+    "all_in_marked_core": true
+  },
+  {
+    "level": "43/10",
+    "bans": 137,
+    "margin": "21376307/1070137909098860",
+    "start": 161,
+    "steps": 24,
+    "destinations": 105,
+    "graph": {
+      "rules": 137,
+      "candidates": 549,
+      "roots": 533,
+      "vertices": 23646,
+      "edges": 30492,
+      "live": 22784,
+      "core": 4794,
+      "core_edges": 6040,
+      "runs": [
+        3,
+        3
+      ],
+      "components": [
+        [
+          4794,
+          6040
+        ]
+      ]
+    },
+    "all_in_marked_core": true
+  }
+]

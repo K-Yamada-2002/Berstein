@@ -1893,3 +1893,19 @@ eleven-rule restrictions and transfer to arbitrary entrances
 remain open. The [experiments](../research/2026-12-29-restart/experiments.md)
 include a failed cross-check and the separate second-visit
 verification that resolved it.
+
+## Costs of exact translations at rational marks, 29 December 2026
+
+In [a count for two base heights](../research/2026-12-29-efficiency/README.md)
+the two long words of any marked translation return have
+a forced common last digit. Splitting the rest gives finitely
+many quadratic forms at bounded cost relative to the reduced
+denominator. The [renewal upper bound](../research/2026-12-29-efficiency/windows.md)
+matches the exponent of the previous Farey constructions.
+Allowing the ratio to grow gives a congruence on a middle word.
+[Divisibility of minors](../research/2026-12-29-efficiency/lattice.md)
+and [reversed differences](../research/2026-12-29-efficiency/variable.md)
+then rule out such short returns at most arithmetic neighbors,
+without ruling out other representations. The accompanying
+[polynomial tests](../research/2026-12-29-efficiency/pressure.md)
+bound $d(4.1)$ between 0.65089408 and 0.65089529.
