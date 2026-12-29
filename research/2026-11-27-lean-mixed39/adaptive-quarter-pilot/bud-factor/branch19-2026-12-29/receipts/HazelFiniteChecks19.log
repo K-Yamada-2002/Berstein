@@ -1,0 +1,7 @@
+'Berstein.HazelFiniteChecks19.bank_check_sound' depends on axioms: [propext, Quot.sound]
+'Berstein.HazelFiniteChecks19.first_grid_check_sound' depends on axioms: [propext, Quot.sound]
+'Berstein.HazelFiniteChecks19.normal_first_check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelFiniteChecks19.normal_ordinary_check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelFiniteChecks19.residual_rows_check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelFiniteChecks19.residual_census_check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelFiniteChecks19.recursive_jobs_check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

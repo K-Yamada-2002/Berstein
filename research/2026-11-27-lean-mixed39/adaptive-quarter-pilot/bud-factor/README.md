@@ -239,3 +239,11 @@ width bound, exact endpoint-width intersection, and a proof-carrying
 cached streaming verifier are recorded in
 [the Hazel port report](hazel-port-2026-12-23.md). Full actual table
 replay is still pending.
+
+## Branch-19 finite certificate implication (2026-12-29)
+
+See [the new conditional theorem and complete clean build](branch19-2026-12-29/README.md).
+One decoded finite certificate accepted by the pure checker now implies
+the entire previously numerical band [4.31180159050316831821970, 4.312]
+is contained in both spectra. Actual full-data acceptance and receipt
+binding remain unfinished; the Lean-verified endpoint has not moved.

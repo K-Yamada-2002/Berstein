@@ -1,0 +1,43 @@
+HazelChosenWidth19.lean:35:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+HazelChosenWidth19.lean:38:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+HazelChosenWidth19.lean:173:6: warning: 'change (added d side).length ≤ 8' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+HazelChosenWidth19.lean:176:6: warning: 'change (added d (!side)).length ≤ 8' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Berstein.HazelChosenWidth19.supported_bounds_sound' depends on axioms: [propext, Quot.sound]
+HazelChosenWidth19.lean:325:27: warning: This simp argument is unused:
+  hh
+
+Hint: Omit it from the simp argument list.
+  simp [h̵h̵,̵E]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+HazelChosenWidth19.lean:351:23: warning: This simp argument is unused:
+  s
+
+Hint: Omit it from the simp argument list.
+  simp only [hswap,s̵,̵ ̲w, ̲List.length_drop]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+HazelChosenWidth19.lean:351:25: warning: This simp argument is unused:
+  w
+
+Hint: Omit it from the simp argument list.
+  simp only [hswap, ̲s,w̵,̵ ̲List.length_drop]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Berstein.HazelChosenWidth19.mark_origin_ordinary' depends on axioms: [propext]
+'Berstein.HazelChosenWidth19.chosen_mark_cut_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelChosenWidth19.chosen_internal_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelChosenWidth19.chosen_internal_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelChosenWidth19.canonical_focus_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelChosenWidth19.focus_ratio_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelChosenWidth19.internal_active_of_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelChosenWidth19.long_actual_suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelChosenWidth19.ratio_possible_of_focus_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

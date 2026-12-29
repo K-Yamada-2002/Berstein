@@ -1,0 +1,76 @@
+'Berstein.HazelBranchCertificate19.certificate_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelBranchCertificate19.checked_interval_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelBranchCertified19.branch_entry_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelBranchCertified19.branch_height_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelBranchCertified19.branch_both_interval_of_certificates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berstein.HazelBranchCertified19.both_from_local_coverage_and_exact_census' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berstein.HazelCertificateBinding19.rankBand_unmonitored' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelCertificateBinding19.normal_unmonitored_relevel' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berstein.HazelCertificateBinding19.normal_coverage_from_trees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berstein.HazelCertificateBinding19.recursive_coverage_from_trees' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berstein.HazelChosenCutJoin19.cut_candidate_rank_lower_checked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berstein.HazelChosenCutJoin19.cut_candidate_rank_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelChosenCutJoin19.empty_root_flags_initial_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelChosenCutJoin19.first_edge_of_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelChosenCutJoin19.every_cut_of_exact_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelChosenCutJoin19.census_id_actual' depends on axioms: [propext, Quot.sound]
+'Berstein.HazelChosenCutJoin19.selected_child_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelChosenCutJoin19.selected_cut_flag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelChosenWidth19.supported_bounds_sound' depends on axioms: [propext, Quot.sound]
+'Berstein.HazelChosenWidth19.mark_origin_ordinary' depends on axioms: [propext]
+'Berstein.HazelChosenWidth19.chosen_mark_cut_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelChosenWidth19.chosen_internal_width' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelChosenWidth19.chosen_internal_supported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelChosenWidth19.canonical_focus_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelChosenWidth19.focus_ratio_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelChosenWidth19.internal_active_of_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelChosenWidth19.long_actual_suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelChosenWidth19.ratio_possible_of_focus_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelFiniteChecks19.bank_check_sound' depends on axioms: [propext, Quot.sound]
+'Berstein.HazelFiniteChecks19.first_grid_check_sound' depends on axioms: [propext, Quot.sound]
+'Berstein.HazelFiniteChecks19.normal_first_check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelFiniteChecks19.normal_ordinary_check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelFiniteChecks19.residual_rows_check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelFiniteChecks19.residual_census_check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelFiniteChecks19.recursive_jobs_check_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelGroupedCensus19.cached_projections_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelGroupedCensus19.cached_flag_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelGroupedCensus19.grouped_cached_check_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelGroupedCensus19.direct_census_of_grouped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelGroupedCensus19.group_case_present' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelGroupedCensus19.candidate_group_bounds_checked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berstein.HazelGroupedCensus19.census_id_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelGroupedCensus19.grouped_residual_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelGroupedCertificate19.cached_grouped_check_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berstein.HazelGroupedCertificate19.cached_grouped_checked_interval_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berstein.HazelGroupedCertificate19.grouped_accepts_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berstein.HazelGroupedCertificate19.grouped_checked_interval_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berstein.HazelReceiptTransport19.check_mono' depends on axioms: [propext, Quot.sound]
+'Berstein.HazelReceiptTransport19.flag_only_receipt_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelReceiptTransport19.hybrid_only_receipt_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelReceiptTransport19.cached_direct_receipt_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelReceiptTransport19.cached_recursive_receipt_long' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

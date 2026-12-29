@@ -1,0 +1,8 @@
+'Berstein.HazelBranchCertified19.branch_entry_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelBranchCertified19.branch_height_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelBranchCertified19.branch_both_interval_of_certificates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berstein.HazelBranchCertified19.both_from_local_coverage_and_exact_census' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

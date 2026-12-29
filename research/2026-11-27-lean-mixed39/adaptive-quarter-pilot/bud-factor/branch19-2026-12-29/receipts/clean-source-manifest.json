@@ -1,0 +1,712 @@
+[
+  {
+    "module": "AdaptiveWidthGeometry",
+    "original_sha": "3dfb7c47156e3e511ca9da2a7ac98205f16fca26388a4a074dd53389ea00c507",
+    "compiled_sha": "3dfb7c47156e3e511ca9da2a7ac98205f16fca26388a4a074dd53389ea00c507"
+  },
+  {
+    "module": "AdaptiveBudPacket",
+    "original_sha": "94b4074e136595f63bbc54ceeadef6f9b0bef94c6ea6a4a54ab3b495c853d1b1",
+    "compiled_sha": "94b4074e136595f63bbc54ceeadef6f9b0bef94c6ea6a4a54ab3b495c853d1b1"
+  },
+  {
+    "module": "HallRay.Basic",
+    "original_sha": "3bf04673a4d786041e9bbca255539d0632f6fa33040bf439448882ba11dadcd5",
+    "compiled_sha": "470d7535e8d6414fa4927ad220ddb64abf6bb49f77fc77bd8cd8e87b2a243344"
+  },
+  {
+    "module": "AdaptiveWidthProjection",
+    "original_sha": "bbca126613d439532d99f394be1e2db285fe4263f119242e86e3a0f469274704",
+    "compiled_sha": "3a2ef40ad0e92b9266083b4b1612b0b627b86dabe76627eb3a28fe6f695f43e5"
+  },
+  {
+    "module": "AdaptiveBudSound",
+    "original_sha": "93546e9e21785a1de53cc996c47cc3298daaeeff3a25ae1dd189ee52cadca710",
+    "compiled_sha": "93546e9e21785a1de53cc996c47cc3298daaeeff3a25ae1dd189ee52cadca710"
+  },
+  {
+    "module": "AdaptiveBudExtrema",
+    "original_sha": "b28a80e618b088c575ef3ea66a1a7247b3782d4fa944197c35302c4d105daf55",
+    "compiled_sha": "b28a80e618b088c575ef3ea66a1a7247b3782d4fa944197c35302c4d105daf55"
+  },
+  {
+    "module": "HallRay.ContinuedFraction.Basic",
+    "original_sha": "27b00c18181dbdc5971708941e9bf8425ca39ebdab0ef591026ec7b48a2b40ab",
+    "compiled_sha": "27b00c18181dbdc5971708941e9bf8425ca39ebdab0ef591026ec7b48a2b40ab"
+  },
+  {
+    "module": "AdaptiveBudBellman",
+    "original_sha": "f99ec5c5193dc4f2425ced754142e6611959e55582c8782afa74267c0839fc8d",
+    "compiled_sha": "f99ec5c5193dc4f2425ced754142e6611959e55582c8782afa74267c0839fc8d"
+  },
+  {
+    "module": "AdaptiveBudTailSemantics",
+    "original_sha": "0c1f171574f61c9ebb5fe2e542065aa6fea89870b32de5af657c44b13f22318d",
+    "compiled_sha": "0c1f171574f61c9ebb5fe2e542065aa6fea89870b32de5af657c44b13f22318d"
+  },
+  {
+    "module": "AdaptiveBudShape",
+    "original_sha": "f2940652d4c1aa8d82802e4b77b8b366437aec25fc6e7e5f1db04dd9aff3f095",
+    "compiled_sha": "f2940652d4c1aa8d82802e4b77b8b366437aec25fc6e7e5f1db04dd9aff3f095"
+  },
+  {
+    "module": "AdaptiveBudLanguage",
+    "original_sha": "288e67d72b42927452768b615afa4aaf091e4381fe452e8c68a700288dc7661b",
+    "compiled_sha": "288e67d72b42927452768b615afa4aaf091e4381fe452e8c68a700288dc7661b"
+  },
+  {
+    "module": "AdaptiveBudRoot",
+    "original_sha": "dfe87c6cb72a122c6d568da43cb1eb91e0ef385f10cebff27aca04f2f030197b",
+    "compiled_sha": "dfe87c6cb72a122c6d568da43cb1eb91e0ef385f10cebff27aca04f2f030197b"
+  },
+  {
+    "module": "AdaptiveBudTransfer",
+    "original_sha": "cfe9ebb79ead50c9fa40b725af9af3d2af2037c62cc03269bc413404fcaf1919",
+    "compiled_sha": "cfe9ebb79ead50c9fa40b725af9af3d2af2037c62cc03269bc413404fcaf1919"
+  },
+  {
+    "module": "AdaptiveBudLandingShape",
+    "original_sha": "6d97ad99c5d2aec1cb44ce476301ee08a99380e0dab8cbee9d34f360e51cad45",
+    "compiled_sha": "6d97ad99c5d2aec1cb44ce476301ee08a99380e0dab8cbee9d34f360e51cad45"
+  },
+  {
+    "module": "AdaptiveBudExactAnchors",
+    "original_sha": "5df936da1b0b46f09fd83e0bb648afd37af37a621b9eb6eac4277b981d77d0d7",
+    "compiled_sha": "5df936da1b0b46f09fd83e0bb648afd37af37a621b9eb6eac4277b981d77d0d7"
+  },
+  {
+    "module": "AdaptiveBudCoverTree",
+    "original_sha": "782e077c937fd0d30b5471113dcc474c17016c3b92fdc7b9c18416b17246e39a",
+    "compiled_sha": "782e077c937fd0d30b5471113dcc474c17016c3b92fdc7b9c18416b17246e39a"
+  },
+  {
+    "module": "ExactTailChart",
+    "original_sha": "b4c8e38958019fcc3a5954b2c0c51e4d6f305a6fa7e6f649715576e4fdf64840",
+    "compiled_sha": "b4c8e38958019fcc3a5954b2c0c51e4d6f305a6fa7e6f649715576e4fdf64840"
+  },
+  {
+    "module": "HazelChart",
+    "original_sha": "4653db7b99199d5aeaf7860391d7f306dd90e0bf99625b3518b9d77926ad11dc",
+    "compiled_sha": "4653db7b99199d5aeaf7860391d7f306dd90e0bf99625b3518b9d77926ad11dc"
+  },
+  {
+    "module": "ExactTailChartSemantics",
+    "original_sha": "9360b6fd4f1835e6f6d58a78240e0e85a749769c13dcf5b8fa36b8a8b7dcc91e",
+    "compiled_sha": "9360b6fd4f1835e6f6d58a78240e0e85a749769c13dcf5b8fa36b8a8b7dcc91e"
+  },
+  {
+    "module": "ExactTailChartShape",
+    "original_sha": "b9bc1005e19eea5e7c42c9f3c7f1721613e711a70b2c1b89141907b564917bf9",
+    "compiled_sha": "b9bc1005e19eea5e7c42c9f3c7f1721613e711a70b2c1b89141907b564917bf9"
+  },
+  {
+    "module": "HazelChartSemantics",
+    "original_sha": "1cbdd36196bb1e9a7249ab08bd4bba481f0b7811774339d32ebdfa63663a7ffc",
+    "compiled_sha": "1cbdd36196bb1e9a7249ab08bd4bba481f0b7811774339d32ebdfa63663a7ffc"
+  },
+  {
+    "module": "Berstein.CFInvariant",
+    "original_sha": "b15de17395ec120e38883e87b29f17a21f1fe7fb3ae2233161f242148a96781b",
+    "compiled_sha": "b15de17395ec120e38883e87b29f17a21f1fe7fb3ae2233161f242148a96781b"
+  },
+  {
+    "module": "HallRay.ContinuedFraction.Mobius",
+    "original_sha": "124218051e235a638dc68c2b35018ef7ddf69d9888f9d171f5995943347d26c4",
+    "compiled_sha": "124218051e235a638dc68c2b35018ef7ddf69d9888f9d171f5995943347d26c4"
+  },
+  {
+    "module": "Berstein.CylinderBound",
+    "original_sha": "82df4e10c4746b3ff311047d3086b18fa842198f217da59d45346e12e5491795",
+    "compiled_sha": "82df4e10c4746b3ff311047d3086b18fa842198f217da59d45346e12e5491795"
+  },
+  {
+    "module": "Berstein.IntervalArithmetic",
+    "original_sha": "1f0d325a39f8380163e47f0fb091444c56e46d22ae9f66f6b0d6cd4242d9206f",
+    "compiled_sha": "1f0d325a39f8380163e47f0fb091444c56e46d22ae9f66f6b0d6cd4242d9206f"
+  },
+  {
+    "module": "Berstein.CFPrefixBounds",
+    "original_sha": "49b75ad9411574fd86f56e934ee8a30c90805c780ca84b84759e73691874d2db",
+    "compiled_sha": "49b75ad9411574fd86f56e934ee8a30c90805c780ca84b84759e73691874d2db"
+  },
+  {
+    "module": "UnrestrictedTail",
+    "original_sha": "eba49c3ac1564e1de4aa71c6063d4db18af37a6e8e38596cc98ed36567a17882",
+    "compiled_sha": "eba49c3ac1564e1de4aa71c6063d4db18af37a6e8e38596cc98ed36567a17882"
+  },
+  {
+    "module": "FiniteGuardTree",
+    "original_sha": "1c9cb30d5b7d137d41faeaae9e51ea98fae06702bb5fb9397cc628eb23ce66e6",
+    "compiled_sha": "1c9cb30d5b7d137d41faeaae9e51ea98fae06702bb5fb9397cc628eb23ce66e6"
+  },
+  {
+    "module": "GuardSplice20",
+    "original_sha": "45ff7c06b7325b2836e6a0eddd1e3773db629e00e7b8ee396d3e459525b07bc7",
+    "compiled_sha": "45ff7c06b7325b2836e6a0eddd1e3773db629e00e7b8ee396d3e459525b07bc7"
+  },
+  {
+    "module": "GuardPad20",
+    "original_sha": "9e9b22a1f75eb1ed6fcffdb8ada3c9340db51c24042ef03b7d20fb4bbe0d2429",
+    "compiled_sha": "9e9b22a1f75eb1ed6fcffdb8ada3c9340db51c24042ef03b7d20fb4bbe0d2429"
+  },
+  {
+    "module": "GuardSpliceRealization20",
+    "original_sha": "5df2fa26e15561638b0ac01ead6f0406125f3115763084568225fbe25ee36df2",
+    "compiled_sha": "5df2fa26e15561638b0ac01ead6f0406125f3115763084568225fbe25ee36df2"
+  },
+  {
+    "module": "GuardSpliceParam",
+    "original_sha": "45c0c7b8abe926022e5054bb60ca56b7c261cedeffc993425d157208939ac81f",
+    "compiled_sha": "45c0c7b8abe926022e5054bb60ca56b7c261cedeffc993425d157208939ac81f"
+  },
+  {
+    "module": "HazelPadPilot",
+    "original_sha": "78c55e46b0e22e95c79ece8b968599fc8f9b0b182fa3177bde51d8f0c5b42a25",
+    "compiled_sha": "78c55e46b0e22e95c79ece8b968599fc8f9b0b182fa3177bde51d8f0c5b42a25"
+  },
+  {
+    "module": "Berstein.Markov",
+    "original_sha": "d74084a23b9dc492ae03c6dea5c924791f5ac8b3b1eed92c6612403c5498e7fb",
+    "compiled_sha": "d74084a23b9dc492ae03c6dea5c924791f5ac8b3b1eed92c6612403c5498e7fb"
+  },
+  {
+    "module": "AdaptiveBudGuardRooted",
+    "original_sha": "cbb62d6b59b5fe73acc9fed905658aaa3b80ba92c82f60fe63406778e2fabf84",
+    "compiled_sha": "cbb62d6b59b5fe73acc9fed905658aaa3b80ba92c82f60fe63406778e2fabf84"
+  },
+  {
+    "module": "PerronArithmetic",
+    "original_sha": "9a339bb9d1985babcb51832b5e8904e981a72297356a1ab8a538d75cb38a12d6",
+    "compiled_sha": "9a339bb9d1985babcb51832b5e8904e981a72297356a1ab8a538d75cb38a12d6"
+  },
+  {
+    "module": "PerronClassical",
+    "original_sha": "fda7952a55f3c130fd95d6c97d40b827329dbbd7d92ad4d325beba558ab1eace",
+    "compiled_sha": "fda7952a55f3c130fd95d6c97d40b827329dbbd7d92ad4d325beba558ab1eace"
+  },
+  {
+    "module": "HazelGuardSpan",
+    "original_sha": "57a4a765bef0427d264ca2a914438f75d559c56568f9f94ceca3ca969997310f",
+    "compiled_sha": "57a4a765bef0427d264ca2a914438f75d559c56568f9f94ceca3ca969997310f"
+  },
+  {
+    "module": "HazelEntryGeometry",
+    "original_sha": "bc250d0378b341b1e8ad9a817728a751a399e4eb2a357572b94255f48dbd005f",
+    "compiled_sha": "bc250d0378b341b1e8ad9a817728a751a399e4eb2a357572b94255f48dbd005f"
+  },
+  {
+    "module": "WidthBernstein",
+    "original_sha": "5196534432530e92f3868b53e38ecc277e4ddc0f0b1f4052f03e557f2302dc3b",
+    "compiled_sha": "5196534432530e92f3868b53e38ecc277e4ddc0f0b1f4052f03e557f2302dc3b"
+  },
+  {
+    "module": "HazelWordGeometry",
+    "original_sha": "8b35550c782f24ca0fc751ca8edc62807559fea7eafeea29bd8feefa9a5e397c",
+    "compiled_sha": "8b35550c782f24ca0fc751ca8edc62807559fea7eafeea29bd8feefa9a5e397c"
+  },
+  {
+    "module": "HazelTraceCheck",
+    "original_sha": "35fc4fbd3f09b350c2168587a7b2dbb732c3451cb240dc6416ddfed48d24db3a",
+    "compiled_sha": "35fc4fbd3f09b350c2168587a7b2dbb732c3451cb240dc6416ddfed48d24db3a"
+  },
+  {
+    "module": "HazelTraceSound",
+    "original_sha": "9ac4b2090923a320c7b8e48219f93e8fd86d33a953c09e632db3e38566eb807d",
+    "compiled_sha": "9ac4b2090923a320c7b8e48219f93e8fd86d33a953c09e632db3e38566eb807d"
+  },
+  {
+    "module": "HazelZeroGrowthPilot",
+    "original_sha": "37d7a25db66fdc5763e980fb5bce067113c3553ea45cccf2f170b84a0684349b",
+    "compiled_sha": "37d7a25db66fdc5763e980fb5bce067113c3553ea45cccf2f170b84a0684349b"
+  },
+  {
+    "module": "HazelPeriodPilot",
+    "original_sha": "797200f7758974142143fd62761b900d5d28a6c879e92cbeed0caa46b010ec21",
+    "compiled_sha": "797200f7758974142143fd62761b900d5d28a6c879e92cbeed0caa46b010ec21"
+  },
+  {
+    "module": "HazelRankPilot",
+    "original_sha": "566e44948145547ad75d283f55687a52a77b04e77f71ca63035ce8a63790de4f",
+    "compiled_sha": "566e44948145547ad75d283f55687a52a77b04e77f71ca63035ce8a63790de4f"
+  },
+  {
+    "module": "HazelDonorWitness",
+    "original_sha": "16b770b0d0dc3598613f1e68eef25b5c9926d72032fedca67a60546166c69975",
+    "compiled_sha": "16b770b0d0dc3598613f1e68eef25b5c9926d72032fedca67a60546166c69975"
+  },
+  {
+    "module": "HazelRankSound",
+    "original_sha": "8047b3f646d46203e2fd5a680490e8858236a40de07307debb6348fc8c82d152",
+    "compiled_sha": "8047b3f646d46203e2fd5a680490e8858236a40de07307debb6348fc8c82d152"
+  },
+  {
+    "module": "HazelCanonicalLanding",
+    "original_sha": "3d58160de849ae65af90ced9855dc85497cd9474bcb30753d0c9c4d30de7b262",
+    "compiled_sha": "3d58160de849ae65af90ced9855dc85497cd9474bcb30753d0c9c4d30de7b262"
+  },
+  {
+    "module": "HazelRankPath",
+    "original_sha": "d1e8021619906634e23f0a83d1054533ea773fadeecd4f8c286993035a3545e0",
+    "compiled_sha": "d1e8021619906634e23f0a83d1054533ea773fadeecd4f8c286993035a3545e0"
+  },
+  {
+    "module": "HazelRankMono",
+    "original_sha": "cecc3c0df27e75f6c7a7008c1dd5e3aa597463ecc5fcb4b0807687bcd4485dfd",
+    "compiled_sha": "cecc3c0df27e75f6c7a7008c1dd5e3aa597463ecc5fcb4b0807687bcd4485dfd"
+  },
+  {
+    "module": "HazelRankFirstBound",
+    "original_sha": "79492823bb1c4ed0d27060be4999b419a7543ee0ea8ade53eecab65053cefe8c",
+    "compiled_sha": "79492823bb1c4ed0d27060be4999b419a7543ee0ea8ade53eecab65053cefe8c"
+  },
+  {
+    "module": "HazelBranch19",
+    "original_sha": "9e6b1d48ed16ea32a1a967abdb7251fbb678bc8851eaf73c08da7aee4966ff96",
+    "compiled_sha": "9e6b1d48ed16ea32a1a967abdb7251fbb678bc8851eaf73c08da7aee4966ff96"
+  },
+  {
+    "module": "HazelBranchProgress19",
+    "original_sha": "36a73e831eb4f53d73f1f960070921963b8ad4495d0d9171c86ad306f7937c4c",
+    "compiled_sha": "36a73e831eb4f53d73f1f960070921963b8ad4495d0d9171c86ad306f7937c4c"
+  },
+  {
+    "module": "HazelBalancedGrowth",
+    "original_sha": "59d0fde01384b123d565c5d83c3d425ffdbbbd3eb213b74f283362437d666b87",
+    "compiled_sha": "59d0fde01384b123d565c5d83c3d425ffdbbbd3eb213b74f283362437d666b87"
+  },
+  {
+    "module": "HazelPhysicalWords",
+    "original_sha": "740e2a03ab5f339259e35c15b28fe33bbb21479d50610bd708677f9f62447b89",
+    "compiled_sha": "740e2a03ab5f339259e35c15b28fe33bbb21479d50610bd708677f9f62447b89"
+  },
+  {
+    "module": "HazelPhysicalGrowth",
+    "original_sha": "acf7431df4ef061098b536734b0b480606dc60bbe4e8bb506966b9e38219c54e",
+    "compiled_sha": "acf7431df4ef061098b536734b0b480606dc60bbe4e8bb506966b9e38219c54e"
+  },
+  {
+    "module": "HazelOrientation",
+    "original_sha": "3624b616a66e9d973e31c61bdd1f8820d9ec2f2e12c6aca639e1c70af3aabf2f",
+    "compiled_sha": "3624b616a66e9d973e31c61bdd1f8820d9ec2f2e12c6aca639e1c70af3aabf2f"
+  },
+  {
+    "module": "HazelHeightInvariant",
+    "original_sha": "6e74ed6837212d01461c3cad019f78a0b59ade97a47e21fc12623d0a57652337",
+    "compiled_sha": "6e74ed6837212d01461c3cad019f78a0b59ade97a47e21fc12623d0a57652337"
+  },
+  {
+    "module": "HazelInfiniteWords",
+    "original_sha": "67d5eea6b3398b95b23017051d56f6c6770ae831a41d1732332bc6a96fb43b91",
+    "compiled_sha": "67d5eea6b3398b95b23017051d56f6c6770ae831a41d1732332bc6a96fb43b91"
+  },
+  {
+    "module": "HazelLanguageConcat",
+    "original_sha": "b9f8efd2c8bf0c420c345a7461ff73555628db50b12c81ebcc9ede4a66c79179",
+    "compiled_sha": "b9f8efd2c8bf0c420c345a7461ff73555628db50b12c81ebcc9ede4a66c79179"
+  },
+  {
+    "module": "HazelRankPhysical",
+    "original_sha": "9d1dc86233e89811e196e851e4d31d8c0e2e75e2853c0bd1aecb9c6778f4dde1",
+    "compiled_sha": "9d1dc86233e89811e196e851e4d31d8c0e2e75e2853c0bd1aecb9c6778f4dde1"
+  },
+  {
+    "module": "HazelActiveRun19",
+    "original_sha": "47850de9290eede7817a384e394ac59e732772ef28f55df12c571fc673fb4dc3",
+    "compiled_sha": "47850de9290eede7817a384e394ac59e732772ef28f55df12c571fc673fb4dc3"
+  },
+  {
+    "module": "HazelRankPartition",
+    "original_sha": "f565a83b39165321dd512dd177f8bb4e6d26b97add3ebadbdc4bea15de2a10f8",
+    "compiled_sha": "f565a83b39165321dd512dd177f8bb4e6d26b97add3ebadbdc4bea15de2a10f8"
+  },
+  {
+    "module": "HazelRankArm",
+    "original_sha": "9d02c8c457b91bdd9eaf636c5a31d507e124b13e10783403f09ebd7d036156a8",
+    "compiled_sha": "9d02c8c457b91bdd9eaf636c5a31d507e124b13e10783403f09ebd7d036156a8"
+  },
+  {
+    "module": "HazelRankExitReach",
+    "original_sha": "ba2dac2a7c4913df3fcf33cdfde0806c699353dcb29979e735d564cc13315105",
+    "compiled_sha": "ba2dac2a7c4913df3fcf33cdfde0806c699353dcb29979e735d564cc13315105"
+  },
+  {
+    "module": "HazelRankStartReach",
+    "original_sha": "e845bad13e0813aac5daa645a2a02924aacbede130ab909f2af11b5b968b4011",
+    "compiled_sha": "e845bad13e0813aac5daa645a2a02924aacbede130ab909f2af11b5b968b4011"
+  },
+  {
+    "module": "HazelRankRunBudget",
+    "original_sha": "67018760dfe112cc9a775275a73c07850f649a0366ad9c7433c0719d94a2acaf",
+    "compiled_sha": "67018760dfe112cc9a775275a73c07850f649a0366ad9c7433c0719d94a2acaf"
+  },
+  {
+    "module": "HazelRankGuard34",
+    "original_sha": "ea4b854feb1fd2dec1a47540e27480c1024f8cdebb83bd83e138f678f5d8d4f3",
+    "compiled_sha": "ea4b854feb1fd2dec1a47540e27480c1024f8cdebb83bd83e138f678f5d8d4f3"
+  },
+  {
+    "module": "HazelRankExitPhysical",
+    "original_sha": "85d43c99d3a947c046d79e7415cf22fe4a26e90a97cd502335acf8ca173c1c19",
+    "compiled_sha": "85d43c99d3a947c046d79e7415cf22fe4a26e90a97cd502335acf8ca173c1c19"
+  },
+  {
+    "module": "HazelRankStartPhysical",
+    "original_sha": "67a9d92621f68fdfdf38bc37264871c2a2c85639e97dd97ef3c34a8a64ee0d5a",
+    "compiled_sha": "67a9d92621f68fdfdf38bc37264871c2a2c85639e97dd97ef3c34a8a64ee0d5a"
+  },
+  {
+    "module": "HazelRankStartWord",
+    "original_sha": "3043cb0d5cacdb494b5111049d19a32381aa011b797ee28a74d76bb460bb4469",
+    "compiled_sha": "3043cb0d5cacdb494b5111049d19a32381aa011b797ee28a74d76bb460bb4469"
+  },
+  {
+    "module": "HazelRankRunTrace",
+    "original_sha": "9bc67b2d918724ed8c8a35c02f76cd4960ca7a12d9c5389406ab3ee905389d81",
+    "compiled_sha": "9bc67b2d918724ed8c8a35c02f76cd4960ca7a12d9c5389406ab3ee905389d81"
+  },
+  {
+    "module": "HazelRankControlledPath",
+    "original_sha": "324754461e24b18fc86b1fdeaf9ce0d53a913444cdcf0757a201b5bb9496cf75",
+    "compiled_sha": "324754461e24b18fc86b1fdeaf9ce0d53a913444cdcf0757a201b5bb9496cf75"
+  },
+  {
+    "module": "HazelSumRealization",
+    "original_sha": "eee6e4eac4c27e792698468c10259744b9af14ae8f800e16eaefdb472c7b37b6",
+    "compiled_sha": "eee6e4eac4c27e792698468c10259744b9af14ae8f800e16eaefdb472c7b37b6"
+  },
+  {
+    "module": "HazelRankSum",
+    "original_sha": "b3a595d6af643d4dcdc29aa39bb6480652922c6bc54850b871a36d4947b931c9",
+    "compiled_sha": "b3a595d6af643d4dcdc29aa39bb6480652922c6bc54850b871a36d4947b931c9"
+  },
+  {
+    "module": "HazelEntryReplay",
+    "original_sha": "5082bdc6d0a6749160dffeda8f2e71ea18ae2386ec1244a76a8b8d4d6c9e0523",
+    "compiled_sha": "5082bdc6d0a6749160dffeda8f2e71ea18ae2386ec1244a76a8b8d4d6c9e0523"
+  },
+  {
+    "module": "HazelComplete",
+    "original_sha": "0dd3771f51e6cb1361937ccc3284f3b1875b6c160a49019e103a345a10e3707e",
+    "compiled_sha": "0dd3771f51e6cb1361937ccc3284f3b1875b6c160a49019e103a345a10e3707e"
+  },
+  {
+    "module": "HazelRankMarkov",
+    "original_sha": "9530655db15a5af5ab5677ad69fdece35cdb462eb745b8ef1ad907a18b546a35",
+    "compiled_sha": "9530655db15a5af5ab5677ad69fdece35cdb462eb745b8ef1ad907a18b546a35"
+  },
+  {
+    "module": "HazelGuard35",
+    "original_sha": "d5c3dbeac7b166e713619fe27ab339491579df93cf8bf0b4ef75d03b3903a1e6",
+    "compiled_sha": "d5c3dbeac7b166e713619fe27ab339491579df93cf8bf0b4ef75d03b3903a1e6"
+  },
+  {
+    "module": "HazelBranchMarks",
+    "original_sha": "01d118037202fbba0f2b710f16c0d81d319e2051f26de9626063f119678544f3",
+    "compiled_sha": "01d118037202fbba0f2b710f16c0d81d319e2051f26de9626063f119678544f3"
+  },
+  {
+    "module": "HazelMarkedWords35",
+    "original_sha": "2d44c5814e2a7e8bf2be9e52603f6fbea4f2f9801daaf683ff233730ec6d3863",
+    "compiled_sha": "2d44c5814e2a7e8bf2be9e52603f6fbea4f2f9801daaf683ff233730ec6d3863"
+  },
+  {
+    "module": "HazelLongDonor",
+    "original_sha": "a20c4791aa467da571b9c932b11b94caba3d75f61fdc565699c3a9c237a5b7b9",
+    "compiled_sha": "a20c4791aa467da571b9c932b11b94caba3d75f61fdc565699c3a9c237a5b7b9"
+  },
+  {
+    "module": "HazelDuties35",
+    "original_sha": "0909edd9d333a04df456e7270cd8c7b5afe14f220e35b28db6e460dbc246702e",
+    "compiled_sha": "0909edd9d333a04df456e7270cd8c7b5afe14f220e35b28db6e460dbc246702e"
+  },
+  {
+    "module": "HazelBranchPartition19",
+    "original_sha": "320f04ed4007ab078476ca61b594cb94e24b459e02f74ce33db4ba6e9207edcf",
+    "compiled_sha": "320f04ed4007ab078476ca61b594cb94e24b459e02f74ce33db4ba6e9207edcf"
+  },
+  {
+    "module": "HazelCachedCheck",
+    "original_sha": "9343d1bab490d6558998320e858e76cdef409cc5dcedb2f7265fad847b1073a4",
+    "compiled_sha": "9343d1bab490d6558998320e858e76cdef409cc5dcedb2f7265fad847b1073a4"
+  },
+  {
+    "module": "HazelBranchCached19",
+    "original_sha": "46af70d8f4e50b09da7fdcfed5461f7a7dabbb924ae94b1ba4051c19f97f4798",
+    "compiled_sha": "46af70d8f4e50b09da7fdcfed5461f7a7dabbb924ae94b1ba4051c19f97f4798"
+  },
+  {
+    "module": "HazelProtectOne19",
+    "original_sha": "c9f9927ba361ca6884c992e97208bb640f595eb58106fa13f38e30380585d8d5",
+    "compiled_sha": "c9f9927ba361ca6884c992e97208bb640f595eb58106fa13f38e30380585d8d5"
+  },
+  {
+    "module": "HazelAtomRank19",
+    "original_sha": "4463dabadb1e1be4d91f36aee6f268349e854a386b6d86c9a9da270a0d167cb8",
+    "compiled_sha": "4463dabadb1e1be4d91f36aee6f268349e854a386b6d86c9a9da270a0d167cb8"
+  },
+  {
+    "module": "HazelProtectRecursive19",
+    "original_sha": "e515853ac1e663c9ab46ea63b493f000774b4342cc46f93953201d089ef5f593",
+    "compiled_sha": "e515853ac1e663c9ab46ea63b493f000774b4342cc46f93953201d089ef5f593"
+  },
+  {
+    "module": "HazelRootSafety19",
+    "original_sha": "cb2568f3af34e119e7882c3fce58d50db0bbeb0bc99f6fc95d36a4b955b54a34",
+    "compiled_sha": "cb2568f3af34e119e7882c3fce58d50db0bbeb0bc99f6fc95d36a4b955b54a34"
+  },
+  {
+    "module": "HazelBranchWidth19",
+    "original_sha": "6304a159a539915fb380d8263823828d7297e040a747238454c93be5b879496c",
+    "compiled_sha": "6304a159a539915fb380d8263823828d7297e040a747238454c93be5b879496c"
+  },
+  {
+    "module": "HazelLocalArrival35",
+    "original_sha": "d86c3bce4468bbf8321356ce8cff6019a63cb18ec3247de8f3766c2bbfe1ba8a",
+    "compiled_sha": "d86c3bce4468bbf8321356ce8cff6019a63cb18ec3247de8f3766c2bbfe1ba8a"
+  },
+  {
+    "module": "HazelFlagHeight19",
+    "original_sha": "6282038f05501a6c2034b1162816c9657cb7c153a7bbc986b8bb9562b288fd50",
+    "compiled_sha": "6282038f05501a6c2034b1162816c9657cb7c153a7bbc986b8bb9562b288fd50"
+  },
+  {
+    "module": "HazelFlagCensus19",
+    "original_sha": "c444908d62009fbbd95eaa72261c832fe7a5617e3e88d929acc42983d1b23db7",
+    "compiled_sha": "c444908d62009fbbd95eaa72261c832fe7a5617e3e88d929acc42983d1b23db7"
+  },
+  {
+    "module": "HazelCutSafety19",
+    "original_sha": "fed613f4014165a0f6f6acc0d9109ee4aae6a3a44a071a3cc686e1c2303c03ff",
+    "compiled_sha": "fed613f4014165a0f6f6acc0d9109ee4aae6a3a44a071a3cc686e1c2303c03ff"
+  },
+  {
+    "module": "HazelLandingSafety19",
+    "original_sha": "d9756b90e42204585c29c36c1c8c17e424c6838c39a6ef8bea4795cb76273b9c",
+    "compiled_sha": "d9756b90e42204585c29c36c1c8c17e424c6838c39a6ef8bea4795cb76273b9c"
+  },
+  {
+    "module": "HazelPairChunkChain19",
+    "original_sha": "6084ba4b339c7c0931de0b73c699a698c263ca50a183c10c83adf9231e1ac2ef",
+    "compiled_sha": "6084ba4b339c7c0931de0b73c699a698c263ca50a183c10c83adf9231e1ac2ef"
+  },
+  {
+    "module": "HazelDirectSafe19",
+    "original_sha": "a793407c8652de6f81673fe51f71bd6fdee23d545d79ea191afdfe067861ec7f",
+    "compiled_sha": "a793407c8652de6f81673fe51f71bd6fdee23d545d79ea191afdfe067861ec7f"
+  },
+  {
+    "module": "HazelHybridCore19",
+    "original_sha": "103555cde0252ed78ab4eb0d8e79fc95d281ede870fd0757a96b910c562a37ee",
+    "compiled_sha": "103555cde0252ed78ab4eb0d8e79fc95d281ede870fd0757a96b910c562a37ee"
+  },
+  {
+    "module": "HazelHybridSafe19",
+    "original_sha": "ffd39ea9a7ee316abc3e617e9a81bae9f4e99c6334ee3fb33caad2ecaa79a6c1",
+    "compiled_sha": "ffd39ea9a7ee316abc3e617e9a81bae9f4e99c6334ee3fb33caad2ecaa79a6c1"
+  },
+  {
+    "module": "HazelBankJoint19",
+    "original_sha": "e5ae154fb964707467a7632e62960f4386c68aee574d509fef5753a5cd858ab7",
+    "compiled_sha": "e5ae154fb964707467a7632e62960f4386c68aee574d509fef5753a5cd858ab7"
+  },
+  {
+    "module": "HazelScheduledDuties19",
+    "original_sha": "ba6ff34de871b035c0ad40534c99149ff61988a1ccabf90d595658358b86ba04",
+    "compiled_sha": "ba6ff34de871b035c0ad40534c99149ff61988a1ccabf90d595658358b86ba04"
+  },
+  {
+    "module": "HazelPad35",
+    "original_sha": "96de0b98440d2079f183cd02561d93e472348827a37591f08b09f8a95977cfda",
+    "compiled_sha": "96de0b98440d2079f183cd02561d93e472348827a37591f08b09f8a95977cfda"
+  },
+  {
+    "module": "HazelSpliceGeometry35",
+    "original_sha": "da1532f9151e75b283e8c97124f7a5280fba1fb5703e2288690fde88945d9c27",
+    "compiled_sha": "da1532f9151e75b283e8c97124f7a5280fba1fb5703e2288690fde88945d9c27"
+  },
+  {
+    "module": "HazelMarkov35",
+    "original_sha": "6da83980b7d8ef92a78a58228486287063db08327f130d4182a6430386309cdb",
+    "compiled_sha": "6da83980b7d8ef92a78a58228486287063db08327f130d4182a6430386309cdb"
+  },
+  {
+    "module": "HazelSpliceSafe35",
+    "original_sha": "23cac6bd02f90ca2bd5e117411d4795a0374e60805a963e2d828cefc2d37c76f",
+    "compiled_sha": "23cac6bd02f90ca2bd5e117411d4795a0374e60805a963e2d828cefc2d37c76f"
+  },
+  {
+    "module": "HazelSplice35",
+    "original_sha": "3a69c590ff046e747ed037df9d4fec4f020f4acb06c03f36f6230dd2eab1e751",
+    "compiled_sha": "3a69c590ff046e747ed037df9d4fec4f020f4acb06c03f36f6230dd2eab1e751"
+  },
+  {
+    "module": "HazelPath35",
+    "original_sha": "7346549c67578af4c438dd07483174f49a78f8f6874ec681c04dcddcf12e2239",
+    "compiled_sha": "7346549c67578af4c438dd07483174f49a78f8f6874ec681c04dcddcf12e2239"
+  },
+  {
+    "module": "HazelPathStream19",
+    "original_sha": "663f344b7422361b5abf91860fa512879cb87b1288bae1a8a503b028ae190422",
+    "compiled_sha": "663f344b7422361b5abf91860fa512879cb87b1288bae1a8a503b028ae190422"
+  },
+  {
+    "module": "HazelScheduledPhysical19",
+    "original_sha": "be6c736dd9cfd81c1acdf9b19aa197cc2813bcefef1a6025f6e2ff83699c3af3",
+    "compiled_sha": "be6c736dd9cfd81c1acdf9b19aa197cc2813bcefef1a6025f6e2ff83699c3af3"
+  },
+  {
+    "module": "HazelScheduledStream19",
+    "original_sha": "fc70df4677eead45bb5a68cc3cb2fb7fad3e92c08ca13f36ee880456b4df62f6",
+    "compiled_sha": "fc70df4677eead45bb5a68cc3cb2fb7fad3e92c08ca13f36ee880456b4df62f6"
+  },
+  {
+    "module": "HazelAdoptedAtom19",
+    "original_sha": "f23c2afa9fc7d077026a0cf1015f7dda70dd96837be5e73ff131f51e9c3879df",
+    "compiled_sha": "f23c2afa9fc7d077026a0cf1015f7dda70dd96837be5e73ff131f51e9c3879df"
+  },
+  {
+    "module": "HazelChosenPath19",
+    "original_sha": "9f541baffe2acd631bee9a901ebc933c5a9625a3770c5d39836849405a2eb957",
+    "compiled_sha": "9f541baffe2acd631bee9a901ebc933c5a9625a3770c5d39836849405a2eb957"
+  },
+  {
+    "module": "HazelProtectRecursiveCached19",
+    "original_sha": "e02c53d5ca7df2f2921988e15348b485dcacc51abc8cae28d5435c1dcfa54e07",
+    "compiled_sha": "e02c53d5ca7df2f2921988e15348b485dcacc51abc8cae28d5435c1dcfa54e07"
+  },
+  {
+    "module": "HazelLongTerminal19",
+    "original_sha": "3678fb816cb7af8ac705feba5fb0caadef6f83b647ff262c53b57a2607bdbf15",
+    "compiled_sha": "3678fb816cb7af8ac705feba5fb0caadef6f83b647ff262c53b57a2607bdbf15"
+  },
+  {
+    "module": "HazelLocalSchedule19",
+    "original_sha": "c663e19a4cda2545ce85e4ef8ed8a295cba0a84519defe2170110dc5357f3c9b",
+    "compiled_sha": "c663e19a4cda2545ce85e4ef8ed8a295cba0a84519defe2170110dc5357f3c9b"
+  },
+  {
+    "module": "HazelHybridLong19",
+    "original_sha": "4a6b1e9f7514f641653a44983596cd1bc225cb7933ff2b336aac6f369a001f26",
+    "compiled_sha": "4a6b1e9f7514f641653a44983596cd1bc225cb7933ff2b336aac6f369a001f26"
+  },
+  {
+    "module": "HazelFullWitness19",
+    "original_sha": "f4c4a830f9cc2c4595d2530de498d622ad04a3d25d865595526d9b2bdd2e0e96",
+    "compiled_sha": "f4c4a830f9cc2c4595d2530de498d622ad04a3d25d865595526d9b2bdd2e0e96"
+  },
+  {
+    "module": "HazelLocalSelector19",
+    "original_sha": "25a3893e9527b899a528ee1fe42458cfeed4efc4229152a91f8b3bdaf8a93d87",
+    "compiled_sha": "25a3893e9527b899a528ee1fe42458cfeed4efc4229152a91f8b3bdaf8a93d87"
+  },
+  {
+    "module": "HazelGridSpec19",
+    "original_sha": "298ffab1510cb83a988ba4418a3db19f189ce71dc57d2dd5cc05ff2efbba7de6",
+    "compiled_sha": "298ffab1510cb83a988ba4418a3db19f189ce71dc57d2dd5cc05ff2efbba7de6"
+  },
+  {
+    "module": "HazelPhysicalCut19",
+    "original_sha": "63385af54e137b5e609b5c677309e2ff31325366608f470b3fd671ee4f0b6d5a",
+    "compiled_sha": "63385af54e137b5e609b5c677309e2ff31325366608f470b3fd671ee4f0b6d5a"
+  },
+  {
+    "module": "HazelScheduleAvoid19",
+    "original_sha": "e03c0ebd412cd859ff5710cb7313c0cc4f7f3570c8a1d81d8842ef113f781f02",
+    "compiled_sha": "e03c0ebd412cd859ff5710cb7313c0cc4f7f3570c8a1d81d8842ef113f781f02"
+  },
+  {
+    "module": "HazelBranchEndToEnd19",
+    "original_sha": "ac04d3f1b5cdb18a1b9b34ae127ab9cd9f92c411a3eaf78e2f06ddacde4f4603",
+    "compiled_sha": "ac04d3f1b5cdb18a1b9b34ae127ab9cd9f92c411a3eaf78e2f06ddacde4f4603"
+  },
+  {
+    "module": "HazelChosenWidth19",
+    "original_sha": "126fddb98e6c7177d0287685be22fb1fa5265f646d3b5d6a125c028cf1112e26",
+    "compiled_sha": "126fddb98e6c7177d0287685be22fb1fa5265f646d3b5d6a125c028cf1112e26"
+  },
+  {
+    "module": "HazelSuffixStream19",
+    "original_sha": "7cef5e7c1c59af7c27c2cea28013580787cf4b0f3f1c8593973212c633b45c1e",
+    "compiled_sha": "7cef5e7c1c59af7c27c2cea28013580787cf4b0f3f1c8593973212c633b45c1e"
+  },
+  {
+    "module": "HazelRealizedCoordinate19",
+    "original_sha": "52520138943fbd33569f1e01c42434598437cc6fa201fe9ad810a87d76caee86",
+    "compiled_sha": "52520138943fbd33569f1e01c42434598437cc6fa201fe9ad810a87d76caee86"
+  },
+  {
+    "module": "HazelScheduledGeometry19",
+    "original_sha": "9dff2fd122847728fbefc6b3641fbcbe64e95f1c5604f643b0647298a64d6ed2",
+    "compiled_sha": "9dff2fd122847728fbefc6b3641fbcbe64e95f1c5604f643b0647298a64d6ed2"
+  },
+  {
+    "module": "HazelPrefixHeight19",
+    "original_sha": "a4f5a840c88e7a907777890b2eb971d5ae38f300aca7e483472728626591fa28",
+    "compiled_sha": "a4f5a840c88e7a907777890b2eb971d5ae38f300aca7e483472728626591fa28"
+  },
+  {
+    "module": "HazelActualHeightTest19",
+    "original_sha": "29172a5a1a6865b29d462db249a8bea6848a23577d385fe265cc50ae7b3a7694",
+    "compiled_sha": "29172a5a1a6865b29d462db249a8bea6848a23577d385fe265cc50ae7b3a7694"
+  },
+  {
+    "module": "HazelChosenHeight19",
+    "original_sha": "9d614f929ec987bbae9eff5b78bc14f59586b1f1a833f2964e9d1d7e7fef6755",
+    "compiled_sha": "9d614f929ec987bbae9eff5b78bc14f59586b1f1a833f2964e9d1d7e7fef6755"
+  },
+  {
+    "module": "HazelResidualCensusSound19",
+    "original_sha": "3b5ab7c33167515c68760d0ea5d2404c254bf977ad370bca30bc99a8d8e2fecb",
+    "compiled_sha": "3b5ab7c33167515c68760d0ea5d2404c254bf977ad370bca30bc99a8d8e2fecb"
+  },
+  {
+    "module": "HazelChosenCutJoin19",
+    "original_sha": "c373fb466d42080fef86dd6d1c145fdafbf3d1560dfc71d055f0f9e85f900a21",
+    "compiled_sha": "c373fb466d42080fef86dd6d1c145fdafbf3d1560dfc71d055f0f9e85f900a21"
+  },
+  {
+    "module": "HazelBranchCertified19",
+    "original_sha": "725bbd30ae659e2d1c2e29f31611ac4474b7516ace2163014ebe42bfdb17178b",
+    "compiled_sha": "725bbd30ae659e2d1c2e29f31611ac4474b7516ace2163014ebe42bfdb17178b"
+  },
+  {
+    "module": "HazelCertificateBinding19",
+    "original_sha": "c3ad31bfbdc5d2341afc37a9877a7022ae629264aacc0d9abd87221c9a00e02c",
+    "compiled_sha": "c3ad31bfbdc5d2341afc37a9877a7022ae629264aacc0d9abd87221c9a00e02c"
+  },
+  {
+    "module": "HazelFiniteChecks19",
+    "original_sha": "b1ea9d73cd69950c36b3d1ebff92a450cee2419235bdc23ee44685c88e462ed1",
+    "compiled_sha": "b1ea9d73cd69950c36b3d1ebff92a450cee2419235bdc23ee44685c88e462ed1"
+  },
+  {
+    "module": "HazelBranchCertificate19",
+    "original_sha": "ccf4bf40b3c673a525bcbd765ad86a97a7b7ff00da698d14fe11db2e95cb0ed4",
+    "compiled_sha": "ccf4bf40b3c673a525bcbd765ad86a97a7b7ff00da698d14fe11db2e95cb0ed4"
+  },
+  {
+    "module": "HazelGroupedCensus19",
+    "original_sha": "7ebdf9ac8af881fcbaefd463f84a2a774f41b7f90c3ad194ece030fb89d0d2e4",
+    "compiled_sha": "7ebdf9ac8af881fcbaefd463f84a2a774f41b7f90c3ad194ece030fb89d0d2e4"
+  },
+  {
+    "module": "HazelGroupedCertificate19",
+    "original_sha": "1a6dfdc893642ee775c99fc4983af97c0506931e9ac535e3983c34006c84622c",
+    "compiled_sha": "1a6dfdc893642ee775c99fc4983af97c0506931e9ac535e3983c34006c84622c"
+  },
+  {
+    "module": "HazelFlagOnly19",
+    "original_sha": "72d4529db1b9cf6bc7e05af6dabb03980696d44a828a6656bdf153b43222d119",
+    "compiled_sha": "72d4529db1b9cf6bc7e05af6dabb03980696d44a828a6656bdf153b43222d119"
+  },
+  {
+    "module": "HazelHybridFlagOnly19",
+    "original_sha": "a8b7f1109804a7606dde0aedc59176868e237a8f6721bc7aa88062af1b315545",
+    "compiled_sha": "a8b7f1109804a7606dde0aedc59176868e237a8f6721bc7aa88062af1b315545"
+  },
+  {
+    "module": "HazelReceiptTransport19",
+    "original_sha": "3a8067933d8e35f42049701cc7f39aa618aad9ea5f890b9ca14406f62cfa8d03",
+    "compiled_sha": "3a8067933d8e35f42049701cc7f39aa618aad9ea5f890b9ca14406f62cfa8d03"
+  }
+]

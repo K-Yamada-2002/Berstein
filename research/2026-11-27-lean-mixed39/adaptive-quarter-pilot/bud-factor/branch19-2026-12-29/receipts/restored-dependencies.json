@@ -1,0 +1,762 @@
+[
+  {
+    "module": "HallRay.Basic",
+    "compiled_source_sha256": "470d7535e8d6414fa4927ad220ddb64abf6bb49f77fc77bd8cd8e87b2a243344",
+    "pinned_source_sha256": "3bf04673a4d786041e9bbca255539d0632f6fa33040bf439448882ba11dadcd5",
+    "olean_sha256": "e51f373172f7e22b37f8abc8397fef8635a620d247ea7c1d78d5e82617cc28c2",
+    "import_only_adapter": true,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "AdaptiveWidthProjection",
+    "compiled_source_sha256": "3a2ef40ad0e92b9266083b4b1612b0b627b86dabe76627eb3a28fe6f695f43e5",
+    "pinned_source_sha256": "bbca126613d439532d99f394be1e2db285fe4263f119242e86e3a0f469274704",
+    "olean_sha256": "a25760aa89290ee340446160ec690232d11975649657d18bcaf20faa5f81e419",
+    "import_only_adapter": true,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "AdaptiveBudSound",
+    "compiled_source_sha256": "93546e9e21785a1de53cc996c47cc3298daaeeff3a25ae1dd189ee52cadca710",
+    "pinned_source_sha256": "93546e9e21785a1de53cc996c47cc3298daaeeff3a25ae1dd189ee52cadca710",
+    "olean_sha256": "d2b123995adef37314d4b34238b09d1139c37e043e2829c3c9d235ecad0e5719",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "AdaptiveBudExtrema",
+    "compiled_source_sha256": "b28a80e618b088c575ef3ea66a1a7247b3782d4fa944197c35302c4d105daf55",
+    "pinned_source_sha256": "b28a80e618b088c575ef3ea66a1a7247b3782d4fa944197c35302c4d105daf55",
+    "olean_sha256": "5421eb60cfeb6c090140a766b3a4353bb75a0ba92a94fc3321989a38aaccb31d",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "HallRay.ContinuedFraction.Basic",
+    "compiled_source_sha256": "27b00c18181dbdc5971708941e9bf8425ca39ebdab0ef591026ec7b48a2b40ab",
+    "pinned_source_sha256": "27b00c18181dbdc5971708941e9bf8425ca39ebdab0ef591026ec7b48a2b40ab",
+    "olean_sha256": "06c215b0936a355f256fd3c4912f690ff758882e68d4cbf8b2e8ecf9a23e03d8",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "AdaptiveBudBellman",
+    "compiled_source_sha256": "f99ec5c5193dc4f2425ced754142e6611959e55582c8782afa74267c0839fc8d",
+    "pinned_source_sha256": "f99ec5c5193dc4f2425ced754142e6611959e55582c8782afa74267c0839fc8d",
+    "olean_sha256": "d59af0280ac0b66c8b8c1b30c864b5a22c66666b1899ef5534cc8462e3e05fb7",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "AdaptiveBudTailSemantics",
+    "compiled_source_sha256": "0c1f171574f61c9ebb5fe2e542065aa6fea89870b32de5af657c44b13f22318d",
+    "pinned_source_sha256": "0c1f171574f61c9ebb5fe2e542065aa6fea89870b32de5af657c44b13f22318d",
+    "olean_sha256": "a17e6dce135e465f686f4c4b08cb67fa1c1ec6f1b2bff24f549dfd53601e005c",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "AdaptiveBudShape",
+    "compiled_source_sha256": "f2940652d4c1aa8d82802e4b77b8b366437aec25fc6e7e5f1db04dd9aff3f095",
+    "pinned_source_sha256": "f2940652d4c1aa8d82802e4b77b8b366437aec25fc6e7e5f1db04dd9aff3f095",
+    "olean_sha256": "318436de78e80b723fe5bd4266e4ab485954f849f0f57e16e08759ce4bec52b2",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "AdaptiveBudLanguage",
+    "compiled_source_sha256": "288e67d72b42927452768b615afa4aaf091e4381fe452e8c68a700288dc7661b",
+    "pinned_source_sha256": "288e67d72b42927452768b615afa4aaf091e4381fe452e8c68a700288dc7661b",
+    "olean_sha256": "23d64ef80c8b0fdf6a1a28254ceb12a452a63ee8de35da7cc82e96f33e90ada6",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "AdaptiveBudRoot",
+    "compiled_source_sha256": "dfe87c6cb72a122c6d568da43cb1eb91e0ef385f10cebff27aca04f2f030197b",
+    "pinned_source_sha256": "dfe87c6cb72a122c6d568da43cb1eb91e0ef385f10cebff27aca04f2f030197b",
+    "olean_sha256": "ea555d7e6d3bba14be1355e6baaae8db65ce321e0e34b162c7278ac724965395",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "AdaptiveBudTransfer",
+    "compiled_source_sha256": "cfe9ebb79ead50c9fa40b725af9af3d2af2037c62cc03269bc413404fcaf1919",
+    "pinned_source_sha256": "cfe9ebb79ead50c9fa40b725af9af3d2af2037c62cc03269bc413404fcaf1919",
+    "olean_sha256": "2de2f0d289e38e4188c78d6a677136cefecb4f7b05ad1dca441710f7b9ef4cdd",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "AdaptiveBudLandingShape",
+    "compiled_source_sha256": "6d97ad99c5d2aec1cb44ce476301ee08a99380e0dab8cbee9d34f360e51cad45",
+    "pinned_source_sha256": "6d97ad99c5d2aec1cb44ce476301ee08a99380e0dab8cbee9d34f360e51cad45",
+    "olean_sha256": "88a656f5c7aab4454ff1ca1a181a807ec39a86fbe10a39f57562f5d15dcfe4da",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "AdaptiveBudExactAnchors",
+    "compiled_source_sha256": "5df936da1b0b46f09fd83e0bb648afd37af37a621b9eb6eac4277b981d77d0d7",
+    "pinned_source_sha256": "5df936da1b0b46f09fd83e0bb648afd37af37a621b9eb6eac4277b981d77d0d7",
+    "olean_sha256": "6541605113cb2db5c717a1baf7bc20eee2255cd589d0c4127c37431859cc62bc",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "AdaptiveBudCoverTree",
+    "compiled_source_sha256": "782e077c937fd0d30b5471113dcc474c17016c3b92fdc7b9c18416b17246e39a",
+    "pinned_source_sha256": "782e077c937fd0d30b5471113dcc474c17016c3b92fdc7b9c18416b17246e39a",
+    "olean_sha256": "09aa76b32a14dafe6454fa8871e7d4918af3c84257d4869e2538decae0be9e0c",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "ExactTailChart",
+    "compiled_source_sha256": "b4c8e38958019fcc3a5954b2c0c51e4d6f305a6fa7e6f649715576e4fdf64840",
+    "pinned_source_sha256": "b4c8e38958019fcc3a5954b2c0c51e4d6f305a6fa7e6f649715576e4fdf64840",
+    "olean_sha256": "2d650112fac02ef1ff3a16bbe0b76702aba5b6f0d8f1b3650128b2a16eb4398b",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "HazelChart",
+    "compiled_source_sha256": "4653db7b99199d5aeaf7860391d7f306dd90e0bf99625b3518b9d77926ad11dc",
+    "pinned_source_sha256": "4653db7b99199d5aeaf7860391d7f306dd90e0bf99625b3518b9d77926ad11dc",
+    "olean_sha256": "79fa253bafcd49b0736c4845eb85e482c8ad3686eae49d110a43897e3d57c08c",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "ExactTailChartSemantics",
+    "compiled_source_sha256": "9360b6fd4f1835e6f6d58a78240e0e85a749769c13dcf5b8fa36b8a8b7dcc91e",
+    "pinned_source_sha256": "9360b6fd4f1835e6f6d58a78240e0e85a749769c13dcf5b8fa36b8a8b7dcc91e",
+    "olean_sha256": "f9df76921846051cef48cf12f2993a7db3b3ddc5522944bd10b2750131aee88a",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "ExactTailChartShape",
+    "compiled_source_sha256": "b9bc1005e19eea5e7c42c9f3c7f1721613e711a70b2c1b89141907b564917bf9",
+    "pinned_source_sha256": "b9bc1005e19eea5e7c42c9f3c7f1721613e711a70b2c1b89141907b564917bf9",
+    "olean_sha256": "148dc66a182b876dc03778940d754ec7f19b547c24e06ac37ceeea8e6ef892ba",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "HazelChartSemantics",
+    "compiled_source_sha256": "1cbdd36196bb1e9a7249ab08bd4bba481f0b7811774339d32ebdfa63663a7ffc",
+    "pinned_source_sha256": "1cbdd36196bb1e9a7249ab08bd4bba481f0b7811774339d32ebdfa63663a7ffc",
+    "olean_sha256": "91e665579e606903ab8cf323f76cee4d6c4cb1b9704332c569eb6e54f1b79422",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "Berstein.CFInvariant",
+    "compiled_source_sha256": "b15de17395ec120e38883e87b29f17a21f1fe7fb3ae2233161f242148a96781b",
+    "pinned_source_sha256": "b15de17395ec120e38883e87b29f17a21f1fe7fb3ae2233161f242148a96781b",
+    "olean_sha256": "f76eade043c3baa89e5c2832291b024ea4531f3aa92b53df0bc9b4934e97f2cb",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "HallRay.ContinuedFraction.Mobius",
+    "compiled_source_sha256": "124218051e235a638dc68c2b35018ef7ddf69d9888f9d171f5995943347d26c4",
+    "pinned_source_sha256": "124218051e235a638dc68c2b35018ef7ddf69d9888f9d171f5995943347d26c4",
+    "olean_sha256": "abfed85d8a3a9e6c930c18d52f3582442e3bce5e06773572e45da3fbdee5d8d5",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "Berstein.CylinderBound",
+    "compiled_source_sha256": "82df4e10c4746b3ff311047d3086b18fa842198f217da59d45346e12e5491795",
+    "pinned_source_sha256": "82df4e10c4746b3ff311047d3086b18fa842198f217da59d45346e12e5491795",
+    "olean_sha256": "97c2ca1ef4899ce5444b274782f3eed43739083ee75a72a6e743a3679233e413",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "Berstein.IntervalArithmetic",
+    "compiled_source_sha256": "1f0d325a39f8380163e47f0fb091444c56e46d22ae9f66f6b0d6cd4242d9206f",
+    "pinned_source_sha256": "1f0d325a39f8380163e47f0fb091444c56e46d22ae9f66f6b0d6cd4242d9206f",
+    "olean_sha256": "e0e303f3513eda6516ce2d4bedbf6bfb82011d1dd6a4d57181cfcc994f6279e7",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "Berstein.CFPrefixBounds",
+    "compiled_source_sha256": "49b75ad9411574fd86f56e934ee8a30c90805c780ca84b84759e73691874d2db",
+    "pinned_source_sha256": "49b75ad9411574fd86f56e934ee8a30c90805c780ca84b84759e73691874d2db",
+    "olean_sha256": "b8e5626c132a2795a4f3e72fd4e6f26ef0d5b22ce90f94357af11c405578013e",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "UnrestrictedTail",
+    "compiled_source_sha256": "eba49c3ac1564e1de4aa71c6063d4db18af37a6e8e38596cc98ed36567a17882",
+    "pinned_source_sha256": "eba49c3ac1564e1de4aa71c6063d4db18af37a6e8e38596cc98ed36567a17882",
+    "olean_sha256": "4b3a145888e7187f8d72321958fb8b46997debdded32d5bce85c0c679e8e144f",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "FiniteGuardTree",
+    "compiled_source_sha256": "1c9cb30d5b7d137d41faeaae9e51ea98fae06702bb5fb9397cc628eb23ce66e6",
+    "pinned_source_sha256": "1c9cb30d5b7d137d41faeaae9e51ea98fae06702bb5fb9397cc628eb23ce66e6",
+    "olean_sha256": "0f565d237635ed830662562dee0bbd21f1f34fcde8d43e9b568840f54d7718fb",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "GuardSplice20",
+    "compiled_source_sha256": "45ff7c06b7325b2836e6a0eddd1e3773db629e00e7b8ee396d3e459525b07bc7",
+    "pinned_source_sha256": "45ff7c06b7325b2836e6a0eddd1e3773db629e00e7b8ee396d3e459525b07bc7",
+    "olean_sha256": "55301bc715197d42be263684542ae43b50a1987981c95681ad856a8a8080178e",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "GuardPad20",
+    "compiled_source_sha256": "9e9b22a1f75eb1ed6fcffdb8ada3c9340db51c24042ef03b7d20fb4bbe0d2429",
+    "pinned_source_sha256": "9e9b22a1f75eb1ed6fcffdb8ada3c9340db51c24042ef03b7d20fb4bbe0d2429",
+    "olean_sha256": "f7aa42b328136b7d03def7f5dc21e852e99a51dea12c7cbea04472b3e42c4559",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "GuardSpliceRealization20",
+    "compiled_source_sha256": "5df2fa26e15561638b0ac01ead6f0406125f3115763084568225fbe25ee36df2",
+    "pinned_source_sha256": "5df2fa26e15561638b0ac01ead6f0406125f3115763084568225fbe25ee36df2",
+    "olean_sha256": "d5f640afdbcb97b41f470c16628c340b8d200fa0921de29e40bcad308e467edb",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "GuardSpliceParam",
+    "compiled_source_sha256": "45c0c7b8abe926022e5054bb60ca56b7c261cedeffc993425d157208939ac81f",
+    "pinned_source_sha256": "45c0c7b8abe926022e5054bb60ca56b7c261cedeffc993425d157208939ac81f",
+    "olean_sha256": "46132963d79963326749823118c69a8fc6aeec6fa89b0285a84785b6e7758a6c",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "HazelPadPilot",
+    "compiled_source_sha256": "78c55e46b0e22e95c79ece8b968599fc8f9b0b182fa3177bde51d8f0c5b42a25",
+    "pinned_source_sha256": "78c55e46b0e22e95c79ece8b968599fc8f9b0b182fa3177bde51d8f0c5b42a25",
+    "olean_sha256": "38e8d4fbb56e84a6fbf7554a6e11f8eddd294d802129028d5d02b467641b4d93",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "Berstein.Markov",
+    "compiled_source_sha256": "d74084a23b9dc492ae03c6dea5c924791f5ac8b3b1eed92c6612403c5498e7fb",
+    "pinned_source_sha256": "d74084a23b9dc492ae03c6dea5c924791f5ac8b3b1eed92c6612403c5498e7fb",
+    "olean_sha256": "568e02ad02c41acb5251db46db6da92b8a17af0c9b0f390e9a99d9d1df57a3d3",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "AdaptiveBudGuardRooted",
+    "compiled_source_sha256": "cbb62d6b59b5fe73acc9fed905658aaa3b80ba92c82f60fe63406778e2fabf84",
+    "pinned_source_sha256": "cbb62d6b59b5fe73acc9fed905658aaa3b80ba92c82f60fe63406778e2fabf84",
+    "olean_sha256": "7ff0ab13da3c31692f6f517e7965865fe1fd0c12c3919ed2144ced206a3814c3",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "PerronArithmetic",
+    "compiled_source_sha256": "9a339bb9d1985babcb51832b5e8904e981a72297356a1ab8a538d75cb38a12d6",
+    "pinned_source_sha256": "9a339bb9d1985babcb51832b5e8904e981a72297356a1ab8a538d75cb38a12d6",
+    "olean_sha256": "e6665c3c8e409b9304d668aea6d79c1ee8a60cf609c92ae42b71efed02ef30f7",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "PerronClassical",
+    "compiled_source_sha256": "fda7952a55f3c130fd95d6c97d40b827329dbbd7d92ad4d325beba558ab1eace",
+    "pinned_source_sha256": "fda7952a55f3c130fd95d6c97d40b827329dbbd7d92ad4d325beba558ab1eace",
+    "olean_sha256": "12a1d29720ec8057b6a730c8def6ce9bdc747e73aea6d42289942a73d34fa55c",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "HazelGuardSpan",
+    "compiled_source_sha256": "57a4a765bef0427d264ca2a914438f75d559c56568f9f94ceca3ca969997310f",
+    "pinned_source_sha256": "57a4a765bef0427d264ca2a914438f75d559c56568f9f94ceca3ca969997310f",
+    "olean_sha256": "b34ac599939120238295f7fff3af0d0b30e21df7a19ab19773dbe98db4bcf80a",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "HazelEntryGeometry",
+    "compiled_source_sha256": "bc250d0378b341b1e8ad9a817728a751a399e4eb2a357572b94255f48dbd005f",
+    "pinned_source_sha256": "bc250d0378b341b1e8ad9a817728a751a399e4eb2a357572b94255f48dbd005f",
+    "olean_sha256": "4ed8a7b6bf2d626f16b74aeb49ac6d82739ddddab540be809239c7144df7c827",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "WidthBernstein",
+    "compiled_source_sha256": "5196534432530e92f3868b53e38ecc277e4ddc0f0b1f4052f03e557f2302dc3b",
+    "pinned_source_sha256": "5196534432530e92f3868b53e38ecc277e4ddc0f0b1f4052f03e557f2302dc3b",
+    "olean_sha256": "9a6052a0a629ef765aa763488a438599ecc35a00bf6410d45507802a66495592",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "HazelWordGeometry",
+    "compiled_source_sha256": "8b35550c782f24ca0fc751ca8edc62807559fea7eafeea29bd8feefa9a5e397c",
+    "pinned_source_sha256": "8b35550c782f24ca0fc751ca8edc62807559fea7eafeea29bd8feefa9a5e397c",
+    "olean_sha256": "f95c30aad529af46bed0c5fae4ea886c1c4f86c9d48d5e1021fa09dc9b21b78a",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "HazelTraceCheck",
+    "compiled_source_sha256": "35fc4fbd3f09b350c2168587a7b2dbb732c3451cb240dc6416ddfed48d24db3a",
+    "pinned_source_sha256": "35fc4fbd3f09b350c2168587a7b2dbb732c3451cb240dc6416ddfed48d24db3a",
+    "olean_sha256": "90b749f4d8d061588a25bb5bb30c3cd97b615bde24d6495c65e3854fa3a5d303",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "HazelTraceSound",
+    "compiled_source_sha256": "9ac4b2090923a320c7b8e48219f93e8fd86d33a953c09e632db3e38566eb807d",
+    "pinned_source_sha256": "9ac4b2090923a320c7b8e48219f93e8fd86d33a953c09e632db3e38566eb807d",
+    "olean_sha256": "ee7b00c1de8d4ac5897a3e21c5e8595d1ba60af9a1c60c039625e4acf80d5ec5",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "HazelZeroGrowthPilot",
+    "compiled_source_sha256": "37d7a25db66fdc5763e980fb5bce067113c3553ea45cccf2f170b84a0684349b",
+    "pinned_source_sha256": "37d7a25db66fdc5763e980fb5bce067113c3553ea45cccf2f170b84a0684349b",
+    "olean_sha256": "a3d31a7f99ace82b4427b5c8ac5db103066bef76b465398cf944bf7c3a8788ed",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "HazelCanonicalLanding",
+    "compiled_source_sha256": "3d58160de849ae65af90ced9855dc85497cd9474bcb30753d0c9c4d30de7b262",
+    "pinned_source_sha256": "3d58160de849ae65af90ced9855dc85497cd9474bcb30753d0c9c4d30de7b262",
+    "olean_sha256": "449ad719a1a64c3d213c0e7dec192bb3077510d4f401d75eaef4ea6312e741c8",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "HazelRankFirstBound",
+    "compiled_source_sha256": "79492823bb1c4ed0d27060be4999b419a7543ee0ea8ade53eecab65053cefe8c",
+    "pinned_source_sha256": "79492823bb1c4ed0d27060be4999b419a7543ee0ea8ade53eecab65053cefe8c",
+    "olean_sha256": "c7b963c2b2575ca113c53260577083cf684cf41b533888c0ac2fe41ae6ddc0fc",
+    "import_only_adapter": false,
+    "checkpoint": "Dec25 rank"
+  },
+  {
+    "module": "HazelBranch19",
+    "compiled_source_sha256": "9e6b1d48ed16ea32a1a967abdb7251fbb678bc8851eaf73c08da7aee4966ff96",
+    "pinned_source_sha256": "9e6b1d48ed16ea32a1a967abdb7251fbb678bc8851eaf73c08da7aee4966ff96",
+    "olean_sha256": "1ab6855a9bc6002d683df1c66a6e383d0e2c0a2e13080aa8d1ba2b469820f608",
+    "import_only_adapter": false,
+    "checkpoint": "Dec26 branch19"
+  },
+  {
+    "module": "HazelBranchProgress19",
+    "compiled_source_sha256": "36a73e831eb4f53d73f1f960070921963b8ad4495d0d9171c86ad306f7937c4c",
+    "pinned_source_sha256": "36a73e831eb4f53d73f1f960070921963b8ad4495d0d9171c86ad306f7937c4c",
+    "olean_sha256": "8d5c17839c0e012221c2c00da0b50836efbd59ad922cdfd47f473b212c2dcfcf",
+    "import_only_adapter": false,
+    "checkpoint": "Dec26 branch19"
+  },
+  {
+    "module": "HazelBalancedGrowth",
+    "compiled_source_sha256": "59d0fde01384b123d565c5d83c3d425ffdbbbd3eb213b74f283362437d666b87",
+    "pinned_source_sha256": "59d0fde01384b123d565c5d83c3d425ffdbbbd3eb213b74f283362437d666b87",
+    "olean_sha256": "bb150f0776bde150df51aa6d51e4507590c76f62c050fc32a7ac7985eea7e066",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "HazelPhysicalWords",
+    "compiled_source_sha256": "740e2a03ab5f339259e35c15b28fe33bbb21479d50610bd708677f9f62447b89",
+    "pinned_source_sha256": "740e2a03ab5f339259e35c15b28fe33bbb21479d50610bd708677f9f62447b89",
+    "olean_sha256": "2265555a66be017baf58034493bd91f02dca9e84766ff2f7a92dc184f67387c3",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "HazelPhysicalGrowth",
+    "compiled_source_sha256": "acf7431df4ef061098b536734b0b480606dc60bbe4e8bb506966b9e38219c54e",
+    "pinned_source_sha256": "acf7431df4ef061098b536734b0b480606dc60bbe4e8bb506966b9e38219c54e",
+    "olean_sha256": "caf768aec9bd2e446fad9036783ebeb008703d2272ec634f73fb9d87c2fde874",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "HazelOrientation",
+    "compiled_source_sha256": "3624b616a66e9d973e31c61bdd1f8820d9ec2f2e12c6aca639e1c70af3aabf2f",
+    "pinned_source_sha256": "3624b616a66e9d973e31c61bdd1f8820d9ec2f2e12c6aca639e1c70af3aabf2f",
+    "olean_sha256": "439698c70fe6fcec2ea9c18deba63fd0f2dada28cd8eb3199ff4ee346984a88e",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "HazelHeightInvariant",
+    "compiled_source_sha256": "6e74ed6837212d01461c3cad019f78a0b59ade97a47e21fc12623d0a57652337",
+    "pinned_source_sha256": "6e74ed6837212d01461c3cad019f78a0b59ade97a47e21fc12623d0a57652337",
+    "olean_sha256": "6339f696c24246cac700a2ea2c2f91a940e84a2386c08d8465f18218a061e514",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "HazelInfiniteWords",
+    "compiled_source_sha256": "67d5eea6b3398b95b23017051d56f6c6770ae831a41d1732332bc6a96fb43b91",
+    "pinned_source_sha256": "67d5eea6b3398b95b23017051d56f6c6770ae831a41d1732332bc6a96fb43b91",
+    "olean_sha256": "e562820571839ca6458f648bb328f8c72bd482375f80fc4d9a0e51d9cdf9e631",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "HazelLanguageConcat",
+    "compiled_source_sha256": "b9f8efd2c8bf0c420c345a7461ff73555628db50b12c81ebcc9ede4a66c79179",
+    "pinned_source_sha256": "b9f8efd2c8bf0c420c345a7461ff73555628db50b12c81ebcc9ede4a66c79179",
+    "olean_sha256": "afdf4f84a701b8ad7935d57bdd5aa0e9f605737a1d39c9382856840bfb9c12e0",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "HazelRankPhysical",
+    "compiled_source_sha256": "9d1dc86233e89811e196e851e4d31d8c0e2e75e2853c0bd1aecb9c6778f4dde1",
+    "pinned_source_sha256": "9d1dc86233e89811e196e851e4d31d8c0e2e75e2853c0bd1aecb9c6778f4dde1",
+    "olean_sha256": "945da88d4159df7a84cdd82ff7e146703d344d9d0dd560e578666164f995a891",
+    "import_only_adapter": false,
+    "checkpoint": "Dec25 rank"
+  },
+  {
+    "module": "HazelActiveRun19",
+    "compiled_source_sha256": "47850de9290eede7817a384e394ac59e732772ef28f55df12c571fc673fb4dc3",
+    "pinned_source_sha256": "47850de9290eede7817a384e394ac59e732772ef28f55df12c571fc673fb4dc3",
+    "olean_sha256": "1d1ffdedb1374325888be5b1a6b39b7d64397481c46d5665a665cc94f59fb0ee",
+    "import_only_adapter": false,
+    "checkpoint": "Dec26 branch19"
+  },
+  {
+    "module": "HazelRankPartition",
+    "compiled_source_sha256": "f565a83b39165321dd512dd177f8bb4e6d26b97add3ebadbdc4bea15de2a10f8",
+    "pinned_source_sha256": "f565a83b39165321dd512dd177f8bb4e6d26b97add3ebadbdc4bea15de2a10f8",
+    "olean_sha256": "41da20470b3a7939170d6fc73a254cb5b104dd720a5a41994fd959437ad89b38",
+    "import_only_adapter": false,
+    "checkpoint": "Dec25 rank"
+  },
+  {
+    "module": "HazelRankArm",
+    "compiled_source_sha256": "9d02c8c457b91bdd9eaf636c5a31d507e124b13e10783403f09ebd7d036156a8",
+    "pinned_source_sha256": "9d02c8c457b91bdd9eaf636c5a31d507e124b13e10783403f09ebd7d036156a8",
+    "olean_sha256": "ca9ec9299386413cac56a84465fbd223c1857be99ab34bd214d525abb4cb9695",
+    "import_only_adapter": false,
+    "checkpoint": "Dec25 rank"
+  },
+  {
+    "module": "HazelRankExitReach",
+    "compiled_source_sha256": "ba2dac2a7c4913df3fcf33cdfde0806c699353dcb29979e735d564cc13315105",
+    "pinned_source_sha256": "ba2dac2a7c4913df3fcf33cdfde0806c699353dcb29979e735d564cc13315105",
+    "olean_sha256": "bba842d1726a197c8e0293d7cf7014695be722f011deb62ad0b24cfdb8afd34e",
+    "import_only_adapter": false,
+    "checkpoint": "Dec25 rank"
+  },
+  {
+    "module": "HazelRankStartReach",
+    "compiled_source_sha256": "e845bad13e0813aac5daa645a2a02924aacbede130ab909f2af11b5b968b4011",
+    "pinned_source_sha256": "e845bad13e0813aac5daa645a2a02924aacbede130ab909f2af11b5b968b4011",
+    "olean_sha256": "7cb5c6a4a2ee511522272f070c4f9a23f222f2891b75bad637f2eb71d9d3743f",
+    "import_only_adapter": false,
+    "checkpoint": "Dec25 rank"
+  },
+  {
+    "module": "HazelRankRunBudget",
+    "compiled_source_sha256": "67018760dfe112cc9a775275a73c07850f649a0366ad9c7433c0719d94a2acaf",
+    "pinned_source_sha256": "67018760dfe112cc9a775275a73c07850f649a0366ad9c7433c0719d94a2acaf",
+    "olean_sha256": "3e45f46fa3f04dd2ff148e89f9faeb3ec15186fd227f215aae342e6285326b6a",
+    "import_only_adapter": false,
+    "checkpoint": "Dec25 rank"
+  },
+  {
+    "module": "HazelRankGuard34",
+    "compiled_source_sha256": "ea4b854feb1fd2dec1a47540e27480c1024f8cdebb83bd83e138f678f5d8d4f3",
+    "pinned_source_sha256": "ea4b854feb1fd2dec1a47540e27480c1024f8cdebb83bd83e138f678f5d8d4f3",
+    "olean_sha256": "c6e9f72b0c6ef0467e6d0c73e0ee433dae50579a53cd2d8cbc4aa9a9febcf00c",
+    "import_only_adapter": false,
+    "checkpoint": "Dec25 rank"
+  },
+  {
+    "module": "HazelRankExitPhysical",
+    "compiled_source_sha256": "85d43c99d3a947c046d79e7415cf22fe4a26e90a97cd502335acf8ca173c1c19",
+    "pinned_source_sha256": "85d43c99d3a947c046d79e7415cf22fe4a26e90a97cd502335acf8ca173c1c19",
+    "olean_sha256": "aa2ccf1e462a4df70f1b169a5352e769d13b49d4ff1a7e7670a57def06c62823",
+    "import_only_adapter": false,
+    "checkpoint": "Dec25 rank"
+  },
+  {
+    "module": "HazelRankStartPhysical",
+    "compiled_source_sha256": "67a9d92621f68fdfdf38bc37264871c2a2c85639e97dd97ef3c34a8a64ee0d5a",
+    "pinned_source_sha256": "67a9d92621f68fdfdf38bc37264871c2a2c85639e97dd97ef3c34a8a64ee0d5a",
+    "olean_sha256": "7f15aabfb80b2f28bf16c1d42662037aad5116177f9fc71c457697e90e9e7f03",
+    "import_only_adapter": false,
+    "checkpoint": "Dec25 rank"
+  },
+  {
+    "module": "HazelRankStartWord",
+    "compiled_source_sha256": "3043cb0d5cacdb494b5111049d19a32381aa011b797ee28a74d76bb460bb4469",
+    "pinned_source_sha256": "3043cb0d5cacdb494b5111049d19a32381aa011b797ee28a74d76bb460bb4469",
+    "olean_sha256": "0ad0ac6b3f1b4d23689586fca35276cfff3164d5fb32d936018a983419e8f6ad",
+    "import_only_adapter": false,
+    "checkpoint": "Dec25 rank"
+  },
+  {
+    "module": "HazelRankRunTrace",
+    "compiled_source_sha256": "9bc67b2d918724ed8c8a35c02f76cd4960ca7a12d9c5389406ab3ee905389d81",
+    "pinned_source_sha256": "9bc67b2d918724ed8c8a35c02f76cd4960ca7a12d9c5389406ab3ee905389d81",
+    "olean_sha256": "7dd21e093a3c7670746342d82623354a0a50c52d72d98cefb0f3ff7774fc6143",
+    "import_only_adapter": false,
+    "checkpoint": "Dec25 rank"
+  },
+  {
+    "module": "HazelRankControlledPath",
+    "compiled_source_sha256": "324754461e24b18fc86b1fdeaf9ce0d53a913444cdcf0757a201b5bb9496cf75",
+    "pinned_source_sha256": "324754461e24b18fc86b1fdeaf9ce0d53a913444cdcf0757a201b5bb9496cf75",
+    "olean_sha256": "7b97b5b97b0f495f02bef82fb993261fd12d7048073978f37a770c46ee475e2e",
+    "import_only_adapter": false,
+    "checkpoint": "Dec25 rank"
+  },
+  {
+    "module": "HazelSumRealization",
+    "compiled_source_sha256": "eee6e4eac4c27e792698468c10259744b9af14ae8f800e16eaefdb472c7b37b6",
+    "pinned_source_sha256": "eee6e4eac4c27e792698468c10259744b9af14ae8f800e16eaefdb472c7b37b6",
+    "olean_sha256": "2e8d202b92dabcf8958eb8b97a585ba60358153d01554a361bbbc8a5a2ac0958",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "HazelRankSum",
+    "compiled_source_sha256": "b3a595d6af643d4dcdc29aa39bb6480652922c6bc54850b871a36d4947b931c9",
+    "pinned_source_sha256": "b3a595d6af643d4dcdc29aa39bb6480652922c6bc54850b871a36d4947b931c9",
+    "olean_sha256": "cb8a6995a3286a397cbf77af26ffd01137b100643069580dbbfb06e800c486a8",
+    "import_only_adapter": false,
+    "checkpoint": "Dec25 rank"
+  },
+  {
+    "module": "HazelEntryReplay",
+    "compiled_source_sha256": "5082bdc6d0a6749160dffeda8f2e71ea18ae2386ec1244a76a8b8d4d6c9e0523",
+    "pinned_source_sha256": "5082bdc6d0a6749160dffeda8f2e71ea18ae2386ec1244a76a8b8d4d6c9e0523",
+    "olean_sha256": "60c9eaaf2105e34b1e3ce60b5334586e548636d85e95462136c802b4ef9bd4e6",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "HazelComplete",
+    "compiled_source_sha256": "0dd3771f51e6cb1361937ccc3284f3b1875b6c160a49019e103a345a10e3707e",
+    "pinned_source_sha256": "0dd3771f51e6cb1361937ccc3284f3b1875b6c160a49019e103a345a10e3707e",
+    "olean_sha256": "abefb2f7d61c8e3b224327caf34bd0692ede802468b16baa208b5b1cdc527adc",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "HazelRankMarkov",
+    "compiled_source_sha256": "9530655db15a5af5ab5677ad69fdece35cdb462eb745b8ef1ad907a18b546a35",
+    "pinned_source_sha256": "9530655db15a5af5ab5677ad69fdece35cdb462eb745b8ef1ad907a18b546a35",
+    "olean_sha256": "b2b3b58a699eafd584d0309ed5fa7a2ab362beaefc9038307b228e87d1388c80",
+    "import_only_adapter": false,
+    "checkpoint": "Dec25 rank"
+  },
+  {
+    "module": "HazelGuard35",
+    "compiled_source_sha256": "d5c3dbeac7b166e713619fe27ab339491579df93cf8bf0b4ef75d03b3903a1e6",
+    "pinned_source_sha256": "d5c3dbeac7b166e713619fe27ab339491579df93cf8bf0b4ef75d03b3903a1e6",
+    "olean_sha256": "016c757eefebbed2a72f013867605b0cda7ebf4ad87e07a82d06ffa0a4ef1e52",
+    "import_only_adapter": false,
+    "checkpoint": "Dec26 branch19"
+  },
+  {
+    "module": "HazelBranchMarks",
+    "compiled_source_sha256": "01d118037202fbba0f2b710f16c0d81d319e2051f26de9626063f119678544f3",
+    "pinned_source_sha256": "01d118037202fbba0f2b710f16c0d81d319e2051f26de9626063f119678544f3",
+    "olean_sha256": "948869bf988e789d8862ada460d1b2319a4276957e4775ef717a0d55361e0c2e",
+    "import_only_adapter": false,
+    "checkpoint": "Dec26 branch19"
+  },
+  {
+    "module": "HazelMarkedWords35",
+    "compiled_source_sha256": "2d44c5814e2a7e8bf2be9e52603f6fbea4f2f9801daaf683ff233730ec6d3863",
+    "pinned_source_sha256": "2d44c5814e2a7e8bf2be9e52603f6fbea4f2f9801daaf683ff233730ec6d3863",
+    "olean_sha256": "a643d808e37ed66041a1829a4fd61c5cb46efe064688b7736a6162059d1967b5",
+    "import_only_adapter": false,
+    "checkpoint": "Dec26 branch19"
+  },
+  {
+    "module": "HazelLongDonor",
+    "compiled_source_sha256": "a20c4791aa467da571b9c932b11b94caba3d75f61fdc565699c3a9c237a5b7b9",
+    "pinned_source_sha256": "a20c4791aa467da571b9c932b11b94caba3d75f61fdc565699c3a9c237a5b7b9",
+    "olean_sha256": "2665c312249d58f6fa10e1afcf9a3f361994df7b4a98457072c0d83d4aeffee7",
+    "import_only_adapter": false,
+    "checkpoint": "Dec26 branch19"
+  },
+  {
+    "module": "HazelDuties35",
+    "compiled_source_sha256": "0909edd9d333a04df456e7270cd8c7b5afe14f220e35b28db6e460dbc246702e",
+    "pinned_source_sha256": "0909edd9d333a04df456e7270cd8c7b5afe14f220e35b28db6e460dbc246702e",
+    "olean_sha256": "9e8800a2017964f3beac6822deaebca8416d0fb6b7d8bca1fe54f663226c366a",
+    "import_only_adapter": false,
+    "checkpoint": "Dec26 branch19"
+  },
+  {
+    "module": "HazelBranchPartition19",
+    "compiled_source_sha256": "320f04ed4007ab078476ca61b594cb94e24b459e02f74ce33db4ba6e9207edcf",
+    "pinned_source_sha256": "320f04ed4007ab078476ca61b594cb94e24b459e02f74ce33db4ba6e9207edcf",
+    "olean_sha256": "af015a99922e518599275e92312a4ff8c64f0ea686504aa7e9a1a6ed2dc3fcac",
+    "import_only_adapter": false,
+    "checkpoint": "Dec26 branch19"
+  },
+  {
+    "module": "HazelCachedCheck",
+    "compiled_source_sha256": "9343d1bab490d6558998320e858e76cdef409cc5dcedb2f7265fad847b1073a4",
+    "pinned_source_sha256": "9343d1bab490d6558998320e858e76cdef409cc5dcedb2f7265fad847b1073a4",
+    "olean_sha256": "6f8e62b8680b7993972d211310540095f6556bbda8f040af78c76387ef6d207c",
+    "import_only_adapter": false,
+    "checkpoint": "Dec24 core"
+  },
+  {
+    "module": "HazelBranchCached19",
+    "compiled_source_sha256": "46af70d8f4e50b09da7fdcfed5461f7a7dabbb924ae94b1ba4051c19f97f4798",
+    "pinned_source_sha256": "46af70d8f4e50b09da7fdcfed5461f7a7dabbb924ae94b1ba4051c19f97f4798",
+    "olean_sha256": "8b2c9684666851d29ce8296c2fcef201aa2fe9e7f1d90edc6448504c2a1122bd",
+    "import_only_adapter": false,
+    "checkpoint": "Dec26 branch19"
+  },
+  {
+    "module": "HazelProtectOne19",
+    "compiled_source_sha256": "c9f9927ba361ca6884c992e97208bb640f595eb58106fa13f38e30380585d8d5",
+    "pinned_source_sha256": "c9f9927ba361ca6884c992e97208bb640f595eb58106fa13f38e30380585d8d5",
+    "olean_sha256": "451f60d12a50d4b5bff38268a56bc67849458823e6d4425dca3d4110468490d1",
+    "import_only_adapter": false,
+    "checkpoint": "Dec26 branch19"
+  },
+  {
+    "module": "HazelAtomRank19",
+    "compiled_source_sha256": "4463dabadb1e1be4d91f36aee6f268349e854a386b6d86c9a9da270a0d167cb8",
+    "pinned_source_sha256": "4463dabadb1e1be4d91f36aee6f268349e854a386b6d86c9a9da270a0d167cb8",
+    "olean_sha256": "c1e5045d9cc6543443857f4174928ca94d36517aadeae3b70543983cec9f6944",
+    "import_only_adapter": false,
+    "checkpoint": "Dec26 branch19"
+  },
+  {
+    "module": "HazelProtectRecursive19",
+    "compiled_source_sha256": "e515853ac1e663c9ab46ea63b493f000774b4342cc46f93953201d089ef5f593",
+    "pinned_source_sha256": "e515853ac1e663c9ab46ea63b493f000774b4342cc46f93953201d089ef5f593",
+    "olean_sha256": "b1eb220e481aad8625ea926cc0dd1fc83af4af487003ded1ab3779e8854abd0c",
+    "import_only_adapter": false,
+    "checkpoint": "Dec26 branch19"
+  },
+  {
+    "module": "HazelRootSafety19",
+    "compiled_source_sha256": "cb2568f3af34e119e7882c3fce58d50db0bbeb0bc99f6fc95d36a4b955b54a34",
+    "pinned_source_sha256": "cb2568f3af34e119e7882c3fce58d50db0bbeb0bc99f6fc95d36a4b955b54a34",
+    "olean_sha256": "dc629cdc693b0506dabd94f9f14d5344b399a2c046e9850bd44ac79cee49fc08",
+    "import_only_adapter": false,
+    "checkpoint": "Dec26 branch19"
+  },
+  {
+    "module": "HazelBranchWidth19",
+    "compiled_source_sha256": "6304a159a539915fb380d8263823828d7297e040a747238454c93be5b879496c",
+    "pinned_source_sha256": "6304a159a539915fb380d8263823828d7297e040a747238454c93be5b879496c",
+    "olean_sha256": "410d8938ebcf7af8a7efefde4b09330893f3d60f814ff5b2280e9fb2aff1ae21",
+    "import_only_adapter": false,
+    "checkpoint": "Dec26 branch19"
+  },
+  {
+    "module": "HazelLocalArrival35",
+    "compiled_source_sha256": "d86c3bce4468bbf8321356ce8cff6019a63cb18ec3247de8f3766c2bbfe1ba8a",
+    "pinned_source_sha256": "d86c3bce4468bbf8321356ce8cff6019a63cb18ec3247de8f3766c2bbfe1ba8a",
+    "olean_sha256": "6c18eb426a9b17b286e94d39493ea920d6c738aff00a884b84a5c473d6e04b06",
+    "import_only_adapter": false,
+    "checkpoint": "Dec26 branch19"
+  },
+  {
+    "module": "HazelFlagHeight19",
+    "compiled_source_sha256": "6282038f05501a6c2034b1162816c9657cb7c153a7bbc986b8bb9562b288fd50",
+    "pinned_source_sha256": "6282038f05501a6c2034b1162816c9657cb7c153a7bbc986b8bb9562b288fd50",
+    "olean_sha256": "ce5e32d313d1734c796b7bbda8dd402533716c8916807ce1e73e19c70474f35c",
+    "import_only_adapter": false,
+    "checkpoint": "Dec26 branch19"
+  },
+  {
+    "module": "HazelFlagCensus19",
+    "compiled_source_sha256": "c444908d62009fbbd95eaa72261c832fe7a5617e3e88d929acc42983d1b23db7",
+    "pinned_source_sha256": "c444908d62009fbbd95eaa72261c832fe7a5617e3e88d929acc42983d1b23db7",
+    "olean_sha256": "953f9ee4236b0b3e87547545e482ccd7fd43a6723065809e4885a484ab261ad9",
+    "import_only_adapter": false,
+    "checkpoint": "Dec26 branch19"
+  },
+  {
+    "module": "HazelPad35",
+    "compiled_source_sha256": "96de0b98440d2079f183cd02561d93e472348827a37591f08b09f8a95977cfda",
+    "pinned_source_sha256": "96de0b98440d2079f183cd02561d93e472348827a37591f08b09f8a95977cfda",
+    "olean_sha256": "f7e5294e596dd0a672da5675d89b4a5905102c17d4f0d68e54ea0ea97c4dfbc1",
+    "import_only_adapter": false,
+    "checkpoint": "Dec26 branch19"
+  },
+  {
+    "module": "HazelSpliceGeometry35",
+    "compiled_source_sha256": "da1532f9151e75b283e8c97124f7a5280fba1fb5703e2288690fde88945d9c27",
+    "pinned_source_sha256": "da1532f9151e75b283e8c97124f7a5280fba1fb5703e2288690fde88945d9c27",
+    "olean_sha256": "bd5e7ed6f98b804f3bc490431b6f46d0a01bc7e08c24dd0cea7b18557667b5a6",
+    "import_only_adapter": false,
+    "checkpoint": "Dec26 branch19"
+  },
+  {
+    "module": "HazelMarkov35",
+    "compiled_source_sha256": "6da83980b7d8ef92a78a58228486287063db08327f130d4182a6430386309cdb",
+    "pinned_source_sha256": "6da83980b7d8ef92a78a58228486287063db08327f130d4182a6430386309cdb",
+    "olean_sha256": "4d4af686de0a6b8164f2880fdb58d088b1bd1af5343aa65f3e9037b0f1b12128",
+    "import_only_adapter": false,
+    "checkpoint": "Dec26 branch19"
+  },
+  {
+    "module": "HazelSpliceSafe35",
+    "compiled_source_sha256": "23cac6bd02f90ca2bd5e117411d4795a0374e60805a963e2d828cefc2d37c76f",
+    "pinned_source_sha256": "23cac6bd02f90ca2bd5e117411d4795a0374e60805a963e2d828cefc2d37c76f",
+    "olean_sha256": "7a9106914e71c64ec636dddcf7c76a3a13c18533716cfa61235aab99cc115254",
+    "import_only_adapter": false,
+    "checkpoint": "Dec26 branch19"
+  },
+  {
+    "module": "HazelSplice35",
+    "compiled_source_sha256": "3a69c590ff046e747ed037df9d4fec4f020f4acb06c03f36f6230dd2eab1e751",
+    "pinned_source_sha256": "3a69c590ff046e747ed037df9d4fec4f020f4acb06c03f36f6230dd2eab1e751",
+    "olean_sha256": "89ccda8b1315f052b5604ef2d0ff2687ebec26a60a6ab58386eafa3771e0872a",
+    "import_only_adapter": false,
+    "checkpoint": "Dec26 branch19"
+  },
+  {
+    "module": "HazelPath35",
+    "compiled_source_sha256": "7346549c67578af4c438dd07483174f49a78f8f6874ec681c04dcddcf12e2239",
+    "pinned_source_sha256": "7346549c67578af4c438dd07483174f49a78f8f6874ec681c04dcddcf12e2239",
+    "olean_sha256": "4ee14f882560fa3233fa06b95402023c7ea6b6ab6945ea0b4c4f59c631294262",
+    "import_only_adapter": false,
+    "checkpoint": "Dec26 branch19"
+  },
+  {
+    "module": "HazelProtectRecursiveCached19",
+    "compiled_source_sha256": "e02c53d5ca7df2f2921988e15348b485dcacc51abc8cae28d5435c1dcfa54e07",
+    "pinned_source_sha256": "e02c53d5ca7df2f2921988e15348b485dcacc51abc8cae28d5435c1dcfa54e07",
+    "olean_sha256": "d4bfef451076f37c632dda919e35d98b8c446426493280ad9d775bc28bac9540",
+    "import_only_adapter": false,
+    "checkpoint": "Dec26 branch19"
+  },
+  {
+    "module": "HazelLongTerminal19",
+    "compiled_source_sha256": "3678fb816cb7af8ac705feba5fb0caadef6f83b647ff262c53b57a2607bdbf15",
+    "pinned_source_sha256": "3678fb816cb7af8ac705feba5fb0caadef6f83b647ff262c53b57a2607bdbf15",
+    "olean_sha256": "d3d9e0078cb2840c583943ab0065533a4eb91395b18027efd365696d13a05bc5",
+    "import_only_adapter": false,
+    "checkpoint": "Dec26 branch19"
+  }
+]

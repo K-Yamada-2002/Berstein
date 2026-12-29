@@ -1,0 +1,854 @@
+[
+  {
+    "module": "AdaptiveWidthGeometry",
+    "resumed": "ea6534c7cf0aac6dc4b9f765d505715061e0e709be50ea127e384f82d0858b5b",
+    "clean": "ea6534c7cf0aac6dc4b9f765d505715061e0e709be50ea127e384f82d0858b5b",
+    "identical": true
+  },
+  {
+    "module": "AdaptiveBudPacket",
+    "resumed": "5e3e4e627a49f6310d88dc419fd302156ff789c2b29d3be6a6285183cb6d3349",
+    "clean": "5e3e4e627a49f6310d88dc419fd302156ff789c2b29d3be6a6285183cb6d3349",
+    "identical": true
+  },
+  {
+    "module": "HallRay.Basic",
+    "resumed": "e51f373172f7e22b37f8abc8397fef8635a620d247ea7c1d78d5e82617cc28c2",
+    "clean": "e51f373172f7e22b37f8abc8397fef8635a620d247ea7c1d78d5e82617cc28c2",
+    "identical": true
+  },
+  {
+    "module": "AdaptiveWidthProjection",
+    "resumed": "a25760aa89290ee340446160ec690232d11975649657d18bcaf20faa5f81e419",
+    "clean": "a25760aa89290ee340446160ec690232d11975649657d18bcaf20faa5f81e419",
+    "identical": true
+  },
+  {
+    "module": "AdaptiveBudSound",
+    "resumed": "d2b123995adef37314d4b34238b09d1139c37e043e2829c3c9d235ecad0e5719",
+    "clean": "d2b123995adef37314d4b34238b09d1139c37e043e2829c3c9d235ecad0e5719",
+    "identical": true
+  },
+  {
+    "module": "AdaptiveBudExtrema",
+    "resumed": "5421eb60cfeb6c090140a766b3a4353bb75a0ba92a94fc3321989a38aaccb31d",
+    "clean": "5421eb60cfeb6c090140a766b3a4353bb75a0ba92a94fc3321989a38aaccb31d",
+    "identical": true
+  },
+  {
+    "module": "HallRay.ContinuedFraction.Basic",
+    "resumed": "06c215b0936a355f256fd3c4912f690ff758882e68d4cbf8b2e8ecf9a23e03d8",
+    "clean": "06c215b0936a355f256fd3c4912f690ff758882e68d4cbf8b2e8ecf9a23e03d8",
+    "identical": true
+  },
+  {
+    "module": "AdaptiveBudBellman",
+    "resumed": "d59af0280ac0b66c8b8c1b30c864b5a22c66666b1899ef5534cc8462e3e05fb7",
+    "clean": "d59af0280ac0b66c8b8c1b30c864b5a22c66666b1899ef5534cc8462e3e05fb7",
+    "identical": true
+  },
+  {
+    "module": "AdaptiveBudTailSemantics",
+    "resumed": "a17e6dce135e465f686f4c4b08cb67fa1c1ec6f1b2bff24f549dfd53601e005c",
+    "clean": "a17e6dce135e465f686f4c4b08cb67fa1c1ec6f1b2bff24f549dfd53601e005c",
+    "identical": true
+  },
+  {
+    "module": "AdaptiveBudShape",
+    "resumed": "318436de78e80b723fe5bd4266e4ab485954f849f0f57e16e08759ce4bec52b2",
+    "clean": "318436de78e80b723fe5bd4266e4ab485954f849f0f57e16e08759ce4bec52b2",
+    "identical": true
+  },
+  {
+    "module": "AdaptiveBudLanguage",
+    "resumed": "23d64ef80c8b0fdf6a1a28254ceb12a452a63ee8de35da7cc82e96f33e90ada6",
+    "clean": "23d64ef80c8b0fdf6a1a28254ceb12a452a63ee8de35da7cc82e96f33e90ada6",
+    "identical": true
+  },
+  {
+    "module": "AdaptiveBudRoot",
+    "resumed": "ea555d7e6d3bba14be1355e6baaae8db65ce321e0e34b162c7278ac724965395",
+    "clean": "ea555d7e6d3bba14be1355e6baaae8db65ce321e0e34b162c7278ac724965395",
+    "identical": true
+  },
+  {
+    "module": "AdaptiveBudTransfer",
+    "resumed": "2de2f0d289e38e4188c78d6a677136cefecb4f7b05ad1dca441710f7b9ef4cdd",
+    "clean": "2de2f0d289e38e4188c78d6a677136cefecb4f7b05ad1dca441710f7b9ef4cdd",
+    "identical": true
+  },
+  {
+    "module": "AdaptiveBudLandingShape",
+    "resumed": "88a656f5c7aab4454ff1ca1a181a807ec39a86fbe10a39f57562f5d15dcfe4da",
+    "clean": "88a656f5c7aab4454ff1ca1a181a807ec39a86fbe10a39f57562f5d15dcfe4da",
+    "identical": true
+  },
+  {
+    "module": "AdaptiveBudExactAnchors",
+    "resumed": "6541605113cb2db5c717a1baf7bc20eee2255cd589d0c4127c37431859cc62bc",
+    "clean": "6541605113cb2db5c717a1baf7bc20eee2255cd589d0c4127c37431859cc62bc",
+    "identical": true
+  },
+  {
+    "module": "AdaptiveBudCoverTree",
+    "resumed": "09aa76b32a14dafe6454fa8871e7d4918af3c84257d4869e2538decae0be9e0c",
+    "clean": "09aa76b32a14dafe6454fa8871e7d4918af3c84257d4869e2538decae0be9e0c",
+    "identical": true
+  },
+  {
+    "module": "ExactTailChart",
+    "resumed": "2d650112fac02ef1ff3a16bbe0b76702aba5b6f0d8f1b3650128b2a16eb4398b",
+    "clean": "2d650112fac02ef1ff3a16bbe0b76702aba5b6f0d8f1b3650128b2a16eb4398b",
+    "identical": true
+  },
+  {
+    "module": "HazelChart",
+    "resumed": "79fa253bafcd49b0736c4845eb85e482c8ad3686eae49d110a43897e3d57c08c",
+    "clean": "79fa253bafcd49b0736c4845eb85e482c8ad3686eae49d110a43897e3d57c08c",
+    "identical": true
+  },
+  {
+    "module": "ExactTailChartSemantics",
+    "resumed": "f9df76921846051cef48cf12f2993a7db3b3ddc5522944bd10b2750131aee88a",
+    "clean": "f9df76921846051cef48cf12f2993a7db3b3ddc5522944bd10b2750131aee88a",
+    "identical": true
+  },
+  {
+    "module": "ExactTailChartShape",
+    "resumed": "148dc66a182b876dc03778940d754ec7f19b547c24e06ac37ceeea8e6ef892ba",
+    "clean": "148dc66a182b876dc03778940d754ec7f19b547c24e06ac37ceeea8e6ef892ba",
+    "identical": true
+  },
+  {
+    "module": "HazelChartSemantics",
+    "resumed": "91e665579e606903ab8cf323f76cee4d6c4cb1b9704332c569eb6e54f1b79422",
+    "clean": "91e665579e606903ab8cf323f76cee4d6c4cb1b9704332c569eb6e54f1b79422",
+    "identical": true
+  },
+  {
+    "module": "Berstein.CFInvariant",
+    "resumed": "f76eade043c3baa89e5c2832291b024ea4531f3aa92b53df0bc9b4934e97f2cb",
+    "clean": "f76eade043c3baa89e5c2832291b024ea4531f3aa92b53df0bc9b4934e97f2cb",
+    "identical": true
+  },
+  {
+    "module": "HallRay.ContinuedFraction.Mobius",
+    "resumed": "abfed85d8a3a9e6c930c18d52f3582442e3bce5e06773572e45da3fbdee5d8d5",
+    "clean": "abfed85d8a3a9e6c930c18d52f3582442e3bce5e06773572e45da3fbdee5d8d5",
+    "identical": true
+  },
+  {
+    "module": "Berstein.CylinderBound",
+    "resumed": "97c2ca1ef4899ce5444b274782f3eed43739083ee75a72a6e743a3679233e413",
+    "clean": "97c2ca1ef4899ce5444b274782f3eed43739083ee75a72a6e743a3679233e413",
+    "identical": true
+  },
+  {
+    "module": "Berstein.IntervalArithmetic",
+    "resumed": "e0e303f3513eda6516ce2d4bedbf6bfb82011d1dd6a4d57181cfcc994f6279e7",
+    "clean": "e0e303f3513eda6516ce2d4bedbf6bfb82011d1dd6a4d57181cfcc994f6279e7",
+    "identical": true
+  },
+  {
+    "module": "Berstein.CFPrefixBounds",
+    "resumed": "b8e5626c132a2795a4f3e72fd4e6f26ef0d5b22ce90f94357af11c405578013e",
+    "clean": "b8e5626c132a2795a4f3e72fd4e6f26ef0d5b22ce90f94357af11c405578013e",
+    "identical": true
+  },
+  {
+    "module": "UnrestrictedTail",
+    "resumed": "4b3a145888e7187f8d72321958fb8b46997debdded32d5bce85c0c679e8e144f",
+    "clean": "4b3a145888e7187f8d72321958fb8b46997debdded32d5bce85c0c679e8e144f",
+    "identical": true
+  },
+  {
+    "module": "FiniteGuardTree",
+    "resumed": "0f565d237635ed830662562dee0bbd21f1f34fcde8d43e9b568840f54d7718fb",
+    "clean": "0f565d237635ed830662562dee0bbd21f1f34fcde8d43e9b568840f54d7718fb",
+    "identical": true
+  },
+  {
+    "module": "GuardSplice20",
+    "resumed": "55301bc715197d42be263684542ae43b50a1987981c95681ad856a8a8080178e",
+    "clean": "55301bc715197d42be263684542ae43b50a1987981c95681ad856a8a8080178e",
+    "identical": true
+  },
+  {
+    "module": "GuardPad20",
+    "resumed": "f7aa42b328136b7d03def7f5dc21e852e99a51dea12c7cbea04472b3e42c4559",
+    "clean": "f7aa42b328136b7d03def7f5dc21e852e99a51dea12c7cbea04472b3e42c4559",
+    "identical": true
+  },
+  {
+    "module": "GuardSpliceRealization20",
+    "resumed": "d5f640afdbcb97b41f470c16628c340b8d200fa0921de29e40bcad308e467edb",
+    "clean": "d5f640afdbcb97b41f470c16628c340b8d200fa0921de29e40bcad308e467edb",
+    "identical": true
+  },
+  {
+    "module": "GuardSpliceParam",
+    "resumed": "46132963d79963326749823118c69a8fc6aeec6fa89b0285a84785b6e7758a6c",
+    "clean": "46132963d79963326749823118c69a8fc6aeec6fa89b0285a84785b6e7758a6c",
+    "identical": true
+  },
+  {
+    "module": "HazelPadPilot",
+    "resumed": "38e8d4fbb56e84a6fbf7554a6e11f8eddd294d802129028d5d02b467641b4d93",
+    "clean": "38e8d4fbb56e84a6fbf7554a6e11f8eddd294d802129028d5d02b467641b4d93",
+    "identical": true
+  },
+  {
+    "module": "Berstein.Markov",
+    "resumed": "568e02ad02c41acb5251db46db6da92b8a17af0c9b0f390e9a99d9d1df57a3d3",
+    "clean": "568e02ad02c41acb5251db46db6da92b8a17af0c9b0f390e9a99d9d1df57a3d3",
+    "identical": true
+  },
+  {
+    "module": "AdaptiveBudGuardRooted",
+    "resumed": "7ff0ab13da3c31692f6f517e7965865fe1fd0c12c3919ed2144ced206a3814c3",
+    "clean": "7ff0ab13da3c31692f6f517e7965865fe1fd0c12c3919ed2144ced206a3814c3",
+    "identical": true
+  },
+  {
+    "module": "PerronArithmetic",
+    "resumed": "e6665c3c8e409b9304d668aea6d79c1ee8a60cf609c92ae42b71efed02ef30f7",
+    "clean": "e6665c3c8e409b9304d668aea6d79c1ee8a60cf609c92ae42b71efed02ef30f7",
+    "identical": true
+  },
+  {
+    "module": "PerronClassical",
+    "resumed": "12a1d29720ec8057b6a730c8def6ce9bdc747e73aea6d42289942a73d34fa55c",
+    "clean": "12a1d29720ec8057b6a730c8def6ce9bdc747e73aea6d42289942a73d34fa55c",
+    "identical": true
+  },
+  {
+    "module": "HazelGuardSpan",
+    "resumed": "b34ac599939120238295f7fff3af0d0b30e21df7a19ab19773dbe98db4bcf80a",
+    "clean": "b34ac599939120238295f7fff3af0d0b30e21df7a19ab19773dbe98db4bcf80a",
+    "identical": true
+  },
+  {
+    "module": "HazelEntryGeometry",
+    "resumed": "4ed8a7b6bf2d626f16b74aeb49ac6d82739ddddab540be809239c7144df7c827",
+    "clean": "4ed8a7b6bf2d626f16b74aeb49ac6d82739ddddab540be809239c7144df7c827",
+    "identical": true
+  },
+  {
+    "module": "WidthBernstein",
+    "resumed": "9a6052a0a629ef765aa763488a438599ecc35a00bf6410d45507802a66495592",
+    "clean": "9a6052a0a629ef765aa763488a438599ecc35a00bf6410d45507802a66495592",
+    "identical": true
+  },
+  {
+    "module": "HazelWordGeometry",
+    "resumed": "f95c30aad529af46bed0c5fae4ea886c1c4f86c9d48d5e1021fa09dc9b21b78a",
+    "clean": "f95c30aad529af46bed0c5fae4ea886c1c4f86c9d48d5e1021fa09dc9b21b78a",
+    "identical": true
+  },
+  {
+    "module": "HazelTraceCheck",
+    "resumed": "90b749f4d8d061588a25bb5bb30c3cd97b615bde24d6495c65e3854fa3a5d303",
+    "clean": "90b749f4d8d061588a25bb5bb30c3cd97b615bde24d6495c65e3854fa3a5d303",
+    "identical": true
+  },
+  {
+    "module": "HazelTraceSound",
+    "resumed": "ee7b00c1de8d4ac5897a3e21c5e8595d1ba60af9a1c60c039625e4acf80d5ec5",
+    "clean": "ee7b00c1de8d4ac5897a3e21c5e8595d1ba60af9a1c60c039625e4acf80d5ec5",
+    "identical": true
+  },
+  {
+    "module": "HazelZeroGrowthPilot",
+    "resumed": "a3d31a7f99ace82b4427b5c8ac5db103066bef76b465398cf944bf7c3a8788ed",
+    "clean": "a3d31a7f99ace82b4427b5c8ac5db103066bef76b465398cf944bf7c3a8788ed",
+    "identical": true
+  },
+  {
+    "module": "HazelPeriodPilot",
+    "resumed": "b362cd00e253b6a71144ca5102946e3d8a7d1e718c9da53acaede16173215766",
+    "clean": "b362cd00e253b6a71144ca5102946e3d8a7d1e718c9da53acaede16173215766",
+    "identical": true
+  },
+  {
+    "module": "HazelRankPilot",
+    "resumed": "cdb8b206ccbe3a64ab918412c94cf95e29aa203c301b0470568070a75cb1aa03",
+    "clean": "cdb8b206ccbe3a64ab918412c94cf95e29aa203c301b0470568070a75cb1aa03",
+    "identical": true
+  },
+  {
+    "module": "HazelDonorWitness",
+    "resumed": "caaa689121282e4d806082c35cb0ca10dc3d068d35e6f322d594d8b7a6fbdbab",
+    "clean": "caaa689121282e4d806082c35cb0ca10dc3d068d35e6f322d594d8b7a6fbdbab",
+    "identical": true
+  },
+  {
+    "module": "HazelRankSound",
+    "resumed": "850380bc328b1ae9aa3dfcb32fc86371a317b511eb1d1ea4231c64a317181858",
+    "clean": "850380bc328b1ae9aa3dfcb32fc86371a317b511eb1d1ea4231c64a317181858",
+    "identical": true
+  },
+  {
+    "module": "HazelCanonicalLanding",
+    "resumed": "449ad719a1a64c3d213c0e7dec192bb3077510d4f401d75eaef4ea6312e741c8",
+    "clean": "449ad719a1a64c3d213c0e7dec192bb3077510d4f401d75eaef4ea6312e741c8",
+    "identical": true
+  },
+  {
+    "module": "HazelRankPath",
+    "resumed": "febf72bec4e167a28ac64f2030baf955b4343dee387a2790c04cad53653ae405",
+    "clean": "febf72bec4e167a28ac64f2030baf955b4343dee387a2790c04cad53653ae405",
+    "identical": true
+  },
+  {
+    "module": "HazelRankMono",
+    "resumed": "685dd33caeafdfe2ac78c1f7af0c3e0dc927b0013fe3eb3ec3d63b793923a7e8",
+    "clean": "685dd33caeafdfe2ac78c1f7af0c3e0dc927b0013fe3eb3ec3d63b793923a7e8",
+    "identical": true
+  },
+  {
+    "module": "HazelRankFirstBound",
+    "resumed": "c7b963c2b2575ca113c53260577083cf684cf41b533888c0ac2fe41ae6ddc0fc",
+    "clean": "c7b963c2b2575ca113c53260577083cf684cf41b533888c0ac2fe41ae6ddc0fc",
+    "identical": true
+  },
+  {
+    "module": "HazelBranch19",
+    "resumed": "1ab6855a9bc6002d683df1c66a6e383d0e2c0a2e13080aa8d1ba2b469820f608",
+    "clean": "886ce61b72aa6380fa75db1fcd8f1f011b3b685354b6fe0f3e34595e26bb59cd",
+    "identical": false
+  },
+  {
+    "module": "HazelBranchProgress19",
+    "resumed": "8d5c17839c0e012221c2c00da0b50836efbd59ad922cdfd47f473b212c2dcfcf",
+    "clean": "b300f38a96a7f539b6fa3eb748835b8d95b1ddafec45a8bfc518aa95b8bbaf9b",
+    "identical": false
+  },
+  {
+    "module": "HazelBalancedGrowth",
+    "resumed": "bb150f0776bde150df51aa6d51e4507590c76f62c050fc32a7ac7985eea7e066",
+    "clean": "bb150f0776bde150df51aa6d51e4507590c76f62c050fc32a7ac7985eea7e066",
+    "identical": true
+  },
+  {
+    "module": "HazelPhysicalWords",
+    "resumed": "2265555a66be017baf58034493bd91f02dca9e84766ff2f7a92dc184f67387c3",
+    "clean": "2265555a66be017baf58034493bd91f02dca9e84766ff2f7a92dc184f67387c3",
+    "identical": true
+  },
+  {
+    "module": "HazelPhysicalGrowth",
+    "resumed": "caf768aec9bd2e446fad9036783ebeb008703d2272ec634f73fb9d87c2fde874",
+    "clean": "caf768aec9bd2e446fad9036783ebeb008703d2272ec634f73fb9d87c2fde874",
+    "identical": true
+  },
+  {
+    "module": "HazelOrientation",
+    "resumed": "439698c70fe6fcec2ea9c18deba63fd0f2dada28cd8eb3199ff4ee346984a88e",
+    "clean": "439698c70fe6fcec2ea9c18deba63fd0f2dada28cd8eb3199ff4ee346984a88e",
+    "identical": true
+  },
+  {
+    "module": "HazelHeightInvariant",
+    "resumed": "6339f696c24246cac700a2ea2c2f91a940e84a2386c08d8465f18218a061e514",
+    "clean": "6339f696c24246cac700a2ea2c2f91a940e84a2386c08d8465f18218a061e514",
+    "identical": true
+  },
+  {
+    "module": "HazelInfiniteWords",
+    "resumed": "e562820571839ca6458f648bb328f8c72bd482375f80fc4d9a0e51d9cdf9e631",
+    "clean": "e562820571839ca6458f648bb328f8c72bd482375f80fc4d9a0e51d9cdf9e631",
+    "identical": true
+  },
+  {
+    "module": "HazelLanguageConcat",
+    "resumed": "afdf4f84a701b8ad7935d57bdd5aa0e9f605737a1d39c9382856840bfb9c12e0",
+    "clean": "afdf4f84a701b8ad7935d57bdd5aa0e9f605737a1d39c9382856840bfb9c12e0",
+    "identical": true
+  },
+  {
+    "module": "HazelRankPhysical",
+    "resumed": "945da88d4159df7a84cdd82ff7e146703d344d9d0dd560e578666164f995a891",
+    "clean": "945da88d4159df7a84cdd82ff7e146703d344d9d0dd560e578666164f995a891",
+    "identical": true
+  },
+  {
+    "module": "HazelActiveRun19",
+    "resumed": "1d1ffdedb1374325888be5b1a6b39b7d64397481c46d5665a665cc94f59fb0ee",
+    "clean": "c0e63573546337238cdc9cdfcb39e1790602d69f00c8288dc2d9f16ca19ba76b",
+    "identical": false
+  },
+  {
+    "module": "HazelRankPartition",
+    "resumed": "41da20470b3a7939170d6fc73a254cb5b104dd720a5a41994fd959437ad89b38",
+    "clean": "41da20470b3a7939170d6fc73a254cb5b104dd720a5a41994fd959437ad89b38",
+    "identical": true
+  },
+  {
+    "module": "HazelRankArm",
+    "resumed": "ca9ec9299386413cac56a84465fbd223c1857be99ab34bd214d525abb4cb9695",
+    "clean": "ca9ec9299386413cac56a84465fbd223c1857be99ab34bd214d525abb4cb9695",
+    "identical": true
+  },
+  {
+    "module": "HazelRankExitReach",
+    "resumed": "bba842d1726a197c8e0293d7cf7014695be722f011deb62ad0b24cfdb8afd34e",
+    "clean": "bba842d1726a197c8e0293d7cf7014695be722f011deb62ad0b24cfdb8afd34e",
+    "identical": true
+  },
+  {
+    "module": "HazelRankStartReach",
+    "resumed": "7cb5c6a4a2ee511522272f070c4f9a23f222f2891b75bad637f2eb71d9d3743f",
+    "clean": "7cb5c6a4a2ee511522272f070c4f9a23f222f2891b75bad637f2eb71d9d3743f",
+    "identical": true
+  },
+  {
+    "module": "HazelRankRunBudget",
+    "resumed": "3e45f46fa3f04dd2ff148e89f9faeb3ec15186fd227f215aae342e6285326b6a",
+    "clean": "3e45f46fa3f04dd2ff148e89f9faeb3ec15186fd227f215aae342e6285326b6a",
+    "identical": true
+  },
+  {
+    "module": "HazelRankGuard34",
+    "resumed": "c6e9f72b0c6ef0467e6d0c73e0ee433dae50579a53cd2d8cbc4aa9a9febcf00c",
+    "clean": "c6e9f72b0c6ef0467e6d0c73e0ee433dae50579a53cd2d8cbc4aa9a9febcf00c",
+    "identical": true
+  },
+  {
+    "module": "HazelRankExitPhysical",
+    "resumed": "aa2ccf1e462a4df70f1b169a5352e769d13b49d4ff1a7e7670a57def06c62823",
+    "clean": "aa2ccf1e462a4df70f1b169a5352e769d13b49d4ff1a7e7670a57def06c62823",
+    "identical": true
+  },
+  {
+    "module": "HazelRankStartPhysical",
+    "resumed": "7f15aabfb80b2f28bf16c1d42662037aad5116177f9fc71c457697e90e9e7f03",
+    "clean": "7f15aabfb80b2f28bf16c1d42662037aad5116177f9fc71c457697e90e9e7f03",
+    "identical": true
+  },
+  {
+    "module": "HazelRankStartWord",
+    "resumed": "0ad0ac6b3f1b4d23689586fca35276cfff3164d5fb32d936018a983419e8f6ad",
+    "clean": "0ad0ac6b3f1b4d23689586fca35276cfff3164d5fb32d936018a983419e8f6ad",
+    "identical": true
+  },
+  {
+    "module": "HazelRankRunTrace",
+    "resumed": "7dd21e093a3c7670746342d82623354a0a50c52d72d98cefb0f3ff7774fc6143",
+    "clean": "7dd21e093a3c7670746342d82623354a0a50c52d72d98cefb0f3ff7774fc6143",
+    "identical": true
+  },
+  {
+    "module": "HazelRankControlledPath",
+    "resumed": "7b97b5b97b0f495f02bef82fb993261fd12d7048073978f37a770c46ee475e2e",
+    "clean": "7b97b5b97b0f495f02bef82fb993261fd12d7048073978f37a770c46ee475e2e",
+    "identical": true
+  },
+  {
+    "module": "HazelSumRealization",
+    "resumed": "2e8d202b92dabcf8958eb8b97a585ba60358153d01554a361bbbc8a5a2ac0958",
+    "clean": "2e8d202b92dabcf8958eb8b97a585ba60358153d01554a361bbbc8a5a2ac0958",
+    "identical": true
+  },
+  {
+    "module": "HazelRankSum",
+    "resumed": "cb8a6995a3286a397cbf77af26ffd01137b100643069580dbbfb06e800c486a8",
+    "clean": "cb8a6995a3286a397cbf77af26ffd01137b100643069580dbbfb06e800c486a8",
+    "identical": true
+  },
+  {
+    "module": "HazelEntryReplay",
+    "resumed": "60c9eaaf2105e34b1e3ce60b5334586e548636d85e95462136c802b4ef9bd4e6",
+    "clean": "60c9eaaf2105e34b1e3ce60b5334586e548636d85e95462136c802b4ef9bd4e6",
+    "identical": true
+  },
+  {
+    "module": "HazelComplete",
+    "resumed": "abefb2f7d61c8e3b224327caf34bd0692ede802468b16baa208b5b1cdc527adc",
+    "clean": "abefb2f7d61c8e3b224327caf34bd0692ede802468b16baa208b5b1cdc527adc",
+    "identical": true
+  },
+  {
+    "module": "HazelRankMarkov",
+    "resumed": "b2b3b58a699eafd584d0309ed5fa7a2ab362beaefc9038307b228e87d1388c80",
+    "clean": "b2b3b58a699eafd584d0309ed5fa7a2ab362beaefc9038307b228e87d1388c80",
+    "identical": true
+  },
+  {
+    "module": "HazelGuard35",
+    "resumed": "016c757eefebbed2a72f013867605b0cda7ebf4ad87e07a82d06ffa0a4ef1e52",
+    "clean": "d967d837a1c1cf307afcbf83622bbfe2f12ea1cc45c455c3e891bfcc69b038c7",
+    "identical": false
+  },
+  {
+    "module": "HazelBranchMarks",
+    "resumed": "948869bf988e789d8862ada460d1b2319a4276957e4775ef717a0d55361e0c2e",
+    "clean": "75dda1fac0f11ac4d4ec095e692b9f618d238f1a9ac1b784b05c608d81adca17",
+    "identical": false
+  },
+  {
+    "module": "HazelMarkedWords35",
+    "resumed": "a643d808e37ed66041a1829a4fd61c5cb46efe064688b7736a6162059d1967b5",
+    "clean": "554963cf8c01543bb4e2e485937b51fcea8759533d49042eeddec041ee70ead2",
+    "identical": false
+  },
+  {
+    "module": "HazelLongDonor",
+    "resumed": "2665c312249d58f6fa10e1afcf9a3f361994df7b4a98457072c0d83d4aeffee7",
+    "clean": "b29b3536a9a8a4ac70677b5284a44722cff926618b619a107d0266fdc09d9cf5",
+    "identical": false
+  },
+  {
+    "module": "HazelDuties35",
+    "resumed": "9e8800a2017964f3beac6822deaebca8416d0fb6b7d8bca1fe54f663226c366a",
+    "clean": "0849a1d581eb37c214db413c630f8b83c092656d749be616e70622f184c80355",
+    "identical": false
+  },
+  {
+    "module": "HazelBranchPartition19",
+    "resumed": "af015a99922e518599275e92312a4ff8c64f0ea686504aa7e9a1a6ed2dc3fcac",
+    "clean": "e9cfb9f863f0547edd13dec530f1a668789cf8a45991a29cfcc78cb8ee39b4ca",
+    "identical": false
+  },
+  {
+    "module": "HazelCachedCheck",
+    "resumed": "6f8e62b8680b7993972d211310540095f6556bbda8f040af78c76387ef6d207c",
+    "clean": "6f8e62b8680b7993972d211310540095f6556bbda8f040af78c76387ef6d207c",
+    "identical": true
+  },
+  {
+    "module": "HazelBranchCached19",
+    "resumed": "8b2c9684666851d29ce8296c2fcef201aa2fe9e7f1d90edc6448504c2a1122bd",
+    "clean": "03698c7f0be04dfa08d65cb181184f4ca4f947877d22117edafef9622e3de906",
+    "identical": false
+  },
+  {
+    "module": "HazelProtectOne19",
+    "resumed": "451f60d12a50d4b5bff38268a56bc67849458823e6d4425dca3d4110468490d1",
+    "clean": "618bee849b668ff9f3820ab523176073cc1ad0de1c38782fe9b0db65de8be180",
+    "identical": false
+  },
+  {
+    "module": "HazelAtomRank19",
+    "resumed": "c1e5045d9cc6543443857f4174928ca94d36517aadeae3b70543983cec9f6944",
+    "clean": "1819ea1cb236b537ced0de2ae4e5d0a74d046fe49759e338732cce46c11337ed",
+    "identical": false
+  },
+  {
+    "module": "HazelProtectRecursive19",
+    "resumed": "b1eb220e481aad8625ea926cc0dd1fc83af4af487003ded1ab3779e8854abd0c",
+    "clean": "d4b12fec36c4e32434a1f98a032f4d44e0b188fe3e477f8887475b9b6a901779",
+    "identical": false
+  },
+  {
+    "module": "HazelRootSafety19",
+    "resumed": "dc629cdc693b0506dabd94f9f14d5344b399a2c046e9850bd44ac79cee49fc08",
+    "clean": "df8341f72df5849a0bab50d66b2fd1ac71e7d5e9dd948d1fd29a044e3d87b6a5",
+    "identical": false
+  },
+  {
+    "module": "HazelBranchWidth19",
+    "resumed": "410d8938ebcf7af8a7efefde4b09330893f3d60f814ff5b2280e9fb2aff1ae21",
+    "clean": "b18f0d5e5f60507e775cdd2f5e6e7a263623300f1984d06a48084b20335b4da6",
+    "identical": false
+  },
+  {
+    "module": "HazelLocalArrival35",
+    "resumed": "6c18eb426a9b17b286e94d39493ea920d6c738aff00a884b84a5c473d6e04b06",
+    "clean": "a82594133de27b9d82032419b4109670455f2ddc3beaaad52a89079e4fee632a",
+    "identical": false
+  },
+  {
+    "module": "HazelFlagHeight19",
+    "resumed": "ce5e32d313d1734c796b7bbda8dd402533716c8916807ce1e73e19c70474f35c",
+    "clean": "529721397355b63745fad239b312c93faa11f7adf07b963e06e1eb6a123dc1c1",
+    "identical": false
+  },
+  {
+    "module": "HazelFlagCensus19",
+    "resumed": "953f9ee4236b0b3e87547545e482ccd7fd43a6723065809e4885a484ab261ad9",
+    "clean": "5768b562c372c9b5dc382145dc3c9d54ab6c0bee518a07d1f94c2cae0e2475f7",
+    "identical": false
+  },
+  {
+    "module": "HazelCutSafety19",
+    "resumed": "9dc2b24c14d1d42909e472b36a732eb11fe454837b90771c0c5763d4c30dd343",
+    "clean": "9dc2b24c14d1d42909e472b36a732eb11fe454837b90771c0c5763d4c30dd343",
+    "identical": true
+  },
+  {
+    "module": "HazelLandingSafety19",
+    "resumed": "c6edc9f7b61b882e067fa814781f628a848c431c250d1497f18d993adbb45ad4",
+    "clean": "c6edc9f7b61b882e067fa814781f628a848c431c250d1497f18d993adbb45ad4",
+    "identical": true
+  },
+  {
+    "module": "HazelPairChunkChain19",
+    "resumed": "3388e0c6740fbbe00608b6c891c6b4f35d5b67c8a954fb5adeede6b1fdd60ae5",
+    "clean": "3388e0c6740fbbe00608b6c891c6b4f35d5b67c8a954fb5adeede6b1fdd60ae5",
+    "identical": true
+  },
+  {
+    "module": "HazelDirectSafe19",
+    "resumed": "1339c2976ef37de3595b959ef52074a8d5473ebb27eff9e2a52915ac08839aca",
+    "clean": "1339c2976ef37de3595b959ef52074a8d5473ebb27eff9e2a52915ac08839aca",
+    "identical": true
+  },
+  {
+    "module": "HazelHybridCore19",
+    "resumed": "f6e40b9f25c58169f5dff60d8607e8e31278b59edc68f5e66b850d3f069c7dcd",
+    "clean": "f6e40b9f25c58169f5dff60d8607e8e31278b59edc68f5e66b850d3f069c7dcd",
+    "identical": true
+  },
+  {
+    "module": "HazelHybridSafe19",
+    "resumed": "4a24dc775101afc62214a20b44ea2f51d0633eaa66476aebabc64dc51330039a",
+    "clean": "4a24dc775101afc62214a20b44ea2f51d0633eaa66476aebabc64dc51330039a",
+    "identical": true
+  },
+  {
+    "module": "HazelBankJoint19",
+    "resumed": "77f95d6970772ae0990c781ac033e53f83d2fbdac9a593664baf906a8548fc4a",
+    "clean": "77f95d6970772ae0990c781ac033e53f83d2fbdac9a593664baf906a8548fc4a",
+    "identical": true
+  },
+  {
+    "module": "HazelScheduledDuties19",
+    "resumed": "44949bfe449922785286e6fcf22d44738298d702a53c8a544c62a09a67704079",
+    "clean": "44949bfe449922785286e6fcf22d44738298d702a53c8a544c62a09a67704079",
+    "identical": true
+  },
+  {
+    "module": "HazelPad35",
+    "resumed": "f7e5294e596dd0a672da5675d89b4a5905102c17d4f0d68e54ea0ea97c4dfbc1",
+    "clean": "7de3c81b3898bbc9682ad14f5a41662aabc444e6f2ad9d5ba3187edd6d77247f",
+    "identical": false
+  },
+  {
+    "module": "HazelSpliceGeometry35",
+    "resumed": "bd5e7ed6f98b804f3bc490431b6f46d0a01bc7e08c24dd0cea7b18557667b5a6",
+    "clean": "b16f65c442e827cc87a93732f3c65b0726d01dcc49f981146c73f661997c9cb6",
+    "identical": false
+  },
+  {
+    "module": "HazelMarkov35",
+    "resumed": "4d4af686de0a6b8164f2880fdb58d088b1bd1af5343aa65f3e9037b0f1b12128",
+    "clean": "6042fc936e65e82a7023a474a8a5bdd515901d048aa807490a6461156bb7b10c",
+    "identical": false
+  },
+  {
+    "module": "HazelSpliceSafe35",
+    "resumed": "7a9106914e71c64ec636dddcf7c76a3a13c18533716cfa61235aab99cc115254",
+    "clean": "6ecc151632ee5e12651679b7e821648b90bc4f9a81d731b26c7578c2fa9d814a",
+    "identical": false
+  },
+  {
+    "module": "HazelSplice35",
+    "resumed": "89ccda8b1315f052b5604ef2d0ff2687ebec26a60a6ab58386eafa3771e0872a",
+    "clean": "ffaa2f14f1daa95e2113dffd9de242e873f48ac281ac4901ee68b33dd101e9ef",
+    "identical": false
+  },
+  {
+    "module": "HazelPath35",
+    "resumed": "4ee14f882560fa3233fa06b95402023c7ea6b6ab6945ea0b4c4f59c631294262",
+    "clean": "37327eb6ad375f1d9ccf892a6aaba254dd195c06d56b990b3bd40cf8381ed6fb",
+    "identical": false
+  },
+  {
+    "module": "HazelPathStream19",
+    "resumed": "cd8067db7deff03ebc043d9cb1aa7222bcb64fdb8203ee2f0ff6ccdc03d750c3",
+    "clean": "cd8067db7deff03ebc043d9cb1aa7222bcb64fdb8203ee2f0ff6ccdc03d750c3",
+    "identical": true
+  },
+  {
+    "module": "HazelScheduledPhysical19",
+    "resumed": "3e7be08ea154e8adeb0723c9bacfbf91b5629a05fb1f80618f5dfd56120476b7",
+    "clean": "3e7be08ea154e8adeb0723c9bacfbf91b5629a05fb1f80618f5dfd56120476b7",
+    "identical": true
+  },
+  {
+    "module": "HazelScheduledStream19",
+    "resumed": "f045b5370a0fe3785a87993fdf48acd8130cdc584d8cea815a9331f4e3d5ed74",
+    "clean": "f045b5370a0fe3785a87993fdf48acd8130cdc584d8cea815a9331f4e3d5ed74",
+    "identical": true
+  },
+  {
+    "module": "HazelAdoptedAtom19",
+    "resumed": "c4bd59ab93165ece35e4707a5f721729a207916b6055e2cc1b0a38773c8693c9",
+    "clean": "c4bd59ab93165ece35e4707a5f721729a207916b6055e2cc1b0a38773c8693c9",
+    "identical": true
+  },
+  {
+    "module": "HazelChosenPath19",
+    "resumed": "e60becc71ce9ab08172be271ab7098c33bf7e78dc168f75a7d6cd9056bd9332c",
+    "clean": "e60becc71ce9ab08172be271ab7098c33bf7e78dc168f75a7d6cd9056bd9332c",
+    "identical": true
+  },
+  {
+    "module": "HazelProtectRecursiveCached19",
+    "resumed": "d4bfef451076f37c632dda919e35d98b8c446426493280ad9d775bc28bac9540",
+    "clean": "fcb142c8c7c256d4474aa4693548698269eead88e7e0b8bf6190ab7d30eaa9b8",
+    "identical": false
+  },
+  {
+    "module": "HazelLongTerminal19",
+    "resumed": "d3d9e0078cb2840c583943ab0065533a4eb91395b18027efd365696d13a05bc5",
+    "clean": "610b29f24c93c9cdfa3387f4d4b891799ef301bdadb43f92c22fa74ac97355f9",
+    "identical": false
+  },
+  {
+    "module": "HazelLocalSchedule19",
+    "resumed": "7dd8dc0fcfbd16c91a2ecc1813c74495481f17e0c247fa88808c78eb8f5826d7",
+    "clean": "7dd8dc0fcfbd16c91a2ecc1813c74495481f17e0c247fa88808c78eb8f5826d7",
+    "identical": true
+  },
+  {
+    "module": "HazelHybridLong19",
+    "resumed": "9feec35ec5651cce84f98b7410572e69388a81059b9f79e9935888dc3333d3dc",
+    "clean": "9feec35ec5651cce84f98b7410572e69388a81059b9f79e9935888dc3333d3dc",
+    "identical": true
+  },
+  {
+    "module": "HazelFullWitness19",
+    "resumed": "2f8eef466cdd683c7cac38df5ead4697adc70f6d3246508cdc907e9c0eab647a",
+    "clean": "dfcdea47f52383a1a9bd94bea264b9fbdb87c870dc91edcca46e774899ffcadb",
+    "identical": false
+  },
+  {
+    "module": "HazelLocalSelector19",
+    "resumed": "56401d2cbfd033a4770c4c4c632a511c087e62902f1bbc5760bbb74e6f6fda56",
+    "clean": "56401d2cbfd033a4770c4c4c632a511c087e62902f1bbc5760bbb74e6f6fda56",
+    "identical": true
+  },
+  {
+    "module": "HazelGridSpec19",
+    "resumed": "d6b0ae950128a1dd3178ab5478d21692267d599745b8c5d42ef2b190be57fd0e",
+    "clean": "d6b0ae950128a1dd3178ab5478d21692267d599745b8c5d42ef2b190be57fd0e",
+    "identical": true
+  },
+  {
+    "module": "HazelPhysicalCut19",
+    "resumed": "8cb96040ea6e9ca597b39ce2c6034210ac5be8b0b72bbaa2543ba1189e217524",
+    "clean": "8cb96040ea6e9ca597b39ce2c6034210ac5be8b0b72bbaa2543ba1189e217524",
+    "identical": true
+  },
+  {
+    "module": "HazelScheduleAvoid19",
+    "resumed": "bb2212df63a8353481759750116b1c4f97b9d37bb36cebac91ac0ed5646cbea8",
+    "clean": "bb2212df63a8353481759750116b1c4f97b9d37bb36cebac91ac0ed5646cbea8",
+    "identical": true
+  },
+  {
+    "module": "HazelBranchEndToEnd19",
+    "resumed": "443febde52d60ed7a84b5cf0e4dd3eeca209105ce7597ad69337be35478921fc",
+    "clean": "443febde52d60ed7a84b5cf0e4dd3eeca209105ce7597ad69337be35478921fc",
+    "identical": true
+  },
+  {
+    "module": "HazelChosenWidth19",
+    "resumed": "61db5fc7f541918a65ce5dc6689db08d1a588db5db7b34664a77c4d0f1fd34c2",
+    "clean": "61db5fc7f541918a65ce5dc6689db08d1a588db5db7b34664a77c4d0f1fd34c2",
+    "identical": true
+  },
+  {
+    "module": "HazelSuffixStream19",
+    "resumed": "485ca0e8dda53ffb7b0c7f5665cda44fc71f602cbe74c1a72de9d9c7a5457658",
+    "clean": "485ca0e8dda53ffb7b0c7f5665cda44fc71f602cbe74c1a72de9d9c7a5457658",
+    "identical": true
+  },
+  {
+    "module": "HazelRealizedCoordinate19",
+    "resumed": "ed900efdc9585b0ae9a3a6f56db0d6ce62091ad6d2197f12f5765416f4912454",
+    "clean": "ed900efdc9585b0ae9a3a6f56db0d6ce62091ad6d2197f12f5765416f4912454",
+    "identical": true
+  },
+  {
+    "module": "HazelScheduledGeometry19",
+    "resumed": "1af6028db472a753f653af7a5a0209ac80b554290fd7f2081affcdd36b52aae8",
+    "clean": "1af6028db472a753f653af7a5a0209ac80b554290fd7f2081affcdd36b52aae8",
+    "identical": true
+  },
+  {
+    "module": "HazelPrefixHeight19",
+    "resumed": "646ad647866996ec448bd49dae3d6f81cbce46037a69ca7026bbe181427fdc32",
+    "clean": "646ad647866996ec448bd49dae3d6f81cbce46037a69ca7026bbe181427fdc32",
+    "identical": true
+  },
+  {
+    "module": "HazelActualHeightTest19",
+    "resumed": "3b6e7b709d7245ed7308508f91aff05fce862d5142777cb853c246697e79b8b4",
+    "clean": "3b6e7b709d7245ed7308508f91aff05fce862d5142777cb853c246697e79b8b4",
+    "identical": true
+  },
+  {
+    "module": "HazelChosenHeight19",
+    "resumed": "6ee7a9702016bab1238f7fc97842b484f227fa4110cc6c624c21955197ba5deb",
+    "clean": "6ee7a9702016bab1238f7fc97842b484f227fa4110cc6c624c21955197ba5deb",
+    "identical": true
+  },
+  {
+    "module": "HazelResidualCensusSound19",
+    "resumed": "3017cc017818f8c4494b7d8dcd688d54739660f5bc1d9560af2eab6932cb8e04",
+    "clean": "3017cc017818f8c4494b7d8dcd688d54739660f5bc1d9560af2eab6932cb8e04",
+    "identical": true
+  },
+  {
+    "module": "HazelChosenCutJoin19",
+    "resumed": "7e3a8bc8daa18b718fdab440d4d7e249bf29f0db5aac443d0f9bc52054661eb0",
+    "clean": "7e3a8bc8daa18b718fdab440d4d7e249bf29f0db5aac443d0f9bc52054661eb0",
+    "identical": true
+  },
+  {
+    "module": "HazelBranchCertified19",
+    "resumed": "72c094632413e3b5409f81ca9ece7becdd6bb88040c40402d7f88a5830b153fd",
+    "clean": "72c094632413e3b5409f81ca9ece7becdd6bb88040c40402d7f88a5830b153fd",
+    "identical": true
+  },
+  {
+    "module": "HazelCertificateBinding19",
+    "resumed": "2dab80889b657b53b39246ba101460226601225688fdcc79779a04bca7325b88",
+    "clean": "f7bbb9e746f2365bf4d34c4389ff74e7589f848254a21edd69629aec264b33c9",
+    "identical": false
+  },
+  {
+    "module": "HazelFiniteChecks19",
+    "resumed": "684fc955ff2c7c4eaef16795e13386a90c0c54692c987557f6f9312a00050330",
+    "clean": "684fc955ff2c7c4eaef16795e13386a90c0c54692c987557f6f9312a00050330",
+    "identical": true
+  },
+  {
+    "module": "HazelBranchCertificate19",
+    "resumed": "62ec0195b62f0dcbcf7ffa744ff535eb83b085d94a68d516d1dd40799a1d2c15",
+    "clean": "62ec0195b62f0dcbcf7ffa744ff535eb83b085d94a68d516d1dd40799a1d2c15",
+    "identical": true
+  },
+  {
+    "module": "HazelGroupedCensus19",
+    "resumed": "e6111d99de727de65c95dcfbd3d15aa16971f60b78c79903db67edff8cb9d0f2",
+    "clean": "e6111d99de727de65c95dcfbd3d15aa16971f60b78c79903db67edff8cb9d0f2",
+    "identical": true
+  },
+  {
+    "module": "HazelGroupedCertificate19",
+    "resumed": "6bd2c5991556e7fb4f5783aa9cf5cd343ba6e5ccd082fb4e7fb92aec933b2953",
+    "clean": "6bd2c5991556e7fb4f5783aa9cf5cd343ba6e5ccd082fb4e7fb92aec933b2953",
+    "identical": true
+  },
+  {
+    "module": "HazelFlagOnly19",
+    "resumed": "2b74ea7a1d7f6bd97a97bbc420d3114189a2c02eceb5ebce558ffcf5ab3198f3",
+    "clean": "2b74ea7a1d7f6bd97a97bbc420d3114189a2c02eceb5ebce558ffcf5ab3198f3",
+    "identical": true
+  },
+  {
+    "module": "HazelHybridFlagOnly19",
+    "resumed": "bca8fa85d52750d02df3e8714bebe600c9e53f971f9bf49313ca78c8bf77fff0",
+    "clean": "bca8fa85d52750d02df3e8714bebe600c9e53f971f9bf49313ca78c8bf77fff0",
+    "identical": true
+  },
+  {
+    "module": "HazelReceiptTransport19",
+    "resumed": "9047f56e8e5a5182a21e4b4cddfa3745fa7bce665bc4ced6345b5b9a5d69401b",
+    "clean": "9047f56e8e5a5182a21e4b4cddfa3745fa7bce665bc4ced6345b5b9a5d69401b",
+    "identical": true
+  }
+]

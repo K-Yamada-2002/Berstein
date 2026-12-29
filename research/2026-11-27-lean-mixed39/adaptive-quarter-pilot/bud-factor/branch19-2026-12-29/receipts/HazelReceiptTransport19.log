@@ -1,0 +1,7 @@
+'Berstein.HazelReceiptTransport19.check_mono' depends on axioms: [propext, Quot.sound]
+'Berstein.HazelReceiptTransport19.flag_only_receipt_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelReceiptTransport19.hybrid_only_receipt_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelReceiptTransport19.cached_direct_receipt_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelReceiptTransport19.cached_recursive_receipt_long' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

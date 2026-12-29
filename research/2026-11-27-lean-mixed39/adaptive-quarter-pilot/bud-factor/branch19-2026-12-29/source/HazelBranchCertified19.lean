@@ -1,0 +1,159 @@
+import HazelBranchEndToEnd19
+import HazelChosenCutJoin19
+
+/-! End-to-end composition without an assumed EveryCut or an assumed
+globally safe infinite path. The remaining premises are exact finite
+certificate specifications and initial entry/height guards. This
+theorem by itself is not evidence that the full coverage data has
+been accepted. -/
+namespace Berstein.HazelBranchCertified19
+open Berstein.AdaptiveHazelTraceCheck Berstein.AdaptiveHazelPacket
+open Berstein.AdaptiveBudCoverTree Berstein.AdaptiveWidthGeometry
+open Berstein.HazelBranch19 Berstein.HazelDuties35 Berstein.HazelProtectOne19
+open Berstein.HazelProtectRecursive19 Berstein.HazelHybridSafe19
+open Berstein.HazelBankJoint19 Berstein.HazelLocalSchedule19
+open Berstein.HazelLocalSelector19 Berstein.HazelGridSpec19
+open Berstein.HazelScheduledDuties19 Berstein.HazelScheduledPhysical19
+open Berstein.HazelScheduleAvoid19 Berstein.HazelPhysicalCut19
+open Berstein.HazelRootSafety19 Berstein.HazelPath35
+open Berstein.HazelBranchEndToEnd19 Berstein.HazelChosenCutJoin19
+open Berstein.HazelResidualCensusSound19 Berstein.HazelCutSafety19
+open Berstein.HazelActualHeightTest19 (flagGeometryCheck)
+open Berstein.HazelRankPilot (geometryCheck)
+open Berstein.HazelEntryGeometry Berstein.HazelComplete Berstein.HazelAdoptedAtom19
+open Berstein.HazelGuardSpan (Entry)
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 8000000
+
+theorem both_from_local_coverage_and_exact_census
+    {rows : Rows} {p : RankPack} {flags : Flags}
+    {bank : Bank} {grid : RankGrid} {accepted : JobKey → Bool}
+    (hv : validRows rows=true) (hp : packCheck p rows=true)
+    (hgrid : FirstGridExact p grid)
+    (hu : UniqueBank bank) (hb : BankReady bank grid accepted) (hne : JobNonempty accepted)
+    (hn : NormalCoverage rows p flags bank)
+    (hr : RecursiveCoverage rows p flags grid accepted)
+    {bounds : WidthBounds} {missing : Nat → Nat → Runs}
+    (hcomplete : ResidualComplete bounds flags missing)
+    (hres : ResidualRows p rows missing)
+    (hgeom : flagGeometryCheck=true)
+    (hwgeom : Berstein.HazelRankPilot.geometryCheck=true)
+    (hwshort : widthCheck bounds=true) (hwlong : longWidthCheck bounds=true)
+    (hws : WidthSupport bounds)
+    (s : {s : Cell // s.Valid rows p ∧ Ready accepted s})
+    (hinit : InitialZeroDuties flags s.val)
+    {certs : Array (CoverTree TraceDonor)}
+    (hc : checkAll rows certs=true)
+    {w0 : PairWords} (h0 : PairInv rows s.val.node w0)
+    (hroot : ∀ side, rootPrefixCheck (sideWord w0 side)=true ∧
+      (sideWord w0 side).length≤8 ∧
+      ∃ i j, i<42 ∧ walk i (sideWord w0 side)=some j ∧
+        StateRel j (source (s.val.row rows) side))
+    (hleft : w0.left=[1,1,1,1,1,1]) (hright : w0.right=[1,2,3,1])
+    {m : Berstein.HazelGuard35.Manifest} (hg : Berstein.HazelGuard35.allGuards m=true)
+    {y : ℝ} (hy : physicalHeight rows s.val.node w0=y)
+    (ht : (Berstein.HazelGuard35.cap:ℝ)≤y) :
+    y∈Berstein.markovSpectrum ∩ Berstein.Perron.classicalSpectrum := by
+  have hsizes := (Bool.and_eq_true_iff.mp (Bool.and_eq_true_iff.mp hp).1).1
+  have hstep := (Bool.and_eq_true_iff.mp (Bool.and_eq_true_iff.mp hp).1).2
+  have hfull := (Bool.and_eq_true_iff.mp hp).2
+  let sel := selector_of_coverage hv hsizes hstep
+    (from_checked_partition hstep hfull hgrid) hu hb hne hn hr
+  have cuts := every_cut_of_exact_census sel s hsizes hstep hcomplete hres hc hgeom
+    hwgeom hwshort hwlong hws hinit h0
+  exact both_from_local_selector sel s cuts hc h0 hroot hleft hright hg hy ht
+
+/-- The exact published decimal endpoint of the nineteen-rank
+construction (PR #138), not the later algebraic refinement. -/
+def lower : Rat := 431180159050316831821970 / 10^23
+def upper : Rat := 4312/1000
+
+def branchEntry : Entry :=
+  ⟨62405,[1,1,1,1,1,1],[1,2,3,1],22,199,lower,upper,[]⟩
+
+theorem branch_entry_checked : entryCheck branchEntry=true := by decide +kernel
+theorem branch_height_checked : heightCheck branchEntry=true := by decide +kernel
+
+/-- The actual root coordinate and one of its checked closed atoms
+can be constructed for every point in the numerical interval.
+The root has no duties and the initial flag list is empty. -/
+theorem branch_both_interval_of_certificates
+    {rows : Rows} {p : RankPack} {flags : Flags}
+    {bank : Bank} {grid : RankGrid} {accepted : JobKey → Bool}
+    (hv : validRows rows=true) (hp : packCheck p rows=true)
+    (hgrid : FirstGridExact p grid)
+    (hu : UniqueBank bank) (hb : BankReady bank grid accepted) (hne : JobNonempty accepted)
+    (hn : NormalCoverage rows p flags bank)
+    (hr : RecursiveCoverage rows p flags grid accepted)
+    {bounds : WidthBounds} {missing : Nat → Nat → Runs}
+    (hcomplete : ResidualComplete bounds flags missing)
+    (hres : ResidualRows p rows missing)
+    (hgeom : flagGeometryCheck=true)
+    (hwgeom : Berstein.HazelRankPilot.geometryCheck=true)
+    (hwshort : widthCheck bounds=true) (hwlong : longWidthCheck bounds=true)
+    (hws : WidthSupport bounds)
+    (hrootRow : rootRowCheck rows=true)
+    (hrootFlags : (flags[62405]?.getD [])=[])
+    {certs : Array (CoverTree TraceDonor)}
+    (hc : checkAll rows certs=true)
+    {m : Berstein.HazelGuard35.Manifest} (hg : Berstein.HazelGuard35.allGuards m=true)
+    {t : ℝ} (hl : (lower:ℝ)≤t) (ht : t≤(upper:ℝ)) :
+    t∈Berstein.markovSpectrum ∩ Berstein.Perron.classicalSpectrum := by
+  let e := branchEntry
+  have hf := entry_sound e branch_entry_checked
+  obtain ⟨x,hxl,hxh,hxt⟩ := entry_coordinate e hf branch_height_checked hl ht
+  have hmem : (e.loCell,e.hiCell)∈(rows[e.row]?.getD []) := by
+    unfold rootRowCheck at hrootRow
+    have H := of_decide_eq_true hrootRow
+    change (22,199)∈(rows[62405]?.getD [])
+    rw [H]
+    simp
+  have hadm := entry_admissible rows e hf hmem x hxl hxh
+  have hInv := entry_node_inv rows e hf x
+  have hxlo : (22:ℝ)/208≤x := by
+    simpa [e,branchEntry,loCoordinate] using hxl
+  have hxhi : x≤(199:ℝ)/208 := by
+    simpa [e,branchEntry,hiCoordinate] using hxh
+  obtain ⟨z,hzlo,hzhi,hzleft,hzright⟩ := closed_atom (by decide : 22<199) hxlo hxhi
+  have hz : z<208 := by omega
+  have hatom : atomIn (rows[e.row]?.getD []) z=true := by
+    apply List.any_eq_true.mpr
+    refine ⟨(e.loCell,e.hiCell),hmem,?_⟩
+    apply decide_eq_true
+    change 22≤z ∧ z+1≤199
+    exact ⟨hzlo,by omega⟩
+  have hstep := (Bool.and_eq_true_iff.mp (Bool.and_eq_true_iff.mp hp).1).2
+  have hfull := (Bool.and_eq_true_iff.mp hp).2
+  have gs := from_checked_partition hstep hfull hgrid
+  have hrow : e.row<rowCount := hf.rowBound
+  obtain ⟨hpos,h19,hfirst⟩ := gs.base e.row z hrow hz hatom
+  let c : Cell := ⟨entryNode e x,effective grid e.row z,z,[]⟩
+  have hvalid : c.Valid rows p := by
+    refine ⟨hadm,hpos,h19,hz,hatom,hzleft,hzright,hfirst,?_⟩
+    simp [c]
+  let s : {s : Cell // s.Valid rows p ∧ Ready accepted s} := ⟨c,hvalid,Or.inl rfl⟩
+  have hinit : InitialZeroDuties flags s.val := empty_root_flags_initial_zero hrootFlags
+  have hroot : ∀ side, rootPrefixCheck (sideWord (entryWords e) side)=true ∧
+      (sideWord (entryWords e) side).length≤8 ∧
+      ∃ i j, i<42 ∧ walk i (sideWord (entryWords e) side)=some j ∧
+        StateRel j (source (s.val.row rows) side) := by
+    intro side
+    cases side
+    · refine ⟨left_root_checked,by decide,?_⟩
+      obtain ⟨a,ha,hw⟩ := hf.leftLegal
+      exact ⟨a,leftState e,by simpa [HazelChart.n_states] using ha,hw,Or.inl rfl⟩
+    · refine ⟨right_root_checked,by decide,?_⟩
+      obtain ⟨a,ha,hw⟩ := hf.rightLegal
+      exact ⟨a,rightState e,by simpa [HazelChart.n_states] using ha,hw,Or.inl rfl⟩
+  have hh := (height_eq rows e hf x).trans hxt
+  have hcap : (Berstein.HazelGuard35.cap:ℝ)≤t :=
+    (by norm_num [Berstein.HazelGuard35.cap,lower] : (Berstein.HazelGuard35.cap:ℝ)≤lower).trans hl
+  exact both_from_local_coverage_and_exact_census hv hp hgrid hu hb hne hn hr
+    hcomplete hres hgeom hwgeom hwshort hwlong hws s hinit hc hInv hroot rfl rfl hg hh hcap
+
+#print axioms branch_entry_checked
+#print axioms branch_height_checked
+#print axioms branch_both_interval_of_certificates
+#print axioms both_from_local_coverage_and_exact_census
+end Berstein.HazelBranchCertified19

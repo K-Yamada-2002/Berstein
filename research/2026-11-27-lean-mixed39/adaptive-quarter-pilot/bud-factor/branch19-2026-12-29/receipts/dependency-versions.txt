@@ -1,0 +1,12 @@
+Source base: 1588ea85630ed01e36fe6a9c74cd404c37739eb8 (draft PR #118)
+upstream: 3d149dc34f94e67fee0bd2a9a51642a9ba8fd537
+mathlib: 520045ab14e26149ee970e2e617ca04b09bde5d6
+Lean 4.32.1 x86_64-unknown-linux-gnu f054605aea4b840552cca2e725580bffd1e1b704
+All 142 custom transitive source modules rebuilt independently with the
+pinned Mathlib cache and no previous project oleans on the clean Lean path.
+All nine new files elaborate, and the complete checker implication has clean
+kernel axiom reports. The two documented import-only adapters were used;
+all other source bytes are exact. 114 of 142 old/resumed olean hashes match
+the clean build byte-for-byte; 28 differ despite the matching source.
+The clean build, not old binary identity, establishes proof acceptance.
+No full numerical certificate replay was performed in this proof-only work.

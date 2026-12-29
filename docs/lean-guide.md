@@ -73,3 +73,23 @@ strict/hybrid local-cover acceptance; ranks 10–19 have 87,796 of
 87,815 selected covers accepted. The remaining lower/ordinary rows,
 19 high cells, complete cut necessity and input bindings are not
 yet discharged. The Lean interval lower reach is unchanged.
+
+### Branch-19 finite certificate implication (29 December, draft)
+
+The [29 December proof and build index](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/branch19-2026-12-29/README.md)
+now links to the main kernel-checked theorem
+[HazelBranchCertificate19.checked_interval_subset](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/branch19-2026-12-29/source/HazelBranchCertificate19.lean):
+a single pure finite certificate check returning true implies
+[4.31180159050316831821970, 4.312] ⊆ M ∩ L.
+The [cached grouped checker theorem](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/branch19-2026-12-29/source/HazelGroupedCertificate19.lean)
+proves the same implication with verified grouped residual census and
+cached interval projections. The exact selected first-cut duties and
+fixed root entry no longer require abstract infinite-path premises.
+All 142 transitive custom modules were independently rebuilt from
+pinned sources and the documented import-only adapters; the new
+theorem's only axioms are propext, Classical.choice and Quot.sound.
+
+The full actual-data check and parser/receipt binding remain to be
+completed, including lower/ordinary rows and the remaining high-rank
+cells. This is a checker-soundness advance, not new acceptance of a
+full certificate or a change to the Lean-verified endpoint.

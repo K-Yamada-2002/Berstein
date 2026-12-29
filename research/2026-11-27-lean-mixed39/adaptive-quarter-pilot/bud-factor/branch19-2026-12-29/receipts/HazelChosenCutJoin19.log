@@ -1,0 +1,10 @@
+'Berstein.HazelChosenCutJoin19.cut_candidate_rank_lower_checked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berstein.HazelChosenCutJoin19.cut_candidate_rank_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelChosenCutJoin19.empty_root_flags_initial_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelChosenCutJoin19.first_edge_of_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelChosenCutJoin19.every_cut_of_exact_census' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelChosenCutJoin19.census_id_actual' depends on axioms: [propext, Quot.sound]
+'Berstein.HazelChosenCutJoin19.selected_child_side' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelChosenCutJoin19.selected_cut_flag' depends on axioms: [propext, Classical.choice, Quot.sound]
