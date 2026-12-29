@@ -1583,3 +1583,19 @@ version remains separate until it is independently replayed.
   padding, and fixed-cover replays. Not Lean formalized.
   [Proof](../research/2026-12-28-period-cap/README.md) and
   [independent review](../research/2026-12-28-period-cap/independent-2026-12-29/README.md).
+
+## 2026-12-29 — Ternary stems for a frozen R13 bridge
+
+- **Change:** permit fixed ternary prefixes with digit 3 away from the
+  marked center; check those fixed positions individually using exact
+  physical end hulls, in addition to the existing all-2 padding guard.
+  **Why:** this finds a root with the same closed auxiliary table when
+  restricting to binary stems leaves a missing connection.
+  **Scope:** row 353477, [36,194] yields
+  [4.311796304737024155,4.312217420653900640] in both spectra.
+  Exact root extrema, shape and ratio, language product, frozen mask,
+  fixed competing 3s and strict overlap independently replayed.
+  This bridges the R13 seven-root band to the old Lean-replayed span
+  numerically, but R13 and the additional root still need Lean verification.
+  No numerical endpoint change.
+  [Proof and exact receipt](../research/2026-12-28-r13-closed/ternary-bridge/README.md).

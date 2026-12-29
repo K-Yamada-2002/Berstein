@@ -58,3 +58,13 @@ $$[4.311669949522041799,4.52]\subset L\cap M.$$
 All displayed decimal bounds have been rounded *inward*. This is a
 computer-assisted proof using a fresh full independent local-cover
 replay on the frozen table, not a Lean formalization.
+
+## Additional ternary root (2026-12-29)
+
+The same frozen table has an additional exact [ternary-stem bridge](ternary-bridge/README.md):
+`112121 / 12133`, row 353477 and height atoms [36,194].
+It proves [4.311796304737024155, 4.312217420653900640] in both spectra,
+overlapping the seven-root R13 band and the lower endpoint of the
+previously executed Lean replay at 4.3118997824499431300111733.
+It does not change the numerical registry or constitute a Lean proof.
+The fixed digit-3 sites are separately checked in the root guard.
