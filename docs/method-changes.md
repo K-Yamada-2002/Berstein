@@ -1944,3 +1944,19 @@ for replacing finite pasts, take the guaranteed image for each
 possible child ratio bin over the corresponding parent ratio range,
 then intersect these images. This can give a strict improvement on
 a single box. The centered interval proof did not use this change.
+
+## Optimizing the active lengths on the eleven-rule graph, 29 December 2026
+
+The [counter calculation](../research/2026-12-29-paths/series.md)
+first reduces to two marked edges. In the inward or outward
+reading retain the minimum current count at each vertex. Verify
+the repeating blocks by induction on affine counts. This gives
+the sharp active cutoffs for every length and
+[actual spectrum values](../research/2026-12-29-paths/realization.md)
+from length eight on. For paths containing any eight active
+digits in succession, [test a few necessary alternatives](../research/2026-12-29-paths/budget.md)
+by allowing those alternatives alone, then test one-sided
+extensions at the first different edge. This classifies all
+optimizers through the saturation budget of six. Two short
+paths already imply all eleven original rules. The results do
+not check a covering strategy for these shorter paths.
