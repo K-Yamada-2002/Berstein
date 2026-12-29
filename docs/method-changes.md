@@ -2100,3 +2100,23 @@ not check a covering strategy for these shorter paths.
   have two free returns each. This finite family leaves (H) and
   interiority of 4.1 open.
 * [Statements, proofs and integer tests](../research/2026-12-29-rational-contacts/README.md).
+
+## 29 December 2026 · Simultaneous cuts of unstable height fibers
+
+* **Change.** In the [one-digit cut](../research/2026-12-29-fiber-cut/dimension.md),
+  require all simultaneous children to admit a common normalized
+  height and width ratio. Before refining use both past and future
+  pruning with a finite loss at the ends. The resulting integer
+  weight inequality bounds a whole tube around an unstable height.
+* **Scope.** For the original Hazel projective sums the Assouad
+  bound at each such height is .24. A .20 cut on contacts avoiding
+  `131` needs the full eleven-rule projection cover. Its omitted
+  cells include a [fixed extra list](../research/2026-12-29-reserved/cells.txt)
+  to allow the same test to apply after local changes.
+* **Separate consequence.** In Hazel and window, eventually binary
+  contacts can be unstable only if both words end in alternation.
+  [A finite path test](../research/2026-12-29-fiber-cut/binary.md)
+  gives a one-sided interval and also actual gaps on the other
+  side for two ranges of slopes. This is a statement about
+  projections. No spectral gap follows. The [receipt](../research/2026-12-29-fiber-cut/verification.json)
+  was matched by GNU 14 and Clang with UBSan.
