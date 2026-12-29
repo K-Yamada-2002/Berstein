@@ -1,0 +1,21 @@
+round 0 bans 0 states 1 edges 3 next 1 ambig 0 peaklo 4582575694955840004 peakhi 4582575694955840008
+round 1 bans 1 states 3 edges 8 next 2 ambig 0 peaklo 4216370213557839107 peakhi 4216370213557839111
+round 2 bans 3 states 8 edges 20 next 2 ambig 0 peaklo 4176056317482081911 peakhi 4176056317482081914
+round 3 bans 5 states 14 edges 34 next 2 ambig 0 peaklo 4158664508862595824 peakhi 4158664508862595826
+round 4 bans 7 states 17 edges 40 next 2 ambig 0 peaklo 4125001787811700806 peakhi 4125001787811700809
+round 5 bans 9 states 25 edges 58 next 8 ambig 0 peaklo 4106032651140441790 peakhi 4106032651140441793
+round 6 bans 17 states 43 edges 98 next 6 ambig 0 peaklo 4093838939629894525 peakhi 4093838939629894529
+round 7 bans 23 states 62 edges 140 next 12 ambig 0 peaklo 4086836082382410734 peakhi 4086836082382410738
+round 8 bans 35 states 122 edges 268 next 10 ambig 0 peaklo 4083047036227176218 peakhi 4083047036227176222
+round 9 bans 45 states 141 edges 309 next 16 ambig 0 peaklo 4081195682271069606 peakhi 4081195682271069610
+round 10 bans 61 states 218 edges 488 next 10 ambig 0 peaklo 4081049749967584369 peakhi 4081049749967584372
+round 11 bans 71 states 256 edges 569 next 6 ambig 0 peaklo 4080520141201581429 peakhi 4080520141201581431
+round 12 bans 77 states 286 edges 634 next 6 ambig 0 peaklo 4080515692925143627 peakhi 4080515692925143629
+round 13 bans 83 states 300 edges 668 next 2 ambig 0 peaklo 4080503573896950990 peakhi 4080503573896950992
+round 14 bans 85 states 310 edges 687 next 4 ambig 0 peaklo 4080501026073483115 peakhi 4080501026073483117
+round 15 bans 89 states 334 edges 737 next 6 ambig 0 peaklo 4080500798904163614 peakhi 4080500798904163618
+round 16 bans 95 states 361 edges 791 next 0 ambig 0 peaklo 4080500022282568899 peakhi 4080500022282568902
+
+real	0m0.057s
+user	0m0.057s
+sys	0m0.000s

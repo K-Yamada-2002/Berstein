@@ -1,0 +1,12 @@
+seed inspected 69 retained 63 next_bound 4080504436379478680
+round 0 bans 63 states 196 edges 444 next 10 ambig 0 peaklo 4080526745303110618 peakhi 4080526745303110621
+round 1 bans 73 states 266 edges 595 next 8 ambig 0 peaklo 4080519276928528943 peakhi 4080519276928528946
+round 2 bans 81 states 289 edges 646 next 2 ambig 0 peaklo 4080508796009092908 peakhi 4080508796009092911
+round 3 bans 83 states 300 edges 668 next 2 ambig 0 peaklo 4080503573896950990 peakhi 4080503573896950992
+round 4 bans 85 states 310 edges 687 next 4 ambig 0 peaklo 4080501026073483115 peakhi 4080501026073483117
+round 5 bans 89 states 334 edges 737 next 6 ambig 0 peaklo 4080500798904163614 peakhi 4080500798904163618
+round 6 bans 95 states 361 edges 791 next 0 ambig 0 peaklo 4080500022282568899 peakhi 4080500022282568902
+
+real	0m0.018s
+user	0m0.010s
+sys	0m0.009s
