@@ -1,0 +1,32 @@
+length 1 primitive 3 single 0 both 0 immediate 0 tests 0 finer 0 calls 0 no_adjacent 0 covered 0 direct 0 max_depth 0
+exact 1 admissible 0 same-parity 0 strict-descent 0
+length 2 primitive 2 single 0 both 0 immediate 0 tests 0 finer 0 calls 0 no_adjacent 0 covered 0 direct 0 max_depth 0
+exact 2 admissible 0 same-parity 0 strict-descent 0
+length 3 primitive 8 single 0 both 0 immediate 0 tests 0 finer 0 calls 0 no_adjacent 0 covered 0 direct 0 max_depth 0
+exact 3 admissible 0 same-parity 0 strict-descent 0
+length 4 primitive 16 single 0 both 0 immediate 0 tests 0 finer 0 calls 0 no_adjacent 0 covered 0 direct 0 max_depth 0
+exact 4 admissible 0 same-parity 0 strict-descent 0
+length 5 primitive 40 single 0 both 0 immediate 0 tests 0 finer 0 calls 0 no_adjacent 0 covered 0 direct 0 max_depth 0
+exact 5 admissible 0 same-parity 0 strict-descent 0
+length 6 primitive 94 single 0 both 0 immediate 0 tests 0 finer 0 calls 0 no_adjacent 0 covered 0 direct 0 max_depth 0
+exact 6 admissible 0 same-parity 0 strict-descent 0
+length 7 primitive 249 single 0 both 0 immediate 0 tests 0 finer 0 calls 0 no_adjacent 0 covered 0 direct 0 max_depth 0
+exact 7 admissible 0 same-parity 0 strict-descent 0
+length 8 primitive 621 single 0 both 0 immediate 0 tests 0 finer 0 calls 0 no_adjacent 0 covered 0 direct 0 max_depth 0
+exact 8 admissible 0 same-parity 0 strict-descent 0
+length 9 primitive 1625 single 0 both 0 immediate 0 tests 0 finer 0 calls 0 no_adjacent 0 covered 0 direct 0 max_depth 0
+exact 9 admissible 0 same-parity 0 strict-descent 0
+length 10 primitive 4232 single 0 both 0 immediate 0 tests 0 finer 0 calls 0 no_adjacent 0 covered 0 direct 0 max_depth 0
+exact 10 admissible 0 same-parity 0 strict-descent 0
+length 11 primitive 11219 single 0 both 0 immediate 0 tests 0 finer 0 calls 0 no_adjacent 0 covered 0 direct 0 max_depth 0
+exact 11 admissible 0 same-parity 0 strict-descent 0
+length 12 primitive 29798 single 0 both 0 immediate 0 tests 0 finer 0 calls 0 no_adjacent 0 covered 0 direct 0 max_depth 0
+exact 12 admissible 0 same-parity 0 strict-descent 0
+length 13 primitive 79997 single 0 both 0 immediate 0 tests 0 finer 0 calls 0 no_adjacent 0 covered 0 direct 0 max_depth 0
+exact 13 admissible 0 same-parity 0 strict-descent 0
+length 14 primitive 215520 single 0 both 0 immediate 0 tests 0 finer 0 calls 0 no_adjacent 0 covered 0 direct 0 max_depth 0
+exact 14 admissible 0 same-parity 0 strict-descent 0
+length 15 primitive 584265 single 0 both 0 immediate 0 tests 0 finer 0 calls 0 no_adjacent 0 covered 0 direct 0 max_depth 0
+exact 15 admissible 0 same-parity 0 strict-descent 0
+length 16 primitive 1589844 single 0 both 0 immediate 0 tests 0 finer 0 calls 0 no_adjacent 0 covered 0 direct 0 max_depth 0
+exact 16 admissible 0 same-parity 0 strict-descent 0

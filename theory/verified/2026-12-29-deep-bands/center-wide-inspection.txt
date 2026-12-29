@@ -1,0 +1,3 @@
+4133699999000 4133700001000 1 [('N', 5), ('Y', 32), ('maxcontext', 10), ('maxperiod', 76), ('maxstem', 25)]
+4133699999000 4133700001000 2 [('N', 4), ('Y', 35), ('maxcontext', 8), ('maxperiod', 76), ('maxstem', 55)]
+[('cells', 2), ('necessary_visits', 13911), ('phase_comparisons', 2958), ('prefix_comparisons', 10914), ('strict_guards', 201)]

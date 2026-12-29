@@ -1,0 +1,7 @@
+attempts 36 success 10 width 84820 calls 209
+attempts 82 success 20 width 6623274 calls 459
+FINAL attempts 120 success 26 width 58893056 calls 654
+
+real	1m18.209s
+user	0m53.600s
+sys	0m0.150s

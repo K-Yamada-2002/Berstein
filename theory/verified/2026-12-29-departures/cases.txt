@@ -1,0 +1,51 @@
+length 1 primitive 3 single 0 both 0 immediate 1 tests 0 finer 0 calls 0 no_adjacent 0 covered 0 direct 0 max_depth 0
+length 2 primitive 3 single 0 both 0 immediate 1 tests 0 finer 0 calls 0 no_adjacent 0 covered 0 direct 0 max_depth 0
+length 3 primitive 8 single 0 both 1 immediate 6 tests 0 finer 0 calls 0 no_adjacent 0 covered 0 direct 0 max_depth 0
+length 4 primitive 18 single 4 both 0 immediate 10 tests 0 finer 0 calls 0 no_adjacent 0 covered 0 direct 0 max_depth 0
+length 5 primitive 48 single 0 both 10 immediate 29 tests 5 finer 0 calls 11 no_adjacent 2 covered 5 direct 1 max_depth 3
+length 6 primitive 116 single 28 both 0 immediate 62 tests 0 finer 0 calls 0 no_adjacent 0 covered 0 direct 0 max_depth 0
+length 7 primitive 312 single 0 both 79 immediate 178 tests 53 finer 0 calls 111 no_adjacent 0 covered 53 direct 29 max_depth 7
+length 8 primitive 810 single 215 both 6 immediate 408 tests 4 finer 0 calls 164 no_adjacent 19 covered 13 direct 52 max_depth 55
+length 9 primitive 2184 single 0 both 642 immediate 1134 tests 435 finer 0 calls 1143 no_adjacent 103 covered 463 direct 223 max_depth 29
+length 10 primitive 5880 single 1813 both 18 immediate 2613 tests 11 finer 0 calls 91 no_adjacent 6 covered 11 direct 34 max_depth 14
+length 11 primitive 16104 single 0 both 5236 immediate 7487 tests 3544 finer 0 calls 6496 no_adjacent 410 covered 3725 direct 885 max_depth 29
+length 12 primitive 44220 single 14879 both 69 immediate 17160 tests 41 finer 0 calls 137 no_adjacent 3 covered 41 direct 45 max_depth 13
+defer 1122332323133
+defer 1212132322332
+defer 1231323233333
+defer 1321333332323
+length 13 primitive 122640 single 0 both 42757 immediate 50403 tests 28956 finer 4 calls 44050 no_adjacent 682 covered 29982 direct 5807 max_depth 28
+length 14 primitive 341484 single 121897 both 234 immediate 114581 tests 142 finer 0 calls 444 no_adjacent 30 covered 145 direct 118 max_depth 29
+defer 111132313232133
+defer 111133123231323
+defer 111133221323132
+defer 111212222231322
+defer 111222113321323
+defer 111231213231233
+defer 111231323232122
+defer 111232112123133
+defer 111323121121133
+defer 111323123322332
+defer 111331321211232
+defer 112132222323133
+defer 112132333222323
+defer 112222322222312
+defer 112231212322113
+defer 112232121322113
+defer 112233123113113
+defer 112321231323132
+defer 112333323222312
+defer 113113113213322
+defer 113113312233332
+defer 113233212313323
+defer 113312132313332
+defer 113313231322233
+defer 113322313232122
+defer 121213223132132
+defer 121223231321333
+defer 121333123132322
+defer 122122123132323
+defer 122233233213232
+defer 123231233233222
+length 15 primitive 956576 single 0 both 349182 immediate 345605 tests 236414 finer 31 calls 380048 no_adjacent 585 covered 244755 direct 62646 max_depth 29
+length 16 primitive 2690010 single 997364 both 825 immediate 777078 tests 504 finer 0 calls 1232 no_adjacent 77 covered 516 direct 275 max_depth 42

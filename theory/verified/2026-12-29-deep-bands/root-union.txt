@@ -1,0 +1,1 @@
+new bands 27 width 58895056 new total V width 367935645056 coverage percent 87.60372501333333

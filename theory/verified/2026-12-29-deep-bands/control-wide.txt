@@ -1,0 +1,4 @@
+4133699999000 4133700001000 past_limit 12 split 1 0 max_period 10 max_past 4
+4133699999000 4133700001000 past_limit 12 split 2 0 max_period 0 max_past 0
+4133699999000 4133700001000 past_limit 24 split 1 0 max_period 10 max_past 4
+4133699999000 4133700001000 past_limit 24 split 2 0 max_period 0 max_past 0
