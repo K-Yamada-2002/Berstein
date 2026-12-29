@@ -2308,3 +2308,24 @@ splice. The [outer argument](../research/2026-12-29-deterministic/outer.md)
 uses a minimum image of the protected words. This is a cost
 of approximating the whole sublevel shift by digit graphs,
 without a deduction about a cover for a single height.
+
+### Isolating a site on either side of the midpoint (29 December 2026)
+
+The [one-sided tests](../research/2026-12-29-thresholds/plateau.md)
+use a single 78-vertex component avoiding all 149 potentially
+high paths. Grafting from this component gives necessities
+simultaneously for every intermediate list of testing sites.
+The largest path sets stabilize after four additional digits
+on either chosen side for an explicit half-open range about
+4.31. Forward tests apply immediately on all 49 marked
+entrances. Some backward tests require extra initial duties.
+
+At the same midpoint [187 simultaneous returns](../research/2026-12-29-thresholds/middle.md)
+to an integer projective matrix give a set of equality pairs
+of dimension greater than .13. Other heights are uniformly
+below 4.30. Exact products in a
+[second orientation](../research/2026-12-29-thresholds/pairs.md)
+use the same detector component between two marks and improve
+the grammar approximation lower exponent beyond .13 at this
+rational. The two one-sided extremal values do not delimit
+a spectral gap. Central closure with the new tests is open.
