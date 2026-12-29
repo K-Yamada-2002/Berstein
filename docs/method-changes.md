@@ -1796,3 +1796,22 @@ give a strict dimension increase under each enlargement of the
 allowed set of insertions and simultaneous realizations on a
 positive-measure set. The latter uses external analysis. It
 does not certify a new interval.
+
+## 2026-12-29 — Local dimensions of typical exact fibers
+
+The [selection estimate](../research/2026-12-29-zooms/stops.md)
+filters both arms by the absolute derivative of the complete
+prefix at one common argument. Fourier inversion of the filter
+leaves an earlier scale available for averaging. The estimate
+includes the loss at the resolution of the remaining finite words.
+[Power bounds on the missed heights](../research/2026-12-29-zooms/copies.md)
+then realize a diagonal copy of a block set up to a power error
+within a single exact fiber. Choosing the parity of a pad gives
+opposite orientations even after recentering the winner. This
+proves in the [analytical argument](../research/2026-12-29-zooms/levels.md)
+that the Assouad and quasi-Assouad dimensions of the maximal
+and strictly maximal fibers are $d(t)$ for almost every $t\in
+M\cap(4.082,4.52173)$, despite box dimension $2d(t)-1$.
+It uses the renewal estimate for smooth block systems.
+The exceptional set at a fixed positive tolerance has dimension
+below one. This does not give an interval at any specified point.
