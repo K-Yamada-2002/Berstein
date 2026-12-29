@@ -2137,3 +2137,20 @@ exceptional set. The full central interval with the noncentral
 bound through depth $N$ improves the exponent from 4 to 2,
 allowing a higher ceiling remotely. Neither statement proves
 spectral interiority. [Estimates, periodic identities and replay](../research/2026-12-29-marked-distance/README.md).
+
+## 2026-12-29 — Distinct periodic maxima at a trace bound
+
+Near a fixed maximum, use equal-length loops, join the two
+outward strings in reverse order and keep the two terminal
+stops fixed during smoothing. Two simultaneous coprimality
+tests retain a positive lower density at resolution better
+than inverse trace and bound the multiplicity of each height
+by an arbitrarily small power. This gives distinct-value
+counts in shrinking intervals and a criterion for Berstein
+using the growth rate on every open subinterval. A second
+seam gives reduced rational values in the spectra with the
+same counts on fixed neighborhoods in the indicated ranges.
+At 4.1, 4.3 and 31/7 symmetric matrix products give the sharp
+constant for periodic approximation from either side. These
+analytical results do not verify the criterion on all intervals.
+[Proofs, a finite example and replay](../research/2026-12-29-distinct/README.md).
