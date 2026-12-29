@@ -5,6 +5,16 @@ For structural and analytical results rather than interval-search chronology, se
 ## Recorded interval
 
 The connected interval within the target now reaches
+[4.311576607154473969](../research/2026-12-28-period-cap/README.md) in both
+spectra. The ten-rule contextual chart uses an exact noncentral cap,
+923,910 marks and 4,486 arrival restrictions. The [fresh full replay and
+independent guard audit](../research/2026-12-28-period-cap/independent-2026-12-29/README.md)
+verify the span to 4.312, directly overlapping the previous R13 interval.
+The true endpoint remains open.
+
+Previous thirteen-ban result:
+
+The connected interval within the target previously reached
 [4.311669949522041799](../research/2026-12-28-r13-closed/README.md)
 in both spectra. Seven exact physical root bands extend from the
 stated inward lower bound through 4.311815649256002567, overlapping
