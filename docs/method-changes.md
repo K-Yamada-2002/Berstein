@@ -1624,3 +1624,19 @@ version remains separate until it is independently replayed.
   remains unresolved. Finite formula controls and the analytic
   dependency chain reviewed separately.
   [Proof and audit](../theory/verified/2026-12-29-ceiling-tangent/README.md).
+
+## 2026-12-29 — Propagate cuts through subsequent branches
+
+- **Change:** retain the interval bracket between sufficient cut exits
+  at an adjacent split and propagate it through all later height and
+  continued-fraction updates, including later splits. Verify full
+  continuous threshold cells with independent dyadic rounding and
+  upward pressure weights.
+  **Why:** short-prefix branching alone ignores constraints inherited
+  from the original cut-free split.
+  **Scope:** strict dimension bound <.04 off S for each Lagrange level
+  set on J; dim_P((L\S)∩J)<.08, dim_P((M\S)∩J)<.714.
+  Replays also use separate upper pressure certificates. This improves
+  the dimension criterion for the conjecture but does not prove
+  interiority or a particular spectral gap.
+  [Proof and replay](../theory/verified/2026-12-29-cut-free-bounds/README.md).
