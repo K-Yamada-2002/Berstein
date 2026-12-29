@@ -2070,3 +2070,15 @@ not check a covering strategy for these shorter paths.
   suffice. The resulting [accumulation intervals](../research/2026-12-29-phase/limits.md)
   describe the entire rescaled error and its logarithmic
   distribution. This uses specific periods above 4.52.
+
+## 2026-12-29 · Joining non-Lagrange endpoint words
+
+* [Propagation across periodic tails](../research/2026-12-29-bridges/graph.md)
+  gives finitely many isolated orbits at a Markov gap right
+  endpoint outside $L$ above 4 when no two maxima are an odd
+  distance apart. This uses transience at high sites.
+* [A longest directed path](../research/2026-12-29-bridges/rate.md)
+  gives the sharp outer residual $Q^{-2/k}$ up to constants for
+  the form test, with $k$ counting vertices. [Conjugate signs](../research/2026-12-29-bridges/signs.md)
+  force $k=1$ for quartic endpoints of this type. No example
+  with $k>1$ is inferred from the formula.
