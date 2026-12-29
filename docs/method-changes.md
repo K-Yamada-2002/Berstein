@@ -1695,3 +1695,16 @@ version remains separate until it is independently replayed.
   signed cases. Independent exact audits of all accepted guards and
   identities. [Proof](../theory/verified/2026-12-29-rational-farey/README.md).
   No interval or Lean claim.
+
+- **Change:** use exact finite overlap graphs at nearby gap caps,
+  identify branching SCC maxima as elements of L', and exclude long
+  branching stays outside the perfect kernel by varying a whole
+  asymptotic tail. Compactify the remaining simple-cycle repetition
+  templates by allowing infinite repetition.
+  **Why:** this gives structural restrictions on the global scattered
+  part of M without assuming finite graph presentation at its points.
+  **Scope:** finite local family of real at most biquadratic fields
+  for scattered values, and M^(omega) equals the perfect kernel.
+  It does not prove M'=M''. Purely analytical proof using Moreira's
+  L'=L''; preliminary literature check, no novelty claim.
+  [Proof](../theory/verified/2026-12-29-global-scattered/README.md).
