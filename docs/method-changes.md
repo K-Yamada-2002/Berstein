@@ -2381,3 +2381,19 @@ force this in many disjoint triples. For the first two centers the
 [finite-order localization](../research/2026-12-29-rational-holes/tube.md)
 matches the scale of the packed marked fiber. These are restrictions
 on circle covers. They do not exclude all such covers.
+
+### 29 December 2026 · The length surviving a finite denominator test
+
+The [order-dependent profile](../research/2026-12-29-survivors/README.md)
+at 4.1 and 4.3 uses the rational equality charts and the parity
+renewal count with two moving lists of intervals. At displacements
+$u/N^2$ the rescaled surviving length has an even positive limit
+with a downward cusp at zero and growth comparable to
+$(1+|u|)^{2d(q)-1-\delta}$, where $\delta$ is the dimension of
+the marked fiber. The count of common exposed endpoints identifies
+a smaller displacement of the finite-order local maximum on
+scale $N^{-4}$. This is an asymptotic proof proposal with no
+explicit onset. The [directed finite tests](../research/2026-12-29-survivors/experiments.md)
+give decreases around both centers at order $10^8$. The growing
+window estimates restrict possible omissions without keeping
+a fixed noncentral height at all orders.
