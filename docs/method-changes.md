@@ -2120,3 +2120,20 @@ not check a covering strategy for these shorter paths.
   side for two ranges of slopes. This is a statement about
   projections. No spectral gap follows. The [receipt](../research/2026-12-29-fiber-cut/verification.json)
   was matched by GNU 14 and Clang with UBSan.
+
+### 2026-12-29 · Secondary maxima on marked fibers
+
+For the two rational marks 4.1 and 4.3, use a binary run on
+both arms after a matched prefix. At each potentially extremal
+competitor the backward and forward deficits are both nonzero
+and their product is bounded below in terms of the scale of
+the cuts. A converse uses both greedy extremizers on a single
+return. This gives the sharp quadratic Hausdorff displacement
+when the secondary ceiling drops by $u$, its distribution and
+a dimension drop of order $u^{2\delta}$. For nearby heights,
+binary separators inside a finite return alphabet can keep the
+same ceiling with actual spectral realizations outside a small
+exceptional set. The full central interval with the noncentral
+bound through depth $N$ improves the exponent from 4 to 2,
+allowing a higher ceiling remotely. Neither statement proves
+spectral interiority. [Estimates, periodic identities and replay](../research/2026-12-29-marked-distance/README.md).
