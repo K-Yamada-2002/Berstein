@@ -1,0 +1,15 @@
+depth 0 all 2 geometry_candidates 2
+depth 1 all 27 geometry_candidates 13
+depth 2 all 133 geometry_candidates 35
+depth 3 all 533 geometry_candidates 93
+depth 4 all 1965 geometry_candidates 272
+depth 5 all 6910 geometry_candidates 793
+depth 6 all 23568 geometry_candidates 2306
+depth 7 all 78625 geometry_candidates 6680
+depth 8 all 257920 geometry_candidates 19376
+depth 9 all 835044 geometry_candidates 56277
+depth 10 all 2675191 geometry_candidates 163525
+
+real	0m56.843s
+user	0m54.820s
+sys	0m1.514s

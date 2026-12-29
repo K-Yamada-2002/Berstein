@@ -26,3 +26,9 @@ required for this result. The literature search is preliminary and
 no novelty claim is made.
 
 [Complete proof](global-scattered-markov.md).
+
+[Further corollary](through-cycle-tail.md): each scattered accumulation
+value outside L admits a centered realization with at least one
+asymptotic periodic tail in a simple through SCC of every sufficiently
+near exact gap-cap graph. The perfect kernel also equals the closure
+of the transcendental Markov values.
