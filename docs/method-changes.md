@@ -1765,3 +1765,16 @@ checks primitivity of the full marked arm presentations at 4.1 and
 The resulting mixed-height sets illustrate how power-scale coverage
 can coexist with measure zero. Neither exact stability nor a new
 interval is inferred.
+
+### 29 December 2026 · Minimum subfamilies for a fixed Hazel guard (draft)
+
+The [classification](../research/2026-12-29-nine-paths/README.md)
+compares whole rules, individual starting states, and ordinary digit
+strings for the proposed eleven-rule noncentral cap. Nine rules suffice.
+One removed rule follows from the others, and omitting the second
+enlarges the rooted language. A pair of cycles proves sharpness of the
+cap, while [22 finite words](../research/2026-12-29-nine-paths/words.txt)
+give rational violations above 4.311389 when a required condition is
+dropped. This classifies every subfamily of each of the three fixed
+lists. It makes no assertion about more general languages or about a
+central cover.
