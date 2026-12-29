@@ -2430,3 +2430,19 @@ and the maximum is unique but approached on both sides.
 The conclusions about positive mass hold on $(4,4.39)$
 where the derivative is positive, outside a set of Hausdorff
 dimension less than 1. They do not supply any missing interval.
+
+### 29 December 2026 · Close returns under the exact maximum constraint
+
+The [marked projection comparison](../research/2026-12-29-peak-law/diagonal.md)
+uses tests with a controlled decomposition at each cut.
+It transfers joint remote windows to the two equilibrium
+marginals with exponential error while retaining the actual
+central maximum. This yields a
+[counting law for shrinking windows](../research/2026-12-29-peak-law/returns.md),
+[Poisson limits](../research/2026-12-29-peak-law/poisson.md) and
+[almost sure growth estimates](../research/2026-12-29-peak-law/envelopes.md).
+In [form coordinates](../research/2026-12-29-peak-law/forms.md)
+the intensity is $4t d'(t)$ for both roots and signs together.
+The range is $(4,4.39)$ off a set of dimension below 1 at
+heights of positive derivative. The argument supplies no
+positive measure at the exceptional rational level 4.1.
