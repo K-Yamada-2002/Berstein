@@ -174,3 +174,18 @@ infinitely many such runs. These are specified-word thresholds,
 not classical gaps.
 
 [Proof and separate exact reciprocal-window replay](../../research/2026-12-28-four-runs/README.md).
+
+## Finite isolated orbits at non-Lagrange right endpoints
+
+For a genuine Markov gap `(a,b)`, `4<a<b`, with `b∉L`, impose
+that a double maximum of any witness of `b` has even separation.
+This is automatic for degree-four algebraic `b`. Then
+`X_b\X_a` is a finite union of shift orbits, each point isolated in
+`X_b`, and `X_b` is sofic. For the oriented join graph of these
+orbits, let `k` be the maximum path length in vertices (including an
+isolated vertex). The sharp farthest surviving finite-form gap error
+in any fixed `[c,b]`, `a<c<b`, is of order `Q^{-2/k}`. In degree
+four, `k=1`. The result assumes an actual gap and a non-Lagrange
+right endpoint; no example having these conditions or `k>1` is
+established here. [Independent proof reconstruction and exact sign
+audit](2026-12-29-endpoint-bridges/AUDIT.md).
