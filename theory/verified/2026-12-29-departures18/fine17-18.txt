@@ -1,0 +1,6 @@
+bound 4156
+direct 881
+period 220
+stem 263
+visits 2023
+words 249

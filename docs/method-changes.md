@@ -1722,3 +1722,20 @@ version remains separate until it is independently replayed.
   theorem. Two exact clipping implementations agree on 366,347 cases;
   independent graph and pressure checks. [Proofs and replay](../theory/verified/2026-12-29-boundary-diagonal/README.md).
   H and ordinary spectral intervals at those marks remain open.
+
+- **Change:** use complete periodic orbit departure tests and parity
+  descent, first through period 16 and then to 18 via necessary-language
+  enumeration and independent trace-count checks. Use long-period
+  ordered separators (through 76) rather than increasing context depth
+  alone.
+  **Why:** identify the actual combinatorial source of a possible
+  derived-set counterexample and distinguish a period cutoff from a
+  stronger algorithmic obstruction.
+  **Scope:** exact decimal and independently rounded dyadic tests
+  with fine deferral replays; 6,553,351 strict one-parity descents
+  at period 18. A 27-band enlargement of the local identity region,
+  with independent root replay of every split certificate.
+  [Departures](../theory/verified/2026-12-29-departures18/README.md),
+  [sharper criterion](../theory/verified/2026-12-29-departures/sharp-graph-obstructions.md),
+  [bands](../theory/verified/2026-12-29-deep-bands/README.md).
+  No numerical spectral interval extension or global M'=M'' claim.

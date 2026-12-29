@@ -434,3 +434,25 @@ but quasi-Assouad dimension 1. A separate scalar-renewal quadratic
 return construction yields many approximate pairs at a power-improved
 scale, with growing rescaled coefficient distance; it is not a stable
 intersection proof. No new classical interval or gap.
+
+## Short-period departures and the remaining derived-set region
+
+[Period-16 proof and reduction](2026-12-29-departures/README.md),
+[period-18 extension](2026-12-29-departures18/README.md), and
+[sharper graph criterion](2026-12-29-departures/sharp-graph-obstructions.md).
+Both directional departure costs agree with all-2-padded departure
+infima through least period 18; the one-parity maxima in the hard
+band admit strict descent. A possible L'\S point requires a branching
+nonprincipal SCC with only longer periods. A possible M'\M'' point
+instead requires a long simple through-SCC or a long simple one-parity
+periodic maximum at that height. Separate global algebraic constraints
+are in the [scattered-spectrum theorem](2026-12-29-global-scattered/README.md).
+
+[Long-period separator refinement](2026-12-29-deep-bands/README.md)
+adds 27 verified disjoint bands to the prior ordered-exit set, with
+total width .000058895056 newly verified. In intersection with
+[4.1,4.52], the covered parameter-band fraction is now 87.603725%.
+These are regions with the two local derived-set identities, not
+regions of spectral interval inclusion. The ablation shows that
+period length 42 was a limiting factor for a specific missed band;
+long periods up to 76 resolve it by the same mechanism.
