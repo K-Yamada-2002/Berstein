@@ -2275,3 +2275,18 @@ test needs only 30 restrictions with at most six further digits.
 are certified individually for symmetric radii 0 to 12.
 These comparisons allow more paths than deleting both cores
 outright. They do not establish the central covering step.
+
+### Finite graphs at the two rational sublevels
+
+At $q=4.1,4.3$ the dimension error attainable with $M$ vertices
+or $M$ individual digit edges has order $M^{-(2s/\delta-1)}$
+for both inner and outer approximation. The
+[construction](../research/2026-12-29-graphs/graph.md) shares
+prefixes of the left arms and suffixes of the right arms of the
+rare long words. The uniform guard permits forgetting the ordinary
+dictionary between their ends. A [second near-maximal
+site](../research/2026-12-29-graphs/pressure.md) costs an additional
+projected arm, compensating for coarser tests there. This removes
+the previous logarithmic loss for nondeterministic presentations.
+The construction uses occurrence in the actual sublevel. It gives
+no central coverage and requires no new interval entry.

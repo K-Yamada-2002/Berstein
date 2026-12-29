@@ -115,3 +115,7 @@ lengths. Every legal bilateral word lifts by taking these suffixes
 of its past at each position, and a forbidden block is rejected
 from any state. This bound and the two lower estimates give the
 exact exponent $M^{-\alpha+o(1)}$.
+
+The [later presentation](../2026-12-29-graphs/README.md) attains
+the lower order in both directions using nondeterminism. It also
+uses only linearly many edges in the vertex budget.
