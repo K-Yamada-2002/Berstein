@@ -2056,3 +2056,17 @@ not check a covering strategy for these shorter paths.
   on the number and total length of surviving intervals.
   The cutoff estimates depend on the gap or the neighborhood.
   No specific finite order proves coverage at infinite order.
+
+## 2026-12-29 — Exact denominator profiles across four gaps
+
+* [A pair of Farey trees](../research/2026-12-29-phase/tree.md)
+  carries one rational interval in the squared height per node
+  and records the whole range of orders for which it is final.
+  The first detections of the four large gaps in width order
+  are at 15, 108, 202 and 169.
+* [Chains of overlapping holes](../research/2026-12-29-phase/chain.md)
+  identify the exact excluded interval at every later order.
+  At the seven moving ends, three convergent phases per arm
+  suffice. The resulting [accumulation intervals](../research/2026-12-29-phase/limits.md)
+  describe the entire rescaled error and its logarithmic
+  distribution. This uses specific periods above 4.52.
