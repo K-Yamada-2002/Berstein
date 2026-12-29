@@ -1,0 +1,59 @@
+{
+  "checks": 3279,
+  "graphs": {
+    "low": {
+      "bans": [
+        "131",
+        "2132",
+        "2312",
+        "2313",
+        "3132"
+      ],
+      "connector": 2,
+      "hub": 2,
+      "matched": 62,
+      "reversed": 161,
+      "states": 10
+    },
+    "nine": {
+      "bans": [
+        "121321",
+        "123121",
+        "131",
+        "21322",
+        "21323",
+        "22312",
+        "2313",
+        "3132",
+        "32312"
+      ],
+      "connector": 3,
+      "hub": 11,
+      "matched": 227,
+      "reversed": 609,
+      "states": 20
+    },
+    "one": {
+      "bans": [
+        "131"
+      ],
+      "connector": 1,
+      "hub": 0,
+      "matched": 7,
+      "reversed": 21,
+      "states": 3
+    },
+    "three": {
+      "bans": [
+        "1313",
+        "3131",
+        "21312"
+      ],
+      "connector": 2,
+      "hub": 3,
+      "matched": 70,
+      "reversed": 210,
+      "states": 10
+    }
+  }
+}

@@ -1861,3 +1861,17 @@ At 4.1 and 4.3 the empty middle gives
 while preserving the full return exponent. This counts distinct
 strict rational maxima. The power estimate is asymptotic and
 does not settle all nearby real heights.
+
+## Repeated quadratic contacts near the identity, 29 December 2026
+
+The [transposed pair](../research/2026-12-29-returns/returns.md)
+has a stationary difference at the reversed past. A short
+logarithmic window and a reversed suffix give a uniform power
+improvement in the distance to contact and many separated
+products. The normalized radius increases, so the argument stops
+after finitely many steps. [Small translated windows](../research/2026-12-29-returns/windows.md)
+give actual intersections and a simultaneous slice bound at
+the two marked graphs outside a power-saving exceptional cover.
+The [finite checks](../research/2026-12-29-returns/README.md)
+verify the reversal data for four backgrounds. The transfer
+hypothesis remains open.
