@@ -1,0 +1,17 @@
+500 q; both 40 one 109 none 351
+1000 q; both 90 one 249 none 661
+1500 q; both 123 one 366 none 1011
+2000 q; both 178 one 481 none 1341
+2500 q; both 208 one 572 none 1720
+3000 q; both 244 one 695 none 2061
+3500 q; both 277 one 841 none 2382
+4000 q; both 317 one 966 none 2717
+4500 q; both 357 one 1100 none 3043
+5000 q; both 398 one 1200 none 3402
+5500 q; both 429 one 1316 none 3755
+6000 q; both 474 one 1429 none 4097
+FINAL 6099 481 1464 4154
+
+real	2m58.291s
+user	1m58.181s
+sys	0m0.839s

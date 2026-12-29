@@ -1682,3 +1682,16 @@ version remains separate until it is independently replayed.
   finite-cut comparisons, pressure checks and source receipts.
   [Proof](../theory/verified/2026-12-29-positive-lower-slopes/README.md).
   Not an interval inclusion or Lean result.
+
+- **Change:** use paired return codes and a slowly growing fixed suffix
+  to turn a two-arm signed perturbation into a scalar narrow-window
+  renewal count; control multiplicities by primitive quadratic forms.
+  Search for exact Farey determinant one via short joins, grouped
+  return-prefix joins, and reversed dual stems.
+  **Why:** rational membership alone does not quantify nearby rational
+  spectra, and arbitrarily close approximations need not be Farey
+  neighbors. **Scope:** 11,508 exact guarded base plans; quantitative
+  signed count at every base, and determinant-one witnesses for 15,154
+  signed cases. Independent exact audits of all accepted guards and
+  identities. [Proof](../theory/verified/2026-12-29-rational-farey/README.md).
+  No interval or Lean claim.

@@ -1,0 +1,28 @@
+500 q; both 170 one 107 none 223
+1000 q; both 314 one 222 none 464
+1500 q; both 463 one 336 none 701
+2000 q; both 590 one 435 none 975
+2500 q; both 751 one 548 none 1201
+3000 q; both 925 one 661 none 1414
+3500 q; both 1103 one 770 none 1627
+4000 q; both 1267 one 865 none 1868
+4500 q; both 1415 one 985 none 2100
+5000 q; both 1571 one 1088 none 2341
+5500 q; both 1748 one 1213 none 2539
+6000 q; both 1895 one 1335 none 2770
+6500 q; both 2089 one 1458 none 2953
+7000 q; both 2288 one 1574 none 3138
+7500 q; both 2473 one 1677 none 3350
+8000 q; both 2652 one 1802 none 3546
+8500 q; both 2804 one 1925 none 3771
+9000 q; both 2959 one 2036 none 4005
+9500 q; both 3104 one 2154 none 4242
+10000 q; both 3255 one 2252 none 4493
+10500 q; both 3421 one 2379 none 4700
+11000 q; both 3596 one 2481 none 4923
+11500 q; both 3816 one 2581 none 5103
+FINAL 11508 3823 2581 5104
+
+real	2m9.603s
+user	2m8.203s
+sys	0m0.252s
