@@ -1815,3 +1815,19 @@ M\cap(4.082,4.52173)$, despite box dimension $2d(t)-1$.
 It uses the renewal estimate for smooth block systems.
 The exceptional set at a fixed positive tolerance has dimension
 below one. This does not give an interval at any specified point.
+
+## Simultaneous return near rational marked fibers, 29 December 2026
+
+The [two periodic exits](../research/2026-12-29-tangencies/period.md)
+use a common matrix identity to change the central value to either
+side of $41/10$ or $43/10$ while nearly cancelling the tail
+derivatives. The [finite checks](../research/2026-12-29-tangencies/experiments.md)
+give a return from every marked entrance. A two-argument
+[renewal count](../research/2026-12-29-tangencies/pasts.md) then
+prescribes the displacement up to a power error. Combining this
+with local gap sums gives [simultaneous Hausdorff approximation](../research/2026-12-29-tangencies/heights.md)
+of the **whole** original fiber by nearby strict fibers outside
+small exceptional covers, with a sharp low moment for each
+witness. These are analytic results with finite graph inputs.
+Uniform inclusion throughout either neighborhood still requires
+a further argument.
