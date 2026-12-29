@@ -2013,3 +2013,24 @@ not check a covering strategy for these shorter paths.
   A finite labeled graph with a loop in the monitor attains the
   limiting ceiling. These are guard results and individual points
   of both spectra. No closed interval follows from them alone.
+
+## 2026-12-29 — Necessary costs for approximate projective returns
+
+* [Cut the two words backwards](../research/2026-12-29-costs/cut.md)
+  until a conjugated error has order one. This forces a finite
+  list of intermediate rational matrices and a nearly rank-one
+  difference. Its determinant restricts a moving coefficient to
+  [one short interval](../research/2026-12-29-costs/budget.md).
+  The argument includes approximate returns to arbitrary fixed
+  rational lists. Exact translation identities are unnecessary.
+* [At the largest cylinder scale](../research/2026-12-29-costs/sharp.md)
+  renewal gives a matching pointwise count for small positive
+  error exponents. At equal initial and final error exponents
+  [a pair estimate](../research/2026-12-29-costs/energy.md)
+  combined with rational spacing gives an
+  [exact dimension](../research/2026-12-29-costs/directions.md)
+  for directions with infinitely many short returns. The
+  [rational root](../research/2026-12-29-costs/roots.md)
+  also excludes algebraic irrational directions at that scale.
+  This distinguishes a limitation of a proposed iteration
+  from nonmembership in either spectrum.
