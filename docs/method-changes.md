@@ -1779,3 +1779,34 @@ version remains separate until it is independently replayed.
   strict ones. Reusing a known cap's list gives the next positive
   control in six further rounds and reconstructs a million-state
   unfinished search byte-for-byte from its saved word list.
+  An additional binary-search shortening of nested strike prefixes
+  matched every finite output but was slower in three matched
+  workloads; kept as a negative performance test, not the default.
+
+- **Change:** minimize the exact inner and necessary 4.1 finite
+  languages by their deterministic future equivalence classes before
+  applying the verified positive polynomial pressure/residual tests.
+  **Why:** preserve the pressure while reducing the finite graph size.
+  **Scope:** independently reproduced strict bracket
+  0.65089408 < d(4.1) < 0.65089529 and common variation exponent
+  1.0572943152062 < P < 1.05729673520621.
+  [Proof and receipts](../research/2026-12-29-410-pressure/README.md).
+  Other new owner efficiency bounds remain in review.
+
+- **Change:** compare blanket ordinary edge removal to delayed
+  contextual path cuts in R13, prove the equivalent literal bans
+  via synchronizing suffixes, and diagnose the true reachable hull
+  widths. Test masks via full first-wave pruning and root-directed
+  exact selective repair; compactly record the latest frozen
+  dependency checkpoints.
+  **Why:** blanket cuts shrink common-state physical hulls severely,
+  while delayed context cuts often preserve them (state27 width
+  retention roughly 22% vs 97%). Re-embedding in the true restricted
+  hull coordinates may reduce unnecessary deletion cascades.
+  **Scope:** exact cap and conditional root audits for both directed
+  languages, one complete B pruning pass of 488,145,933 atoms and
+  second selective pass, no closed mask; A's conservative closure
+  using the recorded witness choices alone becomes empty. The
+  proposed affine transport is a future seed method, not a proof.
+  [Checkpoint](../research/2026-12-29-r13-context-restriction/README.md).
+  No interval, gap, or Lean endpoint change.

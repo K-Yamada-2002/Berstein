@@ -126,3 +126,25 @@ estimates of #132. This also gives a pressure-support identity in the
 stated sense and Hausdorff-dimension bounds on off-support Markov heights.
 It does not accept the full Stieltjes absolute-continuity, derivative
 positivity or profile claims of #132--134.
+
+### Subsequent independent reconstructions, 29 December
+
+The main themes of #132–134 now have separately scoped proofs:
+[uniform periodic normalization](../verified/2026-12-29-periodic-normalization/README.md)
+and [fixed-ceiling total variation and common tangent](../verified/2026-12-29-ceiling-tangent/README.md)
+prove the local absolute continuity of d for t≥4 and the positive
+power-rate, common two-sided L^p profile at q=4.1. The
+[positive lower-slope and inverse-moment theorem](../verified/2026-12-29-positive-lower-slopes/README.md)
+proves positivity and differentiability outside a Hausdorff-small
+exceptional subset of M, and the equivalent whole-target-interval
+positivity condition for Berstein. These are accepted independent
+proofs with their own stated assumptions and range; they do not
+retroactively approve every line or stronger claim in the original
+draft stack. In particular they prove no new real interval in L or M.
+
+See also the [global scattered-spectrum theorem](../verified/2026-12-29-global-scattered/README.md)
+and the [local-structure index](../verified/local-structure.md)
+for additional independent structural results from the subsequent
+owner research branch. The stable intersection hypothesis H
+remains unresolved despite the verified boundary-fiber and near-diagonal
+analyses.
