@@ -1923,3 +1923,24 @@ uses the two denominator-13 stems and the original pending list.
 With [the new guard](../research/2026-12-29-window/postwindow.py)
 and the same compactness and padding arguments the shared interval
 now starts at $4.3115523604260483405108\ldots$.
+
+## Optimal flank lengths and the number of long bans, 29 December 2026
+
+The [flank calculation](../research/2026-12-29-prehistory/README.md)
+solves a restricted optimization problem at the centered 29-condition
+background. A reversed match ends upon entering the fixed connector,
+even if its digits still agree. Computing the best failed matches in
+both directions gives an exact ceiling from the corners of a finite
+list of conditions. Two conditions suffice at every minimum length
+and are necessary from length 22. The [inverse calculation](../research/2026-12-29-prehistory/inverse.md)
+gives the largest surviving language in this family for any feasible
+ceiling. A separate [counting argument](../research/2026-12-29-prehistory/counts.md)
+gives matching orders of magnitude for the necessary number of
+arbitrary long digit bans. These results concern noncentral heights.
+The central cover needs separate verification.
+
+In a [local projection test](../research/2026-12-29-slabs/projection.md)
+for replacing finite pasts, take the guaranteed image for each
+possible child ratio bin over the corresponding parent ratio range,
+then intersect these images. This can give a strict improvement on
+a single box. The centered interval proof did not use this change.
