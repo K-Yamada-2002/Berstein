@@ -1996,3 +1996,20 @@ not check a covering strategy for these shorter paths.
   range of coefficients. This limits the possible size of the
   uniform interval. The existence of a positive radius and the
   interior question at 4.1 remain open.
+
+## 2026-12-29 — Sharp costs for allowing several languages at once
+
+* [Classify all single-word extensions](../research/2026-12-29-smaller/extensions.md)
+  of five directed guard lists using a finite boundary under
+  extension. For every excluded choice a strict periodic-tail witness
+  survives any further relaxation. The resulting C1 contains the
+  relaxed B and three-path languages at the same guard, with five
+  groups of ordinary-state restrictions.
+* [A finite length bound](../research/2026-12-29-smaller/length.md)
+  forces a strictly higher ceiling when two of the alternatives must
+  both be allowed. A homoclinic word gives the sharp increase for
+  every length from nine onwards. Two critical edges and a repeating
+  set of possible pasts prove optimality, including the connectors.
+  A finite labeled graph with a loop in the monitor attains the
+  limiting ceiling. These are guard results and individual points
+  of both spectra. No closed interval follows from them alone.
