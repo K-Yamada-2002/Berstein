@@ -2260,3 +2260,18 @@ also constructs the Lagrange endpoints. Finite high periodic
 witnesses bound the length of *any* single extra prohibition
 sufficient at the cut. These gaps are limited to the indicated
 path spaces.
+
+### 29 December 2026 • Isolated activations and conditional height bounds
+
+For the two eight-digit Hazel paths, any exceedance of
+$D=(16867-107\sqrt{10})/3834$ occurs at the designated mark
+of one of 24 local conditions. Maxima with only one occurrence
+give a [maximum formula](../research/2026-12-29-conditional-heights/proof.md)
+for every subset of 36 exit conditions, also with the old eleven
+rules. The same witnesses give maximal languages when either
+one-sided continuation is available at a trigger. The forward
+test needs only 30 restrictions with at most six further digits.
+[Mixed windows](../research/2026-12-29-conditional-heights/windows.md)
+are certified individually for symmetric radii 0 to 12.
+These comparisons allow more paths than deleting both cores
+outright. They do not establish the central covering step.
