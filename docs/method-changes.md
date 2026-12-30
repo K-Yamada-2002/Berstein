@@ -2478,3 +2478,19 @@ gives an ordinary interior interval containing all three thresholds.
 The [circle comparison](../research/2026-12-29-alternation/chain.md)
 determines the selected components and reduces the target conjecture
 to strict growth of the one-arm sets, still unproved.
+
+### 30 December 2026 · Variation at the ends of a constant interval
+
+The proposed [left endpoint law](../research/2026-12-29-endpoint-laws/profiles.md)
+uses the actual finite graph carrying equilibrium on a flat part.
+Select one site in a cluster of near-maxima before counting.
+Ties give angular restrictions on the product of the two magnified
+arm measures. This yields a leading coefficient, with an
+[$L^p$ derivative version](../research/2026-12-29-endpoint-laws/densities.md).
+For [two distinct quadratic fields](../research/2026-12-29-endpoint-laws/frequencies.md)
+averaging one log scale forces variation in the other. On five
+gaps above the target a [single insertion into a closed path](../research/2026-12-29-endpoint-laws/four.md)
+gives the corresponding right law. The
+[extra finite checks](../research/2026-12-29-endpoint-laws/experiments.md)
+include a degree-four example. The analysis is a necessary condition
+on plateaus and leaves their exclusion inside the target open.
