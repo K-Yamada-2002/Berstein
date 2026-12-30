@@ -2796,3 +2796,24 @@ double classes. For the smaller cp35 and nine graphs the
 and [Hausdorff dimension bound for exceptions](../research/2026-12-30-two-lattices/exceptional.md)
 still leave transfer open. This does not prescribe a cut of
 height 4.1 or add an interval.
+
+### 30 December 2026 · Crossed sides for two lattices
+
+The [quadrilateral construction](../research/2026-12-30-quadrilaterals/cells.md)
+pairs the triangles of the two-color minimum-form decomposition.
+Both diagonals are unimodular in their own colors. This gives an
+[exact reduction of the two heights](../research/2026-12-30-quadrilaterals/height.md)
+to the sites of crossed sides for generic lattices, with no bounded
+depth assumption. The side determinant test by itself is insufficient.
+For example [integer rectangle checks](../research/2026-12-30-quadrilaterals/obstructions.md)
+give a prescribed side with determinant .51 requiring more than
+4.6561 and another with determinant .715 requiring more than 4.1828.
+
+For four digits, [two products of shifted continued fractions](../research/2026-12-30-quadrilaterals/crossing.md)
+yield a sharp lower determinant cutoff $0.3915139291512297\ldots$
+for guaranteed passage up to determinant $2/\sqrt3$. The proof uses
+integral bounds and a separate quadratic-field replay of 246 boxes,
+then monotone logarithmic splitting. This result prescribes the side
+but allows heights up to $4\sqrt2$. Selection of a path satisfying
+the 4.1 bounds remains open. The separate [shared planes experiment](../research/2026-12-30-glue/README.md)
+with `131` excluded concerns discovery only.
