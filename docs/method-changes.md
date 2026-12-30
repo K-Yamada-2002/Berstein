@@ -2036,3 +2036,31 @@ version remains separate until it is independently replayed.
   2,954 strict guards. GCC UBSAN one-ban replay complete, shell
   duplicate complete; redundant fine replay stopped on discovering
   earlier exact main results. [Additional receipts](../research/2026-12-28-mesh/independent-2026-12-30/README.md).
+
+- **Change:** use moving ceiling and one-parity height slack to
+  permit increasing departures into all-2 tails, alternatively
+  classify the remaining 334 colored periodic cycles. Combine
+  compactness in exact graph gap caps with the principal component
+  criterion. Reflection and exact norm signs further restrict
+  possible rational left gap endpoints under low-tail hypotheses.
+  **Scope:** in J, t∈S iff a Lagrange expansion has density-one 2s iff
+  an expansion has arbitrarily long blocks with one parity below
+  t−10^-4. Hence a dense family of those expansions suffices for
+  Berstein, not yet constructed. Six necessary gap windows for
+  rational left endpoints under the specified two-low-end condition.
+  334-cycle table regenerated exactly and 8,704 locations checked
+  by distinct radical arithmetic.
+  [Proof and replay](../theory/verified/2026-12-30-reflection/README.md).
+
+- **Change:** freeze the primitive maximum-dimension graph at the
+  left end of a dimension plateau; normalize extremal tail measures
+  by their periodic projective fixed points and count nonoverlapping
+  winning visits. Exponential periodic normalization converts the
+  rare-event mass into a pressure loss with a power remainder.
+  **Scope:** for nonintegral t>4 at such a left endpoint,
+  d(t)-d(t-r)=r^(2d(t))(F(log(1/r))+O(r^ξ)) with positive continuous
+  finite-phase F. Derivative profile in L^p for some p>1.
+  Degree two gives a periodic phase coefficient, degree four has
+  no nonzero period. Left law only, not a general right-end law,
+  not proof any particular gap occurs.
+  [Independent analytical reconstruction](../theory/verified/2026-12-30-plateau-left-law/README.md).
