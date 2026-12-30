@@ -2092,3 +2092,15 @@ version remains separate until it is independently replayed.
   cannot supply a universal low-height guard; a restricted
   returning family must be independently certified.
   [Explicit prefix obstruction](../research/2026-12-30-interiors/README.md#lower-frontier-guard-and-two-elementary-corollaries).
+
+- **Change:** derive a short-word exclusion from an exact first-occurrence
+  minimum instead of choosing the ban heuristically. For `3132` and its
+  reversal, a local ceiling forces the palindrome `23133132`; extremal
+  arms are selected by a finite live-state graph and alternating order.
+  **Scope:** first occurrence threshold
+  T1 = 4.126042578828857280515...; exact restricted minima for maximal
+  chains at spacing 23, with explicit periodic forcing below T3.
+  Closure gives equivalent interval questions with the short bans through
+  T1 (and a long chain ban through T3). These are not unrestricted
+  spectral gaps or new interval inclusions.
+  [Source and independent check](../research/2026-12-30-3132/independent-2026-12-30/README.md).
