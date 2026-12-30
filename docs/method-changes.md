@@ -2698,3 +2698,18 @@ Spacing two bits gives a [uniform estimate](../research/2026-12-30-overhang/fine
 for futures allowed to switch to Hazel after $N$ consecutive twos.
 The estimate loses uniform positivity as $N$ increases at fixed
 return length. The low background transfer condition remains open.
+
+### 30 December 2026 · Test finite extensions with the mark fixed
+
+The [two-arm test at 4.1](../research/2026-12-30-local-tests/eight.md)
+needs exactly eight more digits per side for continuant ratios up to
+two, and nine for ratios up to four. It combines the reviewed equality
+graph with a bound on what one stream can still owe when the other
+runs out. The [two derivative windows](../research/2026-12-30-local-tests/windows.md)
+give simultaneous control over positions and scales at typical marked
+heights. Using just two necessary exclusions for an outer set produces
+[arbitrarily long false tests](../research/2026-12-30-local-tests/failure.md)
+inside every marked neighborhood at almost every point of
+$M\cap[4.1,4.128]$. These prescribed pairs of prefixes miss the
+target even though genuine maxima bracket it after long extensions.
+No interval inclusion follows.
