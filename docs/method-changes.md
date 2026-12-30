@@ -2585,3 +2585,20 @@ inside that radius for each actual tail set. A
 [small rational check](../research/2026-12-30-chambers/rational.py)
 also separates the two radii. The accumulation exhibited is away
 from the identity and does not decide (H).
+
+### 30 December 2026 · A four-word test and singly represented values
+
+Use [two distinct extremal cycles](../research/2026-12-30-unique/selection.md)
+to pass from a singly represented gap endpoint to a pair of
+cylinders with comparable derivatives. A
+[synchronized word graph](../research/2026-12-30-unique/dimension.md)
+then gives lower bounds on dimension for singly represented
+boundary values of general regular projections, including controlled
+gaps at every scale. [Slicing](../research/2026-12-30-unique/boundary.md)
+gives local dimension greater than 2.256 or 2.255 in the
+projective chart, for cp35 or nine respectively. In that chart
+one can [test (H) by four words](../research/2026-12-30-unique/four.md)
+and recover the [displacement radius](../research/2026-12-30-unique/infimum.md)
+as a non-attained infimum of distances to maps with one specified
+contact. The new rational upper bound is .147459245 in both
+cases. Positivity of the radius remains open.
