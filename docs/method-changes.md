@@ -2630,3 +2630,17 @@ occurs densely on the intersection boundary. The same sign test
 gives irrationality of the complementary interval endpoints for
 the unweighted sums and differences and ranges of rational slopes.
 It does not exclude accumulation of gaps at rational values.
+
+### 30 December 2026 · Low heights on a single parity
+
+[Direct endings](../research/2026-12-30-reflection/padded.md)
+on 331 rows of the earlier parity table, with a separate
+radical check, give a [uniform recurrence criterion](../research/2026-12-30-reflection/frequency.md)
+for values outside the support of dimension variation. On that
+support an expansion can have digit 2 of density one. Off it
+every sufficiently long late block sees both parities within
+$10^{-4}$ of the limsup from below. [Reflection of maximal tails](../research/2026-12-30-reflection/signs.md)
+determines conjugate signs for matching periodic orbits.
+The [six-window restriction](../research/2026-12-30-reflection/rational.md)
+at rational left endpoints of either spectrum requires low
+same-parity limsups in both directions. It does not exclude all gaps.
