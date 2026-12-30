@@ -1,0 +1,20 @@
+{
+  "state": 27,
+  "digit": 3,
+  "child": 13,
+  "mapped_shape": [
+    "549755813888/1956917966889",
+    "1099511627776/3913408370417"
+  ],
+  "child_shape": [
+    "77074277749/274877906944",
+    "19308513983/68719476736"
+  ],
+  "round": 13,
+  "failed_atoms": 19442,
+  "failed_rows": 2605,
+  "donors": 2605,
+  "sample": [],
+  "present_on_round12": 0,
+  "present_on_round13": 0
+}

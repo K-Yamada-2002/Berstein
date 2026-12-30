@@ -1,0 +1,654 @@
+[
+  {
+    "round": 11,
+    "total_target_rows": 205049,
+    "rows_with_deletion": 73090,
+    "deleted_atoms": 122107,
+    "first_failed_cell": {
+      "row": 4488,
+      "left_state": 0,
+      "right_state": 5,
+      "sign": 0,
+      "ratio_bin": 298,
+      "ratio_lo": "273313582441/549755813888",
+      "ratio_hi": "549793430353/1099511627776",
+      "deleted_atoms": [
+        207
+      ]
+    },
+    "first_six_failed_rows": [
+      {
+        "row": 4488,
+        "left_state": 0,
+        "right_state": 5,
+        "sign": 0,
+        "ratio_bin": 298,
+        "ratio_lo": "273313582441/549755813888",
+        "ratio_hi": "549793430353/1099511627776",
+        "deleted_atoms": [
+          207
+        ]
+      },
+      {
+        "row": 4489,
+        "left_state": 0,
+        "right_state": 5,
+        "sign": 0,
+        "ratio_bin": 299,
+        "ratio_lo": "549793430353/1099511627776",
+        "ratio_hi": "552978035997/1099511627776",
+        "deleted_atoms": [
+          207
+        ]
+      },
+      {
+        "row": 4490,
+        "left_state": 0,
+        "right_state": 5,
+        "sign": 0,
+        "ratio_bin": 300,
+        "ratio_lo": "552978035997/1099511627776",
+        "ratio_hi": "34761318003/68719476736",
+        "deleted_atoms": [
+          207
+        ]
+      },
+      {
+        "row": 4491,
+        "left_state": 0,
+        "right_state": 5,
+        "sign": 0,
+        "ratio_bin": 301,
+        "ratio_lo": "34761318003/68719476736",
+        "ratio_hi": "279701346677/549755813888",
+        "deleted_atoms": [
+          207
+        ]
+      },
+      {
+        "row": 4496,
+        "left_state": 0,
+        "right_state": 5,
+        "sign": 0,
+        "ratio_bin": 306,
+        "ratio_lo": "286238402915/549755813888",
+        "ratio_hi": "575792801923/1099511627776",
+        "deleted_atoms": [
+          192
+        ]
+      },
+      {
+        "row": 4508,
+        "left_state": 0,
+        "right_state": 5,
+        "sign": 0,
+        "ratio_bin": 318,
+        "ratio_lo": "613561250307/1099511627776",
+        "ratio_hi": "617115222605/1099511627776",
+        "deleted_atoms": [
+          192
+        ]
+      }
+    ],
+    "top_pair_deletions": [
+      {
+        "left_state": 49,
+        "right_state": 26,
+        "sign": 0,
+        "deleted_atoms": 1216
+      },
+      {
+        "left_state": 53,
+        "right_state": 26,
+        "sign": 0,
+        "deleted_atoms": 1187
+      },
+      {
+        "left_state": 53,
+        "right_state": 27,
+        "sign": 1,
+        "deleted_atoms": 1186
+      },
+      {
+        "left_state": 49,
+        "right_state": 27,
+        "sign": 1,
+        "deleted_atoms": 1060
+      },
+      {
+        "left_state": 51,
+        "right_state": 27,
+        "sign": 1,
+        "deleted_atoms": 742
+      },
+      {
+        "left_state": 50,
+        "right_state": 27,
+        "sign": 1,
+        "deleted_atoms": 662
+      },
+      {
+        "left_state": 25,
+        "right_state": 28,
+        "sign": 0,
+        "deleted_atoms": 661
+      },
+      {
+        "left_state": 48,
+        "right_state": 27,
+        "sign": 1,
+        "deleted_atoms": 660
+      },
+      {
+        "left_state": 51,
+        "right_state": 26,
+        "sign": 0,
+        "deleted_atoms": 651
+      },
+      {
+        "left_state": 25,
+        "right_state": 25,
+        "sign": 0,
+        "deleted_atoms": 548
+      },
+      {
+        "left_state": 0,
+        "right_state": 27,
+        "sign": 0,
+        "deleted_atoms": 539
+      },
+      {
+        "left_state": 25,
+        "right_state": 30,
+        "sign": 1,
+        "deleted_atoms": 536
+      }
+    ],
+    "max_atom_deletions": [
+      [
+        206,
+        4120
+      ],
+      [
+        2,
+        3601
+      ],
+      [
+        3,
+        3379
+      ],
+      [
+        207,
+        3098
+      ],
+      [
+        1,
+        3082
+      ],
+      [
+        0,
+        2642
+      ],
+      [
+        4,
+        1882
+      ],
+      [
+        205,
+        1488
+      ],
+      [
+        7,
+        1487
+      ],
+      [
+        5,
+        1458
+      ],
+      [
+        9,
+        1443
+      ],
+      [
+        197,
+        1421
+      ]
+    ],
+    "occupied_pairs": 2308
+  },
+  {
+    "round": 12,
+    "total_target_rows": 259965,
+    "rows_with_deletion": 95021,
+    "deleted_atoms": 158214,
+    "first_failed_cell": {
+      "row": 4492,
+      "left_state": 0,
+      "right_state": 5,
+      "sign": 0,
+      "ratio_bin": 302,
+      "ratio_lo": "279701346677/549755813888",
+      "ratio_hi": "281321479691/549755813888",
+      "deleted_atoms": [
+        207
+      ]
+    },
+    "first_six_failed_rows": [
+      {
+        "row": 4492,
+        "left_state": 0,
+        "right_state": 5,
+        "sign": 0,
+        "ratio_bin": 302,
+        "ratio_lo": "279701346677/549755813888",
+        "ratio_hi": "281321479691/549755813888",
+        "deleted_atoms": [
+          207
+        ]
+      },
+      {
+        "row": 4493,
+        "left_state": 0,
+        "right_state": 5,
+        "sign": 0,
+        "ratio_bin": 303,
+        "ratio_lo": "281321479691/549755813888",
+        "ratio_hi": "282950997111/549755813888",
+        "deleted_atoms": [
+          207
+        ]
+      },
+      {
+        "row": 4495,
+        "left_state": 0,
+        "right_state": 5,
+        "sign": 0,
+        "ratio_bin": 305,
+        "ratio_lo": "569179906589/1099511627776",
+        "ratio_hi": "286238402915/549755813888",
+        "deleted_atoms": [
+          192
+        ]
+      },
+      {
+        "row": 4497,
+        "left_state": 0,
+        "right_state": 5,
+        "sign": 0,
+        "ratio_bin": 307,
+        "ratio_lo": "575792801923/1099511627776",
+        "ratio_hi": "579128005485/1099511627776",
+        "deleted_atoms": [
+          192
+        ]
+      },
+      {
+        "row": 4498,
+        "left_state": 0,
+        "right_state": 5,
+        "sign": 0,
+        "ratio_bin": 308,
+        "ratio_lo": "579128005485/1099511627776",
+        "ratio_hi": "582482527771/1099511627776",
+        "deleted_atoms": [
+          192
+        ]
+      },
+      {
+        "row": 4499,
+        "left_state": 0,
+        "right_state": 5,
+        "sign": 0,
+        "ratio_bin": 309,
+        "ratio_lo": "582482527771/1099511627776",
+        "ratio_hi": "146464120171/274877906944",
+        "deleted_atoms": [
+          191,
+          192
+        ]
+      }
+    ],
+    "top_pair_deletions": [
+      {
+        "left_state": 53,
+        "right_state": 27,
+        "sign": 1,
+        "deleted_atoms": 1660
+      },
+      {
+        "left_state": 49,
+        "right_state": 27,
+        "sign": 1,
+        "deleted_atoms": 1412
+      },
+      {
+        "left_state": 50,
+        "right_state": 27,
+        "sign": 0,
+        "deleted_atoms": 1196
+      },
+      {
+        "left_state": 49,
+        "right_state": 26,
+        "sign": 0,
+        "deleted_atoms": 1004
+      },
+      {
+        "left_state": 51,
+        "right_state": 27,
+        "sign": 1,
+        "deleted_atoms": 915
+      },
+      {
+        "left_state": 8,
+        "right_state": 27,
+        "sign": 0,
+        "deleted_atoms": 857
+      },
+      {
+        "left_state": 30,
+        "right_state": 27,
+        "sign": 1,
+        "deleted_atoms": 764
+      },
+      {
+        "left_state": 53,
+        "right_state": 26,
+        "sign": 0,
+        "deleted_atoms": 761
+      },
+      {
+        "left_state": 25,
+        "right_state": 49,
+        "sign": 1,
+        "deleted_atoms": 724
+      },
+      {
+        "left_state": 51,
+        "right_state": 26,
+        "sign": 0,
+        "deleted_atoms": 709
+      },
+      {
+        "left_state": 50,
+        "right_state": 27,
+        "sign": 1,
+        "deleted_atoms": 706
+      },
+      {
+        "left_state": 48,
+        "right_state": 26,
+        "sign": 0,
+        "deleted_atoms": 659
+      }
+    ],
+    "max_atom_deletions": [
+      [
+        206,
+        5035
+      ],
+      [
+        207,
+        4707
+      ],
+      [
+        2,
+        4493
+      ],
+      [
+        1,
+        4366
+      ],
+      [
+        3,
+        4125
+      ],
+      [
+        0,
+        3716
+      ],
+      [
+        4,
+        2374
+      ],
+      [
+        197,
+        1896
+      ],
+      [
+        196,
+        1879
+      ],
+      [
+        205,
+        1832
+      ],
+      [
+        194,
+        1802
+      ],
+      [
+        6,
+        1773
+      ]
+    ],
+    "occupied_pairs": 2664
+  },
+  {
+    "round": 13,
+    "total_target_rows": 314899,
+    "rows_with_deletion": 116177,
+    "deleted_atoms": 194570,
+    "first_failed_cell": {
+      "row": 3108,
+      "left_state": 0,
+      "right_state": 3,
+      "sign": 1,
+      "ratio_bin": 175,
+      "ratio_lo": "268637058119/1099511627776",
+      "ratio_hi": "270193102707/1099511627776",
+      "deleted_atoms": [
+        199
+      ]
+    },
+    "first_six_failed_rows": [
+      {
+        "row": 3108,
+        "left_state": 0,
+        "right_state": 3,
+        "sign": 1,
+        "ratio_bin": 175,
+        "ratio_lo": "268637058119/1099511627776",
+        "ratio_hi": "270193102707/1099511627776",
+        "deleted_atoms": [
+          199
+        ]
+      },
+      {
+        "row": 3252,
+        "left_state": 0,
+        "right_state": 3,
+        "sign": 1,
+        "ratio_bin": 319,
+        "ratio_lo": "617115222605/1099511627776",
+        "ratio_hi": "38793111301/68719476736",
+        "deleted_atoms": [
+          197
+        ]
+      },
+      {
+        "row": 3253,
+        "left_state": 0,
+        "right_state": 3,
+        "sign": 1,
+        "ratio_bin": 320,
+        "ratio_lo": "38793111301/68719476736",
+        "ratio_hi": "624285044183/1099511627776",
+        "deleted_atoms": [
+          197
+        ]
+      },
+      {
+        "row": 3646,
+        "left_state": 0,
+        "right_state": 4,
+        "sign": 0,
+        "ratio_bin": 294,
+        "ratio_lo": "133535850353/274877906944",
+        "ratio_hi": "33577334771/68719476736",
+        "deleted_atoms": [
+          207
+        ]
+      },
+      {
+        "row": 3647,
+        "left_state": 0,
+        "right_state": 4,
+        "sign": 0,
+        "ratio_bin": 295,
+        "ratio_lo": "33577334771/68719476736",
+        "ratio_hi": "67543654073/137438953472",
+        "deleted_atoms": [
+          207
+        ]
+      },
+      {
+        "row": 3653,
+        "left_state": 0,
+        "right_state": 4,
+        "sign": 0,
+        "ratio_bin": 301,
+        "ratio_lo": "34761318003/68719476736",
+        "ratio_hi": "279701346677/549755813888",
+        "deleted_atoms": [
+          207
+        ]
+      }
+    ],
+    "top_pair_deletions": [
+      {
+        "left_state": 8,
+        "right_state": 27,
+        "sign": 0,
+        "deleted_atoms": 1892
+      },
+      {
+        "left_state": 48,
+        "right_state": 27,
+        "sign": 1,
+        "deleted_atoms": 1864
+      },
+      {
+        "left_state": 53,
+        "right_state": 26,
+        "sign": 0,
+        "deleted_atoms": 1731
+      },
+      {
+        "left_state": 25,
+        "right_state": 27,
+        "sign": 0,
+        "deleted_atoms": 1554
+      },
+      {
+        "left_state": 53,
+        "right_state": 27,
+        "sign": 1,
+        "deleted_atoms": 1468
+      },
+      {
+        "left_state": 49,
+        "right_state": 26,
+        "sign": 0,
+        "deleted_atoms": 1331
+      },
+      {
+        "left_state": 50,
+        "right_state": 26,
+        "sign": 1,
+        "deleted_atoms": 1101
+      },
+      {
+        "left_state": 50,
+        "right_state": 27,
+        "sign": 0,
+        "deleted_atoms": 1025
+      },
+      {
+        "left_state": 49,
+        "right_state": 27,
+        "sign": 1,
+        "deleted_atoms": 1015
+      },
+      {
+        "left_state": 7,
+        "right_state": 27,
+        "sign": 1,
+        "deleted_atoms": 917
+      },
+      {
+        "left_state": 51,
+        "right_state": 26,
+        "sign": 0,
+        "deleted_atoms": 882
+      },
+      {
+        "left_state": 30,
+        "right_state": 26,
+        "sign": 0,
+        "deleted_atoms": 823
+      }
+    ],
+    "max_atom_deletions": [
+      [
+        207,
+        6756
+      ],
+      [
+        1,
+        5570
+      ],
+      [
+        206,
+        5549
+      ],
+      [
+        2,
+        4965
+      ],
+      [
+        0,
+        4713
+      ],
+      [
+        3,
+        4624
+      ],
+      [
+        4,
+        2815
+      ],
+      [
+        196,
+        2464
+      ],
+      [
+        197,
+        2418
+      ],
+      [
+        194,
+        2384
+      ],
+      [
+        198,
+        2244
+      ],
+      [
+        9,
+        2232
+      ]
+    ],
+    "occupied_pairs": 2990
+  }
+]

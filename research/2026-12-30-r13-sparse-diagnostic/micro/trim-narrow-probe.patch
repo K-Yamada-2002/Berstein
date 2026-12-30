@@ -1,0 +1,20 @@
+--- lowerA/trim-tiered.cpp
++++ trim-narrow-probe.cpp
+@@ -827,7 +827,7 @@
+  while(getline(f,line)){
+    istringstream in(line);int r,n;check(bool(in>>r>>n)&&prevrow<r&&r<int(table.size())&&n>0&&n<=D,"target row or order");
+    prevrow=r;Row v;int prev=-1,run=0;for(int c=0;c<n;c++){
+-     int z;check(bool(in>>z)&&prev<z&&z<D&&any_of(table[r].begin(),table[r].end(),[&](auto b){return b.a<=z&&z<b.b;}),"target atom missing or unordered");
++     int z;check(bool(in>>z)&&prev<z&&z<D&&(getenv("PROBE_MISSING")||any_of(table[r].begin(),table[r].end(),[&](auto b){return b.a<=z&&z<b.b;})),"target atom missing or unordered");
+      if(c&&prev+1!=z){v.push_back({run,prev+1});run=z;}else if(!c)run=z;prev=z;
+    }v.push_back({run,prev+1});check((in>>ws).eof(),"target trailing");tasks.push_back(r);demands.push_back(move(v));selected_atoms+=n;
+  }check(f.eof(),"target EOF");cerr<<"SELECTIVE selected "<<tasks.size()<<" atoms "<<selected_atoms<<endl;
+@@ -861,7 +861,7 @@
+  #pragma omp parallel for schedule(dynamic,16)
+  for(long ix=0;ix<long(tasks.size());ix++){
+   if(elapsed()>=maxsec)continue;int r=tasks[ix],g=r/W,k=r%W-W,ii=g/2/N,jj=g/2%N; // ratio/orientation decoded as in fixed verifier
+-  auto proof=[&](const Row&t){Query q{ii,jj,g%2,{{0,S},{0,S},{k*T,(k+1)*T}},0,0,{}};for(auto [a,b]:t)q.need.push_back({a*Q,b*Q});failure_need.clear();size_t save=used_rows.size();bool good=q.proof(0);if(!good)used_rows.resize(save);return good;};
++  auto proof=[&](const Row&t){int yl=getenv("PROBE_Y_LO")?stoi(getenv("PROBE_Y_LO")):0, yh=getenv("PROBE_Y_HI")?stoi(getenv("PROBE_Y_HI")):S; check(0<=yl&&yl<yh&&yh<=S,"probe y range"); Query q{ii,jj,g%2,{{0,S},{yl,yh},{k*T,(k+1)*T}},0,0,{}};for(auto [a,b]:t)q.need.push_back({a*Q,b*Q});failure_need.clear();size_t save=used_rows.size();bool good=q.proof(0);if(!good)used_rows.resize(save);return good;};
+   used_rows.clear();Row v=demands[ix];long n=0;for(auto[a,b]:v)n+=b-a;
+   vector<unsigned char> live(D),orig(D);for(auto[a,b]:v)for(int z=a;z<b;z++)live[z]=orig[z]=1;
+   auto runs=[&](){Row rr;for(int a=0;a<D;){if(!live[a]){a++;continue;}int b=a+1;while(b<D&&live[b])b++;rr.push_back({a,b});a=b;}return rr;};
