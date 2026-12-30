@@ -2618,3 +2618,15 @@ of two fixed quadratic fields. It also gives [local dimension
 estimates](../research/2026-12-30-centers/multiplicity.md)
 at exactly one, two or three contacts. These criteria still
 require controlling arbitrarily small scales to decide (H).
+
+### 30 December 2026 · Conjugation and the fields of vertices
+
+[Seven-symbol suffix induction](../research/2026-12-30-rational-faces/corners.md)
+reduces opposite endpoint pairs outside the field of a trace-two
+map to 32 lines, disjoint in the open chart. For the all-twos
+states of cp35 and nine the [vertex fields](../research/2026-12-30-rational-faces/vertices.md)
+are exactly the two endpoint fields and their compositum. Each
+occurs densely on the intersection boundary. The same sign test
+gives irrationality of the complementary interval endpoints for
+the unweighted sums and differences and ranges of rational slopes.
+It does not exclude accumulation of gaps at rational values.
