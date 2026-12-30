@@ -1,0 +1,151 @@
+{
+  "C21": {
+    "trace_form": [
+      0,
+      1,
+      -1,
+      0
+    ],
+    "conjugator_det_form": [
+      7479,
+      24203,
+      19581
+    ],
+    "synchronous": [
+      {
+        "padding": 0,
+        "conjugator": [
+          -89,
+          -34,
+          -13,
+          -89
+        ],
+        "cross_det": 7479
+      },
+      {
+        "padding": 1,
+        "conjugator": [
+          144,
+          55,
+          21,
+          144
+        ],
+        "cross_det": -19581
+      },
+      {
+        "padding": 2,
+        "conjugator": [
+          -233,
+          -89,
+          -34,
+          -233
+        ],
+        "cross_det": 51263
+      },
+      {
+        "padding": 5,
+        "conjugator": [
+          987,
+          377,
+          144,
+          987
+        ],
+        "cross_det": -919881
+      },
+      {
+        "padding": 10,
+        "conjugator": [
+          -10946,
+          -4181,
+          -1597,
+          -10946
+        ],
+        "cross_det": 113137859
+      }
+    ],
+    "asynchronous": [
+      165891,
+      165890,
+      1
+    ],
+    "multiplier_ratio_scale_22": [
+      "10000120562181459777899",
+      "10000120562181459777900"
+    ]
+  },
+  "C12": {
+    "trace_form": [
+      0,
+      1,
+      -1,
+      0
+    ],
+    "conjugator_det_form": [
+      -1,
+      -1,
+      1
+    ],
+    "synchronous": [
+      {
+        "padding": 0,
+        "conjugator": [
+          21,
+          34,
+          55,
+          89
+        ],
+        "cross_det": -1
+      },
+      {
+        "padding": 1,
+        "conjugator": [
+          -34,
+          -55,
+          -89,
+          -144
+        ],
+        "cross_det": -1
+      },
+      {
+        "padding": 2,
+        "conjugator": [
+          55,
+          89,
+          144,
+          233
+        ],
+        "cross_det": -1
+      },
+      {
+        "padding": 5,
+        "conjugator": [
+          -233,
+          -377,
+          -610,
+          -987
+        ],
+        "cross_det": -1
+      },
+      {
+        "padding": 10,
+        "conjugator": [
+          2584,
+          4181,
+          6765,
+          10946
+        ],
+        "cross_det": -1
+      }
+    ],
+    "asynchronous": [
+      82946,
+      82945,
+      1
+    ],
+    "multiplier_ratio_scale_22": [
+      "10000241125089729726542",
+      "10000241125089729726543"
+    ]
+  },
+  "ternary_total_length_factor": "319024/342225"
+}
