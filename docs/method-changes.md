@@ -2683,3 +2683,18 @@ The first nonperiodic minimum for two linked cores is achieved
 with three cores, about $1.6165\cdot10^{-19}$ above the periodic
 minimum. This gives a word deletion for the closed lower
 subinterval problem, without deciding its inclusion.
+
+### 30 December 2026 · Separate long survival from an actual intersection
+
+Three pairs of [return words](../research/2026-12-30-overhang/charts.md)
+have equal derivatives at an isolated sum of two lower endpoints.
+They give [missing levels](../research/2026-12-30-overhang/counts.md)
+with at least $\exp(cD/\log D)$ candidates after $D$ splits,
+even with further polynomial lookahead and realizable periodic
+pasts. The corresponding [exact fibers](../research/2026-12-30-overhang/mirrors.md)
+are full binary shifts. Comparing consecutive equal and different
+choices gives [sharp conditional radii](../research/2026-12-30-overhang/radius.md).
+Spacing two bits gives a [uniform estimate](../research/2026-12-30-overhang/fine.md)
+for futures allowed to switch to Hazel after $N$ consecutive twos.
+The estimate loses uniform positivity as $N$ increases at fixed
+return length. The low background transfer condition remains open.
