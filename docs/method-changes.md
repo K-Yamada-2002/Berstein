@@ -2148,3 +2148,34 @@ version remains separate until it is independently replayed.
   at 4.2326 or 4.309999 through denominator 1024 using strict dyadic
   comparisons. This excludes a complete cover only at that finite order,
   not a true gap or membership. [Bounded diagnostic](../research/2026-12-30-rational-hole-census/README.md).
+
+
+## 2026-12-30 evening: projective two-lattice contacts and prescribed crossing tests
+
+- **Change:** reduce simultaneous height for every real projective double
+  class to a bilateral contact near the identity and exact primitive
+  integer contact matrices for rational classes. Independent finite checker
+  regenerated all 90,000 rational determinant witnesses (325,421 trials),
+  and checked all cone corners. With an explicit asymmetric cone and a
+  monotone estimate the finite prefix need only extend to 20,022. The
+  three-ban directed bilateral height maximum is exactly
+  B=6√1495/53≈4.377195833. For rational projectivities the extracted
+  endpoints can be quadratic conjugates; in particular, for each integer
+  n≥1 there is a quadratic irrational with both λ(ξ),λ(nξ)≤B.
+  The improvement to E11 for nonrational and sufficiently large rational
+  determinants is conditional on the complete E11 long-past cover, not
+  merely the fixed entrance. No CP35 claim or interval inclusion.
+  [Proof and independent replays](../theory/verified/2026-12-30-two-lattices/README.md).
+
+- **Change:** represent generic two-lattice minimization by paired ideal
+  triangles, and specify the actual two-sided height constraint for crossed
+  mixed sides. The sharp lower determinant cutoff for a crossing with
+  four-digit expansions in both lattices is about 0.391513929151, within
+  the stated upper range; the independent rational product cover checks
+  246 boxes, 1,029 moves and all 4,096 elementary phase cells. A separate
+  exact rectangle checker at determinant 29/40 and both phases 47/200
+  rules out **every** crossing of that prescribed side with maximum height
+  ≤4.11 (2,135 leaves, 4,269 nodes). Six former obstruction examples also
+  independently replay. These are constraints on prescribed crossings,
+  not on all freely chosen chords, nor gaps in L or M.
+  [Proof and targeted obstruction certificates](../theory/verified/2026-12-30-quadrilaterals/README.md).
