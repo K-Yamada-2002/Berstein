@@ -17,6 +17,7 @@ are not assertions of literature priority.
 | [Height sublevels and symbolic dynamics](verified/height-sublevels.md) | Multiplicity of Perron heights, nonsofic sublevels, finite-memory sandwiches, periodic approximations, return bounds, all-path gap semidecision, endpoint fibers and finite-marker periodicity. |
 | [Local structure and interval criteria](verified/local-structure.md) | Quantitative neighborhoods, conditional stable-band transfer, finite-defect return criteria, projective interpolation, exact endpoints, uniform dimension-increment bounds, absolute continuity and derivative criteria, and derived-set obstructions. |
 | [Global scattered Markov values and perfect kernel](verified/2026-12-29-global-scattered/README.md) | Real biquadratic restrictions, finite Cantor–Bendixson rank, and through-cycle-tail obstruction for hypothetical scattered accumulation values. Does not prove M′=M″. |
+| [Local dimension and one-ended approximation](verified/2026-12-30-local-dimension/README.md) | Finite component formulas, exact Lagrange levels, local dimensions, and a conditional reduction of Berstein's conjecture. |
 
 These pages distinguish:
 

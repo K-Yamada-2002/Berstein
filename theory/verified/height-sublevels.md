@@ -189,3 +189,13 @@ four, `k=1`. The result assumes an actual gap and a non-Lagrange
 right endpoint; no example having these conditions or `k>1` is
 established here. [Independent proof reconstruction and exact sign
 audit](2026-12-29-endpoint-bridges/AUDIT.md).
+
+## Quadratic two-peak classification and irrational gap caps (2026-12-30)
+
+[Exact bounded-coefficient classification and finite-orbit argument](../../research/2026-12-30-conjugate-reviewed/README.md):
+349 words with two equal maxima in [4.1,4.32], nonzero quadratic trace,
+primitive leading coefficient at most 512 and eventually periodic arms,
+give 347 distinct heights, all two-sided accumulation points in both
+restricted spectra. A genuine irrational right gap cap outside L has
+only finitely many additional shift orbits and its sublevel is sofic.
+The actual-gap hypothesis is essential; no gap or interval is asserted.
