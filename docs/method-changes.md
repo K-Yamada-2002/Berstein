@@ -2550,3 +2550,25 @@ through the lower shift. This bounds the number of scales in a cover
 of near-maximizers and the convergence exponent of the
 denominator cutoff, including rational endpoints and odd peak
 separations.
+
+### 30 December 2026 · Relative shapes and opposite contacts
+
+A contact of the reversed tails makes the projective map exactly
+affine in two realizable past shapes. Transport of an interval on
+that relative parameter space then forces a forward contact.
+If the two incidence sets coincide near the identity, two
+transverse planes through a nearest boundary point force real
+openness. This [dual argument](../research/2026-12-30-duality/balance.md)
+reduces (H) on symmetric languages such as cp35 to a nonmeagre
+set of individual intervals. Signed systems can instead use
+two tests, reversing the graph and transposing its matrices.
+
+The [local projection criterion](../research/2026-12-30-duality/width.md)
+and [equal limit for addition and subtraction](../research/2026-12-30-duality/limit.md)
+use a single fixed projection and all sufficiently small scales.
+A separate [integer sequence](../research/2026-12-30-duality/seven.md)
+visits any neighborhood of an opposite contact of positive
+orientation with bounded gaps, using one primitive matrix of
+determinant $7^k$ per index. These are infinite criteria.
+[Finite measurements](../research/2026-12-30-duality/README.md)
+leave (H) at 4.1 open.
