@@ -2670,3 +2670,16 @@ inspection of all cuts verifies 4,464 additional closed bands.
 Every remaining interval for the local dimension identities in
 the target has length below $10^{-5}$. The tests do not certify
 membership of these bands in either spectrum.
+
+### 30 December 2026 · Pair the two ends of a 313313 palindrome
+
+For a [3132 occurrence](../research/2026-12-30-3132/proof.md),
+13 local bounds force a second 3 at distance five. Minimizing the
+larger height at the two ends gives a sharp threshold of
+$4.1260425788288572805\ldots$. At spacing 23, the best exit on
+the lower side of a periodic arm gives all finite and infinite
+[chain minima](../research/2026-12-30-3132/README.md).
+The first nonperiodic minimum for two linked cores is achieved
+with three cores, about $1.6165\cdot10^{-19}$ above the periodic
+minimum. This gives a word deletion for the closed lower
+subinterval problem, without deciding its inclusion.
