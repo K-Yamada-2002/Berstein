@@ -2510,3 +2510,20 @@ An [upper box estimate](../research/2026-12-30-interiors/boundary.md)
 uses strict cuts and intervals of comparable size at successful
 scales. Extension of that argument to 4.1 still requires a
 sufficiently low background.
+
+### 30 December 2026 · Signed digits near 4.1
+
+Use [five signed digits](../research/2026-12-30-nearest/coding.md)
+with a sign pointing towards the next digit. Every ordinary
+height up to the cap is accounted for, and signed words of bounded
+length need not define a finite type condition on ordinary digits.
+For [the exact optima through seven letters](../research/2026-12-30-nearest/README.md),
+split competing shifts by a first extra allowed word and include
+all necessary exclusions one letter longer in the upper shift.
+[Polynomial bounds on both presentations](../research/2026-12-30-nearest/optimization.md)
+agree. Each regular image has arbitrarily long minimal absent
+words, exhibited by a returning pair of sets of possible states.
+Finite regular approximations from above improve the dimensions
+within the height allowance. Applying these models to
+[interiority](../research/2026-12-30-nearest/transfer.md) still
+requires a persistent projection interval.

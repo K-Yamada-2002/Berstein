@@ -1,0 +1,91 @@
+[
+  {
+    "clauses": 3,
+    "forced": 0,
+    "n": 1,
+    "sha256": "7707ee4f229b5c515b5c2c255341f33530d5ee9611de8dc65f3e608c0f9d7b65",
+    "upper_test": "5474271611381/10000000000000",
+    "visits": {
+      "10": 1,
+      "blocked": 1,
+      "visited": 4
+    }
+  },
+  {
+    "clauses": 32,
+    "forced": 3,
+    "n": 2,
+    "sha256": "1280114c9f22392352da51b5117f90d2b9e014ac93aaf03bf4422c1b2e119de9",
+    "upper_test": "48214054831/78125000000",
+    "visits": {
+      "10": 10,
+      "earlier": 2,
+      "reject": 2,
+      "visited": 31
+    }
+  },
+  {
+    "clauses": 218,
+    "forced": 8,
+    "n": 3,
+    "sha256": "531d9a7a760d36df0825681b7422f32ef12d1410612b2548f1381d301c7f9cc3",
+    "upper_test": "6401440729561/10000000000000",
+    "visits": {
+      "10": 32,
+      "earlier": 4,
+      "reject": 7,
+      "visited": 115
+    }
+  },
+  {
+    "clauses": 363,
+    "forced": 18,
+    "n": 4,
+    "sha256": "0bce8c0cf2baa7deb88ce34c8021c924433785937ee50263ce6d58ba76c6943f",
+    "upper_test": "6478210644737/10000000000000",
+    "visits": {
+      "10": 34,
+      "earlier": 4,
+      "reject": 5,
+      "visited": 126
+    }
+  },
+  {
+    "clauses": 429,
+    "forced": 26,
+    "n": 5,
+    "sha256": "b51d2f8baa06cfb988691b3aae1332cada1d82320240ca788b68c89a9f97fece",
+    "upper_test": "1625530387319/2500000000000",
+    "visits": {
+      "10": 54,
+      "earlier": 4,
+      "reject": 13,
+      "visited": 254
+    }
+  },
+  {
+    "clauses": 447,
+    "forced": 53,
+    "n": 6,
+    "sha256": "7562a033b2867d0220b02b9e98bf56ab4a034bc89b34d43690b9da5507037a1b",
+    "upper_test": "650740418333/1000000000000",
+    "visits": {
+      "10": 86,
+      "reject": 17,
+      "visited": 333
+    }
+  },
+  {
+    "clauses": 416,
+    "forced": 87,
+    "n": 7,
+    "sha256": "a71136d16da7ef9d97f44c7ab13ff13a4731670badbc0131c9bc9b715be489f3",
+    "upper_test": "260339292553/400000000000",
+    "visits": {
+      "10": 881,
+      "earlier": 346,
+      "reject": 360,
+      "visited": 5562
+    }
+  }
+]
