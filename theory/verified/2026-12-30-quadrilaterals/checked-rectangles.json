@@ -1,0 +1,100 @@
+[
+  {
+    "file": "case-0.json",
+    "case": [
+      "1/2",
+      "49/200",
+      "4.5509"
+    ],
+    "leaves": 643,
+    "nodes": 1285,
+    "maxdepth": 37,
+    "strict_minimum_corner_margin": 1.4129638671875e-06
+  },
+  {
+    "file": "case-1.json",
+    "case": [
+      "51/100",
+      "17/60",
+      "4.6561"
+    ],
+    "leaves": 1164,
+    "nodes": 2327,
+    "maxdepth": 47,
+    "strict_minimum_corner_margin": 2.4389259224448445e-08
+  },
+  {
+    "file": "case-2.json",
+    "case": [
+      "53/100",
+      "41/120",
+      "4.6365"
+    ],
+    "leaves": 620,
+    "nodes": 1239,
+    "maxdepth": 48,
+    "strict_minimum_corner_margin": 2.2625426067778334e-06
+  },
+  {
+    "file": "case-3.json",
+    "case": [
+      "7/10",
+      "27/125",
+      "4.1917"
+    ],
+    "leaves": 1148,
+    "nodes": 2295,
+    "maxdepth": 48,
+    "strict_minimum_corner_margin": 4.287503772781079e-06
+  },
+  {
+    "file": "case-4.json",
+    "case": [
+      "5/7",
+      "9/40",
+      "4.179"
+    ],
+    "leaves": 918,
+    "nodes": 1835,
+    "maxdepth": 41,
+    "strict_minimum_corner_margin": 3.8165270907285273e-07
+  },
+  {
+    "file": "case-5.json",
+    "case": [
+      "143/200",
+      "223/1000",
+      "4.1828"
+    ],
+    "leaves": 1111,
+    "nodes": 2221,
+    "maxdepth": 43,
+    "strict_minimum_corner_margin": 4.800228335160762e-07
+  },
+  {
+    "file": "new-near-725-0.235.json",
+    "case": [
+      "29/40",
+      "0.235",
+      "0.235",
+      "4.1"
+    ],
+    "leaves": 1373,
+    "nodes": 2745,
+    "maxdepth": 46,
+    "strict_minimum_corner_margin": 0.0006015104664853652
+  },
+  {
+    "file": "new-sharp725.json",
+    "case": [
+      "29/40",
+      ".235",
+      ".235",
+      "4.11"
+    ],
+    "leaves": 2135,
+    "nodes": 4269,
+    "maxdepth": 50,
+    "strict_minimum_corner_margin": 0.00010561573170125484
+  }
+]

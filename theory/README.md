@@ -21,6 +21,8 @@ are not assertions of literature priority.
 | [First occurrence of 3132 and 23-digit palindrome chains](../research/2026-12-30-3132/README.md) | Exact restricted minima, uniqueness, periodic forcing and word-removal reductions for the low part of Berstein’s interval. These are not gaps in the unrestricted spectra. |
 | [Two-word projective fibers](verified/2026-12-30-projective-mirrors/README.md) | Explicit positive-dimensional equality fibers at realizable pasts, a nonsquare determinant obstruction to finite marked prefixes, and an unconditional extremely small upper bound on interval radius. No low interval is proved. |
 | [Rational-hole covers: forced extensions at denominator peaks](verified/2026-12-30-rational-hole-peaks/README.md) | Exact necessary continued-fraction restrictions for an irredundant exclusion cover, including 33/321 and 322 exclusions. No actual new spectral gap. |
+| [Simultaneous heights for two lattices](verified/2026-12-30-two-lattices/README.md) | Uniform bound 6√1495/53 in every projective double class; quadratic conjugate pairs in rational classes, and a conditional improvement of the simultaneous upper height. |
+| [Two-lattice quadrilaterals and prescribed crossings](verified/2026-12-30-quadrilaterals/README.md) | Generic crossed-side reduction, sharp four-digit cutoff, and exact prescribed-side height obstructions. These do not determine the best freely chosen chord. |
 
 These pages distinguish:
 
