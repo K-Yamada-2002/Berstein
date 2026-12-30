@@ -2494,3 +2494,19 @@ gives the corresponding right law. The
 [extra finite checks](../research/2026-12-29-endpoint-laws/experiments.md)
 include a degree-four example. The analysis is a necessary condition
 on plateaus and leaves their exclusion inside the target open.
+
+### 30 December 2026 · Interior components near Hall's ray
+
+[The two projection radii](../research/2026-12-30-interiors/projection.md)
+use a known strictly recurrent table with both inputs based at
+$[0;\overline 2]$. The smaller radius also prescribes a side on
+one input. This [handles tied maxima](../research/2026-12-30-interiors/density.md)
+of finite words padded with 2s above 4.4. With
+[four-digit exits](../research/2026-12-30-interiors/ordered.md)
+it identifies $L'$ with the closure of both interiors in the upper
+range. Thus the [known boundary dimension lower bounds give
+infinitely many ordinary interior components](../research/2026-12-30-interiors/README.md).
+An [upper box estimate](../research/2026-12-30-interiors/boundary.md)
+uses strict cuts and intervals of comparable size at successful
+scales. Extension of that argument to 4.1 still requires a
+sufficiently low background.
