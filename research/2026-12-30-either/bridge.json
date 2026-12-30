@@ -1,0 +1,28 @@
+[
+  {
+    "model": "cp35",
+    "bans": 41,
+    "length": 10,
+    "across_22": 10,
+    "survive_22": 0,
+    "survive_2": 36,
+    "bad_join": [
+      "1",
+      "2",
+      "132112"
+    ]
+  },
+  {
+    "model": "nine",
+    "bans": 9,
+    "length": 6,
+    "across_22": 0,
+    "survive_22": 0,
+    "survive_2": 2,
+    "bad_join": [
+      "1",
+      "2",
+      "1321"
+    ]
+  }
+]

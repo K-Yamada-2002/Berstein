@@ -2713,3 +2713,21 @@ inside every marked neighborhood at almost every point of
 $M\cap[4.1,4.128]$. These prescribed pairs of prefixes miss the
 target even though genuine maxima bracket it after long extensions.
 No interval inclusion follows.
+
+### 30 December 2026 · Allow contact on either side of a symmetric set
+
+* **Change.** For cp35 or nine, test near-identity contact on a
+  specified part of the forward set or, after transpose and a fixed
+  conjugation, on a part of the other set. Two intervening twos
+  suffice for the pasts in this argument.
+* **Reason.** Failure of transfer precludes an interior contact on
+  one side together with contact on the other. The two restricted
+  tests would then agree locally with the original one. Disjoint
+  cylinders rule this out. When just one side is restricted to a
+  leading 2, two inverse fractional linear maps give the same conclusion.
+* **Scope.** [Equivalence and scalar version](../research/2026-12-30-either/alternative.md).
+  [Exact finite thresholds](../research/2026-12-30-either/radius.md)
+  include an [exceptional first exponent](../research/2026-12-30-either/exception.md).
+  The finite radii all admit smaller displacements for the infinite
+  sets. Positivity of the limiting radius and interiority at 4.1
+  remain open. No change to the interval table.

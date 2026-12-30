@@ -1,0 +1,16 @@
+[
+  {
+    "model": "cp35",
+    "words": 16925,
+    "positive": 233954649,
+    "negative": 52500976,
+    "margin": 40378
+  },
+  {
+    "model": "nine",
+    "words": 16640,
+    "positive": 226187845,
+    "negative": 50701755,
+    "margin": 71953
+  }
+]
