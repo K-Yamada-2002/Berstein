@@ -1,0 +1,141 @@
+level 4 1.33816 0.229491s
+level 8 1.33816 0.739796s
+level 12 1.33816 1.46225s
+level 16 1.24069 3.29342s
+level 20 1.13665 6.38699s
+level 24 1.07844 9.58168s
+level 28 1.03234 12.3567s
+level 32 0.991294 15.0508s
+level 36 0.944847 17.2245s
+level 40 0.910009 20.9036s
+level 44 0.881608 24.1152s
+level 48 0.851143 27.8642s
+level 52 0.807846 31.6098s
+level 56 0.761124 35.6674s
+level 60 0.697429 41.9603s
+level 64 0.628806 49.8848s
+level 68 0.567528 59.7848s
+level 72 0.511451 69.6819s
+level 76 0.452276 87.1223s
+level 80 0.396893 105.973s
+level 84 0.34062 123.723s
+level 88 0.281099 143.723s
+level 92 0.22202 164.474s
+level 96 0.16106 184.109s
+level 100 0.110185 206.754s
+level 104 0.0699732 225.695s
+part 0 n 3 advance 327685 time 231.96s
+part 0 n 4 advance 347361 time 236.858s
+part 0 n 5 advance 340425 time 243.053s
+part 0 n 6 advance 343742 time 248.751s
+part 0 n 7 advance 342574 time 253.924s
+part 0 n 8 advance 343162 time 258.271s
+part 0 n 9 advance 343151 time 266.712s
+part 0 n 10 advance 343254 time 272.552s
+part 0 n 11 advance 343139 time 278.55s
+part 0 n 12 advance 342985 time 284.025s
+part 0 n 13 advance 343174 time 288.734s
+part 0 n 14 advance 343060 time 292.571s
+part 0 n 15 advance 343010 time 296.492s
+part 0 n 16 advance 342987 time 301.018s
+part 0 n 17 advance 343004 time 304.664s
+part 0 n 18 advance 343021 time 310.231s
+part 0 n 19 advance 343017 time 316.206s
+part 0 n 20 advance 343012 time 320.11s
+part 0 n 21 advance 343023 time 324.665s
+part 0 n 22 advance 343023 time 330.117s
+part 0 n 23 advance 343019 time 333.183s
+part 0 n 24 advance 343020 time 336.063s
+part 0 n 25 advance 343020 time 340.67s
+part 0 n 26 advance 343021 time 345.432s
+part 0 n 27 advance 343021 time 349.141s
+part 0 n 28 advance 343021 time 354.553s
+part 0 n 29 advance 343021 time 359.561s
+part 0 n 30 advance 343021 time 365.843s
+part 0 n 31 advance 343022 time 373.634s
+part 0 n 32 advance 343021 time 379.559s
+part 0 n 33 advance 343021 time 384.386s
+part 0 n 34 advance 343021 time 387.758s
+part 0 n 35 advance 343021 time 393.3s
+part 0 n 36 advance 343021 time 398.276s
+part 0 n 37 advance 343020 time 403.719s
+part 0 n 38 advance 343021 time 407.943s
+part 1 n 2 advance 361514 time 413.347s
+part 1 n 3 advance 318732 time 418.585s
+part 1 n 4 advance 334773 time 424.684s
+part 1 n 5 advance 328511 time 429.095s
+part 1 n 6 advance 331300 time 433.108s
+part 1 n 7 advance 330819 time 438.271s
+part 1 n 8 advance 331095 time 445.947s
+part 1 n 9 advance 331239 time 455.977s
+part 1 n 10 advance 331096 time 462.527s
+part 1 n 11 advance 331346 time 466.016s
+part 1 n 12 advance 331290 time 473.11s
+part 1 n 13 advance 331285 time 478.638s
+part 1 n 14 advance 331281 time 485.279s
+part 1 n 15 advance 331304 time 492.32s
+part 1 n 16 advance 331355 time 496.068s
+part 1 n 17 advance 331342 time 499.725s
+part 1 n 18 advance 331327 time 503.099s
+part 1 n 19 advance 331340 time 507.539s
+part 1 n 20 advance 331339 time 510.852s
+part 1 n 21 advance 331335 time 516.739s
+part 1 n 22 advance 331335 time 525.024s
+part 1 n 23 advance 331334 time 531.088s
+part 1 n 24 advance 331334 time 537.063s
+part 1 n 25 advance 331334 time 542.515s
+part 1 n 26 advance 331334 time 547.474s
+part 1 n 27 advance 331334 time 551.376s
+part 1 n 28 advance 331334 time 558.079s
+part 1 n 29 advance 331334 time 564.507s
+part 1 n 30 advance 331334 time 571.829s
+part 1 n 31 advance 331334 time 579.961s
+part 1 n 32 advance 331334 time 586.72s
+part 1 n 33 advance 331334 time 593.016s
+part 1 n 34 advance 331334 time 599.12s
+part 1 n 35 advance 331334 time 603.464s
+part 1 n 36 advance 331334 time 608.996s
+part 1 n 37 advance 331334 time 615.902s
+part 1 n 38 advance 331334 time 626.102s
+part 2 n 2 advance 296887 time 632.972s
+part 2 n 3 advance 258313 time 639.565s
+part 2 n 4 advance 273046 time 646.512s
+part 2 n 5 advance 267703 time 650.834s
+part 2 n 6 advance 269863 time 655.118s
+part 2 n 7 advance 269017 time 662.265s
+part 2 n 8 advance 269771 time 669.71s
+part 2 n 9 advance 269277 time 673.352s
+part 2 n 10 advance 269365 time 678.256s
+part 2 n 11 advance 269300 time 681.766s
+part 2 n 12 advance 269158 time 684.875s
+part 2 n 13 advance 269223 time 686.805s
+part 2 n 14 advance 269312 time 689.289s
+part 2 n 15 advance 269267 time 691.432s
+part 2 n 16 advance 269353 time 695.083s
+part 2 n 17 advance 269360 time 698.096s
+part 2 n 18 advance 269352 time 702.401s
+part 2 n 19 advance 269368 time 706.649s
+part 2 n 20 advance 269357 time 712.053s
+part 2 n 21 advance 269363 time 716.313s
+part 2 n 22 advance 269362 time 721.629s
+part 2 n 23 advance 269359 time 725.979s
+part 2 n 24 advance 269360 time 730.474s
+part 2 n 25 advance 269360 time 734.536s
+part 2 n 26 advance 269360 time 737.274s
+part 2 n 27 advance 269360 time 740.151s
+part 2 n 28 advance 269360 time 743.808s
+part 2 n 29 advance 269360 time 748.278s
+part 2 n 30 advance 269360 time 754.424s
+part 2 n 31 advance 269360 time 758.693s
+part 2 n 32 advance 269360 time 764.494s
+part 2 n 33 advance 269360 time 767.997s
+part 2 n 34 advance 269360 time 771.626s
+part 2 n 35 advance 269360 time 778.353s
+part 2 n 36 advance 269360 time 783.671s
+part 2 n 37 advance 269360 time 791.987s
+part 2 n 38 advance 269360 time 798.224s
+shell full replay 110 34597219 1c4e62c8d86fdfb898794bfdae6bc5c93e97bd245cd63535cd264369bed6e43e
+
+real	17m54.000s
+user	13m13.059s
+sys	0m19.746s

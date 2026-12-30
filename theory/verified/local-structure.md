@@ -490,3 +490,16 @@ bounds do not exclude stable interval sums.
 prove equivalent forms of the cp35 hypothesis H, including a relative
 nonmeagre test and b_*>0. Two exact outer unions give
 0<=b_*<=0.000316333722856. The positive lower bound remains open.
+
+## Upper-range common interiors and accumulation (2026-12-30)
+
+[Projection and two-peak padded maxima theorem](../../research/2026-12-30-interiors/README.md)
+establishes every finite all-2-padded maximum in (4.4,5) as an
+interior point, and S=L'=closure(int L)=closure(int M),
+common interiors and M'=M'' on (b,4.528), with b the exact verified
+Window lower reach. Positive-dimensional sets within each left
+neighborhood of ν and ν_F are two-sided accumulation points of
+common interval components and true gaps; ν_F is the **left**
+Freiman-gap endpoint, not c_F. The boundary union on [b,∞) has
+upper box dimension <1. The positive dimension input is explicitly
+attributed to Erazo–Matheus–Moreira. No new endpoint or 4.1 claim.

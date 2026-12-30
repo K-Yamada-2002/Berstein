@@ -1,0 +1,12 @@
+states 21 q 16 z 128 pairs 5882
+0 remain 1638700 drop 167636 pairs 199063697 eval 653528 reusedRows 0 reusedCells 0 trees 7056 donorCells 10437504->6659994 boxes 30732 refined 16685 cpu 10.9307
+1 remain 1510484 drop 128216 pairs 268177315 eval 2285648 reusedRows 16 reusedCells 227910 trees 11129 donorCells 15711720->8988905 boxes 42331 refined 19110 cpu 29.872
+2 remain 1294574 drop 215910 pairs 298323299 eval 9420932 reusedRows 0 reusedCells 144200 trees 12614 donorCells 16393628->8709898 boxes 48004 refined 20892 cpu 49.2147
+3 remain 919512 drop 375062 pairs 307638733 eval 43933784 reusedRows 0 reusedCells 39576 trees 11259 donorCells 16046299->8887868 boxes 49279 refined 21158 cpu 79.9036
+4 remain 308756 drop 610756 pairs 307297828 eval 180862676 reusedRows 0 reusedCells 8526 trees 8896 donorCells 4944519->3170722 boxes 49198 refined 21145 cpu 130.262
+5 remain 3486 drop 305270 pairs 166792865 eval 78162510 reusedRows 15 reusedCells 184 trees 959 donorCells 86686->68289 boxes 28230 refined 15931 cpu 153.177
+6 remain 0 drop 3486 pairs 12981825 eval 8726 reusedRows 6117 reusedCells 0 trees 0 donorCells 0->0 boxes 2817 refined 1878 cpu 153.741
+
+real	3m21.856s
+user	2m32.011s
+sys	0m1.852s
