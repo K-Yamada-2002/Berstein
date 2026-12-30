@@ -1,0 +1,6 @@
+{"clauses": 3, "forced": 0, "n": 1, "sha256": "2f9c3e146d1ad484ece8a6108b2635a104de84b3bbf31cc0d1e193faf4456e69", "upper_test": "5474271611381/10000000000000", "visits": {"blocked": 1, "normalized": 1, "visited": 4}}
+{"clauses": 32, "forced": 3, "n": 2, "sha256": "9ce7034169b41eb475619ad52a192c651421aa8ab663fba2fce3371dd4c19343", "upper_test": "48214054831/78125000000", "visits": {"earlier": 2, "normalized": 10, "reject": 2, "visited": 31}}
+{"clauses": 218, "forced": 8, "n": 3, "sha256": "196b015a40c75468329ff0485814767be5c32c810e7b5ce27f0baf924cb9ea78", "upper_test": "6401440729561/10000000000000", "visits": {"earlier": 4, "normalized": 32, "reject": 7, "visited": 115}}
+{"clauses": 363, "forced": 18, "n": 4, "sha256": "be12b5bdcf1a4b703e2c6596168cbc77f50cd214ccfebd0ba2f13136233ab7c5", "upper_test": "6478210644737/10000000000000", "visits": {"earlier": 4, "normalized": 34, "reject": 5, "visited": 126}}
+{"clauses": 429, "forced": 26, "n": 5, "sha256": "db72e9a2554cc4ff62e56cda9a08986d2f29caefc84db42570475bd6c387ea9d", "upper_test": "1625530387319/2500000000000", "visits": {"earlier": 4, "normalized": 54, "reject": 13, "visited": 254}}
+{"clauses": 447, "forced": 53, "n": 6, "sha256": "4378bd6e7ee50044f4794f5ab787426f9e6cccd408b99bee8bf73fd8377437d2", "upper_test": "650740418333/1000000000000", "visits": {"normalized": 86, "reject": 17, "visited": 333}}
