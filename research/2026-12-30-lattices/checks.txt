@@ -1,0 +1,9 @@
+det 2..100, lines 7663 missing 0 largest first even length 12
+4+1/10 2221121211 277 670
+4+1/5 212111 11 30
+4+3/10 2122111121 159 430
+4+2/5 21221121 61 165
+4+1/2 212111 11 30
+vertical test A=4..100 and integer marks (1364 words) OK
+cp35 states 136 component 128 root 83 binary 29
+nine states 24 component 20 root 13 binary 5

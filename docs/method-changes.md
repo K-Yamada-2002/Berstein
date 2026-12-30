@@ -2731,3 +2731,28 @@ No interval inclusion follows.
   The finite radii all admit smaller displacements for the infinite
   sets. Positivity of the limiting radius and interiority at 4.1
   remain open. No change to the interval table.
+
+### 30 December 2026 · Count overlapping arms via covolume-one lattices
+
+* **Change.** Transport the lattice of the other arm along prefixes.
+  A forbidden continuation exists away from the integral lattice
+  by [the orbit test](../research/2026-12-30-lattices/lattice.md).
+  Near that lattice, use
+  [conditional expansion](../research/2026-12-30-lattices/drift.md)
+  at splitting prefixes to obtain an exponential
+  [bound in word weights](../research/2026-12-30-lattices/weights.md).
+* **Reason.** A single arm estimate loses the arithmetic of the
+  reflection in the marked height. The new
+  [covering bound](../research/2026-12-30-lattices/cover.md)
+  gives a uniform dimension loss on the whole target, including
+  irrational heights. [At integers](../research/2026-12-30-lattices/variation.md)
+  the one-arm exponent is sharp even for increments of arm dimension.
+* **Scope.** Proposed analytic proof and
+  [small finite checks](../research/2026-12-30-lattices/experiments.md).
+  Also estimates [description size](../research/2026-12-30-lattices/size.md)
+  and [contacts in cp35 and nine](../research/2026-12-30-lattices/contacts.md).
+  A separate [fixed range of the Assouad spectrum](../research/2026-12-30-lattices/spectrum.md)
+  follows by testing safe words between binary prefixes and tails,
+  outside a set of heights of dimension less than one. These
+  estimates do not guarantee a contact at every height. No change
+  to interval coverage.
