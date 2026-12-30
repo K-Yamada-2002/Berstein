@@ -2817,3 +2817,22 @@ then monotone logarithmic splitting. This result prescribes the side
 but allows heights up to $4\sqrt2$. Selection of a path satisfying
 the 4.1 bounds remains open. The separate [shared planes experiment](../research/2026-12-30-glue/README.md)
 with `131` excluded concerns discovery only.
+
+### 30 December 2026 · Optimal simultaneous bound for two translated arms
+
+For $V(x)=\sup_{q\ge1}1/(q\|qx\|)$ the worst translation $b$ in
+$\min_x\max(V(x),V(x-b))$ has value
+$(23547355293+4s)/5178569764$ with $s=(\sqrt5-1)/2$.
+[Two finite chains and seven rescaled bands](../research/2026-12-30-shadows/upper.md)
+apply the earlier projective recurrence after words allowed to
+contain 4. A [forced pair of prefixes and a displacement estimate](../research/2026-12-30-shadows/lower.md)
+give matching optimality, uniqueness modulo symmetry and local
+linear bounds. Separate calculation uses rational exclusions
+and interpolates the entrance polynomials from literal prefixes.
+
+[At a marked maximum](../research/2026-12-30-shadows/berstein.md)
+in $[4.48432,4.48442]$ one arm necessarily starts with `131`.
+Its vertical height exceeds even this worst simultaneous bound.
+Retaining the opposite past at the second position reduces the
+height by more than .2. These are restrictions on the choice of
+witnesses in an already covered region. No new spectral interval.
