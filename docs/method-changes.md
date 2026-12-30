@@ -1990,3 +1990,49 @@ version remains separate until it is independently replayed.
   **Scope:** conditional cp35 transfer H iff b_*>0; no positive
   lower bound, no spectral gap, and no 4.1 interior.
   [Proof and exact results](../research/2026-12-30-duality-reviewed/README.md).
+
+- **Change:** convert normalized signed tails at realizable pasts
+  back to normalized ordinary tails exactly, with R=delta+r and
+  u=z/(1-delta*z). The earlier universal ordinary thickness bound
+  therefore also rules out direct Newhouse thickness-product>1
+  for these realized signed forward tails (including subsets).
+  A seven-case matched short-language macro discovery experiment
+  with deeper histories/lengths and a finer grid gave only empty
+  masks; this empirical failure is not an obstruction to H.
+  [Analytical proof and pilot](../research/2026-12-30-short-signed-cover-pilot/README.md).
+
+- **Change:** classify greedy cylinder endpoints in the two quadratic
+  fields for cp35 and nine, track conjugate order through all longer
+  suffixes, and use it to exclude rational affine gap endpoints for
+  an explicit range of slopes. Opposed projective contacts outside
+  the coefficient field lie on only 32 pairwise disjoint lines.
+  **Scope:** independent exact automata and all 64 endpoint-pair /
+  496 line-pair comparisons; affine slice and single component
+  boundary restrictions only. No vertex-density or true spectral
+  gap assertion, and H remains unresolved.
+  [Analytical proof and exact receipts](../research/2026-12-30-rational-faces-reviewed/README.md).
+
+- **Change:** transport the three-ban strict projective cover to
+  neighborhoods of arbitrary ratios at the all-2 fixed point, even
+  with the sign of one arm displacement prescribed; resolve a tied
+  maximum by controlling the two secants. Extend the ordered-exit
+  component argument to four-digit upper-range paths and use
+  multiscale strict cuts to cover boundary points.
+  **Scope:** every finite all-2-padded maximum in (4.4,5) is an
+  interior point, even with two peaks. On (b,4.528), b the certified
+  Window lower reach, S=L'=closure(int L)=closure(int M),
+  int S=int L=int M and M'=M''. Positive-dimensional sets of
+  two-sided accumulations of common interval components and gaps
+  near the two left gap endpoints ν and ν_F; at ν_F dimension
+  at least 0.0456. Correctly distinguish ν_F from Hall's ray c_F,
+  which has a true gap immediately on its left. Boundary union on
+  [b,∞) has upper box dimension <1.
+  [Proof, external theorem and exact finite checks](../research/2026-12-30-interiors/README.md).
+
+- **Supplementary check:** the previously accepted absolute/relative
+  finite mesh is unchanged. A direct CF and rational-integer input
+  audit verifies 24,294 thresholds, 348 exceptional comparisons and
+  757 cut pairs; a 200-bit independent shell calculation checks
+  2,954 strict guards. GCC UBSAN one-ban replay complete, shell
+  duplicate complete; redundant fine replay stopped on discovering
+  earlier exact main results. [Additional receipts](../research/2026-12-28-mesh/independent-2026-12-30/README.md).

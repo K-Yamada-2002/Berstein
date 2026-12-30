@@ -1,0 +1,36 @@
+[
+  {
+    "name": "fine",
+    "input_sha256": "3f5745d796ff838089a5b00fed9f8650468192297882de660e9459936ab6773c",
+    "maps": 112,
+    "bins": 120,
+    "level_count": 113,
+    "integer_thresholds": 13907,
+    "states": 11,
+    "literal_states": 31,
+    "literal_edges": 86,
+    "entries": 20,
+    "direct_comparisons": 103,
+    "min_direct_gap": "10004750723/26381736564924",
+    "join_count": 676,
+    "guard": "139957/34155",
+    "guard_margin": "1046666666643949/455400000000022770"
+  },
+  {
+    "name": "one",
+    "input_sha256": "1efc971a0e331d4e847ead725931532f0fca27a78c89823ed6a41f12c3dcee4d",
+    "maps": 110,
+    "bins": 96,
+    "level_count": 105,
+    "integer_thresholds": 10387,
+    "states": 9,
+    "literal_states": 9,
+    "literal_edges": 26,
+    "entries": 79,
+    "direct_comparisons": 245,
+    "min_direct_gap": "21456148056948137/29604525531915721035",
+    "join_count": 81,
+    "guard": "165907/39346",
+    "guard_margin": "150819999980334541/393460000000019673000"
+  }
+]

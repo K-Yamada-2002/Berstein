@@ -1,0 +1,56 @@
+{
+  "unit": 100000,
+  "extra": "1/100000000000000000",
+  "slack_scale": 1000000000000,
+  "trial": 16,
+  "bands": [
+    {
+      "low": 452079,
+      "high": 452300,
+      "leaves": 9,
+      "excluded": 2,
+      "comparisons": 254,
+      "slack": 9995958
+    },
+    {
+      "low": 452300,
+      "high": 452310,
+      "leaves": 12,
+      "excluded": 3,
+      "comparisons": 332,
+      "slack": 247276588
+    },
+    {
+      "low": 452390,
+      "high": 452420,
+      "leaves": 12,
+      "excluded": 3,
+      "comparisons": 329,
+      "slack": 10508530
+    },
+    {
+      "low": 452510,
+      "high": 452655,
+      "leaves": 15,
+      "excluded": 5,
+      "comparisons": 276,
+      "slack": 8366272
+    },
+    {
+      "low": 452655,
+      "high": 452763,
+      "leaves": 15,
+      "excluded": 5,
+      "comparisons": 266,
+      "slack": 1324757299
+    },
+    {
+      "low": 452763,
+      "high": 452800,
+      "leaves": 15,
+      "excluded": 5,
+      "comparisons": 332,
+      "slack": 45388361
+    }
+  ]
+}
