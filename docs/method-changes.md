@@ -2778,3 +2778,21 @@ finite rational unions to either spectrum in measure. The
 [small replays](../research/2026-12-30-bottom-rows/experiments.md)
 test the definition. The limiting uncovered length remains unknown.
 No interval record is inferred from this approximation.
+
+### 30 December 2026 · Simultaneous heights on two lattices
+
+The [two-lattice note](../research/2026-12-30-two-lattices/README.md)
+tests projective correspondence of both endpoints of a geodesic.
+A bounded integral transducer turns a single rational forward
+contact into a pair of periodic conjugate endpoints. An explicit
+representative in every sufficiently large primitive determinant
+class and a [rational replay](../research/2026-12-30-two-lattices/replay.py)
+of all 90,000 small determinants use the three-ban table.
+Together with irrational orbit density this gives simultaneous
+Markov heights at most $6\sqrt{1495}/53$ for every projectivity.
+The eleven-rule bound applies outside finitely many rational
+double classes. For the smaller cp35 and nine graphs the
+[category criterion](../research/2026-12-30-two-lattices/orbits.md)
+and [Hausdorff dimension bound for exceptions](../research/2026-12-30-two-lattices/exceptional.md)
+still leave transfer open. This does not prescribe a cut of
+height 4.1 or add an interval.
