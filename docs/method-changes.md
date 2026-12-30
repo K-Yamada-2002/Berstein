@@ -2836,3 +2836,29 @@ Its vertical height exceeds even this worst simultaneous bound.
 Retaining the opposite past at the second position reduces the
 height by more than .2. These are restrictions on the choice of
 witnesses in an already covered region. No new spectral interval.
+
+### 30 December 2026 · Moving pairs of heights and the dimension transition
+
+The [moving-family argument](../research/2026-12-30-moving/README.md)
+first chooses a pair of target contacts by smoothing, then uses
+[controlled integer changes](../research/2026-12-30-moving/orbit.md)
+to approximate them **and** a nonzero translation direction.
+[Small exceptional covers](../research/2026-12-30-moving/windows.md)
+work along each regular $C^2$ curve as well as in the group.
+The typical Hausdorff and packing dimensions for one endpoint
+and an ordered pair are $e$ and $2e$ for
+$e=\max(0,d(a)+d(b)-1)$. A
+[critical projection argument](../research/2026-12-30-moving/critical.md)
+gives the simultaneous infimum $\tau=\inf\{t:d(t)>1/2\}$
+under the additional nonstationarity condition, even allowing
+a plateau at equality. The exceptional set could still be residual.
+
+A [two-sided pressure certificate](../research/2026-12-30-half-dimension/README.md)
+gives $3.334384607852650644304<t_1\le\tau<3.334384607852650644305$
+for the first full spectral dimension and this infimum.
+[Binary height and polynomial sign checks](../research/2026-12-30-half-dimension/proof.md)
+use an outer exclusion for one cap, an inner graph for the other
+and a direct half-exponent comparison. A
+[second checker](../research/2026-12-30-half-dimension/audit.py)
+uses a graph homomorphism, extremal words and a Taylor remainder.
+These statements give no additional interval in either spectrum.
