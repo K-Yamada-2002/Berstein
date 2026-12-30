@@ -2659,3 +2659,14 @@ leaves a subset of $M$ of packing dimension below $.08$ in the target.
 [Pruning before the full bracket test](../research/2026-12-30-local-dimension/gaps.md)
 lowers the one-sided gap fiber bound below $.04$. Existence of
 sufficient approximations throughout the target is open.
+
+### 30 December 2026 · Detect a period before the end of the test
+
+For the [ordered split test](../research/2026-12-30-greedy/README.md),
+checking whether a prefix survives a further 16 or 24 digits
+can remove a spurious final break in periodicity. An extra digit
+before the all-2 tail also gives new departures. A separate
+inspection of all cuts verifies 4,464 additional closed bands.
+Every remaining interval for the local dimension identities in
+the target has length below $10^{-5}$. The tests do not certify
+membership of these bands in either spectrum.
