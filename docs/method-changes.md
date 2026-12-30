@@ -1968,3 +1968,25 @@ version remains separate until it is independently replayed.
   listed heights have L3∩M3 accumulation on both sides, not necessarily
   interiors. No gap or new interval is asserted.
   [Proof and independent receipts](../research/2026-12-30-conjugate-reviewed/README.md).
+
+## 2026-12-30: short signed languages and stable projection tests
+
+- **Change:** use nearest-integer signed recoding, optimize exclusions
+  up to signed length seven by conflict clauses and rigorous pressure
+  bounds, then compare safe ordinary finite-window truncations.
+  **Scope:** all 6,425 branch nodes/1,098 upper tests replayed with
+  independent explicit graphs and exact ordinary conversion.
+  The two-word ordinary background `31,213` has cap 4.0704662693...
+  and dimension approximately .6005552741588. Its stable projection
+  remains unproved. New direct thickness bounds are <.806 for all
+  513 ordinary states tested, no obstruction to an adaptive cover.
+  [Source and independent audit](../research/2026-12-30-nearest/audit/review.md).
+- **Change:** transport relative parameter neighborhoods via opposite
+  contacts and irrational loop scales to a real stable neighborhood;
+  reduce the question to a single stopped-continuant limit and a
+  determinant-seven contact sequence. Exact outer union with two
+  memory-bounded algorithms refines the latter sum-limit upper bound
+  to 0.000316333722856.
+  **Scope:** conditional cp35 transfer H iff b_*>0; no positive
+  lower bound, no spectral gap, and no 4.1 interior.
+  [Proof and exact results](../research/2026-12-30-duality-reviewed/README.md).

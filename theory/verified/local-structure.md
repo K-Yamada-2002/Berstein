@@ -477,3 +477,16 @@ the verified range for S=L' and M'=M'' has length
 0.367967171407121116 inside [4.1,4.52]. All components of its
 complement have length less than 10^-5. This is a local-structure
 statement, not an interval inclusion or a gap-width bound for M.
+
+## Signed backgrounds and relative stable-contact tests (2026-12-30)
+
+[Signed nearest-integer optimization](../../research/2026-12-30-nearest/audit/review.md)
+provides seven optimal signed finite-window backgrounds, exact ordinary
+conversion and safe ordinary outer languages. Their application to
+interior construction is conditional. Ordinary intact tail thickness
+bounds do not exclude stable interval sums.
+
+[Projective duality and one normalized sum limit](../../research/2026-12-30-duality-reviewed/README.md)
+prove equivalent forms of the cp35 hypothesis H, including a relative
+nonmeagre test and b_*>0. Two exact outer unions give
+0<=b_*<=0.000316333722856. The positive lower bound remains open.
