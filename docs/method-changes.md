@@ -2602,3 +2602,19 @@ and recover the [displacement radius](../research/2026-12-30-unique/infimum.md)
 as a non-attained infimum of distances to maps with one specified
 contact. The new rational upper bound is .147459245 in both
 cases. Positivity of the radius remains open.
+
+### 30 December 2026 · Alternation at a maximum and splitting tied contacts
+
+Every [internal component](../research/2026-12-30-centers/centers.md)
+of displacements has a unique maximum separation on the line.
+Four alternating endpoint errors give a cross ratio equation
+and a finite enumeration at each separation scale. A
+[full polytope check](../research/2026-12-30-centers/example.md)
+and [descent across a corner](../research/2026-12-30-centers/descent.md)
+lower the displacement radius bounds to .1474579420172 for
+cp35 and .1474569169464 for nine. The [splitting proof](../research/2026-12-30-centers/splitting.md)
+makes triple contacts dense on the boundary even over either
+of two fixed quadratic fields. It also gives [local dimension
+estimates](../research/2026-12-30-centers/multiplicity.md)
+at exactly one, two or three contacts. These criteria still
+require controlling arbitrarily small scales to decide (H).
