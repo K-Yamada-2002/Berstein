@@ -1936,3 +1936,35 @@ version remains separate until it is independently replayed.
   at the all-2 fixed point, and dimension drop for unstable contacts.
   Other languages require their own full cover. No 4.1/CP35 conclusion.
   [Source and independent replay](../research/2026-12-29-twos/README.md).
+
+## 2026-12-30: ordered exits and finite graph local dimensions
+
+- **Change:** extend the ordered exit criterion with preferred-digit
+  lookahead and variable periodic endings; verify the global
+  all-2 exit and initial/terminal height guards separately.
+  **Scope:** 4,464 closed bands replayed in full with GNU UBSAN
+  (9,031 subdivisions, 322,867 past leaves, 71,070,400 digit trials).
+  Combined verified local-structure range has length
+  0.367967171407121116 of the target; remaining components are shorter
+  than 10^-5. Not a new spectral interval or a global derived-set theorem.
+  [Proof, exact checks and union](../research/2026-12-30-greedy-reviewed/README.md).
+- **Change:** separate improving and nonimproving recurrent components;
+  use finite strongly connected graph formulas and nested transitive
+  approximations to obtain exact-level and local dimension equalities.
+  **Scope:** the classical exact Lagrange level dimension determines
+  its local spectral dimension; in the target, one-ended padded
+  approximants provide an equivalent condition for inclusion of J in L.
+  This is a reduction, not a proof of the condition. Gbur's prior
+  criterion restricts scattered values outside L; no priority claim.
+  [Analytical reconstruction](../theory/verified/2026-12-30-local-dimension/README.md).
+
+- **Change:** constrain two-peak quadratic witnesses by the primitive
+  leading coefficient of the height and the intervening continuant;
+  use exact conjugate discriminants for finite-orbit rigidity at
+  irrational Markov gap caps.
+  **Scope:** in [4.1,4.32] with nonzero trace, A<=512 and eventually
+  periodic exterior arms, 349 words (347 heights) verified by two full
+  enumerations and separate exact rational exit inspection. All the
+  listed heights have L3∩M3 accumulation on both sides, not necessarily
+  interiors. No gap or new interval is asserted.
+  [Proof and independent receipts](../research/2026-12-30-conjugate-reviewed/README.md).

@@ -463,3 +463,17 @@ and necessary sublevel languages:
 0.65089408 < d(4.1) < 0.65089529, which in the common tangent theorem
 gives 1.0572943152062 < P < 1.05729673520621. This is not interval
 inclusion or exclusion of gaps near 4.1.
+
+## Local dimension from finite components and more ordered-exit bands (2026-12-30)
+
+[Analytical local-dimension formulas and one-ended approximation criterion](2026-12-30-local-dimension/README.md)
+give the classical exact-level formula for local dimension of L and
+a target-specific equivalence with the closure of one-ended
+approximations. The condition needed for the whole target is not proved.
+
+[4,464 additional ordered-exit bands](../../research/2026-12-30-greedy-reviewed/README.md)
+were independently replayed. In combination with existing main bands,
+the verified range for S=L' and M'=M'' has length
+0.367967171407121116 inside [4.1,4.52]. All components of its
+complement have length less than 10^-5. This is a local-structure
+statement, not an interval inclusion or a gap-width bound for M.
