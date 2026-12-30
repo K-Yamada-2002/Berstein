@@ -2756,3 +2756,25 @@ No interval inclusion follows.
   outside a set of heights of dimension less than one. These
   estimates do not guarantee a contact at every height. No change
   to interval coverage.
+
+### 30 December 2026 · bottom rows and stationary rational values
+
+Two close continuant rows force a rational approximation whose
+error after multiplication by the denominator is quadratic in the
+local lattice displacement. The [arithmetic estimate](../research/2026-12-30-bottom-rows/arithmetic.md)
+and [reversed-word count](../research/2026-12-30-bottom-rows/exceptional.md)
+give explicit ranges of strict loss in the marked Assouad
+spectrum. The uniform threshold $2/3$ is
+[sharp with varying heights](../research/2026-12-30-bottom-rows/sharp.md).
+A [split in the continuations](../research/2026-12-30-bottom-rows/criterion.md)
+gives a finite-prefix characterization of attainment above
+$E_{11}$, using the 11-rule result in this draft for sufficiency.
+
+For the entire target interval, [stationary rational centers](../research/2026-12-30-bottom-rows/stationary.md)
+come from opposite parities and exact cancellation of the two
+derivatives at a common rational input. The simultaneous local
+limit and the estimates near the diagonal give convergence of
+finite rational unions to either spectrum in measure. The
+[small replays](../research/2026-12-30-bottom-rows/experiments.md)
+test the definition. The limiting uncovered length remains unknown.
+No interval record is inferred from this approximation.

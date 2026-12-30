@@ -1,0 +1,5 @@
+sharp family 0..99 with both end perturbations
+projective cell 815 competitors 11 cap 6 sqrt(1495)/53
+N 32 words 551 pairs 641 passing 24 distinct 24
+sample 3 111232 1212121 height 2246/515 tail 3/7
+checked by reversed fractions 551 641 24
