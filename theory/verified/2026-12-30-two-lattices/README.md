@@ -39,3 +39,6 @@ This refinement remains conditional on the complete reserved E11 numerical oblig
 ## Reproduction
 
 From this directory: python3 -B check_90k.py (only elapsed seconds in receipt differs); python3 -B verify_bilateral.py; python3 -B improved_cone.py; python3 -B eleven_dependency.py. First run writes contacts90k.txt. Direct check took 7.84 seconds, other checks under one second each. No Lean or numerical interval registry changes.
+
+
+**Subsequent independent E11 audit (2026-12-30):** [complete reserved-eleven-rule replay](../../../research/2026-12-29-reserved/independent-2026-12-30/README.md) discharges the long-past coverage and state-16 hypotheses described above. Thus the E11 refinement holds for the stated irrational/sufficiently-large rational projectivities; the all-rational-class theorem remains at B. No new CP35 or interval conclusion follows.

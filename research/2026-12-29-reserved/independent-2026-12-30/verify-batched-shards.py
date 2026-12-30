@@ -60,8 +60,8 @@ def verify(name):
 # A cold prefix is validated against the original full flags/cuts,
 # then its entire unresolved set is bound to the cold resumed run.
 PARAMS=[(16,8,6,0),(16,12,6,0),(16,12,5,0),(16,12,5,1),(16,12,4,0),(32,14,4,1),(64,16,4,1)]
-def stage_step(data, pending, idx, label):
- require((data['resolution'],data['depth'],data['cutoff'],data['local'])==PARAMS[idx],label+' stage parameters')
+def stage_step(data, pending, idx, label, override=None):
+ require((data['resolution'],data['depth'],data['cutoff'],data['local'])==(override or PARAMS[idx]),label+' stage parameters')
  old=len(pending); removed=set()
  for i,z,*fs in data['verified']:
   actual={(i,z,*f) for f in fs}
@@ -155,6 +155,69 @@ def prefix_pending(name,prefix):
    pending-=actual;active-=actual
   require(before-len(pending)==ov['discharged'] and len(pending)==ov['remaining_flags'],name+' overlay count')
   stage_log.append([before,before-len(pending),len(pending)])
+ if 'overlay_chain' in old:
+  import re
+  ch=old['overlay_chain'];pp=(root/ch['raw_file']).read_bytes();ll=(root/ch['log_file']).read_bytes()
+  require(sha256(pp).hexdigest()==ch['raw_sha256'] and sha256(ll).hexdigest()==ch['log_sha256'],name+' chain pins')
+  backing=set(rows(root/'pending'));cs={r[:2] for r in pending-backing};active={r for r in pending if r[:2] in cs}
+  ls=ll.decode('ascii').splitlines();start=ch['start'];require(old['resume_from']<=start<=6,name+' chain start')
+  require(f"resume from {start} flags {len(active)}" in ls,name+' selective chain input count')
+  require(lines(ls,'shard ')==[(a,b,nf,nc)],name+' selective chain census')
+  initial=lines(ls,'initial fail ');require(set(initial)==active and len(initial)==len(active),name+' selective chain input')
+  rt=pp.decode('ascii');m=re.match(r'^(.*?),"passes":\[',rt);require(bool(m),name+' chain header');h=json.loads(m.group(1)+'}')
+  require(h['flags']==len(flags) and h['histories']==len(cuts) and h['cells']==len(cs),name+' chain full records')
+  pos=m.end();dec=json.JSONDecoder();complete=[]
+  while pos<len(rt):
+   try: item,end=dec.raw_decode(rt,pos)
+   except json.JSONDecodeError:break
+   complete.append(item);pos=end
+   if pos<len(rt) and rt[pos]==',':pos+=1
+   else:break
+  require(complete==[st['stage'] for st in ch['complete_stages']],name+' chain complete literal passes')
+  for idx,st in enumerate(ch['complete_stages'],start):
+   before=active.copy();res=stage_step(st['stage'],active,idx,name+' selective chain pass');removed=before-active
+   require(res[1]==st['removed'] and res[2]==st['remaining_flags'] and removed<=pending,name+' selective chain pass handoff')
+   pending-=removed;stage_log.append(res)
+  cur=start+len(complete);require(cur<=old.get('resume_stage',old['resume_from'])<=6,name+' chain later continuation')
+  part=ch['partial_stage'];m=re.match(r'\{"resolution":(\d+),"depth":(\d+),"cutoff":(\d+),"local":([01]),"verified":\[',rt[pos:]);require(bool(m),name+' chain partial header')
+  require(tuple(map(int,m.groups()))==PARAMS[cur]==tuple(part['params']),name+' chain partial params');pos+=m.end();require(pos==part['entries_offset'],name+' chain partial offset')
+  cells=[]
+  while pos<len(rt):
+   try: cell,end=dec.raw_decode(rt,pos)
+   except json.JSONDecodeError:break
+   cells.append(cell);pos=end
+   if pos<len(rt) and rt[pos]==',':pos+=1
+   else:break
+  require(cells==part['verified'],name+' chain literal partial cells');before=len(active)
+  for i,z,*fs in cells:
+   got={(i,z,*f) for f in fs};require(bool(got) and len(got)==len(fs) and got=={f for f in active if f[:2]==(i,z)}=={f for f in pending if f[:2]==(i,z)},name+' chain whole positive cell')
+   active-=got;pending-=got
+  require(before-len(active)==part['removed'] and len(active)==part['remaining_flags'] and len(pending)==ch['remaining_flags'],name+' chain positive count');stage_log.append([before,before-len(active),len(active)])
+ if 'post_chain' in old:
+  import re
+  ov=old['post_chain'];pp=(root/ov['raw_file']).read_bytes();ll=(root/ov['log_file']).read_bytes()
+  require(sha256(pp).hexdigest()==ov['raw_sha256'] and sha256(ll).hexdigest()==ov['log_sha256'],name+' post-chain pins')
+  backing=set(rows(root/'pending'));cells={r[:2] for r in pending-backing};active={r for r in pending if r[:2] in cells}
+  log=ll.decode('ascii').splitlines();start=old['resume_stage'];require(ov['start']==start,name+' post-chain start')
+  require(f"resume from {start} flags {len(active)}" in log,name+' post-chain stage')
+  require(lines(log,'shard ')==[(a,b,nf,nc)],name+' post-chain census')
+  initial=lines(log,'initial fail ');require(set(initial)==active and len(initial)==len(active),name+' post-chain exact input')
+  rt=pp.decode('ascii');m=re.match(r'^(.*?),"passes":\[',rt);require(bool(m),name+' post-chain header');h=json.loads(m.group(1)+'}')
+  require(h['flags']==len(flags) and h['histories']==len(cuts) and h['cells']==len(cells),name+' post-chain full input')
+  pos=m.end();m=re.match(r'\{"resolution":(\d+),"depth":(\d+),"cutoff":(\d+),"local":([01]),"verified":\[',rt[pos:]);require(bool(m),name+' post-chain pass header')
+  require(tuple(map(int,m.groups()))==PARAMS[start]==tuple(ov['params']),name+' post-chain params');pos+=m.end();require(pos==ov['entries_offset'],name+' post-chain offset')
+  dec=json.JSONDecoder();positive=[]
+  while pos<len(rt):
+   try:cell,end=dec.raw_decode(rt,pos)
+   except json.JSONDecodeError:break
+   positive.append(cell);pos=end
+   if pos<len(rt) and rt[pos]==',':pos+=1
+   else:break
+  require(positive==ov['verified'],name+' post-chain positive entries');before=len(pending)
+  for i,z,*fs in positive:
+   got={(i,z,*f)for f in fs};require(bool(got) and len(got)==len(fs) and got=={f for f in pending if f[:2]==(i,z)} and got<=active,name+' post-chain whole cell')
+   pending-=got;active-=got
+  require(before-len(pending)==ov['removed'] and len(pending)==ov['remaining_flags'],name+' post-chain count');stage_log.append([before,before-len(pending),len(pending)])
  require(len(pending)==old['remaining_count'],name+' cold count')
  return old,old_bytes,a,b,nf,nc,pending,stage_log
 
@@ -174,27 +237,85 @@ def select_backed(name,pending,select):
   pending=active
  return pending,omitted
 
+def batch_checkpoint(name,cp,start,last,a,b,nf,nc,pending):
+ import re
+ require(cp['name']==name and cp['source_start']==start and cp['source_last_mesh']==last,name+' resumed source')
+ pp=(root/cp['raw_file']).read_bytes();ll=(root/cp['log_file']).read_bytes()
+ require(sha256(pp).hexdigest()==cp['raw_sha256'] and sha256(ll).hexdigest()==cp['log_sha256'],name+' batch checkpoint pins')
+ ls=ll.decode('ascii').splitlines();rt=pp.decode('ascii')
+ require(f"resume from {start} flags {len(pending)}" in ls,name+' batch checkpoint input count')
+ require(lines(ls,'shard ')==[(a,b,nf,nc)],name+' batch checkpoint census')
+ initial=lines(ls,'initial fail ');require(set(initial)==pending and len(initial)==len(pending),name+' batch checkpoint input set')
+ m=re.match(r'^(.*?),"passes":\[',rt);require(bool(m),name+' batch checkpoint header');h=json.loads(m.group(1)+'}')
+ require(h['flags']==len(flags) and h['histories']==len(cuts) and h['cells']==len({f[:2]for f in pending}),name+' batch checkpoint full records')
+ pos=m.end();dec=json.JSONDecoder();complete=[]
+ while pos<len(rt):
+  try: item,end=dec.raw_decode(rt,pos)
+  except json.JSONDecodeError:break
+  complete.append(item);pos=end
+  if pos<len(rt) and rt[pos]==',':pos+=1
+  else:break
+ require(complete==[st['stage']for st in cp['complete_stages']],name+' batch checkpoint complete passes')
+ reports=[]
+ for idx,st in enumerate(cp['complete_stages'],start):
+  result=stage_step(st['stage'],pending,idx,name+' checkpoint pass',(32,16,4,1)if idx==6 and last==32 else None)
+  require(result[1]==st['removed'] and result[2]==st['remaining_flags'],name+' checkpoint completed handoff');reports.append(result)
+ cur=start+len(complete)
+ if cp['partial_stage'] is not None:
+  require(not cp['full'],name+' incomplete checkpoint');part=cp['partial_stage'];m=re.match(r'\{"resolution":(\d+),"depth":(\d+),"cutoff":(\d+),"local":([01]),"verified":\[',rt[pos:]);require(bool(m),name+' batch partial header')
+  params=(32,16,4,1)if cur==6 and last==32 else PARAMS[cur];require(tuple(map(int,m.groups()))==params==tuple(part['params']),name+' batch partial params');pos+=m.end();require(pos==part['entries_offset'],name+' batch partial offset')
+  cells=[]
+  while pos<len(rt):
+   try: cell,end=dec.raw_decode(rt,pos)
+   except json.JSONDecodeError:break
+   cells.append(cell);pos=end
+   if pos<len(rt) and rt[pos]==',':pos+=1
+   else:break
+  require(cells==part['verified'],name+' batch partial literal cells');before=len(pending)
+  for i,z,*fs in cells:
+   got={(i,z,*f)for f in fs};require(bool(got) and len(got)==len(fs) and got=={f for f in pending if f[:2]==(i,z)},name+' batch partial positive whole cell');pending-=got
+  require(before-len(pending)==part['removed'] and len(pending)==part['remaining_flags'],name+' batch partial count');reports.append([before,before-len(pending),len(pending)])
+ else:
+  require(cp['full'] and ls[-1]=='shard complete' and (root/(name+'.status')).read_text().strip()=='0',name+' complete previous probe')
+  j=json.loads(rt);final=lines(ls,'fail ');require(set(final)==pending and len(final)==len(pending) and j['unresolved']==len({f[:2]for f in pending}),name+' complete previous probe residual');cur=min(cur,6)
+ require(len(pending)==cp['remaining_flags'] and cp['resume_stage']==cur,name+' batch continuation count/index')
+ require(cp['resume_last_mesh']in (32,64),name+' batch continuation mesh')
+ return pending,reports,cp['resume_name'],cur,cp['resume_last_mesh']
+
 def audit_batch(name,old,a,b,nf,nc,pending):
  stage_log=[]
+ # A scheduling pass is not a proof prerequisite. The prefix has already
+ # discharged only explicit positives. A later pass may start with every
+ # remaining selected obligation, crediting none of the skipped work.
+ start=old.get('resume_stage',old['resume_from'])
+ require(old['resume_from']<=start<=6,name+' later-stage continuation')
+ last=old.get('last_resolution',64);require(last in (32,64) and (last==64 or start==6),name+' mesh variant scope')
+ original_name=name;checkpoints=old.get('batch_resumes',{}).get(name,[])
+ for f in checkpoints:
+  cp=json.loads((root/f).read_bytes());pending,reports,name,start,last=batch_checkpoint(name,cp,start,last,a,b,nf,nc,pending);stage_log.extend(reports)
  require((root/(name+'.status')).read_text().strip()=='0',name+' status')
  raw=(root/(name+'.raw')).read_bytes(); data=json.loads(raw)
  log=(root/(name+'.log')).read_text().splitlines()
  require(log[-1]=='shard complete',name+' complete')
- require(f"resume from {old['resume_from']} flags {len(pending)}" in log,name+' resume index')
+ require(f"resume from {start} flags {len(pending)}" in log,name+' resume index')
  require(lines(log,'shard ')==[(a,b,nf,nc)],name+' cold target census')
  require(data['flags']==len(flags) and data['histories']==len(cuts),name+' cold complete input')
  initial=lines(log,'initial fail ')
  require(set(initial)==pending and len(initial)==len(pending),name+' cold exact handoff')
  require(data['cells']==len({f[:2] for f in pending}),name+' cold initial cells')
- for i,stage in enumerate(data['passes'],old['resume_from']):
-  stage_log.append(stage_step(stage,pending,i,name+' cold'))
- require(old['resume_from']+len(data['passes'])==7 or not pending,name+' all stages')
+ require(last in (32,64) and (last==64 or start==6),name+' final mesh variant scope')
+ for i,stage in enumerate(data['passes'],start):
+  variant=(32,16,4,1) if i==6 and last==32 else None
+  stage_log.append(stage_step(stage,pending,i,name+' cold',variant))
+ require(start+len(data['passes'])==7 or not pending,name+' all stages')
  final=lines(log,'fail ')
  require(set(final)==pending and len(final)==len(pending),name+' final')
  require(data['unresolved']==len({f[:2] for f in pending}),name+' final cells')
  ((cross),)=lines(log,'cross ');((res),)=lines(log,'reserved ')
  require(res[0]==265,name+' reservations')
- return dict(name=name,stages=stage_log,remaining=len(pending),cross=cross,reserved=res,raw_sha256=sha256(raw).hexdigest()),pending
+ r=dict(name=original_name,stages=stage_log,remaining=len(pending),cross=cross,reserved=res,raw_sha256=sha256(raw).hexdigest())
+ if checkpoints:r.update(final_run=name,checkpoint_files=checkpoints)
+ return r,pending
 
 def cold(name,prefix,select=False):
  old,old_bytes,a,b,nf,nc,pending,stage_log=prefix_pending(name,prefix)

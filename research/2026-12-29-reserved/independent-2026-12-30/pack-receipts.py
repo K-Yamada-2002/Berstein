@@ -24,14 +24,18 @@ for n in ['shard1cold','shard0b']:
  fs.update([n+'-partial-prefix.json',n+'-partial-raw.txt',n+'-partial-resume.txt',n+'-partial-select.txt'])
 fs.update(['shard0a-select.txt','shard3a-select.txt','shard1select-batch-prefix.json','shard1select-overlay-raw.txt','shard1select-overlay-log.txt','shard1selectb0-select.txt','shard1selectb1-select.txt'])
 if mode=='final':
- for n in ['shard1selectb0','shard1selectb1','shard0bselect','shard3aselect','shard3b']:
-  for ext in ('raw','log','status','time','driver'):fs.add(f'{n}.{ext}')
+ # All mathematical runs must be finished or deliberately interrupted before
+ # final packaging. Keep actual success/failure status and every frozen chain.
+ for f in root.iterdir():
+  if f.is_file() and f.name.startswith(('shard','pilot','partial-select')) and f.suffix in ('.raw','.log','.status','.time','.driver','.json','.txt'):
+   fs.add(f.name)
  fs.update(['ordinary-replayed.json','shards-pending.txt'])
 # Do not silently include live mutable output.
 for f in sorted(fs):assert (root/f).is_file(),f
 # Actual filenames and uncompressed byte hashes preserved.
 manifest=''.join(hashlib.sha256((root/f).read_bytes()).hexdigest()+'  '+f+'\n'for f in sorted(fs))
 (out/'receipt-members.sha256').write_text(manifest)
+for prior in out.glob('receipts.tar.zst.part-*'):prior.unlink()
 archive=out/'receipts.tar.zst'
 subprocess.run(['tar','--zstd','-cf',str(archive),*sorted(fs)],check=True)
 raw=archive.read_bytes(); parts=[]

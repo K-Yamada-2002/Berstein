@@ -5,6 +5,11 @@ For structural and analytical results rather than interval-search chronology, se
 ## Recorded interval
 
 The connected interval within the target now reaches
+[4.311350055452570359](../research/2026-12-29-reserved/README.md) in both spectra. The new proof reserves 265 whole cells from ordinary donor use so the final 72 arrival-cut changes can be validated without invalidating earlier successful responses. The [independent full replay](../research/2026-12-29-reserved/independent-2026-12-30/README.md) accounts for all 2,512,758 marks and 5,772 original cuts over a complete disjoint partition, and the remaining obligations are covered by the full 18,971-job supplemental replay. The exact noncentral cap is E11 = 87886987/19977326 − √10/547324 − √165/146; the endpoint is inward-rounded, not the true endpoint. The extension reaches 4.312 and overlaps the certified Window band. No Lean claim.
+
+Previous centered-height Window extension:
+
+The connected interval within the target previously reached
 [4.311552360426048341](../research/2026-12-29-window/README.md) in both spectra. The new coverage subtracts the same parameter-dependent reference height from targets and donors. This gives much smaller enclosure errors while leaving their relative coordinates and width ratios unchanged. The [independent replay](../research/2026-12-29-window/independent-2026-12-29/README.md) verifies all 18,028 new obligations and exact guard/entry.
 
 Previous finite-past replacement:

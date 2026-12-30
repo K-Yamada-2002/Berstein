@@ -59,3 +59,6 @@ python3 -BS "$d/verify.py" --check
 `verify.py` 単体ではどの言語についても全手を再検査しない。
 
 [Independent complete replay and mathematical review](independent-2026-12-29/README.md).
+
+
+**2026-12-30:** [the full reserved E11 independent replay](../2026-12-29-reserved/independent-2026-12-30/README.md) now discharges the eleven-rule long-past coverage hypothesis for the sixteen-2 finite tracker. Its 268 state-16 omissions are unchanged, and none of the 265 reserved cells touches state 16. The pair alternative remains conditional.

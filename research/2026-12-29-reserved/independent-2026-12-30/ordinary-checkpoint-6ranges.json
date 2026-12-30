@@ -1,0 +1,527 @@
+{
+  "shards": [
+    {
+      "name": "shard0aselect",
+      "range": [
+        0,
+        305496
+      ],
+      "flags": 174992,
+      "cuts": 1259,
+      "stages": [
+        [
+          3473,
+          721,
+          2752
+        ],
+        [
+          2752,
+          72,
+          2680
+        ],
+        [
+          2680,
+          235,
+          2445
+        ],
+        [
+          2445,
+          1105,
+          1340
+        ],
+        [
+          1340,
+          124,
+          1216
+        ],
+        [
+          1216,
+          669,
+          547
+        ],
+        [
+          75,
+          75,
+          0
+        ]
+      ],
+      "remaining": 472,
+      "selected": true,
+      "supplement_omitted": 472,
+      "cross": [
+        924,
+        5709487,
+        11771,
+        1786950
+      ],
+      "reserved": [
+        265,
+        181462,
+        246
+      ],
+      "raw_sha256": "ee4644e9b9a4e57a50cbfc4322be341256ecc648e6819b542a6524781b47bdff",
+      "prefix_sha256": "0805c633d158150421e31d24f2a63192b59f8f3fb2b42b95dcdc7f6f0c4340a0"
+    },
+    {
+      "name": "shard1multi",
+      "range": [
+        665782,
+        836139
+      ],
+      "flags": 628192,
+      "cuts": 519,
+      "stages": [
+        [
+          6259,
+          848,
+          5411
+        ],
+        [
+          5411,
+          388,
+          5023
+        ],
+        [
+          5023,
+          750,
+          4273
+        ],
+        [
+          4273,
+          1598,
+          2675
+        ],
+        [
+          2675,
+          289,
+          2386
+        ],
+        [
+          2386,
+          93,
+          2293
+        ],
+        [
+          2293,
+          82,
+          2211
+        ]
+      ],
+      "batches": [
+        {
+          "name": "shard1selectb0",
+          "stages": [
+            [
+              428,
+              327,
+              101
+            ],
+            [
+              101,
+              101,
+              0
+            ]
+          ],
+          "remaining": 0,
+          "cross": [
+            12745,
+            26974060,
+            90167,
+            35257614
+          ],
+          "reserved": [
+            265,
+            540306,
+            885
+          ],
+          "raw_sha256": "b0e00f1bf249589c3dc318f074031d8a229fb429262f47d8599dfca4c74fb362"
+        },
+        {
+          "name": "shard1selectb1",
+          "stages": [
+            [
+              416,
+              294,
+              122
+            ],
+            [
+              122,
+              38,
+              84
+            ],
+            [
+              84,
+              4,
+              80
+            ],
+            [
+              80,
+              9,
+              71
+            ],
+            [
+              71,
+              71,
+              0
+            ]
+          ],
+          "remaining": 0,
+          "cross": [
+            1815,
+            4174906,
+            0,
+            9367086
+          ],
+          "reserved": [
+            265,
+            184917,
+            224
+          ],
+          "raw_sha256": "5d66392b7386d24cade84c14aadf7f41b5c6464768a4e615ba0f86fb5c5910f6",
+          "final_run": "shard1b1packed",
+          "checkpoint_files": [
+            "shard1selectb1-batch-checkpoint.json",
+            "shard1b1finish32-batch-checkpoint.json",
+            "shard1b1finish64-batch-checkpoint.json"
+          ]
+        }
+      ],
+      "remaining": 1367,
+      "selected": true,
+      "supplement_omitted": 1367,
+      "cross": [
+        14560,
+        31148966,
+        90167,
+        44624700
+      ],
+      "reserved": [
+        265,
+        725223,
+        1109
+      ],
+      "prefix_sha256": "947bd397d1c5dc489aa4871624befc2205e94f38dd4a0a9728277e4cd41a295a"
+    },
+    {
+      "name": "shard2cold",
+      "range": [
+        836139,
+        1114197
+      ],
+      "flags": 628185,
+      "cuts": 867,
+      "stages": [
+        [
+          3011,
+          397,
+          2614
+        ],
+        [
+          2614,
+          16,
+          2598
+        ],
+        [
+          2598,
+          186,
+          2412
+        ],
+        [
+          2412,
+          1439,
+          973
+        ],
+        [
+          973,
+          44,
+          929
+        ],
+        [
+          929,
+          449,
+          480
+        ],
+        [
+          480,
+          112,
+          368
+        ]
+      ],
+      "remaining": 368,
+      "selected": false,
+      "supplement_omitted": 0,
+      "cross": [
+        29610,
+        47451257,
+        1970087,
+        68823490
+      ],
+      "reserved": [
+        265,
+        946515,
+        676
+      ],
+      "raw_sha256": "61944fb67fc13c0427fb58c2bb68b738c31503b4fae4ea353e3b141b408fb254",
+      "prefix_sha256": "a74ac3e974a65fe064792c13367918eeb6023a2ec610526625d6402a5e65866c"
+    },
+    {
+      "name": "shard3a32",
+      "range": [
+        1114197,
+        1353000
+      ],
+      "flags": 256626,
+      "cuts": 1314,
+      "stages": [
+        [
+          5249,
+          2001,
+          3248
+        ],
+        [
+          3248,
+          52,
+          3196
+        ],
+        [
+          3196,
+          212,
+          2984
+        ],
+        [
+          2984,
+          1646,
+          1338
+        ],
+        [
+          849,
+          147,
+          702
+        ],
+        [
+          702,
+          597,
+          105
+        ],
+        [
+          105,
+          17,
+          88
+        ],
+        [
+          88,
+          6,
+          82
+        ],
+        [
+          82,
+          82,
+          0
+        ]
+      ],
+      "remaining": 489,
+      "selected": true,
+      "supplement_omitted": 489,
+      "cross": [
+        1551,
+        3878296,
+        6585,
+        3526892
+      ],
+      "reserved": [
+        265,
+        125377,
+        206
+      ],
+      "raw_sha256": "aaf1ef1fe5087392b17491a6b02c02561cd4acfafe783e5da35f2adddc3f55ab",
+      "prefix_sha256": "9172c963a7f9ddf8dbcacf9934d2d5e3573ca96f7cf6046503fa7243b5f4dc0b"
+    },
+    {
+      "name": "pilot",
+      "range": [
+        1353000,
+        1354000
+      ],
+      "flags": 300,
+      "cuts": 91,
+      "initial": 107,
+      "stages": [
+        [
+          107,
+          0,
+          107
+        ],
+        [
+          107,
+          1,
+          106
+        ],
+        [
+          106,
+          7,
+          99
+        ],
+        [
+          99,
+          97,
+          2
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          2
+        ],
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      "remaining": 1,
+      "cross": [
+        4107,
+        1518134,
+        646343,
+        3018042
+      ],
+      "reserved": [
+        265,
+        40374,
+        344
+      ],
+      "raw_sha256": "9e7116a9a2ee5e348fbe901e49354b92ccff0eb61a0e56c49fa6fa60564ca29f"
+    },
+    {
+      "name": "shard3bmulti",
+      "range": [
+        1354000,
+        1478232
+      ],
+      "flags": 371263,
+      "cuts": 845,
+      "stages": [
+        [
+          4952,
+          1586,
+          3366
+        ],
+        [
+          3366,
+          183,
+          3183
+        ],
+        [
+          3183,
+          245,
+          2938
+        ],
+        [
+          2169,
+          1358,
+          811
+        ],
+        [
+          811,
+          140,
+          671
+        ],
+        [
+          671,
+          254,
+          417
+        ]
+      ],
+      "batches": [
+        {
+          "name": "shard3bselectb0",
+          "stages": [
+            [
+              222,
+              166,
+              56
+            ],
+            [
+              56,
+              56,
+              0
+            ]
+          ],
+          "remaining": 0,
+          "cross": [
+            8109,
+            19996245,
+            220187,
+            12447484
+          ],
+          "reserved": [
+            265,
+            605175,
+            747
+          ],
+          "raw_sha256": "9c05d52e386d4066da5a8a7ea4720b81fd7c3c527d21a0adf64a1711b9501a64"
+        },
+        {
+          "name": "shard3bselectb1",
+          "stages": [
+            [
+              195,
+              159,
+              36
+            ],
+            [
+              36,
+              6,
+              30
+            ],
+            [
+              30,
+              30,
+              0
+            ]
+          ],
+          "remaining": 0,
+          "cross": [
+            657,
+            1310327,
+            10457,
+            5385806
+          ],
+          "reserved": [
+            265,
+            100162,
+            140
+          ],
+          "raw_sha256": "a15edeb718f7feb8cf8ea06ab45f0a8b5acffbcb3d7c109a4d1be37e1cd5747f",
+          "final_run": "shard3b1packed",
+          "checkpoint_files": [
+            "shard3bselectb1-batch-checkpoint.json"
+          ]
+        }
+      ],
+      "remaining": 769,
+      "selected": true,
+      "supplement_omitted": 769,
+      "cross": [
+        8766,
+        21306572,
+        230644,
+        17833290
+      ],
+      "reserved": [
+        265,
+        705337,
+        887
+      ],
+      "prefix_sha256": "254e10bb3b6575c012664fb592bbabe8110e80b9bf45d87b9c9ae46f49a0ce07"
+    }
+  ],
+  "remaining": 3466,
+  "outside_owner": 0,
+  "outside_owner_rows": [],
+  "partial": true
+}
