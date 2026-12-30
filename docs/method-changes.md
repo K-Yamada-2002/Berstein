@@ -2644,3 +2644,18 @@ determines conjugate signs for matching periodic orbits.
 The [six-window restriction](../research/2026-12-30-reflection/rational.md)
 at rational left endpoints of either spectrum requires low
 same-parity limsups in both directions. It does not exclude all gaps.
+
+### 30 December 2026 · Local dimensions from finite graphs
+
+[Choosing an improving arm](../research/2026-12-30-local-dimension/finite.md)
+controls even finite visits to large components. It gives an exact
+formula for the dimensions of centered pairs above a cut in a finite
+graph, with a separate test for a simple periodic end. The
+[nested formulas](../research/2026-12-30-local-dimension/local.md)
+give local dimensions of both spectra. The local dimension of $L$
+is the smaller of one and twice the dimension of the exact level.
+[Approximating with a single all-2 end](../research/2026-12-30-local-dimension/target.md)
+leaves a subset of $M$ of packing dimension below $.08$ in the target.
+[Pruning before the full bracket test](../research/2026-12-30-local-dimension/gaps.md)
+lowers the one-sided gap fiber bound below $.04$. Existence of
+sufficient approximations throughout the target is open.
