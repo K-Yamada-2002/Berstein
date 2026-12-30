@@ -1,0 +1,37 @@
+queries 10000 demanded atoms 1590108 queue 30025
+queries 20000 demanded atoms 2552033 queue 43874
+queries 30000 demanded atoms 3366124 queue 55316
+queries 40000 demanded atoms 4028260 queue 63011
+queries 50000 demanded atoms 4607120 queue 68927
+queries 60000 demanded atoms 5128258 queue 73584
+queries 70000 demanded atoms 5565233 queue 76654
+queries 80000 demanded atoms 5978424 queue 79043
+queries 90000 demanded atoms 6389142 queue 81792
+queries 100000 demanded atoms 6746671 queue 82823
+queries 110000 demanded atoms 7095620 queue 84426
+queries 120000 demanded atoms 7354112 queue 83291
+queries 130000 demanded atoms 7646239 queue 83102
+queries 140000 demanded atoms 7905870 queue 82300
+queries 150000 demanded atoms 8177173 queue 81533
+queries 160000 demanded atoms 8401306 queue 79472
+queries 170000 demanded atoms 8612558 queue 76999
+queries 180000 demanded atoms 8818713 queue 74698
+queries 190000 demanded atoms 9001504 queue 71346
+queries 200000 demanded atoms 9181899 queue 68556
+queries 210000 demanded atoms 9365557 queue 65261
+queries 220000 demanded atoms 9532630 queue 62025
+queries 230000 demanded atoms 9685612 queue 58217
+queries 240000 demanded atoms 9819581 queue 53916
+queries 250000 demanded atoms 9968580 queue 49986
+queries 260000 demanded atoms 10113545 queue 45819
+queries 270000 demanded atoms 10229586 queue 41072
+queries 280000 demanded atoms 10358164 queue 36449
+queries 290000 demanded atoms 10477306 queue 31738
+queries 300000 demanded atoms 10592970 queue 27054
+queries 310000 demanded atoms 10714540 queue 22456
+queries 320000 demanded atoms 10818540 queue 17711
+queries 330000 demanded atoms 10922850 queue 13130
+queries 340000 demanded atoms 11017454 queue 8153
+queries 350000 demanded atoms 11109635 queue 3253
+repair rows 205049 atoms 4228163
+FINAL rows 2627968 active 253004 atoms 11196370 queries 358139

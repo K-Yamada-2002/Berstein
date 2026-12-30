@@ -5,6 +5,7 @@ No import of owner code.
 """
 from pathlib import Path
 import sys,json
+from math import isqrt
 from fractions import Fraction as F
 here=Path(__file__).resolve().parent
 audit = Path(sys.argv[1]).resolve() if len(sys.argv)>1 else here.parent.parent.parent / 'research/2026-12-28-codex-audit'
@@ -66,6 +67,12 @@ for rank,pair in enumerate([*DATA,NEW],1):
             assert p[::-1] in p*2 # cycle is reversible up to rotation
             algebra.append([side,i,rad,str(aa),str(bb),av+dv])
             tests.append(dev(end,i,side,cap,pfx))
+    if rank==5:
+        assert all(isqrt(d)**2<d for d in (49321,103037,49321*103037))
+        left=algebra[:2];right=algebra[2:]
+        assert (3+sum(F(x[3]) for x in left),F(left[0][4]),F(left[1][4]))==(F(14897869529071335,3295007670499246),F(-4,535858471),F(-1,6149026))
+        assert 3+sum(F(x[3]) for x in right)==F(7910582823919640473,1749630386671209705)
+        assert sum(F(x[4]) for x in right)==F(39188975192,1749630386671209705)
     guards=[pure_pad(low) if rank==1 else seam_guard(pair[0],low),seam_guard(pair[1],low)]
     res.append(dict(rank=rank,radius=17,prefix=pfx,counts=counts,oriented_prefixes=sorted(actual),
                     deviation_checks=tests,guards=guards,arm_algebra=algebra,

@@ -1,0 +1,54 @@
+SELECTIVE selected 205049 atoms 4228163
+PREFERRED LOCALLY CURRENT DONORS atoms 6968207
+processed 4096 fully retained 3133 trimmed 963 deleted 1837 restored 0 elapsed 5.37177
+processed 8192 fully retained 6387 trimmed 1805 deleted 3192 restored 0 elapsed 9.55709
+processed 12288 fully retained 8997 trimmed 3291 deleted 5406 restored 0 elapsed 16.4021
+processed 16384 fully retained 11345 trimmed 5039 deleted 8488 restored 0 elapsed 31.0496
+processed 20480 fully retained 13720 trimmed 6760 deleted 10763 restored 0 elapsed 42.8282
+processed 24576 fully retained 16066 trimmed 8510 deleted 13835 restored 0 elapsed 54.904
+processed 28672 fully retained 18528 trimmed 10144 deleted 16527 restored 0 elapsed 63.6192
+processed 32768 fully retained 20782 trimmed 11986 deleted 18887 restored 0 elapsed 83.2516
+processed 36864 fully retained 22682 trimmed 14182 deleted 22433 restored 0 elapsed 100.915
+processed 40960 fully retained 26338 trimmed 14622 deleted 23062 restored 0 elapsed 103.021
+processed 45056 fully retained 29593 trimmed 15463 deleted 24147 restored 0 elapsed 107.673
+processed 49152 fully retained 32573 trimmed 16579 deleted 25562 restored 0 elapsed 114.623
+processed 53248 fully retained 35716 trimmed 17532 deleted 26904 restored 0 elapsed 119.842
+processed 57344 fully retained 38243 trimmed 19101 deleted 28890 restored 0 elapsed 129.849
+processed 61440 fully retained 40695 trimmed 20745 deleted 31415 restored 0 elapsed 137.079
+processed 65536 fully retained 43532 trimmed 22004 deleted 32880 restored 0 elapsed 143.603
+processed 69632 fully retained 46290 trimmed 23342 deleted 35163 restored 0 elapsed 155.881
+processed 73728 fully retained 48760 trimmed 24968 deleted 37169 restored 0 elapsed 165.267
+processed 77824 fully retained 51456 trimmed 26368 deleted 39018 restored 0 elapsed 173.246
+processed 81920 fully retained 54483 trimmed 27437 deleted 40736 restored 0 elapsed 184.637
+processed 86016 fully retained 56775 trimmed 29241 deleted 43236 restored 0 elapsed 190.971
+processed 90112 fully retained 59453 trimmed 30659 deleted 47661 restored 0 elapsed 194.476
+processed 94208 fully retained 62037 trimmed 32171 deleted 53666 restored 0 elapsed 198.319
+processed 98304 fully retained 65905 trimmed 32399 deleted 53926 restored 0 elapsed 199.227
+processed 102400 fully retained 68641 trimmed 33759 deleted 56026 restored 0 elapsed 204.847
+processed 106496 fully retained 71166 trimmed 35330 deleted 58069 restored 0 elapsed 219.602
+processed 110592 fully retained 73845 trimmed 36747 deleted 59948 restored 0 elapsed 229.449
+processed 114688 fully retained 76313 trimmed 38375 deleted 62058 restored 0 elapsed 251.445
+processed 118784 fully retained 78956 trimmed 39828 deleted 64532 restored 0 elapsed 259.623
+processed 122880 fully retained 81505 trimmed 41375 deleted 66708 restored 0 elapsed 296.078
+processed 126976 fully retained 83811 trimmed 43165 deleted 69683 restored 0 elapsed 306.22
+processed 131072 fully retained 86455 trimmed 44617 deleted 72368 restored 0 elapsed 315.464
+processed 135168 fully retained 89217 trimmed 45951 deleted 73929 restored 0 elapsed 334.43
+processed 139264 fully retained 91760 trimmed 47504 deleted 76387 restored 0 elapsed 352.303
+processed 143360 fully retained 94857 trimmed 48503 deleted 77931 restored 0 elapsed 361.657
+processed 147456 fully retained 97705 trimmed 49751 deleted 79599 restored 0 elapsed 378.596
+processed 151552 fully retained 100425 trimmed 51127 deleted 81983 restored 0 elapsed 394.709
+processed 155648 fully retained 103267 trimmed 52381 deleted 83647 restored 0 elapsed 414.715
+processed 159744 fully retained 105900 trimmed 53844 deleted 86907 restored 0 elapsed 439.538
+processed 163840 fully retained 108333 trimmed 55507 deleted 89399 restored 0 elapsed 489.571
+processed 167936 fully retained 110386 trimmed 57550 deleted 94661 restored 0 elapsed 502.964
+processed 172032 fully retained 112101 trimmed 59931 deleted 98333 restored 0 elapsed 533.641
+processed 176128 fully retained 114772 trimmed 61356 deleted 100505 restored 0 elapsed 543.886
+processed 180224 fully retained 117355 trimmed 62869 deleted 104317 restored 0 elapsed 564.415
+processed 184320 fully retained 119776 trimmed 64544 deleted 106576 restored 0 elapsed 601.515
+processed 188416 fully retained 122088 trimmed 66328 deleted 109069 restored 0 elapsed 613.042
+processed 192512 fully retained 124317 trimmed 68195 deleted 113053 restored 0 elapsed 639.012
+processed 196608 fully retained 126882 trimmed 69726 deleted 115181 restored 0 elapsed 663.798
+processed 200704 fully retained 129281 trimmed 71423 deleted 119854 restored 0 elapsed 688.238
+processed 204800 fully retained 131790 trimmed 73010 deleted 122013 restored 0 elapsed 712.619
+DELETION deleted 122107 restored 0 queries 390092 emptyrows 17634 selected 205049
+FINAL risk_rows 0 safe_rows 0 tested 205049 passed 131959 failed 73090 atoms 4228163 failure_row_atoms 122107 seconds 713.187

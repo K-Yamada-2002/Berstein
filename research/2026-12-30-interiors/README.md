@@ -43,3 +43,41 @@ python3 -BS "$p/inspect_sides.py"
 ```
 
 No new interval endpoint, no global M'=M'', and no Lean claim.
+
+## Lower-frontier guard and two elementary corollaries
+
+The three-ban returning cover itself cannot be used with an arbitrary
+legal tail at a global height cap below 4.3591. For every sufficiently
+long pad of 2s the periodic outward tail (311121)^infinity is legal:
+all cyclic length-five windows and the junction avoid 1313, 3131,
+21312. At a later 3 the two outward six-digit prefixes are
+121113 and 111213. Their even matrices are (8,29;11,40) and
+(7,26;11,41), respectively, so allowing both remainders in [0,1]
+gives the exact lower height
+
+    3 + 29/40 + 26/41 = 7149/1640 > 4.3591.
+
+Longer padding cannot remove this maximum arbitrarily far down an
+allowed tail. This obstruction is to the universal noncentral guard
+of this specific projection construction at the current lower
+frontier or at 4.1. It does not preclude selected tails or a restricted
+language, and says nothing about a true spectral gap. A lower transfer
+must verify that the restricted family still has a returning cover
+(and sign control where needed). The exact prefix bounds can be
+replayed with elementary integer continued fractions.
+
+The derived-set identity has an endpoint completion:
+M'∖M'' is empty on [b,∞). Indeed b itself is in M'' because of the
+already verified interval immediately to its right, and Hall's ray
+handles the portion above 4.528. This does not assert interiority at
+b or the full support identity at that boundary point.
+
+As a consequence of the upper box dimension bound, for any exponent
+sigma strictly between that bound and 1 and any fixed local window
+above b, the number of true complementary gaps of length >=r
+with both endpoints in the window is O(r^(-sigma)): their left
+endpoints are r-separated in the boundary. The same holds for
+bounded common interior components wholly in the window. Summing
+dyadic size bins gives total length O(r^(1-sigma)) of these
+components of length <=r. No explicit numerical exponent or
+constant is claimed.

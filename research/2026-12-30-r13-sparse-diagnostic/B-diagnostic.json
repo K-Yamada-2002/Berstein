@@ -1,0 +1,219 @@
+[
+  {
+    "round": 13,
+    "total_target_rows": 417256,
+    "rows_with_deletion": 154470,
+    "deleted_atoms": 218670,
+    "first_failed_cell": {
+      "row": 1526,
+      "left_state": 0,
+      "right_state": 1,
+      "sign": 1,
+      "ratio_bin": 269,
+      "ratio_lo": "462327232939/1099511627776",
+      "ratio_hi": "465005202217/1099511627776",
+      "deleted_atoms": [
+        196
+      ]
+    },
+    "first_six_failed_rows": [
+      {
+        "row": 1526,
+        "left_state": 0,
+        "right_state": 1,
+        "sign": 1,
+        "ratio_bin": 269,
+        "ratio_lo": "462327232939/1099511627776",
+        "ratio_hi": "465005202217/1099511627776",
+        "deleted_atoms": [
+          196
+        ]
+      },
+      {
+        "row": 1527,
+        "left_state": 0,
+        "right_state": 1,
+        "sign": 1,
+        "ratio_bin": 270,
+        "ratio_lo": "465005202217/1099511627776",
+        "ratio_hi": "467698683277/1099511627776",
+        "deleted_atoms": [
+          196
+        ]
+      },
+      {
+        "row": 1528,
+        "left_state": 0,
+        "right_state": 1,
+        "sign": 1,
+        "ratio_bin": 271,
+        "ratio_lo": "467698683277/1099511627776",
+        "ratio_hi": "235203882985/549755813888",
+        "deleted_atoms": [
+          196
+        ]
+      },
+      {
+        "row": 1529,
+        "left_state": 0,
+        "right_state": 1,
+        "sign": 1,
+        "ratio_bin": 272,
+        "ratio_lo": "235203882985/549755813888",
+        "ratio_hi": "473132540665/1099511627776",
+        "deleted_atoms": [
+          196
+        ]
+      },
+      {
+        "row": 1530,
+        "left_state": 0,
+        "right_state": 1,
+        "sign": 1,
+        "ratio_bin": 273,
+        "ratio_lo": "473132540665/1099511627776",
+        "ratio_hi": "475873098257/1099511627776",
+        "deleted_atoms": [
+          196
+        ]
+      },
+      {
+        "row": 1531,
+        "left_state": 0,
+        "right_state": 1,
+        "sign": 1,
+        "ratio_bin": 274,
+        "ratio_lo": "475873098257/1099511627776",
+        "ratio_hi": "239314765083/549755813888",
+        "deleted_atoms": [
+          196
+        ]
+      }
+    ],
+    "top_pair_deletions": [
+      {
+        "left_state": 49,
+        "right_state": 30,
+        "sign": 1,
+        "deleted_atoms": 3401
+      },
+      {
+        "left_state": 8,
+        "right_state": 30,
+        "sign": 0,
+        "deleted_atoms": 1687
+      },
+      {
+        "left_state": 47,
+        "right_state": 30,
+        "sign": 1,
+        "deleted_atoms": 1304
+      },
+      {
+        "left_state": 48,
+        "right_state": 30,
+        "sign": 1,
+        "deleted_atoms": 1133
+      },
+      {
+        "left_state": 51,
+        "right_state": 48,
+        "sign": 0,
+        "deleted_atoms": 902
+      },
+      {
+        "left_state": 4,
+        "right_state": 30,
+        "sign": 0,
+        "deleted_atoms": 790
+      },
+      {
+        "left_state": 54,
+        "right_state": 30,
+        "sign": 1,
+        "deleted_atoms": 776
+      },
+      {
+        "left_state": 51,
+        "right_state": 47,
+        "sign": 1,
+        "deleted_atoms": 699
+      },
+      {
+        "left_state": 48,
+        "right_state": 30,
+        "sign": 0,
+        "deleted_atoms": 618
+      },
+      {
+        "left_state": 50,
+        "right_state": 30,
+        "sign": 1,
+        "deleted_atoms": 599
+      },
+      {
+        "left_state": 51,
+        "right_state": 8,
+        "sign": 1,
+        "deleted_atoms": 596
+      },
+      {
+        "left_state": 51,
+        "right_state": 1,
+        "sign": 0,
+        "deleted_atoms": 579
+      }
+    ],
+    "max_atom_deletions": [
+      [
+        207,
+        10214
+      ],
+      [
+        206,
+        8541
+      ],
+      [
+        0,
+        8321
+      ],
+      [
+        1,
+        6249
+      ],
+      [
+        2,
+        6109
+      ],
+      [
+        3,
+        5231
+      ],
+      [
+        4,
+        3683
+      ],
+      [
+        5,
+        3362
+      ],
+      [
+        205,
+        3185
+      ],
+      [
+        201,
+        2799
+      ],
+      [
+        200,
+        2691
+      ],
+      [
+        196,
+        2637
+      ]
+    ],
+    "occupied_pairs": 4004
+  }
+]

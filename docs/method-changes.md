@@ -2064,3 +2064,31 @@ version remains separate until it is independently replayed.
   no nonzero period. Left law only, not a general right-end law,
   not proof any particular gap occurs.
   [Independent analytical reconstruction](../theory/verified/2026-12-30-plateau-left-law/README.md).
+
+- **Change:** restrict the sparse true-hull R13 demand to the widest
+  guarded root in each language, resume old exact local receipts,
+  and count failure geometry rather than repeat the full table.
+  **Scope:** four completed local waves A11–13/B13, no closed cover.
+  Right mandatory state 27 accounts for 78.07% failure among its
+  A13 targets; 0/19,442 mapped child atoms occur in the old or new
+  mask. The exact mandatory 3 step therefore does not itself
+  repair the holes; its successor past shape occupies only 5.3%
+  of the coarse domain, motivating restricted incoming shape classes.
+  [Failure localization and exact transport](../research/2026-12-30-r13-sparse-diagnostic/README.md).
+
+- **Change:** replace a single bad-edge path by a same-length path
+  in the full-dimension primitive component, use exact matrix
+  Jacobian transport and rare-event periodic normalization.
+  **Scope:** applying the endpoint phase law on both sides of
+  five already identified common gaps above 4.52, including
+  a degree-four left example. Exact independent finite check
+  of 407 first-deviation leaves and all seams. No general
+  right-plateau theorem or newfound gap.
+  [Proof and reproduction](../theory/verified/2026-12-30-plateau-left-law/right-examples.md).
+
+- **Lower-frontier stress test:** the legal periodic three-ban
+  tail (311121)^∞ has a noncentral height at least 7149/1640,
+  regardless of a long all-2 prefix. Thus projection alone
+  cannot supply a universal low-height guard; a restricted
+  returning family must be independently certified.
+  [Explicit prefix obstruction](../research/2026-12-30-interiors/README.md#lower-frontier-guard-and-two-elementary-corollaries).

@@ -1,0 +1,62 @@
+# Five common gaps and both one-sided dimension laws
+
+Four common gaps are already certified in the [independent largest-gap audit](../../../research/2026-12-28-codex-audit/pr152-largest-proof-audit.md). The fifth, (nu,mu) from Erazo–Matheus–Moreira equation (4), is independently rechecked here. As in the main [finite component dichotomy](../2026-12-28-component-dichotomy/proof.md), the all-2 component carries maximal dimension for a sufficiently fine outer overlap graph with ceiling c+e_k<4.52173 and c in (4.082,4.52173). We use it only at a cap c strictly inside the gap, possible for each of the five even though b of rank 3 is slightly above that threshold. Denote any such gap by (a,b), s=d(a)=d(b) by continuity and the gap.
+
+## Verified finite inputs
+
+The independent check_examples.py reuses only prior standalone rational routines from the largest-gap audit (not owner proof code). It uses the four existing exact literal endpoint pairs and the fifth pair from the pinned proposal:
+- nu: left head 12134431, cycle 131312131311; right head 13123122131312, cycle 12131312;
+- mu: left head 12134443113131, cycle 213131113131; right head 13123123313121, cycle 313111313121.
+
+All heights use the invariant rational hull [1/5,5/6] for the full four-digit alphabet. Bracket radical endpoints with 180-bit sqrt intervals. For every gap an exhaustive oriented radius-17 window search includes all globally centered maxima from slightly below a to slightly above b (margin 10^-15 beyond rational brackets), projecting to exactly four central prefixes (two endpoints and reversals) at radius 12 or 14 for the fifth. Every first outward change that increases a left endpoint arm or decreases a right endpoint arm is ruled out by a local lower-height violation above the enlarged cap, allowing at most two arbitrary further digits and checking all branches. The checked range through the head plus 18 context digits plus a period suffices for all later first deviations by exact repetition and even parity. There are 407 such terminal leaf checks. Thus each arm at a left or right endpoint is separately at most or at least its specified extremal value throughout that prefix class under the enlarged global cap. Equality forces both arms to equal the specified ones, unique up to reversal. For rank 1 the periodic witness has two maximizing phases (0,2); the two orientations accommodate them.
+
+The pure period 31312121 at the first left end padded by 2s after arbitrarily many complete repetitions is safe at a: the left first changed digit is 1->2 after even prefix and the right 3->2 after odd prefix at both maximizing phases, decreasing the tails. Other sites/seams have height <a by 108 radius-18 checks on 12 repetitions including all local phase/seam types. The remaining nine nonperiodic witnesses have all noncentral heights and both all-2 seams strictly <a by exact radius-18 windows across sufficiently many periods. All their asymptotic cycles are reversible up to rotation, checked exactly. The prescribed bilateral words attain their maxima. Increasingly long padded copies yield Lagrange limsup at the same height by contraction and noncentral cap. Compactness and the window exclusions preclude all of (a,b); the fifth is therefore indeed a common gap, already identified in the cited paper. Independent algebraic coefficients give
+\[
+ \nu=\frac{14897869529071335}{3295007670499246}
+       -\frac{4\sqrt{49321}}{535858471}-\frac{\sqrt{103037}}{6149026},
+ \quad
+ \mu=\frac{7910582823919640473+39188975192\sqrt{49321}}
+                  {1749630386671209705}.
+\]
+The two radicands and their product are nonsquares. The owner examples.py and independent.py replays also matched byte-exactly (wall 1.519s and 1.209s, exit 0); the new independent full window/first-change/seam/algebra test completed in 2.721s wall and is reported in examples-independent.json. No literature-priority claim.
+
+## Component and left endpoints
+
+Choose c with a<c<min(b,4.52173) and k so c+e_k<min(b,4.52173) where e_k is the height oscillation bound. The finite overlap shift Y allowing central windows with minimum <=c equals X_a: all paths have heights <=c+e_k<b and hence <=a by the gap, and every X_a path passes. Its all-2 component P is primitive and has dimension s by the verified component theorem. The padded left witnesses checked above give paths equal to 2s at both ends and all edges good, so they lie in P. Their limits as padding moves arbitrarily far include the left maximizing witnesses, and in the primitive product law (1) omega has full support P. By the exact plateau criterion d(a-r)<d(a) for all small r. Thus a is in S and the general left law applies. The right witnesses' asymptotic cycles also belong to P, since strict seam tests give a connection between each and all-2 in one direction, reversal symmetry of Y and cyclic reversibility giving the other. Their right witnesses' noncentral edges are good and the central edge is bad (minimum >=b-e_k>c).
+
+## One bad edge and transfer of a fixed path
+
+Any word in X_b whose maximum >a must have a maximizing site with value b. If supremum is not attained, take translates approaching b; their limiting centered word is one of the prescribed right endpoints. Close enough translates agree on the finite extremal prefixes, and separate coordinate minima then force their height >=b, impossible without attainment. Thus such a word is a translate of a designated endpoint. For words in X_{b+r}, bad edges have height >c, and uniformly agree with one of the two right orientations on any fixed prefix as r->0. Otherwise by compactness a limit in X_b at that site contradicts the preceding classification and noncentral bound. At a bad edge the enlarged-cap first-change tests give
+\[
+ 0\le x-x_*,\ 0\le y-y_*,\
+ (x-x_*)+(y-y_*)\le r.\tag{13}
+\]
+Both outward digits are prescribed through scales comparable to r, and consecutive bad edges are at least c_0 log(1/r) apart (the long matched prefix has only the one bad edge).
+
+Fix an orientation. Pick two vertices on its respective periodic ends, far enough out, and the intervening fixed path D contains the whole extremal prefix and only the central bad edge. Choose endpoints far enough out for a second path C of the same length through P joining those vertices (primitivity). In any origin-specified cyclic word with just this one bad edge, replace the prescribed D by C and keep its long return path R unchanged; R is inside P since it connects vertices in P. Conversely any periodic path in X_a with C at those indices allows this replacement. The fixed overlap vertices ensure the same labels on seams, and global maximum of the new word occurs at the central bad edge, hence >=b by the gap. The same construction with independent infinite P continuations at the two boundaries defines two fixed arm sets, and the actual right endpoint arms are their separate minima by (13) or independence and gap. They are regular graph-directed sets with fixed fractional-linear prefixes.
+
+For a finite segment W let J_W(x,y)=(x,1)M_W(y,1)^T, with M_W the product of symmetric digit matrices, x the fraction immediately before W outward left, and y starting immediately after W outward right. On a cylinder with segment C, product law (1) in exterior coordinates is
+\[
+                    Z^{-1}J_C(x,y)^{-2s}dm(x)dm(y).\tag{14}
+\]
+This follows by choosing its first mark and transporting its fixed right prefix, whose Hausdorff s-Jacobian cancels the corresponding height factor. For long R the periodic weight ratio at frozen s after insertion D rather than C equals
+\[
+            (J_C/J_D)^{2s}(1+O(e^{-c_1 n})),\tag{15}
+\]
+evaluated on the exterior fractions of CR, n=|CR|. Indeed the period eigenvalue is trace up to exponentially small relative error by determinant +/-1, and the long-return matrix divided by its continuant has rank-one expansion (y,1)^T(x,1)+O(Q_R^{-2}). The two actual exterior fractions agree with their truncated prefix values exponentially. Multiply (14),(15) and transform to the actual marked arms X,Y after insertion; symmetry of the digit matrices and the two fixed Hausdorff Jacobians give
+\[
+                    Z^{-1}(e+X+Y)^{-2s}dm(X)dm(Y).\tag{16}
+\]
+There is no need to posit a full independent-arm equilibrium at cap b+r; this is the measure of one insertion relative to the good component.
+
+## Counting and right law
+
+Take T>0 fixed, n=floor(r^{-epsilon}) for sufficiently small epsilon, and use periodic maximum measure P_n^* with exponential interval discrepancy for B(x)nu on (b,b+Tr]. Hölder d gives d(b+Tr)-s=O(r^alpha) for some alpha>0; freeze the exponent at s at relative error O(n r^alpha). For one specified bad site the prescribed stopped prefixes in (13) give total cyclic weight O(r^{2s}); the remaining free fragment sum is bounded by the uniform word bounds at d(b+Tr), with freezing exponent costing exp(O(nr^alpha)). For two bad sites rotate to take the shorter separation j>=c_0 log(1/r); the overlapping-prefix calculation in Section 2 of proof.md adds a factor O(2^{-sj}+r^s), summing a bounded number of free segments. The union of prescribed prefixes fits within n/2+O(log(1/r)), so the circular overlap causes no new identification. Hence pair weight O(r^{2s+xi_0}) for fixed xi_0>0. After 1/n and r^{-2s} rescaling, paths with multiple bad edges cost O(n r^{xi_0}); selected total normalized mass is bounded by one-site estimate. Choose epsilon<min(alpha,xi_0)/3. Every word contributing H>b has at least one bad site; periodic equality at b is impossible by unique nonperiodic witness. Count the one-bad paths by rotation and drop the 1/n. Their central segment D is prescribed for small r and (15) applies.
+
+Replace the weighted law on C by (14) with the periodic marginal comparison at a on the block containing C and n/4 exterior digits each side. The finite truncated arm coordinates and insertion weights have exponentially small errors and threshold bands of the same width have exponentially small mass by the regularity of the fixed arms. Thus after convolution in scaled coordinate (h-b)/r at frequencies R<=r^{-K} for any fixed K, the discrepancy is a power of r (the exponential errors tolerate all resulting polynomial factors). The same applies to restriction of P_n^* via its exponential interval discrepancy, by cumulative-function integration by parts as in (10) of density.md. Other discarded errors above are mass/TV errors. Divide by B(b)=B(a)>0, using Hölder B and bounded scaled mass. The result is the scaled measure of (16), summed over the orientations.
+
+Use the exact similarity/phase construction of proof.md at the two minimizing arms, with coordinate sign reversed. Linearize the sum of their positive deficits and apply the product strip estimate. There is no angular restriction: the full wedge is u,w>=0, u+w<1. It gives d(b+r)-d(b)=r^{2s}(F_+(log(1/r))+O(r^xi)), with the same phase formula but prefactor b^{-2s}/(BZ) and full positive triangle; the coefficient is bounded above and below by the regularity of these two minima. Positivity means b is in S as well. The derivative profile also holds from the right: use the fixed images of the P arms in the smoothing proof (8), the full triangle instead of winner comparisons in (9), the convolution comparison just proved in place of (10), and unchanged high-frequency modulus and interpolation. Thus r^{1-2s}d'(b+r u) has the corresponding projected phase density with power L^p error. These are applications under the verified finite conditions, not a general right endpoint classification.
+
+## Exact log periods and scope
+
+The computed even period traces are 321 (field sqrt(103037), eigenvalue (321+sqrt(103037))/2) and 5330 (field sqrt(49321), eigenvalue 2665+12sqrt(49321)). The first left endpoint among the ranked four uses the first field, all the others the second. These give common log periods twice the log eigenvalue, with no minimal-period or nonconstancy assertion. The fifth nu has both fields, giving a concrete degree-four left endpoint with both incommensurable phases, strict dilation liminf/limsup and truly nonperiodic coefficient; its right mu uses the second field. In particular all five gaps are dimension plateaus with both ends in S; d' is zero at both endpoints by the power bounds (2s>1) and constancy on the opposite side. All are above 4.52, not within the conjecture interval. No new gap, proof of interiority, or priority claim.
