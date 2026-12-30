@@ -33,6 +33,23 @@ def preparedCoverageCheck (bounds : WidthBounds) (groups : PreparedGroups) : Boo
           let v : GroupCase := ⟨c,other,side,flip⟩
           (groups c.rankTest v.index).contains (prepareCase bounds v)
 
+/-- Share the reference geometry across every side/flip check.
+The box cache is built by exact Lean evaluation, not supplied externally. -/
+def exactOtherCache : Array (List Bnd) :=
+  (List.range 42).toArray.map otherBounds
+
+def preparedCoverageFast (bounds : WidthBounds) (groups : PreparedGroups) : Bool :=
+  let cache := exactOtherCache
+  cutCandidates.all fun c =>
+    let known := coordinateBox c.landing c.remain c.last
+    (List.range 42).all fun other =>
+      let others := cache[other]?.getD []
+      let width := bounds c.landing other c.origin (c.word.take c.s)
+      [false,true].all fun side =>
+        [false,true].all fun flip =>
+          let v : GroupCase := ⟨c,other,side,flip⟩
+          (groups c.rankTest v.index).contains ⟨v,known,others,width⟩
+
 def preparedProjections (v : PreparedCase) (k : Int) : List Bnd :=
   if v.v.c.s=0 || decide ((if v.v.side then cut k else 1/cut (k+1)) ≤ v.width)
   then v.others.map fun o => orientedProjection v.v.side v.v.flip v.known o (cut k) (cut (k+1))

@@ -5,7 +5,7 @@ object and source must be checked against the prior archive manifests."""
 from pathlib import Path
 import argparse, json, os, shutil, subprocess
 a=argparse.ArgumentParser()
-a.add_argument('--mode',choices=['batch','ordinary','sparse'],required=True)
+a.add_argument('--mode',choices=['batch','ordinary','sparse','id'],required=True)
 for k in ('repo','lean-bin','core','rank','branch','out'):
     a.add_argument('--'+k,required=True,type=Path)
 a.add_argument('--lean-path',required=True)
@@ -42,6 +42,9 @@ extra=[v.branch/(m+'.o') for m in
 if mode=='batch':
     new=[compile_module('HazelRankBatchReplay19',src/'HazelRankBatchReplay19.lean',True)]
     target='rank-batch-native'
+elif mode=='id':
+    new=[compile_module('HazelOrdinaryIdReplay19',src/'HazelOrdinaryIdReplay19.lean',True)]
+    target='ordinary-id-native'
 elif mode=='ordinary':
     extra += [v.branch/(m+'.o') for m in ['HazelDuties35','HazelProtectOne19',
         'HazelProtectRecursive19','HazelLongDonor','HazelLongTerminal19',

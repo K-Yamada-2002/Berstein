@@ -64,7 +64,7 @@ once per cut candidate. The separately checked preparedCoverageCheck
 requires the reference exact value for every needed case. -/
 def makePreparedGroups (bounds : WidthBounds) : Std.HashMap (Nat × Nat) (List PreparedCase) := Id.run do
   let mut g : Std.HashMap (Nat × Nat) (List PreparedCase) := {}
-  let cache := (List.range 42).toArray.map otherBounds
+  let cache := exactOtherCache
   for c in cutCandidates do
     let known := coordinateBox c.landing c.remain c.last
     for other in List.range 42 do
@@ -92,7 +92,7 @@ def run (args : List String) : IO Unit := do
   let g := makePreparedGroups bounds
   IO.eprintln s!"generated {g.size} groups"
   let groups : PreparedGroups := fun r index => (g[(r,index)]?).getD []
-  unless preparedCoverageCheck bounds groups do throw (IO.userError "group completeness")
+  unless preparedCoverageFast bounds groups do throw (IO.userError "group completeness")
   IO.eprintln s!"group completeness accepted, {g.size} groups"
   let f ← IO.FS.Handle.mk resPath .read
   let mut previous : Option (Nat × Nat) := none

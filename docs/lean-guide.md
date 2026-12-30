@@ -114,5 +114,5 @@ The 30 December draft also adds
 which accepts independently checked disjoint tree batches without
 a single in-memory tree lookup, and a sparse residual census with a
 proved dense-array/sparse-lookup binding. The exact residual
-complement was already accepted; the new sparse flag census is
-being replayed. The full Branch-19 interval is not yet accepted.
+complement was already accepted; the new exact prepared flag census also passed all 2,134,049
+records in a full Lean interpreter replay. The full Branch-19 interval is not yet accepted.

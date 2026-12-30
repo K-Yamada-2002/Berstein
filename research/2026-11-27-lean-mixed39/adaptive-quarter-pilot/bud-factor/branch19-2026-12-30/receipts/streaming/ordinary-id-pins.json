@@ -1,0 +1,12 @@
+{
+  "scope": "exact ordinary ID enumeration only, no tree acceptance",
+  "rows": 405592,
+  "sha256s": {
+    "HazelOrdinaryIdReplay19.lean": "4aa3d6d474388c186ac618842fb312577e910a6850983ff7568d4667ac233656",
+    "HazelOrdinaryIdBinding19.lean": "bf7df159e29f40b51cbf93656add878ffa95d108ea0e18d4c394f5c81809da28",
+    "ordinary-id-native": "88ff80bb8f83270cf4ffd9c85cbacee9d7aa300f8f4697790dfbf5f5e758d497",
+    "rows": "97828b0f11b1209d6d0a7ffa5136442d3b136cfb56a0014da17242367651b3f0",
+    "ordinary.ids": "f7aec27eb956c12b1444f23b3c6a12a85d538affdc6cdc52a9bdccc8c0859833",
+    "ordinary-id-census-native.log": "2552d8998c0f8661a03f57b8dcd1a7672ab69f2b427475e1ac98824fccfd5b86"
+  }
+}

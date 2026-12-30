@@ -1,2 +1,4 @@
 'Berstein.HazelPreparedCensus19.prepared_projections_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelPreparedCensus19.prepared_coverage_fast_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelPreparedCensus19.prepared_fast_census_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
 'Berstein.HazelPreparedCensus19.prepared_census_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

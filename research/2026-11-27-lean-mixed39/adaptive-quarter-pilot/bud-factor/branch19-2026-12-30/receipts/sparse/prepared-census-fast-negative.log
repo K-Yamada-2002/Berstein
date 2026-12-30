@@ -1,0 +1,6 @@
+prepared sparse checker started
+width entries 7153
+all fixed flags parsed
+generated 5096 groups
+group completeness accepted, 5096 groups
+uncaught exception: sparse row rejected 8 12601

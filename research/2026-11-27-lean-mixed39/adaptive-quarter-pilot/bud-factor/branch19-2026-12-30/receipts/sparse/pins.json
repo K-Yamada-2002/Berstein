@@ -5,10 +5,10 @@
     "HazelSparseCensusReplay19.lean": "993eff2f9389682a191dafbf0f491d7a36b3601125fecb940f938b4c73d25ac6",
     "HazelSparseCensus19.lean": "e0f1fe44401d413935834ef4ba5ca489467bda97444c343e348a2c831b2ce899",
     "HazelSparseCensusCore19.lean": "fd7e27da0da8eefb77358d0323465d82b3a0374670b584511f508e51eef88f18",
-    "HazelPreparedCensusCore19.lean": "a80dc8dc2ea15aca1955d5e0e2ab4c65ad6b57c4023dd04f7193bb7ae52c3f48",
-    "HazelPreparedCensus19.lean": "de27450d1b44c1ef576fd6bf3004d58650d85f21a23090c8cfa458915ec480ef",
+    "HazelPreparedCensusCore19.lean": "f4085e22c4936f4d11f17776e922af711de3ca8ef614117a62964873b836eed4",
+    "HazelPreparedCensus19.lean": "7ffcadf7260292443001cdb59eb1ba6b727f27a1979a8d769a22d371b649fd24",
     "HazelPreparedAssembly19.lean": "c8e561318d3b8407bd80351d5df319123766b713a1c8203d40eb25536286d32e",
-    "HazelPreparedCensusReplay19.lean": "c96c55f03600de49528a31541dd71657eefdcca18da75448148008051a4f15df"
+    "HazelPreparedCensusReplay19.lean": "39d3d3708f00386963a1f6ed6d91edb64140dd6fdcae44065f80a61515fe0421"
   },
   "reference_grouped_source_sha256": "57287482cb7b628d41142126bc6dfa120e587ab75c91b9507b2f66d65404f5c1",
   "inputs": {
@@ -31,7 +31,24 @@
     "HazelPreparedCensusCore19.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "HazelPreparedCensusReplay19.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "HazelPreparedAssembly19.log": "4d6c0d12bd0c881609dc431523986fe9b2c6dea3b57c5fe488131d06498b143f",
-    "HazelPreparedCensus19.log": "21c052a957614eaa747947dda8e142c997ead52a30fe5fc1aa23ce5620ab1248"
+    "HazelPreparedCensus19.log": "c7686abfffefbbf3055278b265e4fcc80ff23afea8766a9be0d6137ae32b8f05"
   },
-  "scope": "kernel soundness and sample, sparse full replay in progress; old dense complement receipt is exact pinned full residual file"
+  "scope": "kernel soundness, exact pinned full residual complement and prepared flag-census actual replay; the full interval certificate is not accepted",
+  "prepared_negative": {
+    "log_sha256": "8a778add4e30b39f83ea1944ea7c450795329c1d8ef4d351b1acdc07919dfb8f",
+    "exit": "1"
+  },
+  "prepared_full": {
+    "exit": 0,
+    "records": 2134049,
+    "rows_with_nonempty_candidate_groups": 583546,
+    "atoms_in_these_rows": 1292857,
+    "group_count": 5096,
+    "execution": "Lean interpreter (lean --run), not kernel reduction",
+    "log_sha256": "c73f887ae77377e2e89f3a49e2b24aa11581f1572087e64938a15f8dcd7c9116",
+    "core_sha256": "f4085e22c4936f4d11f17776e922af711de3ca8ef614117a62964873b836eed4",
+    "replay_sha256": "39d3d3708f00386963a1f6ed6d91edb64140dd6fdcae44065f80a61515fe0421",
+    "reference_prefix_checkpoint": 1530000,
+    "negative_control_exit": 1
+  }
 }

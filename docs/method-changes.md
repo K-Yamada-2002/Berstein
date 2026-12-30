@@ -931,3 +931,14 @@ rows of the first 65,000 rank1 records pass this long hybrid check.
   The interval implication still requires every normal and recursive
   coverage, the full residual census and the fixed global guards.
   [Source and receipts](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/branch19-2026-12-30/README.md).
+
+
+- **Exact prepared census cache (30 December, draft):** share the
+  known continued-fraction coordinate box per cut candidate,
+  the independently generated four-digit other-arm bounds per state,
+  and the width threshold per candidate/state. Prove equality of the
+  faster group test and census with the reference checker. All
+  2,134,049 actual residual records pass the prepared Lean replay;
+  independently enumerate all 405,592 ordinary IDs. This removes a
+  large finite-census bottleneck, not the remaining normal and
+  recursive coverage work. [Proof and exact receipts](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/branch19-2026-12-30/README.md).

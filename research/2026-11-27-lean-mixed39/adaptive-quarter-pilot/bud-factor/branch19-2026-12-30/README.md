@@ -175,7 +175,7 @@ passed (260 rows with nonempty candidate groups, 295 atoms in those
 rows). Changing one required flag to an unconditional flag of
 another form, retaining the total flag count, caused rejection at
 rank 8, row 12601. This is a targeted negative control, not a
-completeness test. The full residual stream replay is in progress.
+completeness test. The reference full residual stream was superseded by the exact prepared replay below.
 Two native linking attempts were stopped before a sample acceptance;
 the successful sample was run using Lean's interpreter.
 The exact input, source and previous complement pins are in
@@ -222,9 +222,7 @@ the full interval proof merely to replay the flag census.
       branch-width-limits.tsv full-flags.txt bres full
 
 This is a checker optimization, not a different numerical
-construction or a new endpoint. At this checkpoint the prepared
-full replay is running; the earlier reference sparse sample and
-dense complement are separately accepted as stated above.
+construction or a new endpoint. The final prepared full replay passed: see the completed receipt below. The earlier reference sparse sample and dense complement are separately accepted as stated above.
 
 For an independent rebuild use the same pinned rebuild command
 described above, additionally selecting targets
@@ -234,3 +232,40 @@ HazelPreparedAssembly19 and HazelPreparedCensusReplay19.
 The refactored old grouped checker imports the shared sparse
 computational core; its proof, the partitioned theorem and all
 new proof modules were rebuilt successfully.
+
+## Completed prepared residual replay and ordinary census (30 December)
+
+The final exact prepared group checker shares the reference
+continued-fraction coordinate boxes once per cut candidate and
+the other-arm boxes in an exact 42-entry array. The kernel proved
+prepared_coverage_fast_exact and prepared_fast_census_exact, so
+the faster runtime computes the same Boolean premise of the
+prepared interval implication. All updated proof modules were
+recompiled; only the standard axioms were reported.
+
+**The prepared Lean interpreter has accepted all 2,134,049 pinned
+residual records in one full run (exit 0).** There are 5,096
+complete candidate groups, 583,546 residual rows with a nonempty
+candidate group and 1,292,857 atoms in those rows. These counts
+refer to candidate groups before the width filter, not the count
+of individual marked flags. The negative control again rejected
+rank 8, row 12601. The prior exact dense complement replay uses
+the same SHA-256-pinned residual input; the dense/sparse lookup
+theorem proves the mathematical binding. See the [full output](receipts/sparse/prepared-census-fast-full.log)
+and [pins](receipts/sparse/pins.json).
+
+The independent native [ordinary ID census](source/HazelOrdinaryIdReplay19.lean)
+also accepted all **405,592** exact unmonitored nonempty IDs.
+[The binding theorem](source/HazelOrdinaryIdBinding19.lean) proves
+that this enumeration equals the required partition target. Use
+build-native.py --mode id and run ordinary-id-native rows ordinary.ids.
+This verifies the complete target list, not every local cover.
+
+The updated [partial normal-coverage receipt](receipts/streaming/partial-latest.json)
+counts only completed selected geometry and accepted flag/hybrid
+repairs. Ten ordinary repair rows failed both finer S=32 and the
+alternative all-pair traversal at S=16. These are unresolved
+sufficient-certificate searches, not a gap or mathematical obstruction.
+The complete normal, recursive and remaining global obligations
+are still not all accepted. **No new Lean interval endpoint is
+claimed.**
