@@ -1,0 +1,1 @@
+literal A descendant; geometry 251 / bin -106 / slice 3 / atom 50; checked 426409 rectangles

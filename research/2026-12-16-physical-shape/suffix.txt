@@ -1,0 +1,4 @@
+4 152 4 of 125 combined width 0.27519385624664083 111/11 (Fraction(3, 5), Fraction(5, 8))
+6 152 10 of 125 combined width 0.2608235440415418 111/11 (Fraction(14, 23), Fraction(23, 37))
+8 152 27 of 125 combined width 0.2588281111497258 111/11 (Fraction(53, 87), Fraction(87, 140))
+A atoms 8..61 (zero-based)
