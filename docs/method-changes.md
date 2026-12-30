@@ -2527,3 +2527,26 @@ Finite regular approximations from above improve the dimensions
 within the height allowance. Applying these models to
 [interiority](../research/2026-12-30-nearest/transfer.md) still
 requires a persistent projection interval.
+
+### 30 December 2026 · Conjugate constraints on tied maxima
+
+For two equal peaks with eventually periodic exteriors, multiply
+the height by the middle continuant. The
+[primitive polynomial of the resulting sum](../research/2026-12-30-conjugate-bounds/arithmetic.md)
+bounds the possibilities for the norm in the quadratic case.
+Together with extremal unmarked tails for single peaks, this gives
+finiteness of the finite-marker orbits at any irrational right end
+of a gap above 4. The
+[divisibility bound and enumeration](../research/2026-12-30-conjugate-bounds/sweep.md)
+also apply away from gaps. With nonzero trace and leading coefficient
+at most 512 there are 347 such tied heights between 4.1 and 4.32.
+[Changing both exteriors](../research/2026-12-30-conjugate-bounds/density.md)
+gives accumulation and, with binary smoothing, positive lower density
+on both sides. Neither establishes interiority.
+
+For a right endpoint outside the Lagrange spectrum, count
+[groups of markers which can be connected](../research/2026-12-30-conjugate-bounds/width.md)
+through the lower shift. This bounds the number of scales in a cover
+of near-maximizers and the convergence exponent of the
+denominator cutoff, including rational endpoints and odd peak
+separations.
