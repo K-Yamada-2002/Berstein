@@ -2104,3 +2104,15 @@ version remains separate until it is independently replayed.
   T1 (and a long chain ban through T3). These are not unrestricted
   spectral gaps or new interval inclusions.
   [Source and independent check](../research/2026-12-30-3132/independent-2026-12-30/README.md).
+
+- **Change:** exploit exact ties between two returning Möbius maps in
+  a low tail language. A symmetric bilinear residual is covariant
+  under the two opposite product maps, and projection exclusions
+  certify all inverse branches, not just sampled fiber points.
+  **Scope:** explicit positive-dimensional binary fibers at realizable
+  periodic pasts, a nonsquare determinant obstruction to making the
+  same projectivity a finite marked Perron equation, and
+  log(1/I) ≥ (L²−O(L))/(eρ) for the possible centered interval radius.
+  Zero radius is allowed. The lower-radius and long-branch-count
+  claims remain in review, and no spectral interval/gap is claimed.
+  [Independent proof](../theory/verified/2026-12-30-projective-mirrors/README.md).
