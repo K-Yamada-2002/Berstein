@@ -269,3 +269,5 @@ sufficient-certificate searches, not a gap or mathematical obstruction.
 The complete normal, recursive and remaining global obligations
 are still not all accepted. **No new Lean interval endpoint is
 claimed.**
+
+Final 30 December checkpoint: **405,592/405,592** ordinary geometry rows and **405,580** selected safe ordinary covers; 12 unresolved ordinary repairs. Rank 6: **370,000** geometry and **369,999** safe selected covers, 1 unresolved within these batches. Exact per-batch and repair receipts are indexed above. The overall interval claim remains unchanged.
