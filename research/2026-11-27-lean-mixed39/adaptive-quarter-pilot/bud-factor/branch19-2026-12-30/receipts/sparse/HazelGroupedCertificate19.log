@@ -1,0 +1,12 @@
+'Berstein.HazelGroupedCertificate19.cached_grouped_check_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berstein.HazelGroupedCertificate19.cached_grouped_checked_interval_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berstein.HazelGroupedCertificate19.grouped_accepts_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berstein.HazelGroupedCertificate19.grouped_checked_interval_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

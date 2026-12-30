@@ -1,0 +1,4 @@
+'Berstein.HazelStreamingWitness19.first_witnesses_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelStreamingWitness19.ordinary_witnesses_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelStreamingWitness19.sparse_census_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelStreamingWitness19.streamed_interval_subset' depends on axioms: [propext, Classical.choice, Quot.sound]

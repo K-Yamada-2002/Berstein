@@ -922,3 +922,12 @@ rows of the first 65,000 rank1 records pass this long hybrid check.
   invariance is proved, but flagged arrivals still need checking.
   [Proof and replay](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/branch19-2026-12-30/README.md).
   No fully accepted new interval.
+
+- **Lean draft (30 December, continued):** check required flags on
+  sparse residual records, prove that the previous dense complement
+  fold gives exactly the same residual lookup, and assemble local
+  tree witnesses by complete, disjoint row-ID partitions. This avoids
+  retaining a global tree store and recomputing the dense complement.
+  The interval implication still requires every normal and recursive
+  coverage, the full residual census and the fixed global guards.
+  [Source and receipts](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/branch19-2026-12-30/README.md).

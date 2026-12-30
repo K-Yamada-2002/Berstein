@@ -1,4 +1,5 @@
 import HazelFiniteChecks19
+import HazelSparseCensusCore19
 
 /-! Sound grouping by rank and state/parity row prefix, as in the
 large native flag replay. A group lookup may be implemented by a
@@ -13,29 +14,6 @@ open Berstein.HazelFiniteChecks19 Berstein.HazelFlagHeight19
 
 set_option maxRecDepth 50000
 set_option maxHeartbeats 8000000
-
-structure GroupCase where
-  c : CutCandidate
-  other : Nat
-  side : Bool
-  flip : Bool
-  deriving DecidableEq, Repr
-
-def GroupCase.index (v : GroupCase) : Nat :=
-  ((if v.side then v.other else v.c.landing)*42 +
-    (if v.side then v.c.landing else v.other))*2 + (if v.flip then 1 else 0)
-
-abbrev Groups := Nat → Nat → List GroupCase
-
-/-- All exact cases appear at their rank and row-prefix group.
-This check is small relative to the atom census. -/
-def groupCoverageCheck (groups : Groups) : Bool :=
-  cutCandidates.all fun c =>
-    (List.range 42).all fun other =>
-      [false,true].all fun side =>
-        [false,true].all fun flip =>
-          let v : GroupCase := ⟨c,other,side,flip⟩
-          (groups c.rankTest v.index).contains v
 
 theorem group_case_present {groups : Groups} (hc : groupCoverageCheck groups=true)
     {c : CutCandidate} (hm : c∈cutCandidates) {other : Nat} (ho : other<42)
@@ -175,13 +153,6 @@ theorem direct_census_of_grouped {bounds : WidthBounds} {flags : Flags}
 /-- As in the native replay, compute each row/candidate's other-arm
 projections once, then intersect those cached intervals with all
 residual atoms. A failed width necessity gives an empty list. -/
-def cachedProjections (bounds : WidthBounds) (v : GroupCase) (k : Int) : List Bnd :=
-  if ratioPossible bounds v.c v.other v.side k then
-    (otherBounds v.other).map fun o =>
-      orientedProjection v.side v.flip (coordinateBox v.c.landing v.c.remain v.c.last)
-        o (cut k) (cut (k+1))
-  else []
-
 theorem cached_projections_exact (bounds : WidthBounds) (v : GroupCase)
     (k : Int) (z : Nat) :
     (cachedProjections bounds v k).any (fun q => atomIntersects q z)=
@@ -189,18 +160,12 @@ theorem cached_projections_exact (bounds : WidthBounds) (v : GroupCase)
   cases h : ratioPossible bounds v.c v.other v.side k <;>
     simp [cachedProjections,h,candidateHeight,heightPossible,List.any_map,Function.comp_def]
 
-def cachedFlagCheck (flags : Flags) (v : GroupCase) (k : Int)
-    (projections : List Bnd) (z : Nat) : Bool :=
-  !(projections.any (fun q => atomIntersects q z)) ||
-    ((flags[censusId v.c v.other v.side v.flip k]?.getD []).contains
-      (⟨z,v.side,v.c.s,v.c.origin,v.c.word⟩ : Flag))
-
 theorem cached_flag_exact (bounds : WidthBounds) (flags : Flags)
     (v : GroupCase) (k : Int) (z : Nat) :
     cachedFlagCheck flags v k (cachedProjections bounds v k) z=
       checkCandidate bounds flags v.c v.other v.side v.flip k z := by
   unfold cachedFlagCheck checkCandidate
-  rw [cached_projections_exact]
+  simp only [cached_projections_exact,coreCensusId,censusId]
 
 def groupedCachedResidualCheck (bounds : WidthBounds) (flags : Flags)
     (missing : Nat → Nat → Runs) (groups : Groups) : Bool :=

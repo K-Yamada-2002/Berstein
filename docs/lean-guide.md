@@ -108,3 +108,11 @@ proved independence from the ranked masks. The first 25,000
 ordinary nonempty rows have exact complete native local-cover
 acceptance. The full Branch-19 interval and remaining rows are
 still not accepted, so the verified lower reach is unchanged.
+
+The 30 December draft also adds
+[streamed witness soundness](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/branch19-2026-12-30/source/HazelStreamingWitness19.lean),
+which accepts independently checked disjoint tree batches without
+a single in-memory tree lookup, and a sparse residual census with a
+proved dense-array/sparse-lookup binding. The exact residual
+complement was already accepted; the new sparse flag census is
+being replayed. The full Branch-19 interval is not yet accepted.

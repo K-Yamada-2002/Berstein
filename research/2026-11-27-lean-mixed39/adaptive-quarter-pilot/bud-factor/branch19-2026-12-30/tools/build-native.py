@@ -5,7 +5,7 @@ object and source must be checked against the prior archive manifests."""
 from pathlib import Path
 import argparse, json, os, shutil, subprocess
 a=argparse.ArgumentParser()
-a.add_argument('--mode',choices=['batch','ordinary'],required=True)
+a.add_argument('--mode',choices=['batch','ordinary','sparse'],required=True)
 for k in ('repo','lean-bin','core','rank','branch','out'):
     a.add_argument('--'+k,required=True,type=Path)
 a.add_argument('--lean-path',required=True)
@@ -42,7 +42,7 @@ extra=[v.branch/(m+'.o') for m in
 if mode=='batch':
     new=[compile_module('HazelRankBatchReplay19',src/'HazelRankBatchReplay19.lean',True)]
     target='rank-batch-native'
-else:
+elif mode=='ordinary':
     extra += [v.branch/(m+'.o') for m in ['HazelDuties35','HazelProtectOne19',
         'HazelProtectRecursive19','HazelLongDonor','HazelLongTerminal19',
         'HazelAtomRank19','HazelBranchMarks','HazelActiveRun19',
@@ -53,5 +53,17 @@ else:
          for m in ['HazelDirectSafe19','HazelHybridCore19','HazelHybridLong19']]
     new.append(compile_module('HazelOrdinaryHybridReplay19',src/'HazelOrdinaryHybridReplay19.lean',True))
     target='ordinary-hybrid-native'
+else:
+    extra += [v.branch/(m+'.o') for m in ['HazelDuties35','HazelProtectOne19',
+        'HazelLongDonor','HazelAtomRank19','HazelBranchMarks','HazelActiveRun19',
+        'HazelBranchProgress19','HazelBranchWidth19','HazelFlagCensus19',
+        'HazelFlagHeight19','HazelLocalArrival35','HazelRankExitPhysical',
+        'HazelRankStartPhysical']]
+    extra += [v.rank/'native-reach'/(m+'.o') for m in
+              ['HazelRankArm','HazelRankPhysical','HazelRankExitReach','HazelRankStartReach']]
+    extra.append(v.rank/'native-first'/'HazelRankPartition.o')
+    new=[compile_module(m,src/(m+'.lean'),True)
+         for m in ['HazelSparseCensusCore19','HazelSparseCensusReplay19']]
+    target='sparse-census-native'
 subprocess.run([str(v.lean_bin/'leanc'),'-O2','-o',str(v.out/target),
                 *map(str,dep+custom+old+extra+new)],cwd=v.out,check=True)

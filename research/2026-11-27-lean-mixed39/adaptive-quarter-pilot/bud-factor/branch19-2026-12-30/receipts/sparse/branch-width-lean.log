@@ -1,0 +1,3 @@
+all legal move geometry accepted
+all short-move necessary width bounds accepted; 7153 input records
+all length-one/two suffixes for long moves accepted

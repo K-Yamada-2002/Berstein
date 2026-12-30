@@ -145,3 +145,92 @@ The ordinary checker requires the original canonical box and
 whole base need, verifies the unmonitored parent, and uses the
 empty mask lookup only by the proved rank-mask invariance.
 The old rank checkers and numerical artifacts remain untouched.
+
+## Sparse residual census and streamed witness assembly
+
+The large residual complement has previously been checked with
+rank-local dense arrays (see the pinned 26 December complement
+receipt: 2,134,049 ordered records, ranks 5–19). The new
+[HazelResidualArrayBridge19](source/HazelResidualArrayBridge19.lean)
+proves that the exact parser updates and absent-row conventions match
+the sparse lookup constructed from the same records. Thus the
+complement and the required-flag test cannot refer to independently
+chosen residual sets.
+
+[HazelSparseCensus19](source/HazelSparseCensus19.lean) verifies the
+flags only on supplied residual records, using a complete grouping
+of the possible marked cuts. The exact complement requirement is
+unchanged. [HazelStreamingWitness19](source/HazelStreamingWitness19.lean)
+then derives interval membership from the actual disjoint row witness
+batches and rank-local residual-array checks on those same records.
+It does not require retaining all the chosen covering trees in one
+global lookup. Its sparse_census_append theorem allows independent
+exact record chunks to be combined. The theorem still requires all
+ranked, ordinary, recursive, base, width, root and guard obligations.
+All new implication proofs are kernel checked; see the axiom logs
+under [receipts/sparse](receipts/sparse/).
+
+The first interpreted sample of 1,033 exact residual records
+passed (260 rows with nonempty candidate groups, 295 atoms in those
+rows). Changing one required flag to an unconditional flag of
+another form, retaining the total flag count, caused rejection at
+rank 8, row 12601. This is a targeted negative control, not a
+completeness test. The full residual stream replay is in progress.
+Two native linking attempts were stopped before a sample acceptance;
+the successful sample was run using Lean's interpreter.
+The exact input, source and previous complement pins are in
+[sparse/pins.json](receipts/sparse/pins.json).
+
+Run the interpreted checker with the verified build on LEAN_PATH:
+
+    lean --run source/HazelSparseCensusReplay19.lean \
+      branch-width-limits.tsv full-flags.txt bres full
+
+The width table is the exact earlier certified finite bounds from
+the 26 December guide. Use sample instead of full only for an
+explicit subset. The run checks the order, range and validity of
+each record and all its necessary flags; it does not itself prove
+the equality of file bytes to the earlier complement input (check
+the pinned SHA-256), nor independently validate the width-bound
+theorem or normal coverage.
+
+As a checkpoint, the completed selected local geometry and safety
+receipts now cover **205,000 / 405,592 ordinary rows** (all required
+repairs accepted), and **279,999 / 616,495 rank-6 rows** (280,000
+geometry rows, one unresolved repair). The exact partition and
+accepted repair counts are in
+[streaming/partial-205k-280k.json](receipts/streaming/partial-205k-280k.json).
+The majority of earlier accepted ordinary rows reuse byte-identical
+base geometry with independently checked donation flags. This is
+not acceptance of the complete nineteen-rank certificate.
+
+The measured interpreter bottleneck was repeated computation of
+coordinateBox and the exact four-digit otherBounds language for
+each ratio row. [HazelPreparedCensus19](source/HazelPreparedCensus19.lean)
+adds an exact prepared-case cache: the continued-fraction coordinate
+enclosures and width threshold are prepared once, while the
+ratio-dependent projections and atom tests retain their original
+exact arithmetic. The prepared coverage check explicitly checks
+that every required cached case matches the reference values.
+[HazelPreparedAssembly19](source/HazelPreparedAssembly19.lean)
+proves the same full interval implication using this prepared
+census instead of the reference sparse census. The core and
+theorem modules were separated so the interpreter need not load
+the full interval proof merely to replay the flag census.
+
+    lean --run source/HazelPreparedCensusReplay19.lean \
+      branch-width-limits.tsv full-flags.txt bres full
+
+This is a checker optimization, not a different numerical
+construction or a new endpoint. At this checkpoint the prepared
+full replay is running; the earlier reference sparse sample and
+dense complement are separately accepted as stated above.
+
+For an independent rebuild use the same pinned rebuild command
+described above, additionally selecting targets
+HazelSparseCensus19, HazelResidualArrayBridge19,
+HazelStreamingWitness19, HazelSparseCensusReplay19,
+HazelPreparedAssembly19 and HazelPreparedCensusReplay19.
+The refactored old grouped checker imports the shared sparse
+computational core; its proof, the partitioned theorem and all
+new proof modules were rebuilt successfully.

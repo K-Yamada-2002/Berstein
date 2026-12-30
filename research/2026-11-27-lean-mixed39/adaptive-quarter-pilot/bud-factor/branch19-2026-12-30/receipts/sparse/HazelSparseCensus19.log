@@ -1,0 +1,3 @@
+'Berstein.HazelSparseCensus19.residual_lookup_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelSparseCensus19.sparse_census_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelSparseCensus19.sparse_checked_interval_subset' depends on axioms: [propext, Classical.choice, Quot.sound]

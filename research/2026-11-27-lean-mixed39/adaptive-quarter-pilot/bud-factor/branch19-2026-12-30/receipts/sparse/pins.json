@@ -1,0 +1,37 @@
+{
+  "source_sha256": {
+    "HazelResidualArrayBridge19.lean": "e674c0038ef6b1dd0ab39dd910643be0ded3987d44e843028c11831899542ae8",
+    "HazelStreamingWitness19.lean": "1a53b35cab595767f2d3c6af2c427378a0c484b4d408d0f66d80870534a55884",
+    "HazelSparseCensusReplay19.lean": "993eff2f9389682a191dafbf0f491d7a36b3601125fecb940f938b4c73d25ac6",
+    "HazelSparseCensus19.lean": "e0f1fe44401d413935834ef4ba5ca489467bda97444c343e348a2c831b2ce899",
+    "HazelSparseCensusCore19.lean": "fd7e27da0da8eefb77358d0323465d82b3a0374670b584511f508e51eef88f18",
+    "HazelPreparedCensusCore19.lean": "a80dc8dc2ea15aca1955d5e0e2ab4c65ad6b57c4023dd04f7193bb7ae52c3f48",
+    "HazelPreparedCensus19.lean": "de27450d1b44c1ef576fd6bf3004d58650d85f21a23090c8cfa458915ec480ef",
+    "HazelPreparedAssembly19.lean": "c8e561318d3b8407bd80351d5df319123766b713a1c8203d40eb25536286d32e",
+    "HazelPreparedCensusReplay19.lean": "c96c55f03600de49528a31541dd71657eefdcca18da75448148008051a4f15df"
+  },
+  "reference_grouped_source_sha256": "57287482cb7b628d41142126bc6dfa120e587ab75c91b9507b2f66d65404f5c1",
+  "inputs": {
+    "rank127/state/bres": "3f81a05b2bf7be8916d799b8fe843f592fa6e390abbf4ddd9cee9388e85a9935",
+    "stage/data19/first19.txt": "c5487b38403513b348d29d895b3fb0f9b562eb00da8af3377e8cde69b55f000c",
+    "stage/data19/branch-width-limits.tsv": "cdb6c68f0ab36e5707618c0d75ba2ba7e0b1dc3bc2cd8caae4661f7e7790eb11",
+    "work19/full-flags.txt": "ecae2636fa186bb0ce37c75db2fb705c95a858261b84d8d2fbc1177b00a22eea",
+    "work19/sparse-residual-sample.tsv": "a273c2c1478f91b0fbd78f6ea9201de8b15c3be21117a8421ec6752341ad7c5e",
+    "work19/sparse-negative-flags.txt": "90f9f558bb1761d733ccbf1fba36ec2510f2faa86232e8efa1f36bcc5ac4ff85"
+  },
+  "negative_control": "replace record 12601 35 1 3 17 11213112313 by 12601 35 1 3 17 -, preserving count; sample rejected row 12601 at level 8",
+  "proof_logs": {
+    "HazelSparseCensus19.log": "81fda30126e50171b29cc9991314efa6d577f256e9ca08d59d93052582110d62",
+    "HazelResidualArrayBridge19.log": "4c01297c1a8298a1aa62376b87781d3446f9331df2fc91238520e4630a4dadad",
+    "HazelGroupedCertificate19.log": "4c6ae2d5778828e6c8863836642159a57d6d7022d52692a5624bdaebcd166560",
+    "HazelGroupedCensus19.log": "c6a5db1fcff9d567e5fb0862d9249ce4dda0a671bc55c3b2ea8efc52a7ec5612",
+    "HazelSparseCensusCore19.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "HazelPartitionedCertificate19.log": "d0b22e2bb90b93ed1aa8d402c09d8cdca1ec63c80e0132f76fd9bbb51a3496ae",
+    "HazelStreamingWitness19.log": "4b5bfbdf8c6c20b9c6c8a07e74a3fac6b9695215c585dd7665bd0d0587acf54f",
+    "HazelPreparedCensusCore19.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "HazelPreparedCensusReplay19.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "HazelPreparedAssembly19.log": "4d6c0d12bd0c881609dc431523986fe9b2c6dea3b57c5fe488131d06498b143f",
+    "HazelPreparedCensus19.log": "21c052a957614eaa747947dda8e142c997ead52a30fe5fc1aa23ce5620ab1248"
+  },
+  "scope": "kernel soundness and sample, sparse full replay in progress; old dense complement receipt is exact pinned full residual file"
+}
