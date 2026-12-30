@@ -1,0 +1,77 @@
+25000 flags, 0 deferred, 24.1863s
+50000 flags, 0 deferred, 24.1905s
+75000 flags, 0 deferred, 24.1939s
+100000 flags, 0 deferred, 24.1944s
+125000 flags, 0 deferred, 24.1947s
+150000 flags, 0 deferred, 24.1951s
+175000 flags, 0 deferred, 24.1955s
+200000 flags, 0 deferred, 24.2s
+225000 flags, 0 deferred, 24.2004s
+250000 flags, 0 deferred, 24.2006s
+275000 flags, 0 deferred, 24.2009s
+300000 flags, 0 deferred, 24.2012s
+325000 flags, 0 deferred, 24.2015s
+350000 flags, 0 deferred, 24.2036s
+375000 flags, 0 deferred, 24.2039s
+400000 flags, 0 deferred, 24.204s
+425000 flags, 0 deferred, 24.2043s
+450000 flags, 0 deferred, 24.2086s
+475000 flags, 0 deferred, 24.2433s
+500000 flags, 0 deferred, 24.2435s
+525000 flags, 0 deferred, 24.2437s
+550000 flags, 0 deferred, 24.3051s
+575000 flags, 0 deferred, 24.3054s
+600000 flags, 0 deferred, 24.3058s
+625000 flags, 0 deferred, 24.3062s
+650000 flags, 0 deferred, 24.3066s
+675000 flags, 0 deferred, 24.3107s
+700000 flags, 0 deferred, 24.3144s
+725000 flags, 0 deferred, 24.3146s
+750000 flags, 0 deferred, 24.3149s
+775000 flags, 0 deferred, 24.3179s
+800000 flags, 0 deferred, 24.3198s
+825000 flags, 0 deferred, 24.3201s
+850000 flags, 0 deferred, 24.3204s
+875000 flags, 0 deferred, 24.3206s
+900000 flags, 0 deferred, 24.321s
+925000 flags, 0 deferred, 24.3212s
+950000 flags, 0 deferred, 24.3268s
+975000 flags, 0 deferred, 24.327s
+1000000 flags, 21 deferred, 30.8492s
+1025000 flags, 21 deferred, 30.8495s
+1050000 flags, 21 deferred, 30.8499s
+1075000 flags, 21 deferred, 30.8507s
+1100000 flags, 21 deferred, 30.8515s
+1125000 flags, 21 deferred, 30.8565s
+1150000 flags, 21 deferred, 30.8629s
+8 8 4 0 pending 21 t 30.8691
+8 12 3 1 pending 16 t 35.7992
+uncovered 1353030 56 rule 1 via 271810 1 121/ 1
+uncovered 1353045 56 rule 1 via 278330 20 121/ 1
+uncovered 1353099 186 rule 1 via 1238524 20 3/121 0
+uncovered 1353314 193 rule 1 via 280561 5 121/3 1
+uncovered 1353336 204 rule 1 via 226553 4 13/121 0
+uncovered 1353345 176 rule 1 via 241407 2 1121/3 1
+uncovered 1353346 176 rule 1 via 276332 20 121/3 1
+uncovered 1353351 194 rule 1 via 253024 20 121/3 1
+uncovered 1353352 194 rule 1 via 253024 20 121/3 1
+uncovered 1353354 176 rule 1 via 1026865 3 23/121 0
+uncovered 1353361 204 rule 1 via 1378996 5 21121/3 1
+uncovered 1353363 204 rule 1 via 543217 6 1121/3 1
+uncovered 1353364 204 rule 1 via 279660 5 121/3 1
+uncovered 1353365 204 rule 1 via 279660 5 121/3 1
+unresolved 1353030 56
+unresolved 1353045 56
+unresolved 1353099 186
+unresolved 1353314 193
+unresolved 1353336 204
+unresolved 1353345 176
+unresolved 1353346 176
+unresolved 1353351 194
+unresolved 1353352 194
+unresolved 1353354 176
+unresolved 1353361 204
+unresolved 1353363 204
+unresolved 1353364 204
+unresolved 1353365 204
+unresolved atoms
