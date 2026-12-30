@@ -503,3 +503,26 @@ common interval components and true gaps; ν_F is the **left**
 Freiman-gap endpoint, not c_F. The boundary union on [b,∞) has
 upper box dimension <1. The positive dimension input is explicitly
 attributed to Erazo–Matheus–Moreira. No new endpoint or 4.1 claim.
+
+## Moving ceilings and one-parity low blocks (2026-12-30)
+
+[Reflection and low-parity certificate](2026-12-30-reflection/README.md)
+gives equivalent forms of membership in S on [4.1,4.52]:
+a Lagrange expansion with density-one digit 2, or one with
+arbitrarily long blocks where one parity has heights at most
+t−10^-4. A dense subset with this property suffices for the
+conjecture. The independent exact 334-cycle classification
+restricts rational left gap endpoints satisfying both low-tail
+hypotheses to six necessary windows. It establishes no gap or
+new interval.
+
+## Dimension plateau endpoint phase laws (2026-12-30)
+
+[Left endpoint law](2026-12-30-plateau-left-law/README.md)
+describes the asymptotic power r^(2d(t)) multiplied by a positive
+continuous log-phase coefficient, with a power remainder and
+an L^p derivative profile. For quadratic t the coefficient is
+periodic, while for degree four it is nonperiodic and has
+two-sided dilation deviations. This is a necessary property of
+a plateau endpoint, with no assertion that any particular gap
+exists.
