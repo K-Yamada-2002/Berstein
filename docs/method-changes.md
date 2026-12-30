@@ -2179,3 +2179,42 @@ version remains separate until it is independently replayed.
   independently replay. These are constraints on prescribed crossings,
   not on all freely chosen chords, nor gaps in L or M.
   [Proof and targeted obstruction certificates](../theory/verified/2026-12-30-quadrilaterals/README.md).
+
+
+## 2026-12-30: complete reserved eleven-rule coverage
+
+- **Change:** reserve 265 entire donor cells before the ordinary scan;
+  keep the previous 5,772 cut obligations in the source preimage but
+  prevent any replacement donor from using a reserved cell. In the final
+  plan enlarge 15 and add 57 cuts inside those cells. Check every new or
+  enlarged obligation over its full final domain with the prior leftover
+  obligations. The pointwise inclusions C0 ⊆ C ⊆ C0∪D and precedence of
+  cut responses over local alarm protection preserve the mathematical
+  proof. The ordinary replay is partitioned into disjoint target ranges
+  with the full input retained, including exact cold/partial whole-cell
+  handoffs and two disjoint selected batches. A pending cell wholly backed
+  by the already independently completed supplement need not be tested
+  again; the union of all residuals is a subset of the pinned owner list.
+  All 2,512,758 marks, 5,772 old cuts and 18,971 supplemental jobs are
+  accounted for. Exact literal guard and root entry, nonnested compactness
+  and all-2 padding independently checked. New inward bound **4.311350055452570359**
+  in both ternary spectra, through 4.52; true endpoint remains open.
+  Reused prior verified rank/forward inputs, no Lean or fresh complete
+  cross/UBSAN supplement claim. [Proof](../research/2026-12-29-reserved/README.md) ·
+  [independent reproduction](../research/2026-12-29-reserved/independent-2026-12-30/README.md).
+
+- The already checked [sixteen-2 stable-interior tracker](../research/2026-12-29-twos/README.md)
+  now has its eleven-rule long-past cover hypothesis. Exact state-16
+  cut/mark omission set remains the same 268 cells and none of the
+  reservations affect state 16. This also discharges the
+  [conditional two-lattice E11 bound](../theory/verified/2026-12-30-two-lattices/README.md)
+  for nonrational projectivities and sufficiently large rational
+  primitive determinant only. No other owner application is asserted.
+
+- **Replay engineering:** when memory is limiting, reuse only complete
+  positive whole-cell arrays, and retry unfinished or failed groups at
+  the original mesh. Exact compact and 41-bit packed grid endpoints
+  preserve all directed arithmetic checks. The complete independent
+  ordinary residual equals the owner list (4,285 records, zero extra
+  and zero missing); the lower resolution is credited only for positive
+  results, never as evidence of a gap.
