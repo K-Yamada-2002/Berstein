@@ -1,0 +1,16 @@
+{
+  "cp35": {
+    "nodes": 4937,
+    "empty": 140,
+    "ordinary": 3432,
+    "linked": 131,
+    "depth": 14
+  },
+  "nine": {
+    "nodes": 5369,
+    "empty": 144,
+    "ordinary": 3753,
+    "linked": 130,
+    "depth": 14
+  }
+}

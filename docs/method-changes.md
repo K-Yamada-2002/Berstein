@@ -2572,3 +2572,16 @@ orientation with bounded gaps, using one primitive matrix of
 determinant $7^k$ per index. These are infinite criteria.
 [Finite measurements](../research/2026-12-30-duality/README.md)
 leave (H) at 4.1 open.
+
+### 30 December 2026 · Three simultaneous endpoint contacts
+
+A [ball calculation](../research/2026-12-30-chambers/radius.md)
+combines a signed cone at an algebraic triple of contacts with
+an integer cover away from that cone. It gives the exact first
+displacement radius for two 28-cylinder outer approximations.
+[Independent insertions of periods](../research/2026-12-30-chambers/inward.md)
+give infinitely many distinct displacement components strictly
+inside that radius for each actual tail set. A
+[small rational check](../research/2026-12-30-chambers/rational.py)
+also separates the two radii. The accumulation exhibited is away
+from the identity and does not decide (H).
