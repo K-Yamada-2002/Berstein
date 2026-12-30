@@ -1,0 +1,306 @@
+{
+  "rank06-0-20000.bank.lean.log": {
+    "sha256": "a58eb52704c6938bf2a58e6019bbbd9612be83d07e592be4abb9b5b125bc25bd",
+    "text": "hybrid-only: 59 selected rows of 20000 exact original rows, 17848 donor records, all hybridBand true; combine only with original accepted tree receipt\n"
+  },
+  "rank06-0-20000.clear.lean.log": {
+    "sha256": "7256ebe8c9904bdc369ad96cfc0e66346199bb05bee86c5cadbdaf2c6c8330a6",
+    "text": "selected prefix 10000, current row 55515\nflag-only: 19928 selected rows of 20000 exact original rows, 671296 donor records, all noFlagBand true; combine only with original accepted tree receipt\n"
+  },
+  "rank06-0-20000.emitter.log": {
+    "sha256": "b114fdafbae5b7e132c6fdd8e98e6eec7d38a8e35aa146df553a8791b33a949f",
+    "text": "{\"cells\":20000,\"intervals\":36128,\"atoms\":40595,\"boxes\":204606,\"nodes\":22241208,\"donors\":71394959,\"max_depth\":14,\"failures\":0}\n"
+  },
+  "rank06-0-20000.exit": {
+    "sha256": "c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00",
+    "text": "0 0 0 0\n"
+  },
+  "rank06-0-20000.lean.log": {
+    "sha256": "461a85f8495171644aa896b45f0e0d5eefe84f3a909289690f7680b77b1f4cdd",
+    "text": "pack parsed 5147240 records through rank 6; atoms 193215229\nrank 6, checked prefix 1000, last id 17275\nrank 6, checked prefix 2000, last id 20009\nrank 6, checked prefix 3000, last id 21683\nrank 6, checked prefix 4000, last id 23940\nrank 6, checked prefix 5000, last id 27135\nrank 6, checked prefix 6000, last id 32699\nrank 6, checked prefix 7000, last id 34221\nrank 6, checked prefix 8000, last id 49784\nrank 6, checked prefix 9000, last id 53832\nrank 6, checked prefix 10000, last id 55475\nrank 6, checked prefix 11000, last id 57984\nrank 6, checked prefix 12000, last id 60574\nrank 6, checked prefix 13000, last id 62879\nrank 6, checked prefix 14000, last id 68148\nrank 6, checked prefix 15000, last id 69709\nrank 6, checked prefix 16000, last id 85550\nrank 6, checked prefix 17000, last id 89767\nrank 6, checked prefix 18000, last id 90894\nrank 6, checked prefix 19000, last id 93435\nrank 6, checked prefix 20000, last id 96046\nparsed rank 1, earned atoms 92162460, rows 869006\nparsed rank 2, earned atoms 55431672, rows 1008218\nparsed rank 3, earned atoms 27824480, rows 957470\nparsed rank 4, earned atoms 11649448, rows 929167\nparsed rank 5, earned atoms 4524502, rows 766884\nparsed rank 6, earned atoms 1622667, rows 616495\nrank 6 selected-cached: { rows := 20000, boxes := 204606, donors := 693086, leaves := 112303, splits := 92303 }\n"
+  },
+  "rank06-0-20000.receipt.json": {
+    "sha256": "0ed58d90221dc2ced7867c4818809ea11a1a34182d4227a5a1d4ac53c67840f4",
+    "text": "{\n  \"rank\": 6,\n  \"start\": 0,\n  \"end\": 20000,\n  \"rows\": 20000,\n  \"boxes\": 204606,\n  \"donors\": 693086,\n  \"leaves\": 112303,\n  \"splits\": 92303,\n  \"source_sha256\": \"7031a4cf4e4b648c05178ec47db9fe0ae9f14dfea10a69e0bf7c98c38396369e\",\n  \"sha256s\": {\n    \"rank06-0-20000.ids\": \"18e604ee3ea909ff576d7766de923cac276849c1598384a6c2ee871c0cc037da\",\n    \"rank06-0-20000.trace.zst\": \"eb41067ef474890984392520ec6970c0aedbd94085189d49c65bef397e57f03c\",\n    \"rank06-0-20000.lean.log\": \"461a85f8495171644aa896b45f0e0d5eefe84f3a909289690f7680b77b1f4cdd\",\n    \"rank06-0-20000.emitter.log\": \"b114fdafbae5b7e132c6fdd8e98e6eec7d38a8e35aa146df553a8791b33a949f\",\n    \"rank06-0-20000.exit\": \"c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00\"\n  },\n  \"mode\": \"selected-cached\"\n}\n"
+  },
+  "rank06-0-20000.repair.ids": {
+    "sha256": "904545b7ff8cf33d618618e6c7f56dbb1e8181e11649a32980ccb3a0e5a60f0f",
+    "text": "22768\n23113\n25147\n34945\n34946\n53782\n58017\n58270\n65555\n91498\n93466\n95270\n95545\n"
+  },
+  "rank06-0-20000.safe.json": {
+    "sha256": "bf23578c69fd09549864c0c474629e7f187769a3c95dcd575c8d3e158d54d337",
+    "text": "{\n  \"rank\": 6,\n  \"start\": 0,\n  \"end\": 20000,\n  \"rows\": 20000,\n  \"geometry_receipt_sha256\": \"0ed58d90221dc2ced7867c4818809ea11a1a34182d4227a5a1d4ac53c67840f4\",\n  \"trace_sha256\": \"eb41067ef474890984392520ec6970c0aedbd94085189d49c65bef397e57f03c\",\n  \"flags_sha256\": \"ecae2636fa186bb0ce37c75db2fb705c95a858261b84d8d2fbc1177b00a22eea\",\n  \"bank_sha256\": \"61852ca520d7c38501b01805d5acff3a8e9e49653bf7d5a3a43621928377484d\",\n  \"counts\": {\n    \"clear\": 19928,\n    \"bank\": 59,\n    \"repair\": 13\n  },\n  \"receipt\": {\n    \"clear\": {\n      \"id_sha256\": \"cf6c5ef57dad5d0f8a07753c57879a272823cdad38d467eaade69e6870fbd67c\",\n      \"log_sha256\": \"7256ebe8c9904bdc369ad96cfc0e66346199bb05bee86c5cadbdaf2c6c8330a6\"\n    },\n    \"bank\": {\n      \"id_sha256\": \"da1fa5b1f18630c7dffb8ea1008d863edb477ab89ea724785e3146318debeb66\",\n      \"log_sha256\": \"a58eb52704c6938bf2a58e6019bbbd9612be83d07e592be4abb9b5b125bc25bd\"\n    }\n  }\n}\n"
+  },
+  "rank06-100000-120000.bank.lean.log": {
+    "sha256": "7f5c2dae097072f2f53fea3f403eec496a822f0b8bb289ee02cb8e8a11c480d7",
+    "text": "hybrid-only: 49 selected rows of 20000 exact original rows, 9570 donor records, all hybridBand true; combine only with original accepted tree receipt\n"
+  },
+  "rank06-100000-120000.clear.lean.log": {
+    "sha256": "d6238f2edd759cedabd8352823aa5badda145b777d9dd1803466d78790211532",
+    "text": "selected prefix 10000, current row 490530\nflag-only: 19923 selected rows of 20000 exact original rows, 608361 donor records, all noFlagBand true; combine only with original accepted tree receipt\n"
+  },
+  "rank06-100000-120000.emitter.log": {
+    "sha256": "e502f7fff4dc47746e85a89faebe221d74ecf504f1e3e7f676508032773ea1af",
+    "text": "{\"cells\":20000,\"intervals\":35436,\"atoms\":39504,\"boxes\":213130,\"nodes\":21508093,\"donors\":69617376,\"max_depth\":14,\"failures\":0}\n"
+  },
+  "rank06-100000-120000.exit": {
+    "sha256": "c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00",
+    "text": "0 0 0 0\n"
+  },
+  "rank06-100000-120000.lean.log": {
+    "sha256": "000f402443cd2752ff9568eb44bf65eeca0ee4ebda0a25cc2d7cbf529ee11e63",
+    "text": "pack parsed 5147240 records through rank 6; atoms 193215229\nrank 6, checked prefix 1000, last id 449619\nrank 6, checked prefix 2000, last id 455155\nrank 6, checked prefix 3000, last id 456754\nrank 6, checked prefix 4000, last id 472716\nrank 6, checked prefix 5000, last id 476910\nrank 6, checked prefix 6000, last id 478005\nrank 6, checked prefix 7000, last id 480350\nrank 6, checked prefix 8000, last id 482734\nrank 6, checked prefix 9000, last id 485017\nrank 6, checked prefix 10000, last id 490482\nrank 6, checked prefix 11000, last id 492091\nrank 6, checked prefix 12000, last id 508138\nrank 6, checked prefix 13000, last id 512334\nrank 6, checked prefix 14000, last id 513427\nrank 6, checked prefix 15000, last id 515821\nrank 6, checked prefix 16000, last id 518342\nrank 6, checked prefix 17000, last id 520914\nrank 6, checked prefix 18000, last id 526161\nrank 6, checked prefix 19000, last id 527935\nrank 6, checked prefix 20000, last id 531195\nparsed rank 1, earned atoms 92162460, rows 869006\nparsed rank 2, earned atoms 55431672, rows 1008218\nparsed rank 3, earned atoms 27824480, rows 957470\nparsed rank 4, earned atoms 11649448, rows 929167\nparsed rank 5, earned atoms 4524502, rows 766884\nparsed rank 6, earned atoms 1622667, rows 616495\nrank 6 selected-cached: { rows := 20000, boxes := 213130, donors := 626310, leaves := 116565, splits := 96565 }\n"
+  },
+  "rank06-100000-120000.receipt.json": {
+    "sha256": "87256925deb7cd11a89c84fa5fa234addfe29f6a13c544ff4963e1e9de7aae50",
+    "text": "{\n  \"rank\": 6,\n  \"start\": 100000,\n  \"end\": 120000,\n  \"rows\": 20000,\n  \"boxes\": 213130,\n  \"donors\": 626310,\n  \"leaves\": 116565,\n  \"splits\": 96565,\n  \"source_sha256\": \"7031a4cf4e4b648c05178ec47db9fe0ae9f14dfea10a69e0bf7c98c38396369e\",\n  \"sha256s\": {\n    \"rank06-100000-120000.ids\": \"57cbdfb99da88a93080149a09b0b48402124b7c4d6cc7b089b2494984bdc1059\",\n    \"rank06-100000-120000.trace.zst\": \"67732efb3ea8805d9144cf3a331500f9738e20ba0590a0cf19c4631bf3216729\",\n    \"rank06-100000-120000.lean.log\": \"000f402443cd2752ff9568eb44bf65eeca0ee4ebda0a25cc2d7cbf529ee11e63\",\n    \"rank06-100000-120000.emitter.log\": \"e502f7fff4dc47746e85a89faebe221d74ecf504f1e3e7f676508032773ea1af\",\n    \"rank06-100000-120000.exit\": \"c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00\"\n  },\n  \"mode\": \"selected-cached\"\n}\n"
+  },
+  "rank06-100000-120000.repair.ids": {
+    "sha256": "8ba3bb47ba0040af6cf30238a2dcd0b7e664a43a0065935cf538b0c7068ff773",
+    "text": "447918\n448022\n455081\n456878\n456879\n457133\n457134\n470131\n471853\n477006\n477401\n477512\n479026\n481960\n482463\n482808\n483172\n484529\n485713\n485714\n488284\n490327\n490696\n491178\n491710\n492500\n515802\n520542\n"
+  },
+  "rank06-100000-120000.safe.json": {
+    "sha256": "28c0e9de83f019c2f74686cc1931bc3ac8f43b64d48c2d1aae6cb9e75de37f62",
+    "text": "{\n  \"rank\": 6,\n  \"start\": 100000,\n  \"end\": 120000,\n  \"rows\": 20000,\n  \"geometry_receipt_sha256\": \"87256925deb7cd11a89c84fa5fa234addfe29f6a13c544ff4963e1e9de7aae50\",\n  \"trace_sha256\": \"67732efb3ea8805d9144cf3a331500f9738e20ba0590a0cf19c4631bf3216729\",\n  \"flags_sha256\": \"ecae2636fa186bb0ce37c75db2fb705c95a858261b84d8d2fbc1177b00a22eea\",\n  \"bank_sha256\": \"61852ca520d7c38501b01805d5acff3a8e9e49653bf7d5a3a43621928377484d\",\n  \"counts\": {\n    \"clear\": 19923,\n    \"bank\": 49,\n    \"repair\": 28\n  },\n  \"receipt\": {\n    \"clear\": {\n      \"id_sha256\": \"2072cc20bb856e6ad5b6e7fa099d66b67ca86f08c322abf90ef5fa623f239d89\",\n      \"log_sha256\": \"d6238f2edd759cedabd8352823aa5badda145b777d9dd1803466d78790211532\"\n    },\n    \"bank\": {\n      \"id_sha256\": \"bff5cc3f8a2e5b952a84e5c99082e70d22a914a19d154cb415a00966cb32170c\",\n      \"log_sha256\": \"7f5c2dae097072f2f53fea3f403eec496a822f0b8bb289ee02cb8e8a11c480d7\"\n    }\n  }\n}\n"
+  },
+  "rank06-20000-40000.bank.lean.log": {
+    "sha256": "a9dd3c669abae4595e5a2cfaf760412065d89f5e80c1de198fbf3c23f337e921",
+    "text": "hybrid-only: 81 selected rows of 20000 exact original rows, 20650 donor records, all hybridBand true; combine only with original accepted tree receipt\n"
+  },
+  "rank06-20000-40000.clear.lean.log": {
+    "sha256": "b54119c4b1aaaec15df25c85656da83468176dff600f9ba4facaedc99565cc94",
+    "text": "selected prefix 10000, current row 139559\nflag-only: 19898 selected rows of 20000 exact original rows, 1089444 donor records, all noFlagBand true; combine only with original accepted tree receipt\n"
+  },
+  "rank06-20000-40000.emitter.log": {
+    "sha256": "64b5a17dfc4682383285e58e5824dd48ef675bed92b1271cd5d165471fba4ec1",
+    "text": "{\"cells\":20000,\"intervals\":35595,\"atoms\":39812,\"boxes\":393710,\"nodes\":44295203,\"donors\":143525674,\"max_depth\":14,\"failures\":0}\n"
+  },
+  "rank06-20000-40000.exit": {
+    "sha256": "c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00",
+    "text": "0 0 0 0\n"
+  },
+  "rank06-20000-40000.lean.log": {
+    "sha256": "329c20f06a19ae7c377ba996f60c426c32859c756042c7a0f370e3b318fb26a0",
+    "text": "pack parsed 5147240 records through rank 6; atoms 193215229\nrank 6, checked prefix 1000, last id 98477\nrank 6, checked prefix 2000, last id 103668\nrank 6, checked prefix 3000, last id 105349\nrank 6, checked prefix 4000, last id 121393\nrank 6, checked prefix 5000, last id 125435\nrank 6, checked prefix 6000, last id 126664\nrank 6, checked prefix 7000, last id 129171\nrank 6, checked prefix 8000, last id 132642\nrank 6, checked prefix 9000, last id 136209\nrank 6, checked prefix 10000, last id 139442\nrank 6, checked prefix 11000, last id 155049\nrank 6, checked prefix 12000, last id 159286\nrank 6, checked prefix 13000, last id 161033\nrank 6, checked prefix 14000, last id 163413\nrank 6, checked prefix 15000, last id 165127\nrank 6, checked prefix 16000, last id 167953\nrank 6, checked prefix 17000, last id 173481\nrank 6, checked prefix 18000, last id 174866\nrank 6, checked prefix 19000, last id 190324\nrank 6, checked prefix 20000, last id 194873\nparsed rank 1, earned atoms 92162460, rows 869006\nparsed rank 2, earned atoms 55431672, rows 1008218\nparsed rank 3, earned atoms 27824480, rows 957470\nparsed rank 4, earned atoms 11649448, rows 929167\nparsed rank 5, earned atoms 4524502, rows 766884\nparsed rank 6, earned atoms 1622667, rows 616495\nrank 6 selected-cached: { rows := 20000, boxes := 393710, donors := 1129513, leaves := 206855, splits := 186855 }\n"
+  },
+  "rank06-20000-40000.receipt.json": {
+    "sha256": "44883c90f767dc557009b975fd4acf8e3e5963b2bd2116287c3d5cb81ae42019",
+    "text": "{\n  \"rank\": 6,\n  \"start\": 20000,\n  \"end\": 40000,\n  \"rows\": 20000,\n  \"boxes\": 393710,\n  \"donors\": 1129513,\n  \"leaves\": 206855,\n  \"splits\": 186855,\n  \"source_sha256\": \"7031a4cf4e4b648c05178ec47db9fe0ae9f14dfea10a69e0bf7c98c38396369e\",\n  \"sha256s\": {\n    \"rank06-20000-40000.ids\": \"01dc8bbdcc1e648cdf80bfdbb1c6f3f60f335e784d54bce221aedc77fd675b51\",\n    \"rank06-20000-40000.trace.zst\": \"6dfd7212b5549b51ba58ac0a00375f6dd77337a43cc98a1225202491a7b6b8e5\",\n    \"rank06-20000-40000.lean.log\": \"329c20f06a19ae7c377ba996f60c426c32859c756042c7a0f370e3b318fb26a0\",\n    \"rank06-20000-40000.emitter.log\": \"64b5a17dfc4682383285e58e5824dd48ef675bed92b1271cd5d165471fba4ec1\",\n    \"rank06-20000-40000.exit\": \"c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00\"\n  },\n  \"mode\": \"selected-cached\"\n}\n"
+  },
+  "rank06-20000-40000.repair.ids": {
+    "sha256": "b5921a75dd982c055d1a1f3e58601b26401a049af54426487d1ea242ca44f0f7",
+    "text": "101337\n105341\n128409\n128450\n130741\n136533\n138695\n138743\n139950\n139951\n140537\n140538\n156378\n171508\n173499\n173924\n174877\n175726\n175727\n188554\n191573\n"
+  },
+  "rank06-20000-40000.safe.json": {
+    "sha256": "90d5af0037c97c7fff7794c79b3abc11512e125541b41d4171b73220b678d096",
+    "text": "{\n  \"rank\": 6,\n  \"start\": 20000,\n  \"end\": 40000,\n  \"rows\": 20000,\n  \"geometry_receipt_sha256\": \"44883c90f767dc557009b975fd4acf8e3e5963b2bd2116287c3d5cb81ae42019\",\n  \"trace_sha256\": \"6dfd7212b5549b51ba58ac0a00375f6dd77337a43cc98a1225202491a7b6b8e5\",\n  \"flags_sha256\": \"ecae2636fa186bb0ce37c75db2fb705c95a858261b84d8d2fbc1177b00a22eea\",\n  \"bank_sha256\": \"61852ca520d7c38501b01805d5acff3a8e9e49653bf7d5a3a43621928377484d\",\n  \"counts\": {\n    \"clear\": 19898,\n    \"bank\": 81,\n    \"repair\": 21\n  },\n  \"receipt\": {\n    \"clear\": {\n      \"id_sha256\": \"f8911787ed5165fa68e93f4c8a2257b00ac51e2d1a819d250a47e10dc75434b8\",\n      \"log_sha256\": \"b54119c4b1aaaec15df25c85656da83468176dff600f9ba4facaedc99565cc94\"\n    },\n    \"bank\": {\n      \"id_sha256\": \"d98cda837b41a6f371f829d955416682b4d4e2adec5e75c0d89067658996ed82\",\n      \"log_sha256\": \"a9dd3c669abae4595e5a2cfaf760412065d89f5e80c1de198fbf3c23f337e921\"\n    }\n  }\n}\n"
+  },
+  "rank06-40000-60000.bank.lean.log": {
+    "sha256": "e15f4e906d7c2bb81cdbcff9abeffb696e4fb73121ebf09daeda312ebca5a658",
+    "text": "hybrid-only: 71 selected rows of 20000 exact original rows, 31035 donor records, all hybridBand true; combine only with original accepted tree receipt\n"
+  },
+  "rank06-40000-60000.clear.lean.log": {
+    "sha256": "e85d314ba91a21f454784294075aeecacfe870efb8a9719e82891392994c5790",
+    "text": "selected prefix 10000, current row 233856\nflag-only: 19913 selected rows of 20000 exact original rows, 980006 donor records, all noFlagBand true; combine only with original accepted tree receipt\n"
+  },
+  "rank06-40000-60000.emitter.log": {
+    "sha256": "6df38d51d5c9ac8a899fcba698e5d1148d0db00f187fe106c910bdcaa2c5c27b",
+    "text": "{\"cells\":20000,\"intervals\":37585,\"atoms\":41882,\"boxes\":345466,\"nodes\":36700847,\"donors\":120242932,\"max_depth\":14,\"failures\":0}\n"
+  },
+  "rank06-40000-60000.exit": {
+    "sha256": "c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00",
+    "text": "0 0 0 0\n"
+  },
+  "rank06-40000-60000.lean.log": {
+    "sha256": "a760996c3633f303e51b5ed9ebcc48aaf3558959d903b0e0c6810758d9344c1e",
+    "text": "pack parsed 5147240 records through rank 6; atoms 193215229\nrank 6, checked prefix 1000, last id 196261\nrank 6, checked prefix 2000, last id 198610\nrank 6, checked prefix 3000, last id 200289\nrank 6, checked prefix 4000, last id 203125\nrank 6, checked prefix 5000, last id 206922\nrank 6, checked prefix 6000, last id 209963\nrank 6, checked prefix 7000, last id 225486\nrank 6, checked prefix 8000, last id 229803\nrank 6, checked prefix 9000, last id 231445\nrank 6, checked prefix 10000, last id 233805\nrank 6, checked prefix 11000, last id 235520\nrank 6, checked prefix 12000, last id 238382\nrank 6, checked prefix 13000, last id 243927\nrank 6, checked prefix 14000, last id 245299\nrank 6, checked prefix 15000, last id 260803\nrank 6, checked prefix 16000, last id 264440\nrank 6, checked prefix 17000, last id 266499\nrank 6, checked prefix 18000, last id 268538\nrank 6, checked prefix 19000, last id 270387\nrank 6, checked prefix 20000, last id 273441\nparsed rank 1, earned atoms 92162460, rows 869006\nparsed rank 2, earned atoms 55431672, rows 1008218\nparsed rank 3, earned atoms 27824480, rows 957470\nparsed rank 4, earned atoms 11649448, rows 929167\nparsed rank 5, earned atoms 4524502, rows 766884\nparsed rank 6, earned atoms 1622667, rows 616495\nrank 6 selected-cached: { rows := 20000, boxes := 345466, donors := 1023915, leaves := 182733, splits := 162733 }\n"
+  },
+  "rank06-40000-60000.receipt.json": {
+    "sha256": "b0250c85719a7248b6ae409575edbd71bacc8d866ba9f3d076333722484156e1",
+    "text": "{\n  \"rank\": 6,\n  \"start\": 40000,\n  \"end\": 60000,\n  \"rows\": 20000,\n  \"boxes\": 345466,\n  \"donors\": 1023915,\n  \"leaves\": 182733,\n  \"splits\": 162733,\n  \"source_sha256\": \"7031a4cf4e4b648c05178ec47db9fe0ae9f14dfea10a69e0bf7c98c38396369e\",\n  \"sha256s\": {\n    \"rank06-40000-60000.ids\": \"0c9ab463433b33b0e9968b6b842ab6bf5e51fe747c3e00a29d331732670357a9\",\n    \"rank06-40000-60000.trace.zst\": \"dcaeedf124b16029301ee323bcfcbeff9cb51cb0d10c19c489f5aff5fec948a4\",\n    \"rank06-40000-60000.lean.log\": \"a760996c3633f303e51b5ed9ebcc48aaf3558959d903b0e0c6810758d9344c1e\",\n    \"rank06-40000-60000.emitter.log\": \"6df38d51d5c9ac8a899fcba698e5d1148d0db00f187fe106c910bdcaa2c5c27b\",\n    \"rank06-40000-60000.exit\": \"c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00\"\n  },\n  \"mode\": \"selected-cached\"\n}\n"
+  },
+  "rank06-40000-60000.repair.ids": {
+    "sha256": "cd7e6b061730570b8ebda62a8ab5e97b83a753bdf226acd8a5cc038e62c8c9d2",
+    "text": "195820\n199089\n199629\n206704\n210073\n210922\n210923\n226769\n231016\n231521\n234143\n239648\n241900\n244315\n246118\n265738\n"
+  },
+  "rank06-40000-60000.safe.json": {
+    "sha256": "ee033ad7d13f14d12233f626402fa7f3756c348dacea37157fd48b2a74ff87a0",
+    "text": "{\n  \"rank\": 6,\n  \"start\": 40000,\n  \"end\": 60000,\n  \"rows\": 20000,\n  \"geometry_receipt_sha256\": \"b0250c85719a7248b6ae409575edbd71bacc8d866ba9f3d076333722484156e1\",\n  \"trace_sha256\": \"dcaeedf124b16029301ee323bcfcbeff9cb51cb0d10c19c489f5aff5fec948a4\",\n  \"flags_sha256\": \"ecae2636fa186bb0ce37c75db2fb705c95a858261b84d8d2fbc1177b00a22eea\",\n  \"bank_sha256\": \"61852ca520d7c38501b01805d5acff3a8e9e49653bf7d5a3a43621928377484d\",\n  \"counts\": {\n    \"clear\": 19913,\n    \"bank\": 71,\n    \"repair\": 16\n  },\n  \"receipt\": {\n    \"clear\": {\n      \"id_sha256\": \"cb2be6984736544830259f3e0b63d3183b78c42d8f78d048ae2c836d7b9f002a\",\n      \"log_sha256\": \"e85d314ba91a21f454784294075aeecacfe870efb8a9719e82891392994c5790\"\n    },\n    \"bank\": {\n      \"id_sha256\": \"f55a2e4d8a21125a858602c51956b89347fa39535470aa2ae56830b18ffced6f\",\n      \"log_sha256\": \"e15f4e906d7c2bb81cdbcff9abeffb696e4fb73121ebf09daeda312ebca5a658\"\n    }\n  }\n}\n"
+  },
+  "rank06-440000-460000.bank.lean.log": {
+    "sha256": "fadaecfd9327e9c6de0941364ac6eca6249b30e9092200cfde6662d5fd4cd1a3",
+    "text": "hybrid-only: 49 selected rows of 20000 exact original rows, 8504 donor records, all hybridBand true; combine only with original accepted tree receipt\n"
+  },
+  "rank06-440000-460000.clear.lean.log": {
+    "sha256": "701c979a5829c8b3e3824494b3b4e151c4a44fd3f02571d0c10eb2cd25a3fd54",
+    "text": "selected prefix 10000, current row 1136684\nflag-only: 19929 selected rows of 20000 exact original rows, 772219 donor records, all noFlagBand true; combine only with original accepted tree receipt\n"
+  },
+  "rank06-440000-460000.emitter.log": {
+    "sha256": "d49d0be3856dd9e17b83c7377fd22008fa45796972c7c2bf49f65baebf6d2cc2",
+    "text": "{\"cells\":20000,\"intervals\":34899,\"atoms\":38327,\"boxes\":259162,\"nodes\":28258162,\"donors\":94596078,\"max_depth\":14,\"failures\":0}\n"
+  },
+  "rank06-440000-460000.exit": {
+    "sha256": "c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00",
+    "text": "0 0 0 0\n"
+  },
+  "rank06-440000-460000.lean.log": {
+    "sha256": "801c175848f936fb70c0129dd03c50fe08a55c5c0dc871549712b6594092406c",
+    "text": "pack parsed 5147240 records through rank 6; atoms 193215229\nrank 6, checked prefix 1000, last id 1116787\nrank 6, checked prefix 2000, last id 1119209\nrank 6, checked prefix 3000, last id 1124391\nrank 6, checked prefix 4000, last id 1126106\nrank 6, checked prefix 5000, last id 1127777\nrank 6, checked prefix 6000, last id 1129501\nrank 6, checked prefix 7000, last id 1131296\nrank 6, checked prefix 8000, last id 1133001\nrank 6, checked prefix 9000, last id 1134816\nrank 6, checked prefix 10000, last id 1136593\nrank 6, checked prefix 11000, last id 1138438\nrank 6, checked prefix 12000, last id 1140107\nrank 6, checked prefix 13000, last id 1141489\nrank 6, checked prefix 14000, last id 1142959\nrank 6, checked prefix 15000, last id 1144472\nrank 6, checked prefix 16000, last id 1145868\nrank 6, checked prefix 17000, last id 1146904\nrank 6, checked prefix 18000, last id 1148218\nrank 6, checked prefix 19000, last id 1149487\nrank 6, checked prefix 20000, last id 1150825\nparsed rank 1, earned atoms 92162460, rows 869006\nparsed rank 2, earned atoms 55431672, rows 1008218\nparsed rank 3, earned atoms 27824480, rows 957470\nparsed rank 4, earned atoms 11649448, rows 929167\nparsed rank 5, earned atoms 4524502, rows 766884\nparsed rank 6, earned atoms 1622667, rows 616495\nrank 6 selected-cached: { rows := 20000, boxes := 259162, donors := 785864, leaves := 139581, splits := 119581 }\n"
+  },
+  "rank06-440000-460000.receipt.json": {
+    "sha256": "4ddfcd557f148394d6eae0b8611b44801549ceb69af5358cdd2aa72e4a208ddf",
+    "text": "{\n  \"rank\": 6,\n  \"start\": 440000,\n  \"end\": 460000,\n  \"rows\": 20000,\n  \"boxes\": 259162,\n  \"donors\": 785864,\n  \"leaves\": 139581,\n  \"splits\": 119581,\n  \"source_sha256\": \"7031a4cf4e4b648c05178ec47db9fe0ae9f14dfea10a69e0bf7c98c38396369e\",\n  \"sha256s\": {\n    \"rank06-440000-460000.ids\": \"00f7df02a2efd056b864cbac6a93a4215a3f23fbac53a139a7345560a6d50c0b\",\n    \"rank06-440000-460000.trace.zst\": \"80b0d4b75d4fc2e6d3c966c1c197241df3bf88a24e8a527a0303c9bab9d8b7f5\",\n    \"rank06-440000-460000.lean.log\": \"801c175848f936fb70c0129dd03c50fe08a55c5c0dc871549712b6594092406c\",\n    \"rank06-440000-460000.emitter.log\": \"d49d0be3856dd9e17b83c7377fd22008fa45796972c7c2bf49f65baebf6d2cc2\",\n    \"rank06-440000-460000.exit\": \"c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00\"\n  },\n  \"mode\": \"selected-cached\"\n}\n"
+  },
+  "rank06-440000-460000.repair.ids": {
+    "sha256": "9683584d2a4664ac592534ad0bd07be6eb176ed06530406e954899ca20d4af26",
+    "text": "1115428\n1115476\n1116324\n1116482\n1116483\n1116484\n1117044\n1118046\n1118569\n1118781\n1119229\n1119230\n1119368\n1121698\n1121800\n1124469\n1124640\n1124694\n1124792\n1126018\n1132375\n1140242\n"
+  },
+  "rank06-440000-460000.safe.json": {
+    "sha256": "2ad96c7a2eb60db79c322c4021ac46598eb9396199af4d7f4da3598514c2d205",
+    "text": "{\n  \"rank\": 6,\n  \"start\": 440000,\n  \"end\": 460000,\n  \"rows\": 20000,\n  \"geometry_receipt_sha256\": \"4ddfcd557f148394d6eae0b8611b44801549ceb69af5358cdd2aa72e4a208ddf\",\n  \"trace_sha256\": \"80b0d4b75d4fc2e6d3c966c1c197241df3bf88a24e8a527a0303c9bab9d8b7f5\",\n  \"flags_sha256\": \"ecae2636fa186bb0ce37c75db2fb705c95a858261b84d8d2fbc1177b00a22eea\",\n  \"bank_sha256\": \"61852ca520d7c38501b01805d5acff3a8e9e49653bf7d5a3a43621928377484d\",\n  \"counts\": {\n    \"clear\": 19929,\n    \"bank\": 49,\n    \"repair\": 22\n  },\n  \"receipt\": {\n    \"clear\": {\n      \"id_sha256\": \"bdb03a7b146d0a0c2057a624f868522402130e11220f506d9786598884b824bc\",\n      \"log_sha256\": \"701c979a5829c8b3e3824494b3b4e151c4a44fd3f02571d0c10eb2cd25a3fd54\"\n    },\n    \"bank\": {\n      \"id_sha256\": \"0b00d2ff9d89a7e6c760cecb37839056d5ebc8c772cdc4b5296efe84ab59c9ec\",\n      \"log_sha256\": \"fadaecfd9327e9c6de0941364ac6eca6249b30e9092200cfde6662d5fd4cd1a3\"\n    }\n  }\n}\n"
+  },
+  "rank06-460000-480000.bank.lean.log": {
+    "sha256": "c7daca9b6b18904195f243756946b68972e9b8d98bd5d2cf39e33f8956ebdabc",
+    "text": "hybrid-only: 54 selected rows of 20000 exact original rows, 20156 donor records, all hybridBand true; combine only with original accepted tree receipt\n"
+  },
+  "rank06-460000-480000.clear.lean.log": {
+    "sha256": "0abc5e6d7b644cb1738d2ce22fe552be2c55b43807a8b7906338a2f36a5ad6db",
+    "text": "selected prefix 10000, current row 1166691\nflag-only: 19941 selected rows of 20000 exact original rows, 704573 donor records, all noFlagBand true; combine only with original accepted tree receipt\n"
+  },
+  "rank06-460000-480000.emitter.log": {
+    "sha256": "6aa6b3982df59a1c8b87a411c62751798a124c0119c4b3143c629af29264608f",
+    "text": "{\"cells\":20000,\"intervals\":41496,\"atoms\":53570,\"boxes\":289290,\"nodes\":32313525,\"donors\":106256929,\"max_depth\":14,\"failures\":0}\n"
+  },
+  "rank06-460000-480000.exit": {
+    "sha256": "c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00",
+    "text": "0 0 0 0\n"
+  },
+  "rank06-460000-480000.lean.log": {
+    "sha256": "0d4f92cb910833096a9ff4ef2e1a579402cefa97c0f2d8f96c2bb7aa2ce08e99",
+    "text": "BATCH rank06-460000-480000.ids: { rows := 20000, boxes := 289290, donors := 726757, leaves := 154645, splits := 134645 }\n"
+  },
+  "rank06-460000-480000.receipt.json": {
+    "sha256": "f2d4535cb3ef6db6530209e63ccc33b9d481b86fb135e51645e28ff9929fd2b8",
+    "text": "{\n  \"rank\": 6,\n  \"start\": 460000,\n  \"end\": 480000,\n  \"rows\": 20000,\n  \"boxes\": 289290,\n  \"donors\": 726757,\n  \"leaves\": 154645,\n  \"splits\": 134645,\n  \"source_sha256\": \"7031a4cf4e4b648c05178ec47db9fe0ae9f14dfea10a69e0bf7c98c38396369e\",\n  \"sha256s\": {\n    \"rank06-460000-480000.ids\": \"4bf97878e3ac7e465f8f217242e96ecff4facc3e4cccd8b7bb27d607d30b10c6\",\n    \"rank06-460000-480000.trace.zst\": \"21f7d7cefdb0c4b2479254b5a7df01d4f29a3d2910dbd02d6a51e737c165bef7\",\n    \"rank06-460000-480000.lean.log\": \"0d4f92cb910833096a9ff4ef2e1a579402cefa97c0f2d8f96c2bb7aa2ce08e99\",\n    \"rank06-460000-480000.emitter.log\": \"6aa6b3982df59a1c8b87a411c62751798a124c0119c4b3143c629af29264608f\",\n    \"rank06-460000-480000.exit\": \"c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00\"\n  },\n  \"mode\": \"selected-cached-batch\",\n  \"manifest_sha256\": \"f8631ce201f258351ef30a377a25bed5c57f8f742b723d41b934ae6de1633df6\"\n}\n"
+  },
+  "rank06-460000-480000.repair.ids": {
+    "sha256": "febfa1de019282f71b518a968162a33f365cf900bbf0d359f4be9d177519ce83",
+    "text": "1153034\n1155352\n1176917\n1176918\n1183104\n"
+  },
+  "rank06-460000-480000.safe.json": {
+    "sha256": "0afbe70a63fde065688075ee9c4ffda2c5324971566527872cfe14b41d8113fa",
+    "text": "{\n  \"rank\": 6,\n  \"start\": 460000,\n  \"end\": 480000,\n  \"rows\": 20000,\n  \"geometry_receipt_sha256\": \"f2d4535cb3ef6db6530209e63ccc33b9d481b86fb135e51645e28ff9929fd2b8\",\n  \"trace_sha256\": \"21f7d7cefdb0c4b2479254b5a7df01d4f29a3d2910dbd02d6a51e737c165bef7\",\n  \"flags_sha256\": \"ecae2636fa186bb0ce37c75db2fb705c95a858261b84d8d2fbc1177b00a22eea\",\n  \"bank_sha256\": \"61852ca520d7c38501b01805d5acff3a8e9e49653bf7d5a3a43621928377484d\",\n  \"counts\": {\n    \"clear\": 19941,\n    \"bank\": 54,\n    \"repair\": 5\n  },\n  \"receipt\": {\n    \"clear\": {\n      \"id_sha256\": \"39c76ec6f831d5d79ff8d060ae1ae0e6bbcb150d9eaed031251c7d9d85c42e6e\",\n      \"log_sha256\": \"0abc5e6d7b644cb1738d2ce22fe552be2c55b43807a8b7906338a2f36a5ad6db\"\n    },\n    \"bank\": {\n      \"id_sha256\": \"3b7f1a36f61e21a8bfe6fae82cc2c6803acd940ae5f5ecbeea617e3ce912b261\",\n      \"log_sha256\": \"c7daca9b6b18904195f243756946b68972e9b8d98bd5d2cf39e33f8956ebdabc\"\n    }\n  }\n}\n"
+  },
+  "rank06-60000-80000.bank.lean.log": {
+    "sha256": "ef7835967d9a39502c334e3d7076aa81e49dec0301a7bc6fc08d5bc92c59f69a",
+    "text": "hybrid-only: 47 selected rows of 20000 exact original rows, 8840 donor records, all hybridBand true; combine only with original accepted tree receipt\n"
+  },
+  "rank06-60000-80000.clear.lean.log": {
+    "sha256": "3a2cc5048dafbab7fdfac7f5149ee49c0f712741fb86f1989240c5fac16bdc38",
+    "text": "selected prefix 10000, current row 314621\nflag-only: 19919 selected rows of 20000 exact original rows, 588791 donor records, all noFlagBand true; combine only with original accepted tree receipt\n"
+  },
+  "rank06-60000-80000.emitter.log": {
+    "sha256": "289dc1e49a1fde30e04e40b88b91fc7631a1931018c8f87410b107a3ec8d34f7",
+    "text": "{\"cells\":20000,\"intervals\":35777,\"atoms\":40283,\"boxes\":195838,\"nodes\":19883483,\"donors\":63344891,\"max_depth\":14,\"failures\":0}\n"
+  },
+  "rank06-60000-80000.exit": {
+    "sha256": "c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00",
+    "text": "0 0 0 0\n"
+  },
+  "rank06-60000-80000.lean.log": {
+    "sha256": "234ec0afcb644e119611f0e470ef4f43c138d16d7f3b53bf47c86dd99c4d3e5b",
+    "text": "pack parsed 5147240 records through rank 6; atoms 193215229\nrank 6, checked prefix 1000, last id 276896\nrank 6, checked prefix 2000, last id 280019\nrank 6, checked prefix 3000, last id 294558\nrank 6, checked prefix 4000, last id 297355\nrank 6, checked prefix 5000, last id 301301\nrank 6, checked prefix 6000, last id 302449\nrank 6, checked prefix 7000, last id 304763\nrank 6, checked prefix 8000, last id 307185\nrank 6, checked prefix 9000, last id 309431\nrank 6, checked prefix 10000, last id 314570\nrank 6, checked prefix 11000, last id 316129\nrank 6, checked prefix 12000, last id 332099\nrank 6, checked prefix 13000, last id 336132\nrank 6, checked prefix 14000, last id 337225\nrank 6, checked prefix 15000, last id 339520\nrank 6, checked prefix 16000, last id 341620\nrank 6, checked prefix 17000, last id 344053\nrank 6, checked prefix 18000, last id 349481\nrank 6, checked prefix 19000, last id 350892\nrank 6, checked prefix 20000, last id 366735\nparsed rank 1, earned atoms 92162460, rows 869006\nparsed rank 2, earned atoms 55431672, rows 1008218\nparsed rank 3, earned atoms 27824480, rows 957470\nparsed rank 4, earned atoms 11649448, rows 929167\nparsed rank 5, earned atoms 4524502, rows 766884\nparsed rank 6, earned atoms 1622667, rows 616495\nrank 6 selected-cached: { rows := 20000, boxes := 195838, donors := 601444, leaves := 107919, splits := 87919 }\n"
+  },
+  "rank06-60000-80000.receipt.json": {
+    "sha256": "1f5d24fa628f2ff0d027fdb0e7e7ab6fe681e926f015ac5b72911eb0f3c645bf",
+    "text": "{\n  \"rank\": 6,\n  \"start\": 60000,\n  \"end\": 80000,\n  \"rows\": 20000,\n  \"boxes\": 195838,\n  \"donors\": 601444,\n  \"leaves\": 107919,\n  \"splits\": 87919,\n  \"source_sha256\": \"7031a4cf4e4b648c05178ec47db9fe0ae9f14dfea10a69e0bf7c98c38396369e\",\n  \"sha256s\": {\n    \"rank06-60000-80000.ids\": \"de732fb80c25b13466628f1c5d8a1e9d98059ea48d8bb7ec399d75f3a2c9a497\",\n    \"rank06-60000-80000.trace.zst\": \"b748d03cf41c3359cbd15701229a8833b5c3bc9f9705e84c191456d6e6547c35\",\n    \"rank06-60000-80000.lean.log\": \"234ec0afcb644e119611f0e470ef4f43c138d16d7f3b53bf47c86dd99c4d3e5b\",\n    \"rank06-60000-80000.emitter.log\": \"289dc1e49a1fde30e04e40b88b91fc7631a1931018c8f87410b107a3ec8d34f7\",\n    \"rank06-60000-80000.exit\": \"c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00\"\n  },\n  \"mode\": \"selected-cached\"\n}\n"
+  },
+  "rank06-60000-80000.repair.ids": {
+    "sha256": "715a7f30c8db9392263caa28b2ffad577801282ec6f9a0cb3cc1fead6ee27fb9",
+    "text": "280218\n294632\n294944\n296929\n296930\n301096\n301491\n301550\n302112\n302603\n304543\n304544\n304545\n306784\n306940\n309803\n309804\n314360\n314361\n314509\n314713\n314734\n314786\n315086\n315268\n316132\n335104\n341176\n342024\n343745\n344929\n347500\n349912\n351716\n"
+  },
+  "rank06-60000-80000.safe.json": {
+    "sha256": "3d2526fcbcb3c4f7d0ef0eaadc01fd9c2a4dbef9ad209d6ce3ddcebb219d1b46",
+    "text": "{\n  \"rank\": 6,\n  \"start\": 60000,\n  \"end\": 80000,\n  \"rows\": 20000,\n  \"geometry_receipt_sha256\": \"1f5d24fa628f2ff0d027fdb0e7e7ab6fe681e926f015ac5b72911eb0f3c645bf\",\n  \"trace_sha256\": \"b748d03cf41c3359cbd15701229a8833b5c3bc9f9705e84c191456d6e6547c35\",\n  \"flags_sha256\": \"ecae2636fa186bb0ce37c75db2fb705c95a858261b84d8d2fbc1177b00a22eea\",\n  \"bank_sha256\": \"61852ca520d7c38501b01805d5acff3a8e9e49653bf7d5a3a43621928377484d\",\n  \"counts\": {\n    \"clear\": 19919,\n    \"bank\": 47,\n    \"repair\": 34\n  },\n  \"receipt\": {\n    \"clear\": {\n      \"id_sha256\": \"2712a6d3e29201488f47812795c1806a37f55a8a855fd0d1f47f2e1464539820\",\n      \"log_sha256\": \"3a2cc5048dafbab7fdfac7f5149ee49c0f712741fb86f1989240c5fac16bdc38\"\n    },\n    \"bank\": {\n      \"id_sha256\": \"e25995f7cc8552971f2bec1908e1daeeac3b73feed037db7ce72d9b58e2e2cfd\",\n      \"log_sha256\": \"ef7835967d9a39502c334e3d7076aa81e49dec0301a7bc6fc08d5bc92c59f69a\"\n    }\n  }\n}\n"
+  },
+  "rank06-80000-100000.bank.lean.log": {
+    "sha256": "06b853e2a928dac739cb50c1ffdd25034acfdffa78ada1ab7dd718c5ef17625e",
+    "text": "hybrid-only: 47 selected rows of 20000 exact original rows, 8265 donor records, all hybridBand true; combine only with original accepted tree receipt\n"
+  },
+  "rank06-80000-100000.clear.lean.log": {
+    "sha256": "36b24439a201ee83409960705d1ce3585ca81a489691993dba2ff415c735e838",
+    "text": "selected prefix 10000, current row 407408\nflag-only: 19915 selected rows of 20000 exact original rows, 548398 donor records, all noFlagBand true; combine only with original accepted tree receipt\n"
+  },
+  "rank06-80000-100000.emitter.log": {
+    "sha256": "21519d47dd0a2729b3b230667a9202df60c99151dc8a514701e98db090823d9d",
+    "text": "{\"cells\":20000,\"intervals\":36737,\"atoms\":40716,\"boxes\":174958,\"nodes\":17153250,\"donors\":55233076,\"max_depth\":14,\"failures\":0}\n"
+  },
+  "rank06-80000-100000.exit": {
+    "sha256": "c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00",
+    "text": "0 0 0 0\n"
+  },
+  "rank06-80000-100000.lean.log": {
+    "sha256": "425ee9e468b32609732abe42a6016f6c3299d1d9a12a6206930bf8f76503a394",
+    "text": "pack parsed 5147240 records through rank 6; atoms 193215229\nrank 6, checked prefix 1000, last id 370790\nrank 6, checked prefix 2000, last id 372242\nrank 6, checked prefix 3000, last id 374405\nrank 6, checked prefix 4000, last id 376145\nrank 6, checked prefix 5000, last id 379006\nrank 6, checked prefix 6000, last id 382773\nrank 6, checked prefix 7000, last id 385925\nrank 6, checked prefix 8000, last id 401751\nrank 6, checked prefix 9000, last id 405839\nrank 6, checked prefix 10000, last id 407370\nrank 6, checked prefix 11000, last id 409239\nrank 6, checked prefix 12000, last id 411041\nrank 6, checked prefix 13000, last id 414100\nrank 6, checked prefix 14000, last id 417766\nrank 6, checked prefix 15000, last id 420866\nrank 6, checked prefix 16000, last id 435480\nrank 6, checked prefix 17000, last id 440481\nrank 6, checked prefix 18000, last id 442505\nrank 6, checked prefix 19000, last id 444779\nrank 6, checked prefix 20000, last id 446999\nparsed rank 1, earned atoms 92162460, rows 869006\nparsed rank 2, earned atoms 55431672, rows 1008218\nparsed rank 3, earned atoms 27824480, rows 957470\nparsed rank 4, earned atoms 11649448, rows 929167\nparsed rank 5, earned atoms 4524502, rows 766884\nparsed rank 6, earned atoms 1622667, rows 616495\nrank 6 selected-cached: { rows := 20000, boxes := 174958, donors := 564389, leaves := 97479, splits := 77479 }\n"
+  },
+  "rank06-80000-100000.receipt.json": {
+    "sha256": "d1b8bd0d10feed6bd420c99231f133f1279f819237e1fa4e9acdd95e9e1aa405",
+    "text": "{\n  \"rank\": 6,\n  \"start\": 80000,\n  \"end\": 100000,\n  \"rows\": 20000,\n  \"boxes\": 174958,\n  \"donors\": 564389,\n  \"leaves\": 97479,\n  \"splits\": 77479,\n  \"source_sha256\": \"7031a4cf4e4b648c05178ec47db9fe0ae9f14dfea10a69e0bf7c98c38396369e\",\n  \"sha256s\": {\n    \"rank06-80000-100000.ids\": \"80685c34606fc363512764d8aa34e99c25a942017a9f3e163b5ad8dbb99da1dd\",\n    \"rank06-80000-100000.trace.zst\": \"2f1e2be8e19016a0eac348cc0a5a0ec34833f33c0e87a041bdb20055bf56b34e\",\n    \"rank06-80000-100000.lean.log\": \"425ee9e468b32609732abe42a6016f6c3299d1d9a12a6206930bf8f76503a394\",\n    \"rank06-80000-100000.emitter.log\": \"21519d47dd0a2729b3b230667a9202df60c99151dc8a514701e98db090823d9d\",\n    \"rank06-80000-100000.exit\": \"c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00\"\n  },\n  \"mode\": \"selected-cached\"\n}\n"
+  },
+  "rank06-80000-100000.repair.ids": {
+    "sha256": "b1a8447b844a68cfae6512cbf7649494cc94a05c835cea13e9187f348f5ceb17",
+    "text": "371394\n371837\n373019\n376456\n376791\n377165\n377639\n379360\n379706\n382277\n384689\n386493\n406392\n406649\n407044\n408669\n411603\n412451\n414172\n415356\n417763\n417927\n420062\n420266\n420287\n420339\n420491\n420820\n420821\n421111\n421348\n421353\n421539\n422023\n422143\n442497\n445006\n445539\n"
+  },
+  "rank06-80000-100000.safe.json": {
+    "sha256": "5c61260257e7c5fd4ad96b8cd9ad55c762b6864809b8eadf616761f1c8dca002",
+    "text": "{\n  \"rank\": 6,\n  \"start\": 80000,\n  \"end\": 100000,\n  \"rows\": 20000,\n  \"geometry_receipt_sha256\": \"d1b8bd0d10feed6bd420c99231f133f1279f819237e1fa4e9acdd95e9e1aa405\",\n  \"trace_sha256\": \"2f1e2be8e19016a0eac348cc0a5a0ec34833f33c0e87a041bdb20055bf56b34e\",\n  \"flags_sha256\": \"ecae2636fa186bb0ce37c75db2fb705c95a858261b84d8d2fbc1177b00a22eea\",\n  \"bank_sha256\": \"61852ca520d7c38501b01805d5acff3a8e9e49653bf7d5a3a43621928377484d\",\n  \"counts\": {\n    \"clear\": 19915,\n    \"bank\": 47,\n    \"repair\": 38\n  },\n  \"receipt\": {\n    \"clear\": {\n      \"id_sha256\": \"fd6134f8ae685a3a3a4dfdd2778e667410cc391254c980593108d2e5aedf1abd\",\n      \"log_sha256\": \"36b24439a201ee83409960705d1ce3585ca81a489691993dba2ff415c735e838\"\n    },\n    \"bank\": {\n      \"id_sha256\": \"dce8b832528b1071bac5ffdc5392952a449beacf0ec951f2295206ff59028829\",\n      \"log_sha256\": \"06b853e2a928dac739cb50c1ffdd25034acfdffa78ada1ab7dd718c5ef17625e\"\n    }\n  }\n}\n"
+  },
+  "rank06-one-allpairs.exit": {
+    "sha256": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3",
+    "text": "2\n"
+  },
+  "rank06-one-allpairs.log": {
+    "sha256": "79ac7fabf3ca9c3295372490ea38b43b4b1f5a50caa530bd8bf041fcce58fe0b",
+    "text": "unproved 1116484 2664 -151 -150\n{\"cells\":1,\"intervals\":3,\"atoms\":5,\"boxes\":19,\"nodes\":4423,\"donors\":9849,\"max_depth\":14,\"failures\":1}\n"
+  },
+  "rank06-one-audit.log": {
+    "sha256": "814dfa9db7bf0c9e43fab179790ade621dc948f6ce0141351c8e00d9806b3b7b",
+    "text": "{'scope': 'selected tree donation flags; no inverse cover', 'rows': 1, 'donors': 28, 'strict_bad_rows': 1, 'strict_good_rows': 0, 'strict_bad_donors': 1, 'strict_fires': 1, 'unprotected_bad_rows': 1, 'unprotected_bad_donors': 1, 'unprotected_fires': 1, 'distinct_flagged_cells': 1}\n"
+  },
+  "rank06-one.blocked-cells": {
+    "sha256": "e7099368205feb0fd2bf39d76efba17a3b4a0c9e39988c14d8049d62513f83b9",
+    "text": "1118417 206\n"
+  },
+  "rank06-repair-initial.emitter.exit": {
+    "sha256": "53c234e5e8472b6ac51c1ae1cab3fe06fad053beb8ebfd8977b010655bfdd3c3",
+    "text": "2\n"
+  },
+  "rank06-repair-initial.emitter.log": {
+    "sha256": "25911cd3671bd4b8c10b76ed2b4c4dedf1b88a6bddb84ded5fad0058adb6bcba",
+    "text": "unproved 1116484 2664 -151 -150\n{\"cells\":144,\"intervals\":315,\"atoms\":358,\"boxes\":15466,\"nodes\":4478224,\"donors\":11871899,\"max_depth\":14,\"failures\":1}\n"
+  },
+  "rank06-repair-initial.ids": {
+    "sha256": "6cfb53b80f7a7e81d8bcde41a7d1439b051b266c0f28ebe8815b206b311ff885",
+    "text": "22768\n23113\n25147\n34945\n34946\n53782\n58017\n58270\n65555\n91498\n93466\n95270\n95545\n101337\n105341\n128409\n128450\n130741\n136533\n138695\n138743\n139950\n139951\n140537\n140538\n156378\n171508\n173499\n173924\n174877\n175726\n175727\n188554\n191573\n195820\n199089\n199629\n206704\n210073\n210922\n210923\n226769\n231016\n231521\n234143\n239648\n241900\n244315\n246118\n265738\n280218\n294632\n294944\n296929\n296930\n301096\n301491\n301550\n302112\n302603\n304543\n304544\n304545\n306784\n306940\n309803\n309804\n314360\n314361\n314509\n314713\n314734\n314786\n315086\n315268\n316132\n335104\n341176\n342024\n343745\n344929\n347500\n349912\n351716\n371394\n371837\n373019\n376456\n376791\n377165\n377639\n379360\n379706\n382277\n384689\n386493\n406392\n406649\n407044\n408669\n411603\n412451\n414172\n415356\n417763\n417927\n420062\n420266\n420287\n420339\n420491\n420820\n420821\n421111\n421348\n421353\n421539\n422023\n422143\n442497\n445006\n445539\n1115428\n1115476\n1116324\n1116482\n1116483\n1116484\n1117044\n1118046\n1118569\n1118781\n1119229\n1119230\n1119368\n1121698\n1121800\n1124469\n1124640\n1124694\n1124792\n1126018\n1132375\n1140242\n"
+  },
+  "rank06-repair-initial.lean.exit": {
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "text": "0\n"
+  },
+  "rank06-repair-initial.lean.log": {
+    "sha256": "74bbb12c2a9990a79dd3c448a5d44439ff9d6055bae973fb30c4831013ce305e",
+    "text": "pack parsed 5147240 records through rank 6; atoms 193215229\nparsed rank 1, earned atoms 92162460, rows 869006\nparsed rank 2, earned atoms 55431672, rows 1008218\nparsed rank 3, earned atoms 27824480, rows 957470\nparsed rank 4, earned atoms 11649448, rows 929167\nparsed rank 5, earned atoms 4524502, rows 766884\nparsed rank 6, earned atoms 1622667, rows 616495\nlong hybrid rank 6 selected-cached: { rows := 143, boxes := 15447, donors := 61372, leaves := 7795, splits := 7652 }\n"
+  },
+  "rank06-repair-initial.success.ids": {
+    "sha256": "9520879e5139e33ff3e140f1d0e38df689d3f313812f016cba7626665ae0a069",
+    "text": "22768\n23113\n25147\n34945\n34946\n53782\n58017\n58270\n65555\n91498\n93466\n95270\n95545\n101337\n105341\n128409\n128450\n130741\n136533\n138695\n138743\n139950\n139951\n140537\n140538\n156378\n171508\n173499\n173924\n174877\n175726\n175727\n188554\n191573\n195820\n199089\n199629\n206704\n210073\n210922\n210923\n226769\n231016\n231521\n234143\n239648\n241900\n244315\n246118\n265738\n280218\n294632\n294944\n296929\n296930\n301096\n301491\n301550\n302112\n302603\n304543\n304544\n304545\n306784\n306940\n309803\n309804\n314360\n314361\n314509\n314713\n314734\n314786\n315086\n315268\n316132\n335104\n341176\n342024\n343745\n344929\n347500\n349912\n351716\n371394\n371837\n373019\n376456\n376791\n377165\n377639\n379360\n379706\n382277\n384689\n386493\n406392\n406649\n407044\n408669\n411603\n412451\n414172\n415356\n417763\n417927\n420062\n420266\n420287\n420339\n420491\n420820\n420821\n421111\n421348\n421353\n421539\n422023\n422143\n442497\n445006\n445539\n1115428\n1115476\n1116324\n1116482\n1116483\n1117044\n1118046\n1118569\n1118781\n1119229\n1119230\n1119368\n1121698\n1121800\n1124469\n1124640\n1124694\n1124792\n1126018\n1132375\n1140242\n"
+  },
+  "rank06-repair-one32.emitter.log": {
+    "sha256": "be678f91c97c492aaa994d7968a4bd99b8837716796a8aef96aaaae1f907913e",
+    "text": "unproved 1116484 2664 -151 -150\n{\"cells\":1,\"intervals\":3,\"atoms\":5,\"boxes\":22,\"nodes\":4996,\"donors\":12050,\"max_depth\":16,\"failures\":1}\n"
+  },
+  "rank06-repair-one64.emitter.log": {
+    "sha256": "3dabaff4bd912186baee95118da1d08a62e9e3d890c32f8415d8d3c470b9bf71",
+    "text": "unproved 1116484 2664 -151 -150\n{\"cells\":1,\"intervals\":3,\"atoms\":5,\"boxes\":25,\"nodes\":5605,\"donors\":13516,\"max_depth\":18,\"failures\":1}\n"
+  }
+}

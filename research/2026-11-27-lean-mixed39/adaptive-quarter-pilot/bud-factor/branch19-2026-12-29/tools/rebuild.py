@@ -11,6 +11,7 @@ ap=argparse.ArgumentParser()
 for key in ("repo","upstream","mathlib","lean-bin","build"):
     ap.add_argument("--"+key,required=True,type=Path)
 ap.add_argument("--threads",default=1,type=int)
+ap.add_argument("--target",action="append",help="Override the default proof modules; repeat for multiple targets.")
 a=ap.parse_args()
 a.repo=a.repo.resolve();a.upstream=a.upstream.resolve();a.mathlib=a.mathlib.resolve()
 a.lean_bin=a.lean_bin.resolve();a.build=a.build.resolve()
@@ -19,6 +20,9 @@ source=package/"source"
 adapters=package/"tools/import-adapters"
 lookup=defaultdict(list)
 for f in (a.repo/"research/2026-11-27-lean-mixed39").rglob("*.lean"):
+    # Import-only adapters are selected explicitly below, not candidate originals.
+    if "import-adapters" in f.parts:
+        continue
     lookup[f.stem].append(f)
 for f in (a.upstream/"Lean").rglob("*.lean"):
     lookup[".".join(f.relative_to(a.upstream/"Lean").with_suffix("").parts)].append(f)
@@ -55,7 +59,7 @@ def visit(m):
         if line.startswith("import "):
             for dep in line.removeprefix("import ").split("--",1)[0].split():visit(dep)
     order.append((m,original,f))
-for m in ("HazelGroupedCertificate19","HazelReceiptTransport19"):visit(m)
+for m in (a.target or ["HazelGroupedCertificate19","HazelReceiptTransport19"]):visit(m)
 manifest=[]
 for i,(m,original,f) in enumerate(order):
     rel=Path(*m.split(".")).with_suffix(".lean")

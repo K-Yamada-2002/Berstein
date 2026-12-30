@@ -913,3 +913,12 @@ rows of the first 65,000 rank1 records pass this long hybrid check.
   unchanged protected rows. **Scope:** rank 7 full exact partition and
   ranks 10–19 except 19 unresolved cells; new repairs use the longer
   donor checker. [Proof and receipts](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/branch19-2026-12-28/README.md).
+
+- **Lean draft (30 December):** validate exact normal ranked and
+  unmonitored ordinary ID partitions against one certificate, then
+  run the explicit grouped residual check without evaluating its
+  direct reference counterpart. Separate rank packs from ordinary
+  tree repair where monitoring vanishes at the parent; the rank-mask
+  invariance is proved, but flagged arrivals still need checking.
+  [Proof and replay](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/branch19-2026-12-30/README.md).
+  No fully accepted new interval.

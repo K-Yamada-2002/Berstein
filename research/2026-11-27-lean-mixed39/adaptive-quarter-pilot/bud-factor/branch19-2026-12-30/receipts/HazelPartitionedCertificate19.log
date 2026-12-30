@@ -1,0 +1,16 @@
+'Berstein.HazelPartitionedCertificate19.ordinary_clear_tree_long' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berstein.HazelPartitionedCertificate19.ordinary_bank_tree_long' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berstein.HazelPartitionedCertificate19.first_batched_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelPartitionedCertificate19.ordinary_batched_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berstein.HazelPartitionedCertificate19.partitioned_certificate_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berstein.HazelPartitionedCertificate19.partitioned_interval_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

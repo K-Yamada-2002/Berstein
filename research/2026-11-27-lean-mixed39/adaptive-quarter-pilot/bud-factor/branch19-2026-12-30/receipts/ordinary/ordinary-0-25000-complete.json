@@ -1,0 +1,70 @@
+{
+  "ordinary_rows": 25000,
+  "source_ids_sha256": "f7aec27eb956c12b1444f23b3c6a12a85d538affdc6cdc52a9bdccc8c0859833",
+  "flags_sha256": "ecae2636fa186bb0ce37c75db2fb705c95a858261b84d8d2fbc1177b00a22eea",
+  "bank_sha256": "61852ca520d7c38501b01805d5acff3a8e9e49653bf7d5a3a43621928377484d",
+  "batches": [
+    {
+      "start": 0,
+      "end": 5000,
+      "rows": 5000,
+      "counts": {
+        "clear": 4977,
+        "bank": 15,
+        "repair": 8
+      },
+      "sha256s": {
+        "ordinary-0-5000.ids": "1580fcfa77255bf7af43dd809450b9fced82475b9ba68bd20d41997b95243d79",
+        "ordinary-0-5000.trace.zst": "f7111195fc3fe56b9a3ab5bcd793ece3e57956841f66b2b0acae48f89e545dbf",
+        "ordinary-0-5000.emitter.log": "7499bb7864a1316fb7b9849f9ebf71ae879e5bd6dce214b335405a91bf0d5d3a",
+        "ordinary-0-5000.emitter.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "ordinary-0-5000.lean.log": "6ae55059073c858fa2c0b4490e47917e12443df3abe29b128d1648835cae4537",
+        "ordinary-0-5000.lean.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "ordinary-0-5000.clear.ids": "2989fd63b9e53806e83d23f3813edd7ebed36d1d55563d25977c336d0114a174",
+        "ordinary-0-5000.bank.ids": "3c6ef03a4f9def4ec283e8b6910369e4fa6e2aceacfcca45874dac3357836240",
+        "ordinary-0-5000.repair.ids": "e5e978028cebca2019c2067f8d96e4314126323fc90931833c388624959f1827",
+        "ordinary-0-5000.clear.lean.log": "3dfad9deb391cfb26210a9660774f06936716ba0fe4e9a7515866675150177fa",
+        "ordinary-0-5000.clear.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "ordinary-0-5000.bank.lean.log": "ec21a77de88adaea5d67320bea7e6ea47b54410a99f7cdd0f5ba1e715752362d",
+        "ordinary-0-5000.bank.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "ordinary-0-5000.repair.trace": "40d0402383f09a4a436d1834b8d91cb81a8734b4abcc4cf848bd9d3c2c9ec9a5",
+        "ordinary-0-5000.repair.emitter.log": "bc07f16d1a2bf90cf0a8ffbb80a389c415b3208487ab9b09894a23600b6537bc",
+        "ordinary-0-5000.repair.emitter.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "ordinary-0-5000.repair.lean.log": "1985a91c406454a7934ffe8afeda7ba984e0383a61699b750563a27d553a5080",
+        "ordinary-0-5000.repair.lean.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      }
+    },
+    {
+      "start": 5000,
+      "end": 25000,
+      "rows": 20000,
+      "counts": {
+        "clear": 19894,
+        "bank": 64,
+        "repair": 42
+      },
+      "sha256s": {
+        "ordinary-5000-25000.ids": "afd0a6afd5260ff1eb4f2aab4f67b0e85abcff516ff4d6ecaeb0385e9016caf4",
+        "ordinary-5000-25000.trace.zst": "6dc6284ac0dec5c35c6099a0cac4f34c36836eced3eb37f54735a4fa2b054c6c",
+        "ordinary-5000-25000.emitter.log": "6813f1d082e47f2f38fda46e4b7a70d28a28ff6d071638b823ed659ee1c2c9f0",
+        "ordinary-5000-25000.emitter.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "ordinary-5000-25000.lean.log": "b7ae51234b1f00fc7a91a1fae2e61f6146c71e90e967622dc55c6b0c1c3d3a70",
+        "ordinary-5000-25000.lean.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "ordinary-5000-25000.clear.ids": "fe28f20b930083687867b7455be53ea5518c825385a1abd2ddf67d6e945ae020",
+        "ordinary-5000-25000.bank.ids": "ac78e666e318f6e08b4d67928815424ecfe7a59626e45762656824378a9545e4",
+        "ordinary-5000-25000.repair.ids": "ac9bfe7a55876ad2043c6648af9134ff9f66d284cb8a321dec549b3f755358f5",
+        "ordinary-5000-25000.clear.lean.log": "6cdb3a2b9c755da7b907ec1476ead34a69b56b58274369aac376457a2733db37",
+        "ordinary-5000-25000.clear.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "ordinary-5000-25000.bank.lean.log": "83b3fa3c334f906b0a609dfe7a84ee5406da2b1a6fa3aa8a46a36179af782260",
+        "ordinary-5000-25000.bank.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "ordinary-5000-25000.repair.trace": "1061ad6fa1d9c9f2b303b72cb744ce9913bd97e19f84c1a46306e5e200f96de3",
+        "ordinary-5000-25000.repair.emitter.log": "f44408475c2da535211a06a518b3026ed44b5181fae4a77893e2b615988f6d21",
+        "ordinary-5000-25000.repair.emitter.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "ordinary-5000-25000.repair.lean.log": "ae82bf9d29a42c7e5670f3c8b4b79dcab353c2cfebd2557c682064c0669405c7",
+        "ordinary-5000-25000.repair.lean.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+      }
+    }
+  ],
+  "ordinary_native_sha256": "1bbd8a09f36de1c52a37dca5f55f4b1f029e54a52e5eca67ad293ceb156ded45",
+  "scope": "complete ordinary selected coverage on exact 25000 rows, no other rows asserted"
+}

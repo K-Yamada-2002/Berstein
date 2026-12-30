@@ -247,3 +247,10 @@ One decoded finite certificate accepted by the pure checker now implies
 the entire previously numerical band [4.31180159050316831821970, 4.312]
 is contained in both spectra. Actual full-data acceptance and receipt
 binding remain unfinished; the Lean-verified endpoint has not moved.
+
+### 30 December – partitioned certificate and ordinary rows
+
+[Proof and replay index](branch19-2026-12-30/README.md): exact
+partitioned certificate implication, native rank batching with a
+single parsed pack, and ordinary-row transport plus actual selected
+ordinary checks. No new fully accepted interval.

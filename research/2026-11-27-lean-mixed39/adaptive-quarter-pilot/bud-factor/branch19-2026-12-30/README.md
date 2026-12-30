@@ -1,0 +1,147 @@
+# Branch-19 partitioned certificate and ordinary-row replay (30 December)
+
+**Draft.** No new full interval acceptance is claimed. The exact
+previously accepted Lean endpoint remains 4.3118997824499431300111733,
+and the certificate implication concerns the newer rational endpoint
+4.31180159050316831821970 through 4.312. The numerical registry and
+upstream are unchanged.
+
+## Kernel-checked additions
+
+[HazelPartitionedCertificate19.lean](source/HazelPartitionedCertificate19.lean)
+proves `partitioned_interval_subset`. Instead of requiring one
+monolithic call checking every normal ranked tree at once, it checks
+exact disjoint partitions of the first-rank IDs and the nonempty
+ordinary unmonitored IDs. It then checks the selected trees, all on
+the *same* certificate object. The completeness and selected-tree
+checks together imply the previously required normal-coverage
+premises. The accepted statement includes the unchanged bank,
+recursive jobs, exact grouped residual census, root entry, base-tree
+and noncentral guard checks. The optimized list does not construct
+the unoptimized direct census merely to use list take/drop. It still
+requires successful actual finite checks, not just the counts of
+the supplied partitions.
+
+[HazelOrdinaryRank19.lean](source/HazelOrdinaryRank19.lean) proves that
+ordinary parent rows have zero rank cost/follow when both states are
+unmonitored, and an accepted ordinary short-tree geometry certificate
+also passes the ranked geometry at rank 19. The new tree transport
+shows independently that checking a long-hybrid tree at such a row
+with an empty mask lookup is equivalent to the same check with the
+actual ranked masks. This enables the ordinary repair executable to
+avoid reading a huge rank pack unnecessarily.
+
+The two transport lemmas in `HazelPartitionedCertificate19` combine
+an unchanged accepted ordinary tree with the separate exact
+all-donation clear or bank-safe check. They do **not** infer safety
+merely from the absence of an active monitor at the parent.
+
+## Actual data checkpoint
+
+- Ordinary unmonitored rows: exactly the first 25,000 of the
+  405,592 nonempty ordinary row IDs (sorted). Old-style geometry,
+  regenerated with the pinned ordinary inputs, passed all 25,000.
+  The same trees pass 24,871 strict and 79 bank-safe selected row
+  checks. All 50 remaining rows were regenerated using the new
+  ordinary-target emitter and accepted by the new ordinary long
+  hybrid native checker (8 and 42; zero remaining). See
+  [exact partition](receipts/ordinary/ordinary-0-25000-complete.json).
+- Rank 6: 160,000 rows have independently accepted geometry, including
+  the already recorded first 100,000, two additional 20,000 ranges,
+  and the first 20,000 of the new streaming-batch replay. Of these,
+  159,966 have accepted local coverage, using the exact separate
+  flag-only/hybrid-only check on the same tree and the accepted
+  143 regenerated long-hybrid repairs. 34 remain in this particular
+  selected partition. See [partial census](receipts/rank6/rank06-current-summary.json).
+  The row 1116484 originally uses an unconditional excluded atom;
+  resolution 32/64 and the alternative all-pairs traversal did not
+  close it. The search failures do not establish nonexistence.
+- The [rank-batch checker](source/HazelRankBatchReplay19.lean) loads a
+  rank pack once for multiple explicitly ordered ID/trace batches,
+  with a fresh geometry cache per batch. The native parser emits a
+  receipt only after every selected root is checked and exact EOF;
+  the full mode additionally checks the entire rank partition.
+  The original and new parsers use the identical geometry checks.
+  A duplicate manifest is rejected. If a later batch is interrupted,
+  only the earlier complete per-batch receipt and exact trace may be
+  retained; no partial batch or whole-run success is inferred.
+
+The large original trace files are kept out of the Git commit; the
+receipt bundles give exact per-file hashes and the text of the
+checked logs. The small regenerated ordinary repair traces are
+included. All byte-level inputs or generated traces must be matched
+before using a prior native receipt in the same-tree theorem. A
+hash/partition by itself is not a mathematical check. The full
+ordinary/first-rank/recursive/census/base certificate remains
+unfinished, so the new numerical interval is not yet Lean accepted.
+
+## Reproduction and trust boundary
+
+The exact [input and source pins](receipts/pins.json) use the existing
+four-word #127/#138 numerical data, prior Branch-19 guides, Lean
+4.32.1 and Mathlib at the same commits as 29 December. The [verified
+dependency manifest](receipts/verified-dependencies.json) lists
+all 142 custom dependencies. Their current source bytes were
+compared to the 29 December clean-source manifest: 119 compiled
+artifacts match a previously checked resumed/clean SHA and 23
+missing or nonmatching modules were rebuilt from those pinned
+sources. The intermediate clean build also found and fixed the
+adapter-lookup duplication in the old reproducibility script
+(import-only adapters are selected explicitly, not considered
+candidate originals). The new theorem builds succeeded; their
+axiom logs contain only propext, Classical.choice and Quot.sound.
+This run did not redo every unchanged prior 142 custom build.
+For a fresh independent build, the old script now accepts explicit
+targets:
+
+```sh
+python3 ../branch19-2026-12-29/tools/rebuild.py \
+  --repo /path/to/Berstein --upstream /path/to/verify-freiman-constant \
+  --mathlib /path/to/mathlib4 --lean-bin /path/to/lean/bin \
+  --build /path/to/empty/build \
+  --target HazelPartitionedCertificate19 --target HazelRankBatchReplay19 \
+  --target HazelOrdinaryHybridReplay19
+```
+
+The pure theorem sources have no `sorry`, additional axioms or
+native-decide dependency. Native replay is the executed checked
+arithmetic, not a kernel reduction of the whole data input. The
+streaming IO parsers, exact input/trace matching and Lean native
+compiler/runtime remain the operational trust boundary.
+
+For native executables use [build-native.py](tools/build-native.py)
+with the exact prior core (Dec24 lean-core-restart), rank (Dec25
+rank-complete core), and branch (Dec26 native19) object caches,
+validated against their manifests. Pass `--mode batch` or
+`--mode ordinary`, the `--repo`, `--lean-bin`, `--core`,
+`--rank`, `--branch`, `--out`, and `--lean-path` arguments.
+The path must include the verified build/import directories and
+the pinned Mathlib build.
+
+In the working layout of the previous replay guides, the tools
+[run-persistent-batches.sh](tools/run-persistent-batches.sh) and
+[process6safe.py](tools/process6safe.py) can resume the ranked
+geometry and selected flags. Copy the prior 27 December
+`audit-tree-flags.py` into the same work directory; use the pinned
+full-flags file, protected bank and exact native checkers named
+in the tools. For ordinary IDs, enumerate the base row table in
+increasing ID order, retaining nonempty rows whose two state
+indices have zero monitor mask (row structure is in
+`canonicalRow`). The ordinary base geometry and flag subsets
+use [run-ordinary-range.sh](tools/run-ordinary-range.sh).
+
+Repairs can be emitted with [make-ordinary-emitter.py](tools/make-ordinary-emitter.py),
+which modifies only the untrusted earlier emitter's target
+selection, then run as:
+
+```sh
+g++ -O3 -std=c++17 ordinary-emitter.cpp -o ordinary-emitter
+DIRECT_FLAGS=full-flags.txt DIRECT_PROTECTED=protected-bank.txt \
+  ./ordinary-emitter chart rows 16 8 repair.ids ignored 19 > repair.trace
+./ordinary-hybrid-native rows chart full-flags.txt protected-bank.txt repair.trace repair.ids 16
+```
+
+The ordinary checker requires the original canonical box and
+whole base need, verifies the unmonitored parent, and uses the
+empty mask lookup only by the proved rank-mask invariance.
+The old rank checkers and numerical artifacts remain untouched.

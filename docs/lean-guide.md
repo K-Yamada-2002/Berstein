@@ -93,3 +93,18 @@ The full actual-data check and parser/receipt binding remain to be
 completed, including lower/ordinary rows and the remaining high-rank
 cells. This is a checker-soundness advance, not new acceptance of a
 full certificate or a change to the Lean-verified endpoint.
+
+### Partitioned certificate and ordinary-row replay (30 December, draft)
+
+[Partitioned soundness and replay guide](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/branch19-2026-12-30/README.md)
+adds the kernel theorem
+`HazelPartitionedCertificate19.partitioned_interval_subset`:
+exact disjoint normal ranked and ordinary ID partitions can be
+accepted separately on the same finite certificate, and the grouped
+census check no longer evaluates the direct reference census.
+Unmonitored ordinary rows can transport previously checked base
+geometry to rank nineteen; new ordinary repair replays use the
+proved independence from the ranked masks. The first 25,000
+ordinary nonempty rows have exact complete native local-cover
+acceptance. The full Branch-19 interval and remaining rows are
+still not accepted, so the verified lower reach is unchanged.

@@ -1,0 +1,90 @@
+{
+  "ordinary-0-5000.bank.lean.log": {
+    "sha256": "ec21a77de88adaea5d67320bea7e6ea47b54410a99f7cdd0f5ba1e715752362d",
+    "text": "hybrid-only: 15 selected rows of 5000 exact original rows, 991 donor records, all hybridBand true; combine only with original accepted tree receipt\n"
+  },
+  "ordinary-0-5000.clear.lean.log": {
+    "sha256": "3dfad9deb391cfb26210a9660774f06936716ba0fe4e9a7515866675150177fa",
+    "text": "flag-only: 4977 selected rows of 5000 exact original rows, 117501 donor records, all noFlagBand true; combine only with original accepted tree receipt\n"
+  },
+  "ordinary-0-5000.emitter.exit": {
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "text": "0\n"
+  },
+  "ordinary-0-5000.emitter.log": {
+    "sha256": "7499bb7864a1316fb7b9849f9ebf71ae879e5bd6dce214b335405a91bf0d5d3a",
+    "text": "{\"cells\":5000,\"intervals\":28837,\"atoms\":945557,\"boxes\":14532,\"nodes\":1138636,\"donors\":3554468,\"max_depth\":13,\"failures\":0}\n"
+  },
+  "ordinary-0-5000.lean.exit": {
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "text": "0\n"
+  },
+  "ordinary-0-5000.lean.log": {
+    "sha256": "6ae55059073c858fa2c0b4490e47917e12443df3abe29b128d1648835cae4537",
+    "text": "checked prefix: 1000 demanded rows; last id 999\nchecked prefix: 2000 demanded rows; last id 1999\nchecked prefix: 3000 demanded rows; last id 2999\nchecked prefix: 4000 demanded rows; last id 3999\nchecked prefix: 5000 demanded rows; last id 4999\nselected-cached: { rows := 5000, boxes := 14532, donors := 118751, leaves := 9766, splits := 4766 }\n"
+  },
+  "ordinary-0-5000.repair.emitter.exit": {
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "text": "0\n"
+  },
+  "ordinary-0-5000.repair.emitter.log": {
+    "sha256": "bc07f16d1a2bf90cf0a8ffbb80a389c415b3208487ab9b09894a23600b6537bc",
+    "text": "{\"cells\":8,\"intervals\":53,\"atoms\":1417,\"boxes\":38,\"nodes\":10697,\"donors\":38334,\"max_depth\":6,\"failures\":0}\n"
+  },
+  "ordinary-0-5000.repair.ids": {
+    "sha256": "e5e978028cebca2019c2067f8d96e4314126323fc90931833c388624959f1827",
+    "text": "80\n433\n916\n1018\n1754\n2109\n2168\n2439\n"
+  },
+  "ordinary-0-5000.repair.lean.exit": {
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "text": "0\n"
+  },
+  "ordinary-0-5000.repair.lean.log": {
+    "sha256": "1985a91c406454a7934ffe8afeda7ba984e0383a61699b750563a27d553a5080",
+    "text": "ordinary long hybrid: { rows := 8, boxes := 38, donors := 287, leaves := 23, splits := 15 }\n"
+  },
+  "ordinary-5000-25000.bank.lean.log": {
+    "sha256": "83b3fa3c334f906b0a609dfe7a84ee5406da2b1a6fa3aa8a46a36179af782260",
+    "text": "hybrid-only: 64 selected rows of 20000 exact original rows, 5884 donor records, all hybridBand true; combine only with original accepted tree receipt\n"
+  },
+  "ordinary-5000-25000.clear.lean.log": {
+    "sha256": "6cdb3a2b9c755da7b907ec1476ead34a69b56b58274369aac376457a2733db37",
+    "text": "selected prefix 10000, current row 26780\nflag-only: 19894 selected rows of 20000 exact original rows, 533127 donor records, all noFlagBand true; combine only with original accepted tree receipt\n"
+  },
+  "ordinary-5000-25000.emitter.exit": {
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "text": "0\n"
+  },
+  "ordinary-5000-25000.emitter.log": {
+    "sha256": "6813f1d082e47f2f38fda46e4b7a70d28a28ff6d071638b823ed659ee1c2c9f0",
+    "text": "{\"cells\":20000,\"intervals\":126832,\"atoms\":3746870,\"boxes\":74136,\"nodes\":6142867,\"donors\":18891649,\"max_depth\":13,\"failures\":0}\n"
+  },
+  "ordinary-5000-25000.lean.exit": {
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "text": "0\n"
+  },
+  "ordinary-5000-25000.lean.log": {
+    "sha256": "b7ae51234b1f00fc7a91a1fae2e61f6146c71e90e967622dc55c6b0c1c3d3a70",
+    "text": "checked prefix: 1000 demanded rows; last id 5999\nchecked prefix: 2000 demanded rows; last id 6999\nchecked prefix: 3000 demanded rows; last id 7999\nchecked prefix: 4000 demanded rows; last id 8999\nchecked prefix: 5000 demanded rows; last id 9999\nchecked prefix: 6000 demanded rows; last id 10999\nchecked prefix: 7000 demanded rows; last id 11999\nchecked prefix: 8000 demanded rows; last id 13837\nchecked prefix: 9000 demanded rows; last id 16513\nchecked prefix: 10000 demanded rows; last id 26731\nchecked prefix: 11000 demanded rows; last id 29407\nchecked prefix: 12000 demanded rows; last id 31245\nchecked prefix: 13000 demanded rows; last id 32245\nchecked prefix: 14000 demanded rows; last id 35759\nchecked prefix: 15000 demanded rows; last id 36759\nchecked prefix: 16000 demanded rows; last id 37759\nchecked prefix: 17000 demanded rows; last id 38759\nchecked prefix: 18000 demanded rows; last id 39759\nchecked prefix: 19000 demanded rows; last id 40759\nchecked prefix: 20000 demanded rows; last id 41759\nselected-cached: { rows := 20000, boxes := 74136, donors := 541036, leaves := 47068, splits := 27068 }\n"
+  },
+  "ordinary-5000-25000.repair.emitter.exit": {
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "text": "0\n"
+  },
+  "ordinary-5000-25000.repair.emitter.log": {
+    "sha256": "f44408475c2da535211a06a518b3026ed44b5181fae4a77893e2b615988f6d21",
+    "text": "{\"cells\":42,\"intervals\":296,\"atoms\":7735,\"boxes\":336,\"nodes\":129521,\"donors\":488670,\"max_depth\":12,\"failures\":0}\n"
+  },
+  "ordinary-5000-25000.repair.ids": {
+    "sha256": "ac9bfe7a55876ad2043c6648af9134ff9f66d284cb8a321dec549b3f755358f5",
+    "text": "5524\n5944\n6794\n7549\n8371\n8790\n8806\n10404\n10555\n10901\n11723\n11773\n11875\n13539\n14003\n14120\n26130\n26413\n26631\n26632\n29657\n31204\n31978\n32105\n32144\n32199\n32451\n35275\n35862\n36215\n36482\n36697\n36951\n37536\n37789\n38374\n38936\n39047\n39885\n40723\n40986\n41726\n"
+  },
+  "ordinary-5000-25000.repair.lean.exit": {
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "text": "0\n"
+  },
+  "ordinary-5000-25000.repair.lean.log": {
+    "sha256": "ae82bf9d29a42c7e5670f3c8b4b79dcab353c2cfebd2557c682064c0669405c7",
+    "text": "ordinary long hybrid: { rows := 42, boxes := 336, donors := 2094, leaves := 189, splits := 147 }\n"
+  }
+}
