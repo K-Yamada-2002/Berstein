@@ -20,6 +20,7 @@ are not assertions of literature priority.
 | [Local dimension and one-ended approximation](verified/2026-12-30-local-dimension/README.md) | Finite component formulas, exact Lagrange levels, local dimensions, and a conditional reduction of Berstein's conjecture. |
 | [First occurrence of 3132 and 23-digit palindrome chains](../research/2026-12-30-3132/README.md) | Exact restricted minima, uniqueness, periodic forcing and word-removal reductions for the low part of Berstein’s interval. These are not gaps in the unrestricted spectra. |
 | [Two-word projective fibers](verified/2026-12-30-projective-mirrors/README.md) | Explicit positive-dimensional equality fibers at realizable pasts, a nonsquare determinant obstruction to finite marked prefixes, and an unconditional extremely small upper bound on interval radius. No low interval is proved. |
+| [Rational-hole covers: forced extensions at denominator peaks](verified/2026-12-30-rational-hole-peaks/README.md) | Exact necessary continued-fraction restrictions for an irredundant exclusion cover, including 33/321 and 322 exclusions. No actual new spectral gap. |
 
 These pages distinguish:
 

@@ -2116,3 +2116,35 @@ version remains separate until it is independently replayed.
   Zero radius is allowed. The lower-radius and long-branch-count
   claims remain in review, and no spectral interval/gap is claimed.
   [Independent proof](../theory/verified/2026-12-30-projective-mirrors/README.md).
+
+
+## 2026-12-30 evening: shorter core feasibility and rational-hole peak restrictions
+
+- **Change:** independently enumerate the width-compatible last monitored
+  positions of two active eight-digit cores, then build the exact new alarm
+  plan using two separate rational projections. A shorter core is not simply
+  a smaller parameter: seven digits require rank-2 support, six can require
+  rank-1 support, and five can complete in a single abstract width-compatible
+  hand. The pair of eight-digit cores has exact noncentral ceiling
+  `(16867−107√10)/3834≈4.311068411675008715` and an all-2 pad of ≤4 digits.
+  The two full alarm generations agree on 1,167,207 flags; although this is
+  46.45% of the old flag count, the distinct row/cell count increases by
+  1.58%. The 126-flag compact pilot leaves 14 unsolved, all the same
+  monitored geometry and core phase. **No** closed cover or new interval;
+  the generated experimental checker is not yet a complete independent
+  verifier. [Exact diagnostics and reproduction](../research/2026-12-30-two-core-diagnostic/README.md).
+
+- **Change:** constrain hypothetical Markov exclusions by rational-hole
+  components on the circle. An exact pair of CF barriers bounds both
+  facing radii and diameter of each component in terms of its least
+  denominator; the local denominator-peak inequality becomes restrictive
+  on the next finite CF digits. Independent Fraction checker verifies
+  1,936 barriers; for 4.209≤t≤4.32 a denominator-peak extension must begin
+  with 3 but not 33 or 321, and for t≥4.25 also not 322. The one-digit
+  continuation forces Q<2b (or Q<15b/8 in the higher range). Necessary
+  certificate structure only, not a finite cover or spectral gap.
+  [Proof and exact reproduction](../theory/verified/2026-12-30-rational-hole-peaks/README.md).
+  A separate finite-order census found no possible local denominator peak
+  at 4.2326 or 4.309999 through denominator 1024 using strict dyadic
+  comparisons. This excludes a complete cover only at that finite order,
+  not a true gap or membership. [Bounded diagnostic](../research/2026-12-30-rational-hole-census/README.md).
