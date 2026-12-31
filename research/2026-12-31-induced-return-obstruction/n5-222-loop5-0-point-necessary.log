@@ -1,0 +1,16 @@
+0 remain 502558 drop 21730 runs 192 moves 10752 eval 6576 cpu 0.001223
+1 remain 499218 drop 3340 runs 528 moves 10752 eval 23334 cpu 0.00582
+2 remain 496300 drop 2918 runs 1226 moves 10752 eval 63772 cpu 0.011553
+3 remain 494022 drop 2278 runs 2146 moves 10752 eval 143518 cpu 0.021324
+4 remain 492148 drop 1874 runs 2842 moves 10752 eval 249918 cpu 0.043395
+5 remain 490716 drop 1432 runs 3274 moves 10752 eval 333248 cpu 0.067694
+6 remain 489766 drop 950 runs 3518 moves 10752 eval 378426 cpu 0.125984
+7 remain 489026 drop 740 runs 3756 moves 10752 eval 407348 cpu 0.152282
+8 remain 488554 drop 472 runs 3812 moves 10752 eval 432132 cpu 0.179454
+9 remain 488264 drop 290 runs 3870 moves 10752 eval 438628 cpu 0.207266
+10 remain 488158 drop 106 runs 3892 moves 10752 eval 445498 cpu 0.237139
+11 remain 488112 drop 46 runs 3892 moves 10752 eval 447616 cpu 0.267336
+12 remain 488096 drop 16 runs 3890 moves 10752 eval 447848 cpu 0.295393
+13 remain 488094 drop 2 runs 3890 moves 10752 eval 447630 cpu 0.324152
+14 remain 488092 drop 2 runs 3890 moves 10752 eval 447630 cpu 0.351847
+15 remain 488092 drop 0 runs 3890 moves 10752 eval 447630 cpu 0.492575

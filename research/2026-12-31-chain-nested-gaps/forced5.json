@@ -1,0 +1,20 @@
+{
+  "total_initial_pairs": 59049,
+  "initial_retained": 18,
+  "visited": 1052,
+  "guard": 11,
+  "disjoint": 522,
+  "forced": [
+    [
+      "22132",
+      "12213",
+      1
+    ],
+    [
+      "12213",
+      "22132",
+      1
+    ]
+  ],
+  "max_prefix": 23
+}
