@@ -27,6 +27,19 @@ Consequences:
 [Proof and independent exact examples](../../research/2026-12-25-general-rational-fiber/README.md).
 This concerns sums of regular CF Cantor sets, not unconditional membership in $M$.
 
+## Finite-state obstruction at irrational sums (analytical)
+
+For irrational $s$, exact unimodular projective residual matrices cannot
+recur after any nonempty paired digit extension. More generally, any finite
+asynchronous paired-word graph whose every admissible infinite output has
+sum $s$ produces only finitely many distinct pairs, all eventually periodic
+in both arms. For algebraic irrational $s$, the real residual can stay
+bounded under balanced reads while the conjugate bottom-right entry grows
+exponentially. This contrasts with the rational automaton and does not rule
+out interval-cover certificates or large irrational fibers themselves.
+
+[Proof, scope and independent algebraic checks](2026-12-31-irrational-fibers/README.md).
+
 ## Strict rational generators (analytical)
 
 A rational marked Markov witness whose noncentral heights are uniformly

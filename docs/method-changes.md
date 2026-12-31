@@ -2285,3 +2285,23 @@ version remains separate until it is independently replayed.
   parametrization and menu. The cap-4.25 222-block background's induced
   length≤5 menu retains 488,092 cells in the same optimistic test; that
   is not a certificate. [Proof, scope and exact dual replay](../research/2026-12-31-induced-return-obstruction/README.md).
+
+- **Refine a restricted gap with actual irrational, finite-defect witnesses.**
+  In the innermost radius-six model gap near 4.1260425788, the forced
+  radius-seven marker and all-2 padded binary exterior yield 8192 strict
+  common L/M points, each in a separate open bin. Independent Fraction and
+  quadratic-field replays prove every point is irrational; all are finite
+  padded global maxima, hence belong to the previously characterized
+  dimension-growth support S. Any actual spectrum gap or dimension plateau
+  wholly inside this model gap has width <1.504e-30. Not a proof of interval
+  inclusion or strict growth. [Proof and point-net replay](../research/2026-12-31-chain-radius7-net/README.md).
+- **Distinguish an exact irrational equality fiber from a rational finite
+  automaton.** The irrational coefficient in a projective residual matrix
+  has strictly growing entry sum under any nonempty digit extension; the
+  determinant fixes any recurrence factor to ±1. An arbitrary finite
+  paired-word graph for an exact irrational sum can therefore generate only
+  finitely many pairs, all eventually periodic. For algebraic irrational
+  levels a bounded balanced-read real residual still has exponentially
+  growing conjugate coordinates. This is an obstruction to exact finite
+  equality-state methods, not a limitation on interval-cover certificates.
+  [Analytical proof and independent algebraic checks](../theory/verified/2026-12-31-irrational-fibers/README.md).
