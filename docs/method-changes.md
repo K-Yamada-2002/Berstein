@@ -2259,3 +2259,29 @@ version remains separate until it is independently replayed.
   the language-selection problem; no stable band, new interval or true
   gap is obtained by dimension alone. [Full classification and exact
   proof packages](../research/2026-12-31-short-language-classification/README.md).
+
+- **Nested exact finite-defect obstructions at one rational probe.** Direct
+  quadratic-integer gap endpoints for the two actual guarded common roots
+  show their union cannot cover the 4.12604 microseparation. The same open
+  gap is a maximal gap of the entire radius≤6 model. At the same rational
+  point, full radius≤4, ≤5, ≤6 maximal gaps nest, with widths approximately
+  8.03444e-14, 3.12409e-21, 6.16426e-27. Each endpoint is attained with
+  alternating binary tails. For the next radius, all global-maximal
+  representations within the preceding gap use exactly the forced marker
+  pair up to reflection: 22132/12213, then 221133/122211, then
+  2212132/1221233. An explicit radius-seven common L/M point lies in the
+  last model gap; no classical gap or general pattern beyond these
+  levels is claimed. Matched relative-scale shape audits retain 10, 8,
+  188 boxes respectively, distinguishing the need for new markers from
+  merely extending binary tails. [Exact endpoints, proof and replay](../research/2026-12-31-chain-nested-gaps/README.md).
+- **Induce a small return-word IFS instead of retaining the entire short
+  background.** At the all-2 quotient state of the cap-4.2 220-block
+  language, the 58 prefix-free first returns of length≤6 give exact
+  one-arm dimension >.6. Nevertheless a particular uniform chart (32
+  ratio bins [.05,.95], 8192 height cells, one induced word per arm) is
+  impossible: two exact optimistic midpoint tests delete every candidate
+  in 19 rounds, byte-identical zero masks. This is stronger than the
+  sufficient numerical failure, but excludes only that finite
+  parametrization and menu. The cap-4.25 222-block background's induced
+  length≤5 menu retains 488,092 cells in the same optimistic test; that
+  is not a certificate. [Proof, scope and exact dual replay](../research/2026-12-31-induced-return-obstruction/README.md).

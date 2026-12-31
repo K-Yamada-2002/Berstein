@@ -1,0 +1,10 @@
+{
+  "full_radius4": {
+    "initial_pairs": 6561,
+    "initial_retained": 10,
+    "visited": 504,
+    "guard": 7,
+    "disjoint": 250,
+    "max_prefix": 23
+  }
+}
