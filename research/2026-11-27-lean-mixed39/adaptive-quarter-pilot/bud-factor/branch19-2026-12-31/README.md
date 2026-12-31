@@ -300,3 +300,27 @@ complete full-target geometry and selected safe witnesses. The
 newer exact aggregate includes further disjoint ranges. The last
 ordinary row's tiny residual is not a mathematical exclusion, and
 none of these local milestones updates the Lean spectral endpoint.
+
+### Final 31 December rank-5 checkpoint
+
+The two additional native geometry lanes accepted every completed
+BATCH through the first 600,000 rank-5 rows and the next 55,000
+rows. The second lane timed out on its final 5,000-row batch;
+no partial prefix was counted. The exact geometry total is
+**655,000 / 766,884**.
+
+A new [mixed refined normal replayer](source/HazelRefinedMixedReplay19.lean)
+accepts a tree only when its exact root target equals either the
+original whole first-band need or the exact live need; it then calls
+the same pure long-hybrid checker on that selected need. Combining
+the successful replacement traces on a common exact refined mesh,
+the native replayer accepted all **498** new repairs (497 full
+targets and one live target; 17,744 boxes, 84,377 donors).
+See [actual mixed replay](receipts/rank5/rank05-finalmix31.lean.log)
+and [disjoint final aggregate](receipts/rank5/aggregate-rank05-live-final31.json).
+The resulting selected safe rank-5 total is **654,954 / 655,000**:
+654,953 full and one live. Forty-six geometry-accepted rows still
+lack selected safe witnesses, and 111,884 first-band rows have not
+yet completed geometry replay. No new Lean interval endpoint is
+claimed. All work is confined to the draft; main, numerical
+registry/figures and upstream are unchanged.
