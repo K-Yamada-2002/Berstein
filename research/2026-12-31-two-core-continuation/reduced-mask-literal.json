@@ -1,0 +1,157 @@
+{
+  "full": {
+    "product_vertices": 224,
+    "product_edges": 548,
+    "monitor_vertices": 47,
+    "monitor_edges": 117,
+    "padding_distance": 4
+  },
+  "variants": [
+    {
+      "omitted_sources": [
+        30
+      ],
+      "removed_words": [
+        "23211312112"
+      ],
+      "extra": [
+        "11121121311231",
+        "111213211312112",
+        "1113211312112",
+        "21121121311231",
+        "211213211312112",
+        "2113211312112",
+        "2121121311231",
+        "21213211312112",
+        "221121311231",
+        "2213211312112",
+        "23121121311231",
+        "31121121311231",
+        "311213211312112",
+        "3113121121311231",
+        "3113211312112",
+        "31213211312112",
+        "313211312112",
+        "321121311231",
+        "3213211312112",
+        "33121121311231",
+        "33211312112"
+      ],
+      "witnesses": [
+        {
+          "root": 1,
+          "shortest_extra_permitted_prefix": "23211312112",
+          "comparison_states": 55
+        },
+        {
+          "root": 32,
+          "shortest_extra_permitted_prefix": "23211312112",
+          "comparison_states": 55
+        }
+      ],
+      "product_vertices": 219,
+      "product_edges": 538,
+      "monitor_vertices": 49,
+      "monitor_edges": 123,
+      "padding_distance": 4
+    },
+    {
+      "omitted_sources": [
+        31
+      ],
+      "removed_words": [
+        "33211312112"
+      ],
+      "extra": [
+        "11121121311231",
+        "111213211312112",
+        "1113211312112",
+        "21121121311231",
+        "211213211312112",
+        "2113211312112",
+        "2121121311231",
+        "21213211312112",
+        "221121311231",
+        "2213211312112",
+        "23121121311231",
+        "23211312112",
+        "31121121311231",
+        "311213211312112",
+        "3113121121311231",
+        "3113211312112",
+        "31213211312112",
+        "313211312112",
+        "321121311231",
+        "3213211312112",
+        "33121121311231"
+      ],
+      "witnesses": [
+        {
+          "root": 1,
+          "shortest_extra_permitted_prefix": "33211312112",
+          "comparison_states": 55
+        },
+        {
+          "root": 32,
+          "shortest_extra_permitted_prefix": "33211312112",
+          "comparison_states": 55
+        }
+      ],
+      "product_vertices": 219,
+      "product_edges": 538,
+      "monitor_vertices": 49,
+      "monitor_edges": 123,
+      "padding_distance": 4
+    },
+    {
+      "omitted_sources": [
+        30,
+        31
+      ],
+      "removed_words": [
+        "23211312112",
+        "33211312112"
+      ],
+      "extra": [
+        "11121121311231",
+        "111213211312112",
+        "1113211312112",
+        "21121121311231",
+        "211213211312112",
+        "2113211312112",
+        "2121121311231",
+        "21213211312112",
+        "221121311231",
+        "2213211312112",
+        "23121121311231",
+        "31121121311231",
+        "311213211312112",
+        "3113121121311231",
+        "3113211312112",
+        "31213211312112",
+        "313211312112",
+        "321121311231",
+        "3213211312112",
+        "33121121311231"
+      ],
+      "witnesses": [
+        {
+          "root": 1,
+          "shortest_extra_permitted_prefix": "23211312112",
+          "comparison_states": 55
+        },
+        {
+          "root": 32,
+          "shortest_extra_permitted_prefix": "23211312112",
+          "comparison_states": 55
+        }
+      ],
+      "product_vertices": 211,
+      "product_edges": 519,
+      "monitor_vertices": 49,
+      "monitor_edges": 123,
+      "padding_distance": 4
+    }
+  ],
+  "scope": "literal language and guard only; no new central cover"
+}
