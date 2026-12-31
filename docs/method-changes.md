@@ -2348,3 +2348,29 @@ version remains separate until it is independently replayed.
   the 671 six-block core reaches exactly the same unique B7 extension as
   the 677 core. Thus the more complex pair switching is unnecessary for
   this particular accepted language. [Proof and replay](../research/2026-12-31-context-synchronization/README.md).
+- **Transport an old covering seed to the actual restricted hulls.**
+  B7 and R13∩B8 admit literal product maps to R13. Pin equal greedy
+  extrema, compute exact coupled Bernstein width fractions and pull
+  original donor bands back through the changed normalized ratio and
+  height coordinates, including reciprocal-bin orientation. In the
+  B7 matched pilot the local deletion fraction falls from ~1.11% to
+  ~0.40%; the independent Fraction audit checks over 1.2M retained
+  sampled atoms. Root-directed demand closure can start without a
+  whole prior dependency cache; unrecorded old atoms stay unproved.
+  Streaming and sorted-frontier cache traversal preserve complete
+  demand/merge receipts byte-for-byte, avoiding all-span memory growth
+  and scattered I/O. On 372 former B7 failures, changed donor order
+  proves 24, total depth 10 proves 48 and depth 12 proves 49, each
+  independently rechecked. A rescue-only pass has disjoint verified
+  captures and reproducible merge. B7/B8 wave-six masks still have
+  guarded conditional roots near 4.301923/4.307062, but recorded-choice
+  closure is empty and the alternative proof search is incomplete.
+  **Exploratory checkpoint only; no new interval or Lean assertion.**
+  [Transport, finite controls and continuation](../research/2026-12-31-context-hull-transport/README.md).
+  Complete B7 waves 7–8 further reduce outstanding demand atoms while
+  increasing the difficult-local-cover deletion fraction; all guarded
+  conditional root bands survive. The selective rescue merger preserves
+  disjoint accepted parent spans, and dependency-incidence ranking gives
+  a reproducible next rescue priority: exact sample 17 vs 37 recoverable
+  atoms at depths 8 vs 10, both independently replayed. B8 wave 7 is a
+  separately audited partial partition, never an advanced complete stage.
