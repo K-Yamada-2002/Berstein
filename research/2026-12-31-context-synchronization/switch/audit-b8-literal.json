@@ -1,0 +1,19 @@
+{
+  "blocks": 5799,
+  "states": 1986,
+  "cap": "48025347529877195321955633855167901383652125/11150372599265311570767859136324180752990208",
+  "cap_decimal": 4.307062127506084,
+  "products": [
+    {
+      "graph": "opt012-weighted.graph.json",
+      "pairs": 1986,
+      "all_literal_and_switch_states_reached": true
+    },
+    {
+      "graph": "pair012.graph.json",
+      "pairs": 1986,
+      "all_literal_and_switch_states_reached": true
+    }
+  ],
+  "reversal_invariant": true
+}

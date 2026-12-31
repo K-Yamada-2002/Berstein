@@ -2338,3 +2338,13 @@ version remains separate until it is independently replayed.
   towards (16−√13)/3. Further fixed-tail norm constraints and guarded
   diagonal rational trace approximations clarify exact membership versus
   approximation. [Proof and compressed certificates](../research/2026-12-31-constant-tail-arithmetic/README.md).
+- **Read off finite memory from the distinct-state synchronization graph.**
+  In the future-minimized three-mode switch automata, the common-digit
+  graph on distinct pairs has no cycles. Seven digits determine the
+  future state; independent literal eight-block product replay gives the
+  same 5,799-block reversal-symmetric B8 language for both all-mode and
+  pair-selective switching, with 13 ordinary bans and cap <4.307062127506085.
+  Further, the independent protected-seven-block search starting from
+  the 671 six-block core reaches exactly the same unique B7 extension as
+  the 677 core. Thus the more complex pair switching is unnecessary for
+  this particular accepted language. [Proof and replay](../research/2026-12-31-context-synchronization/README.md).
