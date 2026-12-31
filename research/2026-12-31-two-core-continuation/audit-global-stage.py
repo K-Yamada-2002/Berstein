@@ -1,0 +1,16 @@
+"""Verify all disjoint slices of one global frozen open-list pass. The
+active file is the entire unproved set (the caller binds it to prior
+proofs). Each slice program loads exactly this file before level().
+"""
+from pathlib import Path
+from hashlib import sha256
+import json,sys
+activefile,stage,out=sys.argv[1:4];stage=int(stage);names=sys.argv[4:];F=[tuple(map(int,l.split()))for l in Path(activefile).read_text().splitlines()];assert len(F)==len(set(F))>0
+all_def=[];bounds=[];R=[]
+for name in names:
+ raw=Path(name+'.raw').read_bytes();log=Path(name+'.log').read_bytes();ls=log.decode('ascii').splitlines();x=json.loads(raw);S=[tuple(map(int,l.split()[1:]))for l in ls if l.startswith('slice ') and l.split()[1].isdigit()];assert len(S)==1 and S[0][0]==stage and S[0][3]==len(F);_,a,b,_=S[0];assert 0<=a<b<=len(F);bounds.append((a,b));assert x['jobs']==len(F) and len(x['rounds'])==1 and x['rounds'][0]['tested']==b-a
+ D=[tuple(map(int,l.split()[1:5]))for l in ls if l.startswith('defer ')];assert len(D)==x['remaining']==x['rounds'][0]['remaining'];assert all(p==stage and a<i<=b and v==0 and cost>=0 for p,i,v,cost in D);active=[i for p,i,v,cost in D];assert active==sorted(set(active));all_def.extend(active)
+ E=[tuple(map(int,l.split()[2:6:3]))for l in ls if l.startswith('end pass ')];assert E==[(stage,len(D))] and ls[-1]=='slice complete' and Path(name+'.status').read_text().strip()=='0'
+ assert x['trials']==x['tasks']+x['empty']+x['reused'] and x['max_back']<=22;R.append({'run':name,'range':[a,b],'tested':b-a,'remaining':len(D),'ordinary_responses':x['ordinary_responses'],'raw_sha256':sha256(raw).hexdigest(),'log_sha256':sha256(log).hexdigest()})
+bounds.sort();assert bounds[0][0]==0 and bounds[-1][1]==len(F)and all(x[1]==y[0]for x,y in zip(bounds,bounds[1:]));assert len(all_def)==len(set(all_def));remaining=[F[i-1]for i in sorted(all_def)];Path(out).write_text(''.join(' '.join(map(str,v))+'\n'for v in remaining))
+print(json.dumps({'stage':stage,'input':len(F),'slices':R,'remaining':len(remaining),'input_sha256':sha256(Path(activefile).read_bytes()).hexdigest(),'output_sha256':sha256(Path(out).read_bytes()).hexdigest()},indent=2))

@@ -1,0 +1,63 @@
+{
+  "pair_marks": 1167207,
+  "old_conservative_state16_omissions": 268,
+  "pair_compulsory_omissions": 0,
+  "pair_added_cuts": 0,
+  "tracker_language_equal": true,
+  "tracker_input_sha256": "20e1ea22e5fecfb69743178e79e96f6afc5c19696d727de38fbdadc511f275ab",
+  "tracker_run": 15,
+  "receipt": {
+    "seed_checks": 318,
+    "steps": [
+      [
+        9263,
+        16180,
+        6,
+        5730968553841
+      ],
+      [
+        4566,
+        5246,
+        5,
+        400534671762
+      ],
+      [
+        2930,
+        3356,
+        5,
+        124254683923
+      ],
+      [
+        1406,
+        1593,
+        3,
+        9349337848
+      ],
+      [
+        692,
+        743,
+        2,
+        731851338
+      ],
+      [
+        318,
+        318,
+        1,
+        241170263
+      ],
+      [
+        25,
+        25,
+        1,
+        20031095
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "budget": 6
+  }
+}
