@@ -6,7 +6,7 @@ from pathlib import Path
 from hashlib import sha256
 import json,sys
 name,inputfile,dest=sys.argv[1:4];F=Path(inputfile).read_bytes().splitlines();assert len(F)==len(set(F))>0
-log=Path(name+'.log').read_bytes();raw=Path(name+'.raw').read_bytes();ls=log.decode('ascii').splitlines();S=[tuple(map(int,l.split()[1:]))for l in ls if l.startswith('slice ')and l.split()[1].isdigit()];assert len(S)==1;stage,lo,hi,n=S[0];assert n==len(F)and 0<=lo<hi<=n and 'slice complete'not in ls
+log=Path(name+'.log').read_bytes();raw=Path(name+'.raw').read_bytes();ls=log.decode('ascii').splitlines();ls=ls if log.endswith(b'\n')else ls[:-1];S=[tuple(map(int,l.split()[1:]))for l in ls if l.startswith('slice ')and l.split()[1].isdigit()];assert len(S)==1;stage,lo,hi,n=S[0];assert n==len(F)and 0<=lo<hi<=n and 'slice complete'not in ls
 D=[tuple(map(int,l.split()[1:5]))for l in ls if l.startswith('defer ')];assert all(p==stage and lo<i<=hi and v==0 and cost>=0 for p,i,v,cost in D);A=[i for p,i,v,cost in D];assert A==sorted(set(A));P=[]
 for l in ls:
  if l.startswith(f'pass {stage} '):

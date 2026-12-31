@@ -13,7 +13,7 @@ assert all(x[1]==y[0]for x,y in zip(bounds,bounds[1:]))
 names=sys.argv[4:];assert len(names)==len(bounds)
 records=[];defer=set();unprocessed=[]
 for name,(a,b) in zip(names,bounds):
-    raw=Path(name+'.raw').read_bytes();log=Path(name+'.log').read_bytes();lines=log.decode('ascii').splitlines()
+    raw=Path(name+'.raw').read_bytes();log=Path(name+'.log').read_bytes();lines=log.decode('ascii').splitlines();lines=lines if log.endswith(b'\n')else lines[:-1]
     S=[tuple(map(int,l.split()[1:]))for l in lines if l.startswith('slice ')and l.split()[1].isdigit()]
     assert S==[(stage,a,b,len(F))]
     D=[tuple(map(int,l.split()[1:5]))for l in lines if l.startswith('defer ')]
