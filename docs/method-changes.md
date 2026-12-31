@@ -2305,3 +2305,18 @@ version remains separate until it is independently replayed.
   growing conjugate coordinates. This is an obstruction to exact finite
   equality-state methods, not a limitation on interval-cover certificates.
   [Analytical proof and independent algebraic checks](../theory/verified/2026-12-31-irrational-fibers/README.md).
+- **Enlarge a certified short core by protected-orbit classification and
+  context-dependent mode switching.** At cap 4.30/4.31 the complete
+  five-block classes have six/four maximal actual languages; the 224-block
+  F4 component beats both 228-block alternatives in pressure. Protect its
+  whole translated six-block language before branching on optional orbits.
+  At cap 4.31, the 677/671-block extensions are incomparable; allowing
+  switches between their rule modes at all shared histories except 11312
+  and 21311 gives exactly the unique maximal seven-block extension of the
+  677 core. The two denied resets have strict finite height witnesses.
+  Seven literal bans (max length 7) suffice, with sharp cap
+  (11622506−57380√10)/2659521 and .682<dim_H<.683. This language also
+  restricts Hazel/R13. A further certified pair-selective sofic switch
+  background has cap <4.307063 and strictly enlarges this one; no closed
+  sum cover or spectral interval follows. [Exact classification, language
+  equivalence and replays](../research/2026-12-31-short-context-extensions/README.md).
