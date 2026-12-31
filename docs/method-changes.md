@@ -2285,3 +2285,17 @@ version remains separate until it is independently replayed.
   parametrization and menu. The cap-4.25 222-block background's induced
   length≤5 menu retains 488,092 cells in the same optimistic test; that
   is not a certificate. [Proof, scope and exact dual replay](../research/2026-12-31-induced-return-obstruction/README.md).
+- **Cold resume and inspect actual physical rank duties.** Stage 5 of the
+  two-core H2 continuation completes 638→593 by disjoint exact prefix and
+  suffix replay; stage 6 remains partial (586/593 tested, 56 accepted,
+  seven unprocessed). Reconstruct legal physical prefixes for six stuck
+  shape/ratio boxes, enumerate all rank-compatible direct donor moves and
+  compare rank-free candidates. One point has no direct donor through
+  18 combined digits in the fixed model; every one of 26 geometrically
+  valid rank-free candidates through 14 digits exceeds its actual monitor
+  allowance by exactly one, with second-core residual. Five other points
+  admit independently checked tiny uniform donor neighborhoods. Exact
+  ratio pruning speeds the pointwise census; the support-gap/whole-band
+  memo matched six-target control was slower and found no extra successes.
+  Local-duty replacement queries are a concrete future proof task, not
+  a justification to relax ranks. [Evening draft and replays](../research/2026-12-31-two-core-continuation/evening/README.md).

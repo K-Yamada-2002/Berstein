@@ -85,3 +85,15 @@ The exact complete initial pending count is 23,803, and complete stages 0–4 re
 ## Cold continuation of partial stage 5
 
 The seven original slices reached the wall-time limit, with no whole stage claimed. Reassemble the distinct global-partial-stage5 archive from its parts, verify both SHA manifests, and run audit-partial-global.py against the exact global-active5.txt and global5-slices.json. Its resume_ranges give each unprocessed suffix. Treat each saved *-prefix.json/.raw/.log as a prefix receipt and run the corresponding suffix using the original complete active list, same stage 5, and the specified bounds. Then audit the union of prefixes and suffixes with audit-global-stage.py. A new active list is allowed only after an exact complete partition; no prefix is a proof of closure.
+
+## Evening update (supersedes the morning partial count)
+
+The [evening cold continuation](evening/README.md) independently completes
+stage 5: 638→593. Stage 6 has 586/593 complete target records (56 accepted,
+530 deferred, seven unprocessed). The formal current active6 list remains
+593, not 530 or 537, until its complete partition is audited. Exact physical
+box and short-forward-donor diagnostics expose a particular second-core
+rank deficit of one, and record local protection candidates for further
+research. This does not close the central cover; the established interval
+is unchanged. All new raw receipts, exact audit, and cold-resume ranges are
+in the linked archive.
