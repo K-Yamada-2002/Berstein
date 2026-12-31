@@ -1,0 +1,200 @@
+{
+  "status": "candidate; no closed interval claim",
+  "checked_utc": "2026-12-31T14:02:09.348887+00:00",
+  "languages": {
+    "b7_true": {
+      "waves": [
+        {
+          "wave": 1,
+          "repair_rows": 20,
+          "repair_atoms": 2975,
+          "active_rows": 20,
+          "active_atoms": 2975,
+          "complete": true,
+          "summary": {
+            "rows": 2534950,
+            "atoms": 429569725,
+            "removed": 0
+          }
+        },
+        {
+          "wave": 2,
+          "repair_rows": 595,
+          "repair_atoms": 23099,
+          "active_rows": 615,
+          "active_atoms": 26074,
+          "complete": true,
+          "summary": {
+            "rows": 2534950,
+            "atoms": 429569708,
+            "removed": 17
+          }
+        },
+        {
+          "wave": 3,
+          "repair_rows": 11633,
+          "repair_atoms": 389462,
+          "active_rows": 11928,
+          "active_atoms": 415407,
+          "complete": true,
+          "summary": {
+            "rows": 2534950,
+            "atoms": 429569428,
+            "removed": 280
+          }
+        },
+        {
+          "wave": 4,
+          "repair_rows": 144000,
+          "repair_atoms": 5878745,
+          "active_rows": 147436,
+          "active_atoms": 6285676,
+          "complete": true,
+          "summary": {
+            "rows": 2534950,
+            "atoms": 429564931,
+            "removed": 4497
+          }
+        },
+        {
+          "wave": 5,
+          "repair_rows": 744889,
+          "repair_atoms": 47629045,
+          "active_rows": 759498,
+          "active_atoms": 53851840,
+          "complete": true,
+          "summary": {
+            "rows": 2534950,
+            "atoms": 429523710,
+            "removed": 41221
+          }
+        },
+        {
+          "wave": 6,
+          "repair_rows": 1493513,
+          "repair_atoms": 110493796,
+          "active_rows": 1552276,
+          "active_atoms": 163746622,
+          "complete": true,
+          "summary": {
+            "rows": 2534950,
+            "atoms": 429316576,
+            "removed": 207134
+          }
+        },
+        {
+          "wave": 7,
+          "repair_rows": 1499307,
+          "repair_atoms": 62988736,
+          "active_rows": 1929518,
+          "active_atoms": 224186488,
+          "complete": false,
+          "complete_fragments": [
+            {
+              "fragment": "7",
+              "tested": 622876,
+              "passed": 577698,
+              "failed": 45178,
+              "atoms": 28009570,
+              "failure_atoms": 156879,
+              "seconds": 492.294,
+              "unfinished_rows": 876431
+            }
+          ]
+        }
+      ],
+      "last_complete": 6
+    },
+    "b8_true": {
+      "waves": [
+        {
+          "wave": 1,
+          "repair_rows": 14,
+          "repair_atoms": 2291,
+          "active_rows": 14,
+          "active_atoms": 2291,
+          "complete": true,
+          "summary": {
+            "rows": 3432448,
+            "atoms": 592469962,
+            "removed": 0
+          }
+        },
+        {
+          "wave": 2,
+          "repair_rows": 160,
+          "repair_atoms": 8178,
+          "active_rows": 174,
+          "active_atoms": 10469,
+          "complete": true,
+          "summary": {
+            "rows": 3432448,
+            "atoms": 592469960,
+            "removed": 2
+          }
+        },
+        {
+          "wave": 3,
+          "repair_rows": 1525,
+          "repair_atoms": 40391,
+          "active_rows": 1658,
+          "active_atoms": 50586,
+          "complete": true,
+          "summary": {
+            "rows": 3432448,
+            "atoms": 592469938,
+            "removed": 22
+          }
+        },
+        {
+          "wave": 4,
+          "repair_rows": 22338,
+          "repair_atoms": 757114,
+          "active_rows": 22995,
+          "active_atoms": 807156,
+          "complete": true,
+          "summary": {
+            "rows": 3432448,
+            "atoms": 592469703,
+            "removed": 235
+          }
+        },
+        {
+          "wave": 5,
+          "repair_rows": 199805,
+          "repair_atoms": 8622864,
+          "active_rows": 205017,
+          "active_atoms": 9426233,
+          "complete": true,
+          "summary": {
+            "rows": 3432448,
+            "atoms": 592467154,
+            "removed": 2549
+          }
+        },
+        {
+          "wave": 6,
+          "repair_rows": 831865,
+          "repair_atoms": 49850556,
+          "active_rows": 853236,
+          "active_atoms": 59229488,
+          "complete": true,
+          "summary": {
+            "rows": 3432448,
+            "atoms": 592446644,
+            "removed": 20510
+          }
+        },
+        {
+          "wave": 7,
+          "repair_rows": 1608109,
+          "repair_atoms": 98951927,
+          "active_rows": 1713920,
+          "active_atoms": 157818438,
+          "complete": false
+        }
+      ],
+      "last_complete": 6
+    }
+  }
+}
