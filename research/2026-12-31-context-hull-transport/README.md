@@ -241,3 +241,106 @@ R13∩B8 also has a complete wave-6 private checkpoint
 This independently recorded archive includes the full complete B8 candidate
 and merged dependency records, guarded conditional chain and hashes. It is
 separate from the B7 checkpoint and is not a theorem.
+
+The R13∩B8 wave-7 exact pass is explicitly **partial**, with
+905,279/1,608,109 target rows and 57,425,743/98,951,927 target atoms
+tested; 44,338 of the tested atoms were deleted. The remaining
+702,830 rows / 41,526,184 atoms are frozen as an exact unfinished
+partition against the immutable wave-6 candidate. Independent
+`audit_partial.cpp` validates every completed/deferred row, capture
+header, accepted parent span and donor membership (74,098,971
+capture spans). It checks receipt integrity, not a second geometric
+proof or closure. The private resumable partial archive
+`B8-wave7-partial.tar.zst.part-00` and `part-01` combines to SHA256
+`500c738ac5e308fb8c51db5fb12e6eac8f2968005563558159b04a2454d8b91f`.
+Do not apply its partial deletion receipt as a complete wave.
+
+B7 wave 7 has subsequently completed its whole frozen partition using two
+time-bounded disjoint fragments. Independent `audit_partial.cpp` verifies
+1,499,307/1,499,307 target rows, 62,988,736 atoms and 54,118,969 raw
+capture spans, with 483,974 deletions. The complete streaming merge retains
+428,832,602 candidate atoms, `new_uncovered=0`; every one of the same 20
+physical root bands still passes the independent exact guards, with the
+unchanged conditional union stated above. This does not prove closure.
+The next demanded set contains 2,061,121 rows / 242,724,287 atoms; the
+unresolved rows are 1,075,877 with 23,668,542 atoms (down from 62,988,736
+wave-seven repair atoms). It is still a substantial proof obligation.
+
+The private `B7-wave7-complete-raw.tar.zst.part-00` and `part-01`
+combine to SHA256
+`d86d876f6274d07914c71ba334425d0a17a817c4d87373619bd9a05efeef5080`.
+To avoid duplicating multi-gigabyte old dependency records, this is the
+**raw complete-fragment checkpoint**: restore B7 waves 5 and 6 first,
+then extract these complete disjoint wave-seven receipts and candidate,
+run `restore-b7-wave7.sh` to independently reconstruct the merge, and
+check its exact merged dependency SHA256
+`7ce4f8f70cab9726eb3a6695192a40e3b4dfe64e9d8b0e838e0063bccd794ab5`.
+The full partition is audited; the geometric interval theorem remains
+unproved. Keep this distinction on any later resume.
+
+A second rescue control prioritizes **dependency impact rather than uniform
+row samples**. `rank-rescue.cpp` scans only the newest cached proof record
+per parent row before the B7 wave-seven deletion. For each deleted donor
+atom it counts incidences of retained parent atoms in captured spans
+requiring that donor (these counts may overlap, not distinct downstream
+parents). 480,203 of the 483,974 newly deleted atoms are referenced by
+this measure, scanning 194,768,055 captured spans. The 256 highest-impact
+atoms (214 rows) have 265,961 total parent-atom incidences. Against the
+same wave-six frozen donor mask, the matched exact recheck accepts 17
+atoms at depth 8 and 37 at depth 10; the corresponding incidence sums
+are 14,348 and 33,344. Independent target-only replay is recorded next
+to each control. This suggests a concrete way to prioritize a deeper
+rescue pass, without weakening any cover/guard condition. A high count
+does not establish that all incident parent proofs survive or that a
+closed cover results.
+
+B7 wave 8 also completed: **1,075,877/1,075,877 repair rows**, 23,668,542
+atoms, 656,126 deletions, independent full-partition/capture audit accepted,
+and the streaming merge has `new_uncovered=0`. The candidate retains
+428,176,476 atoms. All twenty guarded conditional root bands rechecked
+against the exact new mask and their union remains unchanged:
+[4.301922980815770948,4.311817639275288707]. **Still no closed cover.**
+
+The changing demand sizes and deletion fractions are informative; they
+are not a proof of convergence or of a spectral gap:
+
+| Complete B7 wave | Demanded atoms | Deleted atoms |
+| ---: | ---: | ---: |
+| 4 | 5,878,745 | 4,497 |
+| 5 | 47,629,045 | 41,221 |
+| 6 | 110,493,796 | 207,134 |
+| 7 | 62,988,736 | 483,974 |
+| 8 | 23,668,542 | 656,126 |
+
+Later demands concentrate increasingly on difficult local covers. The
+proof-choice order and depth-rescue results above suggest investigating
+these residuals rather than assuming either convergence from the demand
+count alone or an actual interval obstruction from the local failures.
+
+The complete wave-eight raw private checkpoint is
+`B7-wave8-complete-raw.tar.zst` with SHA256
+`01cf11f5d799fa358f1f72bbbd09d1d81a4076c41335a7e12a34f18911426430`.
+Restore waves 5 and 6, reconstruct wave 7 with `restore-b7-wave7.sh`,
+then extract wave 8 and run `restore-b7-wave8.sh`. The final candidate,
+all raw receipts, complete partition audit, root guard replay and expected
+merged dependency digest are included in each appropriate archive. The
+full geometric closed-cover proof is still an outstanding obligation.
+
+The batch traversal after complete wave 8 demands 2,107,230 rows /
+248,181,290 atoms in total, with specifically 859,073 repair rows /
+11,905,827 repair atoms for wave 9. This is about half the prior
+23,668,542 repair atoms. A bounded exact wave-nine attempt uses the
+same full wave-eight predecessor mask; partial receipts cannot be
+treated as a complete new mask. The growing local-deletion fraction
+and the fact that both recorded-choice kernels emptied are reasons
+to keep changing/rescuing actual local donors rather than extrapolating
+apparent convergence from shrinking query counts alone.
+
+Wave 9 partial receipt (independent partition audit): 724,929 of
+859,073 repair rows, 9,966,286 of 11,905,827 atoms tested, of which
+513,527 deleted; 134,144 rows / 1,939,541 atoms unfinished.
+The wave-eight mask remains the last complete candidate.
+The resumable raw checkpoint is `B7-wave9-raw-receipt.tar.zst`,
+SHA256 `f0c64fa8951079450d2977bbf9715b3844bd2a066ff809b4910fd3281eef921d`;
+its member manifest, root hashes and audit are included here.
+No closed cover, new spectral interval, or true gap is asserted.

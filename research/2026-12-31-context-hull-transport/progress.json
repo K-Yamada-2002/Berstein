@@ -1,6 +1,6 @@
 {
   "status": "candidate; no closed interval claim",
-  "checked_utc": "2026-12-31T14:02:09.348887+00:00",
+  "checked_utc": "2026-12-31T14:26:34.487776+00:00",
   "languages": {
     "b7_true": {
       "waves": [
@@ -88,22 +88,70 @@
           "repair_atoms": 62988736,
           "active_rows": 1929518,
           "active_atoms": 224186488,
+          "complete": true,
+          "summary": {
+            "rows": 2534950,
+            "atoms": 428832602,
+            "removed": 483974
+          }
+        },
+        {
+          "wave": 8,
+          "repair_rows": 1075877,
+          "repair_atoms": 23668542,
+          "active_rows": 2061121,
+          "active_atoms": 242724287,
+          "complete": true,
+          "summary": {
+            "rows": 2534950,
+            "atoms": 428176476,
+            "removed": 656126
+          }
+        },
+        {
+          "wave": 9,
+          "repair_rows": 859073,
+          "repair_atoms": 11905827,
+          "active_rows": 2107230,
+          "active_atoms": 248181290,
           "complete": false,
           "complete_fragments": [
             {
-              "fragment": "7",
-              "tested": 622876,
-              "passed": 577698,
-              "failed": 45178,
-              "atoms": 28009570,
-              "failure_atoms": 156879,
-              "seconds": 492.294,
-              "unfinished_rows": 876431
+              "fragment": "9",
+              "tested": 724929,
+              "passed": 565969,
+              "failed": 158960,
+              "atoms": 9966286,
+              "failure_atoms": 513527,
+              "seconds": 160.535,
+              "unfinished_rows": 134144
             }
-          ]
+          ],
+          "partition_audit": {
+            "initial_rows": 859073,
+            "initial_atoms": 11905827,
+            "fragments": [
+              {
+                "fragment": 1,
+                "tested_rows": 724929,
+                "tested_atoms": 9966286,
+                "deleted_atoms": 513527,
+                "unfinished_rows": 134144,
+                "unfinished_atoms": 1939541,
+                "capture_spans": 11187811
+              }
+            ],
+            "tested_rows": 724929,
+            "tested_atoms": 9966286,
+            "deleted_atoms": 513527,
+            "retained_tested_atoms": 9452759,
+            "unfinished_rows": 134144,
+            "unfinished_atoms": 1939541,
+            "complete_partition": false
+          }
         }
       ],
-      "last_complete": 6
+      "last_complete": 8
     },
     "b8_true": {
       "waves": [
@@ -191,7 +239,40 @@
           "repair_atoms": 98951927,
           "active_rows": 1713920,
           "active_atoms": 157818438,
-          "complete": false
+          "complete": false,
+          "complete_fragments": [
+            {
+              "fragment": "7",
+              "tested": 905279,
+              "passed": 885559,
+              "failed": 19720,
+              "atoms": 57425743,
+              "failure_atoms": 44338,
+              "seconds": 486.253
+            }
+          ],
+          "partition_audit": {
+            "initial_rows": 1608109,
+            "initial_atoms": 98951927,
+            "fragments": [
+              {
+                "fragment": 1,
+                "tested_rows": 905279,
+                "tested_atoms": 57425743,
+                "deleted_atoms": 44338,
+                "unfinished_rows": 702830,
+                "unfinished_atoms": 41526184,
+                "capture_spans": 74098971
+              }
+            ],
+            "tested_rows": 905279,
+            "tested_atoms": 57425743,
+            "deleted_atoms": 44338,
+            "retained_tested_atoms": 57381405,
+            "unfinished_rows": 702830,
+            "unfinished_atoms": 41526184,
+            "complete_partition": false
+          }
         }
       ],
       "last_complete": 6

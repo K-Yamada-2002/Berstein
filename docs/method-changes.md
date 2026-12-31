@@ -2367,3 +2367,10 @@ version remains separate until it is independently replayed.
   closure is empty and the alternative proof search is incomplete.
   **Exploratory checkpoint only; no new interval or Lean assertion.**
   [Transport, finite controls and continuation](../research/2026-12-31-context-hull-transport/README.md).
+  Complete B7 waves 7–8 further reduce outstanding demand atoms while
+  increasing the difficult-local-cover deletion fraction; all guarded
+  conditional root bands survive. The selective rescue merger preserves
+  disjoint accepted parent spans, and dependency-incidence ranking gives
+  a reproducible next rescue priority: exact sample 17 vs 37 recoverable
+  atoms at depths 8 vs 10, both independently replayed. B8 wave 7 is a
+  separately audited partial partition, never an advanced complete stage.
