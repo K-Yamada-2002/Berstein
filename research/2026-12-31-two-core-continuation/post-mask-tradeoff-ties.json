@@ -1,0 +1,36 @@
+{
+  "families": [
+    {
+      "optional": [
+        30
+      ],
+      "elementary_omissions": 33,
+      "safe_count": 9,
+      "safe_subsets": 512,
+      "strictly_unsafe_single": 24,
+      "exact_ties": 10
+    },
+    {
+      "optional": [
+        31
+      ],
+      "elementary_omissions": 33,
+      "safe_count": 9,
+      "safe_subsets": 512,
+      "strictly_unsafe_single": 24,
+      "exact_ties": 10
+    },
+    {
+      "optional": [
+        30,
+        31
+      ],
+      "elementary_omissions": 36,
+      "safe_count": 12,
+      "safe_subsets": 4096,
+      "strictly_unsafe_single": 24,
+      "exact_ties": 13
+    }
+  ],
+  "scope": "guard-only maximal relaxation; exact safety follows by monotonicity"
+}

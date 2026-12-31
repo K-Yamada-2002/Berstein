@@ -1,0 +1,9 @@
+{
+  "states": 50,
+  "edges": 126,
+  "root_reachable": 47,
+  "direct_states": 47,
+  "product_states": 47,
+  "product_edges": 117,
+  "source_sha256": "bb746cbb137bc7a701dfb654c387fee10bcbe751d9f39b4b32dbd97e35db6d69"
+}

@@ -1,0 +1,637 @@
+{
+  "ranges": [
+    {
+      "index": 0,
+      "range": [
+        0,
+        550778
+      ],
+      "targets": 194535,
+      "ordinary": {
+        "run": "pair0-oom",
+        "range": [
+          0,
+          550778
+        ],
+        "selected": 194535,
+        "initial_fails": 1615,
+        "stages": [
+          {
+            "stage": 0,
+            "removed": 27,
+            "remaining": 1588,
+            "remaining_cells": 1554
+          },
+          {
+            "stage": 1,
+            "removed": 24,
+            "remaining": 1564,
+            "remaining_cells": 1530
+          },
+          {
+            "stage": 2,
+            "removed": 208,
+            "remaining": 1356,
+            "remaining_cells": 1333
+          },
+          {
+            "stage": 3,
+            "removed": 324,
+            "remaining": 1032,
+            "remaining_cells": 1011
+          },
+          {
+            "stage": 4,
+            "removed": 86,
+            "remaining": 946,
+            "remaining_cells": 934
+          }
+        ],
+        "partial": {
+          "stage": 5,
+          "removed": 5,
+          "remaining": 941,
+          "remaining_cells": 929
+        },
+        "finished": false,
+        "remaining": 941,
+        "next_stage": 5,
+        "raw_sha256": "98037ad8ab71542b19072e637f98fa1042544d8050970e224cfabb01efa065f9",
+        "log_sha256": "05adc59ab0f1b3dd0bd5d26a960f6a07307e7a27ddfa0892ea3dae92d4f6d7f0"
+      },
+      "ordinary_pending": 941,
+      "supp": [
+        {
+          "run": "pair0supp0",
+          "input": 314,
+          "completed": [
+            {
+              "stage": 0,
+              "tested": 314,
+              "remaining": 314
+            },
+            {
+              "stage": 1,
+              "tested": 314,
+              "remaining": 85
+            },
+            {
+              "stage": 2,
+              "tested": 85,
+              "remaining": 48
+            },
+            {
+              "stage": 3,
+              "tested": 48,
+              "remaining": 36
+            },
+            {
+              "stage": 4,
+              "tested": 36,
+              "remaining": 22
+            },
+            {
+              "stage": 5,
+              "tested": 22,
+              "remaining": 21
+            }
+          ],
+          "partial": {
+            "stage": 6,
+            "processed_prefix": 3,
+            "deferred_in_prefix": 3,
+            "accepted": 0,
+            "remaining": 21
+          },
+          "remaining": 21,
+          "resume_stage": 6,
+          "input_sha256": "64a59e22bdcb32b94f77859e531866e38991441df4e1ef53dd2165504703efdb",
+          "raw_sha256": "0cd175ea285417760babc12fd163da9b6fbf512ad2826c5872eb20816f8d5225",
+          "log_sha256": "d2d2cc2cf9e691d376d2fca67a69939ea9436f862b504159cc62e12fd0c05f48"
+        },
+        {
+          "run": "pair0supp1",
+          "input": 312,
+          "completed": [
+            {
+              "stage": 1,
+              "tested": 312,
+              "remaining": 99
+            },
+            {
+              "stage": 2,
+              "tested": 99,
+              "remaining": 65
+            },
+            {
+              "stage": 3,
+              "tested": 65,
+              "remaining": 49
+            }
+          ],
+          "partial": {
+            "stage": 4,
+            "processed_prefix": 8,
+            "deferred_in_prefix": 1,
+            "accepted": 7,
+            "remaining": 42
+          },
+          "remaining": 42,
+          "resume_stage": 4,
+          "input_sha256": "218353624c6abb337b827097aaf4f83c45cb379f0c9890d9f67342dae1d256b1",
+          "raw_sha256": "ffa78ac06348ea8b0e7372e67f78e26524852119504fc2af0038aebfd3a6ffc7",
+          "log_sha256": "c377455d8fc3408a2ad8ebc430fffb3f18eb093477e988755f7e8146a8a09a1b"
+        }
+      ],
+      "remaining": 378
+    },
+    {
+      "index": 1,
+      "range": [
+        550778,
+        794445
+      ],
+      "targets": 194542,
+      "initial_prefix": {
+        "run": "pair1",
+        "original": [
+          550778,
+          794445,
+          194542
+        ],
+        "complete_prefix": [
+          550778,
+          616304
+        ],
+        "selected": 24710,
+        "initial_fail": 576,
+        "latest_completed_failure": [
+          616304,
+          22,
+          1,
+          0,
+          1
+        ],
+        "remaining_range": [
+          616304,
+          794445
+        ],
+        "remaining_selected": 169832,
+        "log_sha256": "4dd086d15f2434ec5a0bf51f6bccf5b361ca61c583058a80274d6f8bd9697e47"
+      },
+      "initial_spans": [
+        {
+          "run": "pair1spanA",
+          "range": [
+            616304,
+            723202
+          ],
+          "selected": 84923,
+          "initial_fails": 1393,
+          "stages": [],
+          "partial": null,
+          "finished": true,
+          "remaining": 1393,
+          "next_stage": 0,
+          "raw_sha256": "93665065fcf0c10c253a98c2d544e2a7bde7251fcd8475367a2a217a2de4771a",
+          "log_sha256": "570ef8f75c3d4b06e6baaa57c78c26c9912527ecdf8b293ea39da86660077f46"
+        },
+        {
+          "run": "pair1spanB",
+          "range": [
+            723202,
+            794445
+          ],
+          "selected": 84909,
+          "initial_fails": 1496,
+          "stages": [],
+          "partial": null,
+          "finished": true,
+          "remaining": 1496,
+          "next_stage": 0,
+          "raw_sha256": "50c326deb05fb4718c242dc31d8952a7d569e023f6df3b0fc4fe2b062f29b20c",
+          "log_sha256": "084eb781a5a9efbea87d2ca9eb768c0add8af50809230acd34a0a55c1d2c6ecb"
+        }
+      ],
+      "ordinary_pending": 3465,
+      "remaining": 3465
+    },
+    {
+      "index": 2,
+      "range": [
+        794445,
+        862819
+      ],
+      "targets": 194528,
+      "ordinary": {
+        "run": "pair2-cut",
+        "range": [
+          794445,
+          862819
+        ],
+        "selected": 194528,
+        "initial_fails": 1114,
+        "stages": [
+          {
+            "stage": 0,
+            "removed": 3,
+            "remaining": 1111,
+            "remaining_cells": 1104
+          },
+          {
+            "stage": 1,
+            "removed": 6,
+            "remaining": 1105,
+            "remaining_cells": 1098
+          },
+          {
+            "stage": 2,
+            "removed": 29,
+            "remaining": 1076,
+            "remaining_cells": 1073
+          },
+          {
+            "stage": 3,
+            "removed": 286,
+            "remaining": 790,
+            "remaining_cells": 787
+          },
+          {
+            "stage": 4,
+            "removed": 12,
+            "remaining": 778,
+            "remaining_cells": 778
+          }
+        ],
+        "partial": {
+          "stage": 5,
+          "removed": 7,
+          "remaining": 771,
+          "remaining_cells": 771
+        },
+        "finished": false,
+        "remaining": 771,
+        "next_stage": 5,
+        "raw_sha256": "7e6be941313d1772e23b792a061175b3fd2b652401969c4af7f7a580adae8b95",
+        "log_sha256": "96285d03ea30df9a06f7741841274bb54b3727268c89407aebbb321d11628443"
+      },
+      "ordinary_pending": 771,
+      "supp": [
+        {
+          "run": "pair2supp0",
+          "input": 257,
+          "completed": [
+            {
+              "stage": 1,
+              "tested": 257,
+              "remaining": 95
+            },
+            {
+              "stage": 2,
+              "tested": 95,
+              "remaining": 61
+            },
+            {
+              "stage": 3,
+              "tested": 61,
+              "remaining": 50
+            },
+            {
+              "stage": 4,
+              "tested": 50,
+              "remaining": 33
+            }
+          ],
+          "partial": {
+            "stage": 5,
+            "processed_prefix": 20,
+            "deferred_in_prefix": 18,
+            "accepted": 2,
+            "remaining": 31
+          },
+          "remaining": 31,
+          "resume_stage": 5,
+          "input_sha256": "cbe7286bd7e7ca1b2b88426b315eda820135a55e6fc42a8b5e4f709ae6d957a3",
+          "raw_sha256": "71ccc73b031de98cd67754323ff1921bb8083089a5abf6610b290f8bb683779c",
+          "log_sha256": "fc54b1a65a71ac10fe96b98f26c76c6d60b2e3fa430b9d558bb1bb699a1945e4"
+        }
+      ],
+      "remaining": 545
+    },
+    {
+      "index": 3,
+      "range": [
+        862819,
+        1006246
+      ],
+      "targets": 194551,
+      "ordinary": {
+        "run": "pair3-oom",
+        "range": [
+          862819,
+          1006246
+        ],
+        "selected": 194551,
+        "initial_fails": 582,
+        "stages": [
+          {
+            "stage": 0,
+            "removed": 11,
+            "remaining": 571,
+            "remaining_cells": 569
+          },
+          {
+            "stage": 1,
+            "removed": 1,
+            "remaining": 570,
+            "remaining_cells": 568
+          },
+          {
+            "stage": 2,
+            "removed": 28,
+            "remaining": 542,
+            "remaining_cells": 540
+          },
+          {
+            "stage": 3,
+            "removed": 202,
+            "remaining": 340,
+            "remaining_cells": 339
+          },
+          {
+            "stage": 4,
+            "removed": 0,
+            "remaining": 340,
+            "remaining_cells": 339
+          },
+          {
+            "stage": 5,
+            "removed": 37,
+            "remaining": 303,
+            "remaining_cells": 302
+          }
+        ],
+        "partial": {
+          "stage": 6,
+          "removed": 0,
+          "remaining": 303,
+          "remaining_cells": 302
+        },
+        "finished": false,
+        "remaining": 303,
+        "next_stage": 6,
+        "raw_sha256": "dcb3468bf06716c64286eba3fba9bb77d16046a4e65e62ed134ceaff7687bd07",
+        "log_sha256": "abdca3ed19234bec804b0ab7d65bfb875169ff57dc77089955be433f0418592f"
+      },
+      "ordinary_pending": 303,
+      "supp": [
+        {
+          "run": "pair3supp",
+          "input": 303,
+          "completed": [
+            {
+              "stage": 0,
+              "tested": 303,
+              "remaining": 303
+            },
+            {
+              "stage": 1,
+              "tested": 303,
+              "remaining": 98
+            },
+            {
+              "stage": 2,
+              "tested": 98,
+              "remaining": 67
+            },
+            {
+              "stage": 3,
+              "tested": 67,
+              "remaining": 48
+            }
+          ],
+          "partial": {
+            "stage": 4,
+            "processed_prefix": 35,
+            "deferred_in_prefix": 22,
+            "accepted": 13,
+            "remaining": 35
+          },
+          "remaining": 35,
+          "resume_stage": 4,
+          "input_sha256": "fd87288caa1a7c0b6da4cba2055d906a1c30c3c792f08967a10950930ca9b2e6",
+          "raw_sha256": "2bd0d06705453d0d72897c2dc9cd4d72010b6a5f277906d5622b177978346f40",
+          "log_sha256": "376bc3929c5ee04dbfe2bf2048bad60ff6927e19f7b1ac1f053f463f314bbe88"
+        },
+        {
+          "run": "pair3suppfast",
+          "input": 35,
+          "completed": [],
+          "partial": {
+            "stage": 4,
+            "processed_prefix": 16,
+            "deferred_in_prefix": 15,
+            "accepted": 1,
+            "remaining": 34
+          },
+          "remaining": 34,
+          "resume_stage": 4,
+          "input_sha256": "52fdf1b0287e832d4339de8fa3f93b39b6deb0375e4ed7e5f328a1d17e9636b9",
+          "raw_sha256": "f14454a05f88590f93e0828d8a96bdac3c4c1b852237026ae18cd09d2107be07",
+          "log_sha256": "dda6a0f56020aa74f5a0c77b4001b37a9a00857c1a76d7daffdb2fb52486be46"
+        }
+      ],
+      "remaining": 34
+    },
+    {
+      "index": 4,
+      "range": [
+        1006246,
+        1290917
+      ],
+      "targets": 194529,
+      "initial_prefix": {
+        "run": "pair4",
+        "original": [
+          1006246,
+          1290917,
+          194529
+        ],
+        "complete_prefix": [
+          1006246,
+          1282436
+        ],
+        "selected": 170588,
+        "initial_fail": 948,
+        "latest_completed_failure": [
+          1282436,
+          4,
+          1,
+          2,
+          1
+        ],
+        "remaining_range": [
+          1282436,
+          1290917
+        ],
+        "remaining_selected": 23941,
+        "log_sha256": "bf329b0f4aa9837589860bf1fde218161bb9896bb5a0c4b307eec03142b356eb"
+      },
+      "initial_spans": [
+        {
+          "run": "pair4pos",
+          "original_range": [
+            1282436,
+            1290917
+          ],
+          "complete_prefix": [
+            1282436,
+            1284555
+          ],
+          "selected": 461,
+          "initial_fail": 1,
+          "accepted": 460,
+          "remaining_range": [
+            1284555,
+            1290917
+          ],
+          "remaining_selected": 23480,
+          "log_sha256": "462bde85052bf0192efe719e3a57c0cfbf7eea28d4e8f4d82ca165631142d29b"
+        },
+        {
+          "run": "pair4bound",
+          "range": [
+            1284555,
+            1290917
+          ],
+          "selected": 23480,
+          "initial_fails": 8496,
+          "stages": [],
+          "partial": null,
+          "finished": true,
+          "remaining": 8496,
+          "next_stage": 0,
+          "raw_sha256": "99cbb3e148cde8fbeba916b07e470bd741b87b86f2e12014cce2527b89e202a3",
+          "log_sha256": "f27646b9fa1b4b21ab294007fab3273c5308101c0efeccae988aaca1023b7210"
+        }
+      ],
+      "ordinary_pending": 9445,
+      "remaining": 9445
+    },
+    {
+      "index": 5,
+      "range": [
+        1290917,
+        1478232
+      ],
+      "targets": 194522,
+      "initial_prefix": {
+        "run": "pair5",
+        "original": [
+          1290917,
+          1478232,
+          194522
+        ],
+        "complete_prefix": [
+          1290917,
+          1356348
+        ],
+        "selected": 22664,
+        "initial_fail": 356,
+        "latest_completed_failure": [
+          1356348,
+          5,
+          1,
+          3,
+          0
+        ],
+        "remaining_range": [
+          1356348,
+          1478232
+        ],
+        "remaining_selected": 171858,
+        "log_sha256": "49a84759aa40d9ee51b9708fc7b57723988a278c41f23c3969ca56cfe61a2122"
+      },
+      "initial_spans": [
+        {
+          "run": "pair5spanA",
+          "range": [
+            1356348,
+            1399452
+          ],
+          "selected": 85930,
+          "initial_fails": 632,
+          "stages": [],
+          "partial": null,
+          "finished": true,
+          "remaining": 632,
+          "next_stage": 0,
+          "raw_sha256": "f60ed5edcd0a52c3795bb6b9cd61e2360893077972e3be79e854838525296d0d",
+          "log_sha256": "76b3ff97882b8786f8536c1d45d37d5becedbd6b9176fcf9a1ed726c46dbc39f"
+        },
+        {
+          "run": "pair5spanB",
+          "original_range": [
+            1399452,
+            1478232
+          ],
+          "complete_prefix": [
+            1399452,
+            1440127
+          ],
+          "selected": 51742,
+          "initial_fail": 900,
+          "accepted": 50842,
+          "remaining_range": [
+            1440127,
+            1478232
+          ],
+          "remaining_selected": 34186,
+          "log_sha256": "7c64a453e25618a76f32b660cf754fed4471b5ec8a9599e89acaf26a1b2e4398"
+        },
+        {
+          "run": "pair5pos",
+          "original_range": [
+            1440127,
+            1478232
+          ],
+          "complete_prefix": [
+            1440127,
+            1440925
+          ],
+          "selected": 1486,
+          "initial_fail": 37,
+          "accepted": 1449,
+          "remaining_range": [
+            1440925,
+            1478232
+          ],
+          "remaining_selected": 32700,
+          "log_sha256": "ff5f0d61f8938cb8bf0bf9afeb46ddaacfa0ebf51bb8fa723c8fb0b957c63e69"
+        },
+        {
+          "run": "pair5bound",
+          "range": [
+            1440925,
+            1478232
+          ],
+          "selected": 32700,
+          "initial_fails": 8011,
+          "stages": [],
+          "partial": null,
+          "finished": true,
+          "remaining": 8011,
+          "next_stage": 0,
+          "raw_sha256": "630e34228f016d3868df74bb65bd0e359350f74c8cd3ad993c2ae82256768c1b",
+          "log_sha256": "bac869e64fdf3f170776072ad3f2904e04b349c3288334b59b5d17ae43b470be"
+        }
+      ],
+      "ordinary_pending": 9936,
+      "remaining": 9936
+    }
+  ],
+  "full_partition": true,
+  "targets": 1167207,
+  "remaining": 23803,
+  "closed": false
+}

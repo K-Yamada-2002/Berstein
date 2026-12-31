@@ -1,0 +1,8 @@
+{"ranges":[
+{"index":0,"direct":"pair0-oom","supp":[{"run":"pair0supp0-cut","input":"pair0-supp-input0.txt","kind":"prefix"},{"run":"pair0supp1-cut","input":"pair0-supp-input1.txt","kind":"prefix"}]},
+{"index":1,"prefix":"pair1-initial-snapshot","spans":[{"run":"pair1spanA","lo":616304,"hi":723202},{"run":"pair1spanB","lo":723202,"hi":794445}]},
+{"index":2,"direct":"pair2-cut","supp":[{"run":"pair2supp0-cut","input":"pair2-supp-input0.txt","kind":"prefix"}]},
+{"index":3,"direct":"pair3-oom","supp":[{"run":"pair3supp-oom","input":"pair3-oom-pending.txt","kind":"prefix"},{"run":"pair3suppfast-cut","input":"pair3supp-oom-pending.txt","kind":"prefix"}]},
+{"index":4,"prefix":"pair4-initial-snapshot","spans":[{"run":"pair4pos-partial","lo":1282436,"hi":1284555,"kind":"prefix"},{"run":"pair4bound","lo":1284555,"hi":1290917}]},
+{"index":5,"prefix":"pair5-initial-snapshot","spans":[{"run":"pair5spanA","lo":1356348,"hi":1399452},{"run":"pair5spanB-partial","lo":1399452,"hi":1440127,"kind":"prefix"},{"run":"pair5pos-partial","lo":1440127,"hi":1440925,"kind":"prefix"},{"run":"pair5bound","lo":1440925,"hi":1478232}]}
+]}

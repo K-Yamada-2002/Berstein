@@ -1,0 +1,93 @@
+{
+  "stage": 4,
+  "input": 788,
+  "slices": [
+    {
+      "run": "global4-0",
+      "range": [
+        0,
+        138
+      ],
+      "tested": 138,
+      "remaining": 122,
+      "ordinary_responses": 386,
+      "raw_sha256": "1174a98dd70e9e85b2bce1665dd7586abab1c9df378236b388445cd6def42d1d",
+      "log_sha256": "a3ff9ba223fe22ec42c7a690177551ae40e34f0d0013e77e79ff44dd84ee10f0"
+    },
+    {
+      "run": "global4-1",
+      "range": [
+        138,
+        246
+      ],
+      "tested": 108,
+      "remaining": 80,
+      "ordinary_responses": 689,
+      "raw_sha256": "4395d6074162c3b8165e711d9e7b4e99d00e33533a2cc97f67895c2fcc415d8a",
+      "log_sha256": "a642af19d848a33967c3f293cd52e482b6216a1d4a9cb31219ee2cf97220fd67"
+    },
+    {
+      "run": "global4-2",
+      "range": [
+        246,
+        362
+      ],
+      "tested": 116,
+      "remaining": 94,
+      "ordinary_responses": 798,
+      "raw_sha256": "6decf0c0b4989c9c66268079ef75d0286ca9f5d227e915ef9fcbf2a05a383f65",
+      "log_sha256": "e079fd9bc11eb431818b3e6164c32fff1633f653956c300b6c8c0de8782d8587"
+    },
+    {
+      "run": "global4-3",
+      "range": [
+        362,
+        472
+      ],
+      "tested": 110,
+      "remaining": 92,
+      "ordinary_responses": 691,
+      "raw_sha256": "6643f7081abece38d7e95df4ff1322cd78b449903be5cbbf85d77b506b359da6",
+      "log_sha256": "ef702e3a5384a3c42dabae2861f0e352c681681a2ae5cf5ac06057cd33d9d42b"
+    },
+    {
+      "run": "global4-4",
+      "range": [
+        472,
+        571
+      ],
+      "tested": 99,
+      "remaining": 84,
+      "ordinary_responses": 510,
+      "raw_sha256": "60070dcddc40a705f7591d4f6c396ef52941c0d41f18243ac17cd0a185c2292d",
+      "log_sha256": "f51bb8a375bac5ad95f29b9eaa5907cadbf8fc22a1120699b60b7f5c8925966d"
+    },
+    {
+      "run": "global4-5",
+      "range": [
+        571,
+        684
+      ],
+      "tested": 113,
+      "remaining": 88,
+      "ordinary_responses": 891,
+      "raw_sha256": "306395c84c2132d4ba94f26f67e110adecba3f0f57518e12eb3450cb0ec479c6",
+      "log_sha256": "b725161962fbe19b0fd1032c0ba790279fe3e67447e37de9df8e5274df3f8bf8"
+    },
+    {
+      "run": "global4-6",
+      "range": [
+        684,
+        788
+      ],
+      "tested": 104,
+      "remaining": 78,
+      "ordinary_responses": 868,
+      "raw_sha256": "bb5278ae9617aa3a71685ddb23b1ca67282303ed7c6a6d2c35b3b9848e5f0aaf",
+      "log_sha256": "e31fc216e73fc9a0c297cfcc49fb20f3f5d4a5c816252a1404d4007f08020351"
+    }
+  ],
+  "remaining": 638,
+  "input_sha256": "cd03ec5585d8521951032a1bb137ded07d6bdfc4984b2110514e6a8307923281",
+  "output_sha256": "0adafde5ce5b0a8b19d7681cd1ae3f47e6648ef7a651918bb30d3da736642a75"
+}

@@ -1,0 +1,105 @@
+{
+  "stage": 3,
+  "input": 919,
+  "slices": [
+    {
+      "run": "global3-0",
+      "range": [
+        0,
+        114
+      ],
+      "tested": 114,
+      "remaining": 103,
+      "ordinary_responses": 452,
+      "raw_sha256": "fa89199a982806cf379ad072311d6cba6017e8290fbded2232b2003a89d82f69",
+      "log_sha256": "e51ea83451755ad1c26d57fa7720e41e72793bb54589a2b91e3ac1f8ac3b995e"
+    },
+    {
+      "run": "global3-1",
+      "range": [
+        114,
+        229
+      ],
+      "tested": 115,
+      "remaining": 96,
+      "ordinary_responses": 574,
+      "raw_sha256": "ab6f2648bf2cc5b50c763096b35fedddb1e0a491d17ef72aaac09c8dc53735cb",
+      "log_sha256": "a8ab9248e4a8b45e645a959258bdcf5b47a064c6e5f652fa01013718b184bf9f"
+    },
+    {
+      "run": "global3-2",
+      "range": [
+        229,
+        344
+      ],
+      "tested": 115,
+      "remaining": 93,
+      "ordinary_responses": 936,
+      "raw_sha256": "8862b0f8a29158a0d9beef4734e63e79bc4e7145b37ab4fd6d707b0a39b33063",
+      "log_sha256": "7c5437e14c7535e8b09575fb156cb82a794a8d74af31d2d072384abdd5ba7cd4"
+    },
+    {
+      "run": "global3-3",
+      "range": [
+        344,
+        459
+      ],
+      "tested": 115,
+      "remaining": 95,
+      "ordinary_responses": 810,
+      "raw_sha256": "b8aa188f81f2e9ac7cfc430eedd0a96d0db4f967cda33661567b22a4302bc0a7",
+      "log_sha256": "1cad71922a8b179115424a933fcf4538cb60f0ee414783619b74c912eae28fee"
+    },
+    {
+      "run": "global3-4",
+      "range": [
+        459,
+        574
+      ],
+      "tested": 115,
+      "remaining": 102,
+      "ordinary_responses": 416,
+      "raw_sha256": "ccb7f69aaabc5810c15ffc2d205ce7699f5e3c19f9852b40f50b696ea6e3bcf1",
+      "log_sha256": "f10dcb5a6a8e24d61f98b60a14ec65c9a70dec26cb7baa90b3785ffc8b62c242"
+    },
+    {
+      "run": "global3-5",
+      "range": [
+        574,
+        689
+      ],
+      "tested": 115,
+      "remaining": 104,
+      "ordinary_responses": 268,
+      "raw_sha256": "202fdd4cb60731d6bff6a57aadc1201fcb98108904536770c8abfa06f78032bb",
+      "log_sha256": "6037500b5a10c1b22af3066d3c89122eebf59cf71336ae6978bf72bbb1ca0bee"
+    },
+    {
+      "run": "global3-6",
+      "range": [
+        689,
+        804
+      ],
+      "tested": 115,
+      "remaining": 100,
+      "ordinary_responses": 791,
+      "raw_sha256": "9cf8b2f71f5e751a404331753c5de9d1b80074e375853a3ec9a20c52105afe1d",
+      "log_sha256": "33813526cb71d75738f2f5abee6e04fae51c203f57f8e7890a9f84c77250ee61"
+    },
+    {
+      "run": "global3-7",
+      "range": [
+        804,
+        919
+      ],
+      "tested": 115,
+      "remaining": 95,
+      "ordinary_responses": 784,
+      "raw_sha256": "97f326f2764ff6e449a3406903c9e8e1706e7ab9d28919919f261f67138868e9",
+      "log_sha256": "99c5b6d71c1822cd0e7d300ba68517f466194792b3f91fae719173be89497d9f"
+    }
+  ],
+  "remaining": 788,
+  "input_sha256": "2de6a34d8686d3753a9f2a0fd8e9beba29af5af360d161657b0c3a3e15c9ab04",
+  "output_sha256": "cd03ec5585d8521951032a1bb137ded07d6bdfc4984b2110514e6a8307923281"
+}

@@ -1,0 +1,27 @@
+{
+  "H2_exact_masks": [
+    159,
+    191,
+    223,
+    255
+  ],
+  "mandatory_sources": [
+    8,
+    11,
+    13,
+    22,
+    27,
+    33
+  ],
+  "optional_sources": [
+    30,
+    31
+  ],
+  "other_masks_strictly_above_E11": 252,
+  "exact_value": [
+    "16867/3834",
+    "-107/3834",
+    "sqrt(10)"
+  ],
+  "scope": "guard only; no central cover or interval inferred"
+}
