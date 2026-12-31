@@ -1,0 +1,5 @@
+'Berstein.HazelRecursiveMerge19.recursive_jobs_merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRecursiveMerge19.recursive_batches_merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRecursiveMerge19.streamed_versioned_batched_interval_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

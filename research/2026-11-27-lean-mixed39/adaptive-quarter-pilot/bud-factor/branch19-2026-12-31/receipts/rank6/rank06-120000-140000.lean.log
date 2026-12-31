@@ -1,0 +1,1 @@
+BATCH rank06-120000-140000.ids: { rows := 20000, boxes := 421570, donors := 1181010, leaves := 220785, splits := 200785 }

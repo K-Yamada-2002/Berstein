@@ -1,0 +1,7 @@
+'Berstein.HazelResidualArrayBridge19.rankArrayStep_parser_set' depends on axioms: [propext]
+'Berstein.HazelResidualArrayBridge19.residual_array_matches_sparse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berstein.HazelResidualArrayBridge19.residual_rows_of_rank_arrays' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

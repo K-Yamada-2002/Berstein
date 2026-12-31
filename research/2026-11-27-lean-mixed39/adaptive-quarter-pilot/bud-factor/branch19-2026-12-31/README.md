@@ -87,3 +87,67 @@ specified shape mesh while checking the same canonical real box;
 it has been elaborated, but no acceptance is attributed to it yet.
 The rank-6 regular-trace replay is underway; only complete BATCH
 receipts will count.
+
+## Versioned disjoint witness batches
+
+[HazelVersionedWitness19.lean](source/HazelVersionedWitness19.lean)
+proves the **complete conditional interval implication** with a finite
+list of earlier banks. The exact ranked and ordinary ID partitions are
+unchanged. Each witness batch identifies its bank by a checked index;
+each earlier bank is checked for inclusion in the same final bank.
+The proved bank monotonicity transports those accepted witnesses into
+the final certificate. The recursive, residual, width, base, root and
+guard conditions are not weakened. This eliminates the need to replay
+already accepted normal trees each time the protection bank grows.
+All eleven final 29–30 December proof sources were independently
+re-elaborated before this theorem; [rebuild logs](receipts/rebuild/)
+and [axiom log](receipts/HazelVersionedWitness19.log) report no sorryAx.
+
+The rank-6 local geometry replay is now complete: **616,495 / 616,495**
+exact rows passed the native Lean checker. The disjoint partition
+contains 614,481 direct-clear, 1,422 bank-protected and 590 repaired
+safe witnesses, for **616,493 / 616,495** selected safe rows.
+A new 194-row C++ repair attempt emitted 193 witnesses, and every one
+passed the pinned long-hybrid Lean checker (18,099 boxes, 69,218
+donors). The missing two IDs are 835341 and 1116484; alternative
+all-pairs / refined mesh searches did not close them. These are
+incomplete sufficient certificates, not spectral gaps. The exact
+partition, ID and trace binding, and acceptance log hashes are in
+[rank6/aggregate31.json](receipts/rank6/aggregate31.json).
+The original bank, first-rank pack and flags are unchanged.
+
+A further whole-atom protection root at (210983,202) passed the same
+native recursive checker: 316 checked trees, 9,660 boxes and 40,436
+donors. Extending the 4,494-entry bank to 4,495 entries passed the
+bank inclusion and deletion control. No further complete ordinary
+row is credited. In particular, the joint duties at (333985,174)
+and (368762,33) failed the S=16 search: two independent single-duty
+proofs would not establish the joint obligation. The 12 unresolved
+ordinary rows remain. See [bank receipts](receipts/bank/).
+
+No new Lean interval endpoint is claimed.
+
+## Recursive job batches and exact on-demand rank discharges
+
+The original recursive replayer uses a set of already accepted job
+headers **or** checks a rank discharge on demand. A finite-list-only
+assembly must account for those successful on-demand cases. Merely
+joining the listed tree headers is not enough.
+
+[HazelRecursiveMerge19](source/HazelRecursiveMerge19.lean) proves that
+independently closed recursive job batches compose at the same fixed row
+table, rank grid and flags. Overlapping keys retain a checked tree,
+rather than requiring all child jobs to be checked again. Its combined
+interval theorem uses both independently checked normal batches with
+versioned banks and the merged recursive batches.
+
+[HazelAutoDischargeAssembly19](source/HazelAutoDischargeAssembly19.lean)
+then states the full implication using the exact semantic alternative
+of the native checker: a listed recursively checked job or a
+nonzero-rank job whose whole duty list prunes to empty. The new theorem
+proves that such rank discharges cannot hide empty forbidden words, and
+that every accepted nontrivial remaining duty has an actual whole-atom
+tree. It retains the final bank's uniqueness and membership in the
+finite list of checked jobs, and all other interval checks. The
+proofs are kernel checked with only the three standard axioms.
+See the [axiom log](receipts/HazelAutoDischargeAssembly19.log).

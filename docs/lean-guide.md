@@ -126,3 +126,12 @@ roots still require jointly accepted recursive certificates. Seven new
 whole-atom roots were accepted by the pinned Lean protection checker;
 five remaining high-rank original traces now pass the expanded-bank
 flag-only check. No new whole interval acceptance is claimed.
+
+The branch-19 draft now also includes
+[versioned normal witness soundness](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/branch19-2026-12-31/source/HazelVersionedWitness19.lean)
+and [recursive batch and on-demand discharge soundness](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/branch19-2026-12-31/source/HazelAutoDischargeAssembly19.lean).
+The latter explicitly models the direct rank-discharge alternative of
+the native recursive replayer, instead of requiring it to enumerate
+all such jobs as finite tree headers. Rank 6 geometry is fully accepted
+(616,495 rows); the safety receipts cover 616,493, with two unresolved.
+The full new interval is still not accepted.

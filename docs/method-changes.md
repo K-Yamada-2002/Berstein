@@ -954,3 +954,14 @@ recursive checker and five previously unresolved high-rank original
 trees passed the extended-bank flag-only check. The common certificate is
 not fully accepted. See the
 [31 December proof/replay index](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/branch19-2026-12-31/README.md).
+
+- **Versioned normal and recursive receipt assembly (31 December, draft):**
+  the exact disjoint normal batches can reference older protection banks
+  checked for inclusion in a single final bank. Independently closed
+  recursive batches compose on the same flags, rows and rank grid.
+  In the full interval implication, the direct checked rank-discharge
+  alternative also accepts jobs whose whole residual duty list prunes
+  to empty, without inventing a gigantic explicit job list. Bank
+  uniqueness, recursive tree coverage for nonempty remaining duties,
+  the exact residual census, ordinary coverage, and all global guards
+  remain required. [Proof and receipts](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/branch19-2026-12-31/README.md).

@@ -1,0 +1,3 @@
+'Berstein.HazelPreparedAssembly19.streamed_prepared_interval_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

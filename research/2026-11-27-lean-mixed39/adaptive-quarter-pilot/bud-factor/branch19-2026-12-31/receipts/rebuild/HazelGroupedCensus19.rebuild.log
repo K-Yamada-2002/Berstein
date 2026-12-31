@@ -1,0 +1,13 @@
+HazelGroupedCensus19.lean:48:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Berstein.HazelGroupedCensus19.cached_projections_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelGroupedCensus19.cached_flag_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelGroupedCensus19.grouped_cached_check_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelGroupedCensus19.direct_census_of_grouped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelGroupedCensus19.group_case_present' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelGroupedCensus19.candidate_group_bounds_checked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berstein.HazelGroupedCensus19.census_id_group' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelGroupedCensus19.grouped_residual_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

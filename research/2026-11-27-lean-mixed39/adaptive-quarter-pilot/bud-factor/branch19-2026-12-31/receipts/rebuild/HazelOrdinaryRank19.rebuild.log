@@ -1,0 +1,3 @@
+'Berstein.HazelOrdinaryRank19.ordinary_long_tree_masks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelOrdinaryRank19.ordinary_rank_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelOrdinaryRank19.ordinary_tree_capped' depends on axioms: [propext, Classical.choice, Quot.sound]

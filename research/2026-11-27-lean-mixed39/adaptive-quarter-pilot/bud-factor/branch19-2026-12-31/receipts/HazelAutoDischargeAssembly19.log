@@ -1,0 +1,7 @@
+'Berstein.HazelAutoDischargeAssembly19.direct_job_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelAutoDischargeAssembly19.recursive_auto_batches_sound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berstein.HazelAutoDischargeAssembly19.streamed_auto_versioned_interval_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

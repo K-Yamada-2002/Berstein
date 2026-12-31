@@ -1,0 +1,8 @@
+'Berstein.HazelVersionedWitness19.selected_bank_extends' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelVersionedWitness19.versioned_first_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelVersionedWitness19.versioned_ordinary_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berstein.HazelVersionedWitness19.streamed_versioned_prepared_interval_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
