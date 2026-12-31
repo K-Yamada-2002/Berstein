@@ -2241,3 +2241,21 @@ version remains separate until it is independently replayed.
   through length 10; longer extensions begin one of four certified
   prefixes. This restricts hypothetical exclusion certificates, not M
   itself. [Exact chart proof and independent replay](../research/2026-12-31-rational-hole-refinement/README.md).
+
+- **Classify short languages by actual SCC edges instead of scanning written
+  forbidden sets.** For each finite centered word with a strict rational
+  height lower bound above the cap, omit at least one of its nonbinary
+  reversal-orbit blocks. Canonicalize to the all-2 SCC and prune dominated
+  masks; each safe candidate remains under at least one retained mask.
+  Independent literal C++ branch enumeration and outward dyadic DP then
+  show all final maximal languages safe. At cap 4.2, the length≤5 class
+  has 19 maximal backgrounds, the 220-block one strictly contains all four
+  length≤4 maxima and has one-arm dimension in (.667,.669), all other
+  maxima <.660. Sharp B=(97409−1795√35)/20676. At cap 4.25 the two length≤5
+  maxima have 222/221 blocks, sharp caps 4√10/3 and 3√2. The first contains
+  both former length≤4 maxima. If the stable-band hypothesis H is obtained,
+  the generic prior transfer applies respectively to 4,743 and 4,469
+  target rationals (1,674/1,400 below current frontier). This narrows
+  the language-selection problem; no stable band, new interval or true
+  gap is obtained by dimension alone. [Full classification and exact
+  proof packages](../research/2026-12-31-short-language-classification/README.md).
