@@ -1,0 +1,41 @@
+{
+  "symbolic_conjugation": true,
+  "symbolic_rank_one": true,
+  "words_tested": 29523,
+  "rational_sum_11_over_10_return": true,
+  "rational_example": {
+    "prefix": [
+      "121",
+      "212"
+    ],
+    "period": [
+      "22211",
+      "21122"
+    ],
+    "matrix": [
+      -9,
+      -14,
+      -2,
+      8
+    ]
+  },
+  "irrational_singleton_control": true,
+  "irrational_coefficient_before": [
+    0,
+    0,
+    0,
+    -2
+  ],
+  "irrational_coefficient_after": [
+    -2,
+    -4,
+    -4,
+    -8
+  ],
+  "embedding_control": {
+    "digits": 80,
+    "continuant_product": 3051519929713402294221039791281,
+    "real_abs_upper": "258883476483184405501055452631061299106044922110592545735424836244207799038816899281492208954775983/312500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "conjugate_lower_integer": 17262003481809949098980225092516
+  }
+}
