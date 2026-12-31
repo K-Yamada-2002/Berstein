@@ -135,3 +135,19 @@ the native recursive replayer, instead of requiring it to enumerate
 all such jobs as finite tree headers. Rank 6 geometry is fully accepted
 (616,495 rows); the safety receipts cover 616,493, with two unresolved.
 The full new interval is still not accepted.
+
+The exact native receipt binding and bank-root join are also in the
+31 December draft. The Lean join accepted all 4,495 exact joint roots
+against the previously accepted recursive job headers; the independent
+rank comparison found zero mismatches. The checked write-once grid
+proof relates the two rank input interpretations rather than assuming
+an unrelated grid. See the same proof/replay index for details.
+
+The 31 December draft proves a sharper reachable-state invariant:
+an unconditional zero-deletion flag can never be selected as a
+destination (valid duties cannot be empty). The live-target checker
+therefore need not cover such source atoms. Old full normal
+receipts remain valid by disjunction; the full residual and physical
+height proof is unchanged. Rank 6 is now locally complete (616,494
+full plus one live-target row). The complete new interval still
+requires the other rank and global data checks.

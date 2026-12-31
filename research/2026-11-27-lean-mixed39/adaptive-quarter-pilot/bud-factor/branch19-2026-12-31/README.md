@@ -151,3 +151,124 @@ tree. It retains the final bank's uniqueness and membership in the
 finite list of checked jobs, and all other interval checks. The
 proofs are kernel checked with only the three standard axioms.
 See the [axiom log](receipts/HazelAutoDischargeAssembly19.log).
+
+### Exact native receipt binding and complete bank join
+
+[HazelAutoReceiptTransport19.lean](source/HazelAutoReceiptTransport19.lean)
+proves equality of the pure direct-discharge predicate and the native
+checker expression. It proves that a hash set of the prior streamed
+accepted headers has exactly the same membership as that prefix list;
+a checked cached short or long recursive tree transports to the final
+batch predicate. The long donor length cap is monotone up to the fixed
+combined limit of sixteen. Header identity, nonempty duties, the
+actual tree, exact canonical box and checked target band are still
+required. Explicit rank-discharge headers have their own pure check.
+
+[HazelBankBindingFast19.lean](source/HazelBankBindingFast19.lean)
+checks the matching joint (row, atom, complete duty list) identities
+through an exact hash-set join, with a separate prerequisite that the
+listed job ranks agree with the common effective grid. Its soundness
+and the [bound full interval implication](source/HazelBankBoundAssembly19.lean)
+are kernel checked. There is no separate unchecked membership oracle.
+The [actual bank-root replay](source/HazelBankRootReplay19.lean) passed
+**all 4,495 joint roots**, matching 19,855 previously accepted headers
+(17,780 unique job keys) from the three original whole-atom phases
+and the two new accepted whole-atom batches. Removing all headers
+carrying one selected root made the check reject. The independently
+read pinned first19 stream agrees with every recorded job rank
+(17,377 distinct atoms, all present; zero mismatches). The existing
+native recursive checker already checks that rank identity on every
+accepted header. See [exact header and input pins](receipts/bank-binding/header-pins.json),
+[rank comparison](receipts/bank-binding/extract.log), and
+[Lean replay](receipts/bank-binding/bank-root.lean.log).
+
+### Exact grid reconstruction from the same first-band records
+
+[HazelGridWriteOnce19.lean](source/HazelGridWriteOnce19.lean) proves
+that the checked write-once byte-array fold preserves every earlier
+rank assignment; its effective lookup has range at most 19 and agrees
+with every first-band atom. The forward and backward first-grid
+statements are exact, with the converse requiring the validated
+band endpoint bounds. A second proof,
+[HazelFirstRecordGrid19.lean](source/HazelFirstRecordGrid19.lean),
+relates the rank-local set! fold and the recursive grid's atom-write
+stream from the same record list. Every first-band atom read from the
+rank-local array has an actual corresponding source record and an
+atom write. The mathematical fold composes across record chunks.
+These are semantic bridges to the native parser operations, not a
+claim that every byte of the large file was reduced in the kernel.
+The rank-local first-array identity and successful checked byte-grid
+initialization/writes remain explicit hypotheses.
+
+## A structural simplification: unreachable unconditionally deleted atoms
+
+The difficult normal coverage conditions included atoms which the
+chosen physical path cannot ever enter. In an accepted selection,
+every fired landing duty must belong to the destination's duty list,
+and validity explicitly excludes empty duty words. A flag with
+`s=0` and an empty word fires for **every** arrival at its marked atom
+and gives an empty duty. Such atoms can therefore never be selected
+destinations. This is an invariant proved from the already checked
+selection, not an assumption about the image of the continued-fraction
+map.
+
+[HazelLiveNeed19](source/HazelLiveNeed19.lean) removes precisely these
+unconditionally deleted atoms from a normal source target.
+[HazelLiveAtoms19](source/HazelLiveAtoms19.lean) proves that a selector
+starting in a live atom remains live, and proves the full interval
+implication from live normal coverage. Root flags are still checked
+empty; recursive protection, the full flag census, exact residual
+complement, width tests, physical path, and height guards are retained.
+Closed live-atom endpoints are retained, including shared boundaries.
+[HazelLiveAssembly19](source/HazelLiveAssembly19.lean) combines the old
+full normal witness predicate with the new exact live-target predicate
+by a checked disjunction, so all earlier full-tree receipts still
+apply. Exact ranked and ordinary ID partitions and bank versions
+remain checked. The proof logs contain only standard axioms.
+
+**Actual results:** the last difficult rank-6 row 1116484 had a
+remaining uncovered normalized band entirely in its unconditionally
+deleted atom 206. The other atoms 193, 194, 196 and 205 are checked
+by the new live-target native replayer, with 27 donors in one box.
+The two rank-11 and eleven rank-13 unresolved first-band rows have
+no live atom at all. The exact native [empty-target replay](receipts/live/live-empty-high31.lean.log)
+parsed all **5,945,479** first-band records and checked these 13 exact
+row/rank identities against all 106,158 flags. The theorem
+`empty_live_first_witness` permits the trivial empty covering tree.
+Of the 12 ordinary unresolved rows, eight pass immediately using the
+live-target tree; a further three pass after locally grafting
+replacement donations. Thus only 1095431 remains unresolved in the
+ordinary selected coverage and only 272309 among the high-rank subset.
+The old full coverage receipts are not retroactively relabeled; see
+[actual live receipts](receipts/live/).
+
+### Local geometry graft and exact refined ratio mesh
+
+For the other rank-6 row, 835341, retain every safe old donor, recompute
+the exact remaining target intervals, and graft new donor trees into
+the affected original leaf boxes. Merely searching again from the
+whole row had repeatedly failed. Refining both the shape and ratio
+mesh, with all original ratio coarse knots fixed, closed all 90
+local subproblems for that row. Interpolation between original fine
+ratio knots is exact integer floor interpolation, so the new checker
+does not change the chart or any landing/rank constraint.
+[HazelRefinedRatioReplay19](source/HazelRefinedRatioReplay19.lean)
+checks the refined rational partitions, exact canonical root and full
+original first-band target, then calls the same pure long-hybrid checker.
+The actual independently built native replayer accepted row 835341
+with 4,707 boxes and 9,543 donors at shape mesh 512 and ratio factor 64.
+See [acceptance](receipts/refined/rank06-repair-graft31.lean.log) and
+[exact trace/checker pins](receipts/live/pins.json).
+
+Together with 616,493 preceding full safe rows this closes all
+**616,495 / 616,495 rank-6 local witnesses**: 616,494 full checks and
+one explicitly live-target check. This is not yet acceptance of the
+complete nineteen-rank interval. The exact earlier full-target
+aggregate continues to list 1116484 separately, as intended.
+
+Rank 5 also progressed: the first four 100,000-row lanes have exact
+full geometry acceptance, with further geometry and safety replays
+ongoing. The first 684 targeted rank-5 long-hybrid repairs passed
+(20,684 boxes, 113,774 donors). The current partial exact aggregate
+is [here](receipts/rank5/aggregate-rank05-31.json). No new Lean
+interval endpoint is claimed.

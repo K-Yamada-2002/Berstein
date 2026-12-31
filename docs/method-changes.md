@@ -965,3 +965,25 @@ not fully accepted. See the
   uniqueness, recursive tree coverage for nonempty remaining duties,
   the exact residual census, ordinary coverage, and all global guards
   remain required. [Proof and receipts](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/branch19-2026-12-31/README.md).
+
+- **Exact recursive header and rank-grid binding (31 December, draft):**
+  transport cached short/long recursive checks from the native prior
+  header hash set into the final batch; include the actual direct
+  discharge expression. Check final joint bank roots with a proved
+  hash-set join and separate exact rank identity. A write-once byte-grid
+  fold preserves earned atoms, and the source-record bridge relates it
+  to the rank-local set! arrays. All 4,495 bank roots matched the actual
+  accepted headers with the removed-root negative control rejected.
+  [Proofs and receipts](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/branch19-2026-12-31/README.md).
+
+- **Exclude unreachable zero-deletion atoms and graft local repairs
+  (31 December, draft):** the existing selection/duty invariant
+  proves that an unconditional empty-word flag can never be an
+  adopted destination. Restrict only the normal source target to
+  nondeleted closed atoms, accepting full earlier trees or exact
+  live-target trees. Root, census, recursive and global checks stay
+  unchanged. For one remaining rank-6 full row, preserve safe old
+  donations and graft new trees only at residual leaf boxes using a
+  finer exact shape/ratio mesh with unchanged coarse cuts. The native
+  replay closes all rank-6 local witnesses (616,494 full and one
+  live-target). [Proofs and actual receipts](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/branch19-2026-12-31/README.md).

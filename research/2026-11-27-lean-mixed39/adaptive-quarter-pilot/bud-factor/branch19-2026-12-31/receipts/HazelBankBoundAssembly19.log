@@ -1,0 +1,3 @@
+'Berstein.HazelBankBoundAssembly19.streamed_auto_bound_interval_subset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

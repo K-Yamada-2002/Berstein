@@ -1,0 +1,4 @@
+'Berstein.HazelGridWriteOnce19.first_grid_exact_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelGridWriteOnce19.fill_sound' depends on axioms: [propext, Quot.sound]
+'Berstein.HazelGridWriteOnce19.grid_write_once_exact' depends on axioms: [propext, Quot.sound]
+'Berstein.HazelGridWriteOnce19.pack_grid_write_once_exact' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,12 @@
+compiling HazelDirectSafe19
+'Berstein.HazelDirectSafe19.direct_donor_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelDirectSafe19.direct_tree_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelDirectSafe19.cachedDirectTree_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+compiling HazelHybridCore19
+'Berstein.HazelHybridSafe19.hybrid_donor_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelHybridSafe19.hybrid_tree_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+compiling HazelHybridLong19
+'Berstein.HazelHybridLong19.long_hybrid_donor_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelHybridLong19.long_hybrid_tree_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+compiling refined replay
+linking 1993 objects

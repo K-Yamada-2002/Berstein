@@ -1,0 +1,26 @@
+parsed rank 1, earned atoms 92162460, rows 869006
+parsed rank 2, earned atoms 55431672, rows 1008218
+parsed rank 3, earned atoms 27824480, rows 957470
+parsed rank 4, earned atoms 11649448, rows 929167
+parsed rank 5, earned atoms 4524502, rows 766884
+BATCH rank05-300000-305000.ids: { rows := 5000, boxes := 31516, donors := 89758, leaves := 18258, splits := 13258 }
+BATCH rank05-305000-310000.ids: { rows := 5000, boxes := 56476, donors := 188794, leaves := 30738, splits := 25738 }
+BATCH rank05-310000-315000.ids: { rows := 5000, boxes := 37466, donors := 216691, leaves := 21233, splits := 16233 }
+BATCH rank05-315000-320000.ids: { rows := 5000, boxes := 66480, donors := 222667, leaves := 35740, splits := 30740 }
+BATCH rank05-320000-325000.ids: { rows := 5000, boxes := 48322, donors := 167906, leaves := 26661, splits := 21661 }
+BATCH rank05-325000-330000.ids: { rows := 5000, boxes := 28672, donors := 90501, leaves := 16836, splits := 11836 }
+BATCH rank05-330000-335000.ids: { rows := 5000, boxes := 43008, donors := 167967, leaves := 24004, splits := 19004 }
+BATCH rank05-335000-340000.ids: { rows := 5000, boxes := 28178, donors := 173587, leaves := 16589, splits := 11589 }
+BATCH rank05-340000-345000.ids: { rows := 5000, boxes := 54388, donors := 191526, leaves := 29694, splits := 24694 }
+BATCH rank05-345000-350000.ids: { rows := 5000, boxes := 37578, donors := 160385, leaves := 21289, splits := 16289 }
+BATCH rank05-350000-355000.ids: { rows := 5000, boxes := 22782, donors := 100982, leaves := 13891, splits := 8891 }
+BATCH rank05-355000-360000.ids: { rows := 5000, boxes := 15944, donors := 74449, leaves := 10472, splits := 5472 }
+BATCH rank05-360000-365000.ids: { rows := 5000, boxes := 40466, donors := 186272, leaves := 22733, splits := 17733 }
+BATCH rank05-365000-370000.ids: { rows := 5000, boxes := 23156, donors := 195093, leaves := 14078, splits := 9078 }
+BATCH rank05-370000-375000.ids: { rows := 5000, boxes := 31618, donors := 192198, leaves := 18309, splits := 13309 }
+BATCH rank05-375000-380000.ids: { rows := 5000, boxes := 45042, donors := 160243, leaves := 25021, splits := 20021 }
+BATCH rank05-380000-385000.ids: { rows := 5000, boxes := 30038, donors := 133861, leaves := 17519, splits := 12519 }
+BATCH rank05-385000-390000.ids: { rows := 5000, boxes := 13152, donors := 39208, leaves := 9076, splits := 4076 }
+BATCH rank05-390000-395000.ids: { rows := 5000, boxes := 7822, donors := 27482, leaves := 6411, splits := 1411 }
+BATCH rank05-395000-400000.ids: { rows := 5000, boxes := 23970, donors := 97736, leaves := 14485, splits := 9485 }
+rank 5 selected-batch-total: { rows := 100000, boxes := 686074, donors := 2877306, leaves := 393037, splits := 293037 }

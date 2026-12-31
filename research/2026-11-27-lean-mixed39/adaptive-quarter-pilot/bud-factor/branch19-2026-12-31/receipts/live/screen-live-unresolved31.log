@@ -1,0 +1,30 @@
+{'group': 'rank11', 'id': 1111049, 'deleted_in_target': [206], 'live_grafts_remaining': 0, 'dropped_donors': 1}
+{'group': 'rank11', 'id': 1111050, 'deleted_in_target': [206], 'live_grafts_remaining': 0, 'dropped_donors': 1}
+rank11 complete live traces 2
+{'group': 'rank13', 'id': 272309, 'deleted_in_target': [], 'live_grafts_remaining': 1, 'dropped_donors': 1}
+{'group': 'rank13', 'id': 1059507, 'deleted_in_target': [205], 'live_grafts_remaining': 0, 'dropped_donors': 1}
+{'group': 'rank13', 'id': 1059508, 'deleted_in_target': [205], 'live_grafts_remaining': 0, 'dropped_donors': 1}
+{'group': 'rank13', 'id': 1060344, 'deleted_in_target': [205], 'live_grafts_remaining': 0, 'dropped_donors': 1}
+{'group': 'rank13', 'id': 1060345, 'deleted_in_target': [205], 'live_grafts_remaining': 0, 'dropped_donors': 1}
+{'group': 'rank13', 'id': 1061073, 'deleted_in_target': [206], 'live_grafts_remaining': 0, 'dropped_donors': 2}
+{'group': 'rank13', 'id': 1061182, 'deleted_in_target': [205], 'live_grafts_remaining': 0, 'dropped_donors': 1}
+{'group': 'rank13', 'id': 1061183, 'deleted_in_target': [205], 'live_grafts_remaining': 0, 'dropped_donors': 1}
+{'group': 'rank13', 'id': 1062277, 'deleted_in_target': [205], 'live_grafts_remaining': 0, 'dropped_donors': 1}
+{'group': 'rank13', 'id': 1062278, 'deleted_in_target': [205], 'live_grafts_remaining': 0, 'dropped_donors': 1}
+{'group': 'rank13', 'id': 1075854, 'deleted_in_target': [206], 'live_grafts_remaining': 0, 'dropped_donors': 1}
+{'group': 'rank13', 'id': 1075855, 'deleted_in_target': [206], 'live_grafts_remaining': 0, 'dropped_donors': 1}
+rank13 complete live traces 11
+rank14 complete live traces 0
+{'group': 'ordinary', 'id': 1092007, 'deleted_in_target': [197], 'live_grafts_remaining': 0, 'dropped_donors': 1}
+{'group': 'ordinary', 'id': 1094703, 'deleted_in_target': [205], 'live_grafts_remaining': 0, 'dropped_donors': 1}
+{'group': 'ordinary', 'id': 1095431, 'deleted_in_target': [], 'live_grafts_remaining': 1, 'dropped_donors': 1}
+{'group': 'ordinary', 'id': 1095540, 'deleted_in_target': [205], 'live_grafts_remaining': 1, 'dropped_donors': 2}
+{'group': 'ordinary', 'id': 1095541, 'deleted_in_target': [205], 'live_grafts_remaining': 0, 'dropped_donors': 1}
+{'group': 'ordinary', 'id': 1096378, 'deleted_in_target': [205], 'live_grafts_remaining': 0, 'dropped_donors': 1}
+{'group': 'ordinary', 'id': 1097472, 'deleted_in_target': [205], 'live_grafts_remaining': 1, 'dropped_donors': 1}
+{'group': 'ordinary', 'id': 1097473, 'deleted_in_target': [205], 'live_grafts_remaining': 1, 'dropped_donors': 1}
+{'group': 'ordinary', 'id': 1100282, 'deleted_in_target': [183], 'live_grafts_remaining': 0, 'dropped_donors': 1}
+{'group': 'ordinary', 'id': 1102377, 'deleted_in_target': [183], 'live_grafts_remaining': 0, 'dropped_donors': 1}
+{'group': 'ordinary', 'id': 1345069, 'deleted_in_target': [56], 'live_grafts_remaining': 0, 'dropped_donors': 1}
+{'group': 'ordinary', 'id': 1346326, 'deleted_in_target': [56], 'live_grafts_remaining': 0, 'dropped_donors': 1}
+ordinary complete live traces 8
