@@ -2320,3 +2320,21 @@ version remains separate until it is independently replayed.
   background has cap <4.307063 and strictly enlarges this one; no closed
   sum cover or spectral interval follows. [Exact classification, language
   equivalence and replays](../research/2026-12-31-short-context-extensions/README.md).
+- **Use exact rational paired returns where finite constant-tail models
+  have arithmetic exclusions.** A 4.1001 exact two-return fiber with
+  two independently checked integer matrix identities yields
+  4.1001+(K−K)⊂S⊂L∩M and dim_H K>1/11388. In contrast, primitive
+  constant-tail norms rule out this rational (and 4.1) as the exact
+  maximum of any finite ternary defect with constant tails: denominator
+  10000 cannot occur. A bounded all-path gap search cannot terminate with
+  a positive adjacent gap at this point. [Fiber certificate](../research/2026-12-31-rational-41001/README.md).
+- **Match signed conjugate norms rather than scanning rational targets.**
+  Short safe finite arms ending in all 2s have nonzero quadratic
+  coefficients ±1/N. Hash opposite signed primitive norms; direct
+  reciprocal folds independently verify 69,639 pairs, giving 68,880
+  distinct rational maxima in [4.1,4.31135], with denominator as large
+  as 24,102,858,930,487. The two words 11·3ⁿ31 and 11·3ⁿ23 are explicit
+  conjugate images with reduced denominator ≥34·9ⁿ and alternate
+  towards (16−√13)/3. Further fixed-tail norm constraints and guarded
+  diagonal rational trace approximations clarify exact membership versus
+  approximation. [Proof and compressed certificates](../research/2026-12-31-constant-tail-arithmetic/README.md).
