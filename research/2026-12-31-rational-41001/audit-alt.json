@@ -1,0 +1,23 @@
+{
+  "H": [
+    -9867,
+    -6458,
+    -6458,
+    5908
+  ],
+  "paired_returns_verified": 2,
+  "direct_legal_seams": 12,
+  "all2_pad_positions": 6,
+  "guard_bound": "139957/34155",
+  "all_independent_stems_rectangle_guard": true,
+  "guard_margin_gt": "0.00239",
+  "central_rectangle_inside_support_range": true,
+  "first_digit_gap": "215/4154",
+  "derivative_exponents": [
+    11388,
+    11388,
+    11388,
+    11388
+  ],
+  "max_exponent": 11388
+}

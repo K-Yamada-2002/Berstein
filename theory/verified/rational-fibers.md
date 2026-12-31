@@ -40,6 +40,27 @@ out interval-cover certificates or large irrational fibers themselves.
 
 [Proof, scope and independent algebraic checks](2026-12-31-irrational-fibers/README.md).
 
+## Arithmetic of finite constant tails and a high-denominator fiber (analytical and computer-assisted)
+
+A rational exact marked height with both tails eventually constant 2
+has reduced denominator divisible only by odd primes congruent to 1 or
+7 modulo 8, with 2-adic valuation at most one. Eventual constants 1 or 3
+have odd primitive norms, and different constant-tail fields cannot
+cancel. In particular $4.1001=41001/10000$ cannot be the global maximum
+of any bilateral finite defect padded by constants in {1,2,3}.
+Nevertheless a certified two-return rational fiber constructs a Cantor
+set K of dimension >1/11388 with $4.1001+(K-K)\subset S\subset L\cap M$;
+this exact level is accumulated from both sides. The contrast is between
+exact representation and closure, not a spectrum gap.
+
+Exact conjugate-pair matching certifies 68,880 different rational marked
+all-2 padded maxima in [4.1,4.31135], including an explicit unbounded-
+denominator family with short arms $11\,3^n31$ and $11\,3^n23$, which
+approaches $(16-\sqrt{13})/3$ from both sides. No interval claim follows.
+
+[Paired-return proof and audits](../../research/2026-12-31-rational-41001/README.md) ·
+[Constant-tail arithmetic, infinite families and point certificates](../../research/2026-12-31-constant-tail-arithmetic/README.md).
+
 ## Strict rational generators (analytical)
 
 A rational marked Markov witness whose noncentral heights are uniformly

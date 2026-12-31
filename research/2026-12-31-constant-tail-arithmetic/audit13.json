@@ -1,0 +1,18 @@
+{
+  "rows": 94,
+  "distinct_values": 80,
+  "distinct_den_gt_1e6": 58,
+  "minimum": "6798/1657",
+  "maximum": "806530/195577",
+  "max_denominator": 25818071,
+  "highest_denominator": {
+    "t": "106466266/25818071",
+    "u": "222332121223",
+    "v": "1223212322113",
+    "den": 25818071
+  },
+  "max_literal_prefix": 13,
+  "unique_prefixes": 188,
+  "noncentral_bound": "139957/34155",
+  "guard_patterns": 60
+}
