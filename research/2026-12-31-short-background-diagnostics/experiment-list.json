@@ -1,0 +1,538 @@
+[
+  {
+    "name": "n4-11265-m3",
+    "graph": "n4-11265.graph",
+    "exe": "macro",
+    "params": [
+      16,
+      128,
+      ".10",
+      100,
+      2,
+      4,
+      7
+    ],
+    "mask_extension": ".mask",
+    "status": "complete"
+  },
+  {
+    "name": "n4-11268-m3",
+    "graph": "n4-11268.graph",
+    "exe": "macro",
+    "params": [
+      16,
+      128,
+      ".10",
+      100,
+      2,
+      4,
+      7
+    ],
+    "mask_extension": ".mask",
+    "status": "complete"
+  },
+  {
+    "name": "n4-33557505-m3",
+    "graph": "n4-33557505.graph",
+    "exe": "macro",
+    "params": [
+      16,
+      128,
+      ".10",
+      100,
+      2,
+      4,
+      7
+    ],
+    "mask_extension": ".mask",
+    "status": "complete"
+  },
+  {
+    "name": "n4-33557508-m3",
+    "graph": "n4-33557508.graph",
+    "exe": "macro",
+    "params": [
+      16,
+      128,
+      ".10",
+      100,
+      2,
+      4,
+      7
+    ],
+    "mask_extension": ".mask",
+    "status": "complete"
+  },
+  {
+    "name": "n4-3073-m3",
+    "graph": "n4-3073.graph",
+    "exe": "macro",
+    "params": [
+      16,
+      128,
+      ".10",
+      100,
+      2,
+      4,
+      7
+    ],
+    "mask_extension": ".mask",
+    "status": "complete"
+  },
+  {
+    "name": "n4-3076-m3",
+    "graph": "n4-3076.graph",
+    "exe": "macro",
+    "params": [
+      16,
+      128,
+      ".10",
+      100,
+      2,
+      4,
+      7
+    ],
+    "mask_extension": ".mask",
+    "status": "complete"
+  },
+  {
+    "name": "n4-33557508-qp-m3",
+    "graph": "n4-33557508-qp.graph",
+    "exe": "macro",
+    "params": [
+      16,
+      128,
+      ".10",
+      100,
+      2,
+      4,
+      7
+    ],
+    "mask_extension": ".mask",
+    "status": "complete"
+  },
+  {
+    "name": "n4-3076-qp-sparse128",
+    "graph": "n4-3076-qp.graph",
+    "exe": "sparse",
+    "params": [
+      16,
+      128,
+      ".10",
+      100,
+      2,
+      4,
+      7
+    ],
+    "mask_extension": ".sparse",
+    "status": "complete"
+  },
+  {
+    "name": "n4-3076-qp-sparse65536",
+    "graph": "n4-3076-qp.graph",
+    "exe": "sparse",
+    "params": [
+      16,
+      65536,
+      ".10",
+      100,
+      2,
+      4,
+      7
+    ],
+    "mask_extension": ".sparse",
+    "status": "complete"
+  },
+  {
+    "name": "n4-3076-shape3-sparse128",
+    "graph": "n4-3076-shape3.graph",
+    "exe": "sparse",
+    "params": [
+      16,
+      128,
+      ".10",
+      40,
+      2,
+      4,
+      7
+    ],
+    "mask_extension": ".sparse",
+    "status": "interrupted"
+  },
+  {
+    "name": "n4-33557508-hybrid-sparse512",
+    "graph": "n4-33557508-hybrid.graph",
+    "exe": "sparse",
+    "params": [
+      16,
+      512,
+      ".10",
+      40,
+      2,
+      4,
+      7
+    ],
+    "mask_extension": ".sparse",
+    "status": "interrupted"
+  },
+  {
+    "name": "hall-sparse-control",
+    "graph": "hall-k2-m2.graph",
+    "exe": "sparse",
+    "params": [
+      16,
+      128,
+      ".15",
+      20,
+      2,
+      4,
+      7
+    ],
+    "mask_extension": ".sparse",
+    "status": "complete"
+  },
+  {
+    "name": "n5-220-q-sparse128",
+    "graph": "n5-220-q.graph",
+    "exe": "sparse",
+    "params": [
+      16,
+      128,
+      ".10",
+      40,
+      2,
+      4,
+      7
+    ],
+    "mask_extension": ".sparse",
+    "status": "complete"
+  },
+  {
+    "name": "n5-222-qp-sparse256",
+    "graph": "n5-222-qp.graph",
+    "exe": "sparse",
+    "params": [
+      16,
+      256,
+      ".10",
+      40,
+      2,
+      4,
+      7
+    ],
+    "mask_extension": ".sparse",
+    "status": "complete"
+  },
+  {
+    "name": "n5-220-qp-sparse128",
+    "graph": "n5-220-qp.graph",
+    "exe": "sparse",
+    "params": [
+      16,
+      128,
+      ".10",
+      35,
+      2,
+      4,
+      7
+    ],
+    "mask_extension": ".sparse",
+    "status": "interrupted"
+  },
+  {
+    "name": "n5-222-loop4-sparse65536",
+    "graph": "n5-222-loop4-0.graph",
+    "exe": "sparse",
+    "params": [
+      32,
+      65536,
+      ".05",
+      100,
+      4,
+      8,
+      15
+    ],
+    "mask_extension": ".sparse",
+    "status": "complete"
+  },
+  {
+    "name": "n5-222-loop5-sparse65536",
+    "graph": "n5-222-loop5-0.graph",
+    "exe": "sparse",
+    "params": [
+      32,
+      65536,
+      ".05",
+      100,
+      4,
+      8,
+      15
+    ],
+    "mask_extension": ".sparse",
+    "status": "complete"
+  },
+  {
+    "name": "n5-220-loop6-sparse8192",
+    "graph": "n5-220-loop6-0.graph",
+    "exe": "sparse",
+    "params": [
+      32,
+      8192,
+      ".05",
+      100,
+      4,
+      8,
+      15
+    ],
+    "mask_extension": ".sparse",
+    "status": "complete"
+  },
+  {
+    "name": "n5-222-loop5-composite-sparse8192",
+    "graph": "n5-222-loop5-composite.graph",
+    "exe": "sparse",
+    "params": [
+      32,
+      8192,
+      ".05",
+      60,
+      4,
+      8,
+      15
+    ],
+    "mask_extension": ".sparse",
+    "status": "complete"
+  },
+  {
+    "name": "n5-222-loop5-menu-sparse8192",
+    "graph": "n5-222-loop5-menu.graph",
+    "exe": "sparse",
+    "params": [
+      32,
+      8192,
+      ".05",
+      60,
+      4,
+      8,
+      15
+    ],
+    "mask_extension": ".sparse",
+    "status": "complete"
+  },
+  {
+    "name": "n5-220-loop6-mixed-sparse8192",
+    "graph": "n5-220-loop6-mixed.graph",
+    "exe": "sparse",
+    "params": [
+      32,
+      8192,
+      ".05",
+      60,
+      4,
+      8,
+      15
+    ],
+    "mask_extension": ".sparse",
+    "status": "complete"
+  },
+  {
+    "name": "n5-222-loop6-mixed-sparse8192",
+    "graph": "n5-222-loop6-mixed.graph",
+    "exe": "sparse",
+    "params": [
+      32,
+      8192,
+      ".05",
+      60,
+      4,
+      8,
+      15
+    ],
+    "mask_extension": ".sparse",
+    "status": "complete"
+  },
+  {
+    "name": "n5-220-loop6-shape4-sparse16384",
+    "graph": "n5-220-loop6-shape4.graph",
+    "exe": "sparse",
+    "params": [
+      128,
+      16384,
+      ".05",
+      50,
+      4,
+      8,
+      15
+    ],
+    "mask_extension": ".sparse",
+    "status": "interrupted"
+  },
+  {
+    "name": "n5-222-loop5-shape4-sparse16384",
+    "graph": "n5-222-loop5-shape4.graph",
+    "exe": "sparse",
+    "params": [
+      128,
+      16384,
+      ".05",
+      50,
+      4,
+      8,
+      15
+    ],
+    "mask_extension": ".sparse",
+    "status": "complete"
+  },
+  {
+    "name": "n5-220-induced03-L6-sparse16384",
+    "graph": "n5-220-induced03-L6.graph",
+    "exe": "sparse",
+    "params": [
+      64,
+      16384,
+      ".05",
+      50,
+      4,
+      8,
+      15
+    ],
+    "mask_extension": ".sparse",
+    "status": "complete"
+  },
+  {
+    "name": "n5-222-induced03-L6-sparse16384",
+    "graph": "n5-222-induced03-L6.graph",
+    "exe": "sparse",
+    "params": [
+      64,
+      16384,
+      ".05",
+      50,
+      4,
+      8,
+      15
+    ],
+    "mask_extension": ".sparse",
+    "status": "complete"
+  },
+  {
+    "name": "n5-220-induced-shape4",
+    "graph": "n5-220-induced03-L6.graph",
+    "exe": "shape_conditioned",
+    "params": [
+      4,
+      32,
+      1024,
+      ".05",
+      50
+    ],
+    "mask_extension": ".shape",
+    "status": "complete"
+  },
+  {
+    "name": "n5-220-induced-shape8-q64-z4096",
+    "graph": "n5-220-induced03-L6.graph",
+    "exe": "shape_conditioned",
+    "params": [
+      8,
+      64,
+      4096,
+      ".05",
+      50
+    ],
+    "mask_extension": ".shape",
+    "status": "complete"
+  },
+  {
+    "name": "n5-222-induced-shape8-q64-z4096",
+    "graph": "n5-222-induced03-L6.graph",
+    "exe": "shape_conditioned",
+    "params": [
+      8,
+      64,
+      4096,
+      ".05",
+      50
+    ],
+    "mask_extension": ".shape",
+    "status": "complete"
+  },
+  {
+    "name": "n5-222-induced-shape16-q128-z4096",
+    "graph": "n5-222-induced03-L6.graph",
+    "exe": "shape_conditioned",
+    "params": [
+      16,
+      128,
+      4096,
+      ".05",
+      50
+    ],
+    "mask_extension": ".shape",
+    "status": "run_cap"
+  },
+  {
+    "name": "n5-220-induced-logratio",
+    "graph": "n5-220-induced03-L6.graph",
+    "exe": "shape_logratio",
+    "params": [
+      8,
+      64,
+      4096,
+      ".05",
+      40,
+      "11/10",
+      4
+    ],
+    "mask_extension": ".shape",
+    "status": "complete"
+  },
+  {
+    "name": "n5-222-induced-logratio",
+    "graph": "n5-222-induced03-L6.graph",
+    "exe": "shape_logratio",
+    "params": [
+      8,
+      64,
+      4096,
+      ".05",
+      40,
+      "11/10",
+      4
+    ],
+    "mask_extension": ".shape",
+    "status": "complete"
+  },
+  {
+    "name": "n5-restricted-mixed-sparse16384",
+    "graph": "n5-restricted-mixed.graph",
+    "exe": "sparse",
+    "params": [
+      64,
+      16384,
+      ".05",
+      50,
+      4,
+      8,
+      15
+    ],
+    "mask_extension": ".sparse",
+    "status": "complete"
+  },
+  {
+    "name": "n5-222-induced03-menu-sparse8192",
+    "graph": "n5-222-induced03-menu.graph",
+    "exe": "sparse",
+    "params": [
+      64,
+      8192,
+      ".05",
+      50,
+      4,
+      8,
+      15
+    ],
+    "mask_extension": ".sparse",
+    "status": "interrupted"
+  }
+]
