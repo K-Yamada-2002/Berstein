@@ -942,3 +942,15 @@ rows of the first 65,000 rank1 records pass this long hybrid check.
   independently enumerate all 405,592 ordinary IDs. This removes a
   large finite-census bottleneck, not the remaining normal and
   recursive coverage work. [Proof and exact receipts](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/branch19-2026-12-30/README.md).
+
+### 2026-12-31 (Lean draft): monotone protection-bank extension
+
+The bank of joint whole-atom protection jobs can be enlarged without
+discarding accepted direct/hybrid cover trees, provided a separate exact
+inclusion test preserves all old duty memberships. Lean proves this
+transport, while **each new bank entry still requires its own jointly
+accepted recursive certificate**. Seven new roots passed the pinned
+recursive checker and five previously unresolved high-rank original
+trees passed the extended-bank flag-only check. The common certificate is
+not fully accepted. See the
+[31 December proof/replay index](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/branch19-2026-12-31/README.md).

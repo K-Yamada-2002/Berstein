@@ -1,0 +1,4 @@
+'Berstein.HazelBankMonotone19.bank_extends_check_sound' depends on axioms: [propext, Quot.sound]
+'Berstein.HazelBankMonotone19.long_hybrid_tree_bank_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelBankMonotone19.normal_first_bank_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelBankMonotone19.normal_ordinary_bank_mono' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,37 @@
+{
+  "source_base": "ef718207e492a41ff87c3f5e9ae2cd4ea9304624",
+  "main_observed": "9e90aac272dc7edb2042875b62eaced861c62c2d",
+  "lean": "4.32.1 f054605aea4b840552cca2e725580bffd1e1b704",
+  "mathlib": "520045ab14e26149ee970e2e617ca04b09bde5d6",
+  "upstream": "3d149dc34f94e67fee0bd2a9a51642a9ba8fd537",
+  "old_bank_sha256": "61852ca520d7c38501b01805d5acff3a8e9e49653bf7d5a3a43621928377484d",
+  "flags_sha256": "ecae2636fa186bb0ce37c75db2fb705c95a858261b84d8d2fbc1177b00a22eea",
+  "first19_sha256": "c5487b38403513b348d29d895b3fb0f9b562eb00da8af3377e8cde69b55f000c",
+  "chart_sha256": "8ebf9c3df98756f5f58741be21344aa61a2c9217ef153b046f2f0f9d34a775fd",
+  "rows_sha256": "97828b0f11b1209d6d0a7ffa5136442d3b136cfb56a0014da17242367651b3f0",
+  "old_protect_native_sha256": "d9f1156f5c08fcd874ad6c93f493a3abe4653e91fb6da29c473aa5511b1a7",
+  "protect_emitter_sha256": "bc187b7dc4fff5e5e794eb3988d2a5e4720422a427177b125aead01cbda911c8",
+  "files": {
+    "bank-plus7.txt": "8345d8046d0d3bb8281c507a57ec27f45c5c72ddd533837e72509e78edb916e1",
+    "high-extra-jobs.txt": "55c4944a91bd31fabc9fc90e5d7f2fbcfba2aa605239b7df6ecd198dac6aef66",
+    "high-protect16.success.jobs": "631a005d769f648f13af4a7ea0832fd67cedac50e791e4d23a062b409d8e2481",
+    "high-protect16.trace": "9dd20b840d77f03ce4b59f813b37ecb106e3438c6e19e15c78cd92f99bc540ea",
+    "high-protect16.log": "9acd00b4513aa8b8457c18fdfc98eb8043d71834478a01ae65bd5f21fbcb0048",
+    "high-protect16.lean.log": "8e61ee2e7da19008d3ca5e62537d9a8cd21cc882af286231e7c4c177977971f5",
+    "bank-plus7.inclusion.log": "8459973faadfce4d2ee603593b3afad897d88bb3983e2cb626a84a0b8385bbc4",
+    "rank13.orig-unresolved.trace": "3e7abfb2c18c77c2b1d320d9754bfa8af541d7870413e12a607c7345028e2048",
+    "rank14.orig-unresolved.trace": "7874a2201e075b2d6d23a3bb0ca4025b6394cddf82784e1cf4478739b865dd83",
+    "rank13.orig-unresolved.plus7.safe.ids": "389be395028ffc5321e2a53d7dd15a5fa0babc7c4596a11ea1b1f0e3c453ef47",
+    "rank14.orig-unresolved.plus7.safe.ids": "5a96847c7a1eff274a5c0f6997a5f6a75935d91d4235753dabf99e328d9a4a80",
+    "rank13.orig-unresolved.plus7.lean.log": "cdb6c9cdd104c3dae54a81337ebebd81781471e4bfabcbaf2439b9f2146fedf1",
+    "rank14.orig-unresolved.plus7.lean.log": "aa4cc01b137ecd82bb048878603eeb121f3a9a31199c5f2c64cfc1cde2c7e59a"
+  },
+  "source_sha256": {
+    "HazelBankExtensionReplay19.lean": "f7d4c7cb590ee280622046319ddf0e5d03d56d64bf231bf361334c2a4f28e80d",
+    "HazelExtendedBankIO19.lean": "ed501a4f8c7e441bba2bb4af967bee6ccec0a505041704c25fd2b466f57bdc17",
+    "HazelHybridFlagOnlyExtended19.lean": "78c5746b1aa149b2444fd1951e44cfc6ef720aeed1021b30b03120b56c3628c0",
+    "HazelProtectLongReplayExtended19.lean": "0bdf1efae87444b0abe4decc0f1abc694f1b3b5c23ef7419acc9733b96516d42",
+    "HazelBankMonotone19.lean": "cdb731d74992b033aafc5d4475d138766b5a6dc0c5360866f43b28c5ab05acf6"
+  },
+  "scope": "seven whole-atom additional roots, native recursive checks and exact old-bank inclusion; five previously unresolved high row witnesses accepted via same-tree hybrid-band replay, no full interval claim"
+}

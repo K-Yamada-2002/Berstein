@@ -116,3 +116,13 @@ a single in-memory tree lookup, and a sparse residual census with a
 proved dense-array/sparse-lookup binding. The exact residual
 complement was already accepted; the new exact prepared flag census also passed all 2,134,049
 records in a full Lean interpreter replay. The full Branch-19 interval is not yet accepted.
+
+### Branch-19 monotone protection-bank refinement (31 December, draft)
+
+[New proof and receipt index](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/branch19-2026-12-31/README.md):
+`HazelBankMonotone19.long_hybrid_tree_bank_mono` transports an accepted
+normal tree to a bank preserving all its old memberships. New bank
+roots still require jointly accepted recursive certificates. Seven new
+whole-atom roots were accepted by the pinned Lean protection checker;
+five remaining high-rank original traces now pass the expanded-bank
+flag-only check. No new whole interval acceptance is claimed.
