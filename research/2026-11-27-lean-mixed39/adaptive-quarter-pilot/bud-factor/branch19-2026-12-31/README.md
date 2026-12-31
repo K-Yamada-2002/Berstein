@@ -272,3 +272,31 @@ ongoing. The first 684 targeted rank-5 long-hybrid repairs passed
 (20,684 boxes, 113,774 donors). The current partial exact aggregate
 is [here](receipts/rank5/aggregate-rank05-31.json). No new Lean
 interval endpoint is claimed.
+
+### High-rank completion and the last ordinary obstruction
+
+The remaining rank-13 row 272309 also passed the exact full-target
+refined-ratio native checker after a local graft (111 boxes, 288
+donors). In total **all 87,815 exact rows of ranks 10–19** now have
+accepted selected witnesses under the full-or-live normal predicate,
+including 13 vacuous live-empty rows. See the [last actual replay](receipts/live/graft-rank13-S512-F64.lean.log).
+The ordinary target remains **405,591 / 405,592** safe under this
+predicate. Row 1095431 has a tiny local residual after conservative
+safe-donor search, even at shape mesh 1,048,576 and ratio factor
+16,384, and after exact GMP rational coordinate projection. The last
+remaining untrusted fixed-point interval has width 494/(208·2^40).
+These are failed sufficient searches, not an exclusion from either
+spectrum, and no success is attributed to them.
+
+Rank 5's first 500,000 geometry rows are also covered by complete
+native BATCH receipts. A further 604 long-hybrid repairs were accepted
+(17,410 boxes, 102,672 donors), making 1,288 accepted repairs total
+at the 500,000-row checkpoint. The partial safe count at that
+checkpoint was 499,865. See [aggregate](receipts/rank5/aggregate-rank05-31.json).
+
+The next 135 rank-5 replacements also passed the native checker
+(4,025 boxes, 20,425 donors), so the first 500,000 rows now have
+complete full-target geometry and selected safe witnesses. The
+newer exact aggregate includes further disjoint ranges. The last
+ordinary row's tiny residual is not a mathematical exclusion, and
+none of these local milestones updates the Lean spectral endpoint.
