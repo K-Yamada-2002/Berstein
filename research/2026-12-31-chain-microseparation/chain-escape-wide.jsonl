@@ -1,0 +1,6 @@
+{"r": 0, "found": false, "closed": true, "count": 291, "guard": 0, "disjoint": 146, "unresolved": 0, "seconds": 0.03}
+{"r": 1, "found": false, "closed": true, "count": 294, "guard": 0, "disjoint": 149, "unresolved": 0, "seconds": 0.001}
+{"r": 2, "found": false, "closed": true, "count": 301, "guard": 0, "disjoint": 155, "unresolved": 0, "seconds": 0.0017}
+{"r": 3, "found": false, "closed": true, "count": 352, "guard": 2, "disjoint": 187, "unresolved": 0, "seconds": 0.018}
+{"r": 4, "found": false, "closed": true, "count": 402, "guard": 6, "disjoint": 219, "unresolved": 0, "seconds": 0.0236}
+{"r": 5, "found": true, "left": "2213211211122221112112211222112", "right": "1221321121111111212222222122211", "center": [6030217984655417404536748735043035254835436827535, 6030217984655417404536748735043035254835436827537], "scale": 1461501637330902918203684832716283019655932542976, "count": 319, "seconds": 0.0414}

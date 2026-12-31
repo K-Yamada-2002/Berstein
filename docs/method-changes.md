@@ -2218,3 +2218,26 @@ version remains separate until it is independently replayed.
   ordinary residual equals the owner list (4,285 records, zero extra
   and zero missing); the lower resolution is credited only for positive
   results, never as evidence of a gap.
+
+## 2026-12-31: local finite-defect separation and correlated rational holes
+
+- **Do not identify a chain-specific minimum separation with a classical gap.**
+  In the 3132-chain microseparation near 4.126042578828871934, use exact
+  independent CF-matrix enclosures for all finite ternary defects of radius
+  at most 4/5, with unrestricted binary exteriors. The radius-4 model misses
+  the entire small window. Radius 5 has an exact maximal open gap of width
+  about 9.62535e-21; radius 6 already supplies 60 verified points strictly
+  inside that gap. In the wider microseparation all 1,024 equal open bins
+  have explicit all-2-padded common L/M witnesses; any actual gap wholly
+  there has width <3.1640625e-22. This is a restricted-model obstruction
+  and explicit point result, not an interval or global spectrum gap.
+  [Proof and replays](../research/2026-12-31-chain-microseparation/README.md).
+- **Correlate barrier radius with reverse ratio.** In the rational-hole
+  weak-peak inequality use the chart-specific D(theta), rather than
+  maximizing D and theta independently. Two exact implementations
+  reconstruct the owner's forced initial digit 3 on [4.1,4.32], including
+  the lower range formerly not independently reviewed. Near the frontier
+  [4.25,4.312], the 32 branch has only 11 possible finite terminations
+  through length 10; longer extensions begin one of four certified
+  prefixes. This restricts hypothetical exclusion certificates, not M
+  itself. [Exact chart proof and independent replay](../research/2026-12-31-rational-hole-refinement/README.md).
