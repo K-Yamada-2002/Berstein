@@ -6,7 +6,7 @@ for j in range(last+1):
  p=Path(f'global{j}-audit.json');d=json.loads(p.read_text());assert d['stage']==j
  fs.update([p.name,f'global-active{j}.txt',f'global-active{j+1}.txt',f'global{j}-slices.json'])
  for r in d['slices']:
-  for ext in ['raw','log','status','time','driver']:fs.add(r['run']+'.'+ext)
+  for ext in (['raw','log','json'] if 'original_range' in r else ['raw','log','status','time','driver']):fs.add(r['run']+'.'+ext)
 for p in sorted(fs):assert Path(p).is_file(),p
 (out/'global-members.sha256').write_text(''.join(sha256(Path(p).read_bytes()).hexdigest()+'  '+p+'\n'for p in sorted(fs)));archive=out/'global-receipts.tar.zst';subprocess.run(['tar','--zstd','-cf',str(archive),*sorted(fs)],check=True);raw=archive.read_bytes();parts=[]
 for p in out.glob('global-receipts.tar.zst.part-*'):p.unlink()
