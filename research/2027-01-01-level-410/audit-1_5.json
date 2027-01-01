@@ -1,0 +1,20 @@
+{
+  "raw_H": [
+    -9,
+    -7,
+    -4,
+    8
+  ],
+  "loops": 66,
+  "min_left_loop_length": 5,
+  "max_left_loop_length": 27,
+  "min_right_loop_length": 5,
+  "max_right_loop_length": 25,
+  "seam_interface_pairs": 14,
+  "padding_interfaces": 2,
+  "guard": "139957/34155",
+  "exact_min_gap": "457076/9174119666124321",
+  "weights_sum": 100025070,
+  "weight_denominator": 100000000,
+  "strict_dimension_lower": "1/5"
+}

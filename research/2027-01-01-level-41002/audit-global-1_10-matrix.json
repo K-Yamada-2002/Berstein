@@ -1,0 +1,15 @@
+{
+  "raw_H": [
+    -499,
+    -4795,
+    5207,
+    -65
+  ],
+  "loops": 322,
+  "max_common_prefix_between_left_words": 54,
+  "left_gap_lower": "215/437467259591186553543151486997966975852690226293881008150407800684544",
+  "guard": "139957/34155",
+  "weights_sum": 100002891,
+  "weight_denominator": 100000000,
+  "strict_dimension_lower": "1/10"
+}

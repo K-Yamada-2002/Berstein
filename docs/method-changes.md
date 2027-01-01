@@ -2393,3 +2393,24 @@ version remains separate until it is independently replayed.
   estimate of the actual dimension or interval inclusion.
   [Shortcuts](../research/2027-01-01-rational-stem-shortcuts/README.md) ·
   [finite return family](../research/2027-01-01-rich-rational-returns/README.md).
+- **Preserve short entrances for all reachable return states, and reuse
+  identical residual/suffix pairs.** A global BFS entrance for each
+  branching state rather than a single common stem produces at
+  t=4.1002 a 5/6-digit-stem IFS of 322 pairs with dim_H K>1/10
+  and exact diam(K−K)≥3.75190e−5. At 4.1 short five-digit stems
+  give a separate 66-loop K (dim_H>1/5, not an improved bound on the
+  full marked fiber) with diam(K−K)≥6.24568e−4. In a uniform
+  11-level rational grid all literal fibers have dimension>1/25.
+  Equal primitive residual matrices and ordinary suffix states (up
+  to common sign and transpose) transfer a whole normalized return
+  language; 10,723 swapped pairs work at both 4.1014 and 4.1018.
+  Stem-specific noncentral guards are still checked anew. Exact
+  cross-level guard rectangles certify 89 of 121 mixed products;
+  explicit periodic witnesses bound any actual gap inside
+  [4.1,4.102] by 0.000148029712. The largest missing interval of
+  this *restricted* finite-family first-return outer model is
+  (4.100400001,4.100548029), not a classical gap. None of these
+  diameter or witness-mesh statements is an interval inclusion.
+  [Short entrance at 4.1002](../research/2027-01-01-level-41002/README.md) ·
+  [exact 4.1](../research/2027-01-01-level-410/README.md) ·
+  [grid, residual transfer and mixed-arm geometry](../research/2027-01-01-grid-residual/README.md).
