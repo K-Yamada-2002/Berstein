@@ -1,0 +1,7 @@
+audited pruning 5 elapsed 201.26232766500016
+audited pruning 10 elapsed 213.1600992269996
+audited pruning 15 elapsed 214.3100558469996
+audited pruning 20 elapsed 413.7354382989997
+audited pruning 25 elapsed 599.4614715050002
+audited pruning 30 elapsed 753.654766867
+{'depth': 10, 'checked': 32, 'fully_empty': 2, 'removed_extreme_singletons': 36, 'inverse_matrix_and_width_corner_exact': True, 'seconds': 757.084667311}

@@ -385,3 +385,44 @@ records checks 2,959 donor spans in 241 rows, from 11 parent
 records, against the final history-rescued baseline: every span
 is contained in that candidate, zero violations. Such records
 remain conditional until a global closed subset is proved.
+
+## 11. Final independently rechecked extension of the checkpoint
+
+The final bounded slow-coupled recheck explicitly recorded accepted
+identities: 81/220 rows tested, 87/234 uniquely prospective atoms
+accepted, zero failures. The 147 unprocessed prospective atoms
+receive no credit. All 87 are disjoint from the two previous rescue
+passes and were formerly deleted in the baseline. The exact merger
+and full partition audit now give **1,058 total rescues, 157,949
+deletions, 2,041,789 retained demanded atoms, and 426,478,327 total
+candidate atoms**. The 21 exact guarded root bands and the conditional
+union are byte-identical to the baseline. No spectral interval claim.
+
+The independently audited depth-10 extreme-support experiment
+finished all 32 selected leaves: two fully empty, 36 extreme
+singletons removed. It uses backward finite-history checks, direct
+matrix arithmetic and width-corner tests; all three agree on the
+credited removals. This is a local diagnostic, not global closure.
+The audit receipt is in `pruned-extremes10-audit.json`.
+
+The final raw overlay has compressed SHA256
+`a4c0fcb4343ba4539b71e5fe68ca8a88ea7c43ffcdd0aad5f1df829d4d4610f1`.
+From the baseline checkpoint and old `or12/next.rows`, unpack
+the overlay, check its manifest, and regenerate the full final mask:
+
+```sh
+zstd -dc berstein-b7-2027-01-01-wave13-unique-overlay.tar.zst | tar -xf -
+sha256sum -c wave13-unique-overlay.MANIFEST.sha256
+mkdir -p or13/final-raw
+./combine_rescue 2534950 or13/targets or13/final-history/trim.rows or13/final-history or13/rescue/unique-checked.targets or13/rescue/verified-unique.trim or13/rescue or13/final-raw/trim.rows or13/final-raw/dep.0
+touch or13/final-raw/unfinished
+./audit_partial or12/next.rows or13/targets or13/final-raw
+./apply-trim-fast or12/next.rows or13/final-raw/trim.rows or13/next.rows
+sha256sum -c or13/final.sha256
+```
+
+The final mask SHA256 is
+`22eeee335e8bf31f0ba32de94ab87b3ea0234606e2f9de9041b92067965240eb`.
+The raw dependency bank is
+`036f0334be8f4734e0694758f33754d7f08c27b556cdf3acc70caf2a02701802`.
+Both are exploratory candidate state.
