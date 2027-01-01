@@ -1,0 +1,9 @@
+101 strict lower separation 0.0008639471978287228 strict upper separation 0.001456913380804248
+102 strict lower separation 0.0008619507788554737 strict upper separation 0.001458909799777497
+71 strict lower separation 0.0008519686839892283 strict upper separation 0.0014688918946437425
+72 strict lower separation 0.0008499722650159792 strict upper separation 0.0014708883136169916
+75 strict lower separation 0.0008559615219357264 strict upper separation 0.0014648990566972443
+76 strict lower separation 0.0008539651029624773 strict upper separation 0.0014668954756704934
+97 strict lower separation 0.0008599543598822246 strict upper separation 0.0014609062187507461
+98 strict lower separation 0.0008579579409089755 strict upper separation 0.0014629026377239952
+8 exact whole leaves excluded using integer denominator gap; no spectral-gap claim

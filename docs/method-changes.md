@@ -2325,3 +2325,22 @@ version remains separate until it is independently replayed.
   independently checked. These are partial local proofs, not a global
   interval gain; stage7 complete 533->531, no stage8.
   [Contextual audit and generic overlap lemma](../research/2026-12-31-two-core-continuation/jan1-context/README.md).
+
+### 1 January evening H2: physical histories, moving targets and pointwise feasibility
+
+Exact disconnected reverse-history support retains every finite rooted
+seed at every truncation depth; integer width-ratio arithmetic then
+excludes impossible singleton denominator pairs. The exceptional local
+proof has 10 of 67 prior residual parameter leaves eliminated (eight
+impossible physical pairs and two old-receiver-hand incompatibilities),
+with the sum of conditional residual widths reduced by 51.13% after
+independently checked moving target/band and multi-rewind local proofs.
+This sum is not a spectral width. Across 488 logged first-failure boxes,
+449 have explicit finite physical parameter witnesses and 436/449
+admit independently verified safe direct pointwise donors under the
+fixed rank table. A broader uniform replay improves only partial
+coverage, with no fully closed first box. Thus pointwise feasibility
+does not resolve the uniform cover. Readable methods and exact
+split receipt archive: `research/2026-12-31-two-core-continuation/jan1-night/README.md`.
+531 frozen flags and the established interval remain unchanged;
+this remains a draft, not a new spectral result.

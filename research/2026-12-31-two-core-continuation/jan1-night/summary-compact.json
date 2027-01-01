@@ -1,0 +1,125 @@
+{
+  "certified_interval": [
+    "4.311350055452570359",
+    "4.52"
+  ],
+  "candidate_ceiling": "(16867 - 107 sqrt(10))/3834",
+  "frozen_stage8_flags": 531,
+  "frozen_stage8_sha256": "532844550653ab9af16e855ebbb378d717982f96550d2dfcf2c82684a2a6783e",
+  "exceptional_leaves_before": 67,
+  "exceptional_discharged": 10,
+  "exceptional_leaves_remaining": 57,
+  "impossible_physical_leaves": [
+    72,
+    71,
+    76,
+    75,
+    98,
+    97,
+    102,
+    101
+  ],
+  "impossible_old_receiver_leaves": [
+    43,
+    161
+  ],
+  "normalized_conditional_width_before": 2.5090360174030996e-05,
+  "normalized_conditional_width_after": 1.226076877380709e-05,
+  "normalized_conditional_width_reduction": 0.5113354814851474,
+  "broad_moving_depth26": {
+    "receipts": 67,
+    "bands": 446,
+    "uniform_overlaps": 365,
+    "moving_target_edges": 67,
+    "raw_rank_rows": 12
+  },
+  "pruned_moving_depth24": {
+    "receipts": 57,
+    "bands": 386,
+    "uniform_overlaps": 278,
+    "moving_target_edges": 56,
+    "raw_rank_rows": 9
+  },
+  "ratio_split": {
+    "receipts": 16,
+    "bands": 129,
+    "uniform_overlaps": 67,
+    "moving_target_edges": 0,
+    "raw_rank_rows": 11
+  },
+  "grouped_support": {
+    "receipts": 16,
+    "bands": 208,
+    "uniform_overlaps": 128,
+    "moving_target_edges": 0,
+    "raw_rank_rows": 14
+  },
+  "support_depth14": {
+    "depth": 14,
+    "unique_boxes": 9,
+    "verified_components": 12244
+  },
+  "singleton_pruning_depth14": {
+    "depth": 14,
+    "verified_leaves": 67,
+    "removed": 2822,
+    "checked_candidates": 72
+  },
+  "stage7_context_support": {
+    "depth": 10,
+    "verified_shapes": 61,
+    "verified_components": 4158,
+    "verified_flag_box_context_bindings": 488
+  },
+  "stage7_initial_witness_census": {
+    "verified": 93,
+    "count": 100
+  },
+  "stage7_initial_pointwise": {
+    "tested": 30,
+    "verified_donors": 30,
+    "rank_rows": 12
+  },
+  "stage7_initial_uniform": {
+    "rank_rows": 6,
+    "audits": [
+      {
+        "boxes": 44,
+        "verified_bands": 144,
+        "full_first_boxes": 0,
+        "fully_covered_indices": []
+      }
+    ],
+    "scope": "conditional first-failure box only",
+    "partial_positive_boxes": 42,
+    "conditional_width_before": 0.0005566169962251549,
+    "conditional_width_after": 0.0004583474792502092,
+    "conditional_width_reduction": 0.17654781949057674
+  },
+  "stage7_full_witness_census": {
+    "verified": 449,
+    "count": 488
+  },
+  "stage7_full_pointwise": {
+    "tested": 449,
+    "verified_donors": 436,
+    "rank_rows": 114
+  },
+  "stage7_full_uniform": {
+    "rank_rows": 66,
+    "audits": [
+      {
+        "boxes": 469,
+        "verified_bands": 1081,
+        "full_first_boxes": 0,
+        "fully_covered_indices": []
+      }
+    ],
+    "scope": "conditional first-failure box only",
+    "partial_positive_boxes": 229,
+    "conditional_width_before": 0.0049228508789532005,
+    "conditional_width_after": 0.004504718692952595,
+    "conditional_width_reduction": 0.08493700018179659
+  },
+  "scope": "local conditional proof fragments and finite physical diagnostics; no global flag discharged, no certified interval expansion or spectral gap"
+}
