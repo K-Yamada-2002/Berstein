@@ -2428,3 +2428,19 @@ version remains separate until it is independently replayed.
   or close the candidate, but distinguishes an overly broad uniform
   chart obstruction from an actual entry failure.
   [Exact local controls](../research/2026-12-31-context-hull-transport/jan1/README.md).
+
+- **Restrict source shapes by a forward closed rooted-history invariant;
+  certify adaptive local covers on conditional shape quadrants.**
+  The exact finite shape-grid fixed point includes every original
+  literal entrance, with all positive and zero-menu transitions.
+  Coarse proof cells project the fine invariant. Exact local finite
+  continuant history tests remove impossible integer-denominator
+  boxes. An independently replayed two-step experiment composes a
+  parent's dependency with quadrant-specific child witnesses, requiring
+  every intersecting child quadrant; six child and eleven parent
+  proofs replay against a thin frozen dependency mask. This also
+  supplies conservative ordinary dependency alternatives. Actual
+  entrances replay without requiring their entire abstract table row;
+  the downstream demand closure does *not* materially shrink.
+  [B7 night experiments](../research/2026-12-31-context-hull-transport/jan1-night/README.md).
+  Exploratory only, not a closed table or interval theorem.
