@@ -1,0 +1,16 @@
+{
+  "levels": 11,
+  "safe_pairs": 89,
+  "all_pairs_checked": 121,
+  "all_grid_return_identities_replayed": true,
+  "outer_gaps": 303,
+  "largest_outer_gap": [
+    "4100400001/1000000000",
+    "4100548029/1000000000"
+  ],
+  "all_pair_outer_gaps": 303,
+  "witness_enclosures": 5183,
+  "distinct_witness_lower": 4808,
+  "max_actual_witness_chain_step": "37007427839738502511/250000000000000000000000",
+  "physical_diameter_bounds_checked": true
+}

@@ -203,3 +203,28 @@ fractional-linear maps, and a nonsplit prime gives a denominator
 valuation obstruction. Explicit exact examples through $P=12$;
 at $t=4.1001$ both periods cannot be at most 4.
 [Analytical proof and independent finite checks](../../research/2027-01-01-eventual-period-obstruction/README.md).
+
+## Short entrances, finite rational grid, and exact residual transfer
+
+At 4.1002 a literal paired-return family from stems of lengths 5 and 6
+gives a compact Cantor set K with Hausdorff dimension >1/10,
+t+K−K ⊂ S and diam(K−K) ≥ 3.75190×10⁻⁵
+(up to the displayed inward rounding). At exact 4.1 a separate
+66-loop, five-digit-stem construction gives dim_H K >1/5 and
+diam(K−K) ≥ 6.24568×10⁻⁴, not a better dimension bound for the full
+marked fiber than the earlier 0.244.
+[4.1002](../../research/2027-01-01-level-41002/README.md) ·
+[4.1](../../research/2027-01-01-level-410/README.md).
+
+The same five-ban guarded language yields exact fibers with
+dim_H K_k >1/25 at all eleven t_k=4.1+k/5000, 0≤k≤10.
+If two primitive bilinear tail residuals and ordinary suffix-state
+pairs agree up to sign and simultaneous arm swap, a whole matched
+return family transfers, preserving Hausdorff dimension after the
+bi-Lipschitz stem maps. The 4.1014/4.1018 pair reuses 10,723 literal
+return pairs after transposing. Stem-specific guards must still be
+verified. For 89 certified ordered cross rectangles,
+t_j+K_i−K_j ⊂ S. Exact mixed-arm witnesses give a maximal
+chain step below 0.000148029712 in [4.1,4.102]; a gap of the
+restricted finite-family model does not establish a gap of M or L.
+[Proof, certificates and exact replays](../../research/2027-01-01-grid-residual/README.md).

@@ -1,0 +1,25 @@
+roots 2
+processed 0 discovered 4
+processed 100000 discovered 123768
+processed 200000 discovered 247030
+processed 300000 discovered 370195
+processed 400000 discovered 493499
+processed 500000 discovered 618027
+processed 600000 discovered 740884
+processed 700000 discovered 864370
+processed 800000 discovered 989837
+processed 900000 discovered 1111473
+processed 1000000 discovered 1232953
+processed 1100000 discovered 1358417
+processed 1200000 discovered 1483816
+processed 1300000 discovered 1606283
+processed 1400000 discovered 1727400
+processed 1500000 discovered 1848458
+processed 1600000 discovered 1973030
+processed 1700000 discovered 2098048
+LIMIT (partial graph; no completeness claim)
+complete graph 2200001
+best-dfs.json prefix 4 4 cycle 26 26
+best-dfs.json prefix 12 12 cycle 20 20
+best-dfs.json prefix 10 11 cycle 7 7
+dump 311 base prefix 2 3
