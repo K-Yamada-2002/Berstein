@@ -2374,3 +2374,18 @@ version remains separate until it is independently replayed.
   a reproducible next rescue priority: exact sample 17 vs 37 recoverable
   atoms at depths 8 vs 10, both independently replayed. B8 wave 7 is a
   separately audited partial partition, never an advanced complete stage.
+- **Alternative recorded local covers, not just the latest record.**
+  For each parent atom, retain one complete recorded proof option only
+  if every dependency span of that option survives. Previously
+  recorded alternatives may be chosen independently by parent atom;
+  do not combine fragments of incomplete proofs. Under a monotonically
+  decreasing candidate mask, discard only options that can never
+  revive, preserving every capture for each still-viable parent atom.
+  An independent full fixed-point audit of all recorded alternatives
+  after B7 wave 9 still empties, so new local proofs are indispensable.
+  Root-demand repair now avoids following incomplete invalid choices;
+  using the raw new receipt plus old alternatives instead of merging
+  huge duplicate caches produces byte-identical wanted and repair
+  sets in a full wave-10 control. This reduces recomputation, not
+  mathematical proof obligations.
+  [Exploratory method, independent controls and continuation](../research/2026-12-31-context-hull-transport/jan1/README.md).

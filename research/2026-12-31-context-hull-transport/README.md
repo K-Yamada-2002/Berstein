@@ -344,3 +344,12 @@ The resumable raw checkpoint is `B7-wave9-raw-receipt.tar.zst`,
 SHA256 `f0c64fa8951079450d2977bbf9715b3844bd2a066ff809b4910fd3281eef921d`;
 its member manifest, root hashes and audit are included here.
 No closed cover, new spectral interval, or true gap is asserted.
+
+## 1 January continuation
+
+[Exact alternative-choice demand, monotone cache compaction, and
+wave-10 continuation](jan1/README.md) records the next bounded run.
+The previous wave-9 partial receipt has been fully reassembled and
+independently audited. The conditional root interval remains the same;
+the full geometric closure and the spectral interval claim remain
+unproved.
