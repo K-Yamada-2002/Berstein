@@ -244,3 +244,16 @@ just the two known rational heights) has step about 0.000124597791.
 The largest remaining hole of the restricted outer model is
 (4.101501104,4.101599482); it is not a genuine spectral gap.
 [Exact fiber and mesh proofs, controls, reproducible archive](../../research/2027-01-01-restricted-hole-extension/README.md).
+
+### Full marked fiber at 4.2 (1 January 2027)
+
+[Exact proof, independent pressure policies and replay](../../research/2027-01-01-fiber-420/README.md):
+for the full classical exact marked fiber \(D_{4.2}\) and its strict
+subfiber \(D^*_{4.2}\), 
+\(0.441<\dim_H D^*_{4.2}\le\dim_H D_{4.2}\le
+\overline{\dim}_B D_{4.2}<0.442\).
+The set of heights obtained by arbitrary recombination of arms of
+exact marked 4.2 witnesses has upper box dimension below 0.884 and
+cannot contain a nondegenerate interval, even without checking the
+recombined noncentral heights. This does not exclude other interval
+constructions or assert a spectral gap.

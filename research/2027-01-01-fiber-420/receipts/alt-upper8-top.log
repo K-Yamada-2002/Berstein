@@ -1,0 +1,8 @@
+reached 9232
+live 8260 forms 66
+alt history 8820 CacheInfo(hits=9014, misses=2759, maxsize=None, currsize=2759)
+block iterate 0 sec 0.01
+{'power': '9/20', 'history': 6, 'upper': True, 'vertices': 8820, 'steps': 42, 'min_gap': '7861431936924933617909', 'min_entry': '3164987035407827', 'max_entry': '2220027258178028542'}
+alt history 8820 CacheInfo(hits=18028, misses=5518, maxsize=None, currsize=5518)
+block iterate 0 sec 0.01
+{'power': '56/125', 'history': 6, 'upper': True, 'vertices': 8820, 'steps': 43, 'min_gap': '18059253919728226492995', 'min_entry': '3197696364324535', 'max_entry': '2283245931014934802'}
