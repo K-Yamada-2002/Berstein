@@ -1,0 +1,44 @@
+{
+  "rank": 5,
+  "source_total": 766884,
+  "geometry": 766884,
+  "selected_safe": 766884,
+  "full_safe": 766883,
+  "live_safe": 1,
+  "remaining": [],
+  "previous_aggregate_sha256": "01d59523e0af74eee4e1a6fca7167c22e4630e72be2176c1a2d0661460ce58c2",
+  "source_sha256": "e13cde8829d1e05f9f5cd10e3a76a228dfd67cf8b53c2b40e8b3f7f64864abc2",
+  "bank_roots": 4499,
+  "last_full_row": 1118416,
+  "last_row_boxes": 57,
+  "last_row_donors": 332,
+  "bank_extension": {
+    "old_roots": 4498,
+    "new_roots": 4499,
+    "new_protection_root": [
+      730641,
+      205
+    ],
+    "new_protection_trees": 3097,
+    "oldbank_unprotected_fires": 29,
+    "newbank_unprotected_fires": 0
+  },
+  "sha256s": {
+    "rank05-jan1-aggregate.json": "01d59523e0af74eee4e1a6fca7167c22e4630e72be2176c1a2d0661460ce58c2",
+    "rank05-last.ids": "80195bc8882e59cf95b4a96f1ac1a8e6f3c28de5b60361f1bcb6ec2e0632a256",
+    "rank05-last-plus12.trace": "c172373a517c69d30ff59d7be8dccfde3b9f1258b246cac9316a3a4aa5cb0b8c",
+    "rank05-last-plus12.lean.log": "77cce9173134fd88290e6ce5943af336bc6700ce47da6ad76b298c5e3b235c52",
+    "rank05-last-plus12.lean.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "rank05-last-plus12.emitter.log": "ac080d740312116f530429d1865c16c5a10c708d7a7a1517d9afcc2a13c314c6",
+    "bank-plus12.txt": "d793e38dbf00e249deba815aacd3dd5846b1b37a51cfc4633cf6bedd21349615",
+    "bank-plus12.headers": "a0cc17c6d38008119ef674add66722fc59e403161c82c1fc59a068dd74911b51",
+    "bank-plus12.inclusion.log": "0a75e0f7752456bd40c6a9cc1d596fd2736f15b471a755f5c035beba722c35c5",
+    "bank-plus12.root.log": "77959152ba2ad239518d752f398e94b6b7a38804ce243687c1ba72caa5645e97",
+    "bank-plus12.rank-check.json": "478a68c221d1a34035908fba7f1892b63d03db7587af275ff418ce063b214ecf",
+    "rank05-last-protect2.trace": "914892703e3b4a6e549af745b005ee32a33f9394510a3abbf08abe025119928b",
+    "rank05-last-protect2.lean.log": "842afb5ea25fe97d501134bb9efcd0455487f2c3aaa8cad267dc9e8b6b9aad0b",
+    "rank05-last-plus12.oldbank.json": "6ad032d732f29a81d8f21009c47a5f6e5a1006160c04f769cf008f7d68fc6a7a",
+    "rank05-last-plus12.newbank.json": "f851634f4b4323889c74ab47a06c8c7020210c12132f13224f33a651646f8fe1",
+    "rank05-last-plus12.oldbank.extra-jobs": "6ccff31bf515dfefdfccb50e661cb2f62b074cb1d55a38cc10bb89e8cf1b41c3"
+  }
+}

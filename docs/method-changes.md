@@ -1022,3 +1022,10 @@ trimmed local proof formats can be mixed through this interface.
 An actual state-aware local replay passed; full hard ordinary and
 rank-5 rows remain open. Rank 4 has 100,000 selected-safe and geometric
 rows checked. The Lean endpoint is unchanged.
+
+A targeted whole-atom protection proof was completed for
+(730641,205); with bank monotonicity and exact job/rank binding,
+it closed the last rank-5 full target. All 766,884 selected-safe
+rank-5 rows now pass. The last ordinary obstruction is strengthened by
+four kernel-checked finite shape witnesses (both seeds in each shape
+interval): single-arm reachability cannot alone discard that box.

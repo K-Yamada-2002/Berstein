@@ -180,3 +180,10 @@ trimmed certificates all imply one policy, which
 existing full path and height checks. See the linked progress index.
 The first 100,000 rank-4 rows passed both local geometry and selected
 safety. The full conditional theorem is not yet instantiated.
+
+Further 1 January: all **766,884 rank-5 rows** now passed geometry and
+selected safety (one live target); a new joint protection root allowed
+the final full-target row. Rank-4 prefix 130,000 likewise passed.
+The last ordinary leaf has explicit Lean-checked finite state/shape
+witnesses from both root seeds for each arm independently; further
+single-arm exclusion alone cannot eliminate that leaf as a whole.

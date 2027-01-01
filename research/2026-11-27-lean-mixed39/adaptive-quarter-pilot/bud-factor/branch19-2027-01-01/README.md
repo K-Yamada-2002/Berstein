@@ -237,3 +237,58 @@ lean --run source/HazelStateLocalReplay19.lean rows chart flags bank-plus11.txt 
   receipts/stateful/ordinary-state-hole.trace receipts/stateful/ordinary-state-hole.req \
   268435456 1048576 local
 ```
+
+The state-trim replayer also subsequently passed one actual closed local
+box of ordinary row 1095431, with a single donor; see
+[the local receipt](receipts/stateful/trim-local-replay.log) and
+[replayer](source/HazelTrimLocalReplay19.lean). It uses the same exact
+data and arguments as the state-aware replay, replacing its request and
+trace by `ordinary-trim-witness.req/.trace`. This is still not the
+whole ordinary row.
+
+The latest failed ordinary leaf also has a more precise obstruction
+diagnosis: independent exact rational searches found finite rooted
+shape words in **each** of its two shape intervals, from **both** initial
+seeds, with a legal forward walk to the corresponding chart state.
+See [right-seed witnesses](receipts/stateful/ordinary-state-hole-finite-probe.json)
+and [left-seed witnesses](receipts/stateful/ordinary-state-hole-leftseed-probe.json).
+In particular no sound exclusion predicate using only an individual
+shape and its state can mark this entire leaf unreachable; the witnesses
+do not assert simultaneous realizability at the leaf's prescribed
+width ratio. The remaining task is a genuinely joint shape/ratio
+condition or another covering donation, not just a deeper independent
+single-arm envelope.
+
+All four explicit histories are now kernel proved, including the exact
+rational shape, membership in the failed closed shape interval, seed
+prefix and forward walk: [HazelOrdinaryHoleWitness19](source/HazelOrdinaryHoleWitness19.lean),
+[axiom log](receipts/stateful/ordinary-hole-witness.log). Thus the
+independent shape obstruction diagnosis is no longer just a search
+observation.
+
+## Rank 5 fully complete locally; rank 4 continues
+
+After the fourth new protection root entered the exact joined bank,
+a replacement full-target trace for the last rank-5 row **1118416**
+was generated and accepted by Lean. The exact replayer
+[HazelHybridLongReplay4499](source/HazelHybridLongReplay4499.lean)
+checks the actual original freshly earned bands, unchanged pure donor
+checker, exact geometry, flags and new joined bank. The only format
+changes to the earlier replayer are the bank count (4,499) and a
+128-part shape mesh. It checked 57 boxes and 332 donors. The independent
+flag audit found 29 unprotected fires with the old bank, all resolved
+by the single new whole-atom protection root at (730641,205).
+
+**All 766,884 rank-5 local rows now have geometry and selected safety
+witnesses (766,883 full-target and one live-target).** See
+[the complete aggregate](receipts/rank5/rank05-jan1-complete.json),
+[actual Lean receipt](receipts/rank5/rank05-last-plus12.lean.log), and
+[exact trace](receipts/rank5/rank05-last-plus12.trace).
+The earlier incomplete aggregate is retained as an audit trail. No new
+global interval credit is assigned: the ordinary row and other
+ranks/global receipt assembly remain.
+
+The checked rank-4 prefix also reached 130,000 rows, all selected safe.
+The added 30,000 rows have 105,546 geometry boxes and 1,124,218 donors;
+all additional 146 replacement rows passed the exact native checker.
+See [the extended aggregate](receipts/rank4/rank04-jan1-aggregate-extended.json).

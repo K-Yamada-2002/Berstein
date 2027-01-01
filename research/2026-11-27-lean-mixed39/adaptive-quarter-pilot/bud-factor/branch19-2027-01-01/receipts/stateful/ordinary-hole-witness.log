@@ -1,0 +1,4 @@
+'Berstein.HazelOrdinaryHoleWitness19.finite0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelOrdinaryHoleWitness19.finite1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelOrdinaryHoleWitness19.leftseed0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelOrdinaryHoleWitness19.leftseed1' depends on axioms: [propext, Classical.choice, Quot.sound]
