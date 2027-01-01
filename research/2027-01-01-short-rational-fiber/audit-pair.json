@@ -1,0 +1,40 @@
+{
+  "H": [
+    8848,
+    5856,
+    4841,
+    -8098
+  ],
+  "paired_returns_verified": 2,
+  "direct_legal_seams": 12,
+  "padding": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "guard_bound": "139957/34155",
+  "guard_margin_gt": "0.00239",
+  "central_rectangle_inside_support_range": true,
+  "first_digit_gap": "5/43",
+  "derivative_exponents": [
+    53,
+    53,
+    74,
+    74
+  ],
+  "dimension_mass_bound": {
+    "denominator": 1000,
+    "h": 63,
+    "z1": 555,
+    "z2": 446
+  },
+  "period_lengths": [
+    22,
+    22,
+    34,
+    34
+  ]
+}

@@ -1,0 +1,35 @@
+roots 2
+processed 0 discovered 4
+processed 100000 discovered 124504
+processed 200000 discovered 247382
+processed 300000 discovered 370814
+processed 400000 discovered 494831
+processed 500000 discovered 618415
+processed 600000 discovered 742326
+processed 700000 discovered 864345
+processed 800000 discovered 989630
+processed 900000 discovered 1113120
+processed 1000000 discovered 1235104
+processed 1100000 discovered 1358692
+processed 1200000 discovered 1484035
+LIMIT (partial graph; no completeness claim)
+partial graph vertices 1500002
+random 0 nodes 66623 prefix 21 16 cycle 25339 25245
+random tested 0 best 50584
+random 1 nodes 80745 prefix 19 16 cycle 21264 21248
+random 2 nodes 21649 prefix 7361 7291 cycle 2470 2452
+random 4 nodes 12890 prefix 4639 4593 cycle 1209 1207
+random 18 nodes 49107 prefix 21666 21502 cycle 704 704
+random 24 nodes 80323 prefix 36255 35961 cycle 217 229
+random 78 nodes 14811 prefix 6401 6382 cycle 227 215
+random tested 100 best 442
+random tested 200 best 442
+random 209 nodes 86188 prefix 39065 38856 cycle 75 69
+random tested 300 best 144
+random tested 400 best 144
+random tested 500 best 144
+random tested 600 best 144
+random 647 nodes 98939 prefix 44684 44442 cycle 22 22
+random tested 700 best 44
+random tested 800 best 44
+random tested 900 best 44

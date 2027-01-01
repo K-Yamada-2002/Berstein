@@ -1,0 +1,17 @@
+roots 2
+processed 0 discovered 4
+processed 100000 discovered 124504
+processed 200000 discovered 247382
+processed 300000 discovered 370814
+processed 400000 discovered 494831
+processed 500000 discovered 618415
+processed 600000 discovered 742326
+processed 700000 discovered 864345
+processed 800000 discovered 989630
+processed 900000 discovered 1113120
+processed 1000000 discovered 1235104
+processed 1100000 discovered 1358692
+processed 1200000 discovered 1484035
+LIMIT (partial graph; no completeness claim)
+complete graph 1500002
+branch roots 0

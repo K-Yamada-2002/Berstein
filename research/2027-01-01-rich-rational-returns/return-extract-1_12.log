@@ -1,0 +1,5 @@
+root 0 visited 85353 complete 15000 accepted 15000 total 21697065 remaining 56152
+root 892 visited 117103 complete 15000 accepted 8064 total 18533256 remaining 86397
+root 455 visited 173660 complete 15000 accepted 15000 total 28052591 remaining 143115
+root 557 visited 173973 complete 15000 accepted 15000 total 19375374 remaining 143415
+SUCCESS root 506 prefix [166, 157] loops 7413 complete 7413 visited 39334 weight 100001132 length max 88

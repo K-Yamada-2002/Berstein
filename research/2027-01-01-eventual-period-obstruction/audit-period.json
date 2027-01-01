@@ -1,0 +1,72 @@
+{
+  "period_budgets": [
+    {
+      "t": "196/45",
+      "P": 4,
+      "distinct_discriminants": 28,
+      "n": 45,
+      "non_split_max_valuations": [
+        1,
+        3
+      ]
+    },
+    {
+      "t": "313328/72675",
+      "P": 6,
+      "distinct_discriminants": 142,
+      "n": 72675,
+      "non_split_max_valuations": [
+        3,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "t": "1648523957/382368384",
+      "P": 8,
+      "distinct_discriminants": 778,
+      "n": 382368384,
+      "non_split_max_valuations": [
+        4,
+        12,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "t": "3251779766267/754237008000",
+      "P": 10,
+      "distinct_discriminants": 4594,
+      "n": 754237008000,
+      "non_split_max_valuations": [
+        12,
+        5,
+        1,
+        3,
+        1,
+        9
+      ]
+    },
+    {
+      "t": "3139086611489099823749/728098291976800320000",
+      "P": 12,
+      "distinct_discriminants": 29974,
+      "n": 728098291976800320000,
+      "non_split_max_valuations": [
+        17,
+        9,
+        7,
+        1,
+        3,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "exact_41001_period_le4_pairs": 0,
+  "exact_41001_discriminants": 28
+}

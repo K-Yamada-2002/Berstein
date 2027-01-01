@@ -1,0 +1,30 @@
+initial core 253
+pass 1 reverse size 2500001
+roots 106
+done pass 1 core 481 hits 8 tested 5857403
+pass 2 reverse size 2500003
+roots 186
+pass 2 roots 124 hits 10 core 673 tested 7085135
+done pass 2 core 822 hits 16 tested 10648643
+pass 3 reverse size 2500008
+roots 313
+pass 3 roots 105 hits 10 core 963 tested 6060863
+pass 3 roots 218 hits 20 core 1053 tested 12783981
+pass 3 roots 282 hits 30 core 1169 tested 16103417
+done pass 3 core 1175 hits 32 tested 17143422
+pass 4 reverse size 2500002
+roots 428
+pass 4 roots 116 hits 10 core 1452 tested 6925994
+pass 4 roots 263 hits 20 core 1666 tested 15678706
+done pass 4 core 1690 hits 25 tested 17678760
+pass 5 reverse size 2500001
+roots 615
+pass 5 roots 97 hits 10 core 2047 tested 6180122
+pass 5 roots 242 hits 20 core 2350 tested 15221865
+done pass 5 core 2489 hits 24 tested 18494989
+pass 6 reverse size 2500001
+roots 936
+pass 6 roots 67 hits 10 core 2833 tested 3701969
+pass 6 roots 192 hits 20 core 3140 tested 11185025
+pass 6 roots 283 hits 30 core 3504 tested 16714033
+done pass 6 core 3558 hits 32 tested 17643039

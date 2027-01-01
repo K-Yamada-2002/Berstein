@@ -2360,3 +2360,36 @@ version remains separate until it is independently replayed.
   root/language remains possible. The small excluded interval is inside
   the established classical spectra, not a true spectral gap.
   [Theorem and exact replay](../research/2027-01-01-h2-fixed-right-fiber/README.md).
+- **Short paired returns at denominator 10,000 via exact residual-state search.**
+  Choose the next arm from the bilinear residual and rational hull-boundary
+  derivatives; search reverse predecessors as well as randomized forward
+  paths. At 4.1001 this gives five repeatable paired loops of length
+  22, 34, 40, 44, 48 per arm, and stems of lengths 7,518/7,490.
+  Exact seam, height and residual audits plus weighted contraction bounds
+  establish a Cantor fiber K with dim_H K > 1/34 and t+K−K ⊂ S ⊂ L₃∩M₃.
+  This improves the earlier 1/11388 lower bound, not the actual dimension
+  or interval width. [Proof and replays](../research/2027-01-01-short-rational-fiber/README.md).
+- **Nonsplit-prime obstruction to uniformly short eventual periods.**
+  Primitive quadratic discriminants survive arbitrary unimodular
+  continued-fraction stems. For a rational sum with denominator divisible
+  by p^e and p nonsplit in the common quadratic field, one primitive
+  discriminant must have p-adic valuation at least 2e. For any period
+  bound P this excludes rational levels densely in the established
+  interval below 4.4 from bilateral eventual-period witnesses with both
+  periods at most P. Explicit bounds through P=12 independently
+  enumerated; no true spectral gap or new interval.
+  [Proof and finite checks](../research/2027-01-01-eventual-period-obstruction/README.md).
+
+- **Exact shortcut and strongly connected return enrichment.**
+  Reconnect intermediate points of the known residual/suffix-state path
+  by exact local BFS, then shortest-path DP. The five-loop common stems
+  shrink to 153/145 digits while retaining the same strict 1/34 bound.
+  Reverse-expand all states in the return SCC, reconnect unused departures,
+  and extract literal prefix-free first returns. At 4.1001 the resulting
+  7,413 paired words (26–88 digits), stems 166/157, have exact disjoint
+  left cylinders and strictly admissible rational derivative weights
+  proving dim_H K > 1/12. Both independent literal/matrix audits replayed.
+  This is over 949 times the previous 1/11388 lower bound, not an
+  estimate of the actual dimension or interval inclusion.
+  [Shortcuts](../research/2027-01-01-rational-stem-shortcuts/README.md) ·
+  [finite return family](../research/2027-01-01-rich-rational-returns/README.md).

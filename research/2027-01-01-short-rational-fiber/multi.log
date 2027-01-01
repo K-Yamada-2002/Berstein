@@ -1,0 +1,54 @@
+cycle closure 44
+reverse 0/53
+reverse 100000/335162
+reverse 200000/656550
+reverse 300000/974735
+reverse 400000/1295493
+reverse 500000/1605441
+reverse 600000/1924027
+reverse 700000/2230113
+reverse 800000/2543722
+reverse 900000/2857146
+reverse 1000000/3168546
+reverse 1100000/3485301
+reverse 1200000/3798134
+Reverse finished 4000001
+alternate departure roots 14
+forward alternate 0/15
+forward alternate 100000/123918
+forward alternate 200000/247447
+forward alternate 300000/371335
+forward alternate 400000/495172
+origin 23 meeting 430415 lengths 40 40 found 1
+forward alternate 500000/618507
+forward alternate 600000/741876
+forward alternate 700000/865712
+origin 16 meeting 777953 lengths 34 34 found 2
+forward alternate 800000/989305
+forward alternate 900000/1113231
+forward alternate 1000000/1237213
+forward alternate 1100000/1360340
+forward alternate 1200000/1484122
+forward alternate 1300000/1607951
+forward alternate 1400000/1731076
+forward alternate 1500000/1855400
+forward alternate 1600000/1978120
+forward alternate 1700000/2101958
+origin 6 meeting 1731453 lengths 48 48 found 3
+forward alternate 1800000/2225521
+forward alternate 1900000/2347908
+forward alternate 2000000/2473476
+origin 3 meeting 2090630 lengths 44 44 found 4
+forward alternate 2100000/2596375
+forward alternate 2200000/2720528
+forward alternate 2300000/2844103
+forward alternate 2400000/2967355
+forward alternate 2500000/3089976
+forward alternate 2600000/3213490
+forward alternate 2700000/3336232
+forward alternate 2800000/3460486
+forward alternate 2900000/3581755
+forward alternate 3000000/3707384
+forward alternate 3100000/3831090
+forward alternate 3200000/3955078
+multi finished 4000002 branches found 4
