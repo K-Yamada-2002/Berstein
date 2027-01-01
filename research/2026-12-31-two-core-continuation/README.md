@@ -97,3 +97,11 @@ rank deficit of one, and record local protection candidates for further
 research. This does not close the central cover; the established interval
 is unchanged. All new raw receipts, exact audit, and cold-resume ranges are
 in the linked archive.
+
+## 1 January update
+
+[Stage 6 completed](jan1/README.md): 593 -> 533 with all previously missing
+rows checked and complete exact disjoint audit. New stage 7 frozen list.
+A third-post literal relaxation is strictly larger and preserves exact H2;
+its guard is independently bounded with outward integer DP. It has no
+central-cover certificate.

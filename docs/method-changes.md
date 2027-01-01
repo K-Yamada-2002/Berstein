@@ -2299,3 +2299,12 @@ version remains separate until it is independently replayed.
   memo matched six-target control was slower and found no extra successes.
   Local-duty replacement queries are a concrete future proof task, not
   a justification to relax ranks. [Evening draft and replays](../research/2026-12-31-two-core-continuation/evening/README.md).
+
+- **Cold complete stage 6 and third-post guard:** seven missing flags
+  finish under unchanged original checker, auditing 593 -> 533 and
+  freezing active7. Separately classify all 174 third-post relaxations:
+  five can be omitted jointly with exact H2 cap, 169 cannot individually
+  be omitted; strict literal language growth and outward integer DP on
+  the literal suffix graph independently checked. Symbolic growth gain
+  is very small. No forward closure for the relaxed language and no
+  interval gain. [Draft records](../research/2026-12-31-two-core-continuation/jan1/README.md).
