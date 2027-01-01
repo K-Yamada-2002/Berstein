@@ -1,0 +1,32 @@
+{
+  "raw_H": [
+    -3,
+    81,
+    -145,
+    27
+  ],
+  "loops": 572,
+  "padding_by_suffix": [
+    [
+      0,
+      "2",
+      ""
+    ],
+    [
+      1,
+      "21",
+      ""
+    ]
+  ],
+  "max_common_prefix_between_left_words": 36,
+  "left_gap_lower": "215/92637295554696208529939373704581293695842648064",
+  "guard": "139957/34155",
+  "central_rectangle": [
+    "3534225/861686",
+    "3165013/771552"
+  ],
+  "guard_margin": "112467373/29430885330",
+  "weights_sum": 100022851,
+  "weight_denominator": 100000000,
+  "strict_dimension_lower": "1/7"
+}

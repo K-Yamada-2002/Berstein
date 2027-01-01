@@ -1,0 +1,25 @@
+{
+  "states": 25001,
+  "raw_edges": 27963,
+  "compressed_nodes": 2823,
+  "compressed_edges": 5785,
+  "s": "2/11",
+  "strict_pressure_margin": 26606198508024020370919040,
+  "all_states_have_J_zero": true,
+  "strongly_connected": true,
+  "all_transitions_replayed": true,
+  "padding_by_literal_state": {
+    "2": "",
+    "21": "",
+    "1": "",
+    "231": "1",
+    "31": "",
+    "3": "",
+    "23": "",
+    "213": "3",
+    "13": "",
+    "313": "3"
+  },
+  "ordinary_guard": "139957/34155",
+  "max_residual_coefficient": 341
+}

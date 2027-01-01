@@ -263,3 +263,16 @@ and the earlier 4.218 ceiling: [uniform local covering at 4.2 and
 narrow arm perturbations](../../research/2027-01-01-fiber-420/local-cover.md),
 and [Lebesgue-a.e. marked-fiber bound 0.358 near 4.2](../../research/2027-01-01-fiber-420-exceptional/README.md).
 Both are separate from the unrestricted interval question.
+
+### Short guarded rational fibers near 4.1 (1 January 2027)
+
+[Complete exact construction, graph pressure and rigidity proofs](../../research/2027-01-01-rational-fiber-410/README.md):
+all 30 reduced denominator≤220 rational centers in [4.1,4.102]
+have explicit strict compact fiber difference sets with a
+left-arm Hausdorff-dimension lower bound >1/7. Finite matched
+graph pressure uses the invertible residual to transfer
+right-branch separation, rather than enumerating all first
+returns. Exact paired-return reuse is rigid up to scalar.
+Independently checked finite-family witness meshes and two
+new rational centers in a restricted-model hole are not
+classical gap or interval results.

@@ -1,0 +1,255 @@
+[
+  {
+    "t": "242/59",
+    "literal_s": "1/7",
+    "graph_s": "1/4",
+    "best_s": "1/4",
+    "graph_states": 13126,
+    "compressed_nodes": 2778,
+    "compressed_edges": 5905,
+    "strict_pressure_margin": 5154622557406204823880040
+  },
+  {
+    "t": "283/69",
+    "literal_s": "1/7",
+    "graph_s": "1/4",
+    "best_s": "1/4",
+    "graph_states": 22270,
+    "compressed_nodes": 4479,
+    "compressed_edges": 9400,
+    "strict_pressure_margin": 488281017112241197878684770
+  },
+  {
+    "t": "324/79",
+    "literal_s": "1/7",
+    "graph_s": "1/4",
+    "best_s": "1/4",
+    "graph_states": 22958,
+    "compressed_nodes": 4795,
+    "compressed_edges": 10190,
+    "strict_pressure_margin": 18066677949135450625816693
+  },
+  {
+    "t": "365/89",
+    "literal_s": "1/7",
+    "graph_s": "1/4",
+    "best_s": "1/4",
+    "graph_states": 28871,
+    "compressed_nodes": 5954,
+    "compressed_edges": 12638,
+    "strict_pressure_margin": 161605269468921484883336392
+  },
+  {
+    "t": "406/99",
+    "literal_s": "1/7",
+    "graph_s": "2/9",
+    "best_s": "2/9",
+    "graph_states": 29910,
+    "compressed_nodes": 4874,
+    "compressed_edges": 10152,
+    "strict_pressure_margin": 171052744373448580824178960
+  },
+  {
+    "t": "443/108",
+    "literal_s": "1/7",
+    "graph_s": "2/11",
+    "best_s": "2/11",
+    "graph_states": 25001,
+    "compressed_nodes": 2823,
+    "compressed_edges": 5785,
+    "strict_pressure_margin": 26606198508024020370919040
+  },
+  {
+    "t": "447/109",
+    "literal_s": "1/7",
+    "graph_s": "1/4",
+    "best_s": "1/4",
+    "graph_states": 28827,
+    "compressed_nodes": 5547,
+    "compressed_edges": 11672,
+    "strict_pressure_margin": 24774097745548500283283300
+  },
+  {
+    "t": "488/119",
+    "literal_s": "1/7",
+    "graph_s": "1/4",
+    "best_s": "1/4",
+    "graph_states": 27582,
+    "compressed_nodes": 4252,
+    "compressed_edges": 8833,
+    "strict_pressure_margin": 6476079862776276888731040
+  },
+  {
+    "t": "529/129",
+    "literal_s": "1/7",
+    "graph_s": "2/11",
+    "best_s": "2/11",
+    "graph_states": 28838,
+    "compressed_nodes": 3547,
+    "compressed_edges": 7351,
+    "strict_pressure_margin": 43480925196834245193500544
+  },
+  {
+    "t": "570/139",
+    "literal_s": "1/7",
+    "graph_s": "2/9",
+    "best_s": "2/9",
+    "graph_states": 28280,
+    "compressed_nodes": 3964,
+    "compressed_edges": 8286,
+    "strict_pressure_margin": 7438660301704430155224432
+  },
+  {
+    "t": "607/148",
+    "literal_s": "1/7",
+    "graph_s": "2/11",
+    "best_s": "2/11",
+    "graph_states": 24135,
+    "compressed_nodes": 2228,
+    "compressed_edges": 4604,
+    "strict_pressure_margin": 19160495376203336317951936
+  },
+  {
+    "t": "611/149",
+    "literal_s": "1/7",
+    "graph_s": "1/4",
+    "best_s": "1/4",
+    "graph_states": 27823,
+    "compressed_nodes": 4479,
+    "compressed_edges": 9319,
+    "strict_pressure_margin": 7936935167911801736109260
+  },
+  {
+    "t": "644/157",
+    "literal_s": "1/7",
+    "graph_s": "1/4",
+    "best_s": "1/4",
+    "graph_states": 28214,
+    "compressed_nodes": 4307,
+    "compressed_edges": 9011,
+    "strict_pressure_margin": 229315241648006968741664
+  },
+  {
+    "t": "652/159",
+    "literal_s": "1/7",
+    "graph_s": "1/5",
+    "best_s": "1/5",
+    "graph_states": 23625,
+    "compressed_nodes": 2374,
+    "compressed_edges": 4926,
+    "strict_pressure_margin": 4239764011822589663617152
+  },
+  {
+    "t": "685/167",
+    "literal_s": "1/7",
+    "graph_s": "2/9",
+    "best_s": "2/9",
+    "graph_states": 26524,
+    "compressed_nodes": 3685,
+    "compressed_edges": 7706,
+    "strict_pressure_margin": 31197285405029212989876572
+  },
+  {
+    "t": "689/168",
+    "literal_s": "1/7",
+    "graph_s": "1/8",
+    "best_s": "1/7",
+    "graph_states": 24822,
+    "compressed_nodes": 1794,
+    "compressed_edges": 3676,
+    "strict_pressure_margin": 1084335706378932682396361728
+  },
+  {
+    "t": "693/169",
+    "literal_s": "1/7",
+    "graph_s": "2/9",
+    "best_s": "2/9",
+    "graph_states": 27058,
+    "compressed_nodes": 3596,
+    "compressed_edges": 7460,
+    "strict_pressure_margin": 1112720306505502577286766
+  },
+  {
+    "t": "734/179",
+    "literal_s": "1/7",
+    "graph_s": "1/4",
+    "best_s": "1/4",
+    "graph_states": 29449,
+    "compressed_nodes": 5141,
+    "compressed_edges": 10724,
+    "strict_pressure_margin": 18915206478446665777869760
+  },
+  {
+    "t": "767/187",
+    "literal_s": "1/7",
+    "graph_s": "2/11",
+    "best_s": "2/11",
+    "graph_states": 25043,
+    "compressed_nodes": 2750,
+    "compressed_edges": 5702,
+    "strict_pressure_margin": 54320955453927901095957856
+  },
+  {
+    "t": "771/188",
+    "literal_s": "1/7",
+    "graph_s": "1/6",
+    "best_s": "1/6",
+    "graph_states": 26412,
+    "compressed_nodes": 2265,
+    "compressed_edges": 4691,
+    "strict_pressure_margin": 110233425459412229317827136
+  },
+  {
+    "t": "816/199",
+    "literal_s": "1/7",
+    "graph_s": "1/5",
+    "best_s": "1/5",
+    "graph_states": 28084,
+    "compressed_nodes": 3564,
+    "compressed_edges": 7433,
+    "strict_pressure_margin": 70265265026050069931768234
+  },
+  {
+    "t": "845/206",
+    "literal_s": "1/8",
+    "graph_s": "1/8",
+    "best_s": "1/4",
+    "graph_states": 23428,
+    "compressed_nodes": 1667,
+    "compressed_edges": 3404,
+    "strict_pressure_margin": 497153480409383100328845824,
+    "enlarged_graph_s": "1/4",
+    "enlarged_graph_states": 199846,
+    "enlarged_graph_compressed_nodes": 39478
+  },
+  {
+    "t": "853/208",
+    "literal_s": "1/7",
+    "graph_s": "1/7",
+    "best_s": "1/7",
+    "graph_states": 24015,
+    "compressed_nodes": 1633,
+    "compressed_edges": 3360,
+    "strict_pressure_margin": 161774944703655809243531392
+  },
+  {
+    "t": "890/217",
+    "literal_s": "1/7",
+    "graph_s": "1/5",
+    "best_s": "1/5",
+    "graph_states": 29661,
+    "compressed_nodes": 3180,
+    "compressed_edges": 6554,
+    "strict_pressure_margin": 18201235668147171507237056
+  },
+  {
+    "t": "898/219",
+    "literal_s": "1/7",
+    "graph_s": "1/7",
+    "best_s": "1/7",
+    "graph_states": 28356,
+    "compressed_nodes": 2306,
+    "compressed_edges": 4770,
+    "strict_pressure_margin": 448321628992509257242107648
+  }
+]

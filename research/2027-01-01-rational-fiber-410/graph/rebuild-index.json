@@ -1,0 +1,322 @@
+[
+  {
+    "name": "525",
+    "t": "525/128",
+    "core_path": "graph/525-core.txt",
+    "base_path": "graph/525-base.json",
+    "full": false,
+    "maxnodes": 3000000,
+    "sha256": "590aa622ab3b2c6b67a17f74bc8f3cd67fc8ad960de41a0bb9aa7bdb2bc3020e",
+    "size_bytes": 968972
+  },
+  {
+    "name": "808",
+    "t": "808/197",
+    "core_path": "graph/808-core.txt",
+    "base_path": "graph/808-base.json",
+    "full": false,
+    "maxnodes": 3000000,
+    "sha256": "abea8206d313dece6e2036501c1799e19045c4be188ebaab40637fd2cb9205d8",
+    "size_bytes": 1103584
+  },
+  {
+    "name": "2866",
+    "t": "2866/699",
+    "core_path": "graph/2866-core.txt",
+    "base_path": "graph/2866-base.json",
+    "full": false,
+    "maxnodes": 3000000,
+    "sha256": "d3ee124ee6f8e0842f31ca828d354512411c17f4f64264fe071654dc7940cfe2",
+    "size_bytes": 830608
+  },
+  {
+    "name": "2907",
+    "t": "2907/709",
+    "core_path": "graph/2907-core.txt",
+    "base_path": "graph/2907-base.json",
+    "full": false,
+    "maxnodes": 3000000,
+    "sha256": "cb3645dc00135847b6ad3027044d5448a5254364767dee2571ce71a56b301e39",
+    "size_bytes": 1042014
+  },
+  {
+    "name": "775-full",
+    "t": "775/189",
+    "core_path": "graph/775-full-core.txt",
+    "base_path": "graph/775-full-base.json",
+    "full": true,
+    "maxnodes": 3000000,
+    "sha256": "da4e6178118acfefc00ca3b6c693673375a113fd7095d396b324d2e602211300",
+    "size_bytes": 6894528
+  },
+  {
+    "name": "845-full",
+    "t": "845/206",
+    "core_path": "graph/845-full-core.txt",
+    "base_path": "graph/845-full-base.json",
+    "full": true,
+    "maxnodes": 3000000,
+    "sha256": "19bb273cf29a19b2511bd95f076d6d649e81dedd780c02a8b231c117b5708445",
+    "size_bytes": 7888719
+  },
+  {
+    "name": "857-full",
+    "t": "857/209",
+    "core_path": "graph/857-full-core.txt",
+    "base_path": "graph/857-full-base.json",
+    "full": true,
+    "maxnodes": 3000000,
+    "sha256": "95999a8def7c3630cde18ae4ba40ff40a5710b354a9a779d9cb2bec5b18ec829",
+    "size_bytes": 6458716
+  },
+  {
+    "name": "242",
+    "t": "242/59",
+    "core_path": "graph/bulk/242/core0.txt",
+    "base_path": "graph/bulk/242/base.json",
+    "full": false,
+    "maxnodes": 1000000,
+    "sha256": "6254274ceba62a0e7ddde63be9348157e51d424f4fe6215d67175eade6ee269c",
+    "size_bytes": 460197
+  },
+  {
+    "name": "283",
+    "t": "283/69",
+    "core_path": "graph/bulk/283/core0.txt",
+    "base_path": "graph/bulk/283/base.json",
+    "full": false,
+    "maxnodes": 1000000,
+    "sha256": "d95949767f4a2b21d38ce26d340d17d04506916aa70b93d065a30af7a698a3ea",
+    "size_bytes": 793838
+  },
+  {
+    "name": "324",
+    "t": "324/79",
+    "core_path": "graph/bulk/324/core0.txt",
+    "base_path": "graph/bulk/324/base.json",
+    "full": false,
+    "maxnodes": 1000000,
+    "sha256": "b880bb5b78aac506307390f4a5ca479c4603427d16c74e6905e3a5716aaa979c",
+    "size_bytes": 824136
+  },
+  {
+    "name": "365",
+    "t": "365/89",
+    "core_path": "graph/bulk/365/core0.txt",
+    "base_path": "graph/bulk/365/base.json",
+    "full": false,
+    "maxnodes": 1000000,
+    "sha256": "8420598e5fe2b201d46c317ee5435df47ae15c1da6ab8f721dd8e616aef1b29b",
+    "size_bytes": 1045827
+  },
+  {
+    "name": "406",
+    "t": "406/99",
+    "core_path": "graph/bulk/406/core0.txt",
+    "base_path": "graph/bulk/406/base.json",
+    "full": false,
+    "maxnodes": 1000000,
+    "sha256": "4a7d00d97c349c49555d574a91a2de1222da5f7c963104085b03024f9cf94727",
+    "size_bytes": 1086754
+  },
+  {
+    "name": "443",
+    "t": "443/108",
+    "core_path": "graph/bulk/443/core0.txt",
+    "base_path": "graph/bulk/443/base.json",
+    "full": false,
+    "maxnodes": 1000000,
+    "sha256": "72a589f72b273ee9e40fb619c95481b3ceecaa066735af491b80b003a8996765",
+    "size_bytes": 910660
+  },
+  {
+    "name": "447",
+    "t": "447/109",
+    "core_path": "graph/bulk/447/core0.txt",
+    "base_path": "graph/bulk/447/base.json",
+    "full": false,
+    "maxnodes": 1000000,
+    "sha256": "c4d45a3064561864689984fb51606f3a3aa556d5103ef1b6bd681c1fe9d1e335",
+    "size_bytes": 1061325
+  },
+  {
+    "name": "488",
+    "t": "488/119",
+    "core_path": "graph/bulk/488/core0.txt",
+    "base_path": "graph/bulk/488/base.json",
+    "full": false,
+    "maxnodes": 1000000,
+    "sha256": "bf439cb56252ab8f420c5c5d333506f0bb631d29e6dfc4e7c486b9aedc83c32a",
+    "size_bytes": 1020197
+  },
+  {
+    "name": "529",
+    "t": "529/129",
+    "core_path": "graph/bulk/529/core0.txt",
+    "base_path": "graph/bulk/529/base.json",
+    "full": false,
+    "maxnodes": 1000000,
+    "sha256": "4a2fc7d0e37981db298db9e85d0907d080abb84cfbbd3c82606462468d0a0a99",
+    "size_bytes": 1071606
+  },
+  {
+    "name": "570",
+    "t": "570/139",
+    "core_path": "graph/bulk/570/core0.txt",
+    "base_path": "graph/bulk/570/base.json",
+    "full": false,
+    "maxnodes": 1000000,
+    "sha256": "addcc3b17e173ffdaa509a5d74ec2107f78e900291556cf8436fd1ef1a9138e3",
+    "size_bytes": 1059936
+  },
+  {
+    "name": "607",
+    "t": "607/148",
+    "core_path": "graph/bulk/607/core0.txt",
+    "base_path": "graph/bulk/607/base.json",
+    "full": false,
+    "maxnodes": 1000000,
+    "sha256": "c0065b176273d004de92e252b70aa15a1acd064856695f5537ebed5fc90e7481",
+    "size_bytes": 905057
+  },
+  {
+    "name": "611",
+    "t": "611/149",
+    "core_path": "graph/bulk/611/core0.txt",
+    "base_path": "graph/bulk/611/base.json",
+    "full": false,
+    "maxnodes": 1000000,
+    "sha256": "e0dc9f4d9a6f7086fd11a3a6256ef931a45d3a1372caa8a0b35a54d59f095ff6",
+    "size_bytes": 1050807
+  },
+  {
+    "name": "644",
+    "t": "644/157",
+    "core_path": "graph/bulk/644/core0.txt",
+    "base_path": "graph/bulk/644/base.json",
+    "full": false,
+    "maxnodes": 1000000,
+    "sha256": "37b4c6cdc8ac6d0f2f7b56a23d979575b6f8c2d9eb9961f75fada5054f0a1413",
+    "size_bytes": 1067606
+  },
+  {
+    "name": "652",
+    "t": "652/159",
+    "core_path": "graph/bulk/652/core0.txt",
+    "base_path": "graph/bulk/652/base.json",
+    "full": false,
+    "maxnodes": 1000000,
+    "sha256": "142b79a20d2fd9be11904aec45da6517269ad49eb98b810f7f71274f1f6fd08e",
+    "size_bytes": 888146
+  },
+  {
+    "name": "685",
+    "t": "685/167",
+    "core_path": "graph/bulk/685/core0.txt",
+    "base_path": "graph/bulk/685/base.json",
+    "full": false,
+    "maxnodes": 1000000,
+    "sha256": "b4252f708097ea563ed762f82434c982ea2ce629b865b41f9d0f1e031027e80d",
+    "size_bytes": 1003520
+  },
+  {
+    "name": "689",
+    "t": "689/168",
+    "core_path": "graph/bulk/689/core0.txt",
+    "base_path": "graph/bulk/689/base.json",
+    "full": false,
+    "maxnodes": 1000000,
+    "sha256": "bf3bf9542fc2d6d895ddcf41391e992d76ab80cb1f7444374a138bcd12ba07dd",
+    "size_bytes": 934329
+  },
+  {
+    "name": "693",
+    "t": "693/169",
+    "core_path": "graph/bulk/693/core0.txt",
+    "base_path": "graph/bulk/693/base.json",
+    "full": false,
+    "maxnodes": 1000000,
+    "sha256": "b238d5ad3e2c33a482c1bf2590a2b0e1bc11c5f5f2c86f2b9d4a4b7557910659",
+    "size_bytes": 1026546
+  },
+  {
+    "name": "734",
+    "t": "734/179",
+    "core_path": "graph/bulk/734/core0.txt",
+    "base_path": "graph/bulk/734/base.json",
+    "full": false,
+    "maxnodes": 1000000,
+    "sha256": "08cf19a0052bef3f67f7d83f2ad01e2c557348d57f986635968ae240cc894aa8",
+    "size_bytes": 1125760
+  },
+  {
+    "name": "767",
+    "t": "767/187",
+    "core_path": "graph/bulk/767/core0.txt",
+    "base_path": "graph/bulk/767/base.json",
+    "full": false,
+    "maxnodes": 1000000,
+    "sha256": "ede3fb59e3a87a5750086dd0d35400e38f3094a8b3fbfdafc473920ee9db1328",
+    "size_bytes": 951044
+  },
+  {
+    "name": "771",
+    "t": "771/188",
+    "core_path": "graph/bulk/771/core0.txt",
+    "base_path": "graph/bulk/771/base.json",
+    "full": false,
+    "maxnodes": 1000000,
+    "sha256": "0bf5a313fef4fe0ac5d5adc8d446d700a9eccb6c650072def7647265362cbb47",
+    "size_bytes": 1001297
+  },
+  {
+    "name": "816",
+    "t": "816/199",
+    "core_path": "graph/bulk/816/core0.txt",
+    "base_path": "graph/bulk/816/base.json",
+    "full": false,
+    "maxnodes": 1000000,
+    "sha256": "c5442d3f7b551ad94a4248b356a4232801efafd197ef6526415ae8d31e285d6f",
+    "size_bytes": 1072011
+  },
+  {
+    "name": "845",
+    "t": "845/206",
+    "core_path": "graph/bulk/845/core0.txt",
+    "base_path": "graph/bulk/845/base.json",
+    "full": false,
+    "maxnodes": 1000000,
+    "sha256": "2c3122f9fe89e153216044dfca92a5b234a4fd16705a10bcddaf6cbe09df70a4",
+    "size_bytes": 889359
+  },
+  {
+    "name": "853",
+    "t": "853/208",
+    "core_path": "graph/bulk/853/core0.txt",
+    "base_path": "graph/bulk/853/base.json",
+    "full": false,
+    "maxnodes": 1000000,
+    "sha256": "4ac32835b1cd0a641ea4a6bde14762152b6cafcd1b8c8e1fc34a793b0fffd8f6",
+    "size_bytes": 911029
+  },
+  {
+    "name": "890",
+    "t": "890/217",
+    "core_path": "graph/bulk/890/core0.txt",
+    "base_path": "graph/bulk/890/base.json",
+    "full": false,
+    "maxnodes": 1000000,
+    "sha256": "2e864fbc76798af633ab34fe08fc857107fa3d770a367605eb2893c6515c3c7d",
+    "size_bytes": 1133378
+  },
+  {
+    "name": "898",
+    "t": "898/219",
+    "core_path": "graph/bulk/898/core0.txt",
+    "base_path": "graph/bulk/898/base.json",
+    "full": false,
+    "maxnodes": 1000000,
+    "sha256": "664b5af0af44122b7ee984b872479069e76a12dc36980a6f3350cc37b4a3bde3",
+    "size_bytes": 1080118
+  }
+]

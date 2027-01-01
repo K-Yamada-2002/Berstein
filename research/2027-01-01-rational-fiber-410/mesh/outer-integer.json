@@ -1,0 +1,19 @@
+{
+  "integer_open_cell_audit": true,
+  "no_interior_zero_length_interval": true,
+  "all_return_identities": true,
+  "families": 40,
+  "safe_pairs": 1372,
+  "raw_rounded_intervals": 1081117,
+  "grid_cells": 20000000,
+  "all_outer_gaps": 428148,
+  "all_largest_gap": [
+    "640646871/156250000",
+    "41001433331/10000000000"
+  ],
+  "safe_outer_gaps": 428148,
+  "safe_largest_gap": [
+    "640646871/156250000",
+    "41001433331/10000000000"
+  ]
+}

@@ -1,0 +1,36 @@
+roots 2
+processed 0 discovered 4
+processed 100000 discovered 122480
+processed 200000 discovered 243234
+processed 300000 discovered 362025
+processed 400000 discovered 479555
+processed 500000 discovered 594597
+processed 600000 discovered 708115
+processed 700000 discovered 820049
+processed 800000 discovered 930553
+processed 900000 discovered 1036947
+processed 1000000 discovered 1144827
+processed 1100000 discovered 1248414
+processed 1200000 discovered 1349443
+processed 1300000 discovered 1450979
+processed 1400000 discovered 1548673
+processed 1500000 discovered 1643571
+processed 1600000 discovered 1738396
+processed 1700000 discovered 1829987
+processed 1800000 discovered 1919284
+processed 1900000 discovered 2006823
+processed 2000000 discovered 2091020
+processed 2100000 discovered 2174075
+processed 2200000 discovered 2253217
+processed 2300000 discovered 2328797
+processed 2400000 discovered 2401003
+complete graph 2403225
+best-dfs.json prefix 29 30 cycle 82 88
+best-dfs.json prefix 30 32 cycle 35 35
+best-dfs.json prefix 31 31 cycle 17 17
+best-dfs.json prefix 30 26 cycle 9 9
+best-dfs.json prefix 35 35 cycle 7 7
+best-dfs.json prefix 32 28 cycle 3 3
+best-dfs.json prefix 31 36 cycle 1 1
+local SCC threshold 98 selected 21248 of 2111996
+dump 21248 base prefix 4 5

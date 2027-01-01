@@ -1,0 +1,25 @@
+{
+  "independent_digit_recurrence": true,
+  "independent_event_sweep": true,
+  "all_return_identities": true,
+  "levels": 40,
+  "safe_pairs": 1372,
+  "witness_chain": {
+    "witness_enclosures": 457933,
+    "distinct_lower": 450198,
+    "max_step": "856556527419/250000000000000000",
+    "max_step_decimal": 3.426226109676e-06,
+    "max_step_witness_enclosures": [
+      [
+        4100139907157115272,
+        4100139907157115275
+      ],
+      [
+        4100143333383224945,
+        4100143333383224948
+      ]
+    ]
+  },
+  "outer_gaps": 428148,
+  "all_baselines_replayed": true
+}
