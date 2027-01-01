@@ -257,3 +257,9 @@ exact marked 4.2 witnesses has upper box dimension below 0.884 and
 cannot contain a nondegenerate interval, even without checking the
 recombined noncentral heights. This does not exclude other interval
 constructions or assert a spectral gap.
+
+Two analytical corollaries of the 4.2 exact upper pressure theorem
+and the earlier 4.218 ceiling: [uniform local covering at 4.2 and
+narrow arm perturbations](../../research/2027-01-01-fiber-420/local-cover.md),
+and [Lebesgue-a.e. marked-fiber bound 0.358 near 4.2](../../research/2027-01-01-fiber-420-exceptional/README.md).
+Both are separate from the unrestricted interval question.
