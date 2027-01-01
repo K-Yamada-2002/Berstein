@@ -181,3 +181,25 @@ close strict rational heights can in addition be chosen as Farey
 neighbors, with $|h-q|=1/(\operatorname{den}(q)\operatorname{den}(h))$.
 These are density/counting assertions, not interval inclusion.
 [Proof, independent audits, and witnesses](2026-12-29-rational-farey/README.md).
+
+## Short paired returns and unbounded eventual-period budgets (1 January 2027)
+
+At the exact level $t=41001/10000$, five paired returns of length
+22, 34, 40, 44 and 48 on each arm yield a compact Cantor set $K$
+with $\dim_H K>1/34$ and $t+K-K\subset S\subset L_3\cap M_3$.
+The initial fixed preperiods had lengths 7,518 and 7,490;
+[exact residual-path shortcuts](../../research/2027-01-01-rational-stem-shortcuts/README.md)
+reduce them to 153 and 145. A richer finite family of 7,413 paired
+returns (26–88 digits), with stems 166 and 157, proves the stronger
+strict bound $\dim_H K>1/12$. [Literal finite family and dual exact audits](../../research/2027-01-01-rich-rational-returns/README.md).
+These are constructive lower bounds, not the physical interval width. [Proof, literal certificate, and two independent exact audits](../../research/2027-01-01-short-rational-fiber/README.md).
+
+For every integer $P\ge1$, every open subinterval of the established
+interval below 4.4 contains rational heights for which no bilateral
+eventually periodic Markov witness can have both minimal eventual
+periods at most $P$, irrespective of finite stem lengths. The
+primitive quadratic discriminant is unchanged by integral unimodular
+fractional-linear maps, and a nonsplit prime gives a denominator
+valuation obstruction. Explicit exact examples through $P=12$;
+at $t=4.1001$ both periods cannot be at most 4.
+[Analytical proof and independent finite checks](../../research/2027-01-01-eventual-period-obstruction/README.md).

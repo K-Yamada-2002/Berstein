@@ -1,0 +1,17 @@
+index 0/15005 distance 0 shortcuts 0 tested 0
+index 1000/15005 distance 1000 shortcuts 3 tested 244603
+index 2000/15005 distance 1778 shortcuts 4 tested 474603
+index 3000/15005 distance 2778 shortcuts 10 tested 711486
+index 4000/15005 distance 3778 shortcuts 10 tested 958167
+index 5000/15005 distance 4778 shortcuts 21 tested 1179321
+index 6000/15005 distance 5778 shortcuts 21 tested 1436445
+index 7000/15005 distance 3544 shortcuts 34 tested 1690151
+index 8000/15005 distance 4324 shortcuts 45 tested 1951865
+index 9000/15005 distance 4948 shortcuts 47 tested 2222329
+index 10000/15005 distance 4098 shortcuts 52 tested 2482860
+index 11000/15005 distance 3822 shortcuts 59 tested 2728438
+index 12000/15005 distance 926 shortcuts 59 tested 2953027
+index 13000/15005 distance 1926 shortcuts 59 tested 3179969
+index 14000/15005 distance 2926 shortcuts 59 tested 3423788
+index 15000/15005 distance 3926 shortcuts 59 tested 3677103
+shortened 15008 -> 3934 (1976,1958) shortcuts 59 tested 3677105

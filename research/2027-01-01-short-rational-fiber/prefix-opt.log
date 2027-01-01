@@ -1,0 +1,24 @@
+cycle closure 44
+reverse 0/11
+reverse 100000/303931
+reverse 200000/601544
+reverse 300000/903539
+reverse 400000/1207915
+reverse 500000/1507570
+reverse 600000/1791932
+reverse 700000/2086003
+reverse 800000/2386750
+Reverse finished 2500001
+prefix random 0 best 89142
+prefix random 100 best 89142
+prefix random 200 best 89142
+prefix improvement trial 285 seen 126894 lengths 44715 44425
+prefix random 300 best 89140
+prefix random 400 best 89140
+prefix random 500 best 89140
+prefix random 600 best 89140
+prefix random 700 best 89140
+prefix random 800 best 89140
+prefix improvement trial 843 seen 16477 lengths 7504 7476
+prefix random 900 best 14980
+prefix random 1000 best 14980
