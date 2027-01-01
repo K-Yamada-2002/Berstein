@@ -1,0 +1,11 @@
+{
+  "base_product": [
+    42,
+    103
+  ],
+  "root_product": [
+    224,
+    548
+  ],
+  "literal_bans": 33
+}
