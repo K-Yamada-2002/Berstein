@@ -1,0 +1,16 @@
+{
+  "r": 8,
+  "necessary": 387,
+  "inner": 679,
+  "ordinary_cap": "4199999/1000000",
+  "verified_safe_upper": "2326670418/553969283",
+  "nodes": 2380,
+  "pruned": 998,
+  "accepted": 589,
+  "stems": [
+    "11211121112111211121112",
+    "111112111211121112111211"
+  ],
+  "near_mark_noncentral_3_count": 0,
+  "all_classical_words_at_height_le_4_2_ternary": true
+}

@@ -1,0 +1,5 @@
+reached 9232
+live 8260 forms 66
+alt history 8820 CacheInfo(hits=9014, misses=2759, maxsize=None, currsize=2759)
+block iterate 0 sec 0.01
+{'power': '221/500', 'history': 6, 'upper': True, 'vertices': 8820, 'steps': 88, 'min_gap': '1370978940591044449680', 'min_entry': '2751588828653485', 'max_entry': '2511090911229192142'}

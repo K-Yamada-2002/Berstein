@@ -2429,3 +2429,7 @@ version remains separate until it is independently replayed.
   gap. This suggests exact low-denominator 525/128 (and 808/197)
   as next structural test targets only after prior records are checked.
   [Theorems, exact control and complete replay](../research/2027-01-01-restricted-hole-extension/README.md).
+
+### Full marked fiber at 4.2 (1 Jan 2027, independently checked)
+
+The earlier exact rational equality/pressure method for 4.1 and 4.3 is transferred to 4.2 with independently generated radius-eight ordinary languages: 387 necessary bans cover the full classical marked fiber, while 679 strict safe bans and binary stems give a guarded lower subfiber. Two exact independent policies and integer pressure comparisons prove `0.441 < dim_H D^*_4.2 ≤ dim_H D_4.2 ≤ upper box dim D_4.2 < 0.442`. The exact-center-only arbitrary recombination set has upper box dimension <0.884, even ignoring noncentral heights. This is a structural limitation of that restricted construction, not a classical spectrum gap or impossibility of other interval-producing representations. See `research/2027-01-01-fiber-420/README.md` for full assumptions, proof and exact replay. Interval registry unchanged.

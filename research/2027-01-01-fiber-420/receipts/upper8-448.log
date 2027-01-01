@@ -1,0 +1,6 @@
+base states 0 3 sec 0.0
+base done 9159 8190 live 63 forms 0.21
+hist states 0 3 sec 0.0
+hist done 8730 0.04
+pressure 56/125 0 ratio min/max 1103056746/1551528373 1088243442/794121721 sec 1.13
+strict 56/125 upper True steps 43 sec 2.23
