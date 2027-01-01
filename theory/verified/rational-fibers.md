@@ -228,3 +228,19 @@ t_j+K_i−K_j ⊂ S. Exact mixed-arm witnesses give a maximal
 chain step below 0.000148029712 in [4.1,4.102]; a gap of the
 restricted finite-family model does not establish a gap of M or L.
 [Proof, certificates and exact replays](../../research/2027-01-01-grid-residual/README.md).
+
+### Refined targeted rational fibers within the restricted-model hole
+
+At 775/189 and 857/209 new short guarded entrances give compact
+Cantor sets K_t with dimension >1/8 and t+K_t−K_t ⊂ S. These
+are already known exact rational heights, but the new physical
+difference-set diameters are much larger than those of the original
+small six-return-prefixed constructions.
+
+With the eleven-grid families, 129 safe ordered products give
+at least 12,748 distinct actual points and a maximal witness-chain
+step <0.000098379093 in [4.1,4.102]. The point-only control (adding
+just the two known rational heights) has step about 0.000124597791.
+The largest remaining hole of the restricted outer model is
+(4.101501104,4.101599482); it is not a genuine spectral gap.
+[Exact fiber and mesh proofs, controls, reproducible archive](../../research/2027-01-01-restricted-hole-extension/README.md).
