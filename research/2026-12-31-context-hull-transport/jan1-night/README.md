@@ -426,3 +426,67 @@ The final mask SHA256 is
 The raw dependency bank is
 `036f0334be8f4734e0694758f33754d7f08c27b556cdf3acc70caf2a02701802`.
 Both are exploratory candidate state.
+
+## 12. Per-parent dependency thinning and exact mmap demand control
+
+The conservative common 2,461-atom base for all eleven successful
+two-step parents can be reduced separately: compute only the direct
+base atoms and all proved child quadrants necessary for that parent.
+Each separate thin mask was regenerated and independently replayed
+for both its layer and parent, with no fallback to the common base.
+All 42 repeated quadrant checks and all eleven parent checks pass.
+The eleven individual masks contain 265–1,377 atoms each, with
+6,308 total atom incidences versus 27,071 for the common-mask
+records (**76.7% fewer**). All new dependency spans are independently
+checked atomwise subsets of the conservative bank. This is a
+local proof representation improvement, not a global table result.
+The new bank `conditional-per-parent/dep.0` has SHA256
+`a0a948058eb1abf234d05a669d604ad50d9f2579e281dd97a3c768d9c553aa31`.
+
+The compressed package `night-per-parent.tar.zst` (SHA256
+`6874bfe9c72356c3cfea48bc3d60910bf3ba1428b4ea723086b679bc7ab7342c`)
+contains the generator, all eleven exact thin masks, both-stage
+independent receipts, and records:
+```sh
+mkdir per-parent-replay
+zstd -dc night-per-parent.tar.zst | tar -xf - -C per-parent-replay
+(cd per-parent-replay && sha256sum -c MANIFEST.sha256)
+```
+
+The mmap recorded-choice demand optimization additionally matches
+200 deterministic atomwise synthetic controls. On the full wave-12
+B7 frozen input with exactly the old abstract roots and proof bank
+ordering, the optimized code reproduces **both** the old demand
+mask and repair list byte-for-byte: 9,235,663 queries, 2,081,591
+active rows / 240,373,647 demanded atoms, 457,098 repair rows /
+2,199,738 repair atoms. SHA256 demand
+`d01bff7bda64e55093440074c8c66fe1aeecf206ed2e62948514cd1cf584e9c0`;
+repair list
+`1ac736fe400e5f317af0f8beae138a482b35b0455093030cd41148381da8aa8e`.
+The faster implementation changes data access, not donor-choice
+criteria. The full control log and the source are preserved.
+
+## 13. Independent one-pass combinatorial demand audit
+
+For a proposed demand mask, a separate bitset implementation
+checks the root spans are demanded, the demand is a subset of the
+frozen candidate, and explicit repair atoms lie in the demand.
+For every nonrepair atom it requires at least one **whole** cached
+local-cover record whose donor spans touching that atom are all
+contained in the demand. It does not mix incomplete records.
+The check assumes prior exact geometric validity of each record;
+it proves neither the pending repairs nor a spectral interval.
+
+Synthetic controls accept a valid one-step demand and reject a
+record with an omitted donor. The full independently computed
+wave-13 demand from the preceding wave-12 candidate passes:
+240,373,647 demanded atoms partition into 2,199,738 explicit
+repairs and 238,173,909 atoms supported by an entire recorded
+choice, zero invalid. It scanned 7,489,474 records and
+548,859,457 spans. A full-size negative control
+uses only the primary portions of the wave-10/11 banks instead
+of the final combined raw records: the independent checker
+rejects 2,356,004 nonrepair atoms. This caught a real input-list
+mistake before a subsequent demand extraction was credited.
+Both logs and source are preserved. No geometry proof is
+inferred merely from this combinatorial audit.

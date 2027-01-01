@@ -1,0 +1,17 @@
+after or12/repair records 498168 spans 7279464 tested 482365
+after or11/repair records 1098680 spans 16643640 tested 1059026
+after or10/repair records 1498926 spans 23418332 tested 1444012
+after bank9/9 records 2245166 spans 33457663 tested 2157164
+after bank9/8 records 3308633 spans 151889225 tested 3179406
+after bank9/7 records 4796552 spans 308757643 tested 3961408
+after bank9/6 records 6282464 spans 471227101 tested 4351147
+after bank9/5 records 7022477 spans 535375068 tested 4446533
+after bank9/4 records 7164790 spans 542282014 tested 4464945
+after bank9/3 records 7176213 spans 542729512 tested 4466381
+after bank9/2 records 7176802 spans 542755349 tested 4466428
+after bank9/1 records 7176822 spans 542756432 tested 4466428
+ROOT incidences 2942 DEMAND 240373647 REPAIR 2199738 VERIFIED_RECORD 235817905 INVALID 2356004 records 7176822 spans 542756432
+
+real	0m41.251s
+user	0m27.828s
+sys	0m12.092s
