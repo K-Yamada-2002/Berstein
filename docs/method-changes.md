@@ -1011,3 +1011,14 @@ outward census diagnoses an abstract donor-model hole inside such an
 unreachable shape region. The local dead-box acceptance and selector
 soundness were verified; no new whole spectral interval is claimed.
 All rank-5 geometry is replayed, with one selected normal row outstanding.
+
+The rooted history was refined to the actual forward automaton state.
+Reverse predecessor-state envelopes prove impossible finite shapes or
+safely trim the parameter boxes, without relaxing any physical height,
+rank, landing or cut requirement. A common semantic `RowPolicy`
+interface now separates local certificate format from the global
+conditional interval theorem. Old, moving, rooted, stateful and
+trimmed local proof formats can be mixed through this interface.
+An actual state-aware local replay passed; full hard ordinary and
+rank-5 rows remain open. Rank 4 has 100,000 selected-safe and geometric
+rows checked. The Lean endpoint is unchanged.

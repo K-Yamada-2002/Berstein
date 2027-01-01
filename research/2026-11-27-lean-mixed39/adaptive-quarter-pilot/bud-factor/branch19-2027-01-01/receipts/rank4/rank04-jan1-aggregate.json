@@ -1,0 +1,1129 @@
+{
+  "rank": 4,
+  "source_total": 929167,
+  "source_sha256": "18d523696ef837643d1518e9072e03cf31f60065d39cc201c29d2faf77550660",
+  "geometry_ranges": [
+    [
+      0,
+      5000
+    ],
+    [
+      5000,
+      10000
+    ],
+    [
+      10000,
+      15000
+    ],
+    [
+      15000,
+      20000
+    ],
+    [
+      20000,
+      25000
+    ],
+    [
+      25000,
+      30000
+    ],
+    [
+      30000,
+      35000
+    ],
+    [
+      35000,
+      40000
+    ],
+    [
+      40000,
+      45000
+    ],
+    [
+      45000,
+      50000
+    ],
+    [
+      50000,
+      55000
+    ],
+    [
+      55000,
+      60000
+    ],
+    [
+      60000,
+      65000
+    ],
+    [
+      65000,
+      70000
+    ],
+    [
+      70000,
+      75000
+    ],
+    [
+      75000,
+      80000
+    ],
+    [
+      80000,
+      85000
+    ],
+    [
+      85000,
+      90000
+    ],
+    [
+      90000,
+      95000
+    ],
+    [
+      95000,
+      100000
+    ]
+  ],
+  "geometry_rows": 100000,
+  "geometry_boxes": 449734,
+  "geometry_donors": 4552747,
+  "safe_rows": 100000,
+  "clear": 99166,
+  "bank": 442,
+  "repair": [
+    {
+      "accepted": 392,
+      "hashes": {
+        "rank04-jan1-repair.ids": "cd2b822f3817002e584cf009deb49f88a9bf1a775a4351efa5f4c223fa6c5806",
+        "rank04-jan1-repair.success.ids": "cd2b822f3817002e584cf009deb49f88a9bf1a775a4351efa5f4c223fa6c5806",
+        "rank04-jan1-repair.trace": "1f1f0b12fadd4450e5722e269422e12601034328bd9fa0d8909e4d71ff2a6512",
+        "rank04-jan1-repair.lean.log": "1258568857d3430b3b1ff6001158115ad38e314f568a72d858fe5f1327b4e486",
+        "rank04-jan1-repair.lean.exit": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+        "rank04-jan1-repair.emitter.log": "4ae7d2586d624c8d4d4b1b6eb6130ddcb91c10a6beb04306bf4526b83d5d69b7"
+      }
+    }
+  ],
+  "unresolved_safe_ids": [],
+  "receipts": [
+    {
+      "start": 0,
+      "end": 5000,
+      "geometry": {
+        "rank": 4,
+        "start": 0,
+        "end": 5000,
+        "rows": 5000,
+        "boxes": 21270,
+        "donors": 180356,
+        "leaves": 13135,
+        "splits": 8135,
+        "source_sha256": "18d523696ef837643d1518e9072e03cf31f60065d39cc201c29d2faf77550660",
+        "sha256s": {
+          "rank04-0-5000.ids": "3f180324ea0ac2546e17caacf98033000855c21fe33120fd78436489327540fc",
+          "rank04-0-5000.trace.zst": "c13a5a6236e4593097c9a5a1caa667a0c342c4b39de18561955939e594aad183",
+          "rank04-0-5000.lean.log": "7d6950d5c678fac9f9852395be3352be46fff62db6ad946927e67a7f76a7b34d",
+          "rank04-0-5000.emitter.log": "01cd4eb8489cd759505e67ac9fcc7544c2527809237db5c264d074f594200f37",
+          "rank04-0-5000.exit": "c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00"
+        },
+        "mode": "selected-cached-batch",
+        "manifest_sha256": "bcb2cb8f2a48d263cd321de915bffe7635cba01fcd58e5542d23f29cb4f0e056"
+      },
+      "safety": {
+        "rank": 4,
+        "start": 0,
+        "end": 5000,
+        "rows": 5000,
+        "geometry_receipt_sha256": "8bac396ff4072ed444beadf54a3690480080c2fee41a68d9089cd5107e82fd7e",
+        "trace_sha256": "c13a5a6236e4593097c9a5a1caa667a0c342c4b39de18561955939e594aad183",
+        "flags_sha256": "ecae2636fa186bb0ce37c75db2fb705c95a858261b84d8d2fbc1177b00a22eea",
+        "bank_sha256": "61852ca520d7c38501b01805d5acff3a8e9e49653bf7d5a3a43621928377484d",
+        "counts": {
+          "clear": 4976,
+          "bank": 13,
+          "repair": 11
+        },
+        "receipt": {
+          "clear": {
+            "id_sha256": "f7c5658ff07c2cf8ea2abd278ae46bc1600a22e74b3ab6634c12e41418c03522",
+            "log_sha256": "3a219ccf80df2bd861f95acf44f651dbc44e55fc5c4785576236e0fae30325ac"
+          },
+          "bank": {
+            "id_sha256": "ea8bc38b4bf9074653d4b4f0089682139746718195208bd9b33eb6cb4d31f110",
+            "log_sha256": "d9a90180429b3b6413d0078f1d12ed416e441509bc14f7eb57ea8d892af197be"
+          }
+        }
+      },
+      "receipt_sha256": "8bac396ff4072ed444beadf54a3690480080c2fee41a68d9089cd5107e82fd7e",
+      "safety_sha256": "6cab2374aa792fc3796ed939f98825389254ff0799ba637253e4f7da11d0203a"
+    },
+    {
+      "start": 5000,
+      "end": 10000,
+      "geometry": {
+        "rank": 4,
+        "start": 5000,
+        "end": 10000,
+        "rows": 5000,
+        "boxes": 19618,
+        "donors": 259605,
+        "leaves": 12309,
+        "splits": 7309,
+        "source_sha256": "18d523696ef837643d1518e9072e03cf31f60065d39cc201c29d2faf77550660",
+        "sha256s": {
+          "rank04-5000-10000.ids": "8a2f3242f23cf18b899783c06ee35e8b21656c2f563a5b475f316cbbf2efe5e8",
+          "rank04-5000-10000.trace.zst": "265fc42cd8469dc6a6c2368d7500cb1d25e5dd6a4c657330a2cb1550163d6671",
+          "rank04-5000-10000.lean.log": "b0027e76889d7c1f35dac6bf644cc810375cdc3d57cbd080680f50a0b6bf1be6",
+          "rank04-5000-10000.emitter.log": "e06dea7fadca726a2f5d589d224d0a4535e537f151f0441eff47020a0335a535",
+          "rank04-5000-10000.exit": "c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00"
+        },
+        "mode": "selected-cached-batch",
+        "manifest_sha256": "bcb2cb8f2a48d263cd321de915bffe7635cba01fcd58e5542d23f29cb4f0e056"
+      },
+      "safety": {
+        "rank": 4,
+        "start": 5000,
+        "end": 10000,
+        "rows": 5000,
+        "geometry_receipt_sha256": "b8d2830b8ac502e47d071466c35b746669a17e84fa026a523a3205f35dc05d31",
+        "trace_sha256": "265fc42cd8469dc6a6c2368d7500cb1d25e5dd6a4c657330a2cb1550163d6671",
+        "flags_sha256": "ecae2636fa186bb0ce37c75db2fb705c95a858261b84d8d2fbc1177b00a22eea",
+        "bank_sha256": "61852ca520d7c38501b01805d5acff3a8e9e49653bf7d5a3a43621928377484d",
+        "counts": {
+          "clear": 4968,
+          "bank": 7,
+          "repair": 25
+        },
+        "receipt": {
+          "clear": {
+            "id_sha256": "e4b7cb98d30e3a1acca122545b6691f44bfa2244c8516967ab2fe3e39a1cd9ad",
+            "log_sha256": "d81d2e9fe557da6f37c19288e6536245e49c95be012d1d858e66e48c10bc5b41"
+          },
+          "bank": {
+            "id_sha256": "95fc18a552cf7b99d66368760e7b9322ca53810e4c12c16a2d5f05d1a6ebc2e7",
+            "log_sha256": "436cc4f15710ad4e98f400e94cc5e78e5cbf4b3bc281b6fdf35e819cc8b47ae1"
+          }
+        }
+      },
+      "receipt_sha256": "b8d2830b8ac502e47d071466c35b746669a17e84fa026a523a3205f35dc05d31",
+      "safety_sha256": "357990622b953c8228ef8840185d1630ffd84c1e56102141b019e440c14993cd"
+    },
+    {
+      "start": 10000,
+      "end": 15000,
+      "geometry": {
+        "rank": 4,
+        "start": 10000,
+        "end": 15000,
+        "rows": 5000,
+        "boxes": 23526,
+        "donors": 182192,
+        "leaves": 14263,
+        "splits": 9263,
+        "source_sha256": "18d523696ef837643d1518e9072e03cf31f60065d39cc201c29d2faf77550660",
+        "sha256s": {
+          "rank04-10000-15000.ids": "36174afe9c576a88ed707301a2b4d9f7752ba07befe0dcbf99d17d6f86ff308b",
+          "rank04-10000-15000.trace.zst": "b27bd8bdbb7dc2cd1c2fecbe0352c46e63459cb290f91203b1c59e9ef63e06cf",
+          "rank04-10000-15000.lean.log": "111e35706f37b6fd1a0096637f66954ee891d65fe8c0b8b0ddb6e9ac59a28da6",
+          "rank04-10000-15000.emitter.log": "ebdb8e6b89855944242b20fa3ecde9e2b5c1eab1680dfffe6cbf3155590f07a5",
+          "rank04-10000-15000.exit": "c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00"
+        },
+        "mode": "selected-cached-batch",
+        "manifest_sha256": "bcb2cb8f2a48d263cd321de915bffe7635cba01fcd58e5542d23f29cb4f0e056"
+      },
+      "safety": {
+        "rank": 4,
+        "start": 10000,
+        "end": 15000,
+        "rows": 5000,
+        "geometry_receipt_sha256": "75bccd3d1628c07601f386d49105e88fe99e89cd8f5e89f21d2f17f2b71016e2",
+        "trace_sha256": "b27bd8bdbb7dc2cd1c2fecbe0352c46e63459cb290f91203b1c59e9ef63e06cf",
+        "flags_sha256": "ecae2636fa186bb0ce37c75db2fb705c95a858261b84d8d2fbc1177b00a22eea",
+        "bank_sha256": "61852ca520d7c38501b01805d5acff3a8e9e49653bf7d5a3a43621928377484d",
+        "counts": {
+          "clear": 4973,
+          "bank": 12,
+          "repair": 15
+        },
+        "receipt": {
+          "clear": {
+            "id_sha256": "6d4403b16c2ae3164a54f3284c260d613d7f7646440cf6da36f82541a2760ccb",
+            "log_sha256": "3f5985305c0c3496b951ec3f1fa468eeaf067f4b7dff65a39bbd5cfd76e6bb38"
+          },
+          "bank": {
+            "id_sha256": "8fc0d75d55746c01fb49b525563a197058a6bd6e31813eeb03cd96fc3f23de70",
+            "log_sha256": "b2b9d98fcd901975a80f6312804c1adfbe235ecd3c965934fff378644707d0ad"
+          }
+        }
+      },
+      "receipt_sha256": "75bccd3d1628c07601f386d49105e88fe99e89cd8f5e89f21d2f17f2b71016e2",
+      "safety_sha256": "107c71322fe62efa6d982a4efc9de3fa189068da6b087276bbcbb64cb1c87dbb"
+    },
+    {
+      "start": 15000,
+      "end": 20000,
+      "geometry": {
+        "rank": 4,
+        "start": 15000,
+        "end": 20000,
+        "rows": 5000,
+        "boxes": 23308,
+        "donors": 227911,
+        "leaves": 14154,
+        "splits": 9154,
+        "source_sha256": "18d523696ef837643d1518e9072e03cf31f60065d39cc201c29d2faf77550660",
+        "sha256s": {
+          "rank04-15000-20000.ids": "c5aa78c8c743c77525894b188e3b0b104a005e8487ac82b56b0235f6ce23e261",
+          "rank04-15000-20000.trace.zst": "9dedd12936beb053cc792af31e574889c1662ad24f6361802bf1920c2524da09",
+          "rank04-15000-20000.lean.log": "d0b1cfaf495c54599e4dbe61b37adc476fa6cd6bf01cd7227662f3f30d1c3deb",
+          "rank04-15000-20000.emitter.log": "c7f469c09abc18a3d04e9943157a032102202cbe0024a793ba99cfba385eba8e",
+          "rank04-15000-20000.exit": "c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00"
+        },
+        "mode": "selected-cached-batch",
+        "manifest_sha256": "bcb2cb8f2a48d263cd321de915bffe7635cba01fcd58e5542d23f29cb4f0e056"
+      },
+      "safety": {
+        "rank": 4,
+        "start": 15000,
+        "end": 20000,
+        "rows": 5000,
+        "geometry_receipt_sha256": "f73bce2445cf68e80d61be790180aba794ffc226b172c658d70015d238fa6a3c",
+        "trace_sha256": "9dedd12936beb053cc792af31e574889c1662ad24f6361802bf1920c2524da09",
+        "flags_sha256": "ecae2636fa186bb0ce37c75db2fb705c95a858261b84d8d2fbc1177b00a22eea",
+        "bank_sha256": "61852ca520d7c38501b01805d5acff3a8e9e49653bf7d5a3a43621928377484d",
+        "counts": {
+          "clear": 4979,
+          "bank": 14,
+          "repair": 7
+        },
+        "receipt": {
+          "clear": {
+            "id_sha256": "c9041184988a47845311f45cc2b526513950f901de03da15be72a300e3756099",
+            "log_sha256": "d32e7e4aa6c59e214f3bdfec257a9389704c941f102ac0c62ba2199209db43bd"
+          },
+          "bank": {
+            "id_sha256": "5e092526dd74039bf6f866214eee9b86bcb20051ece7dba16799db1bee70fa9c",
+            "log_sha256": "8d4ea2a4b000a7dabb4e39c1a2deeea9b553e244e66d89fdbd438fd0b0ff176a"
+          }
+        }
+      },
+      "receipt_sha256": "f73bce2445cf68e80d61be790180aba794ffc226b172c658d70015d238fa6a3c",
+      "safety_sha256": "d65962f66bdc5ab23721b41c4d70d68cc71258bce4edf914be85ae28e8e4c664"
+    },
+    {
+      "start": 20000,
+      "end": 25000,
+      "geometry": {
+        "rank": 4,
+        "start": 20000,
+        "end": 25000,
+        "rows": 5000,
+        "boxes": 23078,
+        "donors": 232346,
+        "leaves": 14039,
+        "splits": 9039,
+        "source_sha256": "18d523696ef837643d1518e9072e03cf31f60065d39cc201c29d2faf77550660",
+        "sha256s": {
+          "rank04-20000-25000.ids": "42005b9698082e73e079e2f711ff305c7b4ef90a7fa8bc0460f65ab296fefd03",
+          "rank04-20000-25000.trace.zst": "48b917cef7128c8c1d9548375524106a3e801837bc114fa4690fe6d208623ccc",
+          "rank04-20000-25000.lean.log": "e14ecc8e285526ed64755979cfff481f494f11ebbdccdd5febdcb4d3445e7636",
+          "rank04-20000-25000.emitter.log": "29d88dc72622eeae0c96364f830fe0a841fb288be4cebbd59931a9ef94e16511",
+          "rank04-20000-25000.exit": "c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00"
+        },
+        "mode": "selected-cached-batch",
+        "manifest_sha256": "bcb2cb8f2a48d263cd321de915bffe7635cba01fcd58e5542d23f29cb4f0e056"
+      },
+      "safety": {
+        "rank": 4,
+        "start": 20000,
+        "end": 25000,
+        "rows": 5000,
+        "geometry_receipt_sha256": "eefc817bb26e57c5a25a1b2cb67af8de85d992d92a61e339828e52e079634184",
+        "trace_sha256": "48b917cef7128c8c1d9548375524106a3e801837bc114fa4690fe6d208623ccc",
+        "flags_sha256": "ecae2636fa186bb0ce37c75db2fb705c95a858261b84d8d2fbc1177b00a22eea",
+        "bank_sha256": "61852ca520d7c38501b01805d5acff3a8e9e49653bf7d5a3a43621928377484d",
+        "counts": {
+          "clear": 4976,
+          "bank": 10,
+          "repair": 14
+        },
+        "receipt": {
+          "clear": {
+            "id_sha256": "b13981a08d25bc7ff1b0fb7cdf308b2cf9b75d86ae336071ccff179229896e68",
+            "log_sha256": "ca9ec4c44ecdbc97d2e350106304cf8ddbb41130acaca911723b49d49f0a1607"
+          },
+          "bank": {
+            "id_sha256": "2ab0d30dd538813896ad3c1f53008ddb5e788294b3bfddf96baf8bf7c2460ee2",
+            "log_sha256": "c2cc7c3962b1c688b33511956d3af304e61af4793c14de92286b8f6425cfee46"
+          }
+        }
+      },
+      "receipt_sha256": "eefc817bb26e57c5a25a1b2cb67af8de85d992d92a61e339828e52e079634184",
+      "safety_sha256": "f654fdee0506b889c2b701d436ea53e85b61742bc3699bf956d1d369376aa25f"
+    },
+    {
+      "start": 25000,
+      "end": 30000,
+      "geometry": {
+        "rank": 4,
+        "start": 25000,
+        "end": 30000,
+        "rows": 5000,
+        "boxes": 23802,
+        "donors": 184978,
+        "leaves": 14401,
+        "splits": 9401,
+        "source_sha256": "18d523696ef837643d1518e9072e03cf31f60065d39cc201c29d2faf77550660",
+        "sha256s": {
+          "rank04-25000-30000.ids": "f1f921befc26c06b7314dbcbf6ecda838a28b56bbf0cd431a1a1b63c6a1e539e",
+          "rank04-25000-30000.trace.zst": "b75d777e4c4e9fde675c1b4f68290da663a7577a7e080b187f43c0be0c0da87d",
+          "rank04-25000-30000.lean.log": "65c13cdc8e1e34a40bc95211a3dcff6401d2442f6e903646b1f6b3fbfd506e24",
+          "rank04-25000-30000.emitter.log": "49200722f3574bdfeb84def11d3b9d54b7fb4e71cbf7976ebfbd150dd71cb064",
+          "rank04-25000-30000.exit": "c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00"
+        },
+        "mode": "selected-cached-batch",
+        "manifest_sha256": "bcb2cb8f2a48d263cd321de915bffe7635cba01fcd58e5542d23f29cb4f0e056"
+      },
+      "safety": {
+        "rank": 4,
+        "start": 25000,
+        "end": 30000,
+        "rows": 5000,
+        "geometry_receipt_sha256": "0eb5dfbd58bb83de1cef044db926ef2665cf3e834916c96b38d41e557360821d",
+        "trace_sha256": "b75d777e4c4e9fde675c1b4f68290da663a7577a7e080b187f43c0be0c0da87d",
+        "flags_sha256": "ecae2636fa186bb0ce37c75db2fb705c95a858261b84d8d2fbc1177b00a22eea",
+        "bank_sha256": "61852ca520d7c38501b01805d5acff3a8e9e49653bf7d5a3a43621928377484d",
+        "counts": {
+          "clear": 4973,
+          "bank": 20,
+          "repair": 7
+        },
+        "receipt": {
+          "clear": {
+            "id_sha256": "ea71f4f05d8fdcd380ae6d8a0f2a0726801b45cab040d76b2abd4ee11b12d5d6",
+            "log_sha256": "e506898d8167e8881da123a045725b7da9fac47b11af56becba0f357a1670d00"
+          },
+          "bank": {
+            "id_sha256": "af6aad7321989fdd0c482a25c8bcb08d67c546cdee21b0413da6c604bb0255e2",
+            "log_sha256": "23628dd0a724248058cdb57dff8c41be080d2656369501cb6a879246b6fb29ca"
+          }
+        }
+      },
+      "receipt_sha256": "0eb5dfbd58bb83de1cef044db926ef2665cf3e834916c96b38d41e557360821d",
+      "safety_sha256": "932fe3db6409be0893b376b37c6b51834a2a7391d443947d863a116f210e5402"
+    },
+    {
+      "start": 30000,
+      "end": 35000,
+      "geometry": {
+        "rank": 4,
+        "start": 30000,
+        "end": 35000,
+        "rows": 5000,
+        "boxes": 18938,
+        "donors": 279087,
+        "leaves": 11969,
+        "splits": 6969,
+        "source_sha256": "18d523696ef837643d1518e9072e03cf31f60065d39cc201c29d2faf77550660",
+        "sha256s": {
+          "rank04-30000-35000.ids": "dd104bba3792743c4d7045a1c70f0849f0f11eaf4232530b0ea90a76f316f826",
+          "rank04-30000-35000.trace.zst": "a1e0eea4dac0c6745d2db1f9e9542cb968f34217ac9d1f3851b7e31b2743f888",
+          "rank04-30000-35000.lean.log": "26babbfbf896607d289f16b2bbff2eb2108184a1f1b7cf948f08a10f53779cb7",
+          "rank04-30000-35000.emitter.log": "f3ca1d0bf47e9503749f0aff3199ce4d6bb68beb26c2a398743a6a9667a2bdcf",
+          "rank04-30000-35000.exit": "c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00"
+        },
+        "mode": "selected-cached-batch",
+        "manifest_sha256": "bcb2cb8f2a48d263cd321de915bffe7635cba01fcd58e5542d23f29cb4f0e056"
+      },
+      "safety": {
+        "rank": 4,
+        "start": 30000,
+        "end": 35000,
+        "rows": 5000,
+        "geometry_receipt_sha256": "0f7bc632003c70c4b2dcf456c9e472ee74296a2248c41be536180d44f18c7f29",
+        "trace_sha256": "a1e0eea4dac0c6745d2db1f9e9542cb968f34217ac9d1f3851b7e31b2743f888",
+        "flags_sha256": "ecae2636fa186bb0ce37c75db2fb705c95a858261b84d8d2fbc1177b00a22eea",
+        "bank_sha256": "61852ca520d7c38501b01805d5acff3a8e9e49653bf7d5a3a43621928377484d",
+        "counts": {
+          "clear": 4974,
+          "bank": 11,
+          "repair": 15
+        },
+        "receipt": {
+          "clear": {
+            "id_sha256": "ed01c8350251c4240f50b8807288a631e4c07e9856c0815f9208b46681bf1f55",
+            "log_sha256": "1731f41bd06a9bf2a0364413ff5b2a6ce66f077b3eae058bb3051fc533dd0be8"
+          },
+          "bank": {
+            "id_sha256": "a46127038887688af407fe5ba7a962f003801e61dd213470414fec94f138cd1d",
+            "log_sha256": "8a41831684b6a5511cc011d25c422ae3534184fac8c2e2d2ecf395cfff73711f"
+          }
+        }
+      },
+      "receipt_sha256": "0f7bc632003c70c4b2dcf456c9e472ee74296a2248c41be536180d44f18c7f29",
+      "safety_sha256": "452df79a5f509b3e995fdddd30c561cde22468fcf7799db61e934d33cfdefc70"
+    },
+    {
+      "start": 35000,
+      "end": 40000,
+      "geometry": {
+        "rank": 4,
+        "start": 35000,
+        "end": 40000,
+        "rows": 5000,
+        "boxes": 22350,
+        "donors": 185363,
+        "leaves": 13675,
+        "splits": 8675,
+        "source_sha256": "18d523696ef837643d1518e9072e03cf31f60065d39cc201c29d2faf77550660",
+        "sha256s": {
+          "rank04-35000-40000.ids": "6221139ef9e405ab0cae0d02c2fb188359dab4198940d7ac3fe44274625f3e93",
+          "rank04-35000-40000.trace.zst": "bdc3a19eaeb86eb0e7ddb4903bc716ec727c6d820acd603d59d5445b6ddcbcf2",
+          "rank04-35000-40000.lean.log": "6df4c1c549b4ceacf9231c885001f6cd8693bac4b84d4287ce84a5a3b256d2cf",
+          "rank04-35000-40000.emitter.log": "376275e098ae3af8145f18deb51bfa0669eb5fe46839d36480d01e83319a8f14",
+          "rank04-35000-40000.exit": "c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00"
+        },
+        "mode": "selected-cached-batch",
+        "manifest_sha256": "bcb2cb8f2a48d263cd321de915bffe7635cba01fcd58e5542d23f29cb4f0e056"
+      },
+      "safety": {
+        "rank": 4,
+        "start": 35000,
+        "end": 40000,
+        "rows": 5000,
+        "geometry_receipt_sha256": "49ed0ee6e34e03d1175bffd0d6a4831235d02f19c3bd365515c45d3f2fcb17b4",
+        "trace_sha256": "bdc3a19eaeb86eb0e7ddb4903bc716ec727c6d820acd603d59d5445b6ddcbcf2",
+        "flags_sha256": "ecae2636fa186bb0ce37c75db2fb705c95a858261b84d8d2fbc1177b00a22eea",
+        "bank_sha256": "61852ca520d7c38501b01805d5acff3a8e9e49653bf7d5a3a43621928377484d",
+        "counts": {
+          "clear": 4970,
+          "bank": 11,
+          "repair": 19
+        },
+        "receipt": {
+          "clear": {
+            "id_sha256": "2b59dbc6b67611eb7b1c442f866d0b4e428961ebc665f11b400ed539241d46b3",
+            "log_sha256": "ee492a7cc75f6ac008505c83281368e64ef7645ea040db013db396f5e58194db"
+          },
+          "bank": {
+            "id_sha256": "fd5a508d7a5ec0af3223aaa24e4eb9d03574d1535917224615122cc8e5c6a7b2",
+            "log_sha256": "4b4107ca34e73924c5d2fee02cec7a4a1f2df1ab30bcb883fe4104d111ade82f"
+          }
+        }
+      },
+      "receipt_sha256": "49ed0ee6e34e03d1175bffd0d6a4831235d02f19c3bd365515c45d3f2fcb17b4",
+      "safety_sha256": "72fb593ea530bb1d4688f60afb6b8939514dc57cb59bcc1dfb48906f02ac33ad"
+    },
+    {
+      "start": 40000,
+      "end": 45000,
+      "geometry": {
+        "rank": 4,
+        "start": 40000,
+        "end": 45000,
+        "rows": 5000,
+        "boxes": 21314,
+        "donors": 221058,
+        "leaves": 13157,
+        "splits": 8157,
+        "source_sha256": "18d523696ef837643d1518e9072e03cf31f60065d39cc201c29d2faf77550660",
+        "sha256s": {
+          "rank04-40000-45000.ids": "556532fb9982c0ab0d07415701fb35af3f0300994277efd2939968de7a469526",
+          "rank04-40000-45000.trace.zst": "51e863bedba514dcb35ca0ac759b4fe7f01c31ed0287a40c928d3593442fd2ab",
+          "rank04-40000-45000.lean.log": "dfd10c03c00521c37b7b97d48ba823ee7d3dcda82be663db6c167da26642005a",
+          "rank04-40000-45000.emitter.log": "92db46bf6fba6dd16945e7e0f322de5c51102fd9a53a75d6dd6a55cc3e03f285",
+          "rank04-40000-45000.exit": "c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00"
+        },
+        "mode": "selected-cached-batch",
+        "manifest_sha256": "bcb2cb8f2a48d263cd321de915bffe7635cba01fcd58e5542d23f29cb4f0e056"
+      },
+      "safety": {
+        "rank": 4,
+        "start": 40000,
+        "end": 45000,
+        "rows": 5000,
+        "geometry_receipt_sha256": "0a9192c8c8757c18f81c10412e4fab71fe0f34d328ca5e2be81521ec941c70f2",
+        "trace_sha256": "51e863bedba514dcb35ca0ac759b4fe7f01c31ed0287a40c928d3593442fd2ab",
+        "flags_sha256": "ecae2636fa186bb0ce37c75db2fb705c95a858261b84d8d2fbc1177b00a22eea",
+        "bank_sha256": "61852ca520d7c38501b01805d5acff3a8e9e49653bf7d5a3a43621928377484d",
+        "counts": {
+          "clear": 4983,
+          "bank": 10,
+          "repair": 7
+        },
+        "receipt": {
+          "clear": {
+            "id_sha256": "55b3bbcf21c2145e23be457a791bd05b3d0ff79f02787a154c55866f48debeab",
+            "log_sha256": "55126c74f2d6e8f54cc43dc047488d2ce001443443b43b9d3392819a57a8515c"
+          },
+          "bank": {
+            "id_sha256": "2521585bfbe058313502eb663cf68a8ef68bbe71805fdbef44a0446accc69b11",
+            "log_sha256": "ddaa87ef312c9da0d391ccf23dc6dd5337b971d2cc031c116e871464ef59d3a9"
+          }
+        }
+      },
+      "receipt_sha256": "0a9192c8c8757c18f81c10412e4fab71fe0f34d328ca5e2be81521ec941c70f2",
+      "safety_sha256": "704647c741d52bc24bfce1e62efb9e368778cf906c1788aa1ecad6d97525af44"
+    },
+    {
+      "start": 45000,
+      "end": 50000,
+      "geometry": {
+        "rank": 4,
+        "start": 45000,
+        "end": 50000,
+        "rows": 5000,
+        "boxes": 18122,
+        "donors": 250040,
+        "leaves": 11561,
+        "splits": 6561,
+        "source_sha256": "18d523696ef837643d1518e9072e03cf31f60065d39cc201c29d2faf77550660",
+        "sha256s": {
+          "rank04-45000-50000.ids": "1ded034448d050c5e43473cff7007eac2d7468a8879ebf7d0b650d7815009660",
+          "rank04-45000-50000.trace.zst": "9a210046598005e4138c55df83f556b73ebf61ceb76c487dcddfc9f9fdb4f3bd",
+          "rank04-45000-50000.lean.log": "17dbfe79995502315ed5a3bf592d15dde185e6aefac12ed1ff0eb3820837bce2",
+          "rank04-45000-50000.emitter.log": "146425e7162522a6d30499b63a4354a6d2d843238fff3f9ef91bde1ed12124e0",
+          "rank04-45000-50000.exit": "c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00"
+        },
+        "mode": "selected-cached-batch",
+        "manifest_sha256": "bcb2cb8f2a48d263cd321de915bffe7635cba01fcd58e5542d23f29cb4f0e056"
+      },
+      "safety": {
+        "rank": 4,
+        "start": 45000,
+        "end": 50000,
+        "rows": 5000,
+        "geometry_receipt_sha256": "69518abf3a1def9f074595fb74d5b1da4a8d7313b6232026710b468abcc34b49",
+        "trace_sha256": "9a210046598005e4138c55df83f556b73ebf61ceb76c487dcddfc9f9fdb4f3bd",
+        "flags_sha256": "ecae2636fa186bb0ce37c75db2fb705c95a858261b84d8d2fbc1177b00a22eea",
+        "bank_sha256": "61852ca520d7c38501b01805d5acff3a8e9e49653bf7d5a3a43621928377484d",
+        "counts": {
+          "clear": 4971,
+          "bank": 7,
+          "repair": 22
+        },
+        "receipt": {
+          "clear": {
+            "id_sha256": "1c02b6b1d73e012c2ad6363bfa696ca70a9d25bbc86c89dc45ae5b4b164b002d",
+            "log_sha256": "70d72a29dafa258e69558bc027e7a391d66a873ad88af7c0c5d5aa41fae1cee7"
+          },
+          "bank": {
+            "id_sha256": "4e5445d179b83ba305c715ab7247f0d54881ae290d54addcb8b68c2fe82584ee",
+            "log_sha256": "8562bf0aef76e6614f1ca0ef20d07468f171cb1bdff5193f7b4272a53888d7aa"
+          }
+        }
+      },
+      "receipt_sha256": "69518abf3a1def9f074595fb74d5b1da4a8d7313b6232026710b468abcc34b49",
+      "safety_sha256": "341bd2fe209349d1b9c7363503aacf82a2efccd5922e8f08cf555184c832868b"
+    },
+    {
+      "start": 50000,
+      "end": 55000,
+      "geometry": {
+        "rank": 4,
+        "start": 50000,
+        "end": 55000,
+        "rows": 5000,
+        "boxes": 24514,
+        "donors": 186664,
+        "leaves": 14757,
+        "splits": 9757,
+        "source_sha256": "18d523696ef837643d1518e9072e03cf31f60065d39cc201c29d2faf77550660",
+        "sha256s": {
+          "rank04-50000-55000.ids": "249276e65661038d3ee1fde0d11fa7b12416092f5873f9807fe954cd940342c2",
+          "rank04-50000-55000.trace.zst": "614921ae5e67f22f763910920e1f80c5e0c45fd96a451494e06ca504aa9e8250",
+          "rank04-50000-55000.lean.log": "020d947ce33558407899838f28baa2d2ce291aebb2c1f1bef704af450f34461a",
+          "rank04-50000-55000.emitter.log": "6ca02c1540d784cbccbcf211df4afd097d6c36ab548884c37c6b4fb1972e0ea0",
+          "rank04-50000-55000.exit": "c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00"
+        },
+        "mode": "selected-cached-batch",
+        "manifest_sha256": "17d2868e734c53df86f2a83cc8dd13414c66d10ddc55c3a82326cf72610e5a04"
+      },
+      "safety": {
+        "rank": 4,
+        "start": 50000,
+        "end": 55000,
+        "rows": 5000,
+        "geometry_receipt_sha256": "e1def54f8e975ded1a73832582b40677ae929e15a789850cd2080c254f31d9bb",
+        "trace_sha256": "614921ae5e67f22f763910920e1f80c5e0c45fd96a451494e06ca504aa9e8250",
+        "flags_sha256": "ecae2636fa186bb0ce37c75db2fb705c95a858261b84d8d2fbc1177b00a22eea",
+        "bank_sha256": "61852ca520d7c38501b01805d5acff3a8e9e49653bf7d5a3a43621928377484d",
+        "counts": {
+          "clear": 4967,
+          "bank": 20,
+          "repair": 13
+        },
+        "receipt": {
+          "clear": {
+            "id_sha256": "dd623aa0dfa9086f2f35e514f56274c971cc294e21d636bf966d75e267352b14",
+            "log_sha256": "6241f3bcfbee4e9988e10498d7a938d5fb136428d624092552a974f0a614dcd0"
+          },
+          "bank": {
+            "id_sha256": "bbec58a32a5b9b96517edeaa09e8dde0cdc5d1c8fa9086582ba2d15c2167601a",
+            "log_sha256": "e3ff4ea8989c48673f4b2789c07e5ee006e58c4a5423d6c383eb50ead6cc5223"
+          }
+        }
+      },
+      "receipt_sha256": "e1def54f8e975ded1a73832582b40677ae929e15a789850cd2080c254f31d9bb",
+      "safety_sha256": "8ff8f77a7b88285a1f5396f565daea025a4ec7f4fcd8bd9f8224b858d35e05ee"
+    },
+    {
+      "start": 55000,
+      "end": 60000,
+      "geometry": {
+        "rank": 4,
+        "start": 55000,
+        "end": 60000,
+        "rows": 5000,
+        "boxes": 23426,
+        "donors": 246628,
+        "leaves": 14213,
+        "splits": 9213,
+        "source_sha256": "18d523696ef837643d1518e9072e03cf31f60065d39cc201c29d2faf77550660",
+        "sha256s": {
+          "rank04-55000-60000.ids": "a8cfeb3f6e37d6705e16cd196a8560c54ebd306b406d5a5db5d785d2467fa08f",
+          "rank04-55000-60000.trace.zst": "764de6e7ad2e40020ea8e5e18c8351659c53a15519c5a0264dd380661413aecf",
+          "rank04-55000-60000.lean.log": "92cc3dede8fcc8b370c7b618f6ac065bd419581341873c644b610d1ad1ce6e7e",
+          "rank04-55000-60000.emitter.log": "8e59b2e326127bae3483445dd30e54606147e0ab0ae68e276831969ab49f20b8",
+          "rank04-55000-60000.exit": "c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00"
+        },
+        "mode": "selected-cached-batch",
+        "manifest_sha256": "17d2868e734c53df86f2a83cc8dd13414c66d10ddc55c3a82326cf72610e5a04"
+      },
+      "safety": {
+        "rank": 4,
+        "start": 55000,
+        "end": 60000,
+        "rows": 5000,
+        "geometry_receipt_sha256": "f180d54e5b60fff2a2f7446bfc7057ac02c804a5555c6da37684a978f38ed12f",
+        "trace_sha256": "764de6e7ad2e40020ea8e5e18c8351659c53a15519c5a0264dd380661413aecf",
+        "flags_sha256": "ecae2636fa186bb0ce37c75db2fb705c95a858261b84d8d2fbc1177b00a22eea",
+        "bank_sha256": "61852ca520d7c38501b01805d5acff3a8e9e49653bf7d5a3a43621928377484d",
+        "counts": {
+          "clear": 4937,
+          "bank": 35,
+          "repair": 28
+        },
+        "receipt": {
+          "clear": {
+            "id_sha256": "5b2f6a25d5faba5feaa9beaedfdc6adba76349b9a8ca9faaf8bdc0d377715860",
+            "log_sha256": "1d1b51a3f12b7435030644997137e76184220c0e93dfff182c48d9e65ef199ff"
+          },
+          "bank": {
+            "id_sha256": "228b94310c23806465ebebf24916809546e19b4667fbd669e682d5224c998238",
+            "log_sha256": "a7a24e49913aef8e7fef1f59723a5ac5ef02d0fa7c8acc0223af23a67c0e2efe"
+          }
+        }
+      },
+      "receipt_sha256": "f180d54e5b60fff2a2f7446bfc7057ac02c804a5555c6da37684a978f38ed12f",
+      "safety_sha256": "69818d7e2cb40cb75197310838f1ed1c9c567156d301d696570012288d412e11"
+    },
+    {
+      "start": 60000,
+      "end": 65000,
+      "geometry": {
+        "rank": 4,
+        "start": 60000,
+        "end": 65000,
+        "rows": 5000,
+        "boxes": 23616,
+        "donors": 261382,
+        "leaves": 14308,
+        "splits": 9308,
+        "source_sha256": "18d523696ef837643d1518e9072e03cf31f60065d39cc201c29d2faf77550660",
+        "sha256s": {
+          "rank04-60000-65000.ids": "19d2454f352ecb2a8be8dc70fd1840f0ce3ba783978f117e8079a60ee85f4f08",
+          "rank04-60000-65000.trace.zst": "fd40294660077ad51e9c42f7a842199ac3ecf382607df66735b3341d50c630ef",
+          "rank04-60000-65000.lean.log": "a239430f051f33d9ddad1b208cd2c10ef7411f580f968daf81b8307c5a611437",
+          "rank04-60000-65000.emitter.log": "1970fa63e185316c1260cd774ebb73456942c1eec05a02492966195ba9fa40ee",
+          "rank04-60000-65000.exit": "c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00"
+        },
+        "mode": "selected-cached-batch",
+        "manifest_sha256": "17d2868e734c53df86f2a83cc8dd13414c66d10ddc55c3a82326cf72610e5a04"
+      },
+      "safety": {
+        "rank": 4,
+        "start": 60000,
+        "end": 65000,
+        "rows": 5000,
+        "geometry_receipt_sha256": "8671b7e0cd2fa574593a55f583266dd33ead025c217c38968bd59f7ba03efb2c",
+        "trace_sha256": "fd40294660077ad51e9c42f7a842199ac3ecf382607df66735b3341d50c630ef",
+        "flags_sha256": "ecae2636fa186bb0ce37c75db2fb705c95a858261b84d8d2fbc1177b00a22eea",
+        "bank_sha256": "61852ca520d7c38501b01805d5acff3a8e9e49653bf7d5a3a43621928377484d",
+        "counts": {
+          "clear": 4926,
+          "bank": 38,
+          "repair": 36
+        },
+        "receipt": {
+          "clear": {
+            "id_sha256": "acf02200d1fb6960e17aa82237649d14fe9c0168e5c669e05c7cf12af76004ad",
+            "log_sha256": "71a7616f40e7ec6f260baf20b33178169fe670a24980cb7a92af93e07fff489f"
+          },
+          "bank": {
+            "id_sha256": "baad684ef19ad485675c795865bff555370e502f9c1a6b9b3232527732f4f22f",
+            "log_sha256": "75a7b468a1dc215ca400646ee26c2b36e9094bd602736ca252f3579bf892aae8"
+          }
+        }
+      },
+      "receipt_sha256": "8671b7e0cd2fa574593a55f583266dd33ead025c217c38968bd59f7ba03efb2c",
+      "safety_sha256": "fac675ee1fa5836a8e923e23a02e8bb2e34f981922203a229eb4ddec5d0737d5"
+    },
+    {
+      "start": 65000,
+      "end": 70000,
+      "geometry": {
+        "rank": 4,
+        "start": 65000,
+        "end": 70000,
+        "rows": 5000,
+        "boxes": 25640,
+        "donors": 207646,
+        "leaves": 15320,
+        "splits": 10320,
+        "source_sha256": "18d523696ef837643d1518e9072e03cf31f60065d39cc201c29d2faf77550660",
+        "sha256s": {
+          "rank04-65000-70000.ids": "c2bfb3809c07e46e4d0ea06e7db79af2eeca28bc0b51f7007b857a4101f78316",
+          "rank04-65000-70000.trace.zst": "cec69635678d0fd96a9223cec3bf10fe139a1fe584c8ca00cce789cfccee1e10",
+          "rank04-65000-70000.lean.log": "42f36afdf309b41d950ad25f5fb87d80c4b9be8ef58c252f9f006113c227154f",
+          "rank04-65000-70000.emitter.log": "e987b4f028be3514bcec3db440f04d8abef5668cd5dd49423a8754cba0df70a8",
+          "rank04-65000-70000.exit": "c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00"
+        },
+        "mode": "selected-cached-batch",
+        "manifest_sha256": "17d2868e734c53df86f2a83cc8dd13414c66d10ddc55c3a82326cf72610e5a04"
+      },
+      "safety": {
+        "rank": 4,
+        "start": 65000,
+        "end": 70000,
+        "rows": 5000,
+        "geometry_receipt_sha256": "9266558c1accf0efa4925b170528fcf3750593d9d8ffae6cc841c0af56aa8efb",
+        "trace_sha256": "cec69635678d0fd96a9223cec3bf10fe139a1fe584c8ca00cce789cfccee1e10",
+        "flags_sha256": "ecae2636fa186bb0ce37c75db2fb705c95a858261b84d8d2fbc1177b00a22eea",
+        "bank_sha256": "61852ca520d7c38501b01805d5acff3a8e9e49653bf7d5a3a43621928377484d",
+        "counts": {
+          "clear": 4947,
+          "bank": 34,
+          "repair": 19
+        },
+        "receipt": {
+          "clear": {
+            "id_sha256": "28c8c0b354d241e6164922a52aa7bed921a0053d0e5a208ef89e6371a11a3852",
+            "log_sha256": "4c1ad0fd9c0cfc8062beef7747198ae531838fb3550d1dccb2a554905d889460"
+          },
+          "bank": {
+            "id_sha256": "bf06d8f6437cfe9a26b6762f4578128a27f5912ddb64f188b86ca40c23ae6f06",
+            "log_sha256": "35eb1b8431c85ee40a98c214d7730bebaf88cb8b517e83959323063ae2a37444"
+          }
+        }
+      },
+      "receipt_sha256": "9266558c1accf0efa4925b170528fcf3750593d9d8ffae6cc841c0af56aa8efb",
+      "safety_sha256": "89b3ddb6a8d9a1c93abc004658089abd93b210b0e7e7249eda7432093c00df9a"
+    },
+    {
+      "start": 70000,
+      "end": 75000,
+      "geometry": {
+        "rank": 4,
+        "start": 70000,
+        "end": 75000,
+        "rows": 5000,
+        "boxes": 20396,
+        "donors": 291017,
+        "leaves": 12698,
+        "splits": 7698,
+        "source_sha256": "18d523696ef837643d1518e9072e03cf31f60065d39cc201c29d2faf77550660",
+        "sha256s": {
+          "rank04-70000-75000.ids": "4b980a32b9080d51dda3873f70022f6c6960da77b4aa9ad2803355297a5bffc8",
+          "rank04-70000-75000.trace.zst": "ea900190f1bdd6f7625cb1737a3e78987971b4ec25e260a8a932b40bd082ee99",
+          "rank04-70000-75000.lean.log": "c94a55b52ee968cb2fc7d0951097d35d1b8e6e769e01f1adc86d0ce5ff18dae6",
+          "rank04-70000-75000.emitter.log": "ea7eb6df7eaa563558bf32dd2c779175acfc8fd0a94ce3a3ddc168d4952bbc25",
+          "rank04-70000-75000.exit": "c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00"
+        },
+        "mode": "selected-cached-batch-resume",
+        "manifest_sha256": "4d6d4944946f77a410c56734feeeb2b56bf4a6ecf21d01567c86933bc4ea8d73"
+      },
+      "safety": {
+        "rank": 4,
+        "start": 70000,
+        "end": 75000,
+        "rows": 5000,
+        "geometry_receipt_sha256": "592887be0d2e0e64990662ff0ab6c9a4a5c52bc25ef641dde9493bd0fce4842f",
+        "trace_sha256": "ea900190f1bdd6f7625cb1737a3e78987971b4ec25e260a8a932b40bd082ee99",
+        "flags_sha256": "ecae2636fa186bb0ce37c75db2fb705c95a858261b84d8d2fbc1177b00a22eea",
+        "bank_sha256": "61852ca520d7c38501b01805d5acff3a8e9e49653bf7d5a3a43621928377484d",
+        "counts": {
+          "clear": 4935,
+          "bank": 34,
+          "repair": 31
+        },
+        "receipt": {
+          "clear": {
+            "id_sha256": "dbfcb3c5a64c4c34468a9f6f7f88aceec9b5b83d8cb41cae15ad622128fd21db",
+            "log_sha256": "c3d981acac344582af027b738d67f879b54171ac06bdaff820868e07ae05a725"
+          },
+          "bank": {
+            "id_sha256": "071c2bcfa7e589cf96ac40749dd2d88dc9fbcfa30739996adc20ea5d85ca9354",
+            "log_sha256": "dac35a5c0cd78609ae5203999b81d4d2c52174e5fb09afa90d5d18d1ea9218ff"
+          }
+        }
+      },
+      "receipt_sha256": "592887be0d2e0e64990662ff0ab6c9a4a5c52bc25ef641dde9493bd0fce4842f",
+      "safety_sha256": "bbaa85977634fa77644300874951e1b57f406664316a011fbe865b5db1ee90b8"
+    },
+    {
+      "start": 75000,
+      "end": 80000,
+      "geometry": {
+        "rank": 4,
+        "start": 75000,
+        "end": 80000,
+        "rows": 5000,
+        "boxes": 24466,
+        "donors": 212938,
+        "leaves": 14733,
+        "splits": 9733,
+        "source_sha256": "18d523696ef837643d1518e9072e03cf31f60065d39cc201c29d2faf77550660",
+        "sha256s": {
+          "rank04-75000-80000.ids": "4c36446295aecac38ed6f6ec364341394eee7ce78e67bd9551e0fe1a2643f2fb",
+          "rank04-75000-80000.trace.zst": "1539e8275196645848330354fd7ae15d5e7335a7011d09cfc39e79bf65bc70c0",
+          "rank04-75000-80000.lean.log": "d1369ef7bdf0aa83a5e3eb85736ad0d4e1cb4b00e7496567d131d0aad1e1d004",
+          "rank04-75000-80000.emitter.log": "068a045d4ed294f0f439925f870ca77f01afcf4d4e4a3a8df3a18d79bafd71bc",
+          "rank04-75000-80000.exit": "c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00"
+        },
+        "mode": "selected-cached-batch-resume",
+        "manifest_sha256": "4d6d4944946f77a410c56734feeeb2b56bf4a6ecf21d01567c86933bc4ea8d73"
+      },
+      "safety": {
+        "rank": 4,
+        "start": 75000,
+        "end": 80000,
+        "rows": 5000,
+        "geometry_receipt_sha256": "0dd0f61424f6843ae858dafa6d90616552ea617849a15560bcdad6687939bf4f",
+        "trace_sha256": "1539e8275196645848330354fd7ae15d5e7335a7011d09cfc39e79bf65bc70c0",
+        "flags_sha256": "ecae2636fa186bb0ce37c75db2fb705c95a858261b84d8d2fbc1177b00a22eea",
+        "bank_sha256": "61852ca520d7c38501b01805d5acff3a8e9e49653bf7d5a3a43621928377484d",
+        "counts": {
+          "clear": 4936,
+          "bank": 41,
+          "repair": 23
+        },
+        "receipt": {
+          "clear": {
+            "id_sha256": "95aa4eeeadcb4e8ae6f3509e0cb6493e382d099db5ab93abaa1d9be8a4f0dccc",
+            "log_sha256": "eaa30df631829ef9072001f1f9828f0e642014e976a993417277d6215949cc67"
+          },
+          "bank": {
+            "id_sha256": "6aecafd1b1f8b4a1b459402844174f20e822834d7c669b428d07d4615f19d178",
+            "log_sha256": "31a311277112e4a68b11888d5c626051ab48e57b72b78ed8e4b876217a3d8530"
+          }
+        }
+      },
+      "receipt_sha256": "0dd0f61424f6843ae858dafa6d90616552ea617849a15560bcdad6687939bf4f",
+      "safety_sha256": "840ed8a4963f2357bbc9bd3bf124fa8dee28be9325d615b70e7bee4b7452ec6c"
+    },
+    {
+      "start": 80000,
+      "end": 85000,
+      "geometry": {
+        "rank": 4,
+        "start": 80000,
+        "end": 85000,
+        "rows": 5000,
+        "boxes": 23564,
+        "donors": 202093,
+        "leaves": 14282,
+        "splits": 9282,
+        "source_sha256": "18d523696ef837643d1518e9072e03cf31f60065d39cc201c29d2faf77550660",
+        "sha256s": {
+          "rank04-80000-85000.ids": "6f77144dd315d11cfd9d50eafba57bbf1bebbe8c3b90635c63775d757cdfd07a",
+          "rank04-80000-85000.trace.zst": "3ea8bd35281ab0ef0d1c22a410e14b1b4d239fc9758be97611b153a4bbbcce20",
+          "rank04-80000-85000.lean.log": "0ff87729d67d735ca96bbabfb093a048e9715d1e47591acadccdfd288b101ce6",
+          "rank04-80000-85000.emitter.log": "2e004e61d5788d37ff0e90f03565b2561539f80ea039077dee0edb6734d02281",
+          "rank04-80000-85000.exit": "c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00"
+        },
+        "mode": "selected-cached-batch-resume",
+        "manifest_sha256": "4d6d4944946f77a410c56734feeeb2b56bf4a6ecf21d01567c86933bc4ea8d73"
+      },
+      "safety": {
+        "rank": 4,
+        "start": 80000,
+        "end": 85000,
+        "rows": 5000,
+        "geometry_receipt_sha256": "e3c68e22eb908e976f20b992f966506a2eb7cd594e21919ca453ad6847f26b40",
+        "trace_sha256": "3ea8bd35281ab0ef0d1c22a410e14b1b4d239fc9758be97611b153a4bbbcce20",
+        "flags_sha256": "ecae2636fa186bb0ce37c75db2fb705c95a858261b84d8d2fbc1177b00a22eea",
+        "bank_sha256": "61852ca520d7c38501b01805d5acff3a8e9e49653bf7d5a3a43621928377484d",
+        "counts": {
+          "clear": 4938,
+          "bank": 45,
+          "repair": 17
+        },
+        "receipt": {
+          "clear": {
+            "id_sha256": "e26c5359619d1c7ca124caedcadf5ea0a5676187465cc3f3e1902e40f15cee36",
+            "log_sha256": "1c42236fd787fb53f46bd71a3df9a6b1b93520d80d1f55c2a8684b73c6479884"
+          },
+          "bank": {
+            "id_sha256": "b3608b6a2fe0cc7beb44d890562eab33574f4b64397cf56cefdc7c1e01dbf675",
+            "log_sha256": "34f8e02e35bcbe06c3dcb8fd9a8384e0aadd584ce6730cb955bbc55c6590a31a"
+          }
+        }
+      },
+      "receipt_sha256": "e3c68e22eb908e976f20b992f966506a2eb7cd594e21919ca453ad6847f26b40",
+      "safety_sha256": "d2a488231a345af2e41d8d05b77442be3c63a3845f2c9647a4c9f48f7e22b90c"
+    },
+    {
+      "start": 85000,
+      "end": 90000,
+      "geometry": {
+        "rank": 4,
+        "start": 85000,
+        "end": 90000,
+        "rows": 5000,
+        "boxes": 20032,
+        "donors": 288175,
+        "leaves": 12516,
+        "splits": 7516,
+        "source_sha256": "18d523696ef837643d1518e9072e03cf31f60065d39cc201c29d2faf77550660",
+        "sha256s": {
+          "rank04-85000-90000.ids": "bc79b7fd2e67e2146d0046c5add6e0af60a681462cce84f1e535a4a2ab79b82d",
+          "rank04-85000-90000.trace.zst": "2571d6eae3b214f4c14b30328ddcd71c4a1cb229fb59561764b98b1cd32c1354",
+          "rank04-85000-90000.lean.log": "908cdf65faf7b3015b4f31c8b920b566285f0ad14e3a24c598335ba607ba0646",
+          "rank04-85000-90000.emitter.log": "92f65940c7cdae111b2a3b7dce5bc6da3f0484b5328f495c986bc5cb51faab1d",
+          "rank04-85000-90000.exit": "c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00"
+        },
+        "mode": "selected-cached-batch-resume",
+        "manifest_sha256": "4d6d4944946f77a410c56734feeeb2b56bf4a6ecf21d01567c86933bc4ea8d73"
+      },
+      "safety": {
+        "rank": 4,
+        "start": 85000,
+        "end": 90000,
+        "rows": 5000,
+        "geometry_receipt_sha256": "ebaf070b5f077f623758d36a1f525eebb403b95862736726a4fa370409d6bd86",
+        "trace_sha256": "2571d6eae3b214f4c14b30328ddcd71c4a1cb229fb59561764b98b1cd32c1354",
+        "flags_sha256": "ecae2636fa186bb0ce37c75db2fb705c95a858261b84d8d2fbc1177b00a22eea",
+        "bank_sha256": "61852ca520d7c38501b01805d5acff3a8e9e49653bf7d5a3a43621928377484d",
+        "counts": {
+          "clear": 4922,
+          "bank": 36,
+          "repair": 42
+        },
+        "receipt": {
+          "clear": {
+            "id_sha256": "9ef0154c2193caa46742bdd340994985595ee51a22bb30c677a11eeff48d6424",
+            "log_sha256": "4d3302ad3c6ec6f71d50264b77d3685f8fab36eb736fa0ab858d541ddb8da0c5"
+          },
+          "bank": {
+            "id_sha256": "6ce884e1bcb52681eef3f7730460eacf776e29447fc5adef17b40032430b9ef4",
+            "log_sha256": "fe180519f79b43b775af3cc348116e9914ef4d1aac62cd94999a7a891ba658d1"
+          }
+        }
+      },
+      "receipt_sha256": "ebaf070b5f077f623758d36a1f525eebb403b95862736726a4fa370409d6bd86",
+      "safety_sha256": "d149c0db532e3b60bae3ebc2174ebb42f2f1a2eff1d53aed3b4d486aac7b8f50"
+    },
+    {
+      "start": 90000,
+      "end": 95000,
+      "geometry": {
+        "rank": 4,
+        "start": 90000,
+        "end": 95000,
+        "rows": 5000,
+        "boxes": 24932,
+        "donors": 204765,
+        "leaves": 14966,
+        "splits": 9966,
+        "source_sha256": "18d523696ef837643d1518e9072e03cf31f60065d39cc201c29d2faf77550660",
+        "sha256s": {
+          "rank04-90000-95000.ids": "562212dc5e4fdd0d622fd1b1e9c8219c434475475e31ab74343703003f6b4e04",
+          "rank04-90000-95000.trace.zst": "ae1e69aef2eb6e6c8b3b3a88490f83b5b301861193c7af35c9997e6c4c7bba0a",
+          "rank04-90000-95000.lean.log": "fb70035ec20c050b9498cbcc9f78851186aa83fad9ed45e324e878ebe21aa33a",
+          "rank04-90000-95000.emitter.log": "51d580e6d66035851e624226c0501090a3d63a4394634bd9842de9e4ad6f1278",
+          "rank04-90000-95000.exit": "c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00"
+        },
+        "mode": "selected-cached-batch-resume",
+        "manifest_sha256": "4d6d4944946f77a410c56734feeeb2b56bf4a6ecf21d01567c86933bc4ea8d73"
+      },
+      "safety": {
+        "rank": 4,
+        "start": 90000,
+        "end": 95000,
+        "rows": 5000,
+        "geometry_receipt_sha256": "e640e74f9086ccec275665c643e698cd407c53d18cd4d57385d3f7a034db4a7a",
+        "trace_sha256": "ae1e69aef2eb6e6c8b3b3a88490f83b5b301861193c7af35c9997e6c4c7bba0a",
+        "flags_sha256": "ecae2636fa186bb0ce37c75db2fb705c95a858261b84d8d2fbc1177b00a22eea",
+        "bank_sha256": "61852ca520d7c38501b01805d5acff3a8e9e49653bf7d5a3a43621928377484d",
+        "counts": {
+          "clear": 4941,
+          "bank": 31,
+          "repair": 28
+        },
+        "receipt": {
+          "clear": {
+            "id_sha256": "20d3dface7894cce0e873905c195797ba2169be2de275419fb7a224032c8d0fb",
+            "log_sha256": "1a53e0bfb7f0d35b83b43995adf99725470f665131f8db1a855b33de012a0463"
+          },
+          "bank": {
+            "id_sha256": "08ad6fdf1c8eac41213c1242cd42034d7f1047912129384bee032f1f97207b81",
+            "log_sha256": "91579e4846bef6c256383bae1ca552f0491f5f266277c87c67967cde5cc7e93b"
+          }
+        }
+      },
+      "receipt_sha256": "e640e74f9086ccec275665c643e698cd407c53d18cd4d57385d3f7a034db4a7a",
+      "safety_sha256": "cf30fe93250d08ebb373698c621269f60974002457d0dd2ab155bb3711093a85"
+    },
+    {
+      "start": 95000,
+      "end": 100000,
+      "geometry": {
+        "rank": 4,
+        "start": 95000,
+        "end": 100000,
+        "rows": 5000,
+        "boxes": 23822,
+        "donors": 248503,
+        "leaves": 14411,
+        "splits": 9411,
+        "source_sha256": "18d523696ef837643d1518e9072e03cf31f60065d39cc201c29d2faf77550660",
+        "sha256s": {
+          "rank04-95000-100000.ids": "f9ff1cbad4d82b375cca95e1b9235f697b3a2fbf5f3b4b0f584015f08b45a7ce",
+          "rank04-95000-100000.trace.zst": "40480f2d3095d79f3106e18f1e1e3fa5e799588431915a14839d74b7105393d1",
+          "rank04-95000-100000.lean.log": "d3557026f731072f370c694e31d8aa3ad9a572f71b77a119346bd79690cea997",
+          "rank04-95000-100000.emitter.log": "d481bc535576888cff174319b38a150c8a31a8ba139ef72beaffa9ab60f568a4",
+          "rank04-95000-100000.exit": "c5bea6d5172950ed3fc3f0433afd51fc1913e545f5dd34c849c65dc166209a00"
+        },
+        "mode": "selected-cached-batch-resume",
+        "manifest_sha256": "4d6d4944946f77a410c56734feeeb2b56bf4a6ecf21d01567c86933bc4ea8d73"
+      },
+      "safety": {
+        "rank": 4,
+        "start": 95000,
+        "end": 100000,
+        "rows": 5000,
+        "geometry_receipt_sha256": "cffa7890f6c473a151974f94114136e4bbd8dcf7f31d3178a911834c28ae6909",
+        "trace_sha256": "40480f2d3095d79f3106e18f1e1e3fa5e799588431915a14839d74b7105393d1",
+        "flags_sha256": "ecae2636fa186bb0ce37c75db2fb705c95a858261b84d8d2fbc1177b00a22eea",
+        "bank_sha256": "61852ca520d7c38501b01805d5acff3a8e9e49653bf7d5a3a43621928377484d",
+        "counts": {
+          "clear": 4974,
+          "bank": 13,
+          "repair": 13
+        },
+        "receipt": {
+          "clear": {
+            "id_sha256": "e835bdca7b637529bdc6b5a5a3f6e47134205f8ad749ba18c7eedd3bf1ad71c2",
+            "log_sha256": "4f54c935b79e1f684e967db477c850c773469922950cc9c46b1198b0c87769f1"
+          },
+          "bank": {
+            "id_sha256": "e8a7ef22358e62b2f7086947afdb8fa8e863a85b0eaa02ffa7e37365dc3cc28e",
+            "log_sha256": "3976c9bd70929d239a64e956ea5cda87457efb4589c395851a9fa12dc609bc4e"
+          }
+        }
+      },
+      "receipt_sha256": "cffa7890f6c473a151974f94114136e4bbd8dcf7f31d3178a911834c28ae6909",
+      "safety_sha256": "4c3739b155e0eb639329e4e8fc7ac5f9ed7eb840d2b1cc87d9af11293fc2f150"
+    }
+  ]
+}

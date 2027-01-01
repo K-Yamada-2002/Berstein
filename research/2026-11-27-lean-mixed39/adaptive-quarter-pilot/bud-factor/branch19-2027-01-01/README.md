@@ -157,3 +157,83 @@ hashes. Combined archive SHA256:
 The raw traces are reproducible using the pinned original row and
 first-band files, batch emitter and native checker; no acceptance
 credit is based only on an archive digest.
+
+## Physical state and a common certificate interface
+
+The rooted invariant also composes with the full original classical
+height/cut argument: [HazelRootedInterval19](source/HazelRootedInterval19.lean)
+proves `branch_both_interval_of_rooted_certificates`. The following
+stronger invariant tracks the forward automaton state of each actual
+prefix, with the terminal-state relation of the existing chart retained.
+
+* [HazelStateShape19](source/HazelStateShape19.lean) proves that finite
+  backward shape envelopes with a predecessor-state condition are
+  sound, and supplies a selector preserving the physical state.
+* [HazelStateCover19](source/HazelStateCover19.lean) proves the stateful
+  tree rule and the transport from geometric bands to the exact live
+  masks. The [actual local replay](receipts/stateful/state-local-replay.log)
+  accepts two state-aware donations at the outstanding ordinary row.
+* [HazelStateInterval19](source/HazelStateInterval19.lean) proves
+  `branch_both_interval_of_stateful_certificates`, including root,
+  recursive coverage, residual census, all cuts, and classical
+  Lagrange/Markov membership, conditional on the complete certificate
+  hypotheses. The actual state-aware local replay is only one sub-box,
+  not the full row.
+* [HazelRootedTrim19](source/HazelRootedTrim19.lean),
+  [HazelStateTrim19](source/HazelStateTrim19.lean) and
+  [HazelTrimmedStateCover19](source/HazelTrimmedStateCover19.lean)
+  check the hull of physically possible shape intersections inside a
+  box. The [probe](receipts/stateful/state-trim-probe.log) returns
+  `NONE` on two former hard boxes and narrows two others, with all
+  claims made in integer-grid enclosures. The full ordinary-row and
+  rank-5-row attempts still failed, and are not certificate receipts.
+* **[HazelNormalPolicy19](source/HazelNormalPolicy19.lean)** gives one
+  semantic row predicate `RowPolicy` with old, moving, rooted, stateful
+  and state-trim tree adapters. The theorem
+  `branch_both_interval_of_policy_certificates` uses these predicates
+  as the common seam, avoiding another copy of the global interval
+  proof whenever a local certificate format changes.
+
+Kernel output for all these theorem families contains only standard
+axioms `propext`, `Classical.choice`, `Quot.sound`, not
+`sorryAx`. See [the policy interval log](receipts/stateful/normal-policy-interval.log).
+The conditional theorem has not yet had all hypotheses instantiated;
+no spectral endpoint is changed.
+
+## Rank 4: first 100,000 rows
+
+The first 100,000 of the 929,167 exact rank-4 rows passed both local
+geometry and selected safety: 449,734 boxes, 4,552,747 geometric donors.
+99,166 are clear, 442 use the existing bank, and 392 replacement
+witnesses independently passed the native hybrid checker. The exact
+ID partition and hashes are audited by
+[audit-rank4-jan1.py](tools/audit-rank4-jan1.py), and the
+[aggregate](receipts/rank4/rank04-jan1-aggregate.json) has no unresolved
+selected-safe IDs in this prefix.
+
+Raw replay archive SHA256:
+`ac631ec18f8099aa24f581a1872c13204ec70e328d58f17f2ee7f1b677e69a57`.
+[Member digests](receipts/rank4/rank4-members.sha256).
+This is a prefix of rank 4 (not the first 100,000 arbitrary global rows)
+and not a complete global verification.
+
+A further protection replay accepted one requested root (730641,205)
+with 3,097 recursive trees checked, 22,995 boxes and 99,438 donors.
+Four other requested roots still failed at the chosen search limit.
+The fact that a root passes independently does not by itself close
+rank-5 row 1118416; its selected safety remains 766,883/766,884.
+
+The fourth root extends the accepted bank from 4,498 to 4,499 roots.
+All 3,097 new job headers were compared with the exact effective rank
+on their row/atom pairs; the Lean bank root join checks all 23,302
+headers (20,559 unique job keys) and rejects the removed-root negative
+control. Bank monotonicity was checked as well, so old selected-safe
+witnesses remain eligible. See the [rank comparison](receipts/rank5/bank-plus12.rank-check.json)
+and [bank join](receipts/rank5/bank-plus12.root.log).
+
+Reproduce the actual state-aware local check:
+```
+lean --run source/HazelStateLocalReplay19.lean rows chart flags bank-plus11.txt \
+  receipts/stateful/ordinary-state-hole.trace receipts/stateful/ordinary-state-hole.req \
+  268435456 1048576 local
+```

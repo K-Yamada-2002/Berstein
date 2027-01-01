@@ -1,0 +1,16 @@
+HazelRootedTrim19.lean:27:15: warning: This simp argument is unused:
+  Rat.cast_max
+
+Hint: Omit it from the simp argument list.
+  simp only [Rat.cast_ma̵x̵,̵R̵a̵t̵.̵c̵a̵s̵t̵_̵m̵in]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+HazelRootedTrim19.lean:100:20: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [hNot,̵i̵f̵_̵f̵a̵l̵s̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Berstein.HazelRootedTrim19.rooted_trim_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRootedTrim19.trimmed_donor_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

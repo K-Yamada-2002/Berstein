@@ -170,3 +170,13 @@ impossible for any finite ternary continued fraction. The rooted local
 Lean check accepts that box by exclusion; this is not a spectral gap.
 All 766,884 rank-5 geometry rows have passed; 766,883 have selected safe
 witnesses, with only row 1118416 remaining. See the 1 January index.
+
+The 1 January continuation proves the full conditional interval theorem
+using the rooted and then state-aware history invariant. The main
+interface for subsequent **local** checker formats is now
+`HazelNormalPolicy19.RowPolicy`: old, moving-pair, rooted, stateful and
+trimmed certificates all imply one policy, which
+`branch_both_interval_of_policy_certificates` composes with the
+existing full path and height checks. See the linked progress index.
+The first 100,000 rank-4 rows passed both local geometry and selected
+safety. The full conditional theorem is not yet instantiated.

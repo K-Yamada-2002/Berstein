@@ -1,0 +1,2 @@
+'Berstein.HazelStateShape19.state_no_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelStateShape19.selector_of_stateful_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]

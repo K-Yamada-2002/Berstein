@@ -1,0 +1,2 @@
+'Berstein.HazelTrimmedStateCover19.trim_tree_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelTrimmedStateCover19.trim_ordinary_tree_masks' depends on axioms: [propext, Classical.choice, Quot.sound]

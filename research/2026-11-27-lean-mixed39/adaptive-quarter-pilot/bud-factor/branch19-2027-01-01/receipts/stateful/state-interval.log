@@ -1,0 +1,3 @@
+'Berstein.HazelStateInterval19.branch_both_interval_of_stateful_certificates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

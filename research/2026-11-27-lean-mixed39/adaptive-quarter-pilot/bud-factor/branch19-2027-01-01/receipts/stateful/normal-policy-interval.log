@@ -1,0 +1,5 @@
+'Berstein.HazelNormalPolicy19.branch_both_interval_of_policy_certificates' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Berstein.HazelNormalPolicy19.normal_from_policies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelNormalPolicy19.trim_row_policy' depends on axioms: [propext, Classical.choice, Quot.sound]
