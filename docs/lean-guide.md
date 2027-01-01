@@ -187,3 +187,5 @@ the final full-target row. Rank-4 prefix 130,000 likewise passed.
 The last ordinary leaf has explicit Lean-checked finite state/shape
 witnesses from both root seeds for each arm independently; further
 single-arm exclusion alone cannot eliminate that leaf as a whole.
+Final 1 January rank-4 prefix: 150,000 rows fully verified for
+geometry and selected safety, with no unresolved IDs in that prefix.

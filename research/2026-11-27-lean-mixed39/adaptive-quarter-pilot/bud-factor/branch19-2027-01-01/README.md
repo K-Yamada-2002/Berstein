@@ -292,3 +292,27 @@ The checked rank-4 prefix also reached 130,000 rows, all selected safe.
 The added 30,000 rows have 105,546 geometry boxes and 1,124,218 donors;
 all additional 146 replacement rows passed the exact native checker.
 See [the extended aggregate](receipts/rank4/rank04-jan1-aggregate-extended.json).
+
+## Final 1 January rank-4 receipt
+
+The first **150,000 / 929,167** rank-4 rows passed both geometry
+and selected safety. This includes 621,418 geometric boxes, 6,393,930
+geometric donors, 148,795 clear rows, 601 bank-protected rows, and
+604 accepted replacement rows (392 + 146 + 66). The exact contiguous
+prefix partition has no unresolved IDs. See the
+[final aggregate](receipts/rank4/rank04-jan1-aggregate-final.json).
+
+The additional 50,000 raw geometry trees, ID partitions, repair traces
+and final selected rank-5 trace/bank are saved in the second archive,
+SHA256 `6af6e7edc9f30470d4fa0e364c4b8ff756fd4add1ff38300f4d3aa6104150d09`,
+[member hashes](receipts/rank4/final-members.sha256).
+No new global Lean interval is claimed.
+
+A separate bounded pair diagnostic for the last ordinary leaf
+enumerated exact finite words of length at most 28, with opposite
+root seeds, chart walks, equal length parity and the prescribed
+shape ranges. The [diagnostic](receipts/stateful/ordinary-joint-ratio28.json)
+did not find a pair whose outward width ratio was wholly contained
+in the target ratio box; its closest screened relative distance
+was about 2e-9. This is a finite search, not an impossibility proof
+for the physical pair or the classical spectra.
