@@ -1,0 +1,3 @@
+'Berstein.HazelRootedCover19.rooted_tree_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRootedCover19.rooted_ordinary_tree_masks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRootedCover19.rooted_normal_from_trees' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1000,3 +1000,14 @@ coverage are kernel checked; the actual local pair and a negative
 control were replayed. This neither changes the spectral interval nor
 claims closure of the full ordinary row.
 See [proofs and receipts](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/branch19-2027-01-01/README.md).
+
+A second 1 January Lean improvement: preserve the actual entrance-word
+history in the ready predicate and prove a finite outer cover of the
+reachable reverse continued-fraction shapes, including every terminal
+seed. The new rooted checker can discard a closed parameter box proved
+physically unreachable, rather than requiring coverage of all real
+parameters inside the coarse chart. A separately reconstructed exact
+outward census diagnoses an abstract donor-model hole inside such an
+unreachable shape region. The local dead-box acceptance and selector
+soundness were verified; no new whole spectral interval is claimed.
+All rank-5 geometry is replayed, with one selected normal row outstanding.

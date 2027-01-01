@@ -1,0 +1,2 @@
+LOCAL 0 row 1095431: { rows := 0, boxes := 1, donors := 1, leaves := 1, splits := 0 }
+rooted ordinary locals: { rows := 1, boxes := 1, donors := 1, leaves := 1, splits := 0 }

@@ -160,3 +160,13 @@ The new checker verifies overlap at the same physical width ratio,
 rather than insisting that separate fixed inward projections overlap.
 It accepts a previously unresolved local box in ordinary row 1095431;
 the full row is not yet accepted. The verified spectral endpoint is unchanged.
+
+The same 1 January draft also verifies that actual finite continued-fraction
+histories extend the two initial entrance words. The new rooted-ready
+selector permits an exact unreachable-box check. At one of the last
+ordinary row's difficult boxes, an independent outer census found a real
+hole in the **abstract** local donor model, but the shape parameter is
+impossible for any finite ternary continued fraction. The rooted local
+Lean check accepts that box by exclusion; this is not a spectral gap.
+All 766,884 rank-5 geometry rows have passed; 766,883 have selected safe
+witnesses, with only row 1118416 remaining. See the 1 January index.

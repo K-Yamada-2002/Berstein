@@ -1,0 +1,2 @@
+'Berstein.HazelReachableShape19.hole_2122_unreachable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelReachableShape19.pair_inv_shapes' depends on axioms: [propext, Classical.choice, Quot.sound]

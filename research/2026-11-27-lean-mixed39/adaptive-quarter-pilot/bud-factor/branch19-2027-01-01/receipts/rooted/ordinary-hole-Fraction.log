@@ -1,0 +1,69 @@
+axes 16661 16715
+{
+  "scope": "optimistic outer union of all legal local normal donors at one abstract parameter, not a spectral gap",
+  "axes": [
+    16661,
+    16715
+  ],
+  "all_pairs": 278488614,
+  "rectangle_candidates": 11478,
+  "possible_bins": 79,
+  "outer_hits": 0,
+  "left_witness": [
+    [
+      1,
+      3,
+      2,
+      1,
+      1,
+      3,
+      1,
+      1
+    ],
+    [
+      1,
+      3,
+      2,
+      3,
+      1,
+      2,
+      3
+    ],
+    34,
+    30,
+    -313,
+    8,
+    64
+  ],
+  "right_witness": [
+    [
+      1,
+      3,
+      2,
+      2,
+      1,
+      3,
+      3,
+      1
+    ],
+    [
+      1,
+      3,
+      3,
+      2,
+      1,
+      1
+    ],
+    32,
+    40,
+    268,
+    7,
+    75
+  ],
+  "width_decimal": 5.36399416639306e-13,
+  "parameters": {
+    "a": "332551774525/1099511627776",
+    "b": "1659347696097177/4503599627370496",
+    "r": "31695133043/137438953472"
+  }
+}
