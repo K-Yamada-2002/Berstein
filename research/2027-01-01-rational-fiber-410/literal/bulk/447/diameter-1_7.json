@@ -1,0 +1,19 @@
+{
+  "t": "447/109",
+  "dimension_lower": "1/7",
+  "stem_lengths": [
+    5,
+    5
+  ],
+  "extreme_loop_indices": [
+    19,
+    2
+  ],
+  "diam_K_lower": "5302130279575/7645684609633692",
+  "diam_K_minus_K_lower": "5302130279575/3822842304816846",
+  "left_stem_width_upper": "241/287984",
+  "diam_K_lower_decimal": 0.0006934801198697401,
+  "diam_K_minus_K_lower_decimal": 0.0013869602397394802,
+  "left_stem_width_upper_decimal": 0.0008368520473359631,
+  "diam_K_lower_gt_power10": -4
+}

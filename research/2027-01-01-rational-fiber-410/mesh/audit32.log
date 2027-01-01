@@ -1,0 +1,80 @@
+audit family 0 41/10 32
+audit family 1 20501/5000 32
+audit family 2 10251/2500 5
+audit family 3 20503/5000 32
+audit family 4 2563/625 4
+audit family 5 4101/1000 5
+audit family 6 10253/2500 3
+audit family 7 20507/5000 32
+audit family 8 5127/1250 32
+audit family 9 20509/5000 32
+audit family 10 2051/500 6
+audit family 11 775/189 32
+audit family 12 857/209 32
+audit family 13 525/128 32
+audit family 14 808/197 32
+audit family 15 898/219 32
+audit family 16 816/199 32
+audit family 17 734/179 32
+audit family 18 693/169 32
+audit family 19 652/159 32
+audit family 20 611/149 18
+audit family 21 570/139 32
+audit family 22 529/129 32
+audit family 23 488/119 32
+audit family 24 447/109 32
+audit family 25 853/208 32
+audit family 26 406/99 32
+audit family 27 771/188 32
+audit family 28 365/89 14
+audit family 29 689/168 32
+audit family 30 324/79 32
+audit family 31 607/148 32
+audit family 32 890/217 32
+audit family 33 283/69 32
+audit family 34 767/187 32
+audit family 35 242/59 32
+audit family 36 685/167 32
+audit family 37 443/108 32
+audit family 38 644/157 32
+audit family 39 845/206 32
+audit left 0 19398
+audit left 1 27100
+audit left 2 28683
+audit left 3 30020
+audit left 4 31533
+audit left 5 32094
+audit left 6 33889
+audit left 7 33891
+audit left 8 34132
+audit left 9 34134
+audit left 10 37843
+audit left 11 56084
+audit left 12 65617
+audit left 13 69202
+audit left 14 88103
+audit left 15 106344
+audit left 16 124585
+audit left 17 142826
+audit left 18 161067
+audit left 19 179308
+audit left 20 189569
+audit left 21 207804
+audit left 22 219167
+audit left 23 229104
+audit left 24 232689
+audit left 25 243587
+audit left 26 255646
+audit left 27 265677
+audit left 28 270204
+audit left 29 280311
+audit left 30 298453
+audit left 31 318027
+audit left 32 336744
+audit left 33 355649
+audit left 34 359234
+audit left 35 378633
+audit left 36 398786
+audit left 37 418757
+audit left 38 437718
+audit left 39 457933

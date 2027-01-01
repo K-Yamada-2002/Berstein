@@ -1,0 +1,42 @@
+{
+  "raw_H": [
+    12,
+    124,
+    -175,
+    17
+  ],
+  "loops": 170,
+  "min_left_loop_length": 15,
+  "max_left_loop_length": 36,
+  "min_right_loop_length": 18,
+  "max_right_loop_length": 39,
+  "seam_interface_pairs": 16,
+  "padding_interfaces": 3,
+  "padding_words": [
+    [
+      0,
+      "122",
+      ""
+    ],
+    [
+      0,
+      "222",
+      ""
+    ],
+    [
+      1,
+      "121",
+      ""
+    ]
+  ],
+  "guard": "139957/34155",
+  "central_rectangle": [
+    "935535/228169",
+    "212013/51680"
+  ],
+  "guard_margin": "19349192/7793112195",
+  "exact_min_gap": "243567/95637258312690955464376",
+  "weights_sum": 100106257,
+  "weight_denominator": 100000000,
+  "strict_dimension_lower": "1/7"
+}

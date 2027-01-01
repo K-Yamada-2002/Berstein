@@ -1,0 +1,67 @@
+{
+  "families": 40,
+  "samples_per_family": 32,
+  "known_rational_points": 40,
+  "safe_pairs": 1372,
+  "all_pairs": 1600,
+  "point_only_13_families": {
+    "witness_enclosures": 10230,
+    "distinct_lower": 9235,
+    "max_step": "90637179370979/1000000000000000000",
+    "max_step_decimal": 9.0637179370979e-05,
+    "max_step_witness_enclosures": [
+      [
+        4101604278074866310,
+        4101604278074866311
+      ],
+      [
+        4101694915254237288,
+        4101694915254237289
+      ]
+    ]
+  },
+  "point_only_15_families": {
+    "witness_enclosures": 16612,
+    "distinct_lower": 15563,
+    "max_step": "57708293381251/1000000000000000000",
+    "max_step_decimal": 5.7708293381251e-05,
+    "max_step_witness_enclosures": [
+      [
+        4101637206960856038,
+        4101637206960856040
+      ],
+      [
+        4101694915254237288,
+        4101694915254237289
+      ]
+    ]
+  },
+  "all_families": {
+    "witness_enclosures": 457933,
+    "distinct_lower": 450198,
+    "max_step": "856556527419/250000000000000000",
+    "max_step_decimal": 3.426226109676e-06,
+    "max_step_witness_enclosures": [
+      [
+        4100139907157115272,
+        4100139907157115275
+      ],
+      [
+        4100143333383224945,
+        4100143333383224948
+      ]
+    ]
+  },
+  "safe_outer_gaps": 428148,
+  "all_outer_gaps": 428148,
+  "safe_largest_gap": [
+    "640646871/156250000",
+    "41001433331/10000000000"
+  ],
+  "all_largest_gap": [
+    "640646871/156250000",
+    "41001433331/10000000000"
+  ],
+  "rounded_scale": 10000000000,
+  "witness_scale": 1000000000000000000
+}

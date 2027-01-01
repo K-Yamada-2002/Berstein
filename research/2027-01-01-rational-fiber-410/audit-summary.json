@@ -1,0 +1,160 @@
+{
+  "base_main": "841cdc8",
+  "scope": "strict finite rational fibers and restricted-family geometry; no classical interval/gap claim and no globally best gap claim",
+  "short_denominator_rational_levels": 30,
+  "denominator_max": 220,
+  "uniform_strict_dimension_lower": "1/7",
+  "literal_uniform_lower": "1/8",
+  "new_literal_certificates": 29,
+  "new_literal_small_denominator_certificates": 27,
+  "new_extra_rational_levels": [
+    "2866/699",
+    "2907/709"
+  ],
+  "all_new_literal_digit_and_matrix_audits": true,
+  "fresh_literal_and_rigidity_byte_replay": true,
+  "graph_pressure_certificates": 32,
+  "all_independent_graph_transition_pressure_audits": true,
+  "source_only_raw_graph_regeneration_tests": [
+    "525",
+    "2866",
+    "845-full"
+  ],
+  "regenerated_raw_hashes_match_and_exact_audit_replay": true,
+  "rigidity_exact_rank_cases": 29,
+  "40_family_mesh": {
+    "families": 40,
+    "samples_per_family": 32,
+    "known_rational_points": 40,
+    "safe_pairs": 1372,
+    "all_pairs": 1600,
+    "point_only_13_families": {
+      "witness_enclosures": 10230,
+      "distinct_lower": 9235,
+      "max_step": "90637179370979/1000000000000000000",
+      "max_step_decimal": 9.0637179370979e-05,
+      "max_step_witness_enclosures": [
+        [
+          4101604278074866310,
+          4101604278074866311
+        ],
+        [
+          4101694915254237288,
+          4101694915254237289
+        ]
+      ]
+    },
+    "point_only_15_families": {
+      "witness_enclosures": 16612,
+      "distinct_lower": 15563,
+      "max_step": "57708293381251/1000000000000000000",
+      "max_step_decimal": 5.7708293381251e-05,
+      "max_step_witness_enclosures": [
+        [
+          4101637206960856038,
+          4101637206960856040
+        ],
+        [
+          4101694915254237288,
+          4101694915254237289
+        ]
+      ]
+    },
+    "all_families": {
+      "witness_enclosures": 457933,
+      "distinct_lower": 450198,
+      "max_step": "856556527419/250000000000000000",
+      "max_step_decimal": 3.426226109676e-06,
+      "max_step_witness_enclosures": [
+        [
+          4100139907157115272,
+          4100139907157115275
+        ],
+        [
+          4100143333383224945,
+          4100143333383224948
+        ]
+      ]
+    },
+    "safe_outer_gaps": 428148,
+    "all_outer_gaps": 428148,
+    "safe_largest_gap": [
+      "640646871/156250000",
+      "41001433331/10000000000"
+    ],
+    "all_largest_gap": [
+      "640646871/156250000",
+      "41001433331/10000000000"
+    ],
+    "rounded_scale": 10000000000,
+    "witness_scale": 1000000000000000000
+  },
+  "40_family_independent_audit": {
+    "independent_digit_recurrence": true,
+    "independent_event_sweep": true,
+    "all_return_identities": true,
+    "levels": 40,
+    "safe_pairs": 1372,
+    "witness_chain": {
+      "witness_enclosures": 457933,
+      "distinct_lower": 450198,
+      "max_step": "856556527419/250000000000000000",
+      "max_step_decimal": 3.426226109676e-06,
+      "max_step_witness_enclosures": [
+        [
+          4100139907157115272,
+          4100139907157115275
+        ],
+        [
+          4100143333383224945,
+          4100143333383224948
+        ]
+      ]
+    },
+    "outer_gaps": 428148,
+    "all_baselines_replayed": true
+  },
+  "42_family_independent_witness_mesh": {
+    "levels": 42,
+    "safe_ordered_pairs": 1468,
+    "hole": [
+      "640646871/156250000",
+      "41001433331/10000000000"
+    ],
+    "two_smallest_denominator_levels": [
+      "2866/699",
+      "2907/709"
+    ],
+    "old40": {
+      "witness_enclosures": 457933,
+      "distinct_lower": 450198,
+      "max_step": "856556527419/250000000000000000",
+      "max_step_decimal": 3.426226109676e-06,
+      "local_enclosures": 0,
+      "local_distinct_lower": 0,
+      "local_max_step": "856556527419/250000000000000000",
+      "local_max_step_decimal": 3.426226109676e-06
+    },
+    "old40_plus_two_points": {
+      "witness_enclosures": 457935,
+      "distinct_lower": 450200,
+      "max_step": "3267246316783/1000000000000000000",
+      "max_step_decimal": 3.267246316783e-06,
+      "local_enclosures": 2,
+      "local_distinct_lower": 2,
+      "local_max_step": "1008896448887/500000000000000000",
+      "local_max_step_decimal": 2.017792897774e-06
+    },
+    "new42": {
+      "witness_enclosures": 474519,
+      "distinct_lower": 466782,
+      "max_step": "3267246316783/1000000000000000000",
+      "max_step_decimal": 3.267246316783e-06,
+      "local_enclosures": 686,
+      "local_distinct_lower": 684,
+      "local_max_step": "137782317989/1000000000000000000",
+      "local_max_step_decimal": 1.37782317989e-07
+    }
+  },
+  "interval_registry_changed": false
+}

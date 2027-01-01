@@ -1,0 +1,42 @@
+{
+  "levels": 42,
+  "safe_ordered_pairs": 1468,
+  "hole": [
+    "640646871/156250000",
+    "41001433331/10000000000"
+  ],
+  "two_smallest_denominator_levels": [
+    "2866/699",
+    "2907/709"
+  ],
+  "old40": {
+    "witness_enclosures": 457933,
+    "distinct_lower": 450198,
+    "max_step": "856556527419/250000000000000000",
+    "max_step_decimal": 3.426226109676e-06,
+    "local_enclosures": 0,
+    "local_distinct_lower": 0,
+    "local_max_step": "856556527419/250000000000000000",
+    "local_max_step_decimal": 3.426226109676e-06
+  },
+  "old40_plus_two_points": {
+    "witness_enclosures": 457935,
+    "distinct_lower": 450200,
+    "max_step": "3267246316783/1000000000000000000",
+    "max_step_decimal": 3.267246316783e-06,
+    "local_enclosures": 2,
+    "local_distinct_lower": 2,
+    "local_max_step": "1008896448887/500000000000000000",
+    "local_max_step_decimal": 2.017792897774e-06
+  },
+  "new42": {
+    "witness_enclosures": 474519,
+    "distinct_lower": 466782,
+    "max_step": "3267246316783/1000000000000000000",
+    "max_step_decimal": 3.267246316783e-06,
+    "local_enclosures": 686,
+    "local_distinct_lower": 684,
+    "local_max_step": "137782317989/1000000000000000000",
+    "local_max_step_decimal": 1.37782317989e-07
+  }
+}

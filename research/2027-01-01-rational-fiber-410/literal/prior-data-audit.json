@@ -1,0 +1,10 @@
+{
+  "source": "research/2026-12-14-balanced-rational/pairs.txt.gz",
+  "source_main_commit": "841cdc8",
+  "uncompressed_sha256": "41c30349a49a9335d9e60b69784059ddaf921f04d5431494b61bf641b368d26a",
+  "rows": 6184,
+  "selected_reduced_rationals_in_window": 30,
+  "exact_window": ["41/10", "2051/500"],
+  "denominator_max": 220,
+  "membership_is_previously_verified": true
+}

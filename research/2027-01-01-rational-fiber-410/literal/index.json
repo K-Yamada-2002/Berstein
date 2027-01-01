@@ -1,0 +1,302 @@
+[
+  {
+    "t": "242/59",
+    "file": "bulk/242/accepted.json",
+    "s": "1/7",
+    "stem": [
+      "121212",
+      "212211"
+    ],
+    "loops": 64,
+    "diam_K_lower": "127950286280518/1254112766920501851",
+    "prior_known_membership": true
+  },
+  {
+    "t": "283/69",
+    "file": "bulk/283/accepted.json",
+    "s": "1/7",
+    "stem": [
+      "2122",
+      "12121"
+    ],
+    "loops": 67,
+    "diam_K_lower": "37735673544267/71407447139056336",
+    "prior_known_membership": true
+  },
+  {
+    "t": "324/79",
+    "file": "bulk/324/accepted.json",
+    "s": "1/7",
+    "stem": [
+      "12121",
+      "2122"
+    ],
+    "loops": 48,
+    "diam_K_lower": "5568733162059081/8103690904407578650",
+    "prior_known_membership": true
+  },
+  {
+    "t": "365/89",
+    "file": "bulk/365/accepted.json",
+    "s": "1/7",
+    "stem": [
+      "12122",
+      "2123"
+    ],
+    "loops": 14,
+    "diam_K_lower": "5311207084/14711681260899",
+    "prior_known_membership": true
+  },
+  {
+    "t": "406/99",
+    "file": "bulk/406/accepted.json",
+    "s": "1/7",
+    "stem": [
+      "2123",
+      "12122"
+    ],
+    "loops": 565,
+    "diam_K_lower": "12282926520741093433841/31753696429327140660802991",
+    "prior_known_membership": true
+  },
+  {
+    "t": "443/108",
+    "file": "bulk/443/accepted.json",
+    "s": "1/7",
+    "stem": [
+      "121212",
+      "21221"
+    ],
+    "loops": 572,
+    "diam_K_lower": "100785841997322530283623/666047827695229939875774969",
+    "prior_known_membership": true
+  },
+  {
+    "t": "447/109",
+    "file": "bulk/447/accepted.json",
+    "s": "1/7",
+    "stem": [
+      "21112",
+      "12112"
+    ],
+    "loops": 38,
+    "diam_K_lower": "5302130279575/7645684609633692",
+    "prior_known_membership": true
+  },
+  {
+    "t": "488/119",
+    "file": "bulk/488/accepted.json",
+    "s": "1/7",
+    "stem": [
+      "12122",
+      "2123"
+    ],
+    "loops": 803,
+    "diam_K_lower": "456233328275241926471236/2931015183109292106209978505",
+    "prior_known_membership": true
+  },
+  {
+    "t": "529/129",
+    "file": "bulk/529/accepted.json",
+    "s": "1/7",
+    "stem": [
+      "12122",
+      "2123"
+    ],
+    "loops": 2372,
+    "diam_K_lower": "245881341415796505812220531/2426381880119376952613672087282",
+    "prior_known_membership": true
+  },
+  {
+    "t": "570/139",
+    "file": "bulk/570/accepted.json",
+    "s": "1/7",
+    "stem": [
+      "2122",
+      "12121"
+    ],
+    "loops": 136,
+    "diam_K_lower": "1775537246853087602952/6256748738679604299844163",
+    "prior_known_membership": true
+  },
+  {
+    "t": "607/148",
+    "file": "bulk/607/accepted.json",
+    "s": "1/7",
+    "stem": [
+      "2122",
+      "12121"
+    ],
+    "loops": 170,
+    "diam_K_lower": "2801554161887551472783/4291721060486349407526000",
+    "prior_known_membership": true
+  },
+  {
+    "t": "611/149",
+    "file": "bulk/611/accepted.json",
+    "s": "1/7",
+    "stem": [
+      "2122",
+      "12121"
+    ],
+    "loops": 18,
+    "diam_K_lower": "8013214602/27096937087835",
+    "prior_known_membership": true
+  },
+  {
+    "t": "644/157",
+    "file": "bulk/644/accepted.json",
+    "s": "1/7",
+    "stem": [
+      "2122",
+      "12121"
+    ],
+    "loops": 2142,
+    "diam_K_lower": "56923955522666397886727027/236368590305692486087940267638",
+    "prior_known_membership": true
+  },
+  {
+    "t": "652/159",
+    "file": "bulk/652/accepted.json",
+    "s": "1/7",
+    "stem": [
+      "2122",
+      "12121"
+    ],
+    "loops": 426,
+    "diam_K_lower": "1207365273148166627773/3946569560472098046407000",
+    "prior_known_membership": true
+  },
+  {
+    "t": "685/167",
+    "file": "bulk/685/accepted.json",
+    "s": "1/7",
+    "stem": [
+      "121212",
+      "21221"
+    ],
+    "loops": 93,
+    "diam_K_lower": "1560350676069055207/10631306418928533235494",
+    "prior_known_membership": true
+  },
+  {
+    "t": "689/168",
+    "file": "bulk/689/accepted.json",
+    "s": "1/7",
+    "stem": [
+      "12122",
+      "2123"
+    ],
+    "loops": 9316,
+    "diam_K_lower": "63747851745984055533957671461/219910101580326307091583307857903",
+    "prior_known_membership": true
+  },
+  {
+    "t": "693/169",
+    "file": "bulk/693/accepted.json",
+    "s": "1/7",
+    "stem": [
+      "2122",
+      "12121"
+    ],
+    "loops": 187,
+    "diam_K_lower": "580716103792632704/1873936198713817556087",
+    "prior_known_membership": true
+  },
+  {
+    "t": "734/179",
+    "file": "bulk/734/accepted.json",
+    "s": "1/7",
+    "stem": [
+      "12121",
+      "2122"
+    ],
+    "loops": 35,
+    "diam_K_lower": "89364372153729/297286802578650284",
+    "prior_known_membership": true
+  },
+  {
+    "t": "767/187",
+    "file": "bulk/767/accepted.json",
+    "s": "1/7",
+    "stem": [
+      "12112",
+      "21112"
+    ],
+    "loops": 770,
+    "diam_K_lower": "22631510926672906322950/97658748958221174153677497",
+    "prior_known_membership": true
+  },
+  {
+    "t": "771/188",
+    "file": "bulk/771/accepted.json",
+    "s": "1/7",
+    "stem": [
+      "2123",
+      "12122"
+    ],
+    "loops": 975,
+    "diam_K_lower": "7550834397118182238940421/27253957585296764549948637920",
+    "prior_known_membership": true
+  },
+  {
+    "t": "816/199",
+    "file": "bulk/816/accepted.json",
+    "s": "1/7",
+    "stem": [
+      "12121",
+      "2122"
+    ],
+    "loops": 3209,
+    "diam_K_lower": "8313324368143542562403489587/33852033413910276908893963635219",
+    "prior_known_membership": true
+  },
+  {
+    "t": "845/206",
+    "file": "bulk/845/accepted.json",
+    "s": "1/8",
+    "stem": [
+      "2122",
+      "12121"
+    ],
+    "loops": 1148,
+    "diam_K_lower": "11917187744602294845654752/48107661990659591549801043565",
+    "prior_known_membership": true
+  },
+  {
+    "t": "853/208",
+    "file": "bulk/853/accepted.json",
+    "s": "1/7",
+    "stem": [
+      "12122",
+      "2123"
+    ],
+    "loops": 2114,
+    "diam_K_lower": "4070353371925611727024521922/12086424750176394550661349146223",
+    "prior_known_membership": true
+  },
+  {
+    "t": "890/217",
+    "file": "bulk/890/accepted.json",
+    "s": "1/7",
+    "stem": [
+      "12121",
+      "2122"
+    ],
+    "loops": 242,
+    "diam_K_lower": "18499256777367092943/22537501968102025344466",
+    "prior_known_membership": true
+  },
+  {
+    "t": "898/219",
+    "file": "bulk/898/accepted.json",
+    "s": "1/7",
+    "stem": [
+      "2122",
+      "12121"
+    ],
+    "loops": 3526,
+    "diam_K_lower": "417018425949000806363157383/3042683184027093554378052612697",
+    "prior_known_membership": true
+  }
+]

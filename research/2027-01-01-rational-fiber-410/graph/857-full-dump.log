@@ -1,0 +1,11 @@
+roots 2
+processed 0 discovered 4
+processed 100000 discovered 107997
+complete graph 186978
+best-dfs.json prefix 24 23 cycle 33 33
+best-dfs.json prefix 20 23 cycle 22 28
+best-dfs.json prefix 26 27 cycle 10 10
+best-dfs.json prefix 26 25 cycle 6 6
+best-dfs.json prefix 24 23 cycle 5 5
+best-dfs.json prefix 36 31 cycle 1 1
+dump 164103 base prefix 5 5

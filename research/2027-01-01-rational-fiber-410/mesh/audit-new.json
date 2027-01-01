@@ -1,0 +1,18 @@
+{
+  "levels": 15,
+  "safe_pairs": 171,
+  "all_pairs_checked": 225,
+  "all_grid_return_identities_replayed": true,
+  "outer_gaps": 4462,
+  "largest_outer_gap": [
+    "2050818699/500000000",
+    "256356181/62500000"
+  ],
+  "all_pair_outer_gaps": 4462,
+  "witness_enclosures": 19979,
+  "distinct_witness_lower": 19236,
+  "max_actual_witness_chain_step": "30844846883014307537/500000000000000000000000",
+  "physical_diameter_bounds_checked": true,
+  "point_only_control_max_step": "49189546337028601277/500000000000000000000000",
+  "old_hole_local_controls_checked": true
+}
