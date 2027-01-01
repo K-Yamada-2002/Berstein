@@ -2348,3 +2348,15 @@ version remains separate until it is independently replayed.
   the 671 six-block core reaches exactly the same unique B7 extension as
   the 677 core. Thus the more complex pair switching is unnecessary for
   this particular accepted language. [Proof and replay](../research/2026-12-31-context-synchronization/README.md).
+- **Distinguish a failed H2 rank repair from an actual fixed-source hole.**
+  At the former source box #4, discard the rank and normalize nothing:
+  exclude the exact physical sum interval with the literal 33-word
+  language, first via complete live-suffix hull subdivision and then
+  independently via full-word substring checks and universal CF bounds.
+  Both exhaust their frontiers, even after removing eleven extra left
+  prefix digits back to root 1231 while keeping the right prefix
+  111111231222312113. Hence no amount of nested depth in that fixed
+  source can help. Changing the right prefix or the prescribed left
+  root/language remains possible. The small excluded interval is inside
+  the established classical spectra, not a true spectral gap.
+  [Theorem and exact replay](../research/2027-01-01-h2-fixed-right-fiber/README.md).

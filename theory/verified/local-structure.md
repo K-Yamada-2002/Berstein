@@ -526,3 +526,16 @@ periodic, while for degree four it is nonperiodic and has
 two-sided dilation deviations. This is a necessary property of
 a plateau endpoint, with no assertion that any particular gap
 exists.
+
+## Fixed-source H2 fiber obstruction (1 January 2027)
+
+For the explicit 33-forbidden-word language, the sum of 3 and the
+two continued-fraction cylinders with outward prefixes 1231 and
+111111231222312113 excludes the closed rational interval
+[4.31161631615486877496, 4.31161631615486877504].
+The proof exhausts the entire legal infinite-pair frontier using
+two independent exact outer-hull checks. Rewinding all eleven variable
+left digits to root 1231 is insufficient while keeping the long right
+prefix. This is a failure of this particular source, not a gap in the
+classical spectra: the interval already lies in the established
+component. [Theorem, language binding and independent replays](../../research/2027-01-01-h2-fixed-right-fiber/README.md).
