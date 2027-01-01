@@ -490,3 +490,30 @@ rejects 2,356,004 nonrepair atoms. This caught a real input-list
 mistake before a subsequent demand extraction was credited.
 Both logs and source are preserved. No geometry proof is
 inferred merely from this combinatorial audit.
+
+## 14. Exact next repair wave, prepared rather than claimed closed
+
+Starting from the 4,795 literal-entrance donor atoms and the final
+wave-13 mask, using the per-parent and common conditional proof
+alternatives first and all complete raw historical cache banks,
+the exact recorded-choice traversal prepares wave 14:
+9,939,077 queries, 2,074,492 active demand rows, 239,170,248
+demanded atoms. **384,818 repair rows / 1,701,816 repair atoms**
+remain, compared to 457,098 / 2,199,738 in wave 13. The repair count
+is down 72,280 rows (15.8%) and 497,922 atoms (22.6%); this compares
+successive waves with different masks, roots and available proofs,
+not a controlled causal attribution to one method.
+
+The independent one-pass demand audit accepts all roots and
+verifies the partition into 1,701,816 explicit repair atoms
+and 237,468,432 supported atoms, zero invalid. It scans 7,946,594
+records and 555,684,687 dependency spans. The next repair itself
+is **not done** and there is still no closed table or new spectral
+interval. The exact demand mask hash is
+`35cb3b6f542a5b2fbd86f4d08140c182229d69230c7f1a1af573440d641b95ad`;
+repair list
+`b9895cd5496a4fa591f4f706b2ab909d265940e2eb37eeb266ec99e4ee164928`.
+The raw checkpoint is separately preserved as a compressed archive
+with SHA256
+`a8fcbf374365a6c2e40d3bf6ef43afb8dcf85ea9f7a5de91475ea468d552b648`;
+see `wave14/` for manifest, logs and exact replay command.

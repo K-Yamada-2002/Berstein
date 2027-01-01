@@ -1,0 +1,20 @@
+after conditional-per-parent records 11 spans 801 tested 11
+after conditional-alt records 22 spans 3760 tested 22
+after or13/final-raw records 457120 spans 6825230 tested 445587
+after or12/repair records 955288 spans 14104694 tested 924679
+after or11/final-raw records 1555800 spans 23571521 tested 1497997
+after or10/final-raw records 2268698 spans 36346587 tested 2177072
+after bank9/9 records 3014938 spans 46385918 tested 2885326
+after bank9/8 records 4078405 spans 164817480 tested 3901849
+after bank9/7 records 5566324 spans 321685898 tested 4585527
+after bank9/6 records 7052236 spans 484155356 tested 4850190
+after bank9/5 records 7792249 spans 548303323 tested 4868221
+after bank9/4 records 7934562 spans 555210269 tested 4868864
+after bank9/3 records 7945985 spans 555657767 tested 4868895
+after bank9/2 records 7946574 spans 555683604 tested 4868896
+after bank9/1 records 7946594 spans 555684687 tested 4868896
+ROOT incidences 4795 DEMAND 239170248 REPAIR 1701816 VERIFIED_RECORD 237468432 INVALID 0 records 7946594 spans 555684687
+
+real	0m28.353s
+user	0m22.492s
+sys	0m4.610s
