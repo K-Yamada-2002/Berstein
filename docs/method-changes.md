@@ -2414,3 +2414,18 @@ version remains separate until it is independently replayed.
   [Short entrance at 4.1002](../research/2027-01-01-level-41002/README.md) ·
   [exact 4.1](../research/2027-01-01-level-410/README.md) ·
   [grid, residual transfer and mixed-arm geometry](../research/2027-01-01-grid-residual/README.md).
+- **Target rational heights inside a specific restricted-model hole.**
+  Instead of re-running an unchanged grid, select the exact least
+  denominator 775/189 and near-midpoint 857/209 in the previous
+  11-family restricted hole, after checking both are already known
+  positive-dimensional point witnesses. Short guarded entrances and
+  enriched literal return families give strict dimension >1/8 at
+  both, with explicit difference-set physical diameters far larger
+  than the original six-return-prefixed certificates. In the
+  13-family safe mixed mesh, at least 12,748 distinct actual points
+  and a maximal chain step ≤0.000098379093 in [4.1,4.102] improve
+  the old eleven-family mesh and point-only control. The restricted
+  outer hole moves to (4.101501104,4.101599482), not a classical
+  gap. This suggests exact low-denominator 525/128 (and 808/197)
+  as next structural test targets only after prior records are checked.
+  [Theorems, exact control and complete replay](../research/2027-01-01-restricted-hole-extension/README.md).
