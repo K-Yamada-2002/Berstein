@@ -1,0 +1,69 @@
+{
+  "required": [
+    "44286563893/76863781017",
+    "177260649517/307416992753"
+  ],
+  "rows": [
+    {
+      "vertex": 25,
+      "pred": 16,
+      "pred_state": 21,
+      "pred_live": [],
+      "replace2": 24,
+      "nodes": 118,
+      "root_hit": [
+        1,
+        "10/13",
+        24
+      ],
+      "frontier": 34,
+      "possible": true
+    },
+    {
+      "vertex": 25,
+      "pred": 42,
+      "pred_state": 26,
+      "pred_live": [],
+      "replace2": 14,
+      "nodes": 68,
+      "root_hit": [
+        1,
+        "10/13",
+        24
+      ],
+      "frontier": 34,
+      "possible": true
+    },
+    {
+      "vertex": 25,
+      "pred": 45,
+      "pred_state": 26,
+      "pred_live": [
+        "2"
+      ],
+      "replace2": null,
+      "nodes": 76,
+      "root_hit": [
+        1,
+        "10/13",
+        24
+      ],
+      "frontier": 34,
+      "possible": true
+    },
+    {
+      "vertex": 33,
+      "pred": 28,
+      "pred_state": 21,
+      "pred_live": [
+        "312112"
+      ],
+      "replace2": 24,
+      "nodes": 14,
+      "root_hit": null,
+      "frontier": 0,
+      "possible": false
+    }
+  ],
+  "scope": "exact inverse ratio support; empty frontier and no fixed-root hit excludes all histories"
+}

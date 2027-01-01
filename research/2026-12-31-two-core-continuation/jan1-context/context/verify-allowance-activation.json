@@ -1,0 +1,31 @@
+{
+  "vertices": 47,
+  "edges": 117,
+  "implicit_activation_states": [
+    [
+      17,
+      [],
+      [
+        "11312112"
+      ]
+    ],
+    [
+      21,
+      [],
+      [
+        "21311231"
+      ]
+    ],
+    [
+      21,
+      [
+        "312112"
+      ],
+      [
+        "21311231",
+        "312112"
+      ]
+    ]
+  ],
+  "scope": "corrected direct residual lists equal actual activated monitor"
+}

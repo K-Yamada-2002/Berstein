@@ -1,0 +1,10 @@
+{
+  "audited_boxes": 1,
+  "unprocessed": 0,
+  "donations": 3,
+  "rank_rows": 3,
+  "pruned_impossible_histories": 0,
+  "remaining_leaves": 0,
+  "complete": true,
+  "scope": "exact partial local partition only; no global interval proof"
+}

@@ -1,0 +1,11 @@
+Independent activated-prefix audit initially rejected a prototype
+cost comparison. The direct core-start monitor carries newly arriving
+cores implicitly, so its residual list must include the core at state17
+or state21 before calculating an old-rank allowance. Corrected source
+adds these residuals, and verify-allowance-activation.py verifies equality
+to the independent rooted activated monitor at all 47 vertices and 117
+edges. The three affected source contexts are 17/empty, 21/empty and
+21/312112. All positive partial partitions included here are the rerun
+corrected receipts and their independent raw-rank/geometry audits.
+Earlier invalid receipts are not promoted. Simple right rewind donor
+states27/15 with partial36 do not involve these implicit activations.

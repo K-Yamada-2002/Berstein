@@ -1,0 +1,87 @@
+{
+  "left": [
+    [
+      20,
+      [
+        "1312112"
+      ]
+    ]
+  ],
+  "edges": [
+    {
+      "previous": [
+        21,
+        [
+          "21311231"
+        ]
+      ],
+      "source": [
+        22,
+        []
+      ],
+      "replacement": [
+        15,
+        [
+          "1311231"
+        ]
+      ],
+      "weight_increase": 1
+    },
+    {
+      "previous": [
+        21,
+        [
+          "21311231",
+          "312112"
+        ]
+      ],
+      "source": [
+        22,
+        [
+          "12112"
+        ]
+      ],
+      "replacement": [
+        15,
+        [
+          "1311231"
+        ]
+      ],
+      "weight_increase": 1
+    },
+    {
+      "previous": [
+        26,
+        []
+      ],
+      "source": [
+        22,
+        []
+      ],
+      "replacement": [
+        15,
+        []
+      ],
+      "weight_increase": 1
+    },
+    {
+      "previous": [
+        26,
+        [
+          "2"
+        ]
+      ],
+      "source": [
+        22,
+        []
+      ],
+      "replacement": null,
+      "weight_increase": null
+    }
+  ],
+  "donor_chart": [
+    27,
+    36
+  ],
+  "scope": "all three nonexceptional incoming contexts of right state22; exceptional context separate"
+}

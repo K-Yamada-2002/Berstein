@@ -2308,3 +2308,20 @@ version remains separate until it is independently replayed.
   the literal suffix graph independently checked. Symbolic growth gain
   is very small. No forward closure for the relaxed language and no
   interval gain. [Draft records](../research/2026-12-31-two-core-continuation/jan1/README.md).
+
+- **Contextual right rewind, exact coupled geometry and moving-band
+  chains (draft):** fixed-right fiber obstruction separately proved in
+  #202; the exact rewrite append-left3 / right-terminal3->2 covers a
+  prior failed source box for three actual predecessor contexts.
+  The exceptional predecessor forces a nine-digit suffix; direct
+  projective corner/Bernstein width enclosures and exact original-hand
+  preimage clipping reduce the unresolved local partition to 67 leaves
+  (1,343 independently checked donor fragments; no queued boxes).
+  Explicitly correct the implicit state17/21 core activation in local
+  prototypes and independently verify 47-vertex/117-edge equivalence.
+  A shared-source Mobius-difference bound proves moving donor-band
+  overlaps, requiring exterior endpoint bounds only; actual residual
+  sample added exact width ~1.05e-8 via seven bands and five overlaps
+  independently checked. These are partial local proofs, not a global
+  interval gain; stage7 complete 533->531, no stage8.
+  [Contextual audit and generic overlap lemma](../research/2026-12-31-two-core-continuation/jan1-context/README.md).

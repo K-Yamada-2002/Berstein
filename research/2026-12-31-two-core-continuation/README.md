@@ -105,3 +105,14 @@ rows checked and complete exact disjoint audit. New stage 7 frozen list.
 A third-post literal relaxation is strictly larger and preserves exact H2;
 its guard is independently bounded with outward integer DP. It has no
 central-cover certificate.
+
+## 1 January contextual continuation
+
+[Contextual repair and stage 7](jan1-context/README.md): the complete
+frozen pass is 533 -> 531, and no global cover is closed. The independent
+fixed-right local fiber theorem is on main (#202). A one-right-digit
+rewrite repairs an entire failed source box for three incoming contexts;
+the exceptional live-suffix context retains 67 exact partial-partition
+leaves after necessary preimage trimming. Coupled moving-band overlap
+gives independently checked additional local coverage. The actual
+activated residual correction and all exact audit receipts are recorded.
