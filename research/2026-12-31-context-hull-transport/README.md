@@ -348,8 +348,11 @@ No closed cover, new spectral interval, or true gap is asserted.
 ## 1 January continuation
 
 [Exact alternative-choice demand, monotone cache compaction, and
-wave-10 continuation](jan1/README.md) records the next bounded run.
-The previous wave-9 partial receipt has been fully reassembled and
-independently audited. The conditional root interval remains the same;
-the full geometric closure and the spectral interval claim remain
-unproved.
+moving-band and actual-source diagnostics](jan1/README.md) records the
+next run. Waves 9–12 are fully completed and independently audited;
+wave-13 demand is prepared but not pruned. The conditional root
+interval remains the same. Five formerly failing parameter-leaf
+residuals have independent exact moving-band cover certificates.
+The actual physical root entry also passes the original local
+checker when restricted to its verified shape/ratio box. Neither
+result gives the full geometric closure or a new spectral interval.

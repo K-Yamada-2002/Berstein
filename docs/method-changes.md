@@ -2389,3 +2389,42 @@ version remains separate until it is independently replayed.
   sets in a full wave-10 control. This reduces recomputation, not
   mathematical proof obligations.
   [Exploratory method, independent controls and continuation](../research/2026-12-31-context-hull-transport/jan1/README.md).
+- **Exact unchanged-hull ratio and recoverable root bands.** In the
+  audited B7 true-hull chart, a positive ordinary forced extension
+  retaining both extrema of both arms preserves their actual widths
+  and closed ratio bin. The child sign and normalized height reflection
+  change only by outward parity. The independent verifier implements
+  the same-hull offer separately. If a root atom is later eliminated,
+  clip the old physical band to its surviving runs and recompute all
+  exact root guards and union; never infer the old full band survived.
+  At wave 11 one old root is split and the exact conditional union
+  nevertheless remains unchanged. All primary accepted targets
+  and two selective rescue tiers were independently replayed; no
+  closed covering theorem yet. [January candidate checks](../research/2026-12-31-context-hull-transport/jan1/README.md).
+- **Coupled moving-band overlap instead of independently inward
+  intersections.** Port the local H2 overlap lemma (draft #195) to
+  B7 actual failed leaf boxes. Bound differences at the same
+  physical shape/ratio parameter using exact common-source Möbius
+  cancellation and positive Bernstein coefficient ratios. A chain
+  of uniformly intersecting moving intervals covers a closed target
+  if its two exterior endpoint bounds cover the target. Independent
+  exact alternate Bernstein and CF-map checks verify five previously
+  failed leaf residuals in frozen wave 10, after correcting the
+  prototype to use exact C++ integer-floor shape cuts. Reusing the
+  same legal moves at neighboring boxes works; a sixth box remains
+  partially unresolved. Whole root atom and global closure unproved.
+  This is a genuine changed proof condition, not a deeper parametric
+  search. [Finite pilots and scope](../research/2026-12-31-context-hull-transport/jan1/README.md).
+- **Audit actual entry parameters rather than assuming the worst
+  rectangular shape box occurs at the root.** For the B7 deleted
+  atom 8 in row 234491, reconstruct the literal entry's two reverse
+  shapes 7/19, 11/29 and width ratio via exact continuants and an
+  independent reciprocal-fold check. All six traced failed shape/ratio
+  boxes exclude the actual entry. Restrict only the initial source
+  parameter box of the original local verifier to the certified
+  containing grid box; both original verifiers accept all 128 atoms
+  of its previous root band against the same frozen wave-10 donor
+  mask. This local proof does not control future reachable parameters
+  or close the candidate, but distinguishes an overly broad uniform
+  chart obstruction from an actual entry failure.
+  [Exact local controls](../research/2026-12-31-context-hull-transport/jan1/README.md).
