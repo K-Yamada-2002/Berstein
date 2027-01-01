@@ -1,0 +1,27 @@
+HazelMovingGeom19.lean:18:7: warning: Variable name `x0` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+HazelMovingGeom19.lean:18:10: warning: Variable name `x1` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+HazelMovingGeom19.lean:20:6: warning: Variable name `z0` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+HazelMovingGeom19.lean:21:6: warning: Variable name `z1` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+HazelMovingGeom19.lean:102:4: warning: 'change d.first ≤ d.first + (k : Int)' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+HazelMovingGeom19.lean:104:4: warning: 'change d.first + (k : Int) ≤ d.last' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Berstein.AdaptiveHazelTraceCheck.moving_geom_sound_witness' depends on axioms: [propext, Classical.choice, Quot.sound]

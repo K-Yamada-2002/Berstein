@@ -1,0 +1,1 @@
+'Berstein.HazelFineHybrid19.full_either_tree' depends on axioms: [propext, Classical.choice, Quot.sound]

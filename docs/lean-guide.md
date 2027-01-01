@@ -151,3 +151,12 @@ receipts remain valid by disjunction; the full residual and physical
 height proof is unchanged. Rank 6 is now locally complete (616,494
 full plus one live-target row). The complete new interval still
 requires the other rank and global data checks.
+
+### Branch-19 continuation: moving overlap and refined endpoint geometry (1 January, draft)
+
+The [1 January progress index](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/branch19-2027-01-01/README.md)
+links kernel-checked `pair_check_sound` and `mixed_normal_coverage_from_trees`.
+The new checker verifies overlap at the same physical width ratio,
+rather than insisting that separate fixed inward projections overlap.
+It accepts a previously unresolved local box in ordinary row 1095431;
+the full row is not yet accepted. The verified spectral endpoint is unchanged.

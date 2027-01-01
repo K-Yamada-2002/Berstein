@@ -1,0 +1,3 @@
+'Berstein.HazelMixedCover19.mixed_tree_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelMixedCover19.mixed_ordinary_tree_masks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelMixedCover19.mixed_normal_coverage_from_trees' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -987,3 +987,16 @@ not fully accepted. See the
   finer exact shape/ratio mesh with unchanged coarse cuts. The native
   replay closes all rank-6 local witnesses (616,494 full and one
   live-target). [Proofs and actual receipts](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/branch19-2026-12-31/README.md).
+
+### 2027-01-01 — Lean Branch-19 moving normal witnesses (draft #118)
+
+For the previously failed ordinary row, the exact quadratic extremum
+enclosures may be used directly instead of the coarse 40-bit boxes.
+The new sufficient check compares two moving donor bands with the same
+parent width ratio, and tests the numerator difference at both ends of
+the ratio interval. A mixed tree permits a single old/refined donor or
+a checked pair. Soundness and composition with existing ranked/live
+coverage are kernel checked; the actual local pair and a negative
+control were replayed. This neither changes the spectral interval nor
+claims closure of the full ordinary row.
+See [proofs and receipts](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/branch19-2027-01-01/README.md).
