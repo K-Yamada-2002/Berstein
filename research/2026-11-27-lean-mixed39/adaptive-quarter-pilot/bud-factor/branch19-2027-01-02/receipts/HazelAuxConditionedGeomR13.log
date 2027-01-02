@@ -1,0 +1,14 @@
+jan2-source/HazelAuxConditionedGeomR13.lean:60:5: warning: Variable name `hlo` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+jan2-source/HazelAuxConditionedGeomR13.lean:73:33: warning: This simp argument is unused:
+  hlo
+
+Hint: Omit it from the simp argument list.
+  simp [̵m̵a̵p̵p̵e̵d̵D̵o̵n̵o̵r̵,̵h̵b̵,̵h̵l̵o̵]̵[̲m̲a̲p̲p̲e̲d̲D̲o̲n̲o̲r̲,̲ ̲h̲b̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Berstein.HazelAuxConditionedR13.possible_bin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelAuxConditionedR13.retarget_good' depends on axioms: [propext, Classical.choice, Quot.sound]

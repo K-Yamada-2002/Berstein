@@ -1,0 +1,3 @@
+'Berstein.HazelAuxConditionedR13.possible_bin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelAuxConditionedR13.retarget_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelAuxConditionedR13.conditioned_aux_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

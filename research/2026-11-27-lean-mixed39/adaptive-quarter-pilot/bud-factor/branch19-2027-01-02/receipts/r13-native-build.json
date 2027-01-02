@@ -1,0 +1,20 @@
+{
+  "compiled": [
+    {
+      "module": "HazelAuxGraphR13",
+      "source_sha256": "a69c6918e59a01a8f9cd74458ac43a156344bb4ea64c175cd2634d87ab4b3dd4",
+      "object_sha256": "636bc16483c1210a6c4e5918d20d1089ee2f82de0e5eb8531eaa87f424bca763"
+    },
+    {
+      "module": "HazelAuxDonorR13",
+      "source_sha256": "7891beefb179febd93e9c6a060d60f6f4d90f08cc53053dd9a39c97c5d27cde1",
+      "object_sha256": "8650e90b88fba97307aec195e5fa15d2b4820987596c079d70dab70fcb70386e"
+    },
+    {
+      "module": "HazelAuxRootReplayR13",
+      "source_sha256": "44897764bc0ed979ad9eb0993260188fef85a2bd32c32ceecf146578c376a147",
+      "object_sha256": "7ca04bc3e1ee6dd97ac3ac01b23988d8cd522fd6def6c1cadc0189adcc6d81e8"
+    }
+  ],
+  "binary_sha256": "7f2e4c8b99663d9a16c1e83cc2b4de3e12c3b4169c949bd6b424193a49579106"
+}

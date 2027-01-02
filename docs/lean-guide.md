@@ -203,3 +203,13 @@ Its first 1,000-row replay closed 904 rows (170,401 atoms); the
 remaining 96 require the conditioned projection format. The
 conditional ordinary-family-to-infinite-path theorem and a
 52-context two-digit-padding lemma are kernel checked.
+
+Later 2 January: the 96 missing rows closed by ordinary shape
+refinement, and all rows 1,000--2,999 passed. The first 3,000 R13
+rows (566,023 atoms) are locally closed. The conditioned donor
+and mixed tree soundness are also proved; the 96 original
+conditioned rows pass in their original mesh-16 form, independently
+of the refined ordinary proofs.
+
+Branch-19 rank-4 checked prefix reached 205,000 fully accepted
+local selected-safe rows. The previous global Lean interval is still the same.

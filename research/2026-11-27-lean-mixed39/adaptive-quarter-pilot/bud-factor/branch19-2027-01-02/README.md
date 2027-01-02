@@ -51,8 +51,8 @@ mark/protection procedure for local closure.
   (keeping the parent need unchanged), justifying sparse replay.
 * [HazelConditionedRatio19](source/HazelConditionedRatio19.lean)
   proves the inverse parent-ratio enclosure used by R13's stronger
-  conditioned projection. The entire conditioned donor checker is
-  not yet formalized.
+  conditioned projection. The entire conditioned donor checker was initially
+  not formalized at this stage (see the later mixed replay).
 * [HazelCommonLink19](source/HazelCommonLink19.lean) proves
   correlated adjacency of two moving bands and pointwise coverage by
   a chain. [HazelRootIdentity19](source/HazelRootIdentity19.lean)
@@ -119,3 +119,52 @@ twos while remaining legal. The 52 proper-prefix contexts were
 kernel-checked; the proof handles arbitrary word length using
 the longest suffix argument. This is an exact seam lemma, not the
 full gluing proof.
+
+### Closing the first 3,000 rows and the conditioned format
+
+All 96 rows missing from the first ordinary replay closed when the
+shape mesh was refined from 16 to 64 and the emitter's conditioned
+donations were disabled. The next 2,000 rows (1,000--2,999) also
+passed this ordinary-only procedure. Thus the first **3,000 actual
+rows / 566,023 retained atoms** have complete local Lean closure:
+70,395 selected donations in 9,368 boxes. The [exact aggregate](receipts/r13-0-3000.aggregate.json)
+checks disjoint row identities, with all recorded ordinary donations
+accepted. The additional raw archive SHA256 is
+`fe7a91ed425d0656cf1fe6e98e0b59f8706decbb51a894874073061c7183e343`.
+
+In parallel, the originally emitted conditioned donations were
+formalized too. [HazelAuxConditionedGeomR13](source/HazelAuxConditionedGeomR13.lean)
+proves selection of an actual child bin and retargeting a geometric
+witness to that bin. [HazelAuxConditionedR13](source/HazelAuxConditionedR13.lean)
+then proves soundness of separate conditioned unions, checking new
+table supply for the chosen bin. [HazelAuxMixedCoverR13](source/HazelAuxMixedCoverR13.lean)
+gives a tree checker admitting both formats. The exact original
+96 missing rows at mesh 16 were replayed through the mixed Lean
+checker: 96/96 complete rows, 17,455 atoms, 902 boxes, 4,682 donations,
+zero rejected. This is an independent local proof of those same
+rows, not extra row-count credit. See [receipt](receipts/r13-prefix-missing.aggregate.json).
+Raw archive SHA256
+`d543710195645191d1d43282c73628e4d5c297ce347886b5bc7ce095e7746a85`.
+The sparse supply rows used for mixed replays are taken from the
+same byte-authenticated full mask.
+
+There is now also a native ordinary replayer built with the pinned
+Lean 4.32.1 toolchain and the exact earlier compiled dependencies.
+It independently matched the eight-root receipt. These are local
+certificate results; the whole R13 table, literal state/language
+binding for all paths and noncentral guard/glue proofs are not yet
+complete.
+
+## Branch-19 rank 4 continues
+
+The exact first 205,000 of 929,167 rank-4 rows passed geometry
+and selected safety, with no unresolved ID in that prefix. The
+[205k aggregate](receipts/rank04-jan2-205k-aggregate.json)
+records 825,144 geometric boxes and 8,573,708 donors. All 266
+newly requested replacement rows in the 150,000--205,000
+extension passed the old 4,487-root bank checker at shape mesh
+64. The prior bank extension is not needed for these rows.
+The [member manifest](receipts/rank4-205k-members.sha256) pins
+the new raw archive SHA256
+`d683dff23ab82ed869872e5346440e31aa5824f820734b741e6ef69896364966`.
+This is independent of the simpler R13 local certificate effort.
