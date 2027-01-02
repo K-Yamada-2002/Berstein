@@ -2455,3 +2455,18 @@ The two smallest reduced denominators entering the largest new 40-family restric
   ratio-affine endpoint identity preserves common-q linearity and
   motivates a separate moving-band construction. [Scope, exact
   inputs, and replay](../research/2027-01-02-222-corner-obstruction/README.md).
+
+- **Test whole-return-cylinder Hall grouping by its unavoidable
+  sibling leaves.** For the exact 220- and 222-block one-state
+  return menus, every binary tree on any subset of two or more
+  complete first-return cylinders has a sibling pair whose
+  optimistic smaller bridge/gap ratio is <1. Rational bounds
+  maximize the two sides independently over all past shapes in
+  [0,1]; literal-digit replays and full subset-grouping DP agree.
+  Stripping the longest common complete-return prefix gives the same
+  bound for any finite prefix-free menu of composite returns, with no
+  depth restriction. The alternative 12-label chart retaining the last return
+  word also has empty exact eight-corner necessary fixed-cell
+  mask at Q16/Z2048. These are specific representation
+  obstructions, not actual gaps or arbitrary thickness bounds.
+  [Proof, scope, and replay](../research/2027-01-02-hall-sibling-obstruction/README.md).

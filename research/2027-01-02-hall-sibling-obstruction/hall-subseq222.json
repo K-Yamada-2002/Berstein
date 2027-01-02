@@ -1,0 +1,12 @@
+{
+  "scope": "full outer tail hull; any subset of >=2 first returns; whole first-level cylinder binary splits; independently optimized left and right r in [0,1]",
+  "menu": 12,
+  "max_upper": "962475295575814717675017/1169980236457685282324983",
+  "max_upper_float": 0.8226423537630626,
+  "best_tree": [
+    "3",
+    "2"
+  ],
+  "possible_group_pairs": 0,
+  "total_group_pairs": 66
+}

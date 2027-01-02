@@ -539,3 +539,20 @@ left digits to root 1231 is insufficient while keeping the long right
 prefix. This is a failure of this particular source, not a gap in the
 classical spectra: the interval already lies in the established
 component. [Theorem, language binding and independent replays](../../research/2027-01-01-h2-fixed-right-fiber/README.md).
+
+## Restricted Hall-presentation obstruction for short return languages (2027-01-02)
+
+[Exact sibling-leaf criterion](../../research/2027-01-02-hall-sibling-obstruction/README.md)
+excludes every whole-first-return-cylinder binary Hall grouping
+of any subset of the 58-return 220-block and 12-return 222-block
+menus with at least two leaves. The respective optimistic
+maximal smaller child-hull/gap ratios are <0.165 and <0.823,
+even optimizing each side separately over past shapes in [0,1].
+Two independently implemented rational checks agree. By stripping a
+common return prefix, the bounds hold for any disjoint pair of whole
+composite return cylinders and exclude every finite prefix-free
+composite menu, with no bound on word lengths. The same
+record independently excludes a last-return-labelled fixed-cell
+chart at Q16/Z2048. These statements do not bound arbitrary
+Cantor thickness, exclude presentations cutting inside return
+cylinders, or assert any classical spectral gap.
