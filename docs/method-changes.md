@@ -2285,3 +2285,11 @@ version remains separate until it is independently replayed.
   parametrization and menu. The cap-4.25 222-block background's induced
   length≤5 menu retains 488,092 cells in the same optimistic test; that
   is not a certificate. [Proof, scope and exact dual replay](../research/2026-12-31-induced-return-obstruction/README.md).
+
+- **Exploratory quantile-aligned affine moving height grids.** Replace
+  fixed-height cells with endpoints moving piecewise affinely in width
+  ratio, exploiting exact shared-parameter projection algebra. A bounded
+  family of quantile pilots went empty, including one exact single-code
+  rational moving-grid experiment. This is a negative discovery control,
+  not an exclusion of general moving bands or actual spectrum. See
+  [sources and scope](../research/2026-12-31-short-background-diagnostics/jan2/README.md).
