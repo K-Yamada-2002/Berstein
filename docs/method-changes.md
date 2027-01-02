@@ -2344,3 +2344,16 @@ does not resolve the uniform cover. Readable methods and exact
 split receipt archive: `research/2026-12-31-two-core-continuation/jan1-night/README.md`.
 531 frozen flags and the established interval remain unchanged;
 this remains a draft, not a new spectral result.
+
+- **Exact canonical seed suffixes in the H2 root history, and a
+  positive conditional donor neighborhood.** The two strictly internal
+  literal seed rationals form a suffix antichain in canonical finite CF
+  notation. Recover the exact finite nonzero history, root label, monitor
+  state and parity by suffix recognition and replay. Combining this with
+  exact denominator/ratio bounds rejects eighteen broad opposite-box
+  singleton candidates, two incremental exclusions beyond earlier
+  disconnected-support pruning. Independent atlas replay also covers
+  the full normalized height target at one finite rooted parameter via
+  fifteen fixed inward bands on a positive parameter rectangle around
+  it. This is not a complete first box, flag or closed table.
+  [H2 January 2 methods and replay](../research/2026-12-31-two-core-continuation/jan2/README.md).
