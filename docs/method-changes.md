@@ -2444,3 +2444,21 @@ version remains separate until it is independently replayed.
   the downstream demand closure does *not* materially shrink.
   [B7 night experiments](../research/2026-12-31-context-hull-transport/jan1-night/README.md).
   Exploratory only, not a closed table or interval theorem.
+
+- **Single recursive traversal with monotone active target atoms.**
+  A local failed elementary leaf deletes its intersecting height atoms
+  from one global active target mask. Subsequent boxes prove only the
+  still-active portions; earlier coverage of supersets is unaffected.
+  Clip dependency spans to final surviving parent atoms, and retain
+  existing singleton re-proofs. A matched stress pilot has identical
+  accepted/deleted atoms with 594→394 proof queries; exact independent
+  geometry replay passes. Wave 14 uses this on the second disjoint
+  fragment. Also retain each original literal entrance-arm label in the
+  physical reachability mask, with exact same-root pair compatibility
+  and canonical finite-CF suffix matching. This excludes additional
+  local singleton-shape boxes, but the targeted full-atom control did
+  not gain an atom. Select whole intact old proof alternatives by a
+  direct unsupported-donor incidence heuristic, never mixing partial
+  records; independently check its resulting demand mask. See
+  [January 2 exact methods and receipts](../research/2026-12-31-context-hull-transport/jan2-15/README.md).
+  No closed table or interval theorem.
