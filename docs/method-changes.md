@@ -2357,3 +2357,13 @@ this remains a draft, not a new spectral result.
   fifteen fixed inward bands on a positive parameter rectangle around
   it. This is not a complete first box, flag or closed table.
   [H2 January 2 methods and replay](../research/2026-12-31-two-core-continuation/jan2/README.md).
+
+- **Same-parameter moving chain for a fixed local target.** In H2 #504
+  the fixed-band cover succeeds on the scale-2^-9 parameter rectangle.
+  At scale 2^-8 its last residual is covered by a two-band moving
+  chain, using shared-source Bernstein bounds for both directed overlap
+  inequalities and fixed target endpoints. Independent power-basis
+  expansion and raw rank replay checks all fifteen fixed bands and
+  both moving bands. The larger conditional rectangle is genuine,
+  but the full first-box/global flag is still open.
+  [Supplementary replay](../research/2026-12-31-two-core-continuation/jan2/moving-overlay/README.md).

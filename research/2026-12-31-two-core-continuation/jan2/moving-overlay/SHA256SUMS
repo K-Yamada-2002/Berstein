@@ -1,0 +1,7 @@
+1419267d56955d72b4fb9fe5c87402c41919e8a6ccedd1f0a5b5b44625be136b  ./README.md
+1c71212a23539e8d2a0fa6754e0bb8e9115a30b7f91d2329436cb2229c6245d3  ./pair31/audit-point-neighborhood-moving.py
+8946654627e5b740973e7d4e9ef7189e5fe4da3002681982f1781f4cba8c1523  ./pair31/jan2-output/point-neighborhood-moving-audit.json
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  ./pair31/jan2-output/point-neighborhood-moving-audit.log
+893f33a85a6f4c77f86b6617f15259739e7ed308b7755263382ebc9d16d31b81  ./pair31/jan2-output/point-neighborhood-moving-quick.json
+3845f5079cb787ed51336e06a613050aed0496150a63475d4df901bad8ea3a8f  ./pair31/jan2-output/point-neighborhood-moving-quick.log
+30018420da03b120177b11c1da1bfaff1c5b292aa002ee0de99f7ef54dd3390b  ./pair31/point-neighborhood-moving-quick.py
