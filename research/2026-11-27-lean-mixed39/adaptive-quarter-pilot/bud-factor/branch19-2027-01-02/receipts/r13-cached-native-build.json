@@ -1,0 +1,20 @@
+{
+  "compiled": [
+    {
+      "module": "HazelAuxCacheCoreR13",
+      "source_sha256": "2ffd96469f9978a485409fefb53833cf96c2057d2ef3b6f3929d0c8e95ff08b1",
+      "object_sha256": "53278bde2b607d9a059457aef2ab385c92d43a9d6ec7badbcb2a1fe22f7111cf"
+    },
+    {
+      "module": "HazelAuxCachedR13",
+      "source_sha256": "e50a412eda80e07e5d459e18b69c97687c13a682639db3817ad4eb21084c16bf",
+      "object_sha256": "450b199af58e959eaae0c27d07303981db134860bc75e35683438e26af368db3"
+    },
+    {
+      "module": "HazelAuxBatchReplayR13",
+      "source_sha256": "d82e5412c53a02317713119ad3a15df36b29f8c01a5aa744f0316451f35abc38",
+      "object_sha256": "6413554a165b151c7b48bbcee04f0368bf670d9c4090c5f76e11a6cf4bc06678"
+    }
+  ],
+  "binary_sha256": "1aaf562030f5bb00737cd342985100447fa31b01d312868c0c614f857e026455"
+}

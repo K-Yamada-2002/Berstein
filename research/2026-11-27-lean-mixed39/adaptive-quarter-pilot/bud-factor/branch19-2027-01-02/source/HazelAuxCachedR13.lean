@@ -1,5 +1,5 @@
 import HazelAuxDonorR13
-import HazelLongRecursiveCached19
+import HazelAuxCacheCoreR13
 
 /-! Cache only the already-proved old auxiliary axis evaluations.
 The R13 legal transition and NEW row lookup are checked freshly.
@@ -7,7 +7,7 @@ Every cached result is definitionally equivalent to the pure checker. -/
 namespace Berstein.HazelAuxCachedR13
 open Berstein.AdaptiveHazelTraceCheck Berstein.AdaptiveHazelPacket
 open Berstein.AdaptiveBudCoverTree Berstein.HazelAuxDonorR13
-open Berstein.HazelAuxGraphR13 Berstein.HazelProtectRecursive19
+open Berstein.HazelAuxGraphR13 Berstein.HazelAuxCacheCoreR13
 
 def cachedAuxDonor (row : RowData) (box : Box) (don : Donated TraceDonor)
     (c : AxisCache) : Bool × AxisCache :=

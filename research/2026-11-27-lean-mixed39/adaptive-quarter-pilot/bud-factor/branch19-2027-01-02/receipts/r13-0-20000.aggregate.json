@@ -1,0 +1,57 @@
+{
+  "range": [
+    0,
+    20000
+  ],
+  "full_rows": 20000,
+  "full_atoms": 3753467,
+  "selected_donations": 491014,
+  "selected_boxes": 57310,
+  "runs": [
+    {
+      "run": "r13-0-1000",
+      "checked": 1000,
+      "closed": 904,
+      "accepted_donations": 20440,
+      "rejected_donations": 0,
+      "closed_atoms": 170401,
+      "log_sha256": "9b8a3044fa4e72a25b693cde1d80c9ce896fb937fa095fbc592b22821af5761b"
+    },
+    {
+      "run": "r13-missing-ordinary64",
+      "checked": 96,
+      "closed": 96,
+      "accepted_donations": 4965,
+      "rejected_donations": 0,
+      "closed_atoms": 17455,
+      "log_sha256": "e4d07bcec8f0ad9c7547be63582976b9cef9201b7f557af9988da64528a4e2d9"
+    },
+    {
+      "run": "r13-1000-3000",
+      "checked": 2000,
+      "closed": 2000,
+      "accepted_donations": 48973,
+      "rejected_donations": 0,
+      "closed_atoms": 378167,
+      "log_sha256": "48fcbf2be492cfd64177ee640074a47d39a6eb1ae9d31b3d9867774aae66cc6b"
+    },
+    {
+      "run": "r13-3000-10000",
+      "checked": 7000,
+      "closed": 7000,
+      "accepted_donations": 172173,
+      "rejected_donations": 0,
+      "closed_atoms": 1308352,
+      "log_sha256": "f4f405ed714b9a29ed0e9185318838dd7a58e29a18e2a9b199120f48b77333e0"
+    },
+    {
+      "run": "r13-10000-20000-native",
+      "checked": 10000,
+      "closed": 10000,
+      "accepted_donations": 248446,
+      "rejected_donations": 0,
+      "closed_atoms": 1879092,
+      "log_sha256": "73d310dcbe7aaa0838d4b1909bb400d0e2cb01a6599a29639660861c2ddef542"
+    }
+  ]
+}

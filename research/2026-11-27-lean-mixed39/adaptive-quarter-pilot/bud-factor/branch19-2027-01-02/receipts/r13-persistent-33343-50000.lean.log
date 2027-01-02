@@ -1,0 +1,5 @@
+BATCH 33343 38343: rows 5000, boxes 25066, donors 170655, atoms 899257, rejected 0
+BATCH 38343 43343: rows 5000, boxes 35710, donors 175704, atoms 934315, rejected 0
+BATCH 43343 48343: rows 5000, boxes 21114, donors 151254, atoms 931896, rejected 0
+BATCH 48343 50000: rows 1657, boxes 7547, donors 52910, atoms 309274, rejected 0
+R13 persistent complete

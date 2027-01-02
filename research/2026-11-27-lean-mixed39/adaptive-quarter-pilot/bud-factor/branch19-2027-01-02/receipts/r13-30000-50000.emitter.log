@@ -1,0 +1,22 @@
+RANGE 30000 50000
+processed 1024 passed 1024 bad_atoms 0 elapsed 1.27058
+processed 2048 passed 2048 bad_atoms 0 elapsed 2.40972
+processed 3072 passed 3072 bad_atoms 0 elapsed 3.26879
+ORDINARY_UNCLOSED 33342
+processed 4096 passed 4095 bad_atoms 1 elapsed 5.84027
+processed 5120 passed 5119 bad_atoms 1 elapsed 8.94849
+processed 6144 passed 6143 bad_atoms 1 elapsed 10.6271
+processed 7168 passed 7167 bad_atoms 1 elapsed 12.3268
+processed 8192 passed 8191 bad_atoms 1 elapsed 13.7661
+processed 9216 passed 9215 bad_atoms 1 elapsed 15.2766
+processed 10240 passed 10239 bad_atoms 1 elapsed 20.6801
+processed 11264 passed 11263 bad_atoms 1 elapsed 23.749
+processed 12288 passed 12287 bad_atoms 1 elapsed 26.03
+processed 13312 passed 13311 bad_atoms 1 elapsed 28.5094
+processed 14336 passed 14335 bad_atoms 1 elapsed 30.4217
+processed 15360 passed 15359 bad_atoms 1 elapsed 31.7485
+processed 16384 passed 16383 bad_atoms 1 elapsed 32.8043
+processed 17408 passed 17407 bad_atoms 1 elapsed 33.9939
+processed 18432 passed 18431 bad_atoms 1 elapsed 35.6387
+processed 19456 passed 19455 bad_atoms 1 elapsed 37.2865
+FINAL nonempty 20000 selected 20000 checked 20000 passed 19999 atoms 3685248 bad_atoms 1 singleton_queries 0 seconds 38.2525

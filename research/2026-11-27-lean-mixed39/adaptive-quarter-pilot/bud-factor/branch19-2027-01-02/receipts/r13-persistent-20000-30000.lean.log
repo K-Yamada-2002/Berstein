@@ -1,0 +1,3 @@
+BATCH 20000 25000: rows 5000, boxes 12492, donors 115182, atoms 941445, rejected 0
+BATCH 25000 30000: rows 5000, boxes 14540, donors 120995, atoms 945638, rejected 0
+R13 persistent complete

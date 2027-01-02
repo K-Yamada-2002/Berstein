@@ -213,3 +213,15 @@ of the refined ordinary proofs.
 
 Branch-19 rank-4 checked prefix reached 205,000 fully accepted
 local selected-safe rows. The previous global Lean interval is still the same.
+
+The new cached native R13 verifier has accepted the exact first
+20,000 rows (3,753,467 atoms) including a fully ordinary mesh-64
+prefix. Sparse monotonicity and the infinite-path implication
+for mixed/conditioned certificates are proved as well.
+
+Final 2 January: R13 first 50,000 exact rows (9,325,798 atoms)
+locally verified, plus all eight root rows. The full-mask native
+persistent replayer ran the 20,000--49,999 ranges; one exceptional
+row 33342 was independently closed by the mixed checker. The
+rank-4 old proof's prefix reached 250,000 fully selected-safe rows.
+No global Lean endpoint changed.

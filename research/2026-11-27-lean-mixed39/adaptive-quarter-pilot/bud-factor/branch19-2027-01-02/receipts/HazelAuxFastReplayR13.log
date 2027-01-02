@@ -1,0 +1,5 @@
+jan2-source/HazelAuxFastReplayR13.lean:112:20: warning: Variable name `bad` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
