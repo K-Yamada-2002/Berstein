@@ -1,0 +1,2 @@
+'Berstein.HazelRootIdentity19.rooted_history_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelRootIdentity19.rooted_pair_ratio_unique' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'Berstein.HazelAuxLiftR13.table_mono' depends on axioms: [propext, Quot.sound]
+'Berstein.HazelAuxLiftR13.tree_mono' depends on axioms: [propext, Classical.choice, Quot.sound]

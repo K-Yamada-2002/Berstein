@@ -1,0 +1,16 @@
+jan2-source/HazelAuxDonorR13.lean:34:25: warning: This simp argument is unused:
+  Int.toNat_natCast
+
+Hint: Omit it from the simp argument list.
+  simp only [̵h̵,̵i̵f̵_̵t̵r̵u̵e̵,̵I̵n̵t̵.̵t̵o̵N̵a̵t̵_̵n̵a̵t̵C̵a̵s̵t̵]̵[̲h̲,̲ ̲i̲f̲_̲t̲r̲u̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+jan2-source/HazelAuxDonorR13.lean:36:26: warning: This simp argument is unused:
+  Int.toNat_natCast
+
+Hint: Omit it from the simp argument list.
+  simp only [̵h̵,̵i̵f̵_̵f̵a̵l̵s̵e̵,̵I̵n̵t̵.̵t̵o̵N̵a̵t̵_̵n̵a̵t̵C̵a̵s̵t̵]̵[̲h̲,̲ ̲i̲f̲_̲f̲a̲l̲s̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'Berstein.HazelAuxDonorR13.check_aux_donor_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelAuxDonorR13.check_aux_tree_sound' depends on axioms: [propext, Classical.choice, Quot.sound]

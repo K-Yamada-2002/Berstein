@@ -189,3 +189,11 @@ witnesses from both root seeds for each arm independently; further
 single-arm exclusion alone cannot eliminate that leaf as a whole.
 Final 1 January rank-4 prefix: 150,000 rows fully verified for
 geometry and selected safety, with no unresolved IDs in that prefix.
+
+2 January: the [R13 auxiliary-graph route](../research/2026-11-27-lean-mixed39/adaptive-quarter-pilot/bud-factor/branch19-2027-01-02/README.md)
+has now been started on the Lean draft. The exact 56-state graph map,
+local donor and cover-tree soundness, sparse-mask monotonicity, and
+conditioned ratio enclosure are kernel checked. All eight actual
+R13 root rows (including the ternary bridge), 1,493 atoms in total,
+passed complete local closure. The whole table and guards remain
+unverified, so the globally accepted Lean interval is unchanged.

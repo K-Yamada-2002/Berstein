@@ -26,3 +26,66 @@ The actual remaining ordinary leaf is not closed merely by improving
 the adjacent-band comparison. Further selected-safety replay is
 ongoing; separate numerical experiments are not Lean acceptance
 receipts.
+
+## A simpler parallel route: the R13 closed cover
+
+Main commit `fc8143eede3e27fb2d71e0b3e89b61877dc0e6da` contains
+the independently checked R13 auxiliary-hull frozen table
+([numerical proof](https://github.com/K-Yamada-2002/Berstein/tree/fc8143eede3e27fb2d71e0b3e89b61877dc0e6da/research/2026-12-28-r13-closed)),
+including the ternary-root bridge to the earlier Lean numerical
+interval. Unlike branch 19, R13 has a literal 13-ban sublanguage and
+ordinary closed coverage; it does not require the 19-rank special
+mark/protection procedure for local closure.
+
+* [HazelAuxGraphR13](source/HazelAuxGraphR13.lean) verifies the
+  actual 56-state refinement map into the 42 old Hazel states.
+  Every permitted positive transition maps to the correct old edge;
+  every zero restriction maps to an old restriction, and each exact
+  forward shape stays in the finer new box.
+* [HazelAuxDonorR13](source/HazelAuxDonorR13.lean) specializes the
+  old exact real geometry to this graph. The new sparse/full supply
+  row lookup and actual successor state are **not** mapped away.
+  `check_aux_tree_sound` gives the semantics of a closed R13 tree.
+* [HazelAuxLiftR13](source/HazelAuxLiftR13.lean) proves that checked
+  donors and trees remain accepted when the supply table is enlarged
+  (keeping the parent need unchanged), justifying sparse replay.
+* [HazelConditionedRatio19](source/HazelConditionedRatio19.lean)
+  proves the inverse parent-ratio enclosure used by R13's stronger
+  conditioned projection. The entire conditioned donor checker is
+  not yet formalized.
+* [HazelCommonLink19](source/HazelCommonLink19.lean) proves
+  correlated adjacency of two moving bands and pointwise coverage by
+  a chain. [HazelRootIdentity19](source/HazelRootIdentity19.lean)
+  shows that a rooted physical shape determines the full finite
+  history, so two exact rooted shapes and the current states
+  determine the physical width ratio.
+
+**Actual replay:** all eight R13 root rows (seven original roots and
+the ternary bridge) passed the ordinary local Lean checker, including
+all 1,493 retained height atoms, 12 boxes and 220 donations. No donation
+was rejected; no conditioned donor was needed for these recorded
+root trees. This is only the full local closure of those eight rows,
+not closure of all 2,627,968 rows or verification of all noncentral
+guards. It does not change the globally accepted Lean interval.
+
+Exact inputs from R13 at the main commit above:
+- auxiliary chart SHA256 `b4f60fddd2d8a1025c641bebc621a8418e8fb5dc806cc6b3cd06e220c0aacc5c`
+- map SHA256 `6744cc1384d38280cacc092c996bd88e7317d697696be656cb6369a05f5cb129`
+- frozen compressed mask SHA256 `c933fe267178304b8153b7d993528af666cfa51e665986c115a6b0f322d65b55`
+- exact decompressed mask SHA256 `3a2dcb1528e362fafa0f4057c33f26e8331d7a9bbaa1a7d35e214bb5d0e0fb15`
+
+The [eight-root replay receipt](receipts/r13-eight-roots.lean.log),
+[trace](receipts/r13-eight-roots.trace),
+[sparse supply](receipts/r13-eight-roots.sparse), and
+[hash receipt](receipts/r13-eight-roots.sparse.json) pin the exact
+289 source rows that were consulted. The sparse extraction scans the
+byte-authenticated full mask in row order and includes the complete
+original parent row and every queried new child-bin row. The Lean
+checker does not trust the C++ search, which only emits proposed
+donations. To reproduce the local verification, with the earlier
+Hazel Lean modules and this source directory in LEAN_PATH:
+```
+lean --run source/HazelAuxRootReplayR13.lean \
+  receipts/r13-eight-roots.sparse receipts/r13-eight-roots.trace
+```
+The two emitters and sparse extraction script are in tools/.
