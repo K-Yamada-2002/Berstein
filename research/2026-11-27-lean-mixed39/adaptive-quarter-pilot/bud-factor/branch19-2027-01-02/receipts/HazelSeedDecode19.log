@@ -1,0 +1,9 @@
+jan2-source/HazelSeedDecode19.lean:47:20: warning: 'linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+jan2-source/HazelSeedDecode19.lean:51:76: warning: 'linarith' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Berstein.HazelSeedDecode19.no_intermediate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelSeedDecode19.seed_not_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelSeedDecode19.decode' depends on axioms: [propext, Classical.choice, Quot.sound]

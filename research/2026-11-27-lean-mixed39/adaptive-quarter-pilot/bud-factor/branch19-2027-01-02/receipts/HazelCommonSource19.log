@@ -1,0 +1,27 @@
+jan2-source/HazelCommonSource19.lean:52:25: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+jan2-source/HazelCommonSource19.lean:60:42: warning: Variable name `h` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+jan2-source/HazelCommonSource19.lean:64:43: warning: Variable name `h` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+jan2-source/HazelCommonSource19.lean:112:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+jan2-source/HazelCommonSource19.lean:112:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+jan2-source/HazelCommonSource19.lean:119:22: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+jan2-source/HazelCommonSource19.lean:119:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Berstein.HazelCommonSource19.source_diff_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelCommonSource19.knot_diff_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
