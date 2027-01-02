@@ -248,3 +248,81 @@ archive. See `wave14-primary.MANIFEST.sha256` for the exact
 full-mask and raw-fragment receipts. This is a checkpoint
 overlay on the previous wave-13 raw banks, not a standalone
 interval certificate.
+
+## 8. Final wave-14 checkpoint including bounded selective rescues
+
+Count lost donor incidences in the current wanted set across all
+complete recorded proof alternatives (8,331,412 records /
+560,845,489 spans); all 114,462 primary deletions are referenced.
+Use the highest-incidence 8,192 atoms as a selective rescue target
+against the same immutable wave-13 mask. The exact labelled
+finite-history/fine-partition pass completes 5,537 rows/6,297
+atoms within its bounded run, restores 737 independently checked
+atoms and deletes 5,560; 1,895 targets remain unprocessed. Its
+independent geometry replay accepts all 722 nonempty restored
+rows/737 atoms, zero failures. A separate expensive moving-band
+lane tests only 79 rows/85 atoms from the 2,048 highest-incidence
+targets before the bounded run ends; 35 prospective atoms include
+19 already restored by the verified fast lane. The 16 unique
+prospective atoms did not complete an independent identity
+receipt within the bounded replay; none receives credit.
+
+After combining only the verified 737 rescues, the partition is
+complete: 384,818 rows, 1,701,816 tested atoms, 1,588,091 accepted
+and independently checked geometry atoms, 113,725 deletions and
+**426,364,602 total candidate atoms**. The 21 exact clipped
+physical root guards and conditional union are unchanged.
+All 4,796 thin literal-entry donor atoms remain in the final
+mask (a superset of the primary candidate). No global closure.
+
+Final mask SHA256:
+`527417facfbc5698804f1d59f412e7b572e2a03cf8b1241ae7983d142c1ba293`.
+Final raw dependency bank:
+`36a25948486e794ccef3cc7fd6bdad8a919b7fb246129568ce6284cfb2784647`.
+Final delta:
+`f5b470e8e662fb2391c975a690f26f2d8c0d9c220fc2e4ded1b1855529e351fb`.
+
+The final overlay compressed SHA256 is
+`a88fdb82d178d16128a0b30594866e4b103883302342d464251555c18c421835`.
+Unpack `final/B7-2027-01-02-wave14-final-overlay.tar.zst` over
+the restored primary archive, verify the overlay manifest, and
+run its `combine-or14-rescues.sh`. The resulting raw bank and
+mask must match `or14/final.sha256`. The exact primary archive
+contains both disjoint primary fragment captures; the overlay
+contains the independently verified rescue captures and the
+reported but uncredited moving receipts. The combined mask is
+a candidate for the next repair, not a certified table.
+
+The whole-recorded-choice diagnostic was bounded and stopped
+after its first completed exact pruning round: 426,363,865
+primary candidate atoms to 256,895,851, not a fixed point.
+No existence/nonexistence claim for a globally closed subset.
+
+## 9. Scored selection controls and performance limit
+
+The crafted synthetic case avoids one immediate repair by
+choosing the complete older proof; 200 seeded random combinatorial
+controls pass the independent record-coverage check. Repair counts
+improve/equal/worsen in 42/142/16 cases. The full real matched
+control over the previously archived wave-14 starting mask,
+roots and record bank did not reach a terminal mask within
+the bounded run and was stopped to prioritize the exact next
+repair. The one-step support scan completed, but the dynamic
+all-alternative scoring has a substantial performance cost.
+No real repair-count improvement is claimed.
+
+A second, static score variant memoizes the winning intact record
+per live atom on first visit to each row, using unsupported donor
+incidences then total incidences, with newest-first ties. This
+drops the changing-demand score and avoids recalculating choices
+when revisiting the row. The same 200 synthetic coverage controls
+pass, with 40/140/20 repair-count improve/equal/worsen against
+newest-first; no completed full real run. These are two explicitly
+heuristic proof-choice methods, not proof certificates.
+
+Final source supplement in `final/jan2-final-source.tar.zst`,
+SHA256 `d3a4f6c2f52f224ac3b7cb324b89330ef5cc2e49d716e16518eeffae4e60e966`,
+contains the memoized source, the synthetic controls, bounded
+real scoring/closure logs, and final replay commands. It is an
+overlay on the primary source archive. The next repair
+extraction uses the previous exact newest-first implementation.
