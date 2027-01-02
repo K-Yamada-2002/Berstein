@@ -2470,3 +2470,16 @@ The two smallest reduced denominators entering the largest new 40-family restric
   mask at Q16/Z2048. These are specific representation
   obstructions, not actual gaps or arbitrary thickness bounds.
   [Proof, scope, and replay](../research/2027-01-02-hall-sibling-obstruction/README.md).
+
+- **Universal ternary-tail thickness obstruction.** Instead of
+  restricting the Hall sibling calculation to the two induced menus,
+  strip the longest common literal CF prefix of any nondegenerate
+  compact subset of the ternary tail set and take the gap next to
+  its first occupied one-digit child. Exact rational comparison
+  bounds the entire extremal-side hull length divided by this
+  actual gap by 21931/24725 < .887, uniformly in every physical
+  past shape. Every Cantor subset therefore has Newhouse thickness
+  below one; the thickness-product sufficient criterion cannot
+  certify a sum interval for these physical tails. This stronger
+  statement is not a spectral gap or absence-of-interior theorem.
+  [Elementary proof](../research/2027-01-02-ternary-thickness/README.md).

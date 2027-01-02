@@ -556,3 +556,17 @@ record independently excludes a last-return-labelled fixed-cell
 chart at Q16/Z2048. These statements do not bound arbitrary
 Cantor thickness, exclude presentations cutting inside return
 cylinders, or assert any classical spectral gap.
+
+## Universal ternary-tail Newhouse thickness bound (2027-01-02)
+
+[Elementary extremal-gap proof](../../research/2027-01-02-ternary-thickness/README.md)
+shows every nondegenerate compact subset of the ordinary ternary
+continued-fraction Cantor set, also after any CF past-coordinate
+transformation with shape in [0,1], has an actual bounded gap
+with smaller extremal-side-hull/gap ratio at most
+21931/24725 < .887. Thus every Cantor subset has Newhouse
+thickness bounded by that constant, uniformly over arbitrary
+forbidden-word restrictions. The product-thickness sufficient
+criterion is unavailable for two such physical tails, including
+the still-unsolved Markov sublevel below 4.4 in Berstein's interval.
+No conclusion of empty sum interior or a classical gap follows.
