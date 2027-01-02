@@ -2441,3 +2441,17 @@ Using the independently checked strict upper pressure at exponent 221/500, refin
 
 Targeted the next restricted-model hole and all other pre-existing denominator≤220 rational levels in [4.1,4.102] with short-entry paired-return search. Together with earlier constructions, all 30 reduced rational centers have explicit compact strict fiber difference sets of dimension lower >1/7 after full-SCC graph upgrades (literal-only >1/8). The 40-family finite cross mesh independently checks 1,372 safe ordered products, 450,198 distinct actual witness heights and maximal chain-step ≤3.426226109676e-6, against point-only controls including all 40 known rational centers. This is scoped to these small families, not a new globally best gap bound, actual spectral gap, or interval. A direct finite matched-state graph-pressure theorem uses exact derivative lower weights and separation at same-arm digit choices (pull back right-branch separation through the invertible residual); this avoids enumerating thousands of literal first returns and improves the lower dimension bound for 24 of the 27 new levels. Exact paired-return reuse has a further rigidity obstruction: two separated pairs determine the invertible residual up to scalar, excluding reuse at distinct reduced denominators. See `research/2027-01-01-rational-fiber-410/README.md`, graph proof and rigidity proof, with literal audits, independent cross-geometry replay and exact graph receipts. No interval registry change.
 The two smallest reduced denominators entering the largest new 40-family restricted outer hole, 2866/699 and 2907/709, also yield independently audited strict short-entry families (dimensions >1/10 and >1/8 respectively). Witness-only 42-family comparison reduces the former hole's local explicit-witness chain step to 1.37782317989e-7 versus the point-only control 2.017792897774e-6, though the full-window bound is no better than the point-only control. These are explicit representations outside the 40-family restriction, not new interval claims.
+
+- **Replace single midpoint screening by exact optimistic corner
+  necessary tests, with an outer-cell control.** On the pinned
+  222-block 12-word one-state chart, Q=32, Z=8192, the midpoint
+  necessary mask survives but all eight exact corners eliminate the
+  entire fixed-height-cell table. Independent literal-word arithmetic
+  and direct-matrix arithmetic agree. Ratio-only and shape-only
+  sample subsets each also eliminate it; allowing arbitrary common
+  subsets via outer cells does not eliminate them. Thus the result
+  rules out this specified uniform fixed-cell representation, not
+  the spectrum or a shape-conditioned/moving-band table. The local
+  ratio-affine endpoint identity preserves common-q linearity and
+  motivates a separate moving-band construction. [Scope, exact
+  inputs, and replay](../research/2027-01-02-222-corner-obstruction/README.md).
