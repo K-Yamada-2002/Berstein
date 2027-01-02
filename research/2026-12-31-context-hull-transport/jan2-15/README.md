@@ -326,3 +326,43 @@ contains the memoized source, the synthetic controls, bounded
 real scoring/closure logs, and final replay commands. It is an
 overlay on the primary source archive. The next repair
 extraction uses the previous exact newest-first implementation.
+
+## 10. Exact newest-first memoization (prepared for next run)
+
+As a separate speed improvement, cache the first complete valid
+record per live atom of a row on its first visit. Validity depends on
+the frozen candidate and record alone, not on the root worklist.
+When more atoms in that row are demanded later, select their cached
+winning record, and add its spans in the same record and span order
+as the old newest-first traversal. This preserves every choice,
+including ties, and every queue insertion; induction on the worklist
+therefore gives the same demand and repair lists. The new source
+`next-demand/root-repair-newest-memo.cpp` and seeded tests preserve
+the exact old semantics on 200 random graphs, byte-identical
+demand and repair masks, plus the crafted alternative case.
+No full real speed or memory comparison is asserted yet. This
+memoization does not use the heuristic scored choice and can
+be tested against the archived exact old demand in the next run.
+
+The conservative next-wave attempt from the fully independently
+checked primary mask, using all 4,796 new literal-entry donor atoms,
+ran under a 1,200-second deadline but did not finish. Last logged
+progress: 7,670,000 recorded-choice queries, 226,088,097 currently
+demanded atoms and 462,123 queued rows. The process returned timeout
+status 124; no final demand or repair list was emitted, and the
+separate final audit was not started. The partial log is diagnostic
+only. For the next session restore the **final** wave-14 mask and
+complete raw bank from the primary archive plus final overlay,
+verify `or14/final.sha256`, copy the preserved root target spans,
+and run `next-demand/replay-demand.sh` as documented. The optional
+newest-first memo implementation must first reproduce the archived
+wave-14 demand byte-for-byte in a full real matched control before
+its performance is credited. The final exact local-cover checkpoint
+is not lost, and no partial demand is treated as a proof of closure.
+
+Elapsed session approximately 86 minutes (2 January
+2027, about 14:58–16:24 JST including archive restore, independent
+parallel research, compilation, actual geometry/demand calculations,
+and exact replay). The primary geometry timer was 1,500.87 seconds,
+adaptive geometry 727.505 seconds; independent replay times and
+bounded rescues are recorded separately. No interval/Lean update.
