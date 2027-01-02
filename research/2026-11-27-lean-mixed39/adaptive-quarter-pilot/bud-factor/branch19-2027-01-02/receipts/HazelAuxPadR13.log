@@ -1,0 +1,5 @@
+jan2-source/HazelAuxPadR13.lean:43:4: warning: 'change _ ∈ cs' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+'Berstein.HazelAuxPadR13.checked_pads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelAuxPadR13.append_to_hub' depends on axioms: [propext, Classical.choice, Quot.sound]

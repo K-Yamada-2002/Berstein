@@ -1,0 +1,2 @@
+'Berstein.HazelAuxClosureR13.aux_closure_of_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelAuxClosureR13.infinite_aux_path_of_family' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -197,3 +197,9 @@ conditioned ratio enclosure are kernel checked. All eight actual
 R13 root rows (including the ternary bridge), 1,493 atoms in total,
 passed complete local closure. The whole table and guards remain
 unverified, so the globally accepted Lean interval is unchanged.
+
+The ordinary R13 checker now also has a proved cache equivalence.
+Its first 1,000-row replay closed 904 rows (170,401 atoms); the
+remaining 96 require the conditioned projection format. The
+conditional ordinary-family-to-infinite-path theorem and a
+52-context two-digit-padding lemma are kernel checked.

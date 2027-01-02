@@ -89,3 +89,33 @@ lean --run source/HazelAuxRootReplayR13.lean \
   receipts/r13-eight-roots.sparse receipts/r13-eight-roots.trace
 ```
 The two emitters and sparse extraction script are in tools/.
+
+### Ordinary prefix replay and infinite-path seam
+
+The [cached checker](source/HazelAuxCachedR13.lean) is proved
+equal to the pure checker; its cache key uses the *mapped old*
+axis and actual source shape box. On the exact first 1,000 new
+rows, all recorded ordinary donations were accepted. The
+[per-row aggregate](receipts/r13-0-1000.aggregate.json) records
+904 complete local closures (170,401 atoms) and 96 incomplete rows.
+The numerical engine also used conditioned donations on those
+rows, not yet present in this ordinary-only proof trace. The raw
+trace, sparse supply, exact per-row log and missing-row conditioned
+proposals have archive SHA256
+`eeb2f8fd247e7f51656520fb51c0228ffe40c310347dba1ab7f49c1f88d52a9b`;
+member hashes are saved in the receipt.
+
+[HazelAuxLandingR13](source/HazelAuxLandingR13.lean) establishes
+canonical auxiliary landing and the exact successor semantics.
+[HazelAuxClosureR13](source/HazelAuxClosureR13.lean) proves that a
+complete family of ordinary local certificates yields an infinite
+path of admissible R13 rows, via legal R13 moves. This is not yet
+the spectral-membership theorem: actual infinite continued fractions
+and the noncentral guard and glue arguments remain to be bound.
+
+[HazelAuxPadR13](source/HazelAuxPadR13.lean) proves that every finite
+legal R13 word can be appended by a two-digit pad and thirteen
+twos while remaining legal. The 52 proper-prefix contexts were
+kernel-checked; the proof handles arbitrary word length using
+the longest suffix argument. This is an exact seam lemma, not the
+full gluing proof.

@@ -1,0 +1,2 @@
+'Berstein.HazelAuxCachedR13.cached_aux_donor_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Berstein.HazelAuxCachedR13.cached_aux_tree_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
